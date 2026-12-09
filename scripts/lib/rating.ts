@@ -4,6 +4,7 @@
 import { CATEGORY_GROUPS, SUBATTRIBUTES } from './dna.ts'
 import { SS_SCALE_TEXT, STAR_LADDER_TEXT, levelKeeper } from './anchors.ts'
 import { ratingOf, type Doc } from './almanac.ts'
+import { outfieldKeepingValue } from './evidence-rating.ts'
 
 export const POSITIONS = ['GK', 'LDF', 'CDF', 'RDF', 'LDM', 'CDM', 'RDM', 'LMF', 'CMF', 'RMF', 'LAM', 'CAM', 'RAM', 'LFW', 'CFW', 'RFW']
 export const PRIME_AGE_MIN = 18
@@ -40,7 +41,7 @@ Return ONLY a valid JSON array of objects. Start with [ and end with ]. No markd
 
 const onGrid = (v: unknown, lo: number) => typeof v === 'number' && v >= lo && v <= 7 && Number.isInteger(v * 2)
 
-/** Why an answer cannot be written, or an empty list. Snaps numbers to half-steps first; sets an outfielder's goalkeeping to 0.5. */
+/** Why an answer cannot be written, or an empty list. Snaps numbers to half-steps first and sets an outfielder's goalkeeping to 0.5; ratingsOf replaces that with the seeded draw. */
 export function checkAnswer(answer: Doc, goalkeeper: boolean): string[] {
   const why: string[] = []
   for (const a of [...SUBATTRIBUTES, 'statureScore']) if (typeof answer[a] === 'number') answer[a] = Math.round(answer[a] * 2) / 2
@@ -58,10 +59,13 @@ export function checkAnswer(answer: Doc, goalkeeper: boolean): string[] {
   return why
 }
 
-/** The answer as the format's player ratings: a keeper's goalkeeping set on his stature's level, categories left to the format. */
-export function ratingsOf(answer: Doc, goalkeeper: boolean): { stature: number; attributes: Record<string, Record<string, number>> } {
+/** The answer as the format's player ratings: a keeper's goalkeeping set on his stature's level, an outfielder's from the seeded draw when an id is given, categories left to the format. */
+export function ratingsOf(answer: Doc, goalkeeper: boolean, id?: string): { stature: number; attributes: Record<string, Record<string, number>> } {
   const stars: Record<string, number> = Object.fromEntries(SUBATTRIBUTES.map((a) => [a, answer[a]]))
   if (goalkeeper) Object.assign(stars, levelKeeper(stars, answer.statureScore))
-  const attributes = Object.fromEntries(Object.entries(CATEGORY_GROUPS).map(([c, keys]) => [c, Object.fromEntries(keys.map((a) => [a, ratingOf(stars[a])]))]))
+  const attributes = Object.fromEntries(Object.entries(CATEGORY_GROUPS).map(([c, keys]) => [c, Object.fromEntries(keys.map((a) => [
+    a,
+    !goalkeeper && id && c === 'goalkeeping' ? outfieldKeepingValue(id, a) : ratingOf(stars[a]),
+  ]))]))
   return { stature: ratingOf(answer.statureScore), attributes }
 }

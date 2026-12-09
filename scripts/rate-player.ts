@@ -1,5 +1,6 @@
 // Rates players again with a model: the 60 sub-attributes and the stature, at the player's prime, on the calibration of
-// lib/anchors.ts. A keeper's ten goalkeeping attributes are set on the level his stature supports; an outfielder's are 0.5.
+// lib/anchors.ts. A keeper's ten goalkeeping attributes are set on the level his stature supports; an outfielder's come
+// from the seeded draw of lib/evidence-rating.ts, keyed by his id.
 // The categories are left out, so the format reads each as the mean of its ten. An answer that fails a check (an attribute
 // missing or off the scale, a keeper's technical attribute over 3 stars, a flat category) is not written and goes to
 // scripts/out/rate-rejects.jsonl. The model's prime year is printed beside the file's and never written: the prime is
@@ -45,7 +46,7 @@ for (let i = 0; i < players.length; i += BATCH) {
       console.error(`  REJECTED ${id}: ${why.join('; ')}`)
       continue
     }
-    const r = ratingsOf(a!, keeper)
+    const r = ratingsOf(a!, keeper, id)
     const line = Object.keys(r.attributes).map((c) => `${c} ${(mean(d.player.attributes[c]) | 0)}→${mean(r.attributes[c]) | 0}`).join(', ')
     console.log(`${id}: stature ${starsOf(d.player.stature)}★ → ${starsOf(r.stature)}★; ${line}${a!.primeYear !== d.player.primeYear ? `; the model's prime ${a!.primeYear}, the file's ${d.player.primeYear} (not written)` : ''}`)
     appendJsonl(path.join(OUT, 'ratings.jsonl'), { id, at: new Date().toISOString(), stature: r.stature, attributes: r.attributes })

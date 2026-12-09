@@ -1,6 +1,7 @@
 // Adds a club from its Wikidata item: the name its English Wikipedia page uses (else the item's label), the full name, the
 // country (P17) as the format's code, the founding year (P571) and the item and page as sources. The item must be a football
-// club and no club of the almanac may hold it. Colours, kits, crest, clone name and trophies stay empty for you to fill.
+// club and no club of the almanac may hold it. Colours, kits, crest and trophies stay empty for you to fill; the clone name
+// is derived by the game when empty.
 // The id is the name and the founding year: once the almanac is published it never changes.
 // Usage: node scripts/add-club.ts --qid Q123 [--write]
 import { args, commit, countries, newId, qidOf, readAlmanac, type Doc } from './lib/almanac.ts'

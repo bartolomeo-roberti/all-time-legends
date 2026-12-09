@@ -81,7 +81,8 @@ if (!mainClub) {
   mainClub = held[0] ?? stop(`None of his clubs in ${prime} is in the almanac (${atPrime.map((s) => `${teams.find((t) => t.q === s.teamQid)?.label} ${s.teamQid}`).join(', ') || 'no spell covers that year'}): add it with add-club.ts --qid, or pass --club.`)
 }
 
-const r = ratingsOf(answer!, keeper)
+const id = newId(known, born, (x) => almanac.people.has(x))
+const r = ratingsOf(answer!, keeper, id)
 const name: Doc = { known }
 if (labelOf(given)) name.given = labelOf(given)
 if (labelOf(family)) name.family = labelOf(family)
@@ -92,7 +93,6 @@ const person: Doc = {
   player: { role, mainPosition, foot: answer!.foot, stature: r.stature, primeYear: prime, mainClub, attributes: r.attributes },
   sources: [{ type: 'wikidata', reference: qid }, ...(title ? [{ type: 'wikipedia', reference: pageUrl(title) }] : [])],
 }
-const id = newId(known, born, (x) => almanac.people.has(x))
 console.log(`people/${id}.json: ${known}, born ${born}, ${nationality}, ${role} ${mainPosition}, stature ${answer!.statureScore}★, prime ${prime} at ${mainClub}${height ? `, ${height} cm` : ''}`)
 if (!flags.has('write')) {
   console.log('Nothing written: rerun with --write to add him. The model is asked again on each run.')
