@@ -1,0 +1,50 @@
+{
+  "name": { "known": "Vait Talgayev", "given": "Vait", "family": "Talgayev" },
+  "born": "1953",
+  "nationality": "KAZ",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Taraz", "from": 1990, "to": 1991 },
+      { "teamName": "Taraz", "from": 1992, "to": 1992 },
+      { "teamName": "Erzu Grozny", "from": 1993, "to": 1994 },
+      { "teamName": "Taraz", "from": 1996, "to": 1997 },
+      { "teamName": "Irtysh Pavlodar", "from": 1998, "to": 1998 },
+      { "teamName": "Kaisar-Hurricane", "from": 1998, "to": 1999 },
+      { "teamName": "Sintez", "from": 1999, "to": 1999 },
+      { "team": "KAZ", "from": 2000, "to": 2000 },
+      { "teamName": "Atyrau", "from": 2000, "to": 2002 },
+      { "team": "fc-akhmat-grozny-1946", "from": 2003, "to": 2005 },
+      { "team": "fc-akhmat-grozny-1946", "from": 2006, "to": 2007 },
+      { "teamName": "Zhetysu", "from": 2009, "to": 2010 },
+      { "teamName": "Taraz", "from": 2010, "to": 2011 },
+      { "team": "fc-akhmat-grozny-1946", "from": 2013, "to": 2013, "caretaker": true },
+      { "teamName": "Taraz", "from": 2017, "to": 2018 }
+    ],
+    "honours": [
+      { "team": "fc-akhmat-grozny-1946", "competition": "Russian Cup (football)", "season": "2003/04" },
+      { "team": "fc-akhmat-grozny-1946", "competition": "Russian First League", "season": "2004" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16185621" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Vait_Talgayev" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 255,
+        "sources": [
+          { "reference": "Q16185621", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Vait_Talgayev", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Kazakhstan Premier League title and a Russian Cup, but no sustained success at the highest levels."
+      },
+      "dnaCode": "VGY",
+      "id": 11165,
+      "lookPhotoDate": "2005-04-03",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Talgaev.JPG"
+    }
+  }
+}

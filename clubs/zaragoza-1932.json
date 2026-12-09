@@ -1,0 +1,67 @@
+{
+  "name": "Zaragoza",
+  "fullName": "Real Zaragoza",
+  "shortName": "ZAR",
+  "country": "ESP",
+  "founded": "1932",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000bb",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#908a00",
+        "trim": "#000000",
+        "shorts": "#ef0000",
+        "socks": "#fff200",
+        "description": "black and gold vertical stripes; red shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa del Rey", "season": "1963/64" },
+    { "competition": "Inter-Cities Fairs Cup", "season": "1963/64" },
+    { "competition": "Copa del Rey", "season": "1965/66" },
+    { "competition": "Segunda División", "season": "1977/78" },
+    { "competition": "Copa del Rey", "season": "1985/86" },
+    { "competition": "Copa del Rey", "season": "1993/94" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1994/95" },
+    { "competition": "Copa del Rey", "season": "2000/01" },
+    { "competition": "Copa del Rey", "season": "2003/04" },
+    { "competition": "Supercopa de España", "season": "2004/05" },
+    { "competition": "Canadian Premier League", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q10308" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caesaraugusta Augusta",
+      "cloneShortName": "AUG",
+      "fictionalId": 84,
+      "foundedSource": "https://www.wikidata.org/wiki/Q10308",
+      "id": 169,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Zaragoza&oldid=1383798505",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Zaragoza&oldid=1383798505",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caesaraugusta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

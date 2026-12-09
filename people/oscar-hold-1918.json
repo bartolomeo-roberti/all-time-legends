@@ -1,0 +1,36 @@
+{
+  "name": { "known": "Oscar Hold", "given": "Oscar", "family": "Hold" },
+  "born": "1918",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Cambridge City", "from": 1961, "to": 1962 },
+      { "team": "doncaster-rovers-f-c-1879", "from": 1962, "to": 1964 },
+      { "teamName": "Fenerbahçe", "from": 1964, "to": 1965 },
+      { "teamName": "Ankara Demirspor", "from": 1965, "to": 1967 },
+      { "team": "al-ahli-sc-1937", "from": 1967, "to": 1971 },
+      { "teamName": "Apollon Limassol", "from": 1973, "to": 1974 },
+      { "teamName": "Göztepe", "from": 1975, "to": 1976 },
+      { "teamName": "Apollon Limassol", "from": 1983, "to": 1984 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3356997" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Oscar_Hold" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 448,
+        "sources": [
+          { "reference": "Q3356997", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Oscar_Hold", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career with spells in various countries, including a Turkish league title with Fenerbahçe and multiple domestic titles in Saudi Arabia with Al-Ahli, but no sustained success at the highest levels of European or international football."
+      },
+      "dnaCode": "OOL",
+      "id": 11291
+    }
+  }
+}

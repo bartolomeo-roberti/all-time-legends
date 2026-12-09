@@ -1,0 +1,41 @@
+{
+  "name": { "known": "Erling Moe", "given": "Erling", "family": "Moe" },
+  "born": "1970",
+  "nationality": "NOR",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "light" },
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "teamName": "Træff", "from": 1999, "to": 2002 },
+      { "teamName": "Kristiansund", "from": 2011, "to": 2011 },
+      { "team": "molde-fk-1911", "from": 2015, "to": 2015 },
+      { "team": "molde-fk-1911", "from": 2018, "to": 2024 },
+      { "team": "kayserispor-1966", "from": 2026, "to": 2026 }
+    ],
+    "honours": [
+      { "team": "molde-fk-1911", "competition": "Eliteserien", "season": "2019" },
+      { "team": "molde-fk-1911", "competition": "Eliteserien", "season": "2022" },
+      { "team": "molde-fk-1911", "competition": "Norwegian Football Cup", "season": "2022" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q21282988" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Erling_Moe" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 316,
+        "sources": [
+          { "reference": "Q21282988", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Erling_Moe", "type": "wikipedia" }
+        ],
+        "starsReason": "A few top-division seasons with Molde in the Eliteserien, including two league titles and a Norwegian Cup, but no sustained top-level career or major international honours."
+      },
+      "dnaCode": "EIO",
+      "id": 11207,
+      "lookPhotoDate": "2012-12-27",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Erling_Moe_Molde_2012.jpg"
+    }
+  }
+}

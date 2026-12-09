@@ -1,0 +1,61 @@
+{
+  "name": "FAR Rabat",
+  "fullName": "Forces Armées Royales Rabat",
+  "shortName": "FAR",
+  "country": "MAR",
+  "founded": "1958",
+  "colours": { "primary": "#1b1712", "secondary": "#50b04a" },
+  "crest": { "partition": "per-pale", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#007711",
+        "trim": "#f30000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and dark green vertical stripes, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Botola Pro", "season": "1984" },
+    { "competition": "Throne Cup", "season": "1984" },
+    { "competition": "Throne Cup", "season": "1985" },
+    { "competition": "Throne Cup", "season": "2020/21" },
+    { "competition": "Botola Pro", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1270141" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rabatum Mareoticum",
+      "cloneShortName": "MRT",
+      "fictionalId": 1242,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1270141",
+      "id": 2119,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_FAR&oldid=1381330243",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_FAR&oldid=1381330243",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rabatum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

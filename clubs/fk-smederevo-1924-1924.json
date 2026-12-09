@@ -1,0 +1,52 @@
+{
+  "name": "FK Smederevo 1924",
+  "fullName": "Fudbalski Klub Smederevo 1924",
+  "shortName": "SME",
+  "country": "SRB",
+  "founded": "1924",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#191970",
+        "pattern": "stripes",
+        "patternColour": "#00ccff",
+        "trim": "#191970",
+        "shorts": "#191970",
+        "socks": "#191970",
+        "description": "navy and turquoise vertical stripes; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#00ccff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and turquoise vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Semendria Fortis",
+      "cloneShortName": "SMN",
+      "fictionalId": 1116,
+      "foundedSource": "https://www.wikidata.org/wiki/Q421940",
+      "id": 1985,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Smederevo_1924&oldid=1383012741",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Smederevo_1924&oldid=1383012741",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Semendria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

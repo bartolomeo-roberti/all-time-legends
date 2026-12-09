@@ -1,0 +1,47 @@
+{
+  "name": { "known": "Alfredo Tena", "given": "Alfredo", "family": "Tena" },
+  "born": "1956",
+  "nationality": "MEX",
+  "appearance": { "skinTone": "medium" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "puebla-f-c-1944", "from": 1993, "to": 1995 },
+      { "team": "santos-laguna-1982", "from": 1995, "to": 1998 },
+      { "team": "puebla-f-c-1944", "from": 1998, "to": 1999 },
+      { "team": "club-america-1916", "from": 1999, "to": 2000 },
+      { "team": "cf-pachuca-1901", "from": 2001, "to": 2003 },
+      { "teamName": "Querétaro", "from": 2003, "to": 2004 },
+      { "team": "cf-pachuca-1901", "from": 2005, "to": 2005 },
+      { "team": "tiburones-rojos-de-veracruz-1943", "from": 2006, "to": 2006 },
+      { "team": "club-america-1916", "from": 2011, "to": 2011, "caretaker": true },
+      { "team": "club-atletico-morelia-1950", "from": 2014, "to": 2015 },
+      { "teamName": "Mexico U21", "from": 2023, "to": 2025 }
+    ],
+    "honours": [
+      { "team": "santos-laguna-1982", "competition": "Liga MX", "season": "1996" },
+      { "team": "cf-pachuca-1901", "competition": "Liga MX", "season": "2001" },
+      { "team": "cf-pachuca-1901", "competition": "CONCACAF Champions Cup", "season": "2002" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1856061" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Alfredo_Tena" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 280,
+        "sources": [
+          { "reference": "Q1856061", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Alfredo_Tena", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Mexico with two league titles and a CONCACAF Champions' Cup."
+      },
+      "dnaCode": "LFD",
+      "id": 11183,
+      "lookPhotoDate": "2016-10-16",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Alfredo_Tena.jpg"
+    }
+  }
+}

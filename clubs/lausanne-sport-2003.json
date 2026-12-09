@@ -1,0 +1,59 @@
+{
+  "name": "Lausanne-Sport",
+  "fullName": "FC Lausanne-Sport",
+  "shortName": "LAU",
+  "country": "SUI",
+  "founded": "2003",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#001a6b",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000f3",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000f3",
+        "socks": "#0000f3",
+        "description": "blue, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss Cup", "season": "1963/64" },
+    { "competition": "Swiss Cup", "season": "1998/99" },
+    { "competition": "Swiss Challenge League", "season": "2015/16" },
+    { "competition": "Swiss Challenge League", "season": "2019/20" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q309456" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lausanna Lacustris",
+      "cloneShortName": "LAU",
+      "fictionalId": 75,
+      "foundedSource": "https://www.wikidata.org/wiki/Q309456",
+      "id": 147,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lausanne-Sport&oldid=1383806490",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lausanne-Sport&oldid=1383806490",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lausanna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

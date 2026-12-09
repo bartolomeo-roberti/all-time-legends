@@ -1,0 +1,51 @@
+{
+  "name": "FC Lokomotiv Gorna Oryahovitsa",
+  "fullName": "Football Club Lokomotiv Gorna Oryahovitsa",
+  "shortName": "GOR",
+  "country": "BUL",
+  "founded": "1932",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "hoops",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ff2020",
+        "description": "black and red hoops, red trim; black shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gornaoriahovitsa Viatorum",
+      "cloneShortName": "GOR",
+      "fictionalId": 796,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2591893",
+      "id": 1212,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lokomotiv_Gorna_Oryahovitsa&oldid=1384790547",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lokomotiv_Gorna_Oryahovitsa&oldid=1384790547",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gornaoriahovitsa",
+      "latinCitySource": "latinized"
+    }
+  }
+}

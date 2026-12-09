@@ -1,0 +1,61 @@
+{
+  "name": "Brentford",
+  "fullName": "Brentford Football Club",
+  "shortName": "BRD",
+  "country": "ENG",
+  "founded": "1889",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffb81c",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and white vertical stripes, amber trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000040",
+        "pattern": "stripes",
+        "patternColour": "#625e6c",
+        "trim": "#eae1dc",
+        "shorts": "#000080",
+        "socks": "#000080",
+        "description": "navy and dark grey vertical stripes, cream trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Northern Ireland Football League Cup", "season": "2011/12" },
+    { "competition": "Setanta Sports Cup", "season": "2012" },
+    { "competition": "EFL Championship play-offs", "season": "2021" },
+    { "competition": "Premier League Cup (football)", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19571" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Pellium",
+      "cloneShortName": "PEI",
+      "fictionalId": 8,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19571",
+      "id": 15,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Brentford_F.C.&oldid=1384625056",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Brentford_F.C.&oldid=1384625056",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

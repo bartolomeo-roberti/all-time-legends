@@ -1,0 +1,57 @@
+{
+  "name": "CD Oro",
+  "shortName": "OAB",
+  "country": "MEX",
+  "founded": "1923",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ffff00",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and yellow vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#072487",
+        "pattern": "plain",
+        "trim": "#ffcf11",
+        "shorts": "#072487",
+        "socks": "#072487",
+        "description": "dark blue, yellow trim; dark blue shorts, dark blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga MX", "season": "1962/63" },
+    { "competition": "Campeón de Campeones", "season": "1963" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q431971" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Guadalaxara Aurea",
+      "cloneShortName": "GDL",
+      "fictionalId": 1826,
+      "foundedSource": "https://www.wikidata.org/wiki/Q431971",
+      "id": 2761,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Oro&oldid=1375727552",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Oro&oldid=1375727552",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Guadalaxara",
+      "latinCitySource": "la-label"
+    }
+  }
+}

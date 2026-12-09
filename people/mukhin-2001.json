@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Mukhin", "given": "Maksim", "family": "Mukhin", "full": "Maksim Andreyevich Mukhin" },
+  "born": "2001",
+  "nationality": "RUS",
+  "appearance": {
+    "height": 181,
+    "hairStyle": "crop",
+    "hairColour": "blond",
+    "beardStyle": "none",
+    "skinTone": "very-light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2024,
+    "mainClub": "pfc-cska-moscow-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "2020s Russian midfielder known for dynamic box-to-box play; energy and progressive carries.",
+    "careerSummary": "Emerged at CSKA Moscow academy (2010s); breakout at Lokomotiv Moscow (2020-22); rising Russian midfielder.",
+    "career": [
+      { "season": "2019/20", "club": "fc-lokomotiv-moscow-1923", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "club": "fc-lokomotiv-kazanka-2008", "apps": 2, "goals": 1 },
+      { "season": "2020/21", "club": "fc-lokomotiv-moscow-1923", "apps": 10, "goals": 0 },
+      { "season": "2020/21", "club": "fc-lokomotiv-kazanka-2008", "apps": 8, "goals": 0 },
+      { "season": "2021/22", "club": "pfc-cska-moscow-1911", "apps": 26, "goals": 0 },
+      { "season": "2022/23", "club": "pfc-cska-moscow-1911", "apps": 17, "goals": 1 },
+      { "season": "2023/24", "club": "pfc-cska-moscow-1911", "apps": 12, "goals": 2 },
+      { "season": "2024/25", "club": "pfc-cska-moscow-1911", "apps": 0, "goals": 0 },
+      { "season": "2025/26", "clubName": "PFC Sochi", "apps": 20, "goals": 1 },
+      { "season": "2026/27", "club": "fc-rostov-1930", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "from": 2021, "to": 2021, "caps": 5, "goals": 0 },
+      { "team": "RUS", "from": 2023, "to": 2023, "caps": 2, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "fc-lokomotiv-moscow-1923", "competition": "Russian Cup (football)", "season": "2020/21" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Russian Cup (football)", "season": "2022/23" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Russian Cup (football)", "season": "2024/25" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q101403664" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MUK",
+      "id": 5293,
+      "lookPhotoDate": "2020-12-05",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Maksim_Mukhin_2020.jpg",
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 2, "team": "Russia" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "fc-lokomotiv-moscow-1923", "from": 2019, "to": 2021 },
+          { "club": "pfc-cska-moscow-1911", "from": 2021 }
+        ]
+      }
+    }
+  }
+}

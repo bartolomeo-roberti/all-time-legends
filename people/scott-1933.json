@@ -1,0 +1,149 @@
+{
+  "name": { "known": "Scott", "given": "Jackie", "family": "Scott", "full": "John Scott" },
+  "born": "1933",
+  "nationality": "NIR",
+  "appearance": { "height": 178, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1958,
+    "mainClub": "grimsby-town-f-c-1878",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 175,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "CFW known for blistering pace and direct wing play in 1950s N. Irish football; old-school flying winger.",
+    "careerSummary": "Emerged at Queen's Park; prolific Clyde striker (1955-59); Scotland's 1958 WC squad member.",
+    "career": [
+      { "season": "1952/53", "club": "manchester-united-1878" },
+      { "season": "1953/54", "club": "manchester-united-1878" },
+      { "season": "1954/55", "club": "manchester-united-1878" },
+      { "season": "1955/56", "club": "manchester-united-1878" },
+      { "season": "1956/57", "club": "grimsby-town-f-c-1878", "apps": 34, "goals": 11 },
+      { "season": "1957/58", "club": "grimsby-town-f-c-1878", "apps": 33, "goals": 7 },
+      { "season": "1958/59", "club": "grimsby-town-f-c-1878", "apps": 33, "goals": 8 },
+      { "season": "1959/60", "club": "grimsby-town-f-c-1878", "apps": 45, "goals": 14 },
+      { "season": "1960/61", "club": "grimsby-town-f-c-1878", "apps": 45, "goals": 5 },
+      { "season": "1961/62", "club": "grimsby-town-f-c-1878", "apps": 37, "goals": 4 },
+      { "season": "1962/63", "club": "grimsby-town-f-c-1878", "apps": 13, "goals": 2 },
+      { "season": "1963/64", "clubName": "York City F.C.", "apps": 21, "goals": 3 },
+      { "season": "1964/65", "clubName": "Margate F.C." },
+      { "season": "1965/66", "clubName": "Margate F.C." }
+    ],
+    "nationalTeam": [
+      { "team": "NIR", "squad": "B", "from": 1957, "to": 1957 },
+      { "team": "NIR", "from": 1958, "to": 1958, "caps": 2, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3805727" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JCK",
+      "id": 8905,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 1, "from": 1957, "goals": 1, "rows": 1, "team": "Northern Ireland B", "to": 1957 },
+          { "apps": 2, "from": 1958, "goals": 0, "rows": 1, "team": "Northern Ireland", "to": 1958 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 3, "club": "manchester-united-1878", "from": 1952, "goals": 0, "to": 1956 },
+          { "apps": 241, "club": "grimsby-town-f-c-1878", "from": 1956, "goals": 51, "to": 1963 },
+          { "apps": 21, "clubName": "York City F.C.", "from": 1963, "goals": 3, "to": 1964 },
+          { "apps": 95, "clubName": "Margate F.C.", "from": 1964, "goals": 26, "to": 1966 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Ferroviário Atlético Clube",
+  "shortName": "FRR",
+  "country": "BRA",
+  "founded": "1933",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#f5f5f5",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Cearense", "season": "1994" },
+    { "competition": "Campeonato Cearense", "season": "1995" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2667793" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Fortalexia Solaris",
+      "cloneShortName": "FAD",
+      "fictionalId": 1869,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2667793",
+      "id": 2804,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ferrovi%C3%A1rio_Atl%C3%A9tico_Clube_(CE)&oldid=1382159789",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ferrovi%C3%A1rio_Atl%C3%A9tico_Clube_(CE)&oldid=1382159789",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Fortalexia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

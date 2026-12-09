@@ -1,0 +1,50 @@
+{
+  "name": "Atlético Potosino",
+  "fullName": "Club Atlético Potosino",
+  "shortName": "PTS",
+  "country": "MEX",
+  "founded": "1972",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#87ceeb",
+        "pattern": "plain",
+        "trim": "#87ceeb",
+        "shorts": "#ffffff",
+        "socks": "#87ceeb",
+        "description": "sky blue; white shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#87ceeb",
+        "socks": "#ffffff",
+        "description": "white; sky blue shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanluispotosium Potentiae",
+      "cloneShortName": "POE",
+      "fictionalId": 1670,
+      "foundedSource": "https://www.wikidata.org/wiki/Q757463",
+      "id": 2570,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Potosino&oldid=175023287",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Potosino&oldid=175023287",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanluispotosium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

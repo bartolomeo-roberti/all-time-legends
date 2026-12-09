@@ -1,0 +1,72 @@
+{
+  "name": "LDU Quito",
+  "fullName": "Liga Deportiva Universitaria de Quito",
+  "shortName": "LDU",
+  "country": "ECU",
+  "founded": "1930",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fafafa",
+        "pattern": "plain",
+        "trim": "#00003e",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#3f3f3f",
+        "pattern": "plain",
+        "trim": "#808080",
+        "shorts": "#404040",
+        "socks": "#808080",
+        "description": "dark grey, grey trim; dark grey shorts, grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "LigaPro Serie A", "season": "1998" },
+    { "competition": "LigaPro Serie A", "season": "1999" },
+    { "competition": "LigaPro Serie A", "season": "2003" },
+    { "competition": "LigaPro Serie A", "season": "2005" },
+    { "competition": "LigaPro Serie A", "season": "2007" },
+    { "competition": "Copa Libertadores", "season": "2008" },
+    { "competition": "Copa Sudamericana", "season": "2009" },
+    { "competition": "Recopa Sudamericana", "season": "2009" },
+    { "competition": "LigaPro Serie A", "season": "2010" },
+    { "competition": "Recopa Sudamericana", "season": "2010" },
+    { "competition": "Copa Ecuador", "season": "2019" },
+    { "competition": "Supercopa Ecuador", "season": "2020" },
+    { "competition": "Supercopa Ecuador", "season": "2021" },
+    { "competition": "Copa Sudamericana", "season": "2023" },
+    { "competition": "LigaPro Serie A", "season": "2023" },
+    { "competition": "LigaPro Serie A", "season": "2024" },
+    { "competition": "Supercopa Ecuador", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q249643" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Quitum Montium",
+      "cloneShortName": "QUI",
+      "fictionalId": 1161,
+      "foundedSource": "https://www.wikidata.org/wiki/Q249643",
+      "id": 2034,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=LDU_Quito&oldid=1378416677",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=LDU_Quito&oldid=1378416677",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Quitum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

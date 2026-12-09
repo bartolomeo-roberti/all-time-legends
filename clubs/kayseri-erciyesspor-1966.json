@@ -1,0 +1,53 @@
+{
+  "name": "Kayseri Erciyesspor",
+  "shortName": "KAE",
+  "country": "TUR",
+  "founded": "1966",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0055a3",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#0055a3",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "royal blue and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q291297" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caesarea Cappadociae Ignis",
+      "cloneShortName": "CSR",
+      "fictionalId": 1689,
+      "foundedSource": "https://www.wikidata.org/wiki/Q291297",
+      "id": 2591,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kayseri_Erciyesspor&oldid=1383682300",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kayseri_Erciyesspor&oldid=1383682300",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caesarea Cappadociae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

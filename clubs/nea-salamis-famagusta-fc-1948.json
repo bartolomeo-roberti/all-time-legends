@@ -1,0 +1,51 @@
+{
+  "name": "Nea Salamis Famagusta FC",
+  "fullName": "Nea Salamis Famagusta Football Club",
+  "shortName": "NSF",
+  "country": "CYP",
+  "founded": "1948",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red and white vertical stripes; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Fama Augusta Moenium",
+      "cloneShortName": "FAU",
+      "fictionalId": 1028,
+      "foundedSource": "https://www.wikidata.org/wiki/Q714581",
+      "id": 1889,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Nea_Salamis_Famagusta_FC&oldid=1378606708",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Nea_Salamis_Famagusta_FC&oldid=1378606708",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Fama Augusta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

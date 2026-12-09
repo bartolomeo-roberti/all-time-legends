@@ -1,0 +1,62 @@
+{
+  "name": "Vancouver Whitecaps FC",
+  "fullName": "Vancouver Whitecaps Football Club",
+  "shortName": "VWF",
+  "country": "CAN",
+  "founded": "2009",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#001f5e",
+        "trim": "#ffffff",
+        "shorts": "#001f5e",
+        "socks": "#ffffff",
+        "description": "white and navy hoops; navy shorts, white socks"
+      },
+      "away": {
+        "shirt": "#001f5e",
+        "pattern": "plain",
+        "trim": "#566e94",
+        "shorts": "#001f5e",
+        "socks": "#001f5e",
+        "description": "navy, grey trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Cascadia Cup", "season": "2013" },
+    { "competition": "Canadian Championship", "season": "2015" },
+    { "competition": "Canadian Championship", "season": "2022" },
+    { "competition": "Canadian Championship", "season": "2023" },
+    { "competition": "Canadian Championship", "season": "2024" },
+    { "competition": "Canadian Championship", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q196107" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vancuverium Silvae",
+      "cloneShortName": "SAE",
+      "fictionalId": 214,
+      "foundedSource": "https://www.wikidata.org/wiki/Q196107",
+      "id": 366,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vancouver_Whitecaps_FC&oldid=1384468112",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vancouver_Whitecaps_FC&oldid=1384468112",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vancuverium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Herbert Chapman", "given": "Herbert", "family": "Chapman" },
+  "born": "1878",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 213,
+    "otherFormations": ["3-4-3"],
+    "characteristics": {
+      "tempo": 5,
+      "width": 2,
+      "pressing": 1,
+      "lineHeight": 1,
+      "discipline": 2,
+      "reading": 2,
+      "developing": 1,
+      "motivating": 0
+    },
+    "spells": [
+      { "teamName": "Northampton Town", "from": 1907, "to": 1912 },
+      { "teamName": "Leeds City", "from": 1912, "to": 1918 },
+      { "team": "huddersfield-town-a-f-c-1908", "from": 1921, "to": 1925 },
+      { "team": "arsenal-1886", "from": 1925, "to": 1934 }
+    ],
+    "honours": [
+      { "team": "huddersfield-town-a-f-c-1908", "competition": "FA Cup", "season": "1921/22" },
+      { "team": "huddersfield-town-a-f-c-1908", "competition": "FA Community Shield", "season": "1922" },
+      { "team": "huddersfield-town-a-f-c-1908", "competition": "Football League First Division", "season": "1923/24" },
+      { "team": "huddersfield-town-a-f-c-1908", "competition": "Football League First Division", "season": "1924/25" },
+      { "team": "arsenal-1886", "competition": "FA Cup", "season": "1929/30" },
+      { "team": "arsenal-1886", "competition": "FA Community Shield", "season": "1930" },
+      { "team": "arsenal-1886", "competition": "Football League First Division", "season": "1930/31" },
+      { "team": "arsenal-1886", "competition": "FA Community Shield", "season": "1931" },
+      { "team": "arsenal-1886", "competition": "Football League First Division", "season": "1932/33" },
+      { "team": "arsenal-1886", "competition": "FA Community Shield", "season": "1933" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q313784" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Herbert_Chapman" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "tempo",
+            "quote": "Once Arsenal regained the ball – usually through the centre half Herbie Roberts – the ball would be quickly passed forward and the wing halves would push up to support the attackers, meaning Arsenal could quickly commit as many as seven men forward as a unit to rapidly attack and try to score.",
+            "source": "https://en.wikipedia.org/wiki/Herbert_Chapman"
+          },
+          {
+            "kind": "width",
+            "quote": "As at Northampton, Chapman's tactics were based upon the principles of a strong defence and a fast, counter-attacking response, with the focus on quick, short passing and mazy runs from his wingers, who would pass low inside the defence instead of crossing from the byline.",
+            "source": "https://en.wikipedia.org/wiki/Herbert_Chapman"
+          },
+          {
+            "kind": "pressing",
+            "quote": "Arsenal's defence were told to play deep and, with the support of the wing halves, fall back into their own penalty area when the opposition had the ball; this allowed the opposition plenty of possession in Arsenal's half, until they reached the 18-yard line and faced a massed defence.",
+            "source": "https://en.wikipedia.org/wiki/Herbert_Chapman"
+          },
+          {
+            "kind": "lineHeight",
+            "quote": "Arsenal's defence were told to play deep and, with the support of the wing halves, fall back into their own penalty area when the opposition had the ball; this allowed the opposition plenty of possession in Arsenal's half, until they reached the 18-yard line and faced a massed defence.",
+            "source": "https://en.wikipedia.org/wiki/Herbert_Chapman"
+          },
+          {
+            "kind": "discipline",
+            "quote": "As well as his tactical innovations, he was a strong believer in physical fitness in football – he instituted a strict training regime and the use of physiotherapists and masseurs.",
+            "source": "https://en.wikipedia.org/wiki/Herbert_Chapman"
+          },
+          {
+            "kind": "reading",
+            "quote": "He introduced new tactics (the WM formation, which forms the core of most modern-day formations) and training techniques to the game and the use of physiotherapists.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "At Huddersfield he signed 18-year-old George Brown, who became the club's all-time top scorer, and at Arsenal he built around Hulme and Bastin.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He turned Arsenal from a mid-table side into champions, winning the 1930-31 title with a club-record 127 league goals and building a lasting winning culture.",
+            "source": "editor"
+          }
+        ],
+        "id": 19,
+        "otherFormations": [
+          {
+            "formation": "3-4-3",
+            "quote": "With the inside forwards brought back to help the midfield, this changed the usual formation from 2–3–5 to 3–4–3, or a \"WM\", so called after the shape it formed spelled out the letters.",
+            "source": "https://en.wikipedia.org/wiki/Herbert_Chapman"
+          }
+        ],
+        "sources": [
+          { "reference": "Q313784", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Herbert_Chapman", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Football League First Division titles and FA Cups with Huddersfield Town and Arsenal, establishing himself as a pioneering and successful manager in English football."
+      },
+      "dnaCode": "CAA",
+      "id": 11029
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "FC Liefering",
+  "fullName": "Fußballclub Liefering",
+  "shortName": "LFR",
+  "country": "AUT",
+  "founded": "1947",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f30000",
+        "shorts": "#f30000",
+        "socks": "#f30000",
+        "description": "white, red trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#060e2b",
+        "pattern": "plain",
+        "trim": "#ee0000",
+        "shorts": "#191b3e",
+        "socks": "#191b3e",
+        "description": "black, red trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Albanian Cup", "season": "2022/23" },
+    { "competition": "Kategoria Superiore", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1387293" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Salisburgum Rupeum",
+      "cloneShortName": "SBW",
+      "fictionalId": 283,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1387293",
+      "id": 457,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Liefering&oldid=1377429556",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Liefering&oldid=1377429556",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Salisburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

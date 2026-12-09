@@ -1,0 +1,57 @@
+{
+  "name": "N.E.C.",
+  "fullName": "NEC Nijmegen",
+  "shortName": "XAA",
+  "country": "NED",
+  "founded": "1900",
+  "colours": { "primary": "#dc3a2c", "secondary": "#50b04a" },
+  "crest": { "partition": "per-pale", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red, green trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eerste Divisie", "season": "1974/75" },
+    { "competition": "Eerste Divisie", "season": "2014/15" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q318348" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Noviomagus Batavorum Gladiorum",
+      "cloneShortName": "GLR",
+      "fictionalId": 402,
+      "foundedSource": "https://www.wikidata.org/wiki/Q318348",
+      "id": 629,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NEC_Nijmegen&oldid=1381560657",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NEC_Nijmegen&oldid=1381560657",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Noviomagus Batavorum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

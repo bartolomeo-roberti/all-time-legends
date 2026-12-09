@@ -1,0 +1,52 @@
+{
+  "name": "Frosinone Calcio",
+  "shortName": "FRS",
+  "country": "ITA",
+  "founded": "1928",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f5d661",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#f5d661",
+        "socks": "#f5d661",
+        "description": "beige, blue trim; beige shorts, beige socks"
+      },
+      "away": {
+        "shirt": "#fefef3",
+        "pattern": "plain",
+        "trim": "#fefef3",
+        "shorts": "#fefef3",
+        "socks": "#fefef3",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "2022/23" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Frusino Silvestris",
+      "cloneShortName": "FRS",
+      "fictionalId": 867,
+      "foundedSource": "https://www.wikidata.org/wiki/Q845043",
+      "id": 1619,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Frosinone_Calcio&oldid=1384110008",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Frosinone_Calcio&oldid=1384110008",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Frusino",
+      "latinCitySource": "la-label"
+    }
+  }
+}

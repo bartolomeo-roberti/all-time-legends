@@ -1,0 +1,49 @@
+{
+  "name": "Club General Caballero",
+  "shortName": "CGC",
+  "country": "PAR",
+  "founded": "1918",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "white, red trim; white shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Assumptio Felix",
+      "cloneShortName": "SSM",
+      "fictionalId": 776,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2655567",
+      "id": 1176,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=General_Caballero_Sport_Club&oldid=1356469471",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=General_Caballero_Sport_Club&oldid=1356469471",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Assumptio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

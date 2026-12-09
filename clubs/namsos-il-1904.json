@@ -1,0 +1,38 @@
+{
+  "name": "Namsos IL",
+  "fullName": "Namsos Idrettslag",
+  "shortName": "NIL",
+  "country": "NOR",
+  "founded": "1904",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Namsosum Salinae",
+      "cloneShortName": "NMS",
+      "fictionalId": 1082,
+      "foundedSource": "https://www.wikidata.org/wiki/Q9157233",
+      "id": 1950,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Namsos_IL&oldid=1318829742",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Namsosum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

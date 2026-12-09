@@ -1,0 +1,50 @@
+{
+  "name": "FK Proleter Novi Sad",
+  "fullName": "Fudbalski Klub Proleter Novi Sad",
+  "shortName": "PRO",
+  "country": "SRB",
+  "founded": "1951",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#bb0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#bb0000",
+        "socks": "#bb0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0091cd",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, teal trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Neoplanta Serena",
+      "cloneShortName": "NEO",
+      "fictionalId": 1582,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2505780",
+      "id": 2480,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Proleter_Novi_Sad&oldid=1347090320",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Proleter_Novi_Sad&oldid=1347090320",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Neoplanta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

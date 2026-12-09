@@ -1,0 +1,53 @@
+{
+  "name": "S.V. Zulte Waregem",
+  "shortName": "SVZ",
+  "country": "BEL",
+  "founded": "2001",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ba0b06",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0026",
+        "socks": "#ff0026",
+        "description": "dark red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#1b5b39",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Belgian Cup", "season": "2016/17" },
+    { "competition": "Challenger Pro League", "season": "2024/25" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Varegemum Lini",
+      "cloneShortName": "LNI",
+      "fictionalId": 495,
+      "foundedSource": "https://www.wikidata.org/wiki/Q376635",
+      "id": 754,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Zulte_Waregem&oldid=1383337037",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Zulte_Waregem&oldid=1383337037",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Varegemum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

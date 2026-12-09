@@ -1,0 +1,58 @@
+{
+  "name": "Talleres de Córdoba",
+  "fullName": "Club Atlético Talleres",
+  "shortName": "TAC",
+  "country": "ARG",
+  "founded": "1913",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000040",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "navy, blue trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Primera Nacional", "season": "1997/98" },
+    { "competition": "Copa CONMEBOL", "season": "1999" },
+    { "competition": "Supercopa Internacional", "season": "2023" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1022939" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Corduba Fervida",
+      "cloneShortName": "FRV",
+      "fictionalId": 528,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1022939",
+      "id": 803,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Talleres_de_C%C3%B3rdoba&oldid=1376429638",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Talleres_de_C%C3%B3rdoba&oldid=1376429638",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Corduba",
+      "latinCitySource": "la-label"
+    }
+  }
+}

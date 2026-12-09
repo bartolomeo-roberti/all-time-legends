@@ -1,0 +1,72 @@
+{
+  "name": "KV Mechelen",
+  "fullName": "Koninklijke Voetbalclub Mechelen",
+  "shortName": "KVM",
+  "country": "BEL",
+  "founded": "1904",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "bordure", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffc000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "amber and red vertical stripes, red trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "halves",
+        "patternColour": "#aeaeae",
+        "trim": "#f5f5f5",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and lilac halves; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Belgian Second Division", "season": "1962/63" },
+    { "competition": "Belgian Cup", "season": "1986/87" },
+    { "competition": "List of Israeli football champions", "season": "1986/87" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1987/88" },
+    { "competition": "Belgian Pro League", "season": "1988/89" },
+    { "competition": "UEFA Super Cup", "season": "1988/89" },
+    { "competition": "Amsterdam Tournament", "season": "1989" },
+    { "competition": "Joan Gamper Trophy", "season": "1989" },
+    { "competition": "Jules Pappaert Cup", "season": "1990" },
+    { "competition": "Belgian Cup", "season": "1996/97" },
+    { "competition": "Belgian Second Division", "season": "2001/02" },
+    { "competition": "Belgian Cup", "season": "2018/19" },
+    { "competition": "Tunisian Ligue Professionnelle 1", "season": "2020/21" },
+    { "competition": "Tunisian Super Cup", "season": "2020/21" },
+    { "competition": "Tunisian Ligue Professionnelle 1", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q113000" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mechlinia Campestris",
+      "cloneShortName": "CMP",
+      "fictionalId": 579,
+      "foundedSource": "https://www.wikidata.org/wiki/Q113000",
+      "id": 881,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KV_Mechelen&oldid=1376222590",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KV_Mechelen&oldid=1376222590",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mechlinia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

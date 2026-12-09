@@ -1,0 +1,52 @@
+{
+  "name": "FC Spartak-2 Moscow",
+  "shortName": "SP2",
+  "country": "RUS",
+  "founded": "2013",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q4430691" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Moscua Matronarum",
+      "cloneShortName": "MAY",
+      "fictionalId": 1614,
+      "foundedSource": "https://www.wikidata.org/wiki/Q4430691",
+      "id": 2513,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Spartak-2_Moscow&oldid=1383321363",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Spartak-2_Moscow&oldid=1383321363",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Moscua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

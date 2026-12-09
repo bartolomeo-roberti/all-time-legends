@@ -1,0 +1,120 @@
+{
+  "name": { "known": "József Nagy", "given": "József", "family": "Nagy", "full": "József Nagy" },
+  "born": "1892",
+  "nationality": "HUN",
+  "appearance": { "height": 169, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1918,
+    "mainClub": "mtk-budapest-1888",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Central midfielder in the 1920s known for his tactical intelligence and playmaking; a midfield anchor for Hungary.",
+    "careerSummary": "Emerged at MTK Budapest; peak at MTK (1910s-20s); 3x Olympic medalist, pioneer of Hungarian football.",
+    "career": [
+      { "season": "1918/19", "club": "mtk-budapest-1888" },
+      { "season": "1919/20", "club": "mtk-budapest-1888" },
+      { "season": "1920/21", "club": "mtk-budapest-1888" }
+    ],
+    "awards": [
+      { "name": "Mitropa Cup", "season": "1932" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1039308" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JFN",
+      "id": 5769,
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Bologna" }
+        ],
+        "careerSources": ["period", "period", "period"],
+        "confidence": "low",
+        "noHonours": true,
+        "stays": [
+          { "apps": 50, "club": "mtk-budapest-1888", "from": 1918, "goals": 18, "to": 1921 },
+          { "clubName": "F.C. Pro Vercelli 1892" },
+          { "club": "bocskai-fc-1926" }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Atromitos F.C.",
+  "fullName": "Atromitos Football Club",
+  "shortName": "ATR",
+  "country": "GRE",
+  "founded": "1923",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000085",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "navy and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000060",
+        "pattern": "plain",
+        "trim": "#8baed2",
+        "shorts": "#92b6dc",
+        "socks": "#92b6dc",
+        "description": "navy, sky blue trim; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Peristerium Tranquillum",
+      "cloneShortName": "PBH",
+      "fictionalId": 1153,
+      "foundedSource": "https://www.wikidata.org/wiki/Q757754",
+      "id": 2025,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atromitos_F.C.&oldid=1381150239",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atromitos_F.C.&oldid=1381150239",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Peristerium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

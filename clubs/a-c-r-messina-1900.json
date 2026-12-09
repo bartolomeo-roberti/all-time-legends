@@ -1,0 +1,58 @@
+{
+  "name": "A.C.R. Messina",
+  "shortName": "MEA",
+  "country": "ITA",
+  "founded": "1900",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red, yellow trim; black shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie C2", "season": "1982/83" },
+    { "competition": "Serie C1", "season": "1985/86" },
+    { "competition": "Serie D", "season": "1997/98" },
+    { "competition": "Serie C2", "season": "1999/00" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q29390" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Messana Sicula",
+      "cloneShortName": "SIC",
+      "fictionalId": 1717,
+      "foundedSource": "https://www.wikidata.org/wiki/Q29390",
+      "id": 2652,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ACR_Messina&oldid=1380962421",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ACR_Messina&oldid=1380962421",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Messana",
+      "latinCitySource": "la-label"
+    }
+  }
+}

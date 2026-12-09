@@ -1,0 +1,157 @@
+{
+  "name": { "known": "Švehlík", "given": "Ján", "family": "Švehlík", "full": "Ján Švehlík" },
+  "born": "1950",
+  "nationality": "TCH",
+  "appearance": { "height": 183, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1975,
+    "mainClub": "sk-slovan-bratislava-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Center forward known for his agility and goal-scoring instincts in the 1970s Czechoslovakia.",
+    "careerSummary": "Rose at Dukla Prague; key forward for Czechoslovakia (1960s); won multiple league titles with Dukla.",
+    "career": [
+      { "season": "1969/70", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1970/71", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1971/72", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1972/73", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1973/74", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1974/75", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1975/76", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1976/77", "club": "dukla-prague-1948" },
+      { "season": "1977/78", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1978/79", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1979/80", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1980/81", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1981/82", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1982/83", "clubName": "K.S.C. Hasselt" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1974, "to": 1974 },
+      { "team": "TCH", "from": 1975, "to": 1975 },
+      { "team": "TCH", "from": 1976, "to": 1976 },
+      { "team": "TCH", "from": 1977, "to": 1977 },
+      { "team": "TCH", "from": 1978, "to": 1978 },
+      { "team": "TCH", "from": 1979, "to": 1979 }
+    ],
+    "honours": [
+      { "team": "TCH", "competition": "UEFA European Championship", "season": "1976" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1332615" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JHK",
+      "id": 9223,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 17, "from": 1974, "goals": 4, "rows": 6, "team": "Czechoslovakia", "to": 1979 }
+        ],
+        "palmares": [
+          { "competition": "UEFA European Championship", "count": 1 }
+        ],
+        "stays": [
+          { "club": "sk-slovan-bratislava-1919", "from": 1969, "to": 1976 },
+          { "club": "dukla-prague-1948", "from": 1976, "to": 1977 },
+          { "club": "sk-slovan-bratislava-1919", "from": 1977, "to": 1982 },
+          { "clubName": "K.S.C. Hasselt", "from": 1982, "to": 1983 }
+        ]
+      }
+    }
+  }
+}

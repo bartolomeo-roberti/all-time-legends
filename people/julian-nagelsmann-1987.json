@@ -1,0 +1,53 @@
+{
+  "name": { "known": "Julian Nagelsmann", "given": "Julian", "family": "Nagelsmann" },
+  "born": "1987",
+  "nationality": "GER",
+  "appearance": { "hairStyle": "crop", "hairColour": "brown", "beardStyle": "full", "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "pressing": 5, "passingStyle": 1 },
+    "spells": [
+      { "team": "tsg-1899-hoffenheim-1899", "from": 2016, "to": 2019 },
+      { "team": "rb-leipzig-2009", "from": 2019, "to": 2021 },
+      { "team": "bayern-munich-1900", "from": 2021, "to": 2023 },
+      { "team": "GER", "from": 2023, "to": 2026 }
+    ],
+    "honours": [
+      { "team": "bayern-munich-1900", "competition": "Bundesliga", "season": "2021/22" },
+      { "team": "bayern-munich-1900", "competition": "Franz Beckenbauer Supercup", "season": "2021/22" },
+      { "team": "bayern-munich-1900", "competition": "Franz Beckenbauer Supercup", "season": "2022/23" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q21226404" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Julian_Nagelsmann" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "pressing",
+            "quote": "Analysts have described Nagelsmann's teams as tactically flexible, with frequent changes of formation, possession-oriented play and aggressive pressing after turnovers, including the use of gegenpressing.",
+            "source": "https://en.wikipedia.org/wiki/Julian_Nagelsmann"
+          },
+          {
+            "kind": "passingStyle",
+            "quote": "Analysts have described Nagelsmann's teams as tactically flexible, with frequent changes of formation, possession-oriented play and aggressive pressing after turnovers, including the use of gegenpressing.",
+            "source": "https://en.wikipedia.org/wiki/Julian_Nagelsmann"
+          }
+        ],
+        "id": 315,
+        "sources": [
+          { "reference": "Q21226404", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Julian_Nagelsmann", "type": "wikipedia" }
+        ],
+        "starsReason": "A Bundesliga title with Bayern Munich and a long top-division career with Hoffenheim and RB Leipzig, but limited major honours beyond that."
+      },
+      "dnaCode": "NSA",
+      "id": 11206,
+      "lookPhotoDate": "2026-06-25",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-047.jpg"
+    }
+  }
+}

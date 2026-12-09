@@ -1,0 +1,147 @@
+{
+  "name": { "known": "De Cubber", "given": "Dany", "family": "De Cubber", "full": "Daniël De Cubber" },
+  "born": "1954",
+  "nationality": "BEL",
+  "appearance": { "height": 185, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1980,
+    "mainClub": "racing-white-daring-molenbeek-1909",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "Central midfielder known for technical skill and composure in the 1980s; a midfield craftsman.",
+    "careerSummary": "Union Saint-Gilloise metronome (1970s); Belgian Pro League workhorse.",
+    "career": [
+      { "season": "1972/73", "club": "union-saint-gilloise-1897" },
+      { "season": "1973/74", "clubName": "Union Royale Namur" },
+      { "season": "1974/75", "clubName": "Union Royale Namur" },
+      { "season": "1975/76", "club": "club-brugge-k-v-1891" },
+      { "season": "1976/77", "club": "club-brugge-k-v-1891" },
+      { "season": "1977/78", "club": "club-brugge-k-v-1891" },
+      { "season": "1978/79", "club": "club-brugge-k-v-1891" },
+      { "season": "1979/80", "club": "racing-white-daring-molenbeek-1909" },
+      { "season": "1980/81", "club": "k-s-k-beveren-1935" },
+      { "season": "1981/82", "club": "club-brugge-k-v-1891" },
+      { "season": "1982/83", "club": "club-brugge-k-v-1891" }
+    ],
+    "honours": [
+      { "team": "club-brugge-k-v-1891", "competition": "Belgian Pro League", "season": "1975/76" },
+      { "team": "club-brugge-k-v-1891", "competition": "Belgian Cup", "season": "1976/77" },
+      { "team": "club-brugge-k-v-1891", "competition": "Belgian Pro League", "season": "1976/77" },
+      { "team": "club-brugge-k-v-1891", "competition": "Belgian Pro League", "season": "1977/78" },
+      { "team": "club-brugge-k-v-1891", "competition": "Jules Pappaert Cup", "season": "1978" },
+      { "team": "club-brugge-k-v-1891", "competition": "Bruges Matins (football)", "season": "1981" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3015174" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "DYU",
+      "id": 9786,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "palmares": [
+          { "competition": "Belgian Pro League", "count": 3 }
+        ],
+        "stays": [
+          { "club": "union-saint-gilloise-1897", "from": 1972, "to": 1973 },
+          { "clubName": "Union Royale Namur", "from": 1973, "to": 1975 },
+          { "apps": 75, "club": "club-brugge-k-v-1891", "from": 1975, "goals": 7, "to": 1979 },
+          { "club": "racing-white-daring-molenbeek-1909", "from": 1979, "to": 1980 },
+          { "apps": 30, "club": "k-s-k-beveren-1935", "from": 1980, "goals": 1, "to": 1981 },
+          { "apps": 35, "club": "club-brugge-k-v-1891", "from": 1981, "goals": 3, "to": 1983 }
+        ]
+      }
+    }
+  }
+}

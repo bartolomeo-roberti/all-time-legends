@@ -1,0 +1,66 @@
+{
+  "name": "Lierse S.K.",
+  "shortName": "LRS",
+  "country": "BEL",
+  "founded": "1906",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fff30f",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffff22",
+        "description": "yellow and black vertical stripes, white trim; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#1364fb",
+        "trim": "#1364fb",
+        "shorts": "#1364fb",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes, blue trim; blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Belgian Pro League", "season": "1931/32" },
+    { "competition": "Belgian Pro League", "season": "1939/40" },
+    { "competition": "Belgian Pro League", "season": "1940/41" },
+    { "competition": "Belgian Pro League", "season": "1941/42" },
+    { "competition": "Belgian Cup", "season": "1968/69" },
+    { "competition": "Belgian Pro League", "season": "1996/97" },
+    { "competition": "Belgian Super Cup", "season": "1997/98" },
+    { "competition": "Belgian Cup", "season": "1998/99" },
+    { "competition": "Belgian Super Cup", "season": "1999/00" },
+    { "competition": "Belgian Second Division", "season": "2009/10" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q725018" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lira Textorum",
+      "cloneShortName": "LIR",
+      "fictionalId": 486,
+      "foundedSource": "https://www.wikidata.org/wiki/Q725018",
+      "id": 743,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lierse_SK_(1906)&oldid=1376732095",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lierse_SK_(1906)&oldid=1376732095",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lira",
+      "latinCitySource": "la-label"
+    }
+  }
+}

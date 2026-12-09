@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Claudio Úbeda", "given": "Claudio", "family": "Úbeda" },
+  "born": "1969",
+  "nationality": "ARG",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "huracan-1908", "from": 2008, "to": 2008 },
+      { "teamName": "Independiente Rivadavia", "from": 2010, "to": 2010 },
+      { "teamName": "Boca Unidos", "from": 2012, "to": 2013 },
+      { "team": "magallanes-1925", "from": 2014, "to": 2015 },
+      { "team": "racing-club-1903", "from": 2016, "to": 2016 },
+      { "teamName": "Argentina U20", "from": 2016, "to": 2017 },
+      { "team": "racing-club-1903", "from": 2017, "to": 2021 },
+      { "team": "boca-juniors-1905", "from": 2025, "to": 2026 }
+    ],
+    "honours": [
+      { "team": "boca-juniors-1905", "competition": "AFA Liga Profesional de Fútbol", "season": "2026" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q795037" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Claudio_Úbeda" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 704,
+        "sources": [
+          { "reference": "Q795037", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Claudio_Úbeda", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Argentine Primera División with Boca Juniors in 2026, but otherwise has a limited top-division head coaching record with mostly interim and assistant roles."
+      },
+      "dnaCode": "UBD",
+      "id": 11471,
+      "lookPhotoDate": "2017-02-02",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Claudio_Ubeda(cropped).jpg"
+    }
+  }
+}

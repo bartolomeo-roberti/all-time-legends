@@ -1,0 +1,38 @@
+{
+  "name": "Club Sportivo Buenos Aires",
+  "shortName": "CSB",
+  "country": "ARG",
+  "founded": "1910",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "porta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000084",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "white and navy vertical stripes; white shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bonaeropolis Urbis",
+      "cloneShortName": "BBE",
+      "fictionalId": 1360,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3681574",
+      "id": 2237,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Sportivo_Buenos_Aires&oldid=1369102675",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bonaeropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

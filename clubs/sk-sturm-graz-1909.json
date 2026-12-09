@@ -1,0 +1,72 @@
+{
+  "name": "SK Sturm Graz",
+  "fullName": "Sportklub Sturm Graz",
+  "shortName": "SRM",
+  "country": "AUT",
+  "founded": "1909",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#282828",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Austrian Cup", "season": "1995/96" },
+    { "competition": "Austrian Cup", "season": "1996/97" },
+    { "competition": "Austrian Supercup", "season": "1996/97" },
+    { "competition": "Austrian Football Bundesliga", "season": "1997/98" },
+    { "competition": "Austrian Supercup", "season": "1997/98" },
+    { "competition": "Austrian Cup", "season": "1998/99" },
+    { "competition": "Austrian Football Bundesliga", "season": "1998/99" },
+    { "competition": "Austrian Supercup", "season": "1998/99" },
+    { "competition": "Austrian Supercup", "season": "1999/00" },
+    { "competition": "Austrian Cup", "season": "2009/10" },
+    { "competition": "Austrian Football Bundesliga", "season": "2010/11" },
+    { "competition": "Austrian Cup", "season": "2017/18" },
+    { "competition": "Austrian Cup", "season": "2022/23" },
+    { "competition": "Austrian Cup", "season": "2023/24" },
+    { "competition": "Austrian Football Bundesliga", "season": "2023/24" },
+    { "competition": "Austrian Football Bundesliga", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q124007617" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Graecia Castrensis",
+      "cloneShortName": "GIA",
+      "fictionalId": 522,
+      "foundedSource": "https://www.wikidata.org/wiki/Q124007617",
+      "id": 793,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SK_Sturm_Graz&oldid=1382664995",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SK_Sturm_Graz&oldid=1382664995",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Graecia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

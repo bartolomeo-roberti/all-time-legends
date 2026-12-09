@@ -1,0 +1,56 @@
+{
+  "name": "Guarani",
+  "fullName": "Guarani Futebol Clube",
+  "shortName": "GUA",
+  "country": "BRA",
+  "founded": "1911",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#016d39",
+        "pattern": "plain",
+        "trim": "#01512a",
+        "shorts": "#ffffff",
+        "socks": "#016d39",
+        "description": "dark green; white shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f5f5f5",
+        "shorts": "#016d39",
+        "socks": "#ffffff",
+        "description": "white; dark green shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Brasileiro Série A", "season": "1978" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1133475" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Campinasum Frugiferum",
+      "cloneShortName": "CBR",
+      "fictionalId": 1397,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1133475",
+      "id": 2278,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Guarani_FC&oldid=1383205654",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Guarani_FC&oldid=1383205654",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Campinasum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

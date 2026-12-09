@@ -1,0 +1,46 @@
+{
+  "name": { "known": "Constantin Cernăianu", "given": "Constantin", "family": "Cernăianu" },
+  "born": "1933",
+  "nationality": "ROU",
+  "appearance": { "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "fc-ploiesti-1924", "from": 1965, "to": 1967 },
+      { "team": "fc-ploiesti-1924", "from": 1969, "to": 1971 },
+      { "team": "cs-universitatea-craiova-2013", "from": 1971, "to": 1976 },
+      { "team": "ROU", "from": 1979, "to": 1980 },
+      { "teamName": "Romania U20", "from": 1979, "to": 1981 },
+      { "team": "fc-sportul-studentesc-bucuresti-1916", "from": 1980, "to": 1980 },
+      { "team": "fcsb-1947", "from": 1981, "to": 1983 },
+      { "team": "olympiakos-nicosia-fc-1931", "from": 1983, "to": 1985 },
+      { "team": "fc-dinamo-bucharest-1948", "from": 1985, "to": 1985 },
+      { "team": "rapid-bucuresti-1923", "from": 1986, "to": 1987 },
+      { "teamName": "Gloria Bistrița", "from": 1987, "to": 1988 },
+      { "team": "olympiakos-nicosia-fc-1931", "from": 1988, "to": 1992 }
+    ],
+    "honours": [
+      { "team": "fc-ploiesti-1924", "competition": "Liga I", "season": "1965/66" },
+      { "team": "olympiakos-nicosia-fc-1931", "competition": "Cypriot Second Division", "season": "1983/84" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q339536" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Constantin_Cernăianu" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 450,
+        "sources": [
+          { "reference": "Q339536", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Constantin_Cernăianu", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a league title in Romania but no major continental or international success."
+      },
+      "dnaCode": "EAI",
+      "id": 11293,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Constantin_Cernaianu.jpg"
+    }
+  }
+}

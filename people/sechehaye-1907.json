@@ -1,0 +1,161 @@
+{
+  "name": { "known": "Séchehaye", "given": "Frank", "family": "Séchehaye", "full": "Frank Séchehaye" },
+  "born": "1907",
+  "nationality": "SUI",
+  "appearance": {
+    "height": 182,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1928,
+    "mainClub": "etoile-carouge-fc-1904",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 99,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 61,
+        "offTheBall": 61,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 156,
+        "sweeping": 118,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "Agile goalkeeper known for reflexes and commanding presence; 1920s-30s Swiss shot-stopper.",
+    "careerSummary": "Emerged at Servette; peaked in the 1920s; a legendary Swiss goalkeeper.",
+    "career": [
+      { "season": "1923/24", "club": "etoile-carouge-fc-1904" },
+      { "season": "1924/25", "club": "etoile-carouge-fc-1904" },
+      { "season": "1925/26", "club": "etoile-carouge-fc-1904" },
+      { "season": "1926/27", "club": "etoile-carouge-fc-1904" },
+      { "season": "1927/28", "club": "etoile-carouge-fc-1904" },
+      { "season": "1928/29", "club": "etoile-carouge-fc-1904" },
+      { "season": "1929/30", "clubName": "Club Français" },
+      { "season": "1930/31", "clubName": "Club Français" },
+      { "season": "1931/32", "club": "servette-1890" },
+      { "season": "1932/33", "club": "servette-1890" },
+      { "season": "1933/34", "club": "servette-1890" },
+      { "season": "1934/35", "club": "lausanne-sport-2003" },
+      { "season": "1935/36", "club": "lausanne-sport-2003" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1927, "to": 1927 },
+      { "team": "SUI", "from": 1928, "to": 1928 },
+      { "team": "SUI", "from": 1929, "to": 1929 },
+      { "team": "SUI", "from": 1930, "to": 1930 },
+      { "team": "SUI", "from": 1931, "to": 1931 },
+      { "team": "SUI", "from": 1932, "to": 1932 },
+      { "team": "SUI", "from": 1933, "to": 1933 },
+      { "team": "SUI", "from": 1934, "to": 1934 },
+      { "team": "SUI", "from": 1935, "to": 1935 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q672713" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "FSY",
+      "id": 6546,
+      "lookPhotoDate": "1928-05-28",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Frank_S%C3%A9chehaye_(1928).jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 37, "from": 1927, "goals": 0, "rows": 9, "team": "Switzerland", "to": 1935 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "etoile-carouge-fc-1904", "from": 1923, "to": 1929 },
+          { "clubName": "Club Français", "from": 1929, "to": 1931 },
+          { "club": "servette-1890", "from": 1931, "to": 1934 },
+          { "club": "lausanne-sport-2003", "from": 1934, "to": 1936 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Warri Wolves F.C.",
+  "fullName": "Warri Wolves Football Club",
+  "shortName": "WAR",
+  "country": "NGA",
+  "founded": "1998",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, yellow trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q3137573" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Varrium Nigritae",
+      "cloneShortName": "NIE",
+      "fictionalId": 409,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3137573",
+      "id": 639,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Warri_Wolves_F.C.&oldid=1379349615",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Warri_Wolves_F.C.&oldid=1379349615",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Varrium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

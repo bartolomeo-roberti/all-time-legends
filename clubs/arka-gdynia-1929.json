@@ -1,0 +1,52 @@
+{
+  "name": "Arka Gdynia",
+  "shortName": "AGD",
+  "country": "POL",
+  "founded": "1929",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000f3",
+        "shorts": "#0000ff",
+        "socks": "#ffff00",
+        "description": "yellow, blue trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000066",
+        "pattern": "plain",
+        "trim": "#000066",
+        "shorts": "#000066",
+        "socks": "#000066",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Polish Cup", "season": "1978/79" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gdinia Pelagia",
+      "cloneShortName": "PEL",
+      "fictionalId": 299,
+      "foundedSource": "https://www.wikidata.org/wiki/Q666969",
+      "id": 477,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Arka_Gdynia&oldid=1377039318",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Arka_Gdynia&oldid=1377039318",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gdinia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

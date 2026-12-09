@@ -1,0 +1,58 @@
+{
+  "name": "AS Cannes",
+  "fullName": "Association Sportive de Cannes Football",
+  "shortName": "CNN",
+  "country": "FRA",
+  "founded": "1902",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red and white vertical stripes; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and blue vertical stripes, blue trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coupe Gambardella", "season": "1995" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q298267" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Canua Luminosa",
+      "cloneShortName": "LUA",
+      "fictionalId": 220,
+      "foundedSource": "https://www.wikidata.org/wiki/Q298267",
+      "id": 373,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Cannes&oldid=1384515880",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Cannes&oldid=1384515880",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Canua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

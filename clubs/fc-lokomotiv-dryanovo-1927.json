@@ -1,0 +1,51 @@
+{
+  "name": "FC Lokomotiv Dryanovo",
+  "fullName": "Football Club Lokomotiv Dryanovo",
+  "shortName": "DRY",
+  "country": "BUL",
+  "founded": "1927",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#df0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#df0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Drianovum Montis",
+      "cloneShortName": "DRI",
+      "fictionalId": 1150,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5425038",
+      "id": 2022,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lokomotiv_Dryanovo&oldid=1316761036",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lokomotiv_Dryanovo&oldid=1316761036",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Drianovum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

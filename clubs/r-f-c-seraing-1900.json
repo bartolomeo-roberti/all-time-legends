@@ -1,0 +1,50 @@
+{
+  "name": "R.F.C. Seraing",
+  "fullName": "Royal Football Club Seraing",
+  "shortName": "SRN",
+  "country": "BEL",
+  "founded": "1900",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Seranium Carbonis",
+      "cloneShortName": "SAG",
+      "fictionalId": 1676,
+      "foundedSource": "https://www.wikidata.org/wiki/Q967104",
+      "id": 2576,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=R.F.C._Seraing_(1904)&oldid=1332255337",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=R.F.C._Seraing_(1904)&oldid=1332255337",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Seranium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "US Alessandria Calcio 1912",
+  "shortName": "ALE",
+  "country": "ITA",
+  "founded": "1912",
+  "colours": { "primary": "#a59c8c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "hasta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#999999",
+        "pattern": "plain",
+        "trim": "#060606",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "grey, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q16348" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alexandria Statiellorum Bipennis",
+      "cloneShortName": "BIP",
+      "fictionalId": 1780,
+      "foundedSource": "https://www.wikidata.org/wiki/Q16348",
+      "id": 2715,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Alessandria_Calcio_1912&oldid=1380961307",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Alessandria_Calcio_1912&oldid=1380961307",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alexandria Statiellorum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "name": { "known": "Bosch", "given": "Crisant", "family": "Bosch", "full": "Crisant Bosch Espín" },
+  "born": "1907",
+  "nationality": "ESP",
+  "appearance": { "height": 176, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1933,
+    "mainClub": "rcd-espanyol-de-barcelona-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Midfielder known for his vision and passing accuracy; a pivotal playmaker in Spanish football during the 1920s.",
+    "careerSummary": "Emerged at FC Basel; peak at Grasshopper Club Zürich (1928-33); midfield engine in Swiss football's early years.",
+    "career": [
+      { "season": "1927/28", "clubName": "Terrassa FC" },
+      { "season": "1928/29", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1929/30", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1930/31", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1931/32", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1932/33", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1933/34", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1934/35", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1935/36", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1936/37", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1937/38", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1938/39", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1939/40", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1940/41", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1941/42", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1942/43", "club": "rcd-espanyol-de-barcelona-1900" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1929, "to": 1929 },
+      { "team": "ESP", "from": 1930, "to": 1930 },
+      { "team": "ESP", "from": 1931, "to": 1931 },
+      { "team": "ESP", "from": 1932, "to": 1932 },
+      { "team": "ESP", "from": 1933, "to": 1933 },
+      { "team": "ESP", "from": 1934, "to": 1934 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2529113" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "CIB",
+      "id": 8501,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 8, "from": 1929, "goals": 1, "rows": 6, "team": "Spain", "to": 1934 },
+          { "rows": 0, "team": "Catalonia" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Terrassa FC", "from": 1927, "to": 1928 },
+          { "apps": 130, "club": "rcd-espanyol-de-barcelona-1900", "from": 1928, "goals": 23, "to": 1943 },
+          { "club": "ce-jupiter-1909" }
+        ]
+      }
+    }
+  }
+}

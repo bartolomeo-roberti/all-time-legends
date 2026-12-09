@@ -1,0 +1,33 @@
+{
+  "name": { "known": "Takayuki Yoshida", "given": "Takayuki", "family": "Yoshida" },
+  "born": "1977",
+  "nationality": "JPN",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Vissel Kobe", "from": 2017, "to": 2018 },
+      { "teamName": "Vissel Kobe", "from": 2019, "to": 2019 },
+      { "teamName": "V-Varen Nagasaki", "from": 2021, "to": 2021 },
+      { "teamName": "Vissel Kobe", "from": 2022, "to": 2025 },
+      { "team": "shimizu-s-pulse-1991", "from": 2026 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q304367" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Takayuki_Yoshida" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 409,
+        "sources": [
+          { "reference": "Q304367", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Takayuki_Yoshida", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two J1 League titles and an Emperor's Cup with Vissel Kobe, marking a solid top-division career with national honors."
+      },
+      "dnaCode": "YOA",
+      "id": 11268
+    }
+  }
+}

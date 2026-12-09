@@ -1,0 +1,54 @@
+{
+  "name": "Bristol Rovers F.C.",
+  "fullName": "Bristol Rovers Football Club",
+  "shortName": "BRS",
+  "country": "ENG",
+  "founded": "1883",
+  "colours": { "primary": "#efe6d4", "secondary": "#7fbcdc" },
+  "crest": { "partition": "bordure", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000099",
+        "pattern": "halves",
+        "patternColour": "#ffffff",
+        "trim": "#000099",
+        "shorts": "#000099",
+        "socks": "#000099",
+        "description": "dark blue and white halves; dark blue shorts, dark blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#0033cc",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, blue trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL League Two play-offs", "season": "2007" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bristolium Mercatorum",
+      "cloneShortName": "BAG",
+      "fictionalId": 444,
+      "foundedSource": "https://www.wikidata.org/wiki/Q48925",
+      "id": 687,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bristol_Rovers_F.C.&oldid=1379390218",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bristol_Rovers_F.C.&oldid=1379390218",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bristolium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

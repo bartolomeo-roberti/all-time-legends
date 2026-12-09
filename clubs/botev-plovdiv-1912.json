@@ -1,0 +1,63 @@
+{
+  "name": "Botev Plovdiv",
+  "fullName": "PFC Botev Plovdiv",
+  "shortName": "BOT",
+  "country": "BUL",
+  "founded": "1912",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffff00",
+        "trim": "#0d0d0d",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and yellow vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#87cefa",
+        "pattern": "plain",
+        "trim": "#7bc6fa",
+        "shorts": "#87cefa",
+        "socks": "#87cefa",
+        "description": "sky blue; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Bulgarian Cup", "season": "1961/62" },
+    { "competition": "First Professional Football League (Bulgaria)", "season": "1966/67" },
+    { "competition": "Balkans Cup", "season": "1972" },
+    { "competition": "Bulgarian Cup", "season": "1981" },
+    { "competition": "Bulgarian Cup", "season": "2016/17" },
+    { "competition": "Bulgarian Supercup", "season": "2017/18" },
+    { "competition": "Bulgarian Cup", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q597250" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Philippopolis Thracica",
+      "cloneShortName": "THA",
+      "fictionalId": 309,
+      "foundedSource": "https://www.wikidata.org/wiki/Q597250",
+      "id": 489,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Botev_Plovdiv&oldid=1380907621",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Botev_Plovdiv&oldid=1380907621",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Philippopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

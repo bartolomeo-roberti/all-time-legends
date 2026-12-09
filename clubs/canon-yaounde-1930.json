@@ -1,0 +1,68 @@
+{
+  "name": "Canon Yaoundé",
+  "shortName": "CAY",
+  "country": "CMR",
+  "founded": "1930",
+  "colours": { "primary": "#50b04a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#00b966",
+        "shorts": "#00b966",
+        "socks": "#ff0000",
+        "description": "red, green trim; green shorts, red socks"
+      },
+      "away": {
+        "shirt": "#00b966",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#00b966",
+        "description": "green, red trim; red shorts, green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Elite One", "season": "1974" },
+    { "competition": "Elite One", "season": "1977" },
+    { "competition": "CAF Champions League", "season": "1978" },
+    { "competition": "Elite One", "season": "1979" },
+    { "competition": "CAF Champions League", "season": "1980" },
+    { "competition": "Elite One", "season": "1980" },
+    { "competition": "Elite One", "season": "1982" },
+    { "competition": "Elite One", "season": "1984/85" },
+    { "competition": "Cameroonian Cup", "season": "1985/86" },
+    { "competition": "Elite One", "season": "1985/86" },
+    { "competition": "Elite One", "season": "1992" },
+    { "competition": "Cameroonian Cup", "season": "1993" },
+    { "competition": "Cameroonian Cup", "season": "1999" },
+    { "competition": "Uruguayan Segunda División", "season": "2001" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q527947" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Yaunde Montium",
+      "cloneShortName": "YDE",
+      "fictionalId": 771,
+      "foundedSource": "https://www.wikidata.org/wiki/Q527947",
+      "id": 1167,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Canon_Yaound%C3%A9&oldid=1380975009",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Canon_Yaound%C3%A9&oldid=1380975009",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Yaunde",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Asteras Tripoli F.C.",
+  "fullName": "Asteras Tripoli Football Club",
+  "shortName": "ASS",
+  "country": "GRE",
+  "founded": "1931",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow, blue trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffff00",
+        "trim": "#f3f300",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and yellow vertical stripes, yellow trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q757320" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tripolium Phoenicum",
+      "cloneShortName": "PHM",
+      "fictionalId": 616,
+      "foundedSource": "https://www.wikidata.org/wiki/Q757320",
+      "id": 940,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Asteras_Tripolis_F.C.&oldid=1384670867",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Asteras_Tripolis_F.C.&oldid=1384670867",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tripolium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

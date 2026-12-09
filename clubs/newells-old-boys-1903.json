@@ -1,0 +1,61 @@
+{
+  "name": "Newell's Old Boys",
+  "fullName": "Club Atlético Newells Old Boys",
+  "shortName": "NOB",
+  "country": "ARG",
+  "founded": "1903",
+  "colours": { "primary": "#1b1712", "secondary": "#dc3a2c" },
+  "crest": { "partition": "bordure", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1974" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1987/88" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1991" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1992" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2004" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2013" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q221882" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rosarium Fluctus",
+      "cloneShortName": "RSR",
+      "fictionalId": 166,
+      "foundedSource": "https://www.wikidata.org/wiki/Q221882",
+      "id": 304,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Newell's_Old_Boys&oldid=1384364568",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Newell's_Old_Boys&oldid=1384364568",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rosarium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Czako", "given": "Iosif", "family": "Czako", "full": "Iosif Czako" },
+  "born": "1906",
+  "nationality": "ROU",
+  "appearance": { "height": 174, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1925,
+    "mainClub": "ca-oradea-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CDF known for his defensive solidity and leadership; a cornerstone of Romania’s defense in the early 1900s.",
+    "careerSummary": "Emerged at Újpest FC; peak at MTK Budapest (1920s); solid pre-WWII defender.",
+    "career": [
+      { "season": "1929/30", "club": "csm-resita-1926" },
+      { "season": "1935/36", "club": "ca-oradea-1910" },
+      { "season": "1936/37", "clubName": "Crișana Oradea" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1930, "to": 1930 }
+    ],
+    "awards": [
+      { "name": "Divizia A", "season": "1930/31" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q899879" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "IOC",
+      "id": 6585,
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "UDR Resita" }
+        ],
+        "careerSources": ["period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 2, "from": 1930, "goals": 0, "rows": 1, "team": "Romania", "to": 1930 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "csm-resita-1926", "from": 1929, "to": 1930 },
+          { "club": "ca-oradea-1910", "from": 1935, "to": 1936 },
+          { "clubName": "Crișana Oradea", "from": 1936, "to": 1937 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": { "known": "Walter Mazzarri", "given": "Walter", "family": "Mazzarri" },
+  "born": "1961",
+  "nationality": "ITA",
+  "appearance": { "skinTone": "medium" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "width": 5, "reading": 1 },
+    "spells": [
+      { "teamName": "Acireale", "from": 2001, "to": 2002 },
+      { "team": "pistoiese-fc-1921", "from": 2002, "to": 2003 },
+      { "team": "us-livorno-1915-1915", "from": 2003, "to": 2004 },
+      { "team": "as-reggina-1914-1914", "from": 2004, "to": 2007 },
+      { "team": "u-c-sampdoria-1946", "from": 2007, "to": 2009 },
+      { "team": "ssc-napoli-1926", "from": 2009, "to": 2013 },
+      { "team": "inter-1908", "from": 2013, "to": 2014 },
+      { "team": "watford-f-c-1881", "from": 2016, "to": 2017 },
+      { "team": "torino-2005", "from": 2018, "to": 2020 },
+      { "team": "cagliari-1920", "from": 2021, "to": 2022 },
+      { "team": "ssc-napoli-1926", "from": 2023, "to": 2024 },
+      { "team": "g-s-iraklis-thessalonikis-mens-association-football-1908", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "ssc-napoli-1926", "competition": "Coppa Italia", "season": "2011/12" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q370838" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Walter_Mazzarri" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "width",
+            "quote": "He has also used variations of this system on occasion throughout his career, such as the 3–5–2 formation, the 3–4–1–2, the 3–4–2–1, and the 3–5–1–1, which made use of wing-backs in lieu of wide midfielders, who were crucial to the system's success.",
+            "source": "https://en.wikipedia.org/wiki/Walter_Mazzarri"
+          },
+          {
+            "kind": "reading",
+            "quote": "Tactically, Mazzarri is known for using a fluid attacking 3–4–3 formation as a manager; at Napoli, his effective front three of Lavezzi, Hamšík, and Cavani were dubbed I tre tenori (\"The Three Tenors\").",
+            "source": "https://en.wikipedia.org/wiki/Walter_Mazzarri"
+          }
+        ],
+        "id": 477,
+        "sources": [
+          { "reference": "Q370838", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Walter_Mazzarri", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Coppa Italia title and consistent Serie A presence, including spells at Napoli, Inter Milan, and Torino."
+      },
+      "dnaCode": "WMZ",
+      "id": 11309,
+      "lookPhotoDate": "2014-09-21",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Walter_Mazzarri,_Metalist-Inter_(1).jpg"
+    }
+  }
+}

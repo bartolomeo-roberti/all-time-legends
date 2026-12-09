@@ -1,0 +1,54 @@
+{
+  "name": "Querétaro F.C.",
+  "fullName": "Querétaro Fútbol Club",
+  "shortName": "QRO",
+  "country": "MEX",
+  "founded": "1950",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#1d5099",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, royal blue trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#fafafa",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa MX", "season": "2016" },
+    { "competition": "Supercopa MX", "season": "2017/18" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Queretarum Mirabile",
+      "cloneShortName": "MRB",
+      "fictionalId": 1561,
+      "foundedSource": "https://www.wikidata.org/wiki/Q606210",
+      "id": 2459,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Quer%C3%A9taro_F.C.&oldid=1384620199",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Quer%C3%A9taro_F.C.&oldid=1384620199",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Queretarum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

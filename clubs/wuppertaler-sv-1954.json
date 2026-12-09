@@ -1,0 +1,51 @@
+{
+  "name": "Wuppertaler SV",
+  "fullName": "Wuppertaler Sport-Verein",
+  "shortName": "WSV",
+  "country": "GER",
+  "founded": "1954",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#181146",
+        "trim": "#ff0000",
+        "shorts": "#181146",
+        "socks": "#181146",
+        "description": "red and navy vertical stripes; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f9f9f9",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vallis Vipperae Montium",
+      "cloneShortName": "VAV",
+      "fictionalId": 1544,
+      "foundedSource": "https://www.wikidata.org/wiki/Q170157",
+      "id": 2442,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wuppertaler_SV&oldid=1377029017",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wuppertaler_SV&oldid=1377029017",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vallis Vipperae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

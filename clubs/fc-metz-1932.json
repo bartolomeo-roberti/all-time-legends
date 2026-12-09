@@ -1,0 +1,60 @@
+{
+  "name": "FC Metz",
+  "fullName": "Football Club de Metz",
+  "shortName": "MET",
+  "country": "FRA",
+  "founded": "1932",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#812020",
+        "pattern": "plain",
+        "trim": "#6b1927",
+        "shorts": "#ffffff",
+        "socks": "#812020",
+        "description": "claret, maroon trim; white shorts, claret socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#812020",
+        "shorts": "#812020",
+        "socks": "#ffffff",
+        "description": "white, claret trim; claret shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coupe de France", "season": "1983/84" },
+    { "competition": "Coupe de la Ligue", "season": "1995/96" },
+    { "competition": "Ligue 2", "season": "2006/07" },
+    { "competition": "Ligue 2", "season": "2013/14" },
+    { "competition": "Ligue 2", "season": "2018/19" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q221525" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mettis Militaris",
+      "cloneShortName": "MTT",
+      "fictionalId": 200,
+      "foundedSource": "https://www.wikidata.org/wiki/Q221525",
+      "id": 350,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Metz&oldid=1384754413",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Metz&oldid=1384754413",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mettis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

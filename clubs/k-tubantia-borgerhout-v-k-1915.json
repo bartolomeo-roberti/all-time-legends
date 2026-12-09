@@ -1,0 +1,50 @@
+{
+  "name": "K. Tubantia Borgerhout V.K.",
+  "fullName": "Koninklijke Tubantia Borgerhout Voetbal Klub",
+  "shortName": "KTB",
+  "country": "BEL",
+  "founded": "1915",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#666666",
+        "pattern": "plain",
+        "trim": "#666666",
+        "shorts": "#666666",
+        "socks": "#666666",
+        "description": "dark grey; dark grey shorts, dark grey socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Borgerhoutum Gentium",
+      "cloneShortName": "BRG",
+      "fictionalId": 1625,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2388886",
+      "id": 2524,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tubantia_Borgerhout&oldid=1354491805",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tubantia_Borgerhout&oldid=1354491805",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Borgerhoutum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

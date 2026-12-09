@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Barquín", "given": "Jacinto", "family": "Barquín", "full": "Jacinto Barquín Rivero" },
+  "born": "1915",
+  "nationality": "CUB",
+  "appearance": { "height": 174, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1937,
+    "mainClub": "juventud-asturiana-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CDF known for commanding aerial presence; defensive stalwart for Cuba in the late 1930s.",
+    "careerSummary": "Rose in Cuban football; defensive peak in 1937; celebrated for his resilience and tactical acumen in Cuba’s national team.",
+    "career": [
+      { "season": "1935/36", "clubName": "Fortuna SC Havanna" },
+      { "season": "1937/38", "club": "juventud-asturiana-1912" },
+      { "season": "1947/48", "clubName": "CD Puentes Grandes" },
+      { "season": "1949/50", "club": "juventud-asturiana-1912" }
+    ],
+    "nationalTeam": [
+      { "teamName": "Cuban", "from": 1935, "to": 1935 },
+      { "teamName": "Cuban", "from": 1936, "to": 1936 },
+      { "teamName": "Cuban", "from": 1937, "to": 1937 },
+      { "teamName": "Cuban", "from": 1938, "to": 1938 },
+      { "teamName": "Cuban", "from": 1939, "to": 1939 },
+      { "teamName": "Cuban", "from": 1940, "to": 1940 },
+      { "teamName": "Cuban", "from": 1941, "to": 1941 },
+      { "teamName": "Cuban", "from": 1942, "to": 1942 },
+      { "teamName": "Cuban", "from": 1943, "to": 1943 },
+      { "teamName": "Cuban", "from": 1944, "to": 1944 },
+      { "teamName": "Cuban", "from": 1945, "to": 1945 },
+      { "teamName": "Cuban", "from": 1946, "to": 1946 },
+      { "teamName": "Cuban", "from": 1947, "to": 1947 },
+      { "teamName": "Cuban", "from": 1948, "to": 1948 },
+      { "teamName": "Cuban", "from": 1949, "to": 1949 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2058172" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "BRQ",
+      "id": 10971,
+      "player": {
+        "careerSources": ["period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "from": 1935, "rows": 15, "team": "Cuban", "to": 1949 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "juventud-asturiana-1912" }
+        ]
+      }
+    }
+  }
+}

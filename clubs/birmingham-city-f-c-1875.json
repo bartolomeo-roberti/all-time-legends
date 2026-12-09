@@ -1,0 +1,63 @@
+{
+  "name": "Birmingham City F.C.",
+  "fullName": "Birmingham City Football Club",
+  "shortName": "BIR",
+  "country": "ENG",
+  "founded": "1875",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffef00",
+        "pattern": "plain",
+        "trim": "#0000f3",
+        "shorts": "#0000ff",
+        "socks": "#ffef00",
+        "description": "yellow, blue trim; blue shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Second Division", "season": "1947/48" },
+    { "competition": "Football League Second Division", "season": "1954/55" },
+    { "competition": "EFL Cup", "season": "1962/63" },
+    { "competition": "Birmingham Senior Cup", "season": "1995/96" },
+    { "competition": "EFL League One play-offs", "season": "1997" },
+    { "competition": "EFL Championship play-offs", "season": "2002" },
+    { "competition": "EFL Cup", "season": "2010/11" },
+    { "competition": "EFL League One", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19444" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Birminghamia Artificum",
+      "cloneShortName": "BBB",
+      "fictionalId": 221,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19444",
+      "id": 374,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Birmingham_City_F.C.&oldid=1381558607",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Birmingham_City_F.C.&oldid=1381558607",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Birminghamia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

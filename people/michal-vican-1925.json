@@ -1,0 +1,65 @@
+{
+  "name": { "known": "Michal Vičan", "given": "Michal", "family": "Vičan" },
+  "born": "1925",
+  "nationality": "TCH",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 1, "reading": 0, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "TTS Trenčín", "from": 1965, "to": 1968 },
+      { "team": "sk-slovan-bratislava-1919", "from": 1968, "to": 1971 },
+      { "teamName": "Ruch Chorzów", "from": 1971, "to": 1976 },
+      { "team": "sk-slovan-bratislava-1919", "from": 1976, "to": 1977 },
+      { "teamName": "Inter Bratislava", "from": 1978, "to": 1980 },
+      { "team": "aris-thessaloniki-f-c-1914", "from": 1980, "to": 1981 },
+      { "team": "sk-slovan-bratislava-1919", "from": 1982, "to": 1983 },
+      { "teamName": "TTS Trenčín", "from": 1983, "to": 1984 },
+      { "teamName": "Inter Bratislava", "from": 1984, "to": 1986 }
+    ],
+    "honours": [
+      { "team": "sk-slovan-bratislava-1919", "competition": "Czechoslovak Cup", "season": "1968" },
+      { "team": "sk-slovan-bratislava-1919", "competition": "UEFA Cup Winners' Cup", "season": "1968/69" },
+      { "team": "sk-slovan-bratislava-1919", "competition": "Czechoslovak First League", "season": "1969/70" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3496321" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Michal_Vičan" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His Slovan team was famous enough to win the 1969 final over Barcelona in a physical, hard-fought match, but the available record does not provide strong evidence of elite strictness or disciplinary control.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "The clearest match evidence is the 1969 European final and the subsequent domestic success, but the surviving record gives little direct proof of in-game adjusting or tactical match-reading beyond those results.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "Slovan’s official history says Vičan built the 1969 Cup Winners’ Cup side partly from younger players from the club’s youth categories, but the record does not show a sustained youth-production legacy like the greatest developer-managers.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Slovan Bratislava to the 1969 European Cup Winners’ Cup and then to the 1969–70 Czechoslovak First League title, showing an exceptional ability to lift a squad to major trophies.",
+            "source": "editor"
+          }
+        ],
+        "id": 456,
+        "sources": [
+          { "reference": "Q3496321", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Michal_Vičan", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Czechoslovak First League, Czechoslovak Cup, UEFA Cup Winners' Cup, two Ekstraklasa titles, and a Polish Cup, showcasing success in multiple top-division leagues and a continental trophy."
+      },
+      "dnaCode": "ICI",
+      "id": 11298
+    }
+  }
+}

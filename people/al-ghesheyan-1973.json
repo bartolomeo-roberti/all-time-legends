@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Al-Ghesheyan", "given": "Fahad", "family": "Al-Ghesheyan", "full": "Fahad Saleh Al-Ghesheyan" },
+  "born": "1973",
+  "nationality": "KSA",
+  "appearance": {
+    "height": 176,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1998,
+    "mainClub": "al-ahli-sc-1937",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "playingStyle": "Forward known for his pace and finishing ability in the late 1990s; a prolific scorer for Saudi Arabia.",
+    "careerSummary": "Emerged at Al-Nassr; peak at Al-Hilal (1995-99); prolific Saudi striker in AFC Champions League era.",
+    "career": [
+      { "season": "1993/94", "club": "al-ahli-sc-1937" },
+      { "season": "1994/95", "club": "al-ahli-sc-1937" },
+      { "season": "1995/96", "club": "al-ahli-sc-1937" },
+      { "season": "1996/97", "club": "al-ahli-sc-1937" },
+      { "season": "1997/98", "club": "al-ahli-sc-1937" },
+      { "season": "1998/99", "club": "al-ahli-sc-1937" },
+      { "season": "1998/99", "club": "az-alkmaar-1967", "apps": 9, "goals": 0 },
+      { "season": "1999/00", "club": "al-ahli-sc-1937" },
+      { "season": "2000/01", "club": "al-nassr-1955" }
+    ],
+    "nationalTeam": [
+      { "team": "KSA", "from": 1993, "to": 1993 },
+      { "team": "KSA", "from": 1994, "to": 1994 },
+      { "team": "KSA", "from": 1995, "to": 1995 },
+      { "team": "KSA", "from": 1996, "to": 1996 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2440359" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "FHH",
+      "id": 8712,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "sonar", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "from": 1993, "rows": 4, "team": "Saudi Arabia", "to": 1996 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "al-ahli-sc-1937", "from": 1993, "to": 2000 },
+          { "apps": 9, "club": "az-alkmaar-1967", "from": 1998, "goals": 0, "to": 1998 },
+          { "club": "al-nassr-1955", "from": 2000, "to": 2001 }
+        ]
+      }
+    }
+  }
+}

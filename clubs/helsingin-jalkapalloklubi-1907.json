@@ -1,0 +1,68 @@
+{
+  "name": "Helsingin Jalkapalloklubi",
+  "shortName": "HEL",
+  "country": "FIN",
+  "founded": "1907",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000066",
+        "pattern": "stripes",
+        "patternColour": "#7e609b",
+        "trim": "#fdc0d0",
+        "shorts": "#000066",
+        "socks": "#000066",
+        "description": "navy and grey vertical stripes, cream trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Veikkausliiga", "season": "2002" },
+    { "competition": "Finnish Cup", "season": "2003" },
+    { "competition": "Veikkausliiga", "season": "2003" },
+    { "competition": "Finnish Cup", "season": "2011" },
+    { "competition": "Veikkausliiga", "season": "2011" },
+    { "competition": "Veikkausliiga", "season": "2012" },
+    { "competition": "Finnish Cup", "season": "2014" },
+    { "competition": "Veikkausliiga", "season": "2014" },
+    { "competition": "Finnish League Cup", "season": "2015" },
+    { "competition": "Finnish Cup", "season": "2016/17" },
+    { "competition": "Veikkausliiga", "season": "2017" },
+    { "competition": "Veikkausliiga", "season": "2018" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q208584" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Helsingia Nivosa",
+      "cloneShortName": "NIA",
+      "fictionalId": 1183,
+      "foundedSource": "https://www.wikidata.org/wiki/Q208584",
+      "id": 2058,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Helsingin_Jalkapalloklubi&oldid=1384759548",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Helsingin_Jalkapalloklubi&oldid=1384759548",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Helsingia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

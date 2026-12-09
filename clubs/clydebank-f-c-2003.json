@@ -1,0 +1,50 @@
+{
+  "name": "Clydebank F.C.",
+  "fullName": "Clydebank Football Club",
+  "shortName": "CLY",
+  "country": "SCO",
+  "founded": "2003",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, red trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Clidebancum Navium",
+      "cloneShortName": "CBE",
+      "fictionalId": 1244,
+      "foundedSource": "https://www.wikidata.org/wiki/Q955789",
+      "id": 2121,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Clydebank_F.C.&oldid=1384674580",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Clydebank_F.C.&oldid=1384674580",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Clidebancum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

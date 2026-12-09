@@ -1,0 +1,62 @@
+{
+  "name": "Empoli FC",
+  "fullName": "Empoli Football Club",
+  "shortName": "EMP",
+  "country": "ITA",
+  "founded": "1920",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0055ff",
+        "pattern": "plain",
+        "trim": "#0138a7",
+        "shorts": "#0055ff",
+        "socks": "#0055ff",
+        "description": "blue, royal blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie C", "season": "1962/63" },
+    { "competition": "Coppa Italia Serie C", "season": "1995/96" },
+    { "competition": "Serie C1", "season": "1995/96" },
+    { "competition": "Serie B", "season": "1996/97" },
+    { "competition": "Serie B", "season": "2004/05" },
+    { "competition": "Serie B", "season": "2017/18" },
+    { "competition": "Serie B", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q6703" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Emporium Tuscum",
+      "cloneShortName": "TUS",
+      "fictionalId": 374,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6703",
+      "id": 591,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Empoli_FC&oldid=1384283089",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Empoli_FC&oldid=1384283089",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Emporium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

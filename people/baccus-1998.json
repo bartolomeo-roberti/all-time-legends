@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Baccus", "given": "Keanu", "family": "Baccus", "full": "Keanu Kole Baccus" },
+  "born": "1998",
+  "nationality": "AUS",
+  "appearance": {
+    "height": 178,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "mansfield-town-f-c-1897",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Energetic midfielder known for ball retention and tactical discipline; a rising figure in Australian football in the late 2010s.",
+    "careerSummary": "Emerged at Western Sydney Wanderers; peak at St Mirren (2020s); versatile midfielder in A-League and Scotland.",
+    "career": [
+      { "season": "2016/17", "club": "western-sydney-wanderers-2012", "apps": 3, "goals": 0 },
+      { "season": "2017/18", "club": "western-sydney-wanderers-2012", "apps": 14, "goals": 0 },
+      { "season": "2018/19", "club": "western-sydney-wanderers-2012", "apps": 24, "goals": 3 },
+      { "season": "2019/20", "club": "western-sydney-wanderers-2012", "apps": 20, "goals": 1 },
+      { "season": "2020/21", "club": "western-sydney-wanderers-2012", "apps": 25, "goals": 1 },
+      { "season": "2021/22", "club": "western-sydney-wanderers-2012", "apps": 20, "goals": 1 },
+      { "season": "2022/23", "club": "st-mirren-f-c-1877", "apps": 33, "goals": 2 },
+      { "season": "2023/24", "club": "st-mirren-f-c-1877", "apps": 31, "goals": 1 },
+      { "season": "2024/25", "club": "mansfield-town-f-c-1897", "apps": 34, "goals": 2 },
+      { "season": "2025/26", "clubName": "St Mirren", "apps": 13, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "AUS", "from": 2022, "to": 2022, "caps": 5, "goals": 0 },
+      { "team": "AUS", "from": 2023, "to": 2023, "caps": 7, "goals": 0 },
+      { "team": "AUS", "from": 2024, "to": 2024, "caps": 9, "goals": 1 }
+    ],
+    "honours": [
+      { "team": "AUS", "competition": "ASEAN U-19 Boys' Championship", "season": "2016" },
+      { "team": "st-mirren-f-c-1877", "competition": "Scottish League Cup", "season": "2025/26" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q28101923" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "KCC",
+      "id": 8375,
+      "lookPhotoDate": "2017-01-15",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Baby-Baccus-20170115.jpg",
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 3, "team": "Australia" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "mansfield-town-f-c-1897", "from": 2024 },
+          { "club": "western-sydney-wanderers-2012" }
+        ]
+      }
+    }
+  }
+}

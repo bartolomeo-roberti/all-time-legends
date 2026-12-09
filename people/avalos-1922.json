@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Avalos", "given": "Enrique", "family": "Avalos", "full": "Rafael Enrique Ávalos" },
+  "born": "1922",
+  "nationality": "PAR",
+  "appearance": { "height": 188, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1950,
+    "mainClub": "cerro-porteno-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CFW known for relentless defensive pressure and playmaking; anchored Paraguay's midfield in the 1920s.",
+    "careerSummary": "Emerged at Olimpia; prolific peak at Nacional (1922-25); legendary Paraguayan striker, early South American pioneer.",
+    "career": [
+      { "season": "1950", "club": "cerro-porteno-1912" },
+      { "season": "1951", "club": "deportivo-pereira-1944" },
+      { "season": "1952", "club": "deportivo-pereira-1944" },
+      { "season": "1953", "club": "deportivo-pereira-1944" },
+      { "season": "1954", "clubName": "Atlético Manizales" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1947, "to": 1947 },
+      { "team": "PAR", "from": 1948, "to": 1948 },
+      { "team": "PAR", "from": 1949, "to": 1949 },
+      { "team": "PAR", "from": 1950, "to": 1950 },
+      { "team": "PAR", "from": 1951, "to": 1951 },
+      { "team": "PAR", "from": 1952, "to": 1952 },
+      { "team": "PAR", "from": 1953, "to": 1953 },
+      { "team": "PAR", "from": 1954, "to": 1954 },
+      { "team": "PAR", "from": 1955, "to": 1955 },
+      { "team": "PAR", "from": 1956, "to": 1956 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2058398" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ENV",
+      "id": 7150,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 17, "from": 1947, "rows": 10, "team": "Paraguay", "to": 1956 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 63, "club": "deportivo-pereira-1944", "from": 1951, "goals": 11, "to": 1953 },
+          { "club": "cerro-porteno-1912" }
+        ]
+      }
+    }
+  }
+}

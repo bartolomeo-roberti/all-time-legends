@@ -1,0 +1,49 @@
+{
+  "name": "Charlotte Eagles",
+  "shortName": "CTE",
+  "country": "USA",
+  "founded": "1991",
+  "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff6600",
+        "pattern": "plain",
+        "trim": "#ff6600",
+        "shorts": "#000080",
+        "socks": "#ff5900",
+        "description": "orange; navy shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#000080",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000080",
+        "socks": "#000080",
+        "description": "navy, black trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Carolinum Gentium",
+      "cloneShortName": "CAD",
+      "fictionalId": 1187,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1067178",
+      "id": 2062,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Charlotte_Eagles&oldid=1378960727",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Charlotte_Eagles&oldid=1378960727",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Carolinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

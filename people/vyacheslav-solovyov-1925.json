@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Vyacheslav Solovyov", "given": "Vyacheslav", "family": "Solovyov" },
+  "born": "1925",
+  "nationality": "URS",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "fc-krylia-sovetov-samara-1942", "from": 1954, "to": 1957 },
+      { "team": "dynamo-kyiv-1927", "from": 1959, "to": 1962 },
+      { "team": "pfc-cska-moscow-1911", "from": 1963, "to": 1964 },
+      { "team": "fc-dinamo-moscow-1923", "from": 1965, "to": 1966 },
+      { "team": "fc-dinamo-tbilisi-1925", "from": 1967, "to": 1968 },
+      { "teamName": "FC Dynamo Leningrad (director)", "from": 1969, "to": 1971 },
+      { "team": "pakhtakor-tashkent-fk-1956", "from": 1972, "to": 1975 },
+      { "team": "fc-dinamo-moscow-1923", "from": 1980, "to": 1983 },
+      { "team": "neftchi-baku-pfc-1937", "from": 1985, "to": 1985 },
+      { "teamName": "Tavriya Simferopol", "from": 1988, "to": 1988 },
+      { "teamName": "FC Alga Bishkek", "from": 1991, "to": 1991 }
+    ],
+    "honours": [
+      { "team": "dynamo-kyiv-1927", "competition": "Soviet Top League", "season": "1961" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4428043" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Vyacheslav_Solovyov_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 511,
+        "sources": [
+          { "reference": "Q4428043", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Vyacheslav_Solovyov_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Soviet Top League title in 1961."
+      },
+      "dnaCode": "VVY",
+      "id": 11335
+    }
+  }
+}

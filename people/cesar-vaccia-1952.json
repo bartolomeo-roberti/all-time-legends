@@ -1,0 +1,42 @@
+{
+  "name": { "known": "César Vaccia", "given": "César", "family": "Vaccia" },
+  "born": "1952",
+  "nationality": "CHI",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "San Antonio Unido", "from": 1983, "to": 1983 },
+      { "teamName": "San Antonio Unido", "from": 1984, "to": 1984 },
+      { "team": "universidad-de-chile-1927", "from": 1986, "to": 2001 },
+      { "team": "CHI", "from": 2002, "to": 2002 },
+      { "teamName": "Chile U17", "from": 2002, "to": 2003 },
+      { "teamName": "Chile U15", "from": 2007, "to": 2007 },
+      { "teamName": "Chile U17", "from": 2008, "to": 2009 },
+      { "teamName": "Chile U23", "from": 2009, "to": 2010 },
+      { "teamName": "Chile U20", "from": 2010, "to": 2011 }
+    ],
+    "honours": [
+      { "team": "universidad-de-chile-1927", "competition": "Liga de Primera", "season": "1999" },
+      { "team": "universidad-de-chile-1927", "competition": "Copa Chile", "season": "2000" },
+      { "team": "universidad-de-chile-1927", "competition": "Liga de Primera", "season": "2000" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5796436" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/César_Vaccia" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 604,
+        "sources": [
+          { "reference": "Q5796436", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/César_Vaccia", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with Universidad de Chile, winning two league titles and a domestic cup, but no major international success."
+      },
+      "dnaCode": "IEC",
+      "id": 11395
+    }
+  }
+}

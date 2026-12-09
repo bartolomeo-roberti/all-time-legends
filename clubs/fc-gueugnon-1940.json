@@ -1,0 +1,53 @@
+{
+  "name": "FC Gueugnon",
+  "fullName": "Football Club Gueugnon",
+  "shortName": "GUE",
+  "country": "FRA",
+  "founded": "1940",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f7db4a",
+        "pattern": "plain",
+        "trim": "#1b375f",
+        "shorts": "#1b375f",
+        "socks": "#f7db4a",
+        "description": "yellow, dark blue trim; dark blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#121212",
+        "pattern": "plain",
+        "trim": "#cabb9f",
+        "shorts": "#121212",
+        "socks": "#121212",
+        "description": "black, beige trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coupe de la Ligue", "season": "1999/00" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gueugnonum Ferri",
+      "cloneShortName": "GGN",
+      "fictionalId": 1499,
+      "foundedSource": "https://www.wikidata.org/wiki/Q508322",
+      "id": 2391,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Gueugnon&oldid=1378401304",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Gueugnon&oldid=1378401304",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gueugnonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

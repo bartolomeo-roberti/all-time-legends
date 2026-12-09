@@ -1,0 +1,49 @@
+{
+  "name": "Balıkesirspor",
+  "shortName": "BKE",
+  "country": "TUR",
+  "founded": "1966",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Balicesirum Florum",
+      "cloneShortName": "BAL",
+      "fictionalId": 1119,
+      "foundedSource": "https://www.wikidata.org/wiki/Q805909",
+      "id": 1988,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bal%C4%B1kesirspor&oldid=1318383829",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bal%C4%B1kesirspor&oldid=1318383829",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Balicesirum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

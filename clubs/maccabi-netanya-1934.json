@@ -1,0 +1,53 @@
+{
+  "name": "Maccabi Netanya",
+  "shortName": "MA1",
+  "country": "ISR",
+  "founded": "1934",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga Leumit", "season": "2013/14" },
+    { "competition": "Toto Cup", "season": "2022/23" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Netania Solaris",
+      "cloneShortName": "NET",
+      "fictionalId": 1874,
+      "foundedSource": "https://www.wikidata.org/wiki/Q426513",
+      "id": 2810,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Maccabi_Netanya_F.C.&oldid=1383908088",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Maccabi_Netanya_F.C.&oldid=1383908088",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Netania",
+      "latinCitySource": "latinized"
+    }
+  }
+}

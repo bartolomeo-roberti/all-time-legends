@@ -1,0 +1,53 @@
+{
+  "name": "CA Oradea",
+  "fullName": "Club Atletic Oradea",
+  "shortName": "ORA",
+  "country": "ROU",
+  "founded": "1910",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#008000",
+        "socks": "#ffffff",
+        "description": "green; green shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#1a7d55",
+        "socks": "#ffffff",
+        "description": "white; green shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q540160" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Varadinum Fontium",
+      "cloneShortName": "VAR",
+      "fictionalId": 48,
+      "foundedSource": "https://www.wikidata.org/wiki/Q540160",
+      "id": 99,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atletic_Oradea&oldid=1378827696",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atletic_Oradea&oldid=1378827696",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Varadinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

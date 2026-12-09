@@ -1,0 +1,50 @@
+{
+  "name": "SV Röchling Völklingen",
+  "shortName": "RCH",
+  "country": "GER",
+  "founded": "1906",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "hasta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#cc0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#cc0000",
+        "description": "red and black vertical stripes, black trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#008800",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "green, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Volclingenum Ferri",
+      "cloneShortName": "FEI",
+      "fictionalId": 1373,
+      "foundedSource": "https://www.wikidata.org/wiki/Q520602",
+      "id": 2251,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_R%C3%B6chling_V%C3%B6lklingen&oldid=1349680399",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_R%C3%B6chling_V%C3%B6lklingen&oldid=1349680399",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Volclingenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

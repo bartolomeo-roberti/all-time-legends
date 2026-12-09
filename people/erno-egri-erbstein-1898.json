@@ -1,0 +1,50 @@
+{
+  "name": { "known": "Ernő Egri Erbstein", "given": "Ernő", "family": "Egri Erbstein" },
+  "born": "1898",
+  "nationality": "HUN",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "tempo": 5 },
+    "spells": [
+      { "team": "ssc-bari-1908", "from": 1928, "to": 1929 },
+      { "teamName": "Nocerina", "from": 1929, "to": 1930 },
+      { "team": "cagliari-1920", "from": 1930, "to": 1932 },
+      { "team": "ssc-bari-1908", "from": 1932, "to": 1933 },
+      { "team": "lucchese-1905-1905", "from": 1933, "to": 1938 },
+      { "team": "torino-2005", "from": 1938, "to": 1939 },
+      { "team": "torino-2005", "from": 1946, "to": 1949 }
+    ],
+    "honours": [
+      { "team": "lucchese-1905-1905", "competition": "Serie B", "season": "1935/36" },
+      { "team": "torino-2005", "competition": "Serie A", "season": "1948/49" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q841611" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ernő_Egri_Erbstein" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "tempo",
+            "quote": "As a manager Bari gave him his first chance, but his forward-thinking tactics were ineffective with the group of players at that time, but the fast flowing attractive football caught the eye of the Italian public despite Bari's relegation which saw him relieved of his duties.",
+            "source": "https://en.wikipedia.org/wiki/Ern%C5%91_Egri_Erbstein"
+          }
+        ],
+        "id": 714,
+        "sources": [
+          { "reference": "Q841611", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ernő_Egri_Erbstein", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Serie A title and Serie B success, but limited to Italy and without sustained continental or multiple top-tier achievements."
+      },
+      "dnaCode": "NBG",
+      "id": 11480,
+      "lookPhotoDate": "1938",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Egri_Ern%C5%91.jpg"
+    }
+  }
+}

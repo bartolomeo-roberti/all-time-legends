@@ -1,0 +1,78 @@
+{
+  "name": "Saint-Étienne",
+  "fullName": "Association Sportive de Saint-Étienne",
+  "shortName": "STE",
+  "country": "FRA",
+  "founded": "1919",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#19995c",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#19995c",
+        "description": "green, white trim; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#f3e8db",
+        "pattern": "plain",
+        "trim": "#005b61",
+        "shorts": "#006066",
+        "socks": "#f3e8db",
+        "description": "cream, dark teal trim; dark teal shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 1", "season": "1956/57" },
+    { "competition": "Coupe de France", "season": "1961/62" },
+    { "competition": "Ligue 2", "season": "1962/63" },
+    { "competition": "Trophée des Champions", "season": "1962/63" },
+    { "competition": "Ligue 1", "season": "1963/64" },
+    { "competition": "Ligue 1", "season": "1966/67" },
+    { "competition": "Coupe de France", "season": "1967/68" },
+    { "competition": "Ligue 1", "season": "1967/68" },
+    { "competition": "Trophée des Champions", "season": "1967/68" },
+    { "competition": "Ligue 1", "season": "1968/69" },
+    { "competition": "Trophée des Champions", "season": "1968/69" },
+    { "competition": "Coupe de France", "season": "1969/70" },
+    { "competition": "Ligue 1", "season": "1969/70" },
+    { "competition": "Trophée des Champions", "season": "1969/70" },
+    { "competition": "Coupe de France", "season": "1973/74" },
+    { "competition": "Ligue 1", "season": "1973/74" },
+    { "competition": "Coupe de France", "season": "1974/75" },
+    { "competition": "Ligue 1", "season": "1974/75" },
+    { "competition": "Ligue 1", "season": "1975/76" },
+    { "competition": "Coupe de France", "season": "1976/77" },
+    { "competition": "Ligue 1", "season": "1980/81" },
+    { "competition": "Ligue 2", "season": "2003/04" },
+    { "competition": "Coupe de la Ligue", "season": "2012/13" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19521" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Fanum Sancti Stephani Carbonis",
+      "cloneShortName": "FNU",
+      "fictionalId": 4,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19521",
+      "id": 8,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Saint-%C3%89tienne&oldid=1384248521",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Saint-%C3%89tienne&oldid=1384248521",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Fanum Sancti Stephani",
+      "latinCitySource": "la-label"
+    }
+  }
+}

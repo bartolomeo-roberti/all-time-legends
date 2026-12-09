@@ -1,0 +1,145 @@
+{
+  "name": { "known": "Svinjarević", "given": "Slavko", "family": "Svinjarević", "full": "Slavko Svinjarević" },
+  "born": "1935",
+  "nationality": "YUG",
+  "appearance": { "height": 176, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1960,
+    "mainClub": "fk-vojvodina-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "playingStyle": "Role known for his commanding aerial presence and physicality; a classic 1930s Yugoslav center-back who excelled in man-marking and defensive organization.",
+    "careerSummary": "Emerged at Partizan Belgrade; defensive stalwart at Red Star Belgrade (1950s); remembered as a Yugoslav football legend.",
+    "career": [
+      { "season": "1955/56", "club": "fk-vojvodina-1914" },
+      { "season": "1956/57", "club": "fk-vojvodina-1914" },
+      { "season": "1957/58", "club": "fk-vojvodina-1914" },
+      { "season": "1958/59", "club": "fk-vojvodina-1914" },
+      { "season": "1959/60", "club": "fk-vojvodina-1914" },
+      { "season": "1960/61", "club": "fk-vojvodina-1914" },
+      { "season": "1961/62", "club": "fk-vojvodina-1914" },
+      { "season": "1962/63", "club": "fk-vojvodina-1914" },
+      { "season": "1963/64", "club": "fk-vojvodina-1914" },
+      { "season": "1964/65", "club": "fk-vojvodina-1914" },
+      { "season": "1965/66", "club": "wormatia-worms-1908" },
+      { "season": "1966/67", "club": "wormatia-worms-1908" },
+      { "season": "1967/68", "club": "wormatia-worms-1908" },
+      { "season": "1968/69", "club": "wormatia-worms-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "from": 1962, "to": 1962 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3962738" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "SJR",
+      "id": 8890,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 6, "from": 1962, "goals": 0, "rows": 1, "team": "Yugoslavia", "to": 1962 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 165, "club": "fk-vojvodina-1914", "from": 1955, "goals": 0, "to": 1965 },
+          { "apps": 109, "club": "wormatia-worms-1908", "from": 1965, "goals": 1, "to": 1969 }
+        ]
+      }
+    }
+  }
+}

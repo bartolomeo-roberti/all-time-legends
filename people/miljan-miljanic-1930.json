@@ -1,0 +1,73 @@
+{
+  "name": { "known": "Miljan Miljanić", "given": "Miljan", "family": "Miljanić" },
+  "born": "1930",
+  "nationality": "SRB",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "width": 5, "discipline": 2, "reading": -1, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "team": "YUG", "from": 1965, "to": 1966 },
+      { "team": "crvena-zvezda-1945", "from": 1966, "to": 1974 },
+      { "team": "YUG", "from": 1973, "to": 1974 },
+      { "team": "real-madrid-1902", "from": 1974, "to": 1977 },
+      { "team": "YUG", "from": 1979, "to": 1982 },
+      { "team": "valencia-1919", "from": 1982, "to": 1983 },
+      { "teamName": "Qadsia", "from": 1983, "to": 1984 },
+      { "team": "al-ain-fc-1968", "from": 1984, "to": 1986 },
+      { "team": "YUG", "from": 1992, "to": 1992 }
+    ],
+    "honours": [
+      { "team": "real-madrid-1902", "competition": "Copa del Rey", "season": "1974/75" },
+      { "team": "real-madrid-1902", "competition": "La Liga", "season": "1974/75" },
+      { "team": "real-madrid-1902", "competition": "La Liga", "season": "1975/76" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q456940" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Miljan_Miljanić" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "width",
+            "quote": "He also moved Pirri from his midfield role into the sweeper defensive role while the offensive movement usually converged with crosses for target forwards Santillana and new signing from Espanyol Roberto Martínez.",
+            "source": "https://en.wikipedia.org/wiki/Miljan_Miljani%C4%87"
+          },
+          {
+            "kind": "discipline",
+            "quote": "Insisting on optimal physical and tactical preparation, he increased the number of daily training sessions from one to three—the first two (morning and noon) focusing on fitness and the late afternoon one with the ball—thus causing an outrage within the club initially.",
+            "source": "https://en.wikipedia.org/wiki/Miljan_Miljani%C4%87"
+          },
+          {
+            "kind": "reading",
+            "quote": "He produced strong competitive teams in Europe, including Red Star's 1970–71 European Cup semifinal run and Real Madrid's domestic double, but there is less evidence of in-game improvisation or match-turning flexibility than for the very best managers.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He brought through a new generation at Red Star, with many homegrown players coming up through the youth system during his eight-season reign and helping win four Yugoslav league titles and reach the 1970–71 European Cup semifinal.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "At Red Star he won 10 domestic trophies, and at Real Madrid he delivered back-to-back La Liga titles plus the 1974–75 league and cup double, showing elite squad management.",
+            "source": "editor"
+          }
+        ],
+        "id": 152,
+        "sources": [
+          { "reference": "Q456940", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Miljan_Miljanić", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Yugoslav league titles and cups with Red Star Belgrade, plus two La Liga titles and a Copa del Generalísimo with Real Madrid."
+      },
+      "dnaCode": "MMM",
+      "id": 11100,
+      "lookPhotoDate": "1971-10-17",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Miljan_Miljani%C4%87_(1971).jpg"
+    }
+  }
+}

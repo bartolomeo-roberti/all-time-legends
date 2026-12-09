@@ -1,0 +1,51 @@
+{
+  "name": "Platanias Chania F.C.",
+  "fullName": "Platanias Chania Football Club",
+  "shortName": "PCF",
+  "country": "GRE",
+  "founded": "1931",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#f50000",
+        "shorts": "#ffffff",
+        "socks": "#f50000",
+        "description": "red and white vertical stripes; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#f50000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#f50000",
+        "socks": "#f50000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cydonia Minoidis",
+      "cloneShortName": "CYD",
+      "fictionalId": 710,
+      "foundedSource": "https://www.wikidata.org/wiki/Q24474",
+      "id": 1071,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Platanias_F.C.&oldid=1383876737",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Platanias_F.C.&oldid=1383876737",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cydonia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

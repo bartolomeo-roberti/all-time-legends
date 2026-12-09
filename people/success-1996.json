@@ -1,0 +1,155 @@
+{
+  "name": { "known": "Success", "given": "Isaac", "family": "Success", "full": "Isaac Success Ajayi" },
+  "born": "1996",
+  "nationality": "NGA",
+  "appearance": {
+    "height": 186,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "very-dark"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2022,
+    "mainClub": "watford-f-c-1881",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "CFW known for explosive pace and clinical finishing in the 2020s; a dynamic forward who thrives in counterattacking systems.",
+    "careerSummary": "Emerged at Granada B; peak at Udinese (2016–19); journeyman across Europe (Watford, Malaga, Basel).",
+    "career": [
+      { "season": "2013/14", "club": "granada-cf-1931", "apps": 5, "goals": 3 },
+      { "season": "2014/15", "club": "granada-cf-1931", "apps": 15, "goals": 6 },
+      { "season": "2015/16", "club": "granada-cf-1931", "apps": 30, "goals": 6 },
+      { "season": "2016/17", "club": "watford-f-c-1881", "apps": 19, "goals": 1 },
+      { "season": "2017/18", "club": "watford-f-c-1881", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "malaga-cf-1904", "apps": 9, "goals": 0 },
+      { "season": "2018/19", "club": "watford-f-c-1881", "apps": 30, "goals": 1 },
+      { "season": "2019/20", "club": "watford-f-c-1881", "apps": 5, "goals": 0 },
+      { "season": "2020/21", "club": "watford-f-c-1881", "apps": 10, "goals": 1 },
+      { "season": "2021/22", "club": "udinese-1896", "apps": 22, "goals": 2 },
+      { "season": "2022/23", "club": "udinese-1896", "apps": 30, "goals": 1 },
+      { "season": "2023/24", "club": "udinese-1896", "apps": 27, "goals": 1 },
+      { "season": "2024/25", "club": "al-wasl-fc-1974", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "squad": "U17", "from": 2013, "to": 2013 },
+      { "team": "NGA", "squad": "U20", "from": 2015, "to": 2015 },
+      { "team": "NGA", "from": 2017, "to": 2017, "caps": 1, "goals": 0 },
+      { "team": "NGA", "from": 2018, "to": 2018, "caps": 3, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q17635038" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ISU",
+      "id": 5378,
+      "player": {
+        "careerSources": [
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 7, "from": 2013, "goals": 7, "rows": 1, "team": "Nigeria U17", "to": 2013 },
+          { "from": 2015, "rows": 1, "team": "Nigeria U20", "to": 2015 },
+          { "rows": 2, "team": "Nigeria" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 49, "club": "granada-cf-1931", "from": 2014, "goals": 11, "to": 2016 },
+          { "club": "watford-f-c-1881", "from": 2016 },
+          { "club": "udinese-1896" }
+        ]
+      }
+    }
+  }
+}

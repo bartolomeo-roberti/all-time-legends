@@ -1,0 +1,54 @@
+{
+  "name": "Le Mans F.C.",
+  "fullName": "Le Mans Football Club",
+  "shortName": "LMF",
+  "country": "FRA",
+  "founded": "1985",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffff00",
+        "trim": "#d6bc74",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red and yellow vertical stripes, beige trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow, red trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q210864" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cenomanum Velox",
+      "cloneShortName": "VEL",
+      "fictionalId": 199,
+      "foundedSource": "https://www.wikidata.org/wiki/Q210864",
+      "id": 349,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Le_Mans_FC&oldid=1376910711",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Le_Mans_FC&oldid=1376910711",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cenomanum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

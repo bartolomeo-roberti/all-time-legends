@@ -1,0 +1,58 @@
+{
+  "name": "İstanbul Başakşehir F.K.",
+  "fullName": "İstanbul Başakşehir Futbol Kulübü",
+  "shortName": "BFK",
+  "country": "TUR",
+  "founded": "2014",
+  "colours": { "primary": "#ec7820", "secondary": "#2e3d7a" },
+  "crest": { "partition": "chief", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ed720b",
+        "pattern": "plain",
+        "trim": "#f9f9f9",
+        "shorts": "#ff7b0d",
+        "socks": "#ff7b0d",
+        "description": "orange, white trim; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#000060",
+        "pattern": "plain",
+        "trim": "#f9780c",
+        "shorts": "#000060",
+        "socks": "#000060",
+        "description": "navy, orange trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "TFF 1. Lig", "season": "2013/14" },
+    { "competition": "TFF 3. Lig", "season": "2016/17" },
+    { "competition": "Süper Lig", "season": "2019/20" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q857938" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Constantinopolis Bosphorana",
+      "cloneShortName": "BNA",
+      "fictionalId": 462,
+      "foundedSource": "https://www.wikidata.org/wiki/Q857938",
+      "id": 709,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_F.K.&oldid=1380558148",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_F.K.&oldid=1380558148",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Constantinopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

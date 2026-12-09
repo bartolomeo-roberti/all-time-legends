@@ -1,0 +1,43 @@
+{
+  "name": { "known": "Antonio López Herranz", "given": "Antonio", "family": "López Herranz" },
+  "born": "1913",
+  "nationality": "ESP",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "MEX", "from": 1950, "to": 1950 },
+      { "team": "leon-1944", "from": 1951, "to": 1952 },
+      { "team": "MEX", "from": 1952, "to": 1952 },
+      { "team": "MEX", "from": 1953, "to": 1959 },
+      { "team": "leon-1944", "from": 1955, "to": 1956 },
+      { "team": "leon-1944", "from": 1957, "to": 1958 }
+    ],
+    "honours": [
+      { "team": "leon-1944", "competition": "Liga MX", "season": "1951/52" },
+      { "team": "leon-1944", "competition": "Liga MX", "season": "1955/56" },
+      { "team": "leon-1944", "competition": "Campeón de Campeones", "season": "1956" },
+      { "team": "leon-1944", "competition": "Copa MX", "season": "1957/58" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q387550" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Antonio_López_Herranz" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 491,
+        "sources": [
+          { "reference": "Q387550", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Antonio_López_Herranz", "type": "wikipedia" }
+        ],
+        "starsReason": "He had a long top-division career with León and Mexico, winning two Liga MX titles and a Copa MX, but no major international success."
+      },
+      "dnaCode": "NOH",
+      "id": 11320,
+      "lookPhotoDate": "1952-03-15",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Antonio_L%C3%B3pez_Herranz,_Estadio,_1952-03-15_(461).jpg"
+    }
+  }
+}

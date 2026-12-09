@@ -1,0 +1,59 @@
+{
+  "name": "Sparta Rotterdam",
+  "shortName": "ROT",
+  "country": "NED",
+  "founded": "1888",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "red and white vertical stripes, white trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#2eccfa",
+        "pattern": "stripes",
+        "patternColour": "#051a6a",
+        "trim": "#40d0fb",
+        "shorts": "#2eccfa",
+        "socks": "#2eccfa",
+        "description": "turquoise and navy vertical stripes, sky blue trim; turquoise shorts, turquoise socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "KNVB Cup", "season": "1965/66" },
+    { "competition": "Regionalliga Nord", "season": "2007/08" },
+    { "competition": "Eerste Divisie", "season": "2015/16" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q209895" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Roterodamum Mercatorum",
+      "cloneShortName": "MEM",
+      "fictionalId": 3,
+      "foundedSource": "https://www.wikidata.org/wiki/Q209895",
+      "id": 7,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sparta_Rotterdam&oldid=1381900281",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sparta_Rotterdam&oldid=1381900281",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Roterodamum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

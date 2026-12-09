@@ -1,0 +1,51 @@
+{
+  "name": "Gölcükspor",
+  "fullName": "Gölcük Spor Kulübü",
+  "shortName": "GOL",
+  "country": "TUR",
+  "founded": "1984",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red and black vertical stripes; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "white; black shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Golcucum Limpidum",
+      "cloneShortName": "GOL",
+      "fictionalId": 1598,
+      "foundedSource": "https://en.wikipedia.org/w/index.php?title=G%C3%B6lc%C3%BCkspor&oldid=1357547818",
+      "id": 2496,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=G%C3%B6lc%C3%BCkspor&oldid=1357547818",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=G%C3%B6lc%C3%BCkspor&oldid=1357547818",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Golcucum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

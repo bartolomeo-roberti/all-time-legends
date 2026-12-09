@@ -1,0 +1,52 @@
+{
+  "name": "Gårda BK",
+  "shortName": "GAR",
+  "country": "SWE",
+  "founded": "1919",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#86494d",
+        "pattern": "plain",
+        "trim": "#86494d",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "brown; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1508540" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gothoburgum Navium",
+      "cloneShortName": "NAV",
+      "fictionalId": 1770,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1508540",
+      "id": 2705,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=G%C3%A5rda_BK&oldid=1319379486",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=G%C3%A5rda_BK&oldid=1319379486",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gothoburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

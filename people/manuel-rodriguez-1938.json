@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Manuel Rodríguez", "given": "Manuel", "family": "Rodríguez", "full": "Manuel Rodríguez Araneda" },
+  "born": "1938",
+  "nationality": "CHI",
+  "appearance": {
+    "height": 179,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1965,
+    "mainClub": "union-espanola-1897",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CDF known for his discipline and tactical awareness in the mid-1960s; a dependable center-back in Chile.",
+    "careerSummary": "Emerged at Santiago Wanderers; rock at Universidad Católica (1960s); revered for defensive grit.",
+    "career": [
+      { "season": "1961", "club": "union-espanola-1897" },
+      { "season": "1962", "club": "union-espanola-1897" },
+      { "season": "1963", "club": "union-espanola-1897" },
+      { "season": "1964", "club": "union-espanola-1897" },
+      { "season": "1965", "club": "union-espanola-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1961, "to": 1961 },
+      { "team": "CHI", "from": 1962, "to": 1962 },
+      { "team": "CHI", "from": 1963, "to": 1963 },
+      { "team": "CHI", "from": 1964, "to": 1964 },
+      { "team": "CHI", "from": 1965, "to": 1965 },
+      { "team": "CHI", "from": 1966, "to": 1966 },
+      { "team": "CHI", "from": 1967, "to": 1967 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q581970" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "REZ",
+      "id": 6477,
+      "lookPhotoDate": "1961-12-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Manuel_Rodr%C3%ADguez,_Estadio,_1961-12-14_(968).jpg",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 7, "from": 1961, "goals": 0, "rows": 7, "team": "Chile", "to": 1967 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "union-espanola-1897", "from": 1961, "to": 1965 }
+        ]
+      }
+    }
+  }
+}

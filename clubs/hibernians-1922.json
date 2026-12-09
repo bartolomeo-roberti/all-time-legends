@@ -1,0 +1,50 @@
+{
+  "name": "Hibernians",
+  "fullName": "Hibernians Football Club",
+  "shortName": "HIB",
+  "country": "MLT",
+  "founded": "1922",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Paola Mellita",
+      "cloneShortName": "MEI",
+      "fictionalId": 947,
+      "foundedSource": "https://www.wikidata.org/wiki/Q936187",
+      "id": 1770,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hibernians_F.C.&oldid=1370142887",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hibernians_F.C.&oldid=1370142887",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Paola",
+      "latinCitySource": "latinized"
+    }
+  }
+}

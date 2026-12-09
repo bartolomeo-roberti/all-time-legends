@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Manuel Torres", "given": "Manuel", "family": "Torres Pastor", "full": "Manuel Torres Pastor" },
+  "born": "1930",
+  "nationality": "ESP",
+  "appearance": { "height": 178, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1955,
+    "mainClub": "real-madrid-1902",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CDF known for old-school hard-tackling and positional awareness; 1950s Spain.",
+    "careerSummary": "Real Madrid defender (1954-60); 4 La Liga titles in Di Stefano era; retired at 30 due to injury.",
+    "career": [
+      { "season": "1953/54", "club": "zaragoza-1932" },
+      { "season": "1954/55", "club": "zaragoza-1932" },
+      { "season": "1955/56", "club": "zaragoza-1932" },
+      { "season": "1956/57", "club": "zaragoza-1932" },
+      { "season": "1957/58", "club": "zaragoza-1932" },
+      { "season": "1957/58", "club": "real-madrid-1902" },
+      { "season": "1958/59", "club": "zaragoza-1932" },
+      { "season": "1959/60", "club": "zaragoza-1932" },
+      { "season": "1960/61", "club": "zaragoza-1932" }
+    ],
+    "honours": [
+      { "team": "real-madrid-1902", "competition": "La Liga", "season": "1956/57" },
+      { "team": "real-madrid-1902", "competition": "UEFA Champions League", "season": "1956/57" },
+      { "team": "real-madrid-1902", "competition": "Latin Cup", "season": "1957" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3845062" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TSP",
+      "heightEstimated": true,
+      "id": 9638,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "palmares": [
+          { "competition": "La Liga", "count": 1 },
+          { "competition": "UEFA Champions League / European Cup", "count": 1 }
+        ],
+        "stays": [
+          { "apps": 103, "club": "zaragoza-1932", "from": 1953, "goals": 0, "to": 1961 },
+          { "club": "real-madrid-1902", "from": 1957, "to": 1957 }
+        ]
+      }
+    }
+  }
+}

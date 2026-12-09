@@ -1,0 +1,84 @@
+{
+  "name": "Tottenham",
+  "fullName": "Tottenham Hotspur Football Club",
+  "shortName": "TOT",
+  "country": "ENG",
+  "founded": "1882",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fbfbfb",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000e4c",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "navy, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Second Division", "season": "1919/20" },
+    { "competition": "FA Cup", "season": "1920/21" },
+    { "competition": "FA Community Shield", "season": "1921" },
+    { "competition": "Football League Second Division", "season": "1949/50" },
+    { "competition": "Football League First Division", "season": "1950/51" },
+    { "competition": "FA Community Shield", "season": "1951" },
+    { "competition": "FA Cup", "season": "1960/61" },
+    { "competition": "Football League First Division", "season": "1960/61" },
+    { "competition": "FA Community Shield", "season": "1961/62" },
+    { "competition": "FA Cup", "season": "1961/62" },
+    { "competition": "FA Community Shield", "season": "1962/63" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1962/63" },
+    { "competition": "FA Cup", "season": "1966/67" },
+    { "competition": "FA Community Shield", "season": "1967/68" },
+    { "competition": "FA Youth Cup", "season": "1969/70" },
+    { "competition": "EFL Cup", "season": "1970/71" },
+    { "competition": "Anglo-Italian League Cup", "season": "1971" },
+    { "competition": "UEFA Europa League", "season": "1971/72" },
+    { "competition": "EFL Cup", "season": "1972/73" },
+    { "competition": "FA Cup", "season": "1980/81" },
+    { "competition": "FA Community Shield", "season": "1981/82" },
+    { "competition": "FA Cup", "season": "1981/82" },
+    { "competition": "UEFA Europa League", "season": "1983/84" },
+    { "competition": "FA Cup", "season": "1990/91" },
+    { "competition": "FA Community Shield", "season": "1991/92" },
+    { "competition": "EFL Cup", "season": "1998/99" },
+    { "competition": "EFL Cup", "season": "2007/08" },
+    { "competition": "Premier League Asia Trophy", "season": "2009" },
+    { "competition": "UEFA Europa League", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18741" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Sapientum",
+      "cloneShortName": "SPI",
+      "fictionalId": 157,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18741",
+      "id": 294,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tottenham_Hotspur_F.C.&oldid=1384483445",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tottenham_Hotspur_F.C.&oldid=1384483445",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

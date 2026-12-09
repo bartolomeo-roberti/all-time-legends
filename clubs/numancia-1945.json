@@ -1,0 +1,53 @@
+{
+  "name": "Numancia",
+  "fullName": "Club Deportivo Numancia",
+  "shortName": "NUM",
+  "country": "ESP",
+  "founded": "1945",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ca",
+        "socks": "#ff0000",
+        "description": "red, white trim; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#5b00bb",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, purple trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q12158" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Soria Silvestris",
+      "cloneShortName": "SOR",
+      "fictionalId": 979,
+      "foundedSource": "https://www.wikidata.org/wiki/Q12158",
+      "id": 1828,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Numancia&oldid=1381027180",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Numancia&oldid=1381027180",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Soria",
+      "latinCitySource": "latinized"
+    }
+  }
+}

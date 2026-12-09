@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Kees Rijvers", "given": "Kees", "family": "Rijvers" },
+  "born": "1926",
+  "nationality": "NED",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "fc-twente-1965", "from": 1966, "to": 1972 },
+      { "team": "psv-eindhoven-1913", "from": 1972, "to": 1980 },
+      { "teamName": "Beringen", "from": 1980, "to": 1981 },
+      { "team": "NED", "from": 1981, "to": 1984 },
+      { "team": "fc-twente-1965", "from": 1986, "to": 1989 },
+      { "team": "psv-eindhoven-1913", "from": 1994, "to": 1995 }
+    ],
+    "honours": [
+      { "team": "psv-eindhoven-1913", "competition": "KNVB Cup", "season": "1973/74" },
+      { "team": "psv-eindhoven-1913", "competition": "Eredivisie", "season": "1974/75" },
+      { "team": "psv-eindhoven-1913", "competition": "Eredivisie", "season": "1975/76" },
+      { "team": "psv-eindhoven-1913", "competition": "KNVB Cup", "season": "1975/76" },
+      { "team": "psv-eindhoven-1913", "competition": "Eredivisie", "season": "1977/78" },
+      { "team": "psv-eindhoven-1913", "competition": "UEFA Europa League", "season": "1977/78" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q955365" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Kees_Rijvers" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 171,
+        "sources": [
+          { "reference": "Q955365", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Kees_Rijvers", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple Eredivisie titles and KNVB Beker wins at PSV Eindhoven, plus a UEFA Cup victory."
+      },
+      "dnaCode": "KKJ",
+      "id": 11110
+    }
+  }
+}

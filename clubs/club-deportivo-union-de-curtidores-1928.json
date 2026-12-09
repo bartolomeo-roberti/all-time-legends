@@ -1,0 +1,52 @@
+{
+  "name": "Club Deportivo Unión de Curtidores",
+  "shortName": "CUR",
+  "country": "MEX",
+  "founded": "1928",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000066",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000066",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000066",
+        "socks": "#000066",
+        "description": "navy, white trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q428552" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Leonum Corticum",
+      "cloneShortName": "CRT",
+      "fictionalId": 1822,
+      "foundedSource": "https://www.wikidata.org/wiki/Q428552",
+      "id": 2757,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%B3n_de_Curtidores&oldid=1351192118",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%B3n_de_Curtidores&oldid=1351192118",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Leonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

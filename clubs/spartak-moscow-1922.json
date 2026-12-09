@@ -1,0 +1,95 @@
+{
+  "name": "Spartak Moscow",
+  "fullName": "Football Club Spartak Moscow",
+  "shortName": "SPM",
+  "country": "RUS",
+  "founded": "1922",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "ursus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f4000e",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white; red shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Soviet Cup", "season": "1946" },
+    { "competition": "Soviet Cup", "season": "1947" },
+    { "competition": "Soviet Cup", "season": "1950" },
+    { "competition": "Soviet Top League", "season": "1952" },
+    { "competition": "Soviet Top League", "season": "1953" },
+    { "competition": "Soviet Top League", "season": "1956" },
+    { "competition": "Soviet Cup", "season": "1958" },
+    { "competition": "Soviet Top League", "season": "1958" },
+    { "competition": "Soviet Top League", "season": "1962" },
+    { "competition": "Soviet Cup", "season": "1963" },
+    { "competition": "Soviet Cup", "season": "1965" },
+    { "competition": "Soviet Top League", "season": "1969" },
+    { "competition": "Soviet Cup", "season": "1971" },
+    { "competition": "Soviet Top League", "season": "1979" },
+    { "competition": "Soviet Top League", "season": "1987" },
+    { "competition": "Soviet Top League", "season": "1989" },
+    { "competition": "Russian Premier League", "season": "1992" },
+    { "competition": "Soviet Cup", "season": "1992" },
+    { "competition": "Commonwealth of Independent States Cup", "season": "1993" },
+    { "competition": "Russian Premier League", "season": "1993" },
+    { "competition": "Commonwealth of Independent States Cup", "season": "1994" },
+    { "competition": "Russian Cup (football)", "season": "1994" },
+    { "competition": "Russian Premier League", "season": "1994" },
+    { "competition": "Commonwealth of Independent States Cup", "season": "1995" },
+    { "competition": "Russian Premier League", "season": "1996" },
+    { "competition": "Russian Premier League", "season": "1997" },
+    { "competition": "Russian Cup (football)", "season": "1997/98" },
+    { "competition": "Russian Cup (football)", "season": "1998" },
+    { "competition": "Russian Premier League", "season": "1998" },
+    { "competition": "Commonwealth of Independent States Cup", "season": "1999" },
+    { "competition": "Russian Premier League", "season": "1999" },
+    { "competition": "Commonwealth of Independent States Cup", "season": "2000" },
+    { "competition": "Russian Premier League", "season": "2000" },
+    { "competition": "Commonwealth of Independent States Cup", "season": "2001" },
+    { "competition": "Russian Premier League", "season": "2001" },
+    { "competition": "Russian Cup (football)", "season": "2002/03" },
+    { "competition": "Russian Premier League", "season": "2016/17" },
+    { "competition": "Russian Super Cup", "season": "2017/18" },
+    { "competition": "Russian Cup (football)", "season": "2021/22" },
+    { "competition": "Russian Cup (football)", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q29112" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Moscua Glacialis",
+      "cloneShortName": "GLA",
+      "fictionalId": 260,
+      "foundedSource": "https://www.wikidata.org/wiki/Q29112",
+      "id": 425,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Spartak_Moscow&oldid=1383887514",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Spartak_Moscow&oldid=1383887514",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Moscua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

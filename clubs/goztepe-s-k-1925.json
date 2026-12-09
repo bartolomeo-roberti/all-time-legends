@@ -1,0 +1,51 @@
+{
+  "name": "Göztepe S.K.",
+  "fullName": "Göztepe Spor Kulübü",
+  "shortName": "GOZ",
+  "country": "TUR",
+  "founded": "1925",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-saltire", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#c51313",
+        "pattern": "halves",
+        "patternColour": "#ffde03",
+        "trim": "#ffde03",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and yellow halves, yellow trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#e2d740",
+        "socks": "#e2d740",
+        "description": "white; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Smyrna Aurea",
+      "cloneShortName": "SMY",
+      "fictionalId": 521,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1423118",
+      "id": 792,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=G%C3%B6ztepe_S.K.&oldid=1384515903",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=G%C3%B6ztepe_S.K.&oldid=1384515903",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Smyrna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

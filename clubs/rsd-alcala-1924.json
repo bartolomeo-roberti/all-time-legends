@@ -1,0 +1,50 @@
+{
+  "name": "RSD Alcalá",
+  "fullName": "Real Sociedad Deportiva Alcalá",
+  "shortName": "RSD",
+  "country": "ESP",
+  "founded": "1924",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#d72d30",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#1b223c",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffff00",
+        "socks": "#ffffff",
+        "description": "navy, white trim; yellow shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Complutum Novum",
+      "cloneShortName": "NOU",
+      "fictionalId": 1308,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2420558",
+      "id": 2185,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RSD_Alcal%C3%A1&oldid=1384094060",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RSD_Alcal%C3%A1&oldid=1384094060",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Complutum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

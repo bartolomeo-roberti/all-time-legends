@@ -1,0 +1,39 @@
+{
+  "name": "Västra Frölunda IF",
+  "fullName": "Västra Frölunda Idrottsförening",
+  "shortName": "VAF",
+  "country": "SWE",
+  "founded": "1930",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#01a42e",
+        "trim": "#ffffff",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "white and green vertical stripes; green shorts, green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gothoburgum Salinarum",
+      "cloneShortName": "GAC",
+      "fictionalId": 1017,
+      "foundedSource": "https://sv.wikipedia.org/w/index.php?title=V%C3%A4stra_Fr%C3%B6lunda_IF_Fotboll&oldid=59649290",
+      "id": 1876,
+      "kits": {
+        "home": {
+          "source": "https://sv.wikipedia.org/w/index.php?title=V%C3%A4stra_Fr%C3%B6lunda_IF_Fotboll&oldid=59649290",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gothoburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": { "known": "Gheorghe Popescu I", "given": "Gheorghe", "family": "Popescu" },
+  "born": "1919",
+  "nationality": "ROU",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "fcsb-1947", "from": 1951, "to": 1953 },
+      { "team": "ROU", "from": 1952, "to": 1953 },
+      { "team": "ROU", "from": 1955, "to": 1957 },
+      { "team": "fcsb-1947", "from": 1958, "to": 1960 },
+      { "team": "ROU", "from": 1961, "to": 1961 },
+      { "team": "fcsb-1947", "from": 1962, "to": 1962 },
+      { "team": "ROU", "from": 1962, "to": 1962 }
+    ],
+    "honours": [
+      { "team": "fcsb-1947", "competition": "Cupa României", "season": "1951" },
+      { "team": "fcsb-1947", "competition": "Liga I", "season": "1951" },
+      { "team": "fcsb-1947", "competition": "Cupa României", "season": "1952" },
+      { "team": "fcsb-1947", "competition": "Liga I", "season": "1952" },
+      { "team": "fcsb-1947", "competition": "Liga I", "season": "1953" },
+      { "team": "fcsb-1947", "competition": "Liga I", "season": "1959/60" },
+      { "team": "fcsb-1947", "competition": "Cupa României", "season": "1961/62" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q512779" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Gheorghe_Popescu_(footballer,_born_1919)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 561,
+        "sources": [
+          { "reference": "Q512779", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Gheorghe_Popescu_(footballer,_born_1919)", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Divizia A titles and Cupa României with Steaua București, marking a successful but domestically confined coaching career."
+      },
+      "dnaCode": "OEU",
+      "id": 11367,
+      "lookPhotoDate": "1940",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Gheorghe_Popescu_1940.jpg"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Matsumoto Yamaga FC",
+  "shortName": "MYF",
+  "country": "JPN",
+  "founded": "2004",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#177459",
+        "pattern": "plain",
+        "trim": "#181818",
+        "shorts": "#ffffff",
+        "socks": "#008130",
+        "description": "dark teal, black trim; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#e8e8e8",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "J2 League", "season": "2018" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Matsumotum Silvarum",
+      "cloneShortName": "MTS",
+      "fictionalId": 1379,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1145693",
+      "id": 2257,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Matsumoto_Yamaga_FC&oldid=1383717601",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Matsumoto_Yamaga_FC&oldid=1383717601",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Matsumotum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Fortuna Düsseldorf",
+  "shortName": "FDU",
+  "country": "GER",
+  "founded": "1895",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#edb4b4",
+        "shorts": "#b00000",
+        "socks": "#b00000",
+        "description": "white, pink trim; dark red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#dd0000",
+        "shorts": "#ffffff",
+        "socks": "#dd0000",
+        "description": "white, red trim; white shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "UEFA Intertoto Cup", "season": "1967" },
+    { "competition": "DFB-Pokal", "season": "1978/79" },
+    { "competition": "DFB-Pokal", "season": "1979/80" },
+    { "competition": "UEFA Intertoto Cup", "season": "1986" },
+    { "competition": "Oberliga Nordrhein", "season": "1993/94" },
+    { "competition": "2. Bundesliga", "season": "2017/18" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q151747" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dusseldorpium Rheni",
+      "cloneShortName": "RHI",
+      "fictionalId": 386,
+      "foundedSource": "https://www.wikidata.org/wiki/Q151747",
+      "id": 606,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fortuna_D%C3%BCsseldorf&oldid=1380879303",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fortuna_D%C3%BCsseldorf&oldid=1380879303",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dusseldorpium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

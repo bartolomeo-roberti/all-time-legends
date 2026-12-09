@@ -1,0 +1,68 @@
+{
+  "name": "AIK Fotboll",
+  "fullName": "Allmänna Idrottsklubben Fotboll",
+  "shortName": "AIK",
+  "country": "SWE",
+  "founded": "1896",
+  "colours": { "primary": "#1b1712", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f2f2f2",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Svenska Cupen", "season": "1949" },
+    { "competition": "Svenska Cupen", "season": "1950" },
+    { "competition": "Allsvenskan", "season": "1992" },
+    { "competition": "List of Swedish football champions", "season": "1992" },
+    { "competition": "Svenska Cupen", "season": "1995/96" },
+    { "competition": "Svenska Cupen", "season": "1996/97" },
+    { "competition": "Allsvenskan", "season": "1998" },
+    { "competition": "Svenska Cupen", "season": "1998/99" },
+    { "competition": "Svenska Cupen", "season": "1999" },
+    { "competition": "Superettan", "season": "2005" },
+    { "competition": "Allsvenskan", "season": "2009" },
+    { "competition": "Svenska Supercupen", "season": "2010" },
+    { "competition": "Allsvenskan", "season": "2018" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q221602" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Holmia Insulae",
+      "cloneShortName": "IAE",
+      "fictionalId": 255,
+      "foundedSource": "https://www.wikidata.org/wiki/Q221602",
+      "id": 416,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AIK_Fotboll&oldid=1378340013",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AIK_Fotboll&oldid=1378340013",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Holmia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Bolton",
+  "fullName": "Bolton Wanderers Football Club",
+  "shortName": "BWN",
+  "country": "ENG",
+  "founded": "1874",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "quarterly", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#601937",
+        "pattern": "plain",
+        "trim": "#cfab5d",
+        "shorts": "#000000",
+        "socks": "#800000",
+        "description": "maroon, gold trim; black shorts, dark red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League War Cup", "season": "1944/45" },
+    { "competition": "FA Cup", "season": "1957/58" },
+    { "competition": "FA Community Shield", "season": "1958/59" },
+    { "competition": "Football League Second Division", "season": "1977/78" },
+    { "competition": "Football League First Division", "season": "1994/95" },
+    { "competition": "EFL Championship play-offs", "season": "1995" },
+    { "competition": "Football League First Division", "season": "1996/97" },
+    { "competition": "Football League First Division", "season": "2000/01" },
+    { "competition": "EFL Championship play-offs", "season": "2001" },
+    { "competition": "Premier League Asia Trophy", "season": "2005" },
+    { "competition": "Scottish Championship", "season": "2016/17" },
+    { "competition": "EFL Trophy", "season": "2022/23" },
+    { "competition": "Scottish Championship", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19451" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Boltonium Textorum",
+      "cloneShortName": "BOL",
+      "fictionalId": 119,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19451",
+      "id": 227,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bolton_Wanderers_F.C.&oldid=1383709848",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bolton_Wanderers_F.C.&oldid=1383709848",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Boltonium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

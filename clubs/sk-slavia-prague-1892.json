@@ -1,0 +1,99 @@
+{
+  "name": "SK Slavia Prague",
+  "fullName": "Sportovní Klub Slavia Praha",
+  "shortName": "SLP",
+  "country": "CZE",
+  "founded": "1892",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "halves",
+        "patternColour": "#ffffff",
+        "trim": "#000071",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red and white halves, navy trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ff4224",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, orange trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czech First League", "season": "1925" },
+    { "competition": "Czechoslovak First League", "season": "1925" },
+    { "competition": "Czech First League", "season": "1928/29" },
+    { "competition": "Czechoslovak First League", "season": "1928/29" },
+    { "competition": "Czech First League", "season": "1929/30" },
+    { "competition": "Czechoslovak First League", "season": "1929/30" },
+    { "competition": "Czech First League", "season": "1930/31" },
+    { "competition": "Czechoslovak First League", "season": "1930/31" },
+    { "competition": "Czech First League", "season": "1932/33" },
+    { "competition": "Czechoslovak First League", "season": "1932/33" },
+    { "competition": "Czech First League", "season": "1933/34" },
+    { "competition": "Czechoslovak First League", "season": "1933/34" },
+    { "competition": "Czech First League", "season": "1934/35" },
+    { "competition": "Czechoslovak First League", "season": "1934/35" },
+    { "competition": "Czech First League", "season": "1936/37" },
+    { "competition": "Czechoslovak First League", "season": "1936/37" },
+    { "competition": "Mitropa Cup", "season": "1938" },
+    { "competition": "Czechoslovak First League", "season": "1939/40" },
+    { "competition": "Czechoslovak Cup", "season": "1940/41" },
+    { "competition": "Czechoslovak First League", "season": "1940/41" },
+    { "competition": "Czechoslovak Cup", "season": "1941/42" },
+    { "competition": "Czechoslovak First League", "season": "1941/42" },
+    { "competition": "Czechoslovak First League", "season": "1942/43" },
+    { "competition": "Czechoslovak Cup", "season": "1944/45" },
+    { "competition": "Czechoslovak First League", "season": "1946/47" },
+    { "competition": "Czechoslovak First League", "season": "1948" },
+    { "competition": "Czech First League", "season": "1995/96" },
+    { "competition": "Czech Cup", "season": "1996/97" },
+    { "competition": "Czech Cup", "season": "1998/99" },
+    { "competition": "Czech Cup", "season": "2001/02" },
+    { "competition": "Czech First League", "season": "2007/08" },
+    { "competition": "Czech First League", "season": "2008/09" },
+    { "competition": "Czech First League", "season": "2016/17" },
+    { "competition": "Czech Cup", "season": "2017/18" },
+    { "competition": "Czech Cup", "season": "2018/19" },
+    { "competition": "Czech First League", "season": "2018/19" },
+    { "competition": "Czech First League", "season": "2019/20" },
+    { "competition": "Czech-Slovak Supercup", "season": "2019/20" },
+    { "competition": "Czech Cup", "season": "2020/21" },
+    { "competition": "Czech First League", "season": "2020/21" },
+    { "competition": "Czech Cup", "season": "2022/23" },
+    { "competition": "Czech First League", "season": "2024/25" },
+    { "competition": "Czech First League", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q194393" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Praga Nocturna",
+      "cloneShortName": "NOC",
+      "fictionalId": 287,
+      "foundedSource": "https://www.wikidata.org/wiki/Q194393",
+      "id": 461,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SK_Slavia_Prague&oldid=1384383549",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SK_Slavia_Prague&oldid=1384383549",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Praga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

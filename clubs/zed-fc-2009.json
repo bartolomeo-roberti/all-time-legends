@@ -1,0 +1,50 @@
+{
+  "name": "ZED FC",
+  "fullName": "ZED Football Club",
+  "shortName": "ZED",
+  "country": "EGY",
+  "founded": "2009",
+  "colours": { "primary": "#1b1712", "secondary": "#50b04a" },
+  "crest": { "partition": "bordure", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#04913e",
+        "pattern": "plain",
+        "trim": "#04913e",
+        "shorts": "#ffffff",
+        "socks": "#04913e",
+        "description": "green; white shorts, green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cairus Aegyptia",
+      "cloneShortName": "AEG",
+      "fictionalId": 1223,
+      "foundedSource": "https://www.wikidata.org/wiki/Q22929915",
+      "id": 2100,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ZED_FC&oldid=1376196489",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ZED_FC&oldid=1376196489",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cairus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

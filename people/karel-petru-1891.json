@@ -1,0 +1,55 @@
+{
+  "name": { "known": "Karel Petrů", "given": "Karel", "family": "Petrů" },
+  "born": "1891",
+  "nationality": "TCH",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 194,
+    "characteristics": { "discipline": 1, "reading": 2, "developing": -2, "motivating": 2 },
+    "spells": [
+      { "team": "TCH" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1360765" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Karel_Petrů" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "The available record shows a compact, successful national team campaign rather than clear evidence of exceptional control or disciplinary management.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Czechoslovakia’s run to the 1934 World Cup final indicates he could handle knockout matches well, but there is no detailed match-by-match evidence of standout tactical adjustments.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "There is no record of Petrů bringing through notable young players in the national team setup, and his best-documented success was with an already assembled Czechoslovakia side at the 1934 World Cup.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Czechoslovakia to the 1934 FIFA World Cup final, a major overachievement that suggests strong squad motivation and collective belief.",
+            "source": "editor"
+          }
+        ],
+        "id": 229,
+        "sources": [
+          { "reference": "Q1360765", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Karel_Petrů", "type": "wikipedia" }
+        ],
+        "starsReason": "Led Czechoslovakia to the World Cup final in 1934, a major achievement despite no recorded club career or other honours."
+      },
+      "dnaCode": "EEU",
+      "id": 11152,
+      "lookPhotoDate": "1927",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Album_representant%C5%AF_v%C5%A1ech_obor%C5%AF_ve%C5%99ejn%C3%A9ho_%C5%BEivota_%C4%8Deskoslovensk%C3%A9ho_-_Karel_Petr%C5%AF.jpg"
+    }
+  }
+}

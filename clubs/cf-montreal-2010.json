@@ -1,0 +1,60 @@
+{
+  "name": "CF Montréal",
+  "fullName": "Club de Foot Montréal",
+  "shortName": "MAB",
+  "country": "CAN",
+  "founded": "2010",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#101010",
+        "trim": "#0000ff",
+        "shorts": "#000000",
+        "socks": "#0000ff",
+        "description": "blue and black vertical stripes; black shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#1655bd",
+        "shorts": "#1859c6",
+        "socks": "#1859c6",
+        "description": "white, royal blue trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Canadian Championship", "season": "2013" },
+    { "competition": "Canadian Championship", "season": "2014" },
+    { "competition": "Canadian Championship", "season": "2019" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q167615" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mons Regius Regalis",
+      "cloneShortName": "MOR",
+      "fictionalId": 879,
+      "foundedSource": "https://www.wikidata.org/wiki/Q167615",
+      "id": 1652,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CF_Montr%C3%A9al&oldid=1384733074",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CF_Montr%C3%A9al&oldid=1384733074",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mons Regius",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "FC Dallas",
+  "fullName": "Football Club Dallas",
+  "shortName": "DLL",
+  "country": "USA",
+  "founded": "1995",
+  "colours": { "primary": "#dc3a2c", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-pale", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#be1d2d",
+        "pattern": "hoops",
+        "patternColour": "#000d56",
+        "trim": "#be1d2d",
+        "shorts": "#000d56",
+        "socks": "#be1d2d",
+        "description": "dark red and navy hoops; navy shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#e9fbff",
+        "pattern": "plain",
+        "trim": "#e9fbff",
+        "shorts": "#e9fbff",
+        "socks": "#e9fbff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Supporters' Shield", "season": "2016" },
+    { "competition": "U.S. Open Cup", "season": "2016" },
+    { "competition": "MLS Next Pro", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q642291" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dallasium Fervidum",
+      "cloneShortName": "DAH",
+      "fictionalId": 1005,
+      "foundedSource": "https://www.wikidata.org/wiki/Q642291",
+      "id": 1860,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dallas&oldid=1384435953",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dallas&oldid=1384435953",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dallasium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

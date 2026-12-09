@@ -1,0 +1,56 @@
+{
+  "name": { "known": "Milorad Pavić", "given": "Milorad", "family": "Pavić" },
+  "born": "1921",
+  "nationality": "SCG",
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "team": "crvena-zvezda-1945", "from": 1957, "to": 1964 },
+      { "team": "standard-liege-1898", "from": 1964, "to": 1967 },
+      { "team": "club-brugge-k-v-1891", "from": 1968, "to": 1969 },
+      { "teamName": "RFC Liège", "from": 1969, "to": 1971 },
+      { "team": "athletic-bilbao-1898", "from": 1972, "to": 1974 },
+      { "team": "s-l-benfica-1904", "from": 1974, "to": 1975 },
+      { "teamName": "CD Málaga", "from": 1975, "to": 1977 },
+      { "teamName": "Rouen", "from": 1977, "to": 1978 },
+      { "team": "sporting-cp-1906", "from": 1978, "to": 1979 },
+      { "team": "fk-vojvodina-1914", "from": 1979, "to": 1979 },
+      { "team": "rc-celta-de-vigo-1923", "from": 1980, "to": 1983 },
+      { "team": "rcd-espanyol-de-barcelona-1900", "from": 1983, "to": 1984 },
+      { "team": "standard-liege-1898", "from": 1985, "to": 1988 }
+    ],
+    "honours": [
+      { "team": "standard-liege-1898", "competition": "Belgian Cup", "season": "1965/66" },
+      { "team": "standard-liege-1898", "competition": "Belgian Cup", "season": "1966/67" },
+      { "team": "athletic-bilbao-1898", "competition": "Copa del Rey", "season": "1972/73" },
+      { "team": "s-l-benfica-1904", "competition": "Primeira Liga", "season": "1974/75" },
+      { "team": "rc-celta-de-vigo-1923", "competition": "Segunda División", "season": "1981/82" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q712841" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Milorad_Pavić_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "The press also described him as a Gentleman in Iron Gloves.",
+            "source": "https://en.wikipedia.org/wiki/Milorad_Pavi%C4%87_(footballer)"
+          }
+        ],
+        "id": 665,
+        "sources": [
+          { "reference": "Q712841", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Milorad_Pavić_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple national titles and cups, including three Yugoslav First League titles and two Yugoslav Cups with Red Star Belgrade, and additional domestic cups in Belgium and Spain."
+      },
+      "dnaCode": "IOP",
+      "id": 11443
+    }
+  }
+}

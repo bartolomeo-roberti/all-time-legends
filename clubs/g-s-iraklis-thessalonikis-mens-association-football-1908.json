@@ -1,0 +1,58 @@
+{
+  "name": "G.S. Iraklis Thessalonikis (men's association football)",
+  "fullName": "Gymnastikos Syllogos Iraklis Thessalonikis",
+  "shortName": "GSI",
+  "country": "GRE",
+  "founded": "1908",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000066",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#000066",
+        "shorts": "#000066",
+        "socks": "#000066",
+        "description": "navy and white vertical stripes; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000080",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Greek Football Cup", "season": "1975/76" },
+    { "competition": "Balkans Cup", "season": "1985" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q592241" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Thessalonica Erythraea",
+      "cloneShortName": "ERY",
+      "fictionalId": 781,
+      "foundedSource": "https://www.wikidata.org/wiki/Q592241",
+      "id": 1182,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Iraklis_F.C._(Thessaloniki)&oldid=1382073495",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Iraklis_F.C._(Thessaloniki)&oldid=1382073495",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Thessalonica",
+      "latinCitySource": "la-label"
+    }
+  }
+}

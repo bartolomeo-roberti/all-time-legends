@@ -1,0 +1,50 @@
+{
+  "name": "Cambridge United F.C.",
+  "fullName": "Cambridge United Football Club",
+  "shortName": "CAM",
+  "country": "ENG",
+  "founded": "1912",
+  "colours": { "primary": "#efe6d4", "secondary": "#ecc42a" },
+  "crest": { "partition": "bordure", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#faa419",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "amber, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ace9fc",
+        "pattern": "plain",
+        "trim": "#131430",
+        "shorts": "#ace9fc",
+        "socks": "#ace9fc",
+        "description": "light blue, black trim; light blue shorts, light blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cantabrigia Docta",
+      "cloneShortName": "DTA",
+      "fictionalId": 1147,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18509",
+      "id": 2019,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cambridge_United_F.C.&oldid=1380192599",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cambridge_United_F.C.&oldid=1380192599",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cantabrigia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

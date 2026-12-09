@@ -1,0 +1,57 @@
+{
+  "name": "Sønderjyske Fodbold",
+  "fullName": "SønderjyskE Fodbold",
+  "shortName": "NDE",
+  "country": "DEN",
+  "founded": "2004",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#a3d9f8",
+        "pattern": "plain",
+        "trim": "#000071",
+        "shorts": "#ffffff",
+        "socks": "#a3d9f8",
+        "description": "light blue, navy trim; white shorts, light blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Danish 1st Division", "season": "2004/05" },
+    { "competition": "Danish Cup", "season": "2019/20" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q3511548" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Haderslevum Aquarum",
+      "cloneShortName": "QRM",
+      "fictionalId": 552,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3511548",
+      "id": 834,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S%C3%B8nderjyske_Fodbold&oldid=1384182673",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S%C3%B8nderjyske_Fodbold&oldid=1384182673",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Haderslevum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

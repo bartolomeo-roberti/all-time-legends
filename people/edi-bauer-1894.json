@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Edi Bauer", "given": "Edi", "family": "Bauer" },
+  "born": "1894",
+  "nationality": "AUT",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "rapid-wien-1899", "from": 1926, "to": 1936 },
+      { "team": "rapid-bucuresti-1923", "from": 1937, "to": 1938 },
+      { "teamName": "SV Polizei Hamburg", "from": 1938, "to": 1939 },
+      { "team": "AUT", "from": 1945, "to": 1948 }
+    ],
+    "honours": [
+      { "team": "rapid-wien-1899", "competition": "Austrian Cup", "season": "1927" },
+      { "team": "rapid-wien-1899", "competition": "Austrian Football Bundesliga", "season": "1928/29" },
+      { "team": "rapid-wien-1899", "competition": "Austrian Football Bundesliga", "season": "1929/30" },
+      { "team": "rapid-wien-1899", "competition": "Austrian Football Bundesliga", "season": "1934/35" },
+      { "team": "rapid-bucuresti-1923", "competition": "Cupa României", "season": "1936/37" },
+      { "team": "rapid-bucuresti-1923", "competition": "Cupa României", "season": "1937/38" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q686732" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Edi_Bauer" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 650,
+        "sources": [
+          { "reference": "Q686732", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Edi_Bauer", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles and domestic cups at Rapid Wien and Rapid București."
+      },
+      "dnaCode": "EUE",
+      "id": 11433
+    }
+  }
+}

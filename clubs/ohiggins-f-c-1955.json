@@ -1,0 +1,54 @@
+{
+  "name": "O'Higgins F.C.",
+  "fullName": "O'Higgins Fútbol Club",
+  "shortName": "OHF",
+  "country": "CHI",
+  "founded": "1955",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "hasta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#7bc7ff",
+        "pattern": "plain",
+        "trim": "#7bc7ff",
+        "shorts": "#83ccf9",
+        "socks": "#83ccf9",
+        "description": "sky blue; sky blue shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#f0d600",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#f0d600",
+        "description": "yellow, black trim; black shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga de Primera", "season": "2014" },
+    { "competition": "Supercopa de Chile", "season": "2014/15" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rancagua Aurifodinae",
+      "cloneShortName": "RFD",
+      "fictionalId": 717,
+      "foundedSource": "https://www.wikidata.org/wiki/Q719722",
+      "id": 1083,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=O'Higgins_F.C.&oldid=1382136711",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=O'Higgins_F.C.&oldid=1382136711",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rancagua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

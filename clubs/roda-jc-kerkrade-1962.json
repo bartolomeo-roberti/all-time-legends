@@ -1,0 +1,58 @@
+{
+  "name": "Roda JC Kerkrade",
+  "shortName": "ROJ",
+  "country": "NED",
+  "founded": "1962",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffcc00",
+        "pattern": "plain",
+        "trim": "#ffcc00",
+        "shorts": "#000000",
+        "socks": "#e1ad00",
+        "description": "yellow; black shorts, amber socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#999999",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and grey hoops; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "KNVB Cup", "season": "1996/97" },
+    { "competition": "KNVB Cup", "season": "1999/00" },
+    { "competition": "Ligakupa", "season": "2013/14" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q24719" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Roda Ecclesiae Carbonaria",
+      "cloneShortName": "ROD",
+      "fictionalId": 888,
+      "foundedSource": "https://www.wikidata.org/wiki/Q24719",
+      "id": 1666,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Roda_JC_Kerkrade&oldid=1379034110",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Roda_JC_Kerkrade&oldid=1379034110",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Roda Ecclesiae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

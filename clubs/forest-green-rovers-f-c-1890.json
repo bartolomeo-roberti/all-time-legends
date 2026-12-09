@@ -1,0 +1,51 @@
+{
+  "name": "Forest Green Rovers F.C.",
+  "fullName": "Forest Green Rovers Football Club",
+  "shortName": "FGR",
+  "country": "ENG",
+  "founded": "1890",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#afff2f",
+        "trim": "#afff2f",
+        "shorts": "#afff2f",
+        "socks": "#afff2f",
+        "description": "black and lime vertical stripes, lime trim; lime shorts, lime socks"
+      },
+      "away": {
+        "shirt": "#ff1493",
+        "pattern": "plain",
+        "trim": "#ff1493",
+        "shorts": "#ff1493",
+        "socks": "#ff1493",
+        "description": "magenta; magenta shorts, magenta socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nailsvorthum Fullonum",
+      "cloneShortName": "NLS",
+      "fictionalId": 1219,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18512",
+      "id": 2096,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Forest_Green_Rovers_F.C.&oldid=1383955279",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Forest_Green_Rovers_F.C.&oldid=1383955279",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nailsvorthum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Otero", "given": "Juan", "family": "Otero", "full": "Juan Ferney Otero Tovar" },
+  "born": "1995",
+  "nationality": "COL",
+  "appearance": { "height": 179, "hairStyle": "crest", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2020,
+    "mainClub": "amiens-sc-1901",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Winger known for explosive pace and dribbling in wide areas; 2010s-present.",
+    "careerSummary": "Emerged at Deportes Tolima; peak at Junior (2017-19); journeyman striker across 6+ Colombian clubs.",
+    "career": [
+      { "season": "2014", "club": "fortaleza-futbol-club-2010", "apps": 6, "goals": 0 },
+      { "season": "2015", "club": "fortaleza-futbol-club-2010", "apps": 12, "goals": 5 },
+      { "season": "2016", "club": "fortaleza-futbol-club-2010", "apps": 18, "goals": 3 },
+      { "season": "2016/17", "club": "estudiantes-1905", "apps": 12, "goals": 2 },
+      { "season": "2017/18", "club": "estudiantes-1905", "apps": 8, "goals": 2 },
+      { "season": "2018/19", "club": "amiens-sc-1901" },
+      { "season": "2019/20", "club": "amiens-sc-1901" },
+      { "season": "2021/22", "club": "santos-laguna-1982" },
+      { "season": "2022/23", "club": "sporting-de-gijon-1905" },
+      { "season": "2022/23", "club": "club-america-1916" }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "squad": "U20", "from": 2015, "to": 2015 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q19560481" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "OTE",
+      "id": 7036,
+      "lookPhotoDate": "2017-05-17",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Juan_Ferney_Otero.jpg",
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "from": 2015, "rows": 1, "team": "Colombia U20", "to": 2015 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 18, "club": "fortaleza-futbol-club-2010", "from": 2014, "goals": 5, "to": 2014 },
+          { "club": "deportivo-fabril-1906", "from": 2015, "to": 2016 },
+          { "club": "estudiantes-1905", "from": 2017, "to": 2018 },
+          { "club": "amiens-sc-1901", "from": 2018, "to": 2020 },
+          { "club": "santos-laguna-1982", "from": 2021, "to": 2022 },
+          { "club": "sporting-de-gijon-1905", "from": 2022 },
+          { "club": "club-america-1916", "from": 2022 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Al-Sinaa",
+  "fullName": "Al-Sinaa Sports Club",
+  "shortName": "SIN",
+  "country": "IRQ",
+  "founded": "1974",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-saltire", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0033ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0033ff",
+        "socks": "#ffffff",
+        "description": "blue, white trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bagdatum Babylonis",
+      "cloneShortName": "BBY",
+      "fictionalId": 1214,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2154627",
+      "id": 2090,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Sinaa_SC&oldid=1330680137",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Sinaa_SC&oldid=1330680137",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bagdatum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

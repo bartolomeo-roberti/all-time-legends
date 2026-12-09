@@ -1,0 +1,50 @@
+{
+  "name": "CD Universidad San Martín",
+  "fullName": "Club Deportivo Universidad San Martín",
+  "shortName": "UNS",
+  "country": "PER",
+  "founded": "2004",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0c1732",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0c1732",
+        "pattern": "plain",
+        "trim": "#ff0019",
+        "shorts": "#0c1732",
+        "socks": "#0c1732",
+        "description": "black, red trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lima Piscium",
+      "cloneShortName": "PIM",
+      "fictionalId": 728,
+      "foundedSource": "https://www.wikidata.org/wiki/Q602582",
+      "id": 1102,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Deportivo_Universidad_de_San_Mart%C3%ADn_de_Porres&oldid=1361146578",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Deportivo_Universidad_de_San_Mart%C3%ADn_de_Porres&oldid=1361146578",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lima",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "FC Vihren Sandanski",
+  "fullName": "Football Club Vihren Sandanski",
+  "shortName": "VIH",
+  "country": "BUL",
+  "founded": "1925",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#2c9656",
+        "pattern": "plain",
+        "trim": "#2c9656",
+        "shorts": "#2c9656",
+        "socks": "#2c9656",
+        "description": "green; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#289728",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Desudava Fumosa",
+      "cloneShortName": "FSA",
+      "fictionalId": 1083,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1325004",
+      "id": 1951,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OFK_Vihren_Sandanski&oldid=1379085228",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OFK_Vihren_Sandanski&oldid=1379085228",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Desudava",
+      "latinCitySource": "la-label"
+    }
+  }
+}

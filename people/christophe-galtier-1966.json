@@ -1,0 +1,57 @@
+{
+  "name": { "known": "Christophe Galtier", "given": "Christophe", "family": "Galtier" },
+  "born": "1966",
+  "nationality": "FRA",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "pressing": 5, "passingStyle": 5 },
+    "spells": [
+      { "team": "saint-etienne-1919", "from": 2009, "to": 2017 },
+      { "team": "lille-osc-1944", "from": 2017, "to": 2021 },
+      { "team": "nice-1904", "from": 2021, "to": 2022 },
+      { "team": "paris-saint-germain-1970", "from": 2022, "to": 2023 },
+      { "team": "al-duhail-sc-2009", "from": 2023, "to": 2025 },
+      { "team": "neom-1950", "from": 2025 }
+    ],
+    "honours": [
+      { "team": "saint-etienne-1919", "competition": "Coupe de la Ligue", "season": "2012/13" },
+      { "team": "lille-osc-1944", "competition": "Ligue 1", "season": "2020/21" },
+      { "team": "paris-saint-germain-1970", "competition": "Ligue 1", "season": "2022/23" },
+      { "team": "paris-saint-germain-1970", "competition": "Trophée des Champions", "season": "2022/23" },
+      { "team": "al-duhail-sc-2009", "competition": "QSL Cup", "season": "2024/25" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q129023" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Christophe_Galtier" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "pressing",
+            "quote": "Le sue squadre fanno ampio uso delle verticalizzazioni, sono compatte e tendono a costruire il gioco partendo dal portiere; in fase di non possesso, invece, prediligono il pressing alto e la marcatura a uomo.",
+            "source": "https://it.wikipedia.org/wiki/Christophe_Galtier"
+          },
+          {
+            "kind": "passingStyle",
+            "quote": "Le sue squadre fanno ampio uso delle verticalizzazioni, sono compatte e tendono a costruire il gioco partendo dal portiere; in fase di non possesso, invece, prediligono il pressing alto e la marcatura a uomo.",
+            "source": "https://it.wikipedia.org/wiki/Christophe_Galtier"
+          }
+        ],
+        "id": 215,
+        "sources": [
+          { "reference": "Q129023", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Christophe_Galtier", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Ligue 1 title (Lille) and Coupe de la Ligue (Saint-Étienne), plus success in Qatar."
+      },
+      "dnaCode": "CAT",
+      "id": 11143,
+      "lookPhotoDate": "2023-12-04",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Christophe_Galtier_with_Al_Duhail.jpg"
+    }
+  }
+}

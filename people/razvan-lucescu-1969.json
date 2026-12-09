@@ -1,0 +1,73 @@
+{
+  "name": { "known": "Răzvan Lucescu", "given": "Răzvan", "family": "Lucescu" },
+  "born": "1969",
+  "nationality": "ROU",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 156,
+    "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 1 },
+    "spells": [
+      { "teamName": "Brașov", "from": 2004, "to": 2004 },
+      { "team": "rapid-bucuresti-1923", "from": 2004, "to": 2007 },
+      { "teamName": "Brașov", "from": 2007, "to": 2009 },
+      { "team": "ROU", "from": 2009, "to": 2011 },
+      { "team": "rapid-bucuresti-1923", "from": 2011, "to": 2012 },
+      { "teamName": "El Jaish", "from": 2012, "to": 2014 },
+      { "team": "fc-ploiesti-1924", "from": 2014, "to": 2014 },
+      { "team": "xanthi-f-c-1967", "from": 2014, "to": 2017 },
+      { "team": "paok-fc-1926", "from": 2017, "to": 2019 },
+      { "team": "al-hilal-club-1957", "from": 2019, "to": 2021 },
+      { "team": "paok-fc-1926", "from": 2021, "to": 2026 },
+      { "teamName": "Al Sadd", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "paok-fc-1926", "competition": "Super League Greece", "season": "2018/19" },
+      { "team": "al-hilal-club-1957", "competition": "AFC Champions League Elite", "season": "2019" },
+      { "team": "al-hilal-club-1957", "competition": "King's Cup (Saudi Arabia)", "season": "2019/20" },
+      { "team": "al-hilal-club-1957", "competition": "Saudi Pro League", "season": "2019/20" },
+      { "team": "paok-fc-1926", "competition": "Super League Greece", "season": "2023/24" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q464684" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Răzvan_Lucescu" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His teams were typically well-organized and hard to beat, especially PAOK and Al Hilal, but his record does not mark him out as an extreme disciplinarian like the very strictest elite managers.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "At PAOK and Al Hilal he repeatedly sustained strong results over long runs, including a 73.91% win rate in his first PAOK spell, which points to good in-game adjustment and opponent management.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He did not become known for producing elite youth talent, though his early work at Xanthi and later at PAOK showed he could integrate and improve younger squad players into competitive first teams.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led PAOK to the 2018–19 Greek Super League title and cup double and later delivered major success at Al Hilal, showing repeated ability to raise a squad’s ceiling.",
+            "source": "editor"
+          }
+        ],
+        "id": 528,
+        "sources": [
+          { "reference": "Q464684", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Răzvan_Lucescu", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Greek Super League titles, an AFC Champions League, and domestic trophies in Saudi Arabia and Qatar, with a long career in top divisions across Europe and Asia."
+      },
+      "dnaCode": "RUU",
+      "id": 11346,
+      "lookPhotoDate": "2018-08-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:R%C4%83zvan_Lucescu_(cropped).jpg"
+    }
+  }
+}

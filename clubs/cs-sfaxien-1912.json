@@ -1,0 +1,56 @@
+{
+  "name": "CS Sfaxien",
+  "fullName": "Club Sportif Sfaxien",
+  "shortName": "SFA",
+  "country": "TUN",
+  "founded": "1912",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and white vertical stripes, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#fff300",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and white vertical stripes, yellow trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "CAF Confederation Cup", "season": "2008" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sfaxum Salinae",
+      "cloneShortName": "SFA",
+      "fictionalId": 1212,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1024482",
+      "id": 2088,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CS_Sfaxien&oldid=1381903119",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CS_Sfaxien&oldid=1381903119",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        }
+      },
+      "latinCity": "Sfaxum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

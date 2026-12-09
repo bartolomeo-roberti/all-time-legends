@@ -1,0 +1,50 @@
+{
+  "name": "CD Condal",
+  "fullName": "Club Deportivo Condal",
+  "shortName": "CDC",
+  "country": "ESP",
+  "founded": "1934",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barcino Latina",
+      "cloneShortName": "LAT",
+      "fictionalId": 1414,
+      "foundedSource": "https://www.wikidata.org/wiki/Q856083",
+      "id": 2300,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Condal&oldid=1376715187",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Condal&oldid=1376715187",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barcino",
+      "latinCitySource": "la-label"
+    }
+  }
+}

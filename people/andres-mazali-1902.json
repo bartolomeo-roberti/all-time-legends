@@ -1,0 +1,168 @@
+{
+  "name": { "known": "Andrés Mazali", "given": "Andrés", "family": "Mazali", "full": "Andrés Mazali Gini" },
+  "born": "1902",
+  "nationality": "URU",
+  "appearance": {
+    "height": 172,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Short even by 1920s standards for a goalkeeper; compensated with acrobatic diving ability that directly inspired his famous nickname El Buzo (The Diver)."
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1928,
+    "mainClub": "nacional-1899",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 232,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 232,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 232,
+        "flair": 61,
+        "determination": 232,
+        "aggression": 137,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 137,
+        "offTheBall": 99,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 232,
+        "parrying": 232,
+        "aerialCommand": 213,
+        "oneOnOnes": 232,
+        "gkPositioning": 232,
+        "distribution": 175,
+        "sweeping": 175,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "playingStyle": "Agile, acrobatic goalkeeper known for sharp reflexes and diving athleticism. Compensates for modest stature with excellent agility and flexibility.",
+    "careerSummary": "Uruguay's leading goalkeeper through the Olympic era, Mazali won back-to-back Olympic gold in 1924 and 1928 with Nacional. Expelled from the 1930 World Cup squad for breaking curfew, denying him a place in history.",
+    "career": [
+      { "season": "1919", "club": "nacional-1899" },
+      { "season": "1920", "club": "nacional-1899" },
+      { "season": "1921", "club": "nacional-1899" },
+      { "season": "1922", "club": "nacional-1899" },
+      { "season": "1923", "club": "nacional-1899" },
+      { "season": "1924", "club": "nacional-1899" },
+      { "season": "1925", "club": "nacional-1899" },
+      { "season": "1926", "club": "nacional-1899" },
+      { "season": "1927", "club": "nacional-1899" },
+      { "season": "1928", "club": "nacional-1899" },
+      { "season": "1929", "club": "nacional-1899" },
+      { "season": "1930", "club": "nacional-1899" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1924, "to": 1924 },
+      { "team": "URU", "from": 1925, "to": 1925 },
+      { "team": "URU", "from": 1926, "to": 1926 },
+      { "team": "URU", "from": 1927, "to": 1927 },
+      { "team": "URU", "from": 1928, "to": 1928 },
+      { "team": "URU", "from": 1929, "to": 1929 }
+    ],
+    "honours": [
+      { "team": "URU", "competition": "Copa América", "season": "1924" },
+      { "team": "URU", "competition": "Football at the Summer Olympics", "season": "1924" },
+      { "team": "URU", "competition": "Copa América", "season": "1926" },
+      { "team": "URU", "competition": "Football at the Summer Olympics", "season": "1928" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q176479" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MZI",
+      "hairText": "Dark",
+      "hairTextFields": ["hairColour"],
+      "id": 290,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Andres_mazali_retrato.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "medium",
+        "national": [
+          { "apps": 21, "from": 1924, "goals": 20, "rows": 6, "team": "Uruguay", "to": 1929 }
+        ],
+        "palmares": [
+          { "competition": "Olympic Gold", "count": 2 },
+          { "competition": "Copa América", "count": 2 }
+        ],
+        "stays": [
+          { "apps": 267, "club": "nacional-1899", "from": 1919, "goals": 12, "to": 1930 }
+        ]
+      }
+    }
+  }
+}

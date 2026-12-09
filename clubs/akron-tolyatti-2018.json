@@ -1,0 +1,49 @@
+{
+  "name": "Akron Tolyatti",
+  "shortName": "AKR",
+  "country": "RUS",
+  "founded": "2018",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#33302d",
+        "pattern": "plain",
+        "trim": "#941823",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark grey, dark red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#143a37",
+        "pattern": "plain",
+        "trim": "#22353f",
+        "shorts": "#17403c",
+        "socks": "#17403c",
+        "description": "dark green, dark grey trim; dark green shorts, dark green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Stauropolis Automata",
+      "cloneShortName": "AUT",
+      "fictionalId": 1882,
+      "foundedSource": "https://www.wikidata.org/wiki/Q65124755",
+      "id": 2831,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Akron_Tolyatti&oldid=1376163950",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Akron_Tolyatti&oldid=1376163950",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Stauropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

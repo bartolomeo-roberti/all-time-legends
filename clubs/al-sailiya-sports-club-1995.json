@@ -1,0 +1,53 @@
+{
+  "name": "Al-Sailiya Sports Club",
+  "shortName": "ALS",
+  "country": "QAT",
+  "founded": "1995",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0d0d0d",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "blue, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "QSL Cup", "season": "2020/21" },
+    { "competition": "QSL Cup", "season": "2021/22" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alraiianum Desertum",
+      "cloneShortName": "AAB",
+      "fictionalId": 1658,
+      "foundedSource": "https://www.wikidata.org/wiki/Q812719",
+      "id": 2558,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Sailiya_SC&oldid=1383911796",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Sailiya_SC&oldid=1383911796",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alraiianum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

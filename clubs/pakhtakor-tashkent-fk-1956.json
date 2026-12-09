@@ -1,0 +1,74 @@
+{
+  "name": "Pakhtakor Tashkent FK",
+  "shortName": "PKH",
+  "country": "UZB",
+  "founded": "1956",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000066",
+        "pattern": "stripes",
+        "patternColour": "#7070a9",
+        "trim": "#ffffff",
+        "shorts": "#000066",
+        "socks": "#000066",
+        "description": "navy and grey vertical stripes, white trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#bfbfbf",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and light grey vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Soviet First League", "season": "1972" },
+    { "competition": "Uzbekistan Cup", "season": "2002" },
+    { "competition": "Uzbekistan Super League", "season": "2002" },
+    { "competition": "Uzbekistan Cup", "season": "2003" },
+    { "competition": "Uzbekistan Super League", "season": "2003" },
+    { "competition": "Uzbekistan Cup", "season": "2004" },
+    { "competition": "Uzbekistan Super League", "season": "2004" },
+    { "competition": "Uzbekistan Cup", "season": "2011" },
+    { "competition": "Uzbekistan Cup", "season": "2019" },
+    { "competition": "Uzbekistan League Cup", "season": "2019" },
+    { "competition": "Uzbekistan Super League", "season": "2019" },
+    { "competition": "Uzbekistan Cup", "season": "2020" },
+    { "competition": "Uzbekistan Super League", "season": "2020" },
+    { "competition": "Uzbekistan Super Cup", "season": "2021" },
+    { "competition": "Uzbekistan Super League", "season": "2021" },
+    { "competition": "Uzbekistan Super Cup", "season": "2022" },
+    { "competition": "Uzbekistan Super League", "season": "2022" },
+    { "competition": "Uzbekistan Super League", "season": "2023" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q732106" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Taskentum Silvarum",
+      "cloneShortName": "TAS",
+      "fictionalId": 1642,
+      "foundedSource": "https://www.wikidata.org/wiki/Q732106",
+      "id": 2541,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pakhtakor_FC&oldid=1384059914",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pakhtakor_FC&oldid=1384059914",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Taskentum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Alianza Petrolera F.C.",
+  "fullName": "Alianza Petrolera Fútbol Club",
+  "shortName": "APF",
+  "country": "COL",
+  "founded": "1982",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fff200",
+        "pattern": "plain",
+        "trim": "#1e1e1e",
+        "shorts": "#fff200",
+        "socks": "#fff200",
+        "description": "yellow, black trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#173ae7",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Medellium Gemmarum",
+      "cloneShortName": "MDL",
+      "fictionalId": 1113,
+      "foundedSource": "https://www.wikidata.org/wiki/Q952393",
+      "id": 1981,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alianza_Petrolera_F.C.&oldid=1361346050",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alianza_Petrolera_F.C.&oldid=1361346050",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Medellium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

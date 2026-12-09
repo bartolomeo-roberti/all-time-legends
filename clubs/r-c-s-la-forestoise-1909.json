@@ -1,0 +1,51 @@
+{
+  "name": "R.C.S. La Forestoise",
+  "fullName": "Royal Cercle Sportif La Forestoise",
+  "shortName": "FOE",
+  "country": "BEL",
+  "founded": "1909",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#009900",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#009900",
+        "shorts": "#ffffff",
+        "socks": "#009900",
+        "description": "green and white vertical stripes; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Forestum Fraxineum",
+      "cloneShortName": "FAN",
+      "fictionalId": 1606,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3445903",
+      "id": 2504,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RCS_La_Forestoise&oldid=1366070757",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RCS_La_Forestoise&oldid=1366070757",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Forestum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

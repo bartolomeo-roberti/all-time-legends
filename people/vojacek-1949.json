@@ -1,0 +1,156 @@
+{
+  "name": { "known": "Vojáček", "given": "Rostislav", "family": "Vojáček", "full": "Rostislav Vojáček" },
+  "born": "1949",
+  "nationality": "TCH",
+  "appearance": { "height": 183, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1975,
+    "mainClub": "fc-banik-ostrava-1922",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 118,
+        "crossing": 61,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 99,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CDF known for no-nonsense clearances; hard-tackling Czechoslovak stopper in socialist-era football.",
+    "careerSummary": "Emerged in Czechoslovakia; rock at FC Baník Ostrava (1970s); league champion.",
+    "career": [
+      { "season": "1970/71", "club": "fc-banik-ostrava-1922" },
+      { "season": "1971/72", "club": "fc-banik-ostrava-1922" },
+      { "season": "1972/73", "club": "fc-banik-ostrava-1922" },
+      { "season": "1973/74", "club": "fc-banik-ostrava-1922" },
+      { "season": "1974/75", "club": "fc-banik-ostrava-1922" },
+      { "season": "1975/76", "club": "fc-banik-ostrava-1922" },
+      { "season": "1976/77", "club": "fc-banik-ostrava-1922" },
+      { "season": "1977/78", "club": "fc-banik-ostrava-1922" },
+      { "season": "1978/79", "club": "fc-banik-ostrava-1922" },
+      { "season": "1979/80", "club": "fc-banik-ostrava-1922" },
+      { "season": "1980/81", "club": "fc-banik-ostrava-1922" },
+      { "season": "1981/82", "club": "fc-banik-ostrava-1922" },
+      { "season": "1982/83", "club": "fc-banik-ostrava-1922" },
+      { "season": "1983/84", "club": "fc-banik-ostrava-1922" },
+      { "season": "1984/85", "club": "fc-banik-ostrava-1922" },
+      { "season": "1985/86", "club": "fc-banik-ostrava-1922" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1974, "to": 1974 },
+      { "team": "TCH", "from": 1975, "to": 1975 },
+      { "team": "TCH", "from": 1976, "to": 1976 },
+      { "team": "TCH", "from": 1977, "to": 1977 },
+      { "team": "TCH", "from": 1978, "to": 1978 },
+      { "team": "TCH", "from": 1979, "to": 1979 },
+      { "team": "TCH", "from": 1980, "to": 1980 },
+      { "team": "TCH", "from": 1981, "to": 1981 },
+      { "team": "TCH", "from": 1982, "to": 1982 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1374204" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "VJA",
+      "id": 9339,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 40, "from": 1974, "goals": 1, "rows": 9, "team": "Czechoslovakia", "to": 1982 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 381, "club": "fc-banik-ostrava-1922", "from": 1970, "goals": 26, "to": 1986 }
+        ]
+      }
+    }
+  }
+}

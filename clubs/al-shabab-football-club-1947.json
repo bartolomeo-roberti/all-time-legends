@@ -1,0 +1,52 @@
+{
+  "name": "Al-Shabab Football Club",
+  "shortName": "SHB",
+  "country": "KSA",
+  "founded": "1947",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff8000",
+        "pattern": "plain",
+        "trim": "#ff8000",
+        "shorts": "#ff8000",
+        "socks": "#ff8000",
+        "description": "orange; orange shorts, orange socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "King's Cup (Saudi Arabia)", "season": "2014" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Riadum Deserti",
+      "cloneShortName": "DEI",
+      "fictionalId": 724,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2636005",
+      "id": 1093,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Shabab_Club&oldid=1379882944",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Shabab_Club&oldid=1379882944",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Riadum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Crvena Zvezda",
+  "fullName": "Fudbalski Klub Crvena Zvezda",
+  "shortName": "CZV",
+  "country": "SRB",
+  "founded": "1945",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f7f7f7",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#f30202",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white and red vertical stripes, red trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000055",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "navy, red trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Gamma Ethniki", "season": "1993/94" },
+    { "competition": "Serbian Cup", "season": "2012/13" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q173009" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Belgradum Confluentis",
+      "cloneShortName": "CON",
+      "fictionalId": 120,
+      "foundedSource": "https://www.wikidata.org/wiki/Q173009",
+      "id": 229,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Red_Star_Belgrade&oldid=1384644401",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Red_Star_Belgrade&oldid=1384644401",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Belgradum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

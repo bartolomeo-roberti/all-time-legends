@@ -1,0 +1,51 @@
+{
+  "name": "Derby County F.C.",
+  "fullName": "Derby County Football Club",
+  "shortName": "DCF",
+  "country": "ENG",
+  "founded": "1884",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#191919",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Second Division", "season": "1968/69" },
+    { "competition": "Watney Cup", "season": "1970" },
+    { "competition": "Football League First Division", "season": "1971/72" },
+    { "competition": "Texaco Cup", "season": "1971/72" },
+    { "competition": "Football League First Division", "season": "1974/75" },
+    { "competition": "FA Community Shield", "season": "1975/76" },
+    { "competition": "EFL Championship play-offs", "season": "2007" },
+    { "competition": "Derbyshire Senior Cup", "season": "2010/11" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19470" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Derbia Fluvialis",
+      "cloneShortName": "DER",
+      "fictionalId": 685,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19470",
+      "id": 1039,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Derby_County_F.C.&oldid=1384156497",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Derbia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

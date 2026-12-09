@@ -1,0 +1,40 @@
+{
+  "name": "Berea Park F.C.",
+  "shortName": "BRP",
+  "country": "RSA",
+  "founded": "1918",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#a97c52",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "grey, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q4891172" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Praetoria Aurea",
+      "cloneShortName": "PBC",
+      "fictionalId": 1847,
+      "foundedSource": "https://www.wikidata.org/wiki/Q4891172",
+      "id": 2782,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Berea_Park_F.C.&oldid=1332023386",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Praetoria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

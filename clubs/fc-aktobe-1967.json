@@ -1,0 +1,59 @@
+{
+  "name": "FC Aktobe",
+  "fullName": "Football Club Aktobe",
+  "shortName": "AKT",
+  "country": "KAZ",
+  "founded": "1967",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "stripes",
+        "patternColour": "#f67070",
+        "trim": "#ffffff",
+        "shorts": "#ef0000",
+        "socks": "#ef0000",
+        "description": "red and pink vertical stripes, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#bfbfbf",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and light grey vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Kazakhstan Premier League", "season": "2013" },
+    { "competition": "Kazakhstan Cup", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q194170" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Actoba Ventorum",
+      "cloneShortName": "ACT",
+      "fictionalId": 941,
+      "foundedSource": "https://www.wikidata.org/wiki/Q194170",
+      "id": 1760,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Aktobe&oldid=1384790478",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Aktobe&oldid=1384790478",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Actoba",
+      "latinCitySource": "latinized"
+    }
+  }
+}

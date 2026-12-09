@@ -1,0 +1,50 @@
+{
+  "name": "FK Radnički Niš",
+  "fullName": "Fudbalski Klub Radnički Niš",
+  "shortName": "NIS",
+  "country": "SRB",
+  "founded": "1923",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Naissus Lupina",
+      "cloneShortName": "LNA",
+      "fictionalId": 824,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1137993",
+      "id": 1248,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Radni%C4%8Dki_Ni%C5%A1&oldid=1383293774",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Radni%C4%8Dki_Ni%C5%A1&oldid=1383293774",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Naissus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

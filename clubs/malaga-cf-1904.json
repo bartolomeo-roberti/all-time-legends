@@ -1,0 +1,60 @@
+{
+  "name": "Málaga CF",
+  "fullName": "Málaga Club de Fútbol",
+  "shortName": "MAA",
+  "country": "ESP",
+  "founded": "1904",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#96bcf0",
+        "pattern": "stripes",
+        "patternColour": "#fcfcfc",
+        "trim": "#0f3e9f",
+        "shorts": "#103e9e",
+        "socks": "#ffffff",
+        "description": "sky blue and white vertical stripes, royal blue trim; royal blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#e0706f",
+        "pattern": "plain",
+        "trim": "#e9dedc",
+        "shorts": "#e9dedc",
+        "socks": "#e0706f",
+        "description": "pink, cream trim; cream shorts, pink socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "1987/88" },
+    { "competition": "Segunda División", "season": "1998/99" },
+    { "competition": "UEFA Intertoto Cup", "season": "2002" },
+    { "competition": "Segunda División", "season": "2019/20" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8857" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Malaca Foenicis",
+      "cloneShortName": "FOE",
+      "fictionalId": 720,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8857",
+      "id": 1088,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=M%C3%A1laga_CF&oldid=1383731153",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=M%C3%A1laga_CF&oldid=1383731153",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Malaca",
+      "latinCitySource": "la-label"
+    }
+  }
+}

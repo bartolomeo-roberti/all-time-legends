@@ -1,0 +1,57 @@
+{
+  "name": "Strømsgodset TF",
+  "fullName": "Strømsgodset Toppfotball",
+  "shortName": "GOD",
+  "country": "NOR",
+  "founded": "1907",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000066",
+        "pattern": "plain",
+        "trim": "#f5f5f5",
+        "shorts": "#000060",
+        "socks": "#ffffff",
+        "description": "navy, white trim; navy shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#d3d3d3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Norwegian Football Cup", "season": "2010" },
+    { "competition": "Eliteserien", "season": "2013" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q7482049" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Drafnia Silvestris",
+      "cloneShortName": "DRF",
+      "fictionalId": 1134,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7482049",
+      "id": 2004,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Str%C3%B8msgodset_Toppfotball&oldid=1384499495",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Str%C3%B8msgodset_Toppfotball&oldid=1384499495",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Drafnia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

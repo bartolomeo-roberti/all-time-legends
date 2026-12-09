@@ -1,0 +1,51 @@
+{
+  "name": "Real Betis B",
+  "fullName": "Real Betis Balompié B",
+  "shortName": "RBB",
+  "country": "ESP",
+  "founded": "1962",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#45b645",
+        "trim": "#009b00",
+        "shorts": "#ffffff",
+        "socks": "#00864b",
+        "description": "white and green vertical stripes, green trim; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#009b00",
+        "pattern": "plain",
+        "trim": "#00871e",
+        "shorts": "#009b00",
+        "socks": "#00286b",
+        "description": "green; green shorts, dark blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hispalis Tartessia",
+      "cloneShortName": "TRT",
+      "fictionalId": 1474,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2698432",
+      "id": 2366,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Betis_Deportivo&oldid=1384777558",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Betis_Deportivo&oldid=1384777558",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hispalis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

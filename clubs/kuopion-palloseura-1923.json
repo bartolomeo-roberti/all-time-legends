@@ -1,0 +1,52 @@
+{
+  "name": "Kuopion Palloseura",
+  "shortName": "KPS",
+  "country": "FIN",
+  "founded": "1923",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffde00",
+        "pattern": "plain",
+        "trim": "#f9d900",
+        "shorts": "#000000",
+        "socks": "#ffdd00",
+        "description": "yellow; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f9f9f9",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q382324" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cuopium Lacuale",
+      "cloneShortName": "LCL",
+      "fictionalId": 622,
+      "foundedSource": "https://www.wikidata.org/wiki/Q382324",
+      "id": 947,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kuopion_Palloseura&oldid=1384759406",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kuopion_Palloseura&oldid=1384759406",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cuopium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

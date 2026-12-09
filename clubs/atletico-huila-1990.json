@@ -1,0 +1,53 @@
+{
+  "name": "Atlético Huila",
+  "fullName": "Club Deportivo Atlético Huila",
+  "shortName": "HUI",
+  "country": "COL",
+  "founded": "1990",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-bend", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fbee00",
+        "pattern": "plain",
+        "trim": "#1c4721",
+        "shorts": "#fff200",
+        "socks": "#fff200",
+        "description": "yellow, dark green trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#fbfbfb",
+        "pattern": "plain",
+        "trim": "#fbfbfb",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q332661" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Neiva Ferax",
+      "cloneShortName": "FAX",
+      "fictionalId": 823,
+      "foundedSource": "https://www.wikidata.org/wiki/Q332661",
+      "id": 1247,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Huila&oldid=1358477160",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Huila&oldid=1358477160",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Neiva",
+      "latinCitySource": "latinized"
+    }
+  }
+}

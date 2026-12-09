@@ -1,0 +1,50 @@
+{
+  "name": "FC Metallurg-Kuzbass Novokuznetsk",
+  "fullName": "Football Club Metallurg-Kuzbass Novokuznetsk",
+  "shortName": "KUZ",
+  "country": "RUS",
+  "founded": "1946",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#006600",
+        "pattern": "plain",
+        "trim": "#006600",
+        "shorts": "#ffffff",
+        "socks": "#006600",
+        "description": "dark green; white shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novocusnecum Carbonis",
+      "cloneShortName": "NAB",
+      "fictionalId": 915,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2631313",
+      "id": 1724,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Novokuznetsk&oldid=1333329645",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Novokuznetsk&oldid=1333329645",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Novocusnecum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

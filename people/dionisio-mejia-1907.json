@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Dionisio Mejía", "given": "Dionisio", "family": "Mejía", "full": "Dionisio Mejía Vieyra" },
+  "born": "1907",
+  "nationality": "MEX",
+  "appearance": { "height": 172, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1933,
+    "mainClub": "atlante-1916",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Forward known for his goal-scoring instincts and physical presence; a prolific striker in the early 20th century Mexican football.",
+    "careerSummary": "Emerged at Necaxa; peak in 1920s with Atlante; pioneer of Mexican football's early era.",
+    "career": [
+      { "season": "1928/29", "club": "atlante-1916" },
+      { "season": "1929/30", "club": "atlante-1916" },
+      { "season": "1930/31", "club": "atlante-1916" },
+      { "season": "1931/32", "club": "atlante-1916" },
+      { "season": "1932/33", "club": "atlante-1916" },
+      { "season": "1933/34", "club": "atlante-1916" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1930, "to": 1930 },
+      { "team": "MEX", "from": 1931, "to": 1931 },
+      { "team": "MEX", "from": 1932, "to": 1932 },
+      { "team": "MEX", "from": 1933, "to": 1933 },
+      { "team": "MEX", "from": 1934, "to": 1934 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q973993" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "DMJ",
+      "id": 5944,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 5, "from": 1930, "goals": 7, "rows": 5, "team": "Mexico", "to": 1934 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "atlante-1916" }
+        ]
+      }
+    }
+  }
+}

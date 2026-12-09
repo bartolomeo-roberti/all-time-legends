@@ -1,0 +1,49 @@
+{
+  "name": "SV Türkgücü-Ataspor München",
+  "shortName": "SVT",
+  "country": "GER",
+  "founded": "1975",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#dd0000",
+        "pattern": "plain",
+        "trim": "#dd0000",
+        "shorts": "#dd0000",
+        "socks": "#dd0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Monacum Bavaricum",
+      "cloneShortName": "BVR",
+      "fictionalId": 1431,
+      "foundedSource": "https://www.wikidata.org/wiki/Q877111",
+      "id": 2317,
+      "kits": {
+        "away": {
+          "source": "https://de.wikipedia.org/w/index.php?title=SV_T%C3%BCrk_G%C3%BCc%C3%BC_M%C3%BCnchen&oldid=263255692",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://de.wikipedia.org/w/index.php?title=SV_T%C3%BCrk_G%C3%BCc%C3%BC_M%C3%BCnchen&oldid=263255692",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Monacum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

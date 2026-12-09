@@ -1,0 +1,62 @@
+{
+  "name": "Deportivo Cali",
+  "shortName": "CLI",
+  "country": "COL",
+  "founded": "1912",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#009567",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "teal, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#009a6a",
+        "shorts": "#009a6a",
+        "socks": "#009a6a",
+        "description": "white, teal trim; teal shorts, teal socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga DIMAYOR", "season": "1996" },
+    { "competition": "Liga FUTVE", "season": "1997/98" },
+    { "competition": "Liga DIMAYOR", "season": "1998" },
+    { "competition": "Liga DIMAYOR", "season": "2005" },
+    { "competition": "Copa Colombia", "season": "2010" },
+    { "competition": "Superliga Colombiana", "season": "2014" },
+    { "competition": "Liga DIMAYOR", "season": "2015" },
+    { "competition": "Liga DIMAYOR", "season": "2021" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q663400" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Calium Fervidum",
+      "cloneShortName": "FEM",
+      "fictionalId": 578,
+      "foundedSource": "https://www.wikidata.org/wiki/Q663400",
+      "id": 880,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_Cali&oldid=1379187537",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_Cali&oldid=1379187537",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Calium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

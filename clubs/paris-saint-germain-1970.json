@@ -1,0 +1,118 @@
+{
+  "name": "Paris Saint-Germain",
+  "fullName": "Paris Saint-Germain Football Club",
+  "shortName": "PSG",
+  "country": "FRA",
+  "founded": "1970",
+  "colours": { "primary": "#2e3d7a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "quarterly", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000cc",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#0000cc",
+        "socks": "#0000cc",
+        "description": "blue, red trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff3f3f",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, orange trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 2", "season": "1970/71" },
+    { "competition": "Coupe de France", "season": "1981/82" },
+    { "competition": "Coupe de France", "season": "1982/83" },
+    { "competition": "Ligue 1", "season": "1985/86" },
+    { "competition": "Coupe de France", "season": "1992/93" },
+    { "competition": "Ligue 1", "season": "1993/94" },
+    { "competition": "Coupe de France", "season": "1994/95" },
+    { "competition": "Coupe de la Ligue", "season": "1994/95" },
+    { "competition": "Trophée des Champions", "season": "1995/96" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1995/96" },
+    { "competition": "Coupe de France", "season": "1997/98" },
+    { "competition": "Coupe de la Ligue", "season": "1997/98" },
+    { "competition": "Trophée des Champions", "season": "1998/99" },
+    { "competition": "UEFA Intertoto Cup", "season": "2001" },
+    { "competition": "Coupe de France", "season": "2003/04" },
+    { "competition": "Coupe de France", "season": "2005/06" },
+    { "competition": "Coupe de la Ligue", "season": "2007/08" },
+    { "competition": "Coupe de France", "season": "2009/10" },
+    { "competition": "Championnat National U19", "season": "2010/11" },
+    { "competition": "Ligue 1", "season": "2012/13" },
+    { "competition": "Coupe de la Ligue", "season": "2013/14" },
+    { "competition": "Ligue 1", "season": "2013/14" },
+    { "competition": "Trophée des Champions", "season": "2013/14" },
+    { "competition": "Coupe de France", "season": "2014/15" },
+    { "competition": "Coupe de la Ligue", "season": "2014/15" },
+    { "competition": "Ligue 1", "season": "2014/15" },
+    { "competition": "Trophée des Champions", "season": "2014/15" },
+    { "competition": "Coupe de France", "season": "2015/16" },
+    { "competition": "Coupe de la Ligue", "season": "2015/16" },
+    { "competition": "Ligue 1", "season": "2015/16" },
+    { "competition": "Trophée des Champions", "season": "2015/16" },
+    { "competition": "Coupe de France", "season": "2016/17" },
+    { "competition": "Coupe de la Ligue", "season": "2016/17" },
+    { "competition": "Trophée des Champions", "season": "2016/17" },
+    { "competition": "Coupe de France", "season": "2017/18" },
+    { "competition": "Coupe de la Ligue", "season": "2017/18" },
+    { "competition": "Ligue 1", "season": "2017/18" },
+    { "competition": "Trophée des Champions", "season": "2017/18" },
+    { "competition": "Ligue 1", "season": "2018/19" },
+    { "competition": "Trophée des Champions", "season": "2018/19" },
+    { "competition": "Coupe de France", "season": "2019/20" },
+    { "competition": "Coupe de la Ligue", "season": "2019/20" },
+    { "competition": "Ligue 1", "season": "2019/20" },
+    { "competition": "Trophée des Champions", "season": "2019/20" },
+    { "competition": "Coupe de France", "season": "2020/21" },
+    { "competition": "Trophée des Champions", "season": "2020/21" },
+    { "competition": "Ligue 1", "season": "2021/22" },
+    { "competition": "Ligue 1", "season": "2022/23" },
+    { "competition": "Trophée des Champions", "season": "2022/23" },
+    { "competition": "Championnat National U19", "season": "2023/24" },
+    { "competition": "Coupe de France", "season": "2023/24" },
+    { "competition": "Ligue 1", "season": "2023/24" },
+    { "competition": "Trophée des Champions", "season": "2023/24" },
+    { "competition": "Coupe de France", "season": "2024/25" },
+    { "competition": "Ligue 1", "season": "2024/25" },
+    { "competition": "Trophée des Champions", "season": "2024/25" },
+    { "competition": "UEFA Champions League", "season": "2024/25" },
+    { "competition": "FIFA Intercontinental Cup", "season": "2025" },
+    { "competition": "Ligue 1", "season": "2025/26" },
+    { "competition": "Trophée des Champions", "season": "2025/26" },
+    { "competition": "UEFA Champions League", "season": "2025/26" },
+    { "competition": "UEFA Super Cup", "season": "2025/26" },
+    { "competition": "UEFA Super Cup", "season": "2026/27" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q483020" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lutetia Gallica",
+      "cloneShortName": "GAL",
+      "fictionalId": 147,
+      "foundedSource": "https://www.wikidata.org/wiki/Q483020",
+      "id": 281,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Paris_Saint-Germain_FC&oldid=1383883032",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Paris_Saint-Germain_FC&oldid=1383883032",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lutetia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

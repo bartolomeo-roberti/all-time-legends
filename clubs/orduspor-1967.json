@@ -1,0 +1,50 @@
+{
+  "name": "Orduspor",
+  "shortName": "ORD",
+  "country": "TUR",
+  "founded": "1967",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#6000bf",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#f9f9f9",
+        "shorts": "#6600bb",
+        "socks": "#6600bb",
+        "description": "purple and white vertical stripes, white trim; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#6000bf",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, purple trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ordum Pontificum",
+      "cloneShortName": "ORD",
+      "fictionalId": 516,
+      "foundedSource": "https://www.wikidata.org/wiki/Q178180",
+      "id": 787,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Orduspor&oldid=1346113001",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Orduspor&oldid=1346113001",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ordum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

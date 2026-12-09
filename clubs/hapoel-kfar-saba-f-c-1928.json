@@ -1,0 +1,57 @@
+{
+  "name": "Hapoel Kfar Saba F.C.",
+  "shortName": "HKS",
+  "country": "ISR",
+  "founded": "1928",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007500",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "dark green, green trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#f4f4f4",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Israel State Cup", "season": "1975" },
+    { "competition": "Israeli Premier League", "season": "1981/82" },
+    { "competition": "Liga Leumit", "season": "2006/07" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q761583" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cfarsaba Apis",
+      "cloneShortName": "API",
+      "fictionalId": 1833,
+      "foundedSource": "https://www.wikidata.org/wiki/Q761583",
+      "id": 2768,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hapoel_Kfar_Saba_F.C.&oldid=1375231844",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hapoel_Kfar_Saba_F.C.&oldid=1375231844",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cfarsaba",
+      "latinCitySource": "latinized"
+    }
+  }
+}

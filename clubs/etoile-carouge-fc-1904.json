@@ -1,0 +1,53 @@
+{
+  "name": "Étoile Carouge FC",
+  "fullName": "Étoile Carouge Football Club",
+  "shortName": "ETO",
+  "country": "SUI",
+  "founded": "1904",
+  "colours": { "primary": "#3a72c8", "secondary": "#2e3d7a" },
+  "crest": { "partition": "quarterly", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000080",
+        "shorts": "#000000",
+        "socks": "#000080",
+        "description": "black, navy trim; black shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000066",
+        "shorts": "#000080",
+        "socks": "#ffffff",
+        "description": "white, navy trim; navy shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q166496" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Quadruvium Textorum",
+      "cloneShortName": "QUA",
+      "fictionalId": 1046,
+      "foundedSource": "https://www.wikidata.org/wiki/Q166496",
+      "id": 1911,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%89toile_Carouge_FC&oldid=1376888001",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%89toile_Carouge_FC&oldid=1376888001",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Quadruvium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

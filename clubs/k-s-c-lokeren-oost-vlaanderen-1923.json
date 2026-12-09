@@ -1,0 +1,59 @@
+{
+  "name": "K.S.C. Lokeren Oost-Vlaanderen",
+  "fullName": "Koninklijke Sporting Club Lokeren Oost-Vlaanderen",
+  "shortName": "LOO",
+  "country": "BEL",
+  "founded": "1923",
+  "colours": { "primary": "#efe6d4", "secondary": "#ecc42a" },
+  "crest": { "partition": "chief", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#fed801",
+        "description": "white, black trim; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Bruges Matins (football)", "season": "1982" },
+    { "competition": "Besta deild karla", "season": "2010" },
+    { "competition": "Belgian Cup", "season": "2011/12" },
+    { "competition": "Belgian Cup", "season": "2013/14" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q221940" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Locerenum Flammae",
+      "cloneShortName": "FLA",
+      "fictionalId": 353,
+      "foundedSource": "https://www.wikidata.org/wiki/Q221940",
+      "id": 559,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KSC_Lokeren_Oost-Vlaanderen&oldid=1371124123",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KSC_Lokeren_Oost-Vlaanderen&oldid=1371124123",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Locerenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": { "known": "José Arribas", "given": "José", "family": "Arribas" },
+  "born": "1921",
+  "nationality": "FRA",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "lineHeight": 5, "passingStyle": 5 },
+    "spells": [
+      { "teamName": "Saint-Malo", "from": 1952, "to": 1954 },
+      { "teamName": "Noyen-sur-Sarthe", "from": 1954, "to": 1960 },
+      { "team": "nantes-1943", "from": 1960, "to": 1976 },
+      { "team": "FRA", "from": 1966, "to": 1966 },
+      { "team": "marseille-1899", "from": 1976, "to": 1977 },
+      { "team": "lille-osc-1944", "from": 1977, "to": 1983 }
+    ],
+    "honours": [
+      { "team": "nantes-1943", "competition": "Ligue 1", "season": "1964/65" },
+      { "team": "nantes-1943", "competition": "Ligue 1", "season": "1965/66" },
+      { "team": "nantes-1943", "competition": "Ligue 1", "season": "1972/73" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q332222" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/José_Arribas" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "lineHeight",
+            "quote": "Lo schieramento tattico disposto da Arribas includeva una difesa schierata a zona, con due centrali per favorire il fuorigioco degli avversari.",
+            "source": "https://it.wikipedia.org/wiki/Jos%C3%A9_Arribas"
+          },
+          {
+            "kind": "passingStyle",
+            "quote": "Lo stile di gioco, basato sulla velocità e sul collettivo, era caratterizzato da lanci lunghi per ridurre lo sforzo fisico dei giocatori e contemplava dei continui cambi di ritmo nelle azioni offensive.",
+            "source": "https://it.wikipedia.org/wiki/Jos%C3%A9_Arribas"
+          }
+        ],
+        "id": 447,
+        "sources": [
+          { "reference": "Q332222", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/José_Arribas", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with three Division 1 titles at Nantes, establishing a notable tactical style."
+      },
+      "dnaCode": "OIB",
+      "id": 11290,
+      "lookPhotoDate": "1980",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Panini_Football_80_-_Jos%C3%A9_Arribas.jpg"
+    }
+  }
+}

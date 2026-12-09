@@ -1,0 +1,50 @@
+{
+  "name": "1. FC Schweinfurt 05",
+  "fullName": "1. Fußball-Club Schweinfurt 1905",
+  "shortName": "SRT",
+  "country": "GER",
+  "founded": "1905",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#006633",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "dark green, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Suevofortum Ferri",
+      "cloneShortName": "SUE",
+      "fictionalId": 1267,
+      "foundedSource": "https://www.wikidata.org/wiki/Q162394",
+      "id": 2144,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FC_Schweinfurt_05&oldid=1384723911",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FC_Schweinfurt_05&oldid=1384723911",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Suevofortum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

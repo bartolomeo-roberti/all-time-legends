@@ -1,0 +1,46 @@
+{
+  "name": { "known": "Eduardo Coudet", "given": "Eduardo", "family": "Coudet" },
+  "born": "1974",
+  "nationality": "ARG",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Rosario Central", "from": 2014, "to": 2016 },
+      { "teamName": "Tijuana", "from": 2017, "to": 2017 },
+      { "team": "racing-club-1903", "from": 2018, "to": 2019 },
+      { "team": "internacional-1909", "from": 2019, "to": 2020 },
+      { "team": "rc-celta-de-vigo-1923", "from": 2020, "to": 2022 },
+      { "team": "atletico-mineiro-1908", "from": 2023, "to": 2023 },
+      { "team": "internacional-1909", "from": 2023, "to": 2024 },
+      { "team": "deportivo-alaves-1921", "from": 2024, "to": 2026 },
+      { "team": "river-plate-1901", "from": 2026, "to": 2026 }
+    ],
+    "honours": [
+      { "team": "racing-club-1903", "competition": "AFA Liga Profesional de Fútbol", "season": "2018/19" },
+      {
+        "team": "racing-club-1903",
+        "competition": "Trofeo de Campeones de la Superliga Argentina",
+        "season": "2019/20"
+      },
+      { "team": "atletico-mineiro-1908", "competition": "Campeonato Mineiro", "season": "2023" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2547652" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Eduardo_Coudet" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 361,
+        "sources": [
+          { "reference": "Q2547652", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Eduardo_Coudet", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Primera División title and other domestic honours, but no major continental or international success."
+      },
+      "dnaCode": "EOU",
+      "id": 11238
+    }
+  }
+}

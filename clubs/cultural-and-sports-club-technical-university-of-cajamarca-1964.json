@@ -1,0 +1,49 @@
+{
+  "name": "Cultural and Sports Club Technical University of Cajamarca",
+  "shortName": "CSC",
+  "country": "PER",
+  "founded": "1964",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fff6e5",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#fffaec",
+        "socks": "#fffaec",
+        "description": "white, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caiamarca Thermarum",
+      "cloneShortName": "CMR",
+      "fictionalId": 1190,
+      "foundedSource": "https://www.wikidata.org/wiki/Q971843",
+      "id": 2066,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Universidad_T%C3%A9cnica_de_Cajamarca&oldid=1384696263",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Universidad_T%C3%A9cnica_de_Cajamarca&oldid=1384696263",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caiamarca",
+      "latinCitySource": "latinized"
+    }
+  }
+}

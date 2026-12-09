@@ -1,0 +1,50 @@
+{
+  "name": "Carshalton Athletic F.C.",
+  "fullName": "Carshalton Athletic Football Club",
+  "shortName": "CRS",
+  "country": "ENG",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Carshaltonum Fontium",
+      "cloneShortName": "FOT",
+      "fictionalId": 399,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3657748",
+      "id": 621,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Carshalton_Athletic_F.C.&oldid=1380533599",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Carshalton_Athletic_F.C.&oldid=1380533599",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Carshaltonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

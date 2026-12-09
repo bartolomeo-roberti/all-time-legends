@@ -1,0 +1,73 @@
+{
+  "name": "FC Seoul",
+  "fullName": "Football Club Seoul",
+  "shortName": "SUL",
+  "country": "KOR",
+  "founded": "1983",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#c70a1c",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#1b1212",
+        "socks": "#c70a1c",
+        "description": "red and black vertical stripes, black trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "K League 1", "season": "1985" },
+    { "competition": "Korean National Football Championship", "season": "1988" },
+    { "competition": "K League", "season": "1990" },
+    { "competition": "K League 1", "season": "1990" },
+    { "competition": "K League 1", "season": "2000" },
+    { "competition": "K League Super Cup", "season": "2001" },
+    { "competition": "Korea Cup (domestic)", "season": "2002" },
+    { "competition": "Korean League Cup", "season": "2006" },
+    { "competition": "Korea Cup (domestic)", "season": "2009" },
+    { "competition": "K League 1", "season": "2010" },
+    { "competition": "Korea Cup (domestic)", "season": "2010" },
+    { "competition": "Korean League Cup", "season": "2010" },
+    { "competition": "K League 1", "season": "2012" },
+    { "competition": "Korea Cup (domestic)", "season": "2015" },
+    { "competition": "K League 1", "season": "2016" },
+    { "competition": "K League 1", "season": "2026" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q482406" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Seulum Phoeniceum",
+      "cloneShortName": "SBI",
+      "fictionalId": 447,
+      "foundedSource": "https://www.wikidata.org/wiki/Q482406",
+      "id": 690,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Seoul&oldid=1383886223",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Seoul&oldid=1383886223",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Seulum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

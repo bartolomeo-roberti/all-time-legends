@@ -1,0 +1,64 @@
+{
+  "name": "Beerschot",
+  "fullName": "Koninklijke Beerschot Antwerpen Club",
+  "shortName": "BEE",
+  "country": "BEL",
+  "founded": "1899",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#8a2be2",
+        "pattern": "plain",
+        "trim": "#8a2be2",
+        "shorts": "#8a2be2",
+        "socks": "#8a2be2",
+        "description": "purple; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Belgian Pro League", "season": "1923/24" },
+    { "competition": "Belgian Pro League", "season": "1924/25" },
+    { "competition": "Belgian Pro League", "season": "1925/26" },
+    { "competition": "Belgian Pro League", "season": "1927/28" },
+    { "competition": "Belgian Pro League", "season": "1937/38" },
+    { "competition": "Belgian Pro League", "season": "1938/39" },
+    { "competition": "Belgian Cup", "season": "1970/71" },
+    { "competition": "Belgian Cup", "season": "1978/79" },
+    { "competition": "Belgian Super Cup", "season": "1985/86" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q685182" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Antverpia Scutata",
+      "cloneShortName": "SCU",
+      "fictionalId": 27,
+      "foundedSource": "https://www.wikidata.org/wiki/Q685182",
+      "id": 62,
+      "kits": {
+        "away": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Koninklijke_Beerschot_Voetbal_en_Athletiek_Club&oldid=239417848",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Koninklijke_Beerschot_Voetbal_en_Athletiek_Club&oldid=239417848",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Antverpia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

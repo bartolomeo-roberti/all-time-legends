@@ -1,0 +1,49 @@
+{
+  "name": "Asociación Deportiva Municipal Puntarenas",
+  "shortName": "MUP",
+  "country": "CRC",
+  "founded": "1952",
+  "colours": { "primary": "#ec7820", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff6000",
+        "pattern": "plain",
+        "trim": "#ff6000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "orange; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Puntarenasum Maris",
+      "cloneShortName": "PBG",
+      "fictionalId": 1319,
+      "foundedSource": "https://www.wikidata.org/wiki/Q734877",
+      "id": 2196,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Asociaci%C3%B3n_Deportiva_Municipal_Puntarenas&oldid=174933529",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Asociaci%C3%B3n_Deportiva_Municipal_Puntarenas&oldid=174933529",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Puntarenasum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

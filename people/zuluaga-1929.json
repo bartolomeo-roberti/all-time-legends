@@ -1,0 +1,159 @@
+{
+  "name": { "known": "Zuluaga", "given": "Francisco", "family": "Zuluaga", "full": "Francisco Zuluaga Rodríguez" },
+  "born": "1929",
+  "nationality": "COL",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1955,
+    "mainClub": "millonarios-1946",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Mid-20th century CDF known for his rugged defending and leadership; a no-nonsense center-back of his era.",
+    "careerSummary": "Emerged at Atlético Nacional; peak in 1940s; Colombian defensive legend with unmatched longevity.",
+    "career": [
+      { "season": "1948", "club": "millonarios-1946" },
+      { "season": "1949", "club": "millonarios-1946" },
+      { "season": "1950", "club": "millonarios-1946" },
+      { "season": "1951", "club": "millonarios-1946" },
+      { "season": "1952", "club": "millonarios-1946" },
+      { "season": "1953", "club": "millonarios-1946" },
+      { "season": "1954", "club": "millonarios-1946" },
+      { "season": "1955", "club": "millonarios-1946" },
+      { "season": "1956", "club": "millonarios-1946" },
+      { "season": "1957", "club": "millonarios-1946" },
+      { "season": "1958", "club": "millonarios-1946" },
+      { "season": "1959", "club": "millonarios-1946" },
+      { "season": "1960", "club": "millonarios-1946" },
+      { "season": "1961", "club": "millonarios-1946" },
+      { "season": "1962", "club": "millonarios-1946" },
+      { "season": "1962", "clubName": "Independiente Santa Fe" },
+      { "season": "1963", "clubName": "Independiente Santa Fe" },
+      { "season": "1964", "club": "atletico-nacional-1947" }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 1957, "to": 1957 },
+      { "team": "COL", "from": 1958, "to": 1958 },
+      { "team": "COL", "from": 1959, "to": 1959 },
+      { "team": "COL", "from": 1960, "to": 1960 },
+      { "team": "COL", "from": 1961, "to": 1961 },
+      { "team": "COL", "from": 1962, "to": 1962 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q958949" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ZLU",
+      "id": 5953,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 9, "from": 1957, "goals": 1, "rows": 6, "team": "Colombia", "to": 1962 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 297, "club": "millonarios-1946", "from": 1948, "goals": 7, "to": 1962 },
+          { "apps": 46, "clubName": "Independiente Santa Fe", "from": 1962, "goals": 0, "to": 1963 },
+          { "apps": 2, "club": "atletico-nacional-1947", "from": 1964, "goals": 0, "to": 1964 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Mallorca",
+  "fullName": "Real Club Deportivo Mallorca",
+  "shortName": "MAL",
+  "country": "ESP",
+  "founded": "1916",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "halves",
+        "patternColour": "#000000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and black halves; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#cea57a",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, beige trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "1959/60" },
+    { "competition": "Botola Pro", "season": "1985/86" },
+    { "competition": "Supercopa de España", "season": "1998/99" },
+    { "competition": "Copa del Rey", "season": "2002/03" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8835" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Palma Insularum",
+      "cloneShortName": "INM",
+      "fictionalId": 156,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8835",
+      "id": 293,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RCD_Mallorca&oldid=1378902303",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RCD_Mallorca&oldid=1378902303",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Palma",
+      "latinCitySource": "latinized"
+    }
+  }
+}

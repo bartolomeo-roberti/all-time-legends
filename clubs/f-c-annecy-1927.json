@@ -1,0 +1,51 @@
+{
+  "name": "F.C. Annecy",
+  "fullName": "Football Club Annecy",
+  "shortName": "ANN",
+  "country": "FRA",
+  "founded": "1927",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#900000",
+        "shorts": "#900000",
+        "socks": "#ff0000",
+        "description": "red, dark red trim; dark red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#faa8a8",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and pink vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Annecium Limpidum",
+      "cloneShortName": "LMP",
+      "fictionalId": 1324,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1140695",
+      "id": 2201,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Annecy&oldid=1382373716",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Annecy&oldid=1382373716",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Annecium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

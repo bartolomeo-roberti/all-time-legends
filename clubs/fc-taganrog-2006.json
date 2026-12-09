@@ -1,0 +1,50 @@
+{
+  "name": "FC Taganrog",
+  "fullName": "Football Club Taganrog",
+  "shortName": "TAG",
+  "country": "RUS",
+  "founded": "2006",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#000000",
+        "socks": "#0000ff",
+        "description": "blue; black shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Taganrogium Fulminis",
+      "cloneShortName": "TGN",
+      "fictionalId": 1540,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2376528",
+      "id": 2438,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Taganrog&oldid=1253108944",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Taganrog&oldid=1253108944",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Taganrogium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

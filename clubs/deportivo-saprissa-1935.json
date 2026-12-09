@@ -1,0 +1,69 @@
+{
+  "name": "Deportivo Saprissa",
+  "shortName": "SAP",
+  "country": "CRC",
+  "founded": "1935",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5c001c",
+        "pattern": "plain",
+        "trim": "#bc285c",
+        "shorts": "#ffffff",
+        "socks": "#830042",
+        "description": "maroon, magenta trim; white shorts, claret socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#8c1244",
+        "trim": "#8c1244",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and claret vertical stripes, claret trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga FPD", "season": "1982" },
+    { "competition": "Liga FPD", "season": "1988" },
+    { "competition": "Liga FPD", "season": "1988/89" },
+    { "competition": "Liga FPD", "season": "1989" },
+    { "competition": "Liga FPD", "season": "1989/90" },
+    { "competition": "Liga FPD", "season": "1993/94" },
+    { "competition": "UNCAF Interclub Cup", "season": "2003" },
+    { "competition": "Liga FPD", "season": "2003/04" },
+    { "competition": "Liga FPD", "season": "2005" },
+    { "competition": "Liga FPD", "season": "2006" },
+    { "competition": "Liga FPD", "season": "2007" },
+    { "competition": "Liga FPD", "season": "2008" },
+    { "competition": "Liga FPD", "season": "2010" },
+    { "competition": "Liga FPD", "season": "2014" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q868582" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctus Ioannes Salutaris",
+      "cloneShortName": "SLT",
+      "fictionalId": 1289,
+      "foundedSource": "https://www.wikidata.org/wiki/Q868582",
+      "id": 2166,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_Saprissa&oldid=1374912970",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_Saprissa&oldid=1374912970",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctus Ioannes",
+      "latinCitySource": "la-label"
+    }
+  }
+}

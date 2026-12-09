@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Bonny", "given": "Ange-Yoan", "family": "Bonny", "full": "Ange-Yoan Laure Bonny" },
+  "born": "2003",
+  "nationality": "CIV",
+  "appearance": {
+    "height": 189,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "stubble",
+    "skinTone": "dark"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2026,
+    "mainClub": "fc-basel-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "A mobile, hard-working young forward who broke into Inter Milan's attack after four productive seasons at Parma, combining strong movement off the ball with a knack for arriving late in the box.",
+    "careerSummary": "Rises through French academies to Châteauroux's Ligue 2 side, then spends four seasons at Parma — winning Serie B in 2023-24 — before a 2025 move to Inter Milan, where he becomes a regular forward; switches allegiance to Côte d'Ivoire in 2026.",
+    "career": [
+      { "season": "2020/21", "club": "lb-chateauroux-1883", "apps": 5, "goals": 0 },
+      { "season": "2021/22", "club": "parma-1913", "apps": 13, "goals": 0 },
+      { "season": "2022/23", "club": "parma-1913", "apps": 26, "goals": 1 },
+      { "season": "2023/24", "club": "parma-1913", "apps": 35, "goals": 5 },
+      { "season": "2024/25", "club": "parma-1913", "apps": 37, "goals": 6 },
+      { "season": "2025/26", "club": "inter-1908", "apps": 33, "goals": 5 },
+      { "season": "2026/27", "club": "inter-1908", "apps": 5, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "from": 2026, "to": 2026, "caps": 5, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "parma-1913", "competition": "Serie B", "season": "2023/24" },
+      { "team": "inter-1908", "competition": "Coppa Italia", "season": "2025/26" },
+      { "team": "inter-1908", "competition": "Serie A", "season": "2025/26" }
+    ],
+    "awards": [
+      { "name": "Serie A Rising Star of the Month", "season": "2025" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q101067809" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "BNY",
+      "id": 4763,
+      "lookPhotoDate": "2026-06-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Ange-Yoan_Bonny_Cote_D%27Ivoire_v_Ecuador_14_June_2026-54.jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 1, "team": "Ivory Coast" }
+        ],
+        "palmares": [
+          { "competition": "Serie A", "count": 1 },
+          { "competition": "Coppa Italia", "count": 1 }
+        ]
+      }
+    }
+  }
+}

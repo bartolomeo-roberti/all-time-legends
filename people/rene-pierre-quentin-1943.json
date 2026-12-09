@@ -1,0 +1,151 @@
+{
+  "name": { "known": "René-Pierre Quentin", "given": "René-Pierre", "family": "Quentin", "full": "René-Pierre Quentin" },
+  "born": "1943",
+  "nationality": "SUI",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1968,
+    "mainClub": "fc-sion-1909",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "CMF known for his versatility and work rate in the late 1960s; a reliable presence in Switzerland's midfield.",
+    "careerSummary": "Emerged at Servette; peaked at Lausanne-Sport (1960s); remembered as a Swiss midfield maestro.",
+    "career": [
+      { "season": "1963/64", "club": "fc-sion-1909" },
+      { "season": "1964/65", "club": "fc-sion-1909" },
+      { "season": "1965/66", "club": "fc-sion-1909" },
+      { "season": "1966/67", "club": "fc-sion-1909" },
+      { "season": "1967/68", "club": "fc-sion-1909" },
+      { "season": "1968/69", "club": "zurich-1896" },
+      { "season": "1969/70", "club": "zurich-1896" },
+      { "season": "1970/71", "club": "zurich-1896" },
+      { "season": "1971/72", "club": "fc-sion-1909" },
+      { "season": "1972/73", "club": "fc-sion-1909" },
+      { "season": "1973/74", "club": "fc-sion-1909" },
+      { "season": "1974/75", "club": "fc-sion-1909" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1964, "to": 1964 },
+      { "team": "SUI", "from": 1965, "to": 1965 },
+      { "team": "SUI", "from": 1966, "to": 1966 },
+      { "team": "SUI", "from": 1967, "to": 1967 },
+      { "team": "SUI", "from": 1968, "to": 1968 },
+      { "team": "SUI", "from": 1969, "to": 1969 },
+      { "team": "SUI", "from": 1970, "to": 1970 },
+      { "team": "SUI", "from": 1971, "to": 1971 },
+      { "team": "SUI", "from": 1972, "to": 1972 },
+      { "team": "SUI", "from": 1973, "to": 1973 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2002211" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "QUN",
+      "id": 6552,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 34, "from": 1964, "goals": 10, "rows": 10, "team": "Switzerland", "to": 1973 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "fc-sion-1909", "from": 1963, "to": 1968 },
+          { "club": "zurich-1896", "from": 1968, "to": 1971 },
+          { "club": "fc-sion-1909", "from": 1971, "to": 1975 }
+        ]
+      }
+    }
+  }
+}

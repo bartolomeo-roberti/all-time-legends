@@ -1,0 +1,59 @@
+{
+  "name": "Samsunspor FC",
+  "shortName": "SMN",
+  "country": "TUR",
+  "founded": "1965",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#191919",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#f9f9f9",
+        "socks": "#f9f9f9",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "TFF 1. Lig", "season": "1990/91" },
+    { "competition": "TFF 1. Lig", "season": "1992/93" },
+    { "competition": "Balkans Cup", "season": "1993/94" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q430107" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Samsunum Luminosum",
+      "cloneShortName": "SMS",
+      "fictionalId": 594,
+      "foundedSource": "https://www.wikidata.org/wiki/Q430107",
+      "id": 902,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Samsunspor&oldid=1381221714",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Samsunspor&oldid=1381221714",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        }
+      },
+      "latinCity": "Samsunum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

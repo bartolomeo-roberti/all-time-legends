@@ -1,0 +1,65 @@
+{
+  "name": "U.C. Sampdoria",
+  "fullName": "Unione Calcio Sampdoria",
+  "shortName": "UCS",
+  "country": "ITA",
+  "founded": "1946",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#2234a4",
+        "description": "blue, white trim; white shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "white; white shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1966/67" },
+    { "competition": "Coppa Italia", "season": "1984/85" },
+    { "competition": "Coppa Italia", "season": "1987/88" },
+    { "competition": "Coppa Italia", "season": "1988/89" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1989/90" },
+    { "competition": "Serie A", "season": "1990/91" },
+    { "competition": "Supercoppa Italiana", "season": "1991/92" },
+    { "competition": "Coppa Italia", "season": "1993/94" },
+    { "competition": "Serie B", "season": "2002/03" },
+    { "competition": "UEFA Intertoto Cup", "season": "2007" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1457" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Genua Maritima",
+      "cloneShortName": "MAR",
+      "fictionalId": 273,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1457",
+      "id": 443,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=UC_Sampdoria&oldid=1383426072",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=UC_Sampdoria&oldid=1383426072",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Genua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

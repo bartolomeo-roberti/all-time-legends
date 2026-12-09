@@ -1,0 +1,53 @@
+{
+  "name": "FC Spartak Plovdiv",
+  "shortName": "PLO",
+  "country": "BUL",
+  "founded": "1947",
+  "colours": { "primary": "#dc3a2c", "secondary": "#7fbcdc" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#2020ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#2020ff",
+        "socks": "#2020ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ff2020",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff2020",
+        "socks": "#ff2020",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Bulgarian Cup", "season": "1958" },
+    { "competition": "First Professional Football League (Bulgaria)", "season": "1962/63" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Philippopolis Vetusta",
+      "cloneShortName": "PAD",
+      "fictionalId": 1029,
+      "foundedSource": "https://www.wikidata.org/wiki/Q654407",
+      "id": 1890,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Spartak_Plovdiv&oldid=1382867841",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Spartak_Plovdiv&oldid=1382867841",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Philippopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

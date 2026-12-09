@@ -1,0 +1,52 @@
+{
+  "name": "AFC Eskilstuna",
+  "fullName": "Association Football Club Eskilstuna",
+  "shortName": "SKL",
+  "country": "SWE",
+  "founded": "2007",
+  "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff7700",
+        "pattern": "stripes",
+        "patternColour": "#c2997a",
+        "trim": "#80bfff",
+        "shorts": "#ff7700",
+        "socks": "#ff7700",
+        "description": "orange and grey vertical stripes, sky blue trim; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#80bfff",
+        "pattern": "stripes",
+        "patternColour": "#aba7a8",
+        "trim": "#ff7700",
+        "shorts": "#77bbff",
+        "socks": "#77bbff",
+        "description": "sky blue and lilac vertical stripes, orange trim; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Eskilstuna Chalybeia",
+      "cloneShortName": "ESK",
+      "fictionalId": 908,
+      "foundedSource": "https://www.wikidata.org/wiki/Q893308",
+      "id": 1707,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AFC_Eskilstuna&oldid=1367823949",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AFC_Eskilstuna&oldid=1367823949",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Eskilstuna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

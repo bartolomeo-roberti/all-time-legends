@@ -1,0 +1,52 @@
+{
+  "name": "Lota Schwager",
+  "shortName": "LTA",
+  "country": "CHI",
+  "founded": "1966",
+  "colours": { "primary": "#1b1712", "secondary": "#50b04a" },
+  "crest": { "partition": "plain", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2242745" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Coronelum Maris",
+      "cloneShortName": "MRI",
+      "fictionalId": 1815,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2242745",
+      "id": 2750,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lota_Schwager&oldid=1374417085",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lota_Schwager&oldid=1374417085",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Coronelum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "TSV 1860 München",
+  "fullName": "Turn- und Sportverein München von 1860",
+  "shortName": "TSV",
+  "country": "GER",
+  "founded": "1860",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#faffff",
+        "pattern": "stripes",
+        "patternColour": "#a0c7e5",
+        "trim": "#a0c7e5",
+        "shorts": "#a0c7e5",
+        "socks": "#a0c7e5",
+        "description": "white and light blue vertical stripes, light blue trim; light blue shorts, light blue socks"
+      },
+      "away": {
+        "shirt": "#1b2c47",
+        "pattern": "plain",
+        "trim": "#1b2c47",
+        "shorts": "#1b2c47",
+        "socks": "#1b2c47",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "DFB-Pokal", "season": "1942" },
+    { "competition": "Bundesliga", "season": "1965/66" },
+    { "competition": "Under 17 Bundesliga", "season": "2005/06" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q131603" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Monacum Alpinum",
+      "cloneShortName": "LPN",
+      "fictionalId": 191,
+      "foundedSource": "https://www.wikidata.org/wiki/Q131603",
+      "id": 336,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=TSV_1860_Munich&oldid=1377524785",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=TSV_1860_Munich&oldid=1377524785",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Monacum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

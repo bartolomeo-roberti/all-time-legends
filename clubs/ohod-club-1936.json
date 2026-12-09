@@ -1,0 +1,50 @@
+{
+  "name": "Ohod Club",
+  "shortName": "OHO",
+  "country": "KSA",
+  "founded": "1936",
+  "colours": { "primary": "#ecc42a", "secondary": "#8e5a2e" },
+  "crest": { "partition": "per-pale", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5a3d34",
+        "pattern": "plain",
+        "trim": "#4d312c",
+        "shorts": "#ffc810",
+        "socks": "#ffc810",
+        "description": "dark grey; amber shorts, amber socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "halves",
+        "patternColour": "#4d312c",
+        "trim": "#ffc810",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and dark grey halves, amber trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Medina Apis",
+      "cloneShortName": "APS",
+      "fictionalId": 1165,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2027736",
+      "id": 2038,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ohod_Club&oldid=1381440227",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ohod_Club&oldid=1381440227",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Medina",
+      "latinCitySource": "la-label"
+    }
+  }
+}

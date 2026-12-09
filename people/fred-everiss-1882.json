@@ -1,0 +1,39 @@
+{
+  "name": { "known": "Fred Everiss", "given": "Fred", "family": "Everiss" },
+  "born": "1882",
+  "nationality": "ENG",
+  "appearance": { "hairStyle": "crop", "beardStyle": "moustache" },
+  "coach": {
+    "stature": 118,
+    "spells": [
+      { "team": "west-brom-1878", "from": 1902, "to": 1948 }
+    ],
+    "honours": [
+      { "team": "west-brom-1878", "competition": "Football League Second Division", "season": "1901/02" },
+      { "team": "west-brom-1878", "competition": "Football League Second Division", "season": "1910/11" },
+      { "team": "west-brom-1878", "competition": "Football League First Division", "season": "1919/20" },
+      { "team": "west-brom-1878", "competition": "FA Community Shield", "season": "1920" },
+      { "team": "west-brom-1878", "competition": "FA Cup", "season": "1930/31" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q10396682" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Fred_Everiss" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 178,
+        "sources": [
+          { "reference": "Q10396682", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Fred_Everiss", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a league title (1919/20) and an FA Cup (1931) at West Bromwich Albion, but no sustained dominance or continental success."
+      },
+      "dnaCode": "EES",
+      "id": 11115,
+      "lookPhotoDate": "1912",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Fred_Everiss.jpg"
+    }
+  }
+}

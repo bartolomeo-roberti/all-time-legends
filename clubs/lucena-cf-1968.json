@@ -1,0 +1,50 @@
+{
+  "name": "Lucena CF",
+  "fullName": "Lucena Club de Fútbol",
+  "shortName": "LCF",
+  "country": "ESP",
+  "founded": "1968",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#87ceeb",
+        "pattern": "plain",
+        "trim": "#87ceeb",
+        "shorts": "#ffffff",
+        "socks": "#87ceeb",
+        "description": "sky blue; white shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lucena Lucida",
+      "cloneShortName": "LCN",
+      "fictionalId": 1616,
+      "foundedSource": "https://www.wikidata.org/wiki/Q947226",
+      "id": 2515,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lucena_CF&oldid=1293986339",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lucena_CF&oldid=1293986339",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lucena",
+      "latinCitySource": "latinized"
+    }
+  }
+}

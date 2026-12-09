@@ -1,0 +1,56 @@
+{
+  "name": "RFC Seraing",
+  "shortName": "RFC",
+  "country": "BEL",
+  "founded": "1900",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "halves",
+        "patternColour": "#ff0000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "black and red halves; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#74ccff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#74ccff",
+        "socks": "#74ccff",
+        "description": "sky blue, white trim; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Belgian Cup", "season": "1989/90" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q925973" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Seranium Carbonum",
+      "cloneShortName": "CBU",
+      "fictionalId": 1789,
+      "foundedSource": "https://www.wikidata.org/wiki/Q925973",
+      "id": 2724,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RFC_Seraing_(1922)&oldid=1379681807",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RFC_Seraing_(1922)&oldid=1379681807",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Seranium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

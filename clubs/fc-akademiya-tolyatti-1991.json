@@ -1,0 +1,50 @@
+{
+  "name": "FC Akademiya Tolyatti",
+  "fullName": "Football Club Akademiya Tolyatti",
+  "shortName": "KDM",
+  "country": "RUS",
+  "founded": "1991",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "plain", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Stauropolis Mechanica",
+      "cloneShortName": "MEH",
+      "fictionalId": 1482,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2630880",
+      "id": 2374,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Akademiya_Tolyatti&oldid=1344338081",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Akademiya_Tolyatti&oldid=1344338081",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Stauropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

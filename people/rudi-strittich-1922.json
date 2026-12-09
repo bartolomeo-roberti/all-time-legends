@@ -1,0 +1,46 @@
+{
+  "name": { "known": "Rudi Strittich", "given": "Rudi", "family": "Strittich" },
+  "born": "1922",
+  "nationality": "AUT",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "sk-sturm-graz-1909", "from": 1955, "to": 1956 },
+      { "team": "fc-basel-1893", "from": 1957, "to": 1958 },
+      { "teamName": "Apollon Kalamarias", "from": 1959, "to": 1960 },
+      { "team": "esbjerg-fb-1924", "from": 1961, "to": 1962 },
+      { "teamName": "Vorwärts Steyr", "from": 1962, "to": 1963 },
+      { "team": "viborg-ff-1896", "from": 1964, "to": 1964 },
+      { "team": "esbjerg-fb-1924", "from": 1965, "to": 1967 },
+      { "team": "aab-fodbold-1885", "from": 1968, "to": 1969 },
+      { "team": "DEN", "from": 1970, "to": 1975 },
+      { "teamName": "Real Murcia", "from": 1976, "to": 1976 },
+      { "team": "esbjerg-fb-1924", "from": 1976, "to": 1979 },
+      { "team": "sv-austria-salzburg-2005", "from": 1980, "to": 1980 }
+    ],
+    "honours": [
+      { "team": "esbjerg-fb-1924", "competition": "Danish Superliga", "season": "1961" },
+      { "team": "esbjerg-fb-1924", "competition": "Danish Superliga", "season": "1962" },
+      { "team": "esbjerg-fb-1924", "competition": "Danish Superliga", "season": "1965" },
+      { "team": "esbjerg-fb-1924", "competition": "Danish Superliga", "season": "1979" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q694078" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Rudi_Strittich" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 656,
+        "sources": [
+          { "reference": "Q694078", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Rudi_Strittich", "type": "wikipedia" }
+        ],
+        "starsReason": "Won four Danish league titles with Esbjerg fB but had no significant top-division career or major international impact."
+      },
+      "dnaCode": "IIH",
+      "id": 11437
+    }
+  }
+}

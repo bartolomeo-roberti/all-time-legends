@@ -1,0 +1,49 @@
+{
+  "name": "PFC Marek Dupnitsa",
+  "shortName": "MAD",
+  "country": "BUL",
+  "founded": "1947",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-chevron", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e40000",
+        "pattern": "plain",
+        "trim": "#e30000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f8f8f8",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dupnitsa Monticola",
+      "cloneShortName": "MOA",
+      "fictionalId": 1099,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1520817",
+      "id": 1967,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Marek_Dupnitsa&oldid=1375328537",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Marek_Dupnitsa&oldid=1375328537",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dupnitsa",
+      "latinCitySource": "latinized"
+    }
+  }
+}

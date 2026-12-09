@@ -1,0 +1,55 @@
+{
+  "name": "U.S.D. Castelsardo",
+  "shortName": "CAO",
+  "country": "ITA",
+  "founded": "1958",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#0000ff",
+        "socks": "#ff0000",
+        "description": "red; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie D", "season": "1999/00" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q3663022" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Castrum Sardum Vigilum",
+      "cloneShortName": "CBL",
+      "fictionalId": 1858,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3663022",
+      "id": 2793,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=USD_Castelsardo&oldid=1301470516",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=USD_Castelsardo&oldid=1301470516",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Castrum Sardum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

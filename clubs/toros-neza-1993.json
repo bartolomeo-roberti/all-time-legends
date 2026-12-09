@@ -1,0 +1,49 @@
+{
+  "name": "Toros Neza",
+  "shortName": "TNE",
+  "country": "MEX",
+  "founded": "1993",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "white, red trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#010101",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, red trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ciudadnezahualcoiotlum Luporum",
+      "cloneShortName": "CIU",
+      "fictionalId": 1644,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2005514",
+      "id": 2543,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Toros_Neza&oldid=1376555609",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Toros_Neza&oldid=1376555609",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ciudadnezahualcoiotlum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

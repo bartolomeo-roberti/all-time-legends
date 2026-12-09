@@ -1,0 +1,55 @@
+{
+  "name": "Kalmar FF",
+  "fullName": "Kalmar Fotbollsförening",
+  "shortName": "KFF",
+  "country": "SWE",
+  "founded": "1910",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0909",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#fff200",
+        "pattern": "plain",
+        "trim": "#ff0909",
+        "shorts": "#fff200",
+        "socks": "#fff200",
+        "description": "yellow, red trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Svenska Cupen", "season": "2007" },
+    { "competition": "Allsvenskan", "season": "2008" },
+    { "competition": "Svenska Supercupen", "season": "2009" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Calmaria Maris",
+      "cloneShortName": "CBF",
+      "fictionalId": 1438,
+      "foundedSource": "https://www.wikidata.org/wiki/Q644157",
+      "id": 2324,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kalmar_FF&oldid=1382263038",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kalmar_FF&oldid=1382263038",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Calmaria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

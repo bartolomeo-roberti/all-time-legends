@@ -1,0 +1,142 @@
+{
+  "name": { "known": "Jakob Bender", "given": "Jakob", "family": "Bender", "full": "Jakob Bender" },
+  "born": "1910",
+  "nationality": "GER",
+  "appearance": { "height": 178, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "fortuna-dusseldorf-1895",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CMF known for relentless work rate and tactical intelligence; engine of Germany's early 20th-century midfield.",
+    "careerSummary": "Breakthrough at Karlsruher FV; key midfielder for Germany (1934 WC); later player-manager in regional leagues.",
+    "career": [
+      { "season": "1927/28", "club": "fortuna-dusseldorf-1895" },
+      { "season": "1928/29", "club": "fortuna-dusseldorf-1895" },
+      { "season": "1929/30", "club": "fortuna-dusseldorf-1895" },
+      { "season": "1930/31", "club": "fortuna-dusseldorf-1895" },
+      { "season": "1931/32", "club": "fortuna-dusseldorf-1895" },
+      { "season": "1932/33", "club": "fortuna-dusseldorf-1895" },
+      { "season": "1933/34", "club": "fortuna-dusseldorf-1895" },
+      { "season": "1934/35", "club": "fortuna-dusseldorf-1895" },
+      { "season": "1935/36", "club": "fortuna-dusseldorf-1895" },
+      { "season": "1936/37", "club": "fortuna-dusseldorf-1895" },
+      { "season": "1937/38", "club": "fortuna-dusseldorf-1895" },
+      { "season": "1938/39", "club": "fortuna-dusseldorf-1895" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1933, "to": 1933 },
+      { "team": "GER", "from": 1934, "to": 1934 },
+      { "team": "GER", "from": 1935, "to": 1935 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q568333" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JBB",
+      "id": 8678,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 9, "from": 1933, "goals": 0, "rows": 3, "team": "Germany", "to": 1935 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 9, "club": "fortuna-dusseldorf-1895", "from": 1927, "goals": 0, "to": 1939 }
+        ]
+      }
+    }
+  }
+}

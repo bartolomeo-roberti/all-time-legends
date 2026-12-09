@@ -1,0 +1,50 @@
+{
+  "name": "Ceramica Cleopatra FC",
+  "fullName": "Ceramica Cleopatra Football Club",
+  "shortName": "CLE",
+  "country": "EGY",
+  "founded": "2007",
+  "colours": { "primary": "#88282e", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#880000",
+        "pattern": "plain",
+        "trim": "#dd0000",
+        "shorts": "#000000",
+        "socks": "#880000",
+        "description": "dark red, red trim; black shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f9f9f9",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Thum Opulentum",
+      "cloneShortName": "TAH",
+      "fictionalId": 1222,
+      "foundedSource": "https://www.wikidata.org/wiki/Q27964149",
+      "id": 2099,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ceramica_Cleopatra_FC&oldid=1384364912",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ceramica_Cleopatra_FC&oldid=1384364912",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Thum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

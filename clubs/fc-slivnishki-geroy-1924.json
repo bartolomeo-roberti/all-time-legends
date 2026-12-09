@@ -1,0 +1,52 @@
+{
+  "name": "FC Slivnishki Geroy",
+  "fullName": "Football Club Slivnishki Geroy",
+  "shortName": "GER",
+  "country": "BUL",
+  "founded": "1924",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff7f27",
+        "pattern": "hoops",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ee6611",
+        "description": "orange and black hoops, black trim; black shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white and blue vertical stripes, blue trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Slivnitsa Silvae",
+      "cloneShortName": "SLI",
+      "fictionalId": 1149,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5423722",
+      "id": 2021,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Slivnishki_Geroy_Slivnitsa&oldid=1383139088",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Slivnishki_Geroy_Slivnitsa&oldid=1383139088",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Slivnitsa",
+      "latinCitySource": "latinized"
+    }
+  }
+}

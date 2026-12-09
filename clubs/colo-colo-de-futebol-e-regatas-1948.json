@@ -1,0 +1,52 @@
+{
+  "name": "Colo Colo de Futebol e Regatas",
+  "shortName": "COC",
+  "country": "BRA",
+  "founded": "1948",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "bordure", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0047ab",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#0047ab",
+        "socks": "#0047ab",
+        "description": "royal blue, yellow trim; royal blue shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow, blue trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2984092" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ilheusum Cocci",
+      "cloneShortName": "COC",
+      "fictionalId": 1834,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2984092",
+      "id": 2769,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Colo_Colo_de_Futebol_e_Regatas&oldid=1313642492",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Colo_Colo_de_Futebol_e_Regatas&oldid=1313642492",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ilheusum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

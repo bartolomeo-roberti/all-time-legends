@@ -1,0 +1,50 @@
+{
+  "name": "FC Zhetysu",
+  "fullName": "Football Club Zhetysu",
+  "shortName": "ZHE",
+  "country": "KAZ",
+  "founded": "1981",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000f6",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffee00",
+        "pattern": "plain",
+        "trim": "#f7e400",
+        "shorts": "#ffee00",
+        "socks": "#ffee00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Taldy Kurgan Montium",
+      "cloneShortName": "TLD",
+      "fictionalId": 1239,
+      "foundedSource": "https://www.wikidata.org/wiki/Q546557",
+      "id": 2116,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Zhetysu&oldid=1380865456",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Zhetysu&oldid=1380865456",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Taldy Kurgan",
+      "latinCitySource": "la-label"
+    }
+  }
+}

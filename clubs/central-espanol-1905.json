@@ -1,0 +1,51 @@
+{
+  "name": "Central Español",
+  "fullName": "Central Español Fútbol Club",
+  "shortName": "CEN",
+  "country": "URU",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue and red vertical stripes, white trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#0030ff",
+        "pattern": "plain",
+        "trim": "#000053",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue, navy trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mons Videi Collis",
+      "cloneShortName": "CLL",
+      "fictionalId": 911,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1053786",
+      "id": 1717,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Central_Espa%C3%B1ol&oldid=1344821033",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Central_Espa%C3%B1ol&oldid=1344821033",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mons Videi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

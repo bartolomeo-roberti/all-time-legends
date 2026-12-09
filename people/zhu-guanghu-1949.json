@@ -1,0 +1,54 @@
+{
+  "name": { "known": "Zhu Guanghu", "given": "Zhu", "family": "Guanghu" },
+  "born": "1949",
+  "nationality": "CHN",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "characteristics": { "pressing": 1, "lineHeight": 1 },
+    "spells": [
+      { "teamName": "Shanghai junior youth team", "from": 1980, "to": 1984 },
+      { "teamName": "China junior youth team", "from": 1985, "to": 1992 },
+      { "teamName": "Jianlibao youth team", "from": 1993, "to": 1998 },
+      { "team": "shenzhen-f-c-1994", "from": 2000, "to": 2005 },
+      { "team": "CHN", "from": 2005, "to": 2007 },
+      { "teamName": "Wuhan Guanggu", "from": 2008, "to": 2008 },
+      { "teamName": "Shaanxi Chanba", "from": 2009, "to": 2010 }
+    ],
+    "honours": [
+      { "team": "shenzhen-f-c-1994", "competition": "Chinese Super League", "season": "2004" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q133656" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Zhu_Guanghu" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "pressing",
+            "quote": "Zhu has been criticized for his style of play, which tends to be over-defensive, according to some.",
+            "source": "https://en.wikipedia.org/wiki/Zhu_Guanghu"
+          },
+          {
+            "kind": "lineHeight",
+            "quote": "Zhu has been criticized for his style of play, which tends to be over-defensive, according to some.",
+            "source": "https://en.wikipedia.org/wiki/Zhu_Guanghu"
+          }
+        ],
+        "id": 220,
+        "sources": [
+          { "reference": "Q133656", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Zhu_Guanghu", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career in Chinese football with a Chinese Super League title in 2004, but limited success at the national team level and no sustained top-division achievements beyond that."
+      },
+      "dnaCode": "GUU",
+      "id": 11146,
+      "lookPhotoDate": "2019-09-12",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Zhu_Guanghu.jpg"
+    }
+  }
+}

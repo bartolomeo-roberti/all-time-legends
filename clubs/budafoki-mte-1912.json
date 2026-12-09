@@ -1,0 +1,39 @@
+{
+  "name": "Budafoki MTE",
+  "fullName": "Budafoki Munkás Testedző Egyesület",
+  "shortName": "BMT",
+  "country": "HUN",
+  "founded": "1912",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and black vertical stripes, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Budapestinum Lucidum",
+      "cloneShortName": "LUU",
+      "fictionalId": 1576,
+      "foundedSource": "https://www.wikidata.org/wiki/Q9181272",
+      "id": 2474,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Budafoki_MTE&oldid=1378504894",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Budapestinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

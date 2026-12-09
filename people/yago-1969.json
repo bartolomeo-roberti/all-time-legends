@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Yago", "given": "Eugène Beugré", "family": "Yago", "full": "Eugène Beugré Yago" },
+  "born": "1969",
+  "nationality": "CIV",
+  "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1995,
+    "mainClub": "al-arabi-1972",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "CFW known for explosive pace in 1v1s; aerial threat in 1990s Ivorian leagues.",
+    "careerSummary": "Emerged at Flamengo; prolific peak at Vasco da Gama (1992-95); faded at smaller Brazilian clubs.",
+    "career": [
+      { "season": "1990/91", "club": "africa-sports-dabidjan-1947" },
+      { "season": "1991/92", "club": "africa-sports-dabidjan-1947" },
+      { "season": "1992/93", "club": "africa-sports-dabidjan-1947" },
+      { "season": "1993/94", "club": "africa-sports-dabidjan-1947" },
+      { "season": "1994/95", "club": "al-arabi-1972" },
+      { "season": "1995/96", "club": "al-arabi-1972" },
+      { "season": "1996/97", "club": "al-arabi-1972" },
+      { "season": "1997/98", "club": "al-arabi-1972" }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "from": 1989, "to": 1989 },
+      { "team": "CIV", "from": 1990, "to": 1990 },
+      { "team": "CIV", "from": 1991, "to": 1991 },
+      { "team": "CIV", "from": 1992, "to": 1992 },
+      { "team": "CIV", "from": 1993, "to": 1993 },
+      { "team": "CIV", "from": 1994, "to": 1994 }
+    ],
+    "honours": [
+      { "team": "CIV", "competition": "Africa Cup of Nations", "season": "1992" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2900307" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "YGO",
+      "id": 7807,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 12, "from": 1989, "goals": 0, "rows": 6, "team": "Ivory Coast", "to": 1994 }
+        ],
+        "palmares": [
+          { "competition": "Africa Cup of Nations", "count": 1 }
+        ],
+        "stays": [
+          { "club": "africa-sports-dabidjan-1947", "from": 1990, "to": 1994 },
+          { "club": "al-arabi-1972", "from": 1994, "to": 1998 }
+        ]
+      }
+    }
+  }
+}

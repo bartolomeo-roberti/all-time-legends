@@ -1,0 +1,51 @@
+{
+  "name": "Amedspor",
+  "fullName": "Amed Sportif Faaliyetler",
+  "shortName": "MDS",
+  "country": "TUR",
+  "founded": "1990",
+  "colours": { "primary": "#50b04a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "stripes",
+        "patternColour": "#b01c25",
+        "trim": "#008000",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green and dark red vertical stripes; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Amida Tigris",
+      "cloneShortName": "TGR",
+      "fictionalId": 936,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1231804",
+      "id": 1755,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Amed_S.F.K.&oldid=1380498595",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Amed_S.F.K.&oldid=1380498595",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Amida",
+      "latinCitySource": "la-label"
+    }
+  }
+}

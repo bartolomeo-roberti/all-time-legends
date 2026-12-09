@@ -1,0 +1,50 @@
+{
+  "name": "International Allies F.C.",
+  "fullName": "International Allies Football Club",
+  "shortName": "IAF",
+  "country": "GHA",
+  "founded": "1996",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000080",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000080",
+        "socks": "#ff0000",
+        "description": "navy, red trim; navy shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tema Mercatorum",
+      "cloneShortName": "TMA",
+      "fictionalId": 1583,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6048161",
+      "id": 2481,
+      "kits": {
+        "away": {
+          "source": "https://de.wikipedia.org/w/index.php?title=Inter_Allies_FC&oldid=271892276",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://de.wikipedia.org/w/index.php?title=Inter_Allies_FC&oldid=271892276",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tema",
+      "latinCitySource": "latinized"
+    }
+  }
+}

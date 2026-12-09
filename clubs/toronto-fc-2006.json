@@ -1,0 +1,74 @@
+{
+  "name": "Toronto FC",
+  "fullName": "Toronto Football Club",
+  "shortName": "TFC",
+  "country": "CAN",
+  "founded": "2006",
+  "colours": { "primary": "#dc3a2c", "secondary": "#a59c8c" },
+  "crest": { "partition": "plain", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#8e0000",
+        "shorts": "#950000",
+        "socks": "#aa182c",
+        "description": "red, dark red trim; dark red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f30000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Canadian Championship", "season": "2010" },
+    { "competition": "Canadian Championship", "season": "2011" },
+    { "competition": "Canadian Championship", "season": "2012" },
+    { "competition": "Trillium Cup", "season": "2014" },
+    { "competition": "Canadian Championship", "season": "2016" },
+    { "competition": "Eastern Conference (MLS)", "season": "2016" },
+    { "competition": "Trillium Cup", "season": "2016" },
+    { "competition": "Canadian Championship", "season": "2017" },
+    { "competition": "Eastern Conference (MLS)", "season": "2017" },
+    { "competition": "MLS Cup", "season": "2017" },
+    { "competition": "Supporters' Shield", "season": "2017" },
+    { "competition": "Trillium Cup", "season": "2017" },
+    { "competition": "Canadian Championship", "season": "2018" },
+    { "competition": "Eastern Conference (MLS)", "season": "2019" },
+    { "competition": "Trillium Cup", "season": "2019" },
+    { "competition": "Canadian Championship", "season": "2020" },
+    { "competition": "Trillium Cup", "season": "2020" },
+    { "competition": "Trillium Cup", "season": "2021" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q327238" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Torontum Lacus",
+      "cloneShortName": "TOR",
+      "fictionalId": 1356,
+      "foundedSource": "https://www.wikidata.org/wiki/Q327238",
+      "id": 2233,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Toronto_FC&oldid=1384761875",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Toronto_FC&oldid=1384761875",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Torontum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

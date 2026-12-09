@@ -1,0 +1,50 @@
+{
+  "name": "Honda FC",
+  "fullName": "Honda Football Club",
+  "shortName": "HND",
+  "country": "JPN",
+  "founded": "1971",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e00e00",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#010101",
+        "shorts": "#d01009",
+        "socks": "#d01009",
+        "description": "white, black trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hamamatsum Rotae",
+      "cloneShortName": "ROE",
+      "fictionalId": 236,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2031858",
+      "id": 393,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Honda_FC&oldid=1358959164",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Honda_FC&oldid=1358959164",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hamamatsum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

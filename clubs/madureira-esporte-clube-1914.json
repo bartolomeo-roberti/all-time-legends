@@ -1,0 +1,53 @@
+{
+  "name": "Madureira Esporte Clube",
+  "shortName": "MEC",
+  "country": "BRA",
+  "founded": "1914",
+  "colours": { "primary": "#ecc42a", "secondary": "#88282e" },
+  "crest": { "partition": "per-bend", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#830000",
+        "pattern": "stripes",
+        "patternColour": "#001f5e",
+        "trim": "#ffdd00",
+        "shorts": "#830000",
+        "socks": "#830000",
+        "description": "dark red and navy vertical stripes, yellow trim; dark red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffe000",
+        "pattern": "plain",
+        "trim": "#001f5e",
+        "shorts": "#ffe000",
+        "socks": "#ffe000",
+        "description": "yellow, navy trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa Rio (state cup)", "season": "2011" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Flumen Ianuarii Celsum",
+      "cloneShortName": "FAS",
+      "fictionalId": 1341,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1581586",
+      "id": 2218,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Madureira_Esporte_Clube&oldid=1377491047",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Madureira_Esporte_Clube&oldid=1377491047",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Flumen Ianuarii",
+      "latinCitySource": "la-label"
+    }
+  }
+}

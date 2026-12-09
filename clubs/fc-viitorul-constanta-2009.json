@@ -1,0 +1,61 @@
+{
+  "name": "FC Viitorul Constanța",
+  "fullName": "Fotbal Club Viitorul Constanța",
+  "shortName": "VII",
+  "country": "ROU",
+  "founded": "2009",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#016bd9",
+        "pattern": "plain",
+        "trim": "#1485ef",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "blue, turquoise trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#e0e0e0",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "cream, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga III", "season": "2009/10" },
+    { "competition": "Cupa României", "season": "2016/17" },
+    { "competition": "Liga I", "season": "2016/17" },
+    { "competition": "Cupa României", "season": "2018/19" },
+    { "competition": "Supercupa României", "season": "2019/20" },
+    { "competition": "Liga I", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q533094" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Constantia Pontica",
+      "cloneShortName": "CBM",
+      "fictionalId": 520,
+      "foundedSource": "https://www.wikidata.org/wiki/Q533094",
+      "id": 791,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Viitorul_Constan%C8%9Ba&oldid=1369559950",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Viitorul_Constan%C8%9Ba&oldid=1369559950",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Constantia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

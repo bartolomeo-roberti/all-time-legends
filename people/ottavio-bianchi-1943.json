@@ -1,0 +1,63 @@
+{
+  "name": { "known": "Ottavio Bianchi", "given": "Ottavio", "family": "Bianchi" },
+  "born": "1943",
+  "nationality": "ITA",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "medium" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "pressing": 1, "lineHeight": 1 },
+    "spells": [
+      { "team": "spal-1907", "from": 1976, "to": 1977 },
+      { "team": "siena-fc-1904", "from": 1978, "to": 1979 },
+      { "teamName": "Mantova", "from": 1979, "to": 1980 },
+      { "team": "us-triestina-calcio-1918-1918", "from": 1980, "to": 1981 },
+      { "team": "atalanta-1907", "from": 1981, "to": 1983 },
+      { "team": "u-s-avellino-1912-1912", "from": 1983, "to": 1984 },
+      { "team": "como-1907", "from": 1984, "to": 1985 },
+      { "team": "ssc-napoli-1926", "from": 1985, "to": 1989 },
+      { "team": "roma-1927", "from": 1990, "to": 1992 },
+      { "team": "ssc-napoli-1926", "from": 1992, "to": 1993 },
+      { "team": "inter-1908", "from": 1994, "to": 1995 },
+      { "team": "acf-fiorentina-1926", "from": 2002, "to": 2002 }
+    ],
+    "honours": [
+      { "team": "atalanta-1907", "competition": "Serie C1", "season": "1981/82" },
+      { "team": "ssc-napoli-1926", "competition": "Coppa Italia", "season": "1986/87" },
+      { "team": "ssc-napoli-1926", "competition": "Serie A", "season": "1986/87" },
+      { "team": "ssc-napoli-1926", "competition": "UEFA Europa League", "season": "1988/89" },
+      { "team": "roma-1927", "competition": "Coppa Italia", "season": "1990/91" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q645692" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ottavio_Bianchi" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "pressing",
+            "quote": "Bianchi was a traditional and defensive–minded manager, who was known for his tactical prowess and effective counter-attacking style, with his teams often sitting and cancelling out their opponents only to hit them on the attack after winning back the ball.",
+            "source": "https://en.wikipedia.org/wiki/Ottavio_Bianchi"
+          },
+          {
+            "kind": "lineHeight",
+            "quote": "Bianchi was a traditional and defensive–minded manager, who was known for his tactical prowess and effective counter-attacking style, with his teams often sitting and cancelling out their opponents only to hit them on the attack after winning back the ball.",
+            "source": "https://en.wikipedia.org/wiki/Ottavio_Bianchi"
+          }
+        ],
+        "id": 632,
+        "sources": [
+          { "reference": "Q645692", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ottavio_Bianchi", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Serie A title, a Coppa Italia, and a UEFA Cup with Napoli, plus another Coppa Italia with Roma."
+      },
+      "dnaCode": "OII",
+      "id": 11420,
+      "lookPhotoDate": "1966",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Ottavio_Bianchi.jpg"
+    }
+  }
+}

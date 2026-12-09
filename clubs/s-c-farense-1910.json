@@ -1,0 +1,55 @@
+{
+  "name": "S.C. Farense",
+  "fullName": "Sporting Clube Farense",
+  "shortName": "FAE",
+  "country": "POR",
+  "founded": "1910",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "halves",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black halves, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ababab",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and lilac vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q744353" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ossonoba Salinae",
+      "cloneShortName": "OSS",
+      "fictionalId": 1573,
+      "foundedSource": "https://www.wikidata.org/wiki/Q744353",
+      "id": 2471,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.C._Farense&oldid=1382849986",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.C._Farense&oldid=1382849986",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ossonoba",
+      "latinCitySource": "la-label"
+    }
+  }
+}

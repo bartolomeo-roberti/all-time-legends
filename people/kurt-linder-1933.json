@@ -1,0 +1,44 @@
+{
+  "name": { "known": "Kurt Linder", "given": "Kurt", "family": "Linder" },
+  "born": "1933",
+  "nationality": "GER",
+  "appearance": { "beardStyle": "none" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "lausanne-sport-2003", "from": 1965, "to": 1966 },
+      { "teamName": "XerxesDZB", "from": 1966, "to": 1968 },
+      { "team": "psv-eindhoven-1913", "from": 1968, "to": 1972 },
+      { "team": "marseille-1899", "from": 1972, "to": 1973 },
+      { "team": "young-boys-1898", "from": 1973, "to": 1977 },
+      { "team": "afc-ajax-1900", "from": 1981, "to": 1982 },
+      { "team": "young-boys-1898", "from": 1983, "to": 1983 },
+      { "team": "afc-ajax-1900", "from": 1988, "to": 1988 }
+    ],
+    "honours": [
+      { "team": "young-boys-1898", "competition": "Swiss League Cup", "season": "1975/76" },
+      { "team": "young-boys-1898", "competition": "Swiss Cup", "season": "1976/77" },
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "1981/82" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q71565" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Kurt_Linder" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 670,
+        "sources": [
+          { "reference": "Q71565", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Kurt_Linder", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Swiss Cup and Eredivisie title, but no sustained major success."
+      },
+      "dnaCode": "URL",
+      "id": 11447,
+      "lookPhotoDate": "1968-03-30",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Kurt_Linder_,_trainer_Xerxes_DHC,_Bestanddeelnr_921-2084.jpg"
+    }
+  }
+}

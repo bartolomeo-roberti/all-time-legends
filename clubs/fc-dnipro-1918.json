@@ -1,0 +1,46 @@
+{
+  "name": "FC Dnipro",
+  "fullName": "Football Club Dnipro",
+  "shortName": "DNP",
+  "country": "UKR",
+  "founded": "1918",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Soviet Top League", "season": "1983" },
+    { "competition": "USSR Federation Cup", "season": "1986" },
+    { "competition": "Soviet Top League", "season": "1988" },
+    { "competition": "Soviet Cup", "season": "1989" },
+    { "competition": "Ukrainian Second League", "season": "2014/15" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Danapris Fluvialis",
+      "cloneShortName": "DNP",
+      "fictionalId": 524,
+      "foundedSource": "https://www.wikidata.org/wiki/Q175687",
+      "id": 795,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dnipro&oldid=1375040712",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts", "socks"]
+        }
+      },
+      "latinCity": "Danapris",
+      "latinCitySource": "la-label"
+    }
+  }
+}

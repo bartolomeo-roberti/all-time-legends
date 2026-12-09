@@ -1,0 +1,44 @@
+{
+  "name": { "known": "Anton Malatinský", "given": "Anton", "family": "Malatinský" },
+  "born": "1920",
+  "nationality": "TCH",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "fc-spartak-trnava-1923", "from": 1956, "to": 1960 },
+      { "team": "fc-spartak-trnava-1923", "from": 1963, "to": 1968 },
+      { "team": "admira-wacker-1905", "from": 1968, "to": 1971 },
+      { "team": "fc-spartak-trnava-1923", "from": 1971, "to": 1976 },
+      { "teamName": "ADO Den Haag", "from": 1976, "to": 1978 },
+      { "team": "sk-slovan-bratislava-1919", "from": 1978, "to": 1981 },
+      { "teamName": "SC Eisenstadt", "from": 1981, "to": 1982 },
+      { "teamName": "VSE St. Pölten", "from": 1982, "to": 1984 }
+    ],
+    "honours": [
+      { "team": "fc-spartak-trnava-1923", "competition": "Czechoslovak Cup", "season": "1967" },
+      { "team": "fc-spartak-trnava-1923", "competition": "Mitropa Cup", "season": "1967" },
+      { "team": "fc-spartak-trnava-1923", "competition": "Czechoslovak First League", "season": "1967/68" },
+      { "team": "fc-spartak-trnava-1923", "competition": "Czechoslovak First League", "season": "1971/72" },
+      { "team": "fc-spartak-trnava-1923", "competition": "Czechoslovak First League", "season": "1972/73" },
+      { "team": "fc-spartak-trnava-1923", "competition": "Czechoslovak Cup", "season": "1975" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2737107" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Anton_Malatinský" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 386,
+        "sources": [
+          { "reference": "Q2737107", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Anton_Malatinský", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple Czechoslovak league titles and cups, plus a Mitropa Cup win with Spartak Trnava."
+      },
+      "dnaCode": "NOT",
+      "id": 11253
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "FK Kom",
+  "fullName": "Fudbalski klub Kom",
+  "shortName": "KOM",
+  "country": "MNE",
+  "founded": "1958",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#3366cc",
+        "pattern": "plain",
+        "trim": "#3366cc",
+        "shorts": "#3366cc",
+        "socks": "#3366cc",
+        "description": "royal blue; royal blue shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Birziminium Serpentum",
+      "cloneShortName": "BIR",
+      "fictionalId": 1306,
+      "foundedSource": "https://www.wikidata.org/wiki/Q597537",
+      "id": 2183,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Kom&oldid=1363349917",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Kom&oldid=1363349917",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Birziminium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

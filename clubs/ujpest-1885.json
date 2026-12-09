@@ -1,0 +1,82 @@
+{
+  "name": "Újpest",
+  "fullName": "Újpest Football Club",
+  "shortName": "UJP",
+  "country": "HUN",
+  "founded": "1885",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#400080",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "purple and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#400080",
+        "pattern": "hoops",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#440088",
+        "socks": "#440088",
+        "description": "purple and black hoops, black trim; purple shorts, purple socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Mitropa Cup", "season": "1929" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1930" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1931" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1932/33" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1935" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1945" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1945/46" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1946/47" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1959/60" },
+    { "competition": "Magyar Kupa", "season": "1969" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1969" },
+    { "competition": "Magyar Kupa", "season": "1970" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1970" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1970/71" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1971/72" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1972/73" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1973/74" },
+    { "competition": "Magyar Kupa", "season": "1974/75" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1974/75" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1977/78" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1978/79" },
+    { "competition": "Magyar Kupa", "season": "1981/82" },
+    { "competition": "Magyar Kupa", "season": "1982/83" },
+    { "competition": "Magyar Kupa", "season": "2001/02" },
+    { "competition": "Szuperkupa", "season": "2002/03" },
+    { "competition": "Magyar Kupa", "season": "2013/14" },
+    { "competition": "Szuperkupa", "season": "2014/15" },
+    { "competition": "Magyar Kupa", "season": "2020/21" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Budapestinum Aquilae",
+      "cloneShortName": "BDP",
+      "fictionalId": 92,
+      "foundedSource": "https://www.wikidata.org/wiki/Q244595",
+      "id": 183,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%9Ajpest_FC&oldid=1378342801",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%9Ajpest_FC&oldid=1378342801",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Budapestinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

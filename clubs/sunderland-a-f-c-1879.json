@@ -1,0 +1,66 @@
+{
+  "name": "Sunderland A.F.C.",
+  "fullName": "Sunderland Association Football Club",
+  "shortName": "SAF",
+  "country": "ENG",
+  "founded": "1879",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and white vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff9fbf",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ff9fbf",
+        "socks": "#ff9fbf",
+        "description": "pink, black trim; pink shorts, pink socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League First Division", "season": "1891/92" },
+    { "competition": "Football League First Division", "season": "1892/93" },
+    { "competition": "Football League First Division", "season": "1894/95" },
+    { "competition": "EFL Championship", "season": "1995/96" },
+    { "competition": "Football League First Division", "season": "1995/96" },
+    { "competition": "EFL Championship", "season": "1998/99" },
+    { "competition": "Football League First Division", "season": "1998/99" },
+    { "competition": "EFL Championship", "season": "2004/05" },
+    { "competition": "EFL Championship", "season": "2006/07" },
+    { "competition": "EFL Championship play-offs", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18739" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sunderlandum Carbonum",
+      "cloneShortName": "SUN",
+      "fictionalId": 291,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18739",
+      "id": 466,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sunderland_A.F.C.&oldid=1384260209",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sunderland_A.F.C.&oldid=1384260209",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sunderlandum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

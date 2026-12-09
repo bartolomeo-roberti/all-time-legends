@@ -1,0 +1,38 @@
+{
+  "name": "SS Jeanne d'Arc",
+  "fullName": "Société Sportive Jeanne d'Arc",
+  "shortName": "SSJ",
+  "country": "FRA",
+  "founded": "1927",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5b0cb3",
+        "pattern": "plain",
+        "trim": "#5b0cb3",
+        "shorts": "#ffffff",
+        "socks": "#5b0cb3",
+        "description": "purple; white shorts, purple socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Portum Ventorum",
+      "cloneShortName": "PBF",
+      "fictionalId": 1305,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2578086",
+      "id": 2182,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SS_Jeanne_d'Arc&oldid=1378457529",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Portum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

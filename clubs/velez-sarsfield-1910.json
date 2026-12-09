@@ -1,0 +1,75 @@
+{
+  "name": "Vélez Sarsfield",
+  "fullName": "Club Atlético Vélez Sarsfield",
+  "shortName": "VEL",
+  "country": "ARG",
+  "founded": "1910",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000f3",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1968" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1993" },
+    { "competition": "Copa Interamericana", "season": "1994" },
+    { "competition": "Copa Libertadores", "season": "1994" },
+    { "competition": "Intercontinental Cup (1960–2004)", "season": "1994" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1995" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1996" },
+    { "competition": "Copa Interamericana", "season": "1996" },
+    { "competition": "Supercopa Libertadores", "season": "1996" },
+    { "competition": "Recopa Sudamericana", "season": "1997" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1998" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2005" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2009" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2011" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2012" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2013" },
+    { "competition": "Copa Campeonato", "season": "2013" },
+    { "competition": "Supercopa Argentina", "season": "2013/14" },
+    { "competition": "Supercopa Argentina", "season": "2024" },
+    { "competition": "Supercopa Internacional", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q215163" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bonaeropolis Ventorum",
+      "cloneShortName": "BON",
+      "fictionalId": 160,
+      "foundedSource": "https://www.wikidata.org/wiki/Q215163",
+      "id": 298,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield&oldid=1381421843",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield&oldid=1381421843",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bonaeropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

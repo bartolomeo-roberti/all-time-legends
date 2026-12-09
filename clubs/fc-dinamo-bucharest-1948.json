@@ -1,0 +1,90 @@
+{
+  "name": "FC Dinamo Bucharest",
+  "fullName": "Fotbal Club Dinamo București",
+  "shortName": "BUT",
+  "country": "ROU",
+  "founded": "1948",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff9e9e",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "pink, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#dedccb",
+        "pattern": "plain",
+        "trim": "#f30000",
+        "shorts": "#ff0000",
+        "socks": "#e3ded2",
+        "description": "cream, red trim; red shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga I", "season": "1955" },
+    { "competition": "Liga I", "season": "1961/62" },
+    { "competition": "Liga I", "season": "1962/63" },
+    { "competition": "Cupa României", "season": "1963/64" },
+    { "competition": "Liga I", "season": "1963/64" },
+    { "competition": "Liga I", "season": "1964/65" },
+    { "competition": "Cupa României", "season": "1967/68" },
+    { "competition": "Liga I", "season": "1970/71" },
+    { "competition": "Liga I", "season": "1972/73" },
+    { "competition": "Liga I", "season": "1974/75" },
+    { "competition": "Liga I", "season": "1976/77" },
+    { "competition": "Cupa României", "season": "1981/82" },
+    { "competition": "Liga I", "season": "1981/82" },
+    { "competition": "Liga I", "season": "1982/83" },
+    { "competition": "Cupa României", "season": "1983/84" },
+    { "competition": "Liga I", "season": "1983/84" },
+    { "competition": "Cupa României", "season": "1985/86" },
+    { "competition": "Cupa României", "season": "1989/90" },
+    { "competition": "Liga I", "season": "1989/90" },
+    { "competition": "Liga I", "season": "1991/92" },
+    { "competition": "Cupa României", "season": "1999/00" },
+    { "competition": "Liga I", "season": "1999/00" },
+    { "competition": "Cupa României", "season": "2000/01" },
+    { "competition": "Liga I", "season": "2001/02" },
+    { "competition": "Cupa României", "season": "2002/03" },
+    { "competition": "Cupa României", "season": "2003/04" },
+    { "competition": "Liga I", "season": "2003/04" },
+    { "competition": "Liga II", "season": "2003/04" },
+    { "competition": "Cupa României", "season": "2004/05" },
+    { "competition": "Supercupa României", "season": "2005/06" },
+    { "competition": "Liga I", "season": "2006/07" },
+    { "competition": "Cupa României", "season": "2011/12" },
+    { "competition": "Supercupa României", "season": "2012/13" },
+    { "competition": "Cupa Ligii", "season": "2016/17" },
+    { "competition": "Uzbekistan Super Cup", "season": "2026" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q204237" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bucaresta Lacunarum",
+      "cloneShortName": "BBH",
+      "fictionalId": 301,
+      "foundedSource": "https://www.wikidata.org/wiki/Q204237",
+      "id": 479,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dinamo_Bucure%C8%99ti&oldid=1383766884",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dinamo_Bucure%C8%99ti&oldid=1383766884",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bucaresta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

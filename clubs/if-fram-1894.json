@@ -1,0 +1,54 @@
+{
+  "name": "IF Fram",
+  "fullName": "Idrettsforeningen Fram",
+  "shortName": "FRM",
+  "country": "NOR",
+  "founded": "1894",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red and blue vertical stripes; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white; red shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2483534" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Larvicum Salmonum",
+      "cloneShortName": "SLO",
+      "fictionalId": 1881,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2483534",
+      "id": 1762,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IF_Fram_Larvik&oldid=1345318187",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IF_Fram_Larvik&oldid=1345318187",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Larvicum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

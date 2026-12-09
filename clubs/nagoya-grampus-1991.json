@@ -1,0 +1,58 @@
+{
+  "name": "Nagoya Grampus",
+  "shortName": "NGY",
+  "country": "JPN",
+  "founded": "1991",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#d70c18",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#d70c18",
+        "socks": "#d70c18",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Emperor's Cup", "season": "1995" },
+    { "competition": "Japanese Super Cup", "season": "1996" },
+    { "competition": "Emperor's Cup", "season": "1999" },
+    { "competition": "J1 League", "season": "2010" },
+    { "competition": "Japanese Super Cup", "season": "2011" },
+    { "competition": "J.League Cup", "season": "2021" },
+    { "competition": "J.League Cup", "season": "2024" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nagoya Figulorum",
+      "cloneShortName": "FIG",
+      "fictionalId": 270,
+      "foundedSource": "https://www.wikidata.org/wiki/Q249662",
+      "id": 439,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Nagoya_Grampus&oldid=1383201704",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Nagoya_Grampus&oldid=1383201704",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nagoya",
+      "latinCitySource": "la-label"
+    }
+  }
+}

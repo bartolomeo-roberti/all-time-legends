@@ -1,0 +1,49 @@
+{
+  "name": "MFK Zemplín Michalovce",
+  "shortName": "MIC",
+  "country": "SVK",
+  "founded": "1912",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffee00",
+        "pattern": "plain",
+        "trim": "#0000cf",
+        "shorts": "#0000dd",
+        "socks": "#ffef00",
+        "description": "yellow, blue trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000cf",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Michalovca Piscosa",
+      "cloneShortName": "MIC",
+      "fictionalId": 1139,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3174200",
+      "id": 2009,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MFK_Zempl%C3%ADn_Michalovce&oldid=1383565349",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MFK_Zempl%C3%ADn_Michalovce&oldid=1383565349",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Michalovca",
+      "latinCitySource": "latinized"
+    }
+  }
+}

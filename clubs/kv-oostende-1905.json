@@ -1,0 +1,50 @@
+{
+  "name": "KV Oostende",
+  "fullName": "Koninklijke Voetbalclub Oostende",
+  "shortName": "KVO",
+  "country": "BEL",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-fess", "charge": "ancora" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f30104",
+        "pattern": "plain",
+        "trim": "#d10510",
+        "shorts": "#00a553",
+        "socks": "#ff0000",
+        "description": "red; green shorts, red socks"
+      },
+      "away": {
+        "shirt": "#1a1718",
+        "pattern": "plain",
+        "trim": "#231f20",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ostenda Maris",
+      "cloneShortName": "STN",
+      "fictionalId": 743,
+      "foundedSource": "https://www.wikidata.org/wiki/Q370206",
+      "id": 1124,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KV_Oostende&oldid=1377448876",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KV_Oostende&oldid=1377448876",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ostenda",
+      "latinCitySource": "la-label"
+    }
+  }
+}

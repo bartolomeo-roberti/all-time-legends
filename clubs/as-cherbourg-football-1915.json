@@ -1,0 +1,50 @@
+{
+  "name": "AS Cherbourg Football",
+  "fullName": "Association Sportive Cherbourg Football",
+  "shortName": "CHG",
+  "country": "FRA",
+  "founded": "1915",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0f0f9c",
+        "pattern": "plain",
+        "trim": "#0f0f9c",
+        "shorts": "#ffffff",
+        "socks": "#0f0f9c",
+        "description": "royal blue; white shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#d21d14",
+        "pattern": "plain",
+        "trim": "#d21d14",
+        "shorts": "#ffffff",
+        "socks": "#d21d14",
+        "description": "red; white shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Coriallum Maius Normannicum",
+      "cloneShortName": "CMA",
+      "fictionalId": 1632,
+      "foundedSource": "https://www.wikidata.org/wiki/Q298279",
+      "id": 2531,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Cherbourg_Football&oldid=1384741464",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Cherbourg_Football&oldid=1384741464",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Coriallum Maius",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Fenerbahçe S.K. U21",
+  "fullName": "Fenerbahçe Spor Kulübü U21",
+  "shortName": "FSK",
+  "country": "TUR",
+  "founded": "1907",
+  "colours": { "primary": "#ecc42a", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-fess", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "stripes",
+        "patternColour": "#000060",
+        "trim": "#000060",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "yellow and navy vertical stripes, navy trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Constantinopolis Cisternarum",
+      "cloneShortName": "CBP",
+      "fictionalId": 1457,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5443324",
+      "id": 2349,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fenerbah%C3%A7e_S.K._U21&oldid=1363995088",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fenerbah%C3%A7e_S.K._U21&oldid=1363995088",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Constantinopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

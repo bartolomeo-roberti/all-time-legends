@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Jeong Sang-bin", "given": "Sang-bin", "family": "Jeong", "full": "Jeong Sang-bin" },
+  "born": "2002",
+  "nationality": "KOR",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "st-louis-city-sc-2019",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CFW known for explosive acceleration and direct dribbling; modern Korean winger with inverted tendencies.",
+    "careerSummary": "Emerged at Suwon Samsung Bluewings; rising star in K League 1 (2022-present); potential yet to be fully realized.",
+    "career": [
+      { "season": "2020", "club": "suwon-samsung-bluewings-fc-1995", "apps": 0, "goals": 0 },
+      { "season": "2021", "club": "suwon-samsung-bluewings-fc-1995", "apps": 28, "goals": 6 },
+      { "season": "2021/22", "club": "grasshopper-1886", "apps": 6, "goals": 0 },
+      { "season": "2021/22", "club": "wolves-1877", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "club": "grasshopper-1886", "apps": 7, "goals": 0 },
+      { "season": "2023", "clubName": "Minnesota United FC", "apps": 23, "goals": 1 },
+      { "season": "2024", "clubName": "Minnesota United FC", "apps": 32, "goals": 6 },
+      { "season": "2025", "clubName": "Minnesota United FC", "apps": 15, "goals": 0 },
+      { "season": "2025", "club": "st-louis-city-sc-2019", "apps": 9, "goals": 1 },
+      { "season": "2026", "club": "st-louis-city-sc-2019", "apps": 19, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "KOR", "from": 2021, "to": 2021, "caps": 1, "goals": 1 },
+      { "team": "KOR", "from": 2025, "to": 2025, "caps": 2, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q105106303" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JBN",
+      "id": 7218,
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "apps": 1, "from": 2021, "goals": 1, "rows": 2, "team": "South Korea", "to": 2021 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 28, "club": "suwon-samsung-bluewings-fc-1995", "from": 2020, "goals": 6, "to": 2022 },
+          { "apps": 13, "club": "grasshopper-1886", "from": 2022, "goals": 0, "to": 2023 },
+          { "apps": 0, "club": "wolves-1877", "from": 2022, "goals": 0, "to": 2023 },
+          { "apps": 23, "clubName": "Minnesota United FC", "from": 2023, "goals": 1, "to": 2025 },
+          { "club": "st-louis-city-sc-2019", "from": 2025 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "FC Dordrecht",
+  "fullName": "Football Club Dordrecht",
+  "shortName": "DRR",
+  "country": "NED",
+  "founded": "1883",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#069331",
+        "pattern": "stripes",
+        "patternColour": "#93d0a5",
+        "trim": "#ffffff",
+        "shorts": "#069261",
+        "socks": "#069261",
+        "description": "green and light grey vertical stripes, white trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, red trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "1982–83 Eerste Divisie", "season": "1982/83" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dordracum Navium",
+      "cloneShortName": "NAM",
+      "fictionalId": 542,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1045811",
+      "id": 821,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dordrecht&oldid=1380810927",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dordrecht&oldid=1380810927",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dordracum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

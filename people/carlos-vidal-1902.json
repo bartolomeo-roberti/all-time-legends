@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Carlos Vidal", "given": "Carlos", "family": "Vidal", "full": "Carlos Vidal Lepe" },
+  "born": "1902",
+  "nationality": "CHI",
+  "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1930,
+    "mainClub": "audax-italiano-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 232,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 42,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "Pioneering forward known for goal-scoring instincts and versatility; a legend in early 20th-century Chilean football.",
+    "careerSummary": "Emerged at Colo-Colo; peak in 1920s Chile; early South American star, prolific scorer for club and country.",
+    "career": [
+      { "season": "1930", "club": "audax-italiano-1910" },
+      { "season": "1934", "club": "magallanes-1925" },
+      { "season": "1935", "club": "magallanes-1925" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1930, "to": 1930 },
+      { "team": "CHI", "from": 1931, "to": 1931 },
+      { "team": "CHI", "from": 1932, "to": 1932 },
+      { "team": "CHI", "from": 1933, "to": 1933 },
+      { "team": "CHI", "from": 1934, "to": 1934 },
+      { "team": "CHI", "from": 1935, "to": 1935 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q164287" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "VID",
+      "id": 4413,
+      "lookPhotoDate": "1930-06-20",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Carlos_Vidal,_Los_Sports,_1930-06-20_(378).jpg",
+      "player": {
+        "careerSources": ["period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 6, "from": 1930, "goals": 2, "rows": 6, "team": "Chile", "to": 1935 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "magallanes-1925", "from": 1934, "goals": 6, "to": 1935 },
+          { "club": "audax-italiano-1910" }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Karabec", "given": "Adam", "family": "Karabec", "full": "Adam Karabec" },
+  "born": "2003",
+  "nationality": "CZE",
+  "appearance": { "height": 187, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "ac-sparta-prague-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CMF known for modern pressing and progressive carries; 2020s Czech midfield dynamo.",
+    "careerSummary": "Emerged at Sparta Prague; peak at Viktoria Plzeň (2021-present); rising star in Czech football.",
+    "career": [
+      { "season": "2019/20", "club": "ac-sparta-prague-1893", "apps": 10, "goals": 1 },
+      { "season": "2020/21", "club": "ac-sparta-prague-1893", "apps": 23, "goals": 3 },
+      { "season": "2021/22", "club": "ac-sparta-prague-1893", "apps": 30, "goals": 2 },
+      { "season": "2022/23", "club": "ac-sparta-prague-1893", "apps": 23, "goals": 2 },
+      { "season": "2022/23", "clubName": "AC Sparta Prague B", "apps": 5, "goals": 0 },
+      { "season": "2023/24", "club": "ac-sparta-prague-1893", "apps": 21, "goals": 4 },
+      { "season": "2024/25", "club": "hamburger-sv-1887", "apps": 31, "goals": 3 },
+      { "season": "2025/26", "club": "lyon-1950", "apps": 21, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2025, "to": 2025, "caps": 4, "goals": 2 },
+      { "team": "CZE", "from": 2026, "to": 2026, "caps": 3, "goals": 1 },
+      { "team": "CZE", "from": 2025, "to": 2025, "caps": 4, "goals": 2 },
+      { "team": "CZE", "from": 2026, "to": 2026, "caps": 3, "goals": 1 }
+    ],
+    "honours": [
+      { "team": "ac-sparta-prague-1893", "competition": "Czech First League", "season": "2022/23" },
+      { "team": "ac-sparta-prague-1893", "competition": "Czech Cup", "season": "2023/24" },
+      { "team": "ac-sparta-prague-1893", "competition": "Czech First League", "season": "2023/24" }
+    ],
+    "awards": [
+      { "name": "Czech Talent of the Year", "season": "2021" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q83695618" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "KBC",
+      "id": 7397,
+      "lookPhotoDate": "2025-03-05",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:2025-03-05_Adam_Karabec_HSV_pic1.jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 2, "team": "Czech Republic" },
+          { "rows": 2, "team": "Czechia" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "ac-sparta-prague-1893" }
+        ]
+      }
+    }
+  }
+}

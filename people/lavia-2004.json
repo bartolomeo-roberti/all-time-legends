@@ -1,0 +1,155 @@
+{
+  "name": { "known": "Lavia", "given": "Roméo", "family": "Lavia", "full": "Roméo Lavia" },
+  "born": "2004",
+  "nationality": "BEL",
+  "appearance": {
+    "height": 181,
+    "build": "lean",
+    "hairStyle": "long",
+    "hairColour": "black",
+    "beardStyle": "stubble",
+    "skinTone": "dark",
+    "features": "Possesses a slender yet athletic physique, with a graceful stride. He often has a calm and composed demeanor, even in intense moments."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CDF", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2025,
+    "mainClub": "chelsea-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 175,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "A composed and technically gifted defensive midfielder who excels at retaining possession and dictating play. His passing range and defensive contributions are vital.",
+    "careerSummary": "Emerged at Man City; a prodigious talent who moved to Southampton and then Chelsea, showcasing his potential.",
+    "career": [
+      { "season": "2020/21", "club": "manchester-city-1894" },
+      { "season": "2021/22", "club": "manchester-city-1894", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "club": "southampton-f-c-1885", "apps": 29, "goals": 1 },
+      { "season": "2023/24", "club": "chelsea-1905", "apps": 1, "goals": 0 },
+      { "season": "2024/25", "club": "chelsea-1905", "apps": 16, "goals": 0 },
+      { "season": "2025/26", "club": "chelsea-1905", "apps": 12, "goals": 0 },
+      { "season": "2026/27", "club": "chelsea-1905", "apps": 7, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 2023, "to": 2023, "caps": 1, "goals": 0 },
+      { "team": "BEL", "from": 2026, "to": 2026, "caps": 4, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "chelsea-1905", "competition": "UEFA Conference League", "season": "2024/25" },
+      { "team": "chelsea-1905", "competition": "FIFA Club World Cup", "season": "2025" }
+    ],
+    "awards": [
+      { "name": "Manchester City EDS Players' Player of the Year", "season": "2020/21" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q108649714" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "LVI",
+      "hairText": "Dark brown, short, neatly styled",
+      "id": 1936,
+      "lookPhotoDate": "2025-04-20",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Rom%C3%A9o_Lavia_20042025_(1)_cropped.jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia" }
+        ],
+        "careerSources": ["period", "table", "table", "table", "table", "table", "table"],
+        "confidence": "high",
+        "national": [
+          { "rows": 2, "team": "Belgium" }
+        ],
+        "palmares": [
+          { "competition": "UEFA Conference League", "count": 1 },
+          { "competition": "Intercontinental Cup / Club World Cup", "count": 1 }
+        ],
+        "stays": [
+          { "apps": 0, "club": "manchester-city-1894", "from": 2021, "goals": 0, "to": 2022 },
+          { "apps": 29, "club": "southampton-f-c-1885", "from": 2022, "goals": 1, "to": 2023 },
+          { "club": "chelsea-1905", "from": 2023 }
+        ]
+      }
+    }
+  }
+}

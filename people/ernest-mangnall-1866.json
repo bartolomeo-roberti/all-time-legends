@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Ernest Mangnall", "given": "Ernest", "family": "Mangnall" },
+  "born": "1866",
+  "nationality": "ENG",
+  "appearance": { "beardStyle": "moustache" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "burnley-f-c-1882", "from": 1900, "to": 1903 },
+      { "team": "manchester-united-1878", "from": 1903, "to": 1912 },
+      { "team": "manchester-city-1894", "from": 1912, "to": 1924 }
+    ],
+    "honours": [
+      { "team": "manchester-united-1878", "competition": "Football League First Division", "season": "1907/08" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1908" },
+      { "team": "manchester-united-1878", "competition": "FA Cup", "season": "1908/09" },
+      { "team": "manchester-united-1878", "competition": "Football League First Division", "season": "1910/11" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1911" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q706085" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ernest_Mangnall" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 660,
+        "sources": [
+          { "reference": "Q706085", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ernest_Mangnall", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two First Division titles and an FA Cup with Manchester United, along with two Charity Shields, during a long top-division career spanning over two decades."
+      },
+      "dnaCode": "EEG",
+      "id": 11439,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Ernest_Mangnall.jpg"
+    }
+  }
+}

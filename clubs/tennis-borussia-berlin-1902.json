@@ -1,0 +1,49 @@
+{
+  "name": "Tennis Borussia Berlin",
+  "shortName": "TBB",
+  "country": "GER",
+  "founded": "1902",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#9400d3",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#9400d3",
+        "socks": "#9400d3",
+        "description": "purple, white trim; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Berolinum Solis",
+      "cloneShortName": "BBQ",
+      "fictionalId": 787,
+      "foundedSource": "https://www.wikidata.org/wiki/Q639560",
+      "id": 1190,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tennis_Borussia_Berlin&oldid=1367403497",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tennis_Borussia_Berlin&oldid=1367403497",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Berolinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

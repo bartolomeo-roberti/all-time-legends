@@ -1,0 +1,53 @@
+{
+  "name": "STV Horst-Emscher",
+  "shortName": "SAM",
+  "country": "GER",
+  "founded": "1892",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#4876ff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#4876ff",
+        "description": "sky blue, black trim; black shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#4876ff",
+        "description": "white; black shorts, sky blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q318080" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gelsenkircha Carbonis",
+      "cloneShortName": "GHA",
+      "fictionalId": 1772,
+      "foundedSource": "https://www.wikidata.org/wiki/Q318080",
+      "id": 2707,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=STV_Horst-Emscher&oldid=1367568321",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shirt", "trim"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=STV_Horst-Emscher&oldid=1367568321",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gelsenkircha",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "name": { "known": "Galindo", "given": "Plácido", "family": "Galindo", "full": "Plácido Reynaldo Galindo Pando" },
+  "born": "1906",
+  "nationality": "PER",
+  "appearance": {
+    "height": 179,
+    "build": "athletic",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Well-proportioned and athletic, with a determined stride. Possessed a calm, collected presence even in intense moments."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1932,
+    "mainClub": "universitario-1924",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "A tenacious midfielder dedicated to defensive tasks. Excels in tackles and maintains good stamina, but his offensive contribution is limited.",
+    "careerSummary": "Galindo began his career at Club Atlético Lanús, later moving to Estudiantes de La Plata. He found his peak at Universitario, where he became a key figure before concluding his career at Club Atlético Atlanta.",
+    "career": [
+      { "season": "1924", "club": "universitario-1924" },
+      { "season": "1925", "club": "universitario-1924" },
+      { "season": "1926", "club": "universitario-1924" },
+      { "season": "1927", "club": "universitario-1924" },
+      { "season": "1928", "club": "universitario-1924" },
+      { "season": "1929", "club": "universitario-1924" },
+      { "season": "1930", "club": "universitario-1924" },
+      { "season": "1931", "club": "universitario-1924" },
+      { "season": "1932", "club": "universitario-1924" },
+      { "season": "1933", "club": "universitario-1924" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2621986" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "PGN",
+      "hairText": "Dark, short, neat",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 1270,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "rows": 0, "team": "Peru" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "universitario-1924" }
+        ]
+      }
+    }
+  }
+}

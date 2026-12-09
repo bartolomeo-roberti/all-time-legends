@@ -1,0 +1,51 @@
+{
+  "name": "MC Oujda",
+  "fullName": "Mouloudia Club d'Oujda",
+  "shortName": "MCO",
+  "country": "MAR",
+  "founded": "1946",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "noctua" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#007700",
+        "socks": "#007700",
+        "description": "green and white vertical stripes, white trim; dark green shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#efefef",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ugda Occidua",
+      "cloneShortName": "OCA",
+      "fictionalId": 1328,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1950256",
+      "id": 2205,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MC_Oujda&oldid=1375479582",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MC_Oujda&oldid=1375479582",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ugda",
+      "latinCitySource": "la-label"
+    }
+  }
+}

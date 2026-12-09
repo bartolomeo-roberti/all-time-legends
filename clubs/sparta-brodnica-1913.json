@@ -1,0 +1,50 @@
+{
+  "name": "Sparta Brodnica",
+  "fullName": "Miejski Klub Sportowy Sparta Brodnica",
+  "shortName": "BRO",
+  "country": "POL",
+  "founded": "1913",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffd700",
+        "pattern": "plain",
+        "trim": "#ffd700",
+        "shorts": "#000000",
+        "socks": "#ffd700",
+        "description": "yellow; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffd700",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, yellow trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Brodnica Militaris",
+      "cloneShortName": "BRO",
+      "fictionalId": 1551,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7573826",
+      "id": 2449,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sparta_Brodnica&oldid=1330103858",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sparta_Brodnica&oldid=1330103858",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Brodnica",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "SC Telstar",
+  "fullName": "Sport Club Telstar",
+  "shortName": "SCT",
+  "country": "NED",
+  "founded": "1963",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#1b3359",
+        "pattern": "plain",
+        "trim": "#1b3359",
+        "shorts": "#1b3359",
+        "socks": "#1b3359",
+        "description": "dark blue; dark blue shorts, dark blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Velsenum Litorale",
+      "cloneShortName": "LAL",
+      "fictionalId": 1337,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1071713",
+      "id": 2214,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Telstar&oldid=1383389040",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Telstar&oldid=1383389040",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shirt", "trim", "shorts"]
+        }
+      },
+      "latinCity": "Velsenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

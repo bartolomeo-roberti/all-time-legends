@@ -1,0 +1,52 @@
+{
+  "name": "Oita Trinita",
+  "shortName": "OIT",
+  "country": "JPN",
+  "founded": "1994",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "bordure", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#09399d",
+        "pattern": "plain",
+        "trim": "#09399d",
+        "shorts": "#0e0e0e",
+        "socks": "#09399d",
+        "description": "royal blue; black shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#c6c6c6",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "J.League Cup", "season": "2008" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Oitashium Thermarum",
+      "cloneShortName": "THM",
+      "fictionalId": 212,
+      "foundedSource": "https://www.wikidata.org/wiki/Q385074",
+      "id": 363,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Oita_Trinita&oldid=1382388263",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Oita_Trinita&oldid=1382388263",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Oitashium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

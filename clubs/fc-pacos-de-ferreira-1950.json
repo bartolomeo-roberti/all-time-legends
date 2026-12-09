@@ -1,0 +1,49 @@
+{
+  "name": "FC Paços de Ferreira",
+  "shortName": "PAF",
+  "country": "POR",
+  "founded": "1950",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-saltire", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffe100",
+        "pattern": "plain",
+        "trim": "#d90000",
+        "shorts": "#114422",
+        "socks": "#ffdd00",
+        "description": "yellow, red trim; dark green shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#474747",
+        "pattern": "plain",
+        "trim": "#dcbc50",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark grey, gold trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Palatia Ferrariae Fumaria",
+      "cloneShortName": "FMR",
+      "fictionalId": 970,
+      "foundedSource": "https://www.wikidata.org/wiki/Q371136",
+      "id": 1806,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Pa%C3%A7os_de_Ferreira&oldid=1377734814",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Pa%C3%A7os_de_Ferreira&oldid=1377734814",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Palatia Ferrariae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

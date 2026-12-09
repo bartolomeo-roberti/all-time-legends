@@ -1,0 +1,52 @@
+{
+  "name": "FC Baden",
+  "shortName": "BDN",
+  "country": "SUI",
+  "founded": "1897",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q429468" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aquae Helveticae Thermarum",
+      "cloneShortName": "AQH",
+      "fictionalId": 1742,
+      "foundedSource": "https://www.wikidata.org/wiki/Q429468",
+      "id": 2677,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Baden&oldid=1355796755",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Baden&oldid=1355796755",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aquae Helveticae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Melbourne Victory FC",
+  "fullName": "Melbourne Victory Football Club",
+  "shortName": "MNE",
+  "country": "AUS",
+  "founded": "2004",
+  "colours": { "primary": "#2e3d7a", "secondary": "#a59c8c" },
+  "crest": { "partition": "per-chevron", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000947",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000947",
+        "socks": "#000947",
+        "description": "navy, white trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#e3e3e3",
+        "pattern": "plain",
+        "trim": "#e3e3e3",
+        "shorts": "#e3e3e3",
+        "socks": "#e3e3e3",
+        "description": "cream; cream shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "List of A-League Men honours", "season": "2014/15" },
+    { "competition": "Australia Cup", "season": "2015" },
+    { "competition": "List of A-League Men honours", "season": "2017/18" },
+    { "competition": "Australia Cup", "season": "2021" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q316789" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Melburnia Solis",
+      "cloneShortName": "MLB",
+      "fictionalId": 1692,
+      "foundedSource": "https://www.wikidata.org/wiki/Q316789",
+      "id": 2594,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Melbourne_Victory_FC&oldid=1384459606",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Melbourne_Victory_FC&oldid=1384459606",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Melburnia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

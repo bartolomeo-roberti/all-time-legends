@@ -1,0 +1,51 @@
+{
+  "name": "FC Erzgebirge Aue",
+  "fullName": "Fußball Club Erzgebirge Aue",
+  "shortName": "AUE",
+  "country": "GER",
+  "founded": "1990",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#3c0082",
+        "pattern": "stripes",
+        "patternColour": "#8445d9",
+        "trim": "#ffffff",
+        "shorts": "#4c0091",
+        "socks": "#4c0091",
+        "description": "navy and purple vertical stripes, white trim; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aua Fodinae",
+      "cloneShortName": "FDN",
+      "fictionalId": 675,
+      "foundedSource": "https://www.wikidata.org/wiki/Q141882",
+      "id": 1022,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Erzgebirge_Aue&oldid=1383336533",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Erzgebirge_Aue&oldid=1383336533",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aua",
+      "latinCitySource": "latinized"
+    }
+  }
+}

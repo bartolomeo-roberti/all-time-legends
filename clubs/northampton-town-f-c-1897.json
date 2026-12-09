@@ -1,0 +1,52 @@
+{
+  "name": "Northampton Town F.C.",
+  "shortName": "NTF",
+  "country": "ENG",
+  "founded": "1897",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#72202b",
+        "pattern": "plain",
+        "trim": "#f9f9f9",
+        "shorts": "#ffffff",
+        "socks": "#72202b",
+        "description": "claret, white trim; white shorts, claret socks"
+      },
+      "away": {
+        "shirt": "#fc5fb3",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#fc5fb3",
+        "description": "pink, black trim; black shorts, pink socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL League Two", "season": "2015/16" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Northamptonia Militum",
+      "cloneShortName": "MIM",
+      "fictionalId": 1254,
+      "foundedSource": "https://www.wikidata.org/wiki/Q48945",
+      "id": 2131,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Northampton_Town_F.C.&oldid=1379033563",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Northampton_Town_F.C.&oldid=1379033563",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Northamptonia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

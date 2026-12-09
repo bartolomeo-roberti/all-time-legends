@@ -1,0 +1,60 @@
+{
+  "name": { "known": "Sepp Herberger", "given": "Sepp", "family": "Herberger" },
+  "born": "1897",
+  "nationality": "GER",
+  "coach": {
+    "stature": 213,
+    "characteristics": { "discipline": 2, "reading": 2, "developing": -1, "motivating": 1 },
+    "spells": [
+      { "teamName": "SV Nowawes 03", "from": 1928, "to": 1929 },
+      { "teamName": "Tennis Borussia Berlin", "from": 1930, "to": 1932 },
+      { "teamName": "Western Germany", "from": 1932, "to": 1933 },
+      { "team": "GER", "from": 1936, "to": 1942 },
+      { "team": "eintracht-frankfurt-1899", "from": 1945, "to": 1946 },
+      { "team": "FRG", "from": 1950, "to": 1964 }
+    ],
+    "honours": [
+      { "team": "FRG", "competition": "FIFA World Cup", "season": "1954" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q157820" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Sepp_Herberger" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Il suo successo come allenatore era basato da una parte nel raccogliere giocatori disciplinati e laboriosi.",
+            "source": "https://it.wikipedia.org/wiki/Sepp_Herberger"
+          },
+          {
+            "kind": "reading",
+            "quote": "In the 1954 World Cup final he adjusted his plan after the 8-3 group loss to Hungary by changing the setup, using man-marking and wing attacks to beat the favorites 3-2.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "Herberger is associated more with established national-team leaders like Fritz Walter than with producing a stream of teenage first-team breakthroughs, and his record does not show a clearly elite youth-development profile.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He turned West Germany into world champions in 1954 and kept the national team competitive across long periods, culminating in a 167-match international coaching record with 94 wins.",
+            "source": "editor"
+          }
+        ],
+        "id": 33,
+        "sources": [
+          { "reference": "Q157820", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Sepp_Herberger", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the 1954 FIFA World Cup with West Germany and led them to strong finishes in subsequent tournaments, cementing his legacy as a top national team coach."
+      },
+      "dnaCode": "HEE",
+      "id": 11038
+    }
+  }
+}

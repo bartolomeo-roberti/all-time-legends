@@ -1,0 +1,58 @@
+{
+  "name": "Villarreal",
+  "fullName": "Villarreal Club de Fútbol",
+  "shortName": "VIL",
+  "country": "ESP",
+  "founded": "1923",
+  "colours": { "primary": "#ecc42a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#cbcbcb",
+        "pattern": "plain",
+        "trim": "#1880ff",
+        "shorts": "#cbcbcb",
+        "socks": "#cbcbcb",
+        "description": "light grey, turquoise trim; light grey shorts, light grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "UEFA Intertoto Cup", "season": "2003" },
+    { "competition": "UEFA Intertoto Cup", "season": "2004" },
+    { "competition": "UEFA Europa League", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q12297" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Villarrealum Aureum",
+      "cloneShortName": "AUM",
+      "fictionalId": 128,
+      "foundedSource": "https://www.wikidata.org/wiki/Q12297",
+      "id": 250,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Villarreal_CF&oldid=1384099362",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Villarreal_CF&oldid=1384099362",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Villarrealum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

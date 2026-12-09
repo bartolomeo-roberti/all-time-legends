@@ -1,0 +1,49 @@
+{
+  "name": "Sportkring Beveren",
+  "shortName": "SPG",
+  "country": "BEL",
+  "founded": "1936",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "aper" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#4545ba",
+        "shorts": "#0000ff",
+        "socks": "#ffe609",
+        "description": "yellow, royal blue trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f2e0b3",
+        "shorts": "#0000ff",
+        "socks": "#000080",
+        "description": "white, cream trim; blue shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Beverenum Agricolarum",
+      "cloneShortName": "GRC",
+      "fictionalId": 767,
+      "foundedSource": "https://www.wikidata.org/wiki/Q509170",
+      "id": 1158,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=SK_Beveren_(4068)&oldid=174062537",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=SK_Beveren_(4068)&oldid=174062537",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Beverenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

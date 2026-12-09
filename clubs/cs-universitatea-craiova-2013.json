@@ -1,0 +1,75 @@
+{
+  "name": "CS Universitatea Craiova",
+  "fullName": "Club Sportiv Universitatea Craiova",
+  "shortName": "NVR",
+  "country": "ROU",
+  "founded": "2013",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#7e8aff",
+        "trim": "#0040f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and sky blue vertical stripes, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0044ff",
+        "pattern": "stripes",
+        "patternColour": "#7e8aff",
+        "trim": "#e8e8e8",
+        "shorts": "#0044ff",
+        "socks": "#0044ff",
+        "description": "blue and sky blue vertical stripes, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga I", "season": "1973/74" },
+    { "competition": "Cupa României", "season": "1976/77" },
+    { "competition": "Cupa României", "season": "1977/78" },
+    { "competition": "Liga I", "season": "1979/80" },
+    { "competition": "Cupa României", "season": "1980/81" },
+    { "competition": "Liga I", "season": "1980/81" },
+    { "competition": "Cupa României", "season": "1982/83" },
+    { "competition": "Cupa României", "season": "1990/91" },
+    { "competition": "Liga I", "season": "1990/91" },
+    { "competition": "Cupa României", "season": "1992/93" },
+    { "competition": "Liga II", "season": "2005/06" },
+    { "competition": "Liga II", "season": "2013/14" },
+    { "competition": "Cupa României", "season": "2017/18" },
+    { "competition": "Cupa României", "season": "2020/21" },
+    { "competition": "Supercupa României", "season": "2021/22" },
+    { "competition": "Cupa României", "season": "2025/26" },
+    { "competition": "Liga I", "season": "2025/26" },
+    { "competition": "Supercupa României", "season": "2026/27" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q16838020" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Craiova Castrensis",
+      "cloneShortName": "CAH",
+      "fictionalId": 779,
+      "foundedSource": "https://www.wikidata.org/wiki/Q16838020",
+      "id": 1180,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CS_Universitatea_Craiova&oldid=1383544770",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CS_Universitatea_Craiova&oldid=1383544770",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Craiova",
+      "latinCitySource": "la-label"
+    }
+  }
+}

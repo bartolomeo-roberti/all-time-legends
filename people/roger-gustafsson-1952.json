@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Roger Gustafsson", "given": "Roger", "family": "Gustafsson" },
+  "born": "1952",
+  "nationality": "SWE",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "ifk-goteborg-1904", "from": 1983, "to": 1989 },
+      { "team": "ifk-goteborg-1904", "from": 1990, "to": 1995 },
+      { "teamName": "None", "from": 1996, "to": 1999 },
+      { "team": "ifk-goteborg-1904", "from": 2002, "to": 2002 }
+    ],
+    "honours": [
+      { "team": "ifk-goteborg-1904", "competition": "List of Swedish football champions", "season": "1990" },
+      { "team": "ifk-goteborg-1904", "competition": "List of Swedish football champions", "season": "1991" },
+      { "team": "ifk-goteborg-1904", "competition": "Svenska Cupen", "season": "1991" },
+      { "team": "ifk-goteborg-1904", "competition": "List of Swedish football champions", "season": "1993" },
+      { "team": "ifk-goteborg-1904", "competition": "List of Swedish football champions", "season": "1994" },
+      { "team": "ifk-goteborg-1904", "competition": "List of Swedish football champions", "season": "1995" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q182996" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Roger_Gustafsson" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 277,
+        "sources": [
+          { "reference": "Q182996", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Roger_Gustafsson", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple Swedish championships and notable Champions League performances with IFK Göteborg."
+      },
+      "dnaCode": "GTF",
+      "id": 11181
+    }
+  }
+}

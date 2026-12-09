@@ -1,0 +1,75 @@
+{
+  "name": "New York Apollo",
+  "shortName": "NEW",
+  "country": "USA",
+  "founded": "1950",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0044bb",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0044bb",
+        "socks": "#0044bb",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "North American Soccer League", "season": "1977" },
+    { "competition": "North American Soccer League", "season": "1978" },
+    { "competition": "Cosmopolitan Soccer League", "season": "1980" },
+    { "competition": "Eastern Conference (MLS)", "season": "1980" },
+    { "competition": "North American Soccer League", "season": "1980" },
+    { "competition": "Soccer Bowl", "season": "1980" },
+    { "competition": "Trans-Atlantic Challenge Cup", "season": "1980" },
+    { "competition": "U.S. Open Cup", "season": "1980" },
+    { "competition": "Eastern Conference (MLS)", "season": "1981" },
+    { "competition": "Eastern Conference (MLS)", "season": "1982" },
+    { "competition": "North American Soccer League", "season": "1982" },
+    { "competition": "Soccer Bowl", "season": "1982" },
+    { "competition": "Eastern Conference (MLS)", "season": "1983" },
+    { "competition": "West African Club Championship", "season": "1983" },
+    { "competition": "West African Club Championship", "season": "1984" },
+    { "competition": "North American Soccer League (2011–2017)", "season": "2013" },
+    { "competition": "Soccer Bowl", "season": "2013" },
+    { "competition": "North American Soccer League (2011–2017)", "season": "2015" },
+    { "competition": "Soccer Bowl", "season": "2015" },
+    { "competition": "North American Soccer League (2011–2017)", "season": "2016" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q12873908" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novum Eboracum Phoenicis",
+      "cloneShortName": "NOE",
+      "fictionalId": 1767,
+      "foundedSource": "https://www.wikidata.org/wiki/Q12873908",
+      "id": 2702,
+      "kits": {
+        "away": {
+          "source": "https://it.wikipedia.org/w/index.php?title=New_York_United&oldid=147674898",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shirt", "trim", "shorts", "socks"]
+        },
+        "home": {
+          "source": "https://it.wikipedia.org/w/index.php?title=New_York_United&oldid=147674898",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Novum Eboracum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

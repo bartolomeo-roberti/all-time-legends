@@ -1,0 +1,58 @@
+{
+  "name": "Racing de Santander",
+  "shortName": "SRA",
+  "country": "ESP",
+  "founded": "1913",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#000000",
+        "socks": "#369028",
+        "description": "white, green trim; black shorts, green socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#369028",
+        "shorts": "#369028",
+        "socks": "#000000",
+        "description": "black, green trim; green shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "1949/50" },
+    { "competition": "Segunda División", "season": "1959/60" },
+    { "competition": "Segunda División B", "season": "1990/91" },
+    { "competition": "Segunda División", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q12236" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Santanderum Cantuariorum",
+      "cloneShortName": "SNT",
+      "fictionalId": 926,
+      "foundedSource": "https://www.wikidata.org/wiki/Q12236",
+      "id": 1742,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Racing_de_Santander&oldid=1384175421",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Racing_de_Santander&oldid=1384175421",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Santanderum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

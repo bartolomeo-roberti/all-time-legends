@@ -1,0 +1,55 @@
+{
+  "name": "Audax Italiano",
+  "shortName": "AUD",
+  "country": "CHI",
+  "founded": "1910",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00b058",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#1c9e1c",
+        "description": "green, white trim; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#1c9e1c",
+        "socks": "#ffffff",
+        "description": "white; green shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Paulista Série A4", "season": "2008" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q758689" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctus Iacobus Andium",
+      "cloneShortName": "AND",
+      "fictionalId": 577,
+      "foundedSource": "https://www.wikidata.org/wiki/Q758689",
+      "id": 878,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Audax_Italiano&oldid=1380087072",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Audax_Italiano&oldid=1380087072",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctus Iacobus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

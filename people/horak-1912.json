@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Horák", "given": "Václav", "family": "Horák", "full": "Václav Horák" },
+  "born": "1912",
+  "nationality": "TCH",
+  "appearance": {
+    "height": 176,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1936,
+    "mainClub": "sk-slavia-prague-1892",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 118,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 80,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "Versatile forward admired for his speed and finishing in pre-war Czechoslovak football.",
+    "careerSummary": "Emerged at Slavia Prague; peak at Slavia (1930s); Czechoslovak star, 4x league top scorer.",
+    "career": [
+      { "season": "1934/35", "club": "viktoria-plzen-1911" },
+      { "season": "1935/36", "club": "viktoria-plzen-1911" },
+      { "season": "1936/37", "club": "sk-slavia-prague-1892" },
+      { "season": "1937/38", "club": "sk-slavia-prague-1892" },
+      { "season": "1938/39", "club": "sk-slavia-prague-1892" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1934, "to": 1934 },
+      { "team": "TCH", "from": 1935, "to": 1935 },
+      { "team": "TCH", "from": 1936, "to": 1936 },
+      { "team": "TCH", "from": 1937, "to": 1937 },
+      { "team": "TCH", "from": 1938, "to": 1938 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2479718" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "VHR",
+      "id": 8667,
+      "lookPhotoDate": "1933",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:V%C3%A1clav_Hor%C3%A1k_(1912-2000).jpg",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 11, "from": 1934, "goals": 5, "rows": 5, "team": "Czechoslovakia", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "viktoria-plzen-1911", "from": 1934, "to": 1936 },
+          { "club": "sk-slavia-prague-1892", "from": 1936, "to": 1939 },
+          { "clubName": "SK Kladno" }
+        ]
+      }
+    }
+  }
+}

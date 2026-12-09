@@ -1,0 +1,38 @@
+{
+  "name": "FK Pelikán Děčín",
+  "fullName": "Fotbalový klub Pelikán Děčín",
+  "shortName": "PEL",
+  "country": "CZE",
+  "founded": "1921",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#800080",
+        "pattern": "plain",
+        "trim": "#800080",
+        "shorts": "#800080",
+        "socks": "#000000",
+        "description": "purple; purple shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Decinum Navium",
+      "cloneShortName": "DEC",
+      "fictionalId": 1056,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5426308",
+      "id": 1921,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Pelik%C3%A1n_D%C4%9B%C4%8D%C3%ADn&oldid=1173540382",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Decinum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

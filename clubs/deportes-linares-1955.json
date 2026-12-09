@@ -1,0 +1,53 @@
+{
+  "name": "Deportes Linares",
+  "shortName": "DPR",
+  "country": "CHI",
+  "founded": "1955",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff1c1c",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white, red trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "white and blue vertical stripes; white shorts, blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q3492442" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Linaresum Carbonis",
+      "cloneShortName": "LIN",
+      "fictionalId": 1883,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3492442",
+      "id": 2832,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Linares&oldid=1372028534",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Linares&oldid=1372028534",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Linaresum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

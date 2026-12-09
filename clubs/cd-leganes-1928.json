@@ -1,0 +1,56 @@
+{
+  "name": "CD Leganés",
+  "fullName": "Club Deportivo Leganés",
+  "shortName": "LES",
+  "country": "ESP",
+  "founded": "1928",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#031970",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#004a8e",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, royal blue trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q856119" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Legamar Laterum",
+      "cloneShortName": "LER",
+      "fictionalId": 1125,
+      "foundedSource": "https://www.wikidata.org/wiki/Q856119",
+      "id": 1995,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Legan%C3%A9s&oldid=1382131271",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Legan%C3%A9s&oldid=1382131271",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Legamar",
+      "latinCitySource": "la-label"
+    }
+  }
+}

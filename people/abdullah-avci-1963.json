@@ -1,0 +1,52 @@
+{
+  "name": { "known": "Abdullah Avcı", "given": "Abdullah", "family": "Avcı" },
+  "born": "1963",
+  "nationality": "TUR",
+  "appearance": { "skinTone": "medium" },
+  "coach": {
+    "stature": 118,
+    "characteristics": { "reading": 2 },
+    "spells": [
+      { "team": "istanbulspor-a-s-1926", "from": 2002, "to": 2003 },
+      { "teamName": "Galatasaray U21", "from": 2004, "to": 2004 },
+      { "teamName": "Turkey U-17", "from": 2004, "to": 2005 },
+      { "team": "istanbul-basaksehir-f-k-2014", "from": 2006, "to": 2011 },
+      { "team": "TUR", "from": 2011, "to": 2013 },
+      { "team": "istanbul-basaksehir-f-k-2014", "from": 2014, "to": 2019 },
+      { "team": "besiktas-j-k-football-1903", "from": 2019, "to": 2020 },
+      { "team": "trabzonspor-1967", "from": 2020, "to": 2024 }
+    ],
+    "honours": [
+      { "team": "trabzonspor-1967", "competition": "Turkish Super Cup", "season": "2020/21" },
+      { "team": "trabzonspor-1967", "competition": "Süper Lig", "season": "2021/22" },
+      { "team": "trabzonspor-1967", "competition": "Turkish Super Cup", "season": "2022/23" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q26532" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Abdullah_Avcı" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "reading",
+            "quote": "He was known for his tactical acumen and ability to develop young players.",
+            "source": "https://en.wikipedia.org/wiki/Abdullah_Avc%C4%B1"
+          }
+        ],
+        "id": 378,
+        "sources": [
+          { "reference": "Q26532", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Abdullah_Avcı", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career in the Turkish Süper Lig with one league title and two domestic cups, but no significant continental success."
+      },
+      "dnaCode": "ABC",
+      "id": 11247,
+      "lookPhotoDate": "2016-08-26",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Abdullah_Avc%C4%B1_2016.jpg"
+    }
+  }
+}

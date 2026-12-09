@@ -1,0 +1,55 @@
+{
+  "name": "America Football Club",
+  "shortName": "AME",
+  "country": "BRA",
+  "founded": "1904",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e00000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#e00000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#cc0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Carioca Série A2", "season": "2009" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q463147" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Flumen Ianuarii Cataractarum",
+      "cloneShortName": "FAT",
+      "fictionalId": 842,
+      "foundedSource": "https://www.wikidata.org/wiki/Q463147",
+      "id": 1282,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=America_Football_Club_(Rio_de_Janeiro)&oldid=1364090133",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=America_Football_Club_(Rio_de_Janeiro)&oldid=1364090133",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Flumen Ianuarii",
+      "latinCitySource": "la-label"
+    }
+  }
+}

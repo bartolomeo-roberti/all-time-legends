@@ -1,0 +1,58 @@
+{
+  "name": "Dorados de Sinaloa",
+  "fullName": "Club de Fútbol Dorados de Sinaloa",
+  "shortName": "DRD",
+  "country": "MEX",
+  "founded": "2003",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#fab04c",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and gold hoops; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#010101",
+        "pattern": "plain",
+        "trim": "#5c411c",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, brown trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ascenso MX", "season": "2011" },
+    { "competition": "Copa MX", "season": "2012" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1243720" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Culiacana Floralis",
+      "cloneShortName": "CLC",
+      "fictionalId": 369,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1243720",
+      "id": 582,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dorados_de_Sinaloa&oldid=1384703584",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dorados_de_Sinaloa&oldid=1384703584",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Culiacana",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": { "known": "Bill Ridding", "given": "Bill", "family": "Ridding" },
+  "born": "1911",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "tranmere-rovers-f-c-1884", "from": 1942, "to": 1946 },
+      { "team": "bolton-1874", "from": 1950, "to": 1968 }
+    ],
+    "honours": [
+      { "team": "bolton-1874", "competition": "FA Cup", "season": "1957/58" },
+      { "team": "bolton-1874", "competition": "FA Community Shield", "season": "1958/59" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4910641" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Bill_Ridding" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 548,
+        "sources": [
+          { "reference": "Q4910641", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Bill_Ridding", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with Bolton Wanderers, including an FA Cup win in 1958 and a Charity Shield, but no sustained league success or further major trophies."
+      },
+      "dnaCode": "BIG",
+      "id": 11360
+    }
+  }
+}

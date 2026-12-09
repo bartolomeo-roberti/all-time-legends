@@ -1,0 +1,53 @@
+{
+  "name": "FC Thun",
+  "fullName": "Football Club Thun",
+  "shortName": "THU",
+  "country": "SUI",
+  "founded": "1898",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f90000",
+        "pattern": "plain",
+        "trim": "#ffe1e1",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, cream trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f0f0f0",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss Challenge League", "season": "2009/10" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Timium Alpium",
+      "cloneShortName": "ALP",
+      "fictionalId": 595,
+      "foundedSource": "https://www.wikidata.org/wiki/Q464775",
+      "id": 903,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Thun&oldid=1384014802",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Thun&oldid=1384014802",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Timium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

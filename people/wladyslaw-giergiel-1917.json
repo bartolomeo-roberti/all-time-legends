@@ -1,0 +1,50 @@
+{
+  "name": { "known": "Władysław Giergiel", "given": "Władysław", "family": "Giergiel" },
+  "born": "1917",
+  "nationality": "POL",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Wawel Kraków", "from": 1952, "to": 1952 },
+      { "teamName": "OWKS Bydgoszcz", "from": 1953, "to": 1954 },
+      { "teamName": "Polonia Gdańsk", "from": 1954, "to": 1955 },
+      { "teamName": "Wawel Kraków", "from": 1956, "to": 1956 },
+      { "team": "slask-wroclaw-1947", "from": 1962, "to": 1965 },
+      { "team": "gornik-zabrze-1948", "from": 1965, "to": 1966 },
+      { "teamName": "Bielawianka Bielawa", "from": 1967, "to": 1967 },
+      { "teamName": "Górnik Wałbrzych", "from": 1967, "to": 1968 },
+      { "teamName": "Motor Lublin", "from": 1969, "to": 1969 },
+      { "teamName": "Hutnik Kraków", "from": 1970, "to": 1971 },
+      { "teamName": "Celuloza Kostrzyn nad Odrą", "from": 1974, "to": 1975 },
+      { "teamName": "Narew Ostrołęka", "from": 1975, "to": 1976 },
+      { "teamName": "BKS Stal Bielsko-Biała" },
+      { "teamName": "Ślęza Wrocław" },
+      { "team": "zaglebie-walbrzych-1945" },
+      { "teamName": "BKS Bolesławiec" },
+      { "teamName": "Piast Nowa Ruda" },
+      { "teamName": "A.A.C. Eagles (youth)" }
+    ],
+    "honours": [
+      { "team": "slask-wroclaw-1947", "competition": "I liga", "season": "1963/64" },
+      { "team": "gornik-zabrze-1948", "competition": "Ekstraklasa", "season": "1965/66" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q9381831" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Władysław_Giergiel" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 742,
+        "sources": [
+          { "reference": "Q9381831", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Władysław_Giergiel", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career in Polish football with one Ekstraklasa title (Górnik Zabrze) and a II liga title (Śląsk Wrocław), but no sustained success at the highest level."
+      },
+      "dnaCode": "WGI",
+      "id": 11500
+    }
+  }
+}

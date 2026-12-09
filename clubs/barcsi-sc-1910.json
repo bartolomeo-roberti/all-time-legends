@@ -1,0 +1,51 @@
+{
+  "name": "Barcsi SC",
+  "fullName": "Barcsi Sport Club",
+  "shortName": "BSC",
+  "country": "HUN",
+  "founded": "1910",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "chief", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barcsum Fontis",
+      "cloneShortName": "BAP",
+      "fictionalId": 1548,
+      "foundedSource": "https://www.wikidata.org/wiki/Q722972",
+      "id": 2446,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Barcsi_SC&oldid=1364640129",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Barcsi_SC&oldid=1364640129",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barcsum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

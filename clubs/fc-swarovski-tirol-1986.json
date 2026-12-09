@@ -1,0 +1,48 @@
+{
+  "name": "FC Swarovski Tirol",
+  "shortName": "SWT",
+  "country": "AUT",
+  "founded": "1986",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Austrian Cup", "season": "1987/88" },
+    { "competition": "Austrian Cup", "season": "1988/89" },
+    { "competition": "Austrian Football Bundesliga", "season": "1988/89" },
+    { "competition": "List of Austrian football champions", "season": "1988/89" },
+    { "competition": "Austrian Football Bundesliga", "season": "1989/90" },
+    { "competition": "List of Austrian football champions", "season": "1989/90" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q697473" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pons Aeni Montium",
+      "cloneShortName": "PAM",
+      "fictionalId": 1835,
+      "foundedSource": "https://www.wikidata.org/wiki/Q697473",
+      "id": 2770,
+      "kits": {
+        "home": {
+          "source": "https://de.wikipedia.org/w/index.php?title=FC_Swarovski_Tirol&oldid=251600649",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pons Aeni",
+      "latinCitySource": "la-label"
+    }
+  }
+}

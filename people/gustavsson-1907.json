@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Gustavsson", "given": "Ragnar", "family": "Gustavsson", "full": "Ragnar Gustavsson" },
+  "born": "1907",
+  "nationality": "SWE",
+  "appearance": { "height": 179, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1932,
+    "mainClub": "gais-1894",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Center-forward known for speed and opportunistic goals; Swedish goal-poacher of the pre-WWII era.",
+    "careerSummary": "Emerged at IFK Göteborg; peak at AIK (1920s); a celebrated forward in Swedish football history.",
+    "career": [
+      { "season": "1929/30", "club": "gais-1894" },
+      { "season": "1930/31", "club": "gais-1894" },
+      { "season": "1931/32", "club": "gais-1894" },
+      { "season": "1932/33", "club": "gais-1894" },
+      { "season": "1933/34", "club": "gais-1894" },
+      { "season": "1934/35", "club": "gais-1894" },
+      { "season": "1935/36", "club": "gais-1894" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1932, "to": 1932 },
+      { "team": "SWE", "from": 1933, "to": 1933 },
+      { "team": "SWE", "from": 1934, "to": 1934 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1377788" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "RUV",
+      "id": 8622,
+      "lookPhotoDate": "1935",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Swefootball_ragnar_gustafsson.jpg",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 9, "from": 1932, "goals": 3, "rows": 3, "team": "Sweden", "to": 1934 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 109, "club": "gais-1894", "from": 1929, "goals": 57, "to": 1936 }
+        ]
+      }
+    }
+  }
+}

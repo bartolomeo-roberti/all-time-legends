@@ -1,0 +1,48 @@
+{
+  "name": { "known": "Ștefan Onisie", "given": "Ștefan", "family": "Onisie" },
+  "born": "1925",
+  "nationality": "ROU",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "fcsb-1947", "from": 1960, "to": 1961 },
+      { "team": "fcsb-1947", "from": 1962, "to": 1963 },
+      { "teamName": "Minerul Baia Mare", "from": 1964, "to": 1965 },
+      { "team": "fcsb-1947", "from": 1970, "to": 1971 },
+      { "teamName": "Universitatea Cluj", "from": 1971, "to": 1973 },
+      { "teamName": "Olimpia Satu Mare (technical director)", "from": 1974, "to": 1974 },
+      { "teamName": "Progresul Brăila", "from": 1974, "to": 1975 },
+      { "teamName": "FCM Giurgiu", "from": 1975, "to": 1977 },
+      { "team": "cfr-cluj-1907", "from": 1977, "to": 1979 },
+      { "teamName": "Metalurgistul Cugir", "from": 1979, "to": 1981 },
+      { "teamName": "Strungul Arad", "from": 1981, "to": 1984 }
+    ],
+    "honours": [
+      { "team": "fcsb-1947", "competition": "Liga I", "season": "1959/60" },
+      { "team": "fcsb-1947", "competition": "Liga I", "season": "1960/61" },
+      { "team": "fcsb-1947", "competition": "Cupa României", "season": "1969/70" },
+      { "team": "fcsb-1947", "competition": "Cupa României", "season": "1970/71" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q8083895" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ștefan_Onisie" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 711,
+        "sources": [
+          { "reference": "Q8083895", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ștefan_Onisie", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career with Steaua București, winning multiple Romanian League titles and Romanian Cups, but without sustained success at the highest level or international impact."
+      },
+      "dnaCode": "TFA",
+      "id": 11478,
+      "lookPhotoDate": "1964",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:%C8%98tefan_Onisie_1965.jpg"
+    }
+  }
+}

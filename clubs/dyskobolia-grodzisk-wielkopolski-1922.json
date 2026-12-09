@@ -1,0 +1,55 @@
+{
+  "name": "Dyskobolia Grodzisk Wielkopolski",
+  "shortName": "DGW",
+  "country": "POL",
+  "founded": "1922",
+  "colours": { "primary": "#efe6d4", "secondary": "#50b04a" },
+  "crest": { "partition": "plain", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#286f6b",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark teal trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#286f6b",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#286f6b",
+        "shorts": "#286f6b",
+        "socks": "#308080",
+        "description": "dark teal and black vertical stripes; dark teal shorts, teal socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ekstraklasa Cup", "season": "2006/07" },
+    { "competition": "Polish Cup", "season": "2006/07" },
+    { "competition": "Ekstraklasa Cup", "season": "2007/08" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Grodziscvielcopolscium Cervisiae",
+      "cloneShortName": "GRO",
+      "fictionalId": 651,
+      "foundedSource": "https://www.wikidata.org/wiki/Q189932",
+      "id": 989,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dyskobolia_Grodzisk_Wielkopolski&oldid=1312548235",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dyskobolia_Grodzisk_Wielkopolski&oldid=1312548235",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Grodziscvielcopolscium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

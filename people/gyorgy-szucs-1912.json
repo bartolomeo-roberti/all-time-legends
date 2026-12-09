@@ -1,0 +1,141 @@
+{
+  "name": { "known": "György Szűcs", "given": "György", "family": "Szűcs", "full": "György Szűcs" },
+  "born": "1912",
+  "nationality": "HUN",
+  "appearance": {
+    "height": 181,
+    "build": "strong",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Tall and physically dominant by 1930s standards; World Cup finalist"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1938,
+    "mainClub": "ujpest-1885",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 156,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "Physically imposing at 181 cm, Szűcs used aerial dominance and powerful presence to control midfield for Újpest and Hungary. A strong passer and robust ball-winner, he provided the platform for Hungary's gifted forwards in the attacking Central European style of the 1930s.",
+    "careerSummary": "Hungarian midfielder for Újpest FC who appeared in two FIFA World Cups (1934, 1938), reaching the 1938 final in which Hungary lost 4–2 to Italy. A stalwart of Hungary's celebrated 1930s generation, he later coached Salgótarjáni BTC, SZEAC and Tatabányai Bányász.",
+    "career": [
+      { "season": "1932/33", "club": "ujpest-1885" },
+      { "season": "1933/34", "club": "ujpest-1885" },
+      { "season": "1934/35", "club": "ujpest-1885" },
+      { "season": "1935/36", "club": "ujpest-1885" },
+      { "season": "1936/37", "club": "ujpest-1885" },
+      { "season": "1937/38", "club": "ujpest-1885" },
+      { "season": "1938/39", "club": "ujpest-1885" },
+      { "season": "1939/40", "club": "ujpest-1885" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1934, "to": 1934 },
+      { "team": "HUN", "from": 1935, "to": 1935 },
+      { "team": "HUN", "from": 1936, "to": 1936 },
+      { "team": "HUN", "from": 1937, "to": 1937 },
+      { "team": "HUN", "from": 1938, "to": 1938 },
+      { "team": "HUN", "from": 1939, "to": 1939 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q642472" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "GSZ",
+      "hairText": "Short dark hair neatly styled, 1930s convention",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 192,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "medium",
+        "national": [
+          { "apps": 25, "from": 1934, "goals": 0, "rows": 6, "team": "Hungary", "to": 1939 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "ujpest-1885", "from": 1932, "to": 1940 }
+        ]
+      }
+    }
+  }
+}

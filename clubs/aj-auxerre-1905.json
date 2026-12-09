@@ -1,0 +1,67 @@
+{
+  "name": "AJ Auxerre",
+  "fullName": "Association de la Jeunesse Auxerroise",
+  "shortName": "AJA",
+  "country": "FRA",
+  "founded": "1905",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#202634",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#0035b1",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and white hoops, blue trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 2", "season": "1979/80" },
+    { "competition": "Cup of the Alps", "season": "1984/85" },
+    { "competition": "Cup of the Alps", "season": "1986/87" },
+    { "competition": "Coupe de France", "season": "1993/94" },
+    { "competition": "Coupe de France", "season": "1995/96" },
+    { "competition": "Ligue 1", "season": "1995/96" },
+    { "competition": "UEFA Intertoto Cup", "season": "1997" },
+    { "competition": "Coupe de France", "season": "2002/03" },
+    { "competition": "Coupe de France", "season": "2004/05" },
+    { "competition": "UEFA Intertoto Cup", "season": "2008" },
+    { "competition": "Ligue 2", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q182876" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Autessiodurum Sancti",
+      "cloneShortName": "STI",
+      "fictionalId": 231,
+      "foundedSource": "https://www.wikidata.org/wiki/Q182876",
+      "id": 386,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AJ_Auxerre&oldid=1378873465",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AJ_Auxerre&oldid=1378873465",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Autessiodurum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "A.S.V. Oostende K.M.",
+  "shortName": "OOS",
+  "country": "BEL",
+  "founded": "1911",
+  "colours": { "primary": "#dc3a2c", "secondary": "#50b04a" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, green trim; red shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2563478" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ostenda Arenosa",
+      "cloneShortName": "ODA",
+      "fictionalId": 1698,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2563478",
+      "id": 2633,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Oostende&oldid=1354288866",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ostenda",
+      "latinCitySource": "la-label"
+    }
+  }
+}

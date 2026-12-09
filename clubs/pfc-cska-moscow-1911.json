@@ -1,0 +1,91 @@
+{
+  "name": "PFC CSKA Moscow",
+  "fullName": "Professional Football Club CSKA Moscow",
+  "shortName": "CKA",
+  "country": "RUS",
+  "founded": "1911",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ab1230",
+        "pattern": "plain",
+        "trim": "#031b6e",
+        "shorts": "#0148cc",
+        "socks": "#0148cc",
+        "description": "dark red, navy trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#eacfbb",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#e7d5c7",
+        "socks": "#e7d5c7",
+        "description": "cream, blue trim; cream shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Soviet Cup", "season": "1945" },
+    { "competition": "Soviet Top League", "season": "1946" },
+    { "competition": "Soviet Top League", "season": "1947" },
+    { "competition": "Soviet Cup", "season": "1948" },
+    { "competition": "Soviet Top League", "season": "1948" },
+    { "competition": "Soviet Top League", "season": "1950" },
+    { "competition": "Soviet Cup", "season": "1951" },
+    { "competition": "Soviet Top League", "season": "1951" },
+    { "competition": "Soviet Top League", "season": "1970" },
+    { "competition": "Soviet Cup", "season": "1991" },
+    { "competition": "Soviet Top League", "season": "1991" },
+    { "competition": "Russian Cup (football)", "season": "2001/02" },
+    { "competition": "Russian Premier League", "season": "2003" },
+    { "competition": "Russian Super Cup", "season": "2004" },
+    { "competition": "Russian Cup (football)", "season": "2004/05" },
+    { "competition": "UEFA Europa League", "season": "2004/05" },
+    { "competition": "Russian Premier League", "season": "2005" },
+    { "competition": "Russian Cup (football)", "season": "2005/06" },
+    { "competition": "Russian Premier League", "season": "2006" },
+    { "competition": "Russian Super Cup", "season": "2006" },
+    { "competition": "Russian Super Cup", "season": "2007" },
+    { "competition": "Russian Cup (football)", "season": "2007/08" },
+    { "competition": "Russian Cup (football)", "season": "2008/09" },
+    { "competition": "Russian Super Cup", "season": "2009" },
+    { "competition": "Russian Cup (football)", "season": "2010/11" },
+    { "competition": "Russian Cup (football)", "season": "2012/13" },
+    { "competition": "Russian Premier League", "season": "2012/13" },
+    { "competition": "Russian Premier League", "season": "2013/14" },
+    { "competition": "Russian Super Cup", "season": "2013/14" },
+    { "competition": "Russian Super Cup", "season": "2014/15" },
+    { "competition": "Russian Premier League", "season": "2015/16" },
+    { "competition": "Russian Super Cup", "season": "2018/19" },
+    { "competition": "China League One", "season": "2020" },
+    { "competition": "Russian Cup (football)", "season": "2022/23" },
+    { "competition": "Russian Cup (football)", "season": "2024/25" },
+    { "competition": "Russian Super Cup", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q176371" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Moscua Capitolinorum",
+      "cloneShortName": "MAX",
+      "fictionalId": 1343,
+      "foundedSource": "https://www.wikidata.org/wiki/Q176371",
+      "id": 2220,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_CSKA_Moscow&oldid=1384231729",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_CSKA_Moscow&oldid=1384231729",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Moscua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Udinese",
+  "fullName": "Udinese Calcio",
+  "shortName": "UDI",
+  "country": "ITA",
+  "founded": "1896",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#f3f3f3",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000066",
+        "pattern": "plain",
+        "trim": "#000061",
+        "shorts": "#000066",
+        "socks": "#000066",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1978/79" },
+    { "competition": "Mitropa Cup", "season": "1980" },
+    { "competition": "Campionato Nazionale Primavera", "season": "1980/81" },
+    { "competition": "UEFA Intertoto Cup", "season": "2000" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2798" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Utinum Castellanum",
+      "cloneShortName": "CAS",
+      "fictionalId": 185,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2798",
+      "id": 329,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Udinese_Calcio&oldid=1384429771",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Udinese_Calcio&oldid=1384429771",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Utinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": { "known": "Guy Roux", "given": "Guy", "family": "Roux" },
+  "born": "1938",
+  "nationality": "FRA",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "aj-auxerre-1905", "from": 1961, "to": 1962 },
+      { "team": "aj-auxerre-1905", "from": 1964, "to": 2000 },
+      { "team": "aj-auxerre-1905", "from": 2001, "to": 2005 },
+      { "team": "lens-1906", "from": 2007, "to": 2007 }
+    ],
+    "honours": [
+      { "team": "aj-auxerre-1905", "competition": "Ligue 2", "season": "1979/80" },
+      { "team": "aj-auxerre-1905", "competition": "Cup of the Alps", "season": "1984/85" },
+      { "team": "aj-auxerre-1905", "competition": "Cup of the Alps", "season": "1986/87" },
+      { "team": "aj-auxerre-1905", "competition": "Coupe de France", "season": "1993/94" },
+      { "team": "aj-auxerre-1905", "competition": "Coupe de France", "season": "1995/96" },
+      { "team": "aj-auxerre-1905", "competition": "Ligue 1", "season": "1995/96" },
+      { "team": "aj-auxerre-1905", "competition": "UEFA Intertoto Cup", "season": "1997" },
+      { "team": "aj-auxerre-1905", "competition": "Coupe de France", "season": "2002/03" },
+      { "team": "aj-auxerre-1905", "competition": "Coupe de France", "season": "2004/05" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q435771" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Guy_Roux" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 504,
+        "sources": [
+          { "reference": "Q435771", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Guy_Roux", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a national title (Division 1) and multiple Coupe de France wins, establishing Auxerre as a competitive club."
+      },
+      "dnaCode": "GOX",
+      "id": 11330,
+      "lookPhotoDate": "2014-05",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Guy_Roux,_mai_2014,_Rennes,_France-1.jpg"
+    }
+  }
+}

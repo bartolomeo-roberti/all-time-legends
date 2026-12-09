@@ -1,0 +1,37 @@
+{
+  "name": { "known": "Khalil Al-Zayani", "given": "Khalil", "family": "Al-Zayani" },
+  "born": "1947",
+  "nationality": "KSA",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Al-Ittifaq", "from": 1976, "to": 1983 },
+      { "team": "KSA", "from": 1984, "to": 1986 },
+      { "teamName": "Al-Ittifaq", "from": 1987, "to": 1990 },
+      { "teamName": "Al-Qadisiyah", "from": 1992, "to": 1993 },
+      { "teamName": "Al-Ittifaq", "from": 1994, "to": 1998 },
+      { "team": "al-hilal-club-1957", "from": 1999, "to": 1999 }
+    ],
+    "honours": [
+      { "team": "KSA", "competition": "AFC Asian Cup", "season": "1984" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4120434" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Khalil_Al-Zayani" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 499,
+        "sources": [
+          { "reference": "Q4120434", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Khalil_Al-Zayani", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles and an Asian Cup win with Saudi Arabia."
+      },
+      "dnaCode": "AZY",
+      "id": 11325
+    }
+  }
+}

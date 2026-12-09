@@ -1,0 +1,62 @@
+{
+  "name": "Vålerenga Fotball",
+  "shortName": "VFO",
+  "country": "NOR",
+  "founded": "1913",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000dd",
+        "pattern": "plain",
+        "trim": "#f30000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "blue, red trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#0000dd",
+        "socks": "#0000dd",
+        "description": "white; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eliteserien", "season": "1965" },
+    { "competition": "Eliteserien", "season": "1983" },
+    { "competition": "Eliteserien", "season": "1984" },
+    { "competition": "Norwegian Football Cup", "season": "1997" },
+    { "competition": "Norwegian First Division", "season": "2001" },
+    { "competition": "Norwegian Football Cup", "season": "2002" },
+    { "competition": "Eliteserien", "season": "2005" },
+    { "competition": "Norwegian Football Cup", "season": "2008" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q212819" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Asloa Frigida",
+      "cloneShortName": "AOA",
+      "fictionalId": 311,
+      "foundedSource": "https://www.wikidata.org/wiki/Q212819",
+      "id": 491,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=V%C3%A5lerenga_Fotball&oldid=1383260343",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=V%C3%A5lerenga_Fotball&oldid=1383260343",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Asloa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

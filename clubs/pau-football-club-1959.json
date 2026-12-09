@@ -1,0 +1,50 @@
+{
+  "name": "Pau Football Club",
+  "shortName": "PAB",
+  "country": "FRA",
+  "founded": "1959",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fcf007",
+        "pattern": "stripes",
+        "patternColour": "#5767bf",
+        "trim": "#1c213e",
+        "shorts": "#fcf007",
+        "socks": "#ffee00",
+        "description": "yellow and royal blue vertical stripes, navy trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#073662",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#073662",
+        "socks": "#073662",
+        "description": "dark blue, white trim; dark blue shorts, dark blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Palum Montium",
+      "cloneShortName": "PLM",
+      "fictionalId": 547,
+      "foundedSource": "https://www.wikidata.org/wiki/Q288419",
+      "id": 827,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pau_FC&oldid=1384263555",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pau_FC&oldid=1384263555",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Palum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

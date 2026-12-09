@@ -1,0 +1,50 @@
+{
+  "name": "UD Almería B",
+  "fullName": "Unión Deportiva Almería B",
+  "shortName": "UDA",
+  "country": "ESP",
+  "founded": "2001",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f00000",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0044ff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "blue, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Portus Magnus Piscatorum",
+      "cloneShortName": "PMA",
+      "fictionalId": 1227,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2569964",
+      "id": 2104,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=UD_Almer%C3%ADa_B&oldid=1374798288",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=UD_Almer%C3%ADa_B&oldid=1374798288",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Portus Magnus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "FK Dukla Banská Bystrica",
+  "fullName": "Futbalový Klub Dukla Banská Bystrica",
+  "shortName": "DUB",
+  "country": "SVK",
+  "founded": "1965",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ef0000",
+        "socks": "#ef0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#e4bd45",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, gold trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Slovak Cup", "season": "2007/08" },
+    { "competition": "Slovak First Football League", "season": "2007/08" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q572526" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Neosolium Fodinae",
+      "cloneShortName": "NAD",
+      "fictionalId": 754,
+      "foundedSource": "https://www.wikidata.org/wiki/Q572526",
+      "id": 1137,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MFK_Dukla_Bansk%C3%A1_Bystrica&oldid=1380853707",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MFK_Dukla_Bansk%C3%A1_Bystrica&oldid=1380853707",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Neosolium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

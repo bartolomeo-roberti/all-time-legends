@@ -1,0 +1,50 @@
+{
+  "name": "Vitória S.C. B",
+  "fullName": "Vitória Sport Clube B",
+  "shortName": "VSC",
+  "country": "POR",
+  "founded": "2012",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black; white shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vimaranes Fundatricum",
+      "cloneShortName": "FND",
+      "fictionalId": 1073,
+      "foundedSource": "https://www.wikidata.org/wiki/Q17518847",
+      "id": 1940,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vit%C3%B3ria_S.C._B&oldid=1384280986",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vit%C3%B3ria_S.C._B&oldid=1384280986",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vimaranes",
+      "latinCitySource": "la-label"
+    }
+  }
+}

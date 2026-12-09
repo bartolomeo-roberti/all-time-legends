@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Park Kyu-chung", "given": "Kyu-chung", "family": "Park", "full": "Park Kyu-chung" },
+  "born": "1924",
+  "nationality": "KOR",
+  "appearance": { "height": 169, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1950,
+    "mainClub": "pyongyang-fc-1956",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Center-back known for rugged physicality; anchored South Korea's post-war defenses in the 1940s-50s.",
+    "careerSummary": "Emerged at Pyongyang City SC; defensive stalwart at April 25 SC (1940s-50s); legendary figure in early North Korean football.",
+    "career": [
+      { "season": "1939", "club": "pyongyang-fc-1956" },
+      { "season": "1940", "club": "pyongyang-fc-1956" },
+      { "season": "1946", "club": "gyeongseong-fc-1933" }
+    ],
+    "nationalTeam": [
+      { "team": "KOR", "from": 1948, "to": 1948, "caps": 2, "goals": 0 },
+      { "team": "KOR", "from": 1953, "to": 1953, "caps": 4, "goals": 0 },
+      { "team": "KOR", "from": 1954, "to": 1954, "caps": 7, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1753362" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "PYH",
+      "id": 7363,
+      "player": {
+        "careerSources": ["period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "rows": 3, "team": "South Korea" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "pyongyang-fc-1956", "from": 1939, "to": 1940 },
+          { "club": "gyeongseong-fc-1933", "from": 1946, "to": 1946 }
+        ]
+      }
+    }
+  }
+}

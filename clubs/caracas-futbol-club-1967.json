@@ -1,0 +1,62 @@
+{
+  "name": "Caracas Fútbol Club",
+  "shortName": "CAQ",
+  "country": "VEN",
+  "founded": "1967",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga FUTVE", "season": "2002/03" },
+    { "competition": "Liga FUTVE", "season": "2003/04" },
+    { "competition": "Liga FUTVE", "season": "2005/06" },
+    { "competition": "Liga FUTVE", "season": "2006/07" },
+    { "competition": "Liga FUTVE", "season": "2008/09" },
+    { "competition": "Copa Venezuela", "season": "2009" },
+    { "competition": "Liga FUTVE", "season": "2009/10" },
+    { "competition": "Liga FUTVE", "season": "2019" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1130244" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caracae Terrae",
+      "cloneShortName": "TER",
+      "fictionalId": 1861,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1130244",
+      "id": 2796,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Caracas_F.C.&oldid=1382827808",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Caracas_F.C.&oldid=1382827808",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caracae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

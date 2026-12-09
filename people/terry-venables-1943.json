@@ -1,0 +1,55 @@
+{
+  "name": { "known": "Terry Venables", "given": "Terry", "family": "Venables" },
+  "born": "1943",
+  "nationality": "ENG",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "reading": 2 },
+    "spells": [
+      { "team": "crystal-palace-1905", "from": 1976, "to": 1980 },
+      { "teamName": "Queens Park Rangers", "from": 1980, "to": 1984 },
+      { "team": "barcelona-1899", "from": 1984, "to": 1987 },
+      { "team": "tottenham-1882", "from": 1987, "to": 1991 },
+      { "team": "ENG", "from": 1994, "to": 1996 },
+      { "team": "AUS", "from": 1996, "to": 1998 },
+      { "team": "crystal-palace-1905", "from": 1998, "to": 1999 },
+      { "team": "middlesbrough-1876", "from": 2000, "to": 2001 },
+      { "team": "leeds-1919", "from": 2002, "to": 2003 }
+    ],
+    "honours": [
+      { "team": "crystal-palace-1905", "competition": "Football League Second Division", "season": "1978/79" },
+      { "team": "barcelona-1899", "competition": "La Liga", "season": "1984/85" },
+      { "team": "barcelona-1899", "competition": "Copa de la Liga", "season": "1986" },
+      { "team": "tottenham-1882", "competition": "FA Cup", "season": "1990/91" },
+      { "team": "tottenham-1882", "competition": "FA Community Shield", "season": "1991/92" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q314039" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Terry_Venables" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "reading",
+            "quote": "Following his death, Phil McNulty of BBC Sport wrote that Venables was known for his \"superb man-management style and his razor-sharp tactical acumen\", saying that he was \"one of football's brightest minds and most innovative coaches\".",
+            "source": "https://en.wikipedia.org/wiki/Terry_Venables"
+          }
+        ],
+        "id": 423,
+        "sources": [
+          { "reference": "Q314039", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Terry_Venables", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a La Liga title, an FA Cup, and leading England to the Euro 1996 semifinals."
+      },
+      "dnaCode": "VBE",
+      "id": 11275,
+      "lookPhotoDate": "1964-12-08",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Venables_(1964),_Bestanddeelnr_917-2185.jpg"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "name": "Young Boys",
+  "fullName": "Berner Sport Club Young Boys",
+  "shortName": "YOU",
+  "country": "SUI",
+  "founded": "1898",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "ursus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffe000",
+        "pattern": "plain",
+        "trim": "#ffe000",
+        "shorts": "#000000",
+        "socks": "#ffee00",
+        "description": "yellow; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#b0b0b0",
+        "pattern": "hoops",
+        "patternColour": "#dadada",
+        "trim": "#dadada",
+        "shorts": "#aeaeae",
+        "socks": "#aeaeae",
+        "description": "light grey and light grey hoops; lilac shorts, lilac socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss League Cup", "season": "1975/76" },
+    { "competition": "Swiss Cup", "season": "1976/77" },
+    { "competition": "Swiss Super League", "season": "1985/86" },
+    { "competition": "Swiss Cup", "season": "1986/87" },
+    { "competition": "Swiss Super Cup", "season": "1986/87" },
+    { "competition": "Uhrencup", "season": "2007" },
+    { "competition": "Swiss Super League", "season": "2017/18" },
+    { "competition": "Swiss Super League", "season": "2018/19" },
+    { "competition": "Swiss Cup", "season": "2019/20" },
+    { "competition": "Swiss Super League", "season": "2019/20" },
+    { "competition": "Swiss Super League", "season": "2020/21" },
+    { "competition": "Swiss Cup", "season": "2022/23" },
+    { "competition": "Swiss Super League", "season": "2022/23" },
+    { "competition": "Swiss Super League", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q190526" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Berna Firma",
+      "cloneShortName": "FIR",
+      "fictionalId": 86,
+      "foundedSource": "https://www.wikidata.org/wiki/Q190526",
+      "id": 171,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=BSC_Young_Boys&oldid=1384515892",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=BSC_Young_Boys&oldid=1384515892",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Berna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

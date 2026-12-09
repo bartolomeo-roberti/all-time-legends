@@ -1,0 +1,45 @@
+{
+  "name": "SK Jugoslavija",
+  "fullName": "Sportski Klub Jugoslavija",
+  "shortName": "SKJ",
+  "country": "SRB",
+  "founded": "1913",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red; white shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Yugoslav First League", "season": "1924" },
+    { "competition": "Yugoslav First League", "season": "1925" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1256633" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Belgradum Fortificatum",
+      "cloneShortName": "BLG",
+      "fictionalId": 1334,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1256633",
+      "id": 2211,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SK_Jugoslavija&oldid=1354704223",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Belgradum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

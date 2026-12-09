@@ -1,0 +1,53 @@
+{
+  "name": "Club Sport Emelec",
+  "shortName": "CSE",
+  "country": "ECU",
+  "founded": "1929",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000dd",
+        "pattern": "plain",
+        "trim": "#7c7c7c",
+        "shorts": "#b1b1b1",
+        "socks": "#0000dd",
+        "description": "blue, grey trim; light grey shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#002780",
+        "socks": "#002780",
+        "description": "white; dark blue shorts, dark blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "LigaPro Serie A", "season": "1993" },
+    { "competition": "LigaPro Serie A", "season": "1994" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Guaiaquilum Mangonum",
+      "cloneShortName": "GQL",
+      "fictionalId": 1146,
+      "foundedSource": "https://www.wikidata.org/wiki/Q249612",
+      "id": 2018,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Sport_Emelec&oldid=1384324608",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Sport_Emelec&oldid=1384324608",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Guaiaquilum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

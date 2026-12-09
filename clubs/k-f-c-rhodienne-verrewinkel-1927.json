@@ -1,0 +1,38 @@
+{
+  "name": "K.F.C. Rhodienne-Verrewinkel",
+  "fullName": "Koninklijke Football Club Rhodienne-Verrewinkel",
+  "shortName": "RHO",
+  "country": "BEL",
+  "founded": "1927",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bruxellae Legum",
+      "cloneShortName": "BBG",
+      "fictionalId": 793,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2632913",
+      "id": 1205,
+      "kits": {
+        "home": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=KFC_Rhodienne-De_Hoek&oldid=236528770",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bruxellae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

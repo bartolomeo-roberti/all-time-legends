@@ -1,0 +1,54 @@
+{
+  "name": "SC Eendracht Aalst",
+  "fullName": "Sportclub Eendracht Aalst",
+  "shortName": "EEN",
+  "country": "BEL",
+  "founded": "1919",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1293144" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alostum Cerae",
+      "cloneShortName": "CEE",
+      "fictionalId": 1693,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1293144",
+      "id": 2595,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Eendracht_Aalst&oldid=1377239535",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Eendracht_Aalst&oldid=1377239535",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alostum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "name": { "known": "Achúcarro", "given": "Ignacio", "family": "Achúcarro", "full": "Ignacio Achucarro Ayala" },
+  "born": "1936",
+  "nationality": "PAR",
+  "appearance": {
+    "height": 170,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1960,
+    "mainClub": "sevilla-1890",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 42,
+        "distribution": 42,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CDF known for no-nonsense clearances and leadership; 1960s Paraguayan defensive anchor.",
+    "careerSummary": "Emerged at Nacional; peak at Olimpia (1960s); respected defender and later a football administrator.",
+    "career": [
+      { "season": "1956", "club": "olimpia-1902" },
+      { "season": "1957", "club": "olimpia-1902" },
+      { "season": "1958", "club": "olimpia-1902" },
+      { "season": "1958/59", "club": "sevilla-1890", "apps": 20, "goals": 1 },
+      { "season": "1959/60", "club": "sevilla-1890", "apps": 26, "goals": 1 },
+      { "season": "1960/61", "club": "sevilla-1890", "apps": 26, "goals": 0 },
+      { "season": "1961/62", "club": "sevilla-1890", "apps": 25, "goals": 3 },
+      { "season": "1962/63", "club": "sevilla-1890", "apps": 25, "goals": 0 },
+      { "season": "1963/64", "club": "sevilla-1890", "apps": 28, "goals": 4 },
+      { "season": "1964/65", "club": "sevilla-1890", "apps": 29, "goals": 1 },
+      { "season": "1965/66", "club": "sevilla-1890", "apps": 21, "goals": 0 },
+      { "season": "1966/67", "club": "sevilla-1890", "apps": 27, "goals": 0 },
+      { "season": "1967/68", "club": "sevilla-1890", "apps": 13, "goals": 0 },
+      { "season": "1969", "club": "olimpia-1902" },
+      { "season": "1970", "club": "olimpia-1902" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1956, "to": 1956 },
+      { "team": "PAR", "from": 1957, "to": 1957 },
+      { "team": "PAR", "from": 1958, "to": 1958 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2057620" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "IHC",
+      "id": 6936,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 16, "from": 1956, "goals": 0, "rows": 3, "team": "Paraguay", "to": 1958 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "olimpia-1902", "from": 1956, "to": 1958 },
+          { "apps": 240, "club": "sevilla-1890", "from": 1958, "goals": 10, "to": 1968 },
+          { "club": "olimpia-1902", "from": 1969, "to": 1970 }
+        ]
+      }
+    }
+  }
+}

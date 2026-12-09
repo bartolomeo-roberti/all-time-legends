@@ -1,0 +1,54 @@
+{
+  "name": "Sharks F.C.",
+  "fullName": "Sharks Football Club",
+  "shortName": "SHR",
+  "country": "NGA",
+  "founded": "1972",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1971820" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Portus Harcurtensis Salubris",
+      "cloneShortName": "POH",
+      "fictionalId": 1837,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1971820",
+      "id": 2772,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sharks_F.C.&oldid=1379768325",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts", "socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sharks_F.C.&oldid=1379768325",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Portus Harcurtensis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

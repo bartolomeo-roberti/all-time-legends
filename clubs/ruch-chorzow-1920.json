@@ -1,0 +1,68 @@
+{
+  "name": "Ruch Chorzów",
+  "fullName": "Robotniczy Klub Sportowy Ruch Chorzów",
+  "shortName": "RUC",
+  "country": "POL",
+  "founded": "1920",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#f2f3f2",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#c1e7f6",
+        "pattern": "plain",
+        "trim": "#f2f3f2",
+        "shorts": "#87ceeb",
+        "socks": "#87ceeb",
+        "description": "light blue, white trim; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ekstraklasa", "season": "1933" },
+    { "competition": "Ekstraklasa", "season": "1934" },
+    { "competition": "Ekstraklasa", "season": "1935" },
+    { "competition": "Ekstraklasa", "season": "1936" },
+    { "competition": "Ekstraklasa", "season": "1938" },
+    { "competition": "Ekstraklasa", "season": "1951" },
+    { "competition": "Polish Cup", "season": "1951" },
+    { "competition": "Ekstraklasa", "season": "1952" },
+    { "competition": "Ekstraklasa", "season": "1953" },
+    { "competition": "Ekstraklasa", "season": "1967/68" },
+    { "competition": "Ekstraklasa", "season": "1973/74" },
+    { "competition": "Polish Cup", "season": "1973/74" },
+    { "competition": "Ekstraklasa", "season": "1974/75" },
+    { "competition": "I liga", "season": "1987/88" },
+    { "competition": "Ekstraklasa", "season": "1988/89" },
+    { "competition": "Polish Cup", "season": "1995/96" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chorzovum Carbonum",
+      "cloneShortName": "CHO",
+      "fictionalId": 24,
+      "foundedSource": "https://www.wikidata.org/wiki/Q301726",
+      "id": 58,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ruch_Chorz%C3%B3w&oldid=1374832931",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ruch_Chorz%C3%B3w&oldid=1374832931",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chorzovum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

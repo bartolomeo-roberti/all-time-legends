@@ -1,0 +1,57 @@
+{
+  "name": "Lyn 1896 FK",
+  "fullName": "Lyn 1896 Fotballklubb",
+  "shortName": "LAA",
+  "country": "NOR",
+  "founded": "1896",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "ursus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ff0000",
+        "description": "red, white trim; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; white shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Norwegian Football Cup", "season": "1945" },
+    { "competition": "Norwegian Football Cup", "season": "1946" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q737937" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Asloa Borealis",
+      "cloneShortName": "BRL",
+      "fictionalId": 276,
+      "foundedSource": "https://www.wikidata.org/wiki/Q737937",
+      "id": 447,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lyn_Fotball&oldid=1384501477",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lyn_Fotball&oldid=1384501477",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Asloa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

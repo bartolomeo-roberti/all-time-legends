@@ -1,0 +1,51 @@
+{
+  "name": "Alta IF",
+  "fullName": "Alta Idrettsforening",
+  "shortName": "ALT",
+  "country": "NOR",
+  "founded": "1927",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fff200",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "yellow and blue vertical stripes, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alta Alpina",
+      "cloneShortName": "ALA",
+      "fictionalId": 778,
+      "foundedSource": "https://www.wikidata.org/wiki/Q375978",
+      "id": 1179,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alta_IF&oldid=1359098716",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alta_IF&oldid=1359098716",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

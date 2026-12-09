@@ -1,0 +1,50 @@
+{
+  "name": "Linköpings FC",
+  "fullName": "Linköpings Fotboll Club",
+  "shortName": "LFC",
+  "country": "SWE",
+  "founded": "2003",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000040",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#000040",
+        "socks": "#ff5d8c",
+        "description": "navy; navy shorts, pink socks"
+      },
+      "away": {
+        "shirt": "#ff5d8c",
+        "pattern": "plain",
+        "trim": "#ff5d8c",
+        "shorts": "#ff5d8c",
+        "socks": "#000040",
+        "description": "pink; pink shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lincopia Scholarium",
+      "cloneShortName": "LNC",
+      "fictionalId": 1497,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1826908",
+      "id": 2389,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Link%C3%B6ping_FC&oldid=1363083091",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Link%C3%B6ping_FC&oldid=1363083091",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lincopia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

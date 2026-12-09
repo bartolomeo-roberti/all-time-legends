@@ -1,0 +1,50 @@
+{
+  "name": "Club Rubio Ñu",
+  "shortName": "RUN",
+  "country": "PAR",
+  "founded": "1913",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#006600",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and dark green vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#006600",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Assumptio Sancta",
+      "cloneShortName": "AIO",
+      "fictionalId": 1080,
+      "foundedSource": "https://www.wikidata.org/wiki/Q603085",
+      "id": 1948,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Rubio_%C3%91u&oldid=1382771980",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Rubio_%C3%91u&oldid=1382771980",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Assumptio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

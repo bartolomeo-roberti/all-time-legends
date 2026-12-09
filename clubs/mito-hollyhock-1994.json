@@ -1,0 +1,49 @@
+{
+  "name": "Mito HollyHock",
+  "shortName": "MHH",
+  "country": "JPN",
+  "founded": "1994",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1162b1",
+        "pattern": "plain",
+        "trim": "#000080",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "royal blue, navy trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#052769",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mitum Serenum",
+      "cloneShortName": "SER",
+      "fictionalId": 1469,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1060184",
+      "id": 2361,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Mito_HollyHock&oldid=1384508306",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Mito_HollyHock&oldid=1384508306",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mitum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

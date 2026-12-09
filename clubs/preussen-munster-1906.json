@@ -1,0 +1,50 @@
+{
+  "name": "Preußen Münster",
+  "fullName": "SC Preußen Münster",
+  "shortName": "PRE",
+  "country": "GER",
+  "founded": "1906",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#2d914f",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "green, black trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#aed9c7",
+        "socks": "#aed9c7",
+        "description": "white; light grey shorts, light grey socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Monasterium Sacrorum",
+      "cloneShortName": "MNS",
+      "fictionalId": 12,
+      "foundedSource": "https://www.wikidata.org/wiki/Q316865",
+      "id": 31,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Preu%C3%9Fen_M%C3%BCnster&oldid=1383333794",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Preu%C3%9Fen_M%C3%BCnster&oldid=1383333794",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Monasterium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

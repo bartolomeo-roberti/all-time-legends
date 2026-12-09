@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Niels Frederiksen", "given": "Niels", "family": "Frederiksen" },
+  "born": "1970",
+  "nationality": "DEN",
+  "appearance": { "skinTone": "very-light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Lyngby", "from": 2009, "to": 2013 },
+      { "team": "esbjerg-fb-1924", "from": 2013, "to": 2015 },
+      { "teamName": "Denmark U21", "from": 2015, "to": 2019 },
+      { "team": "brondby-if-1964", "from": 2019, "to": 2022 },
+      { "team": "lech-poznan-1922", "from": 2024 }
+    ],
+    "honours": [
+      { "team": "brondby-if-1964", "competition": "Danish Superliga", "season": "2020/21" },
+      { "team": "lech-poznan-1922", "competition": "Ekstraklasa", "season": "2024/25" },
+      { "team": "lech-poznan-1922", "competition": "Ekstraklasa", "season": "2025/26" },
+      { "team": "lech-poznan-1922", "competition": "Polish Super Cup", "season": "2026/27" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q10513421" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Niels_Frederiksen" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 182,
+        "sources": [
+          { "reference": "Q10513421", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Niels_Frederiksen", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a few league titles (Danish Superliga and Ekstraklasa) but no major continental or national team success."
+      },
+      "dnaCode": "FIK",
+      "id": 11119,
+      "lookPhotoDate": "2022-07-16",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Niels_Frederiksen_(2022).jpg"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": { "known": "Jean-Claude Suaudeau", "given": "Jean-Claude", "family": "Suaudeau" },
+  "born": "1938",
+  "nationality": "FRA",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "nantes-1943", "from": 1982, "to": 1988 },
+      { "team": "nantes-1943", "from": 1991, "to": 1997 }
+    ],
+    "honours": [
+      { "team": "nantes-1943", "competition": "Ligue 1", "season": "1982/83" },
+      { "team": "nantes-1943", "competition": "Ligue 1", "season": "1994/95" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1355943" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jean-Claude_Suaudeau" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 227,
+        "sources": [
+          { "reference": "Q1355943", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jean-Claude_Suaudeau", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with two Division 1 titles at Nantes."
+      },
+      "dnaCode": "SUU",
+      "id": 11150,
+      "lookPhotoDate": "2024-03-12",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Jean-Claude_Suaudeau.jpg"
+    }
+  }
+}

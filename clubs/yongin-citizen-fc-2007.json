@@ -1,0 +1,50 @@
+{
+  "name": "Yongin Citizen FC",
+  "fullName": "Yongin Citizen Football Club",
+  "shortName": "YCF",
+  "country": "KOR",
+  "founded": "2007",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#4169e1",
+        "pattern": "plain",
+        "trim": "#4169e1",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ionginum Silvarum",
+      "cloneShortName": "NGN",
+      "fictionalId": 1063,
+      "foundedSource": "https://www.wikidata.org/wiki/Q483818",
+      "id": 1929,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Yongin_Citizen_FC&oldid=1381172339",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Yongin_Citizen_FC&oldid=1381172339",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ionginum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "FK Rad",
+  "fullName": "Fudbalski Klub Rad",
+  "shortName": "RAD",
+  "country": "SRB",
+  "founded": "1958",
+  "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#aae0fa",
+        "pattern": "plain",
+        "trim": "#aae0fa",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "light blue; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#001a53",
+        "pattern": "plain",
+        "trim": "#001a53",
+        "shorts": "#001a53",
+        "socks": "#001a53",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Belgradum Obstinatum",
+      "cloneShortName": "OBS",
+      "fictionalId": 613,
+      "foundedSource": "https://www.wikidata.org/wiki/Q757098",
+      "id": 934,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Rad&oldid=1377122637",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Rad&oldid=1377122637",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Belgradum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "FC Argeș",
+  "shortName": "RGS",
+  "country": "ROU",
+  "founded": "1953",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#c3c3c3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#432471",
+        "pattern": "plain",
+        "trim": "#432471",
+        "shorts": "#550e81",
+        "socks": "#550e81",
+        "description": "purple; purple shorts, purple socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga I", "season": "1971/72" },
+    { "competition": "Liga I", "season": "1978/79" },
+    { "competition": "Liga II", "season": "1980/81" },
+    { "competition": "Liga II", "season": "1992/93" },
+    { "competition": "Liga II", "season": "2007/08" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q841245" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pitestium Fulminis",
+      "cloneShortName": "PIT",
+      "fictionalId": 1684,
+      "foundedSource": "https://www.wikidata.org/wiki/Q841245",
+      "id": 2586,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=FC_Arge%C8%99_Pite%C8%99ti&oldid=174711154",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=FC_Arge%C8%99_Pite%C8%99ti&oldid=174711154",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pitestium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

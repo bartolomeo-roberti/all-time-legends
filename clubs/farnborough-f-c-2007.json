@@ -1,0 +1,53 @@
+{
+  "name": "Farnborough F.C.",
+  "fullName": "Farnborough Football Club",
+  "shortName": "FRN",
+  "country": "ENG",
+  "founded": "2007",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#000066",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow, navy trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#e5007f",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, magenta trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Southern Football League", "season": "1993/94" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Farnboroughum Velox",
+      "cloneShortName": "VLX",
+      "fictionalId": 1318,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2978308",
+      "id": 2195,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Farnborough_F.C.&oldid=1384287182",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Farnborough_F.C.&oldid=1384287182",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Farnboroughum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Vagonul Arad",
+  "fullName": "Clubul Sportiv Vagonul Arad",
+  "shortName": "VAG",
+  "country": "ROU",
+  "founded": "1911",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0047ab",
+        "socks": "#ffffff",
+        "description": "white; royal blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Romanian Hockey League", "season": "1936" },
+    { "competition": "Liga III", "season": "1979/80" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1292658" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aradinum Aurelii",
+      "cloneShortName": "ARL",
+      "fictionalId": 730,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1292658",
+      "id": 1104,
+      "kits": {
+        "home": {
+          "source": "https://ro.wikipedia.org/w/index.php?title=Vagonul_Arad&oldid=17813332",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aradinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

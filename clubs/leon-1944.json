@@ -1,0 +1,75 @@
+{
+  "name": "León",
+  "fullName": "Club León",
+  "shortName": "LEO",
+  "country": "MEX",
+  "founded": "1944",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1c302e",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#1c302e",
+        "socks": "#14513d",
+        "description": "dark green, white trim; dark green shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#6da87a",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga MX", "season": "1951/52" },
+    { "competition": "Campeón de Campeones", "season": "1955/56" },
+    { "competition": "Liga MX", "season": "1955/56" },
+    { "competition": "Campeón de Campeones", "season": "1956" },
+    { "competition": "Copa MX", "season": "1957/58" },
+    { "competition": "Campeón de Campeones", "season": "1970/71" },
+    { "competition": "Copa MX", "season": "1970/71" },
+    { "competition": "Campeón de Campeones", "season": "1971/72" },
+    { "competition": "Copa MX", "season": "1971/72" },
+    { "competition": "Liga Premier de México", "season": "1989/90" },
+    { "competition": "Liga MX", "season": "1991/92" },
+    { "competition": "Ascenso MX", "season": "2004" },
+    { "competition": "Honduran Liga Nacional de Ascenso", "season": "2008" },
+    { "competition": "Ascenso MX", "season": "2012" },
+    { "competition": "Liga de Expansión MX", "season": "2012" },
+    { "competition": "Liga MX", "season": "2013" },
+    { "competition": "Liga MX", "season": "2014" },
+    { "competition": "Liga MX", "season": "2020" },
+    { "competition": "Leagues Cup", "season": "2021" },
+    { "competition": "CONCACAF Champions Cup", "season": "2023" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q633223" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Leonum Montium",
+      "cloneShortName": "LAJ",
+      "fictionalId": 35,
+      "foundedSource": "https://www.wikidata.org/wiki/Q633223",
+      "id": 77,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Le%C3%B3n&oldid=1383337759",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Le%C3%B3n&oldid=1383337759",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Leonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

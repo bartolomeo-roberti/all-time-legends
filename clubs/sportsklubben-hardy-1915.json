@@ -1,0 +1,49 @@
+{
+  "name": "Sportsklubben Hardy",
+  "shortName": "SPO",
+  "country": "NOR",
+  "founded": "1915",
+  "colours": { "primary": "#a59c8c", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "corvus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000080",
+        "pattern": "plain",
+        "trim": "#f02233",
+        "shorts": "#ffffff",
+        "socks": "#000080",
+        "description": "navy, red trim; white shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Berga Nebulosa",
+      "cloneShortName": "NEB",
+      "fictionalId": 1209,
+      "foundedSource": "https://en.wikipedia.org/w/index.php?title=SK_Hardy&oldid=1274840385",
+      "id": 2085,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SK_Hardy&oldid=1274840385",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SK_Hardy&oldid=1274840385",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Berga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Sporting Toulon Var",
+  "shortName": "TOV",
+  "country": "FRA",
+  "founded": "1944",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0026ff",
+        "pattern": "plain",
+        "trim": "#fee227",
+        "shorts": "#0026ff",
+        "socks": "#fee227",
+        "description": "blue, yellow trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fee227",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, yellow trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Réunion Premier League", "season": "1990" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1056987" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Telo Martius Fortis",
+      "cloneShortName": "TEO",
+      "fictionalId": 702,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1056987",
+      "id": 1061,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Toulon&oldid=1362707148",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Toulon&oldid=1362707148",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Telo Martius",
+      "latinCitySource": "la-label"
+    }
+  }
+}

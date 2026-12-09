@@ -1,0 +1,149 @@
+{
+  "name": { "known": "Wüthrich", "given": "Rolf", "family": "Wüthrich", "full": "Rolf Wüthrich" },
+  "born": "1938",
+  "nationality": "SUI",
+  "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1965,
+    "mainClub": "young-boys-1898",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CMF known for precise passing and leadership; Swiss midfield organizer in 1950s.",
+    "careerSummary": "Emerged at Young Boys; peak at Lausanne (1950s-60s); Swiss midfield maestro, 1962 Swiss Cup winner.",
+    "career": [
+      { "season": "1957/58", "club": "zurich-1896" },
+      { "season": "1958/59", "club": "zurich-1896" },
+      { "season": "1959/60", "club": "zurich-1896" },
+      { "season": "1960/61", "club": "zurich-1896" },
+      { "season": "1961/62", "club": "servette-1890" },
+      { "season": "1962/63", "club": "grasshopper-1886" },
+      { "season": "1963/64", "club": "grasshopper-1886" },
+      { "season": "1964/65", "club": "nurnberg-1900", "apps": 17, "goals": 3 },
+      { "season": "1965/66", "club": "young-boys-1898" },
+      { "season": "1966/67", "club": "young-boys-1898" },
+      { "season": "1967/68", "club": "young-boys-1898" },
+      { "season": "1968/69", "club": "fc-luzern-1901" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1961, "to": 1961 },
+      { "team": "SUI", "from": 1962, "to": 1962 },
+      { "team": "SUI", "from": 1963, "to": 1963 },
+      { "team": "SUI", "from": 1964, "to": 1964 },
+      { "team": "SUI", "from": 1965, "to": 1965 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2464704" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "WUT",
+      "id": 6835,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 13, "from": 1961, "goals": 2, "rows": 5, "team": "Switzerland", "to": 1965 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "zurich-1896", "from": 1957, "to": 1961 },
+          { "club": "servette-1890", "from": 1961, "to": 1962 },
+          { "club": "grasshopper-1886", "from": 1962, "to": 1964 },
+          { "apps": 14, "club": "nurnberg-1900", "from": 1964, "goals": 3, "to": 1965 },
+          { "club": "young-boys-1898", "from": 1965, "to": 1968 },
+          { "club": "fc-luzern-1901", "from": 1968, "to": 1969 }
+        ]
+      }
+    }
+  }
+}

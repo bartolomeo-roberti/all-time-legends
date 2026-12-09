@@ -1,0 +1,71 @@
+{
+  "name": "Servette",
+  "fullName": "Servette Football Club",
+  "shortName": "SER",
+  "country": "SUI",
+  "founded": "1890",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#aa0000",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#820013",
+        "socks": "#820013",
+        "description": "dark red, white trim; dark red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#fcfaf5",
+        "pattern": "plain",
+        "trim": "#0d1a34",
+        "shorts": "#fcfaf5",
+        "socks": "#fcfaf5",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss Super League", "season": "1932/33" },
+    { "competition": "Swiss Super League", "season": "1933/34" },
+    { "competition": "Swiss Super League", "season": "1939/40" },
+    { "competition": "Swiss Super League", "season": "1949/50" },
+    { "competition": "Swiss Super League", "season": "1961" },
+    { "competition": "Swiss Super League", "season": "1962" },
+    { "competition": "Swiss Cup", "season": "1971" },
+    { "competition": "Cup of the Alps", "season": "1975/76" },
+    { "competition": "Swiss League Cup", "season": "1976/77" },
+    { "competition": "Swiss Cup", "season": "1977/78" },
+    { "competition": "Swiss Cup", "season": "1983/84" },
+    { "competition": "Swiss Super League", "season": "1984/85" },
+    { "competition": "Swiss Super League", "season": "1993/94" },
+    { "competition": "Swiss Super League", "season": "1998/99" },
+    { "competition": "Swiss Cup", "season": "2000/01" },
+    { "competition": "Swiss Cup", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q219235" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Genava Lacustris",
+      "cloneShortName": "GNV",
+      "fictionalId": 90,
+      "foundedSource": "https://www.wikidata.org/wiki/Q219235",
+      "id": 181,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Servette_FC&oldid=1383817204",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Servette_FC&oldid=1383817204",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Genava",
+      "latinCitySource": "la-label"
+    }
+  }
+}

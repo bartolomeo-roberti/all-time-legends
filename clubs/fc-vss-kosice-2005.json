@@ -1,0 +1,51 @@
+{
+  "name": "FC VSS Košice",
+  "fullName": "Football Club VSS Košice",
+  "shortName": "VSS",
+  "country": "SVK",
+  "founded": "2005",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffe939",
+        "pattern": "plain",
+        "trim": "#024a90",
+        "shorts": "#024a90",
+        "socks": "#ffe939",
+        "description": "yellow, royal blue trim; royal blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ff6640",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ff6640",
+        "shorts": "#000000",
+        "socks": "#ff6640",
+        "description": "orange and black vertical stripes; black shorts, orange socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cassovia Gemmarum",
+      "cloneShortName": "CSS",
+      "fictionalId": 1332,
+      "foundedSource": "https://www.wikidata.org/wiki/Q693909",
+      "id": 2209,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_VSS_Ko%C5%A1ice&oldid=1378178587",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_VSS_Ko%C5%A1ice&oldid=1378178587",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cassovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

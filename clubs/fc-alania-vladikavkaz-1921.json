@@ -1,0 +1,57 @@
+{
+  "name": "FC Alania Vladikavkaz",
+  "fullName": "Football Club Alania Vladikavkaz",
+  "shortName": "ALA",
+  "country": "RUS",
+  "founded": "1921",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "porta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdd00",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "yellow and red vertical stripes, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Russian Premier League", "season": "1995" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q240438" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pylae Caucasiae Portarum",
+      "cloneShortName": "POR",
+      "fictionalId": 322,
+      "foundedSource": "https://www.wikidata.org/wiki/Q240438",
+      "id": 506,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Alania_Vladikavkaz_(2019)&oldid=1375882028",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Alania_Vladikavkaz_(2019)&oldid=1375882028",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pylae Caucasiae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

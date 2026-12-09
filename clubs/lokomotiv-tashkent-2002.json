@@ -1,0 +1,49 @@
+{
+  "name": "Lokomotiv Tashkent",
+  "shortName": "LOT",
+  "country": "UZB",
+  "founded": "2002",
+  "colours": { "primary": "#dc3a2c", "secondary": "#50b04a" },
+  "crest": { "partition": "bordure", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#00782f",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Taskentum Tigridis",
+      "cloneShortName": "TIG",
+      "fictionalId": 930,
+      "foundedSource": "https://www.wikidata.org/wiki/Q609912",
+      "id": 1748,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Lokomotiv_Tashkent&oldid=1372986206",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Lokomotiv_Tashkent&oldid=1372986206",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Taskentum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

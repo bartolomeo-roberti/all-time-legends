@@ -1,0 +1,50 @@
+{
+  "name": "FC SKA Rostov-on-Don",
+  "fullName": "Football Club SKA Rostov-on-Don",
+  "shortName": "ROS",
+  "country": "RUS",
+  "founded": "1937",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#00008b",
+        "socks": "#00008b",
+        "description": "red, white trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rostovia Cossacorum",
+      "cloneShortName": "COO",
+      "fictionalId": 610,
+      "foundedSource": "https://www.wikidata.org/wiki/Q305285",
+      "id": 929,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_SKA_Rostov-on-Don&oldid=1333104498",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_SKA_Rostov-on-Don&oldid=1333104498",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rostovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

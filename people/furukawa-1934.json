@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Furukawa", "given": "Yoshio", "family": "Furukawa", "full": "Yoshio Furukawa" },
+  "born": "1934",
+  "nationality": "JPN",
+  "appearance": {
+    "height": 180,
+    "build": "athletic",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "He had a lean but strong physique, with a focused expression that rarely wavered. His movements were fluid and economical, suggesting years of practiced stability."
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1960,
+    "mainClub": "dunlop-japan",
+    "categories": {
+      "technical": 80,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 213,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 80,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 232,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 156,
+        "sweeping": 156,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "A competent goalkeeper with solid reflexes and good shot-stopping capabilities. He is a reliable presence in goal, known for his consistent positioning and ability to organize his defense.",
+    "careerSummary": "A long-serving goalkeeper who emerged in the late 1950s and spent most of his career at a single club. He was a dependable presence between the posts, known for his consistency and dedication, earning him respect within the league.",
+    "nationalTeam": [
+      { "team": "JPN", "from": 1956, "to": 1956, "caps": 3, "goals": 0, "conceded": 0 },
+      { "team": "JPN", "from": 1957, "to": 1957, "caps": 0, "goals": 0 },
+      { "team": "JPN", "from": 1958, "to": 1958, "caps": 3, "goals": 0, "conceded": 8 },
+      { "team": "JPN", "from": 1959, "to": 1959, "caps": 10, "goals": 0, "conceded": 13 },
+      { "team": "JPN", "from": 1960, "to": 1960, "caps": 0, "goals": 0 },
+      { "team": "JPN", "from": 1961, "to": 1961, "caps": 1, "goals": 0, "conceded": 2 },
+      { "team": "JPN", "from": 1962, "to": 1962, "caps": 2, "goals": 0, "conceded": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q924622" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "FKW",
+      "hairText": "Dark, short, slightly messy",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 2494,
+      "player": {
+        "confidence": "medium",
+        "national": [
+          { "apps": 19, "from": 1956, "goals": 0, "rows": 7, "team": "Japan", "to": 1962 }
+        ],
+        "noHonours": true
+      }
+    }
+  }
+}

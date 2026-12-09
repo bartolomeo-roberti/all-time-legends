@@ -1,0 +1,57 @@
+{
+  "name": "FC Sportul Studențesc București",
+  "shortName": "SST",
+  "country": "ROU",
+  "founded": "1916",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f9f9f9",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1936/37" },
+    { "competition": "Liga II", "season": "2000/01" },
+    { "competition": "Liga II", "season": "2003/04" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q842134" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bucaresta Scholarum",
+      "cloneShortName": "SCM",
+      "fictionalId": 1808,
+      "foundedSource": "https://www.wikidata.org/wiki/Q842134",
+      "id": 2743,
+      "kits": {
+        "away": {
+          "source": "https://ro.wikipedia.org/w/index.php?title=FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti&oldid=18024385",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ro.wikipedia.org/w/index.php?title=FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti&oldid=18024385",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bucaresta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

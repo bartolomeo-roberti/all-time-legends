@@ -1,0 +1,50 @@
+{
+  "name": "Atlético Bucaramanga",
+  "shortName": "BCR",
+  "country": "COL",
+  "founded": "1949",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "quarterly", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffea00",
+        "pattern": "plain",
+        "trim": "#0e692f",
+        "shorts": "#ffe100",
+        "socks": "#fff000",
+        "description": "yellow, dark green trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#2f643c",
+        "pattern": "stripes",
+        "patternColour": "#cfd101",
+        "trim": "#2f643c",
+        "shorts": "#2f643c",
+        "socks": "#072c18",
+        "description": "dark teal and lime vertical stripes; dark teal shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bucaramanga Aurea",
+      "cloneShortName": "BUA",
+      "fictionalId": 319,
+      "foundedSource": "https://www.wikidata.org/wiki/Q757418",
+      "id": 503,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Bucaramanga&oldid=1379187152",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Bucaramanga&oldid=1379187152",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bucaramanga",
+      "latinCitySource": "latinized"
+    }
+  }
+}

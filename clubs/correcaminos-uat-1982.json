@@ -1,0 +1,49 @@
+{
+  "name": "Correcaminos UAT",
+  "shortName": "CUA",
+  "country": "MEX",
+  "founded": "1982",
+  "colours": { "primary": "#ec7820", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fd5200",
+        "pattern": "plain",
+        "trim": "#fd5200",
+        "shorts": "#fd5200",
+        "socks": "#fd5200",
+        "description": "orange; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fd5200",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "white, orange trim; white shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ciudadvictoria Victrix",
+      "cloneShortName": "VCT",
+      "fictionalId": 1668,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1500900",
+      "id": 2568,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Correcaminos_UAT&oldid=1384703225",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Correcaminos_UAT&oldid=1384703225",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ciudadvictoria",
+      "latinCitySource": "latinized"
+    }
+  }
+}

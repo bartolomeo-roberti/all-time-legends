@@ -1,0 +1,70 @@
+{
+  "name": { "known": "George Raynor", "given": "George", "family": "Raynor" },
+  "born": "1907",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 194,
+    "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Iraq XI", "from": 1943, "to": 1945 },
+      { "teamName": "Aldershot Reserves", "from": 1945, "to": 1946 },
+      { "team": "SWE", "from": 1946, "to": 1954 },
+      { "teamName": "GAIS", "from": 1947, "to": 1948 },
+      { "team": "aik-fotboll-1896", "from": 1948, "to": 1952 },
+      { "teamName": "Åtvidaberg", "from": 1952, "to": 1954 },
+      { "team": "juventus-1897", "from": 1954, "to": 1954 },
+      { "team": "lazio-1900", "from": 1954, "to": 1955 },
+      { "team": "coventry-city-f-c-1883", "from": 1956, "to": 1956 },
+      { "team": "SWE", "from": 1956, "to": 1958 },
+      { "teamName": "Skegness Town", "from": 1958, "to": 1960 },
+      { "team": "djurgardens-if-fotboll-1899", "from": 1960, "to": 1960 },
+      { "team": "SWE", "from": 1961, "to": 1961 },
+      { "team": "doncaster-rovers-f-c-1879", "from": 1967, "to": 1968 }
+    ],
+    "honours": [
+      { "team": "SWE", "competition": "Football at the Summer Olympics", "season": "1948" },
+      { "team": "aik-fotboll-1896", "competition": "Svenska Cupen", "season": "1949" },
+      { "team": "aik-fotboll-1896", "competition": "Svenska Cupen", "season": "1950" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1508164" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/George_Raynor" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His long, repeated appointments with Sweden and moves through disciplined environments like Juventus and Lazio suggest control, but there is little specific evidence of unusually strict team management.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "On the journey back to Sweden, Raynor met Walter Winterbottom in Vienna and explained to him how to play the Hungarians, using man-to-man marking to cut out the threat of Nándor Hidegkuti.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "The page names no player aged 21 or under he promoted; his career was mostly short national-team spells.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "Sweden’s run to Olympic gold in 1948, third place at the 1950 World Cup, and a 1958 World Cup final under his long stewardship show exceptional ability to lift a squad.",
+            "source": "editor"
+          }
+        ],
+        "id": 97,
+        "sources": [
+          { "reference": "Q1508164", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/George_Raynor", "type": "wikipedia" }
+        ],
+        "starsReason": "Led Sweden to a World Cup final and an Olympic gold medal, and won domestic cups with AIK."
+      },
+      "dnaCode": "GOO",
+      "id": 11072
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "name": { "known": "Felecan", "given": "Iacob", "family": "Felecan", "full": "Iacob Felecan" },
+  "born": "1914",
+  "nationality": "ROU",
+  "appearance": { "height": 171, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "victoria-cluj-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Classic 1910s center-back known for rugged tackling; anchored Romania's early defensive setups.",
+    "careerSummary": "Emerged at Chinezul Timișoara; peak at Ripensia Timișoara (1930s); legendary Romanian defender, 3x league champion.",
+    "career": [
+      { "season": "1930/31", "club": "victoria-cluj-1920" },
+      { "season": "1931/32", "club": "victoria-cluj-1920" },
+      { "season": "1932/33", "club": "victoria-cluj-1920" },
+      { "season": "1933/34", "club": "victoria-cluj-1920" },
+      { "season": "1934/35", "club": "victoria-cluj-1920" },
+      { "season": "1935/36", "club": "victoria-cluj-1920" },
+      { "season": "1936/37", "club": "victoria-cluj-1920" },
+      { "season": "1937/38", "club": "victoria-cluj-1920" },
+      { "season": "1938/39", "club": "victoria-cluj-1920" },
+      { "season": "1939/40", "club": "victoria-cluj-1920" },
+      { "season": "1940/41", "club": "ripensia-1928" },
+      { "season": "1941/42", "club": "ripensia-1928" },
+      { "season": "1942/43", "club": "fc-caracal-1949" },
+      { "season": "1943/44", "club": "fc-caracal-1949" },
+      { "season": "1945/46", "club": "victoria-cluj-1920" },
+      { "season": "1947/48", "club": "cfr-cluj-1907" },
+      { "season": "1948/49", "club": "cfr-cluj-1907" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1937, "to": 1937 },
+      { "team": "ROU", "from": 1938, "to": 1938 },
+      { "team": "ROU", "from": 1939, "to": 1939 },
+      { "team": "ROU", "from": 1940, "to": 1940 },
+      { "team": "ROU", "from": 1941, "to": 1941 },
+      { "team": "ROU", "from": 1942, "to": 1942 },
+      { "team": "ROU", "from": 1943, "to": 1943 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2464897" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "IFC",
+      "id": 6602,
+      "lookPhotoDate": "1939",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Iacob_Felecan.02.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 9, "from": 1937, "goals": 0, "rows": 7, "team": "Romania", "to": 1943 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "fc-caracal-1949", "from": 1942, "to": 1944 },
+          { "club": "victoria-cluj-1920" },
+          { "club": "ripensia-1928" }
+        ]
+      }
+    }
+  }
+}

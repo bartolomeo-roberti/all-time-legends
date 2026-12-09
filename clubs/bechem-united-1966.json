@@ -1,0 +1,50 @@
+{
+  "name": "Bechem United",
+  "fullName": "Bechem United Football Club",
+  "shortName": "BEU",
+  "country": "GHA",
+  "founded": "1966",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#bfff00",
+        "pattern": "plain",
+        "trim": "#bfff00",
+        "shorts": "#bfff00",
+        "socks": "#bfff00",
+        "description": "lime; lime shorts, lime socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bechemum Auri",
+      "cloneShortName": "AUI",
+      "fictionalId": 1160,
+      "foundedSource": "https://www.wikidata.org/wiki/Q813584",
+      "id": 2033,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bechem_United_F.C.&oldid=1372410563",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bechem_United_F.C.&oldid=1372410563",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bechemum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": { "known": "Stoycho Stoev", "given": "Stoycho", "family": "Stoev" },
+  "born": "1962",
+  "nationality": "BUL",
+  "appearance": { "hairStyle": "crop", "beardStyle": "stubble", "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Bulgaria U17", "from": 2000, "to": 2000 },
+      { "teamName": "Akademik Svishtov", "from": 2001, "to": 2003 },
+      { "teamName": "Chavdar Etropole", "from": 2007, "to": 2009 },
+      { "teamName": "Sportist Svoge", "from": 2009, "to": 2010 },
+      { "teamName": "Minyor Pernik", "from": 2010, "to": 2012 },
+      { "teamName": "Montana", "from": 2013, "to": 2013 },
+      { "team": "pfc-ludogorets-1945-2001", "from": 2013, "to": 2014 },
+      { "team": "levski-sofia-1914", "from": 2014, "to": 2016 },
+      { "teamName": "Arda Kardzhali", "from": 2018, "to": 2019 },
+      { "team": "pfc-ludogorets-1945-2001", "from": 2019, "to": 2019 },
+      { "teamName": "FC Yambol", "from": 2026 }
+    ],
+    "honours": [
+      {
+        "team": "pfc-ludogorets-1945-2001",
+        "competition": "First Professional Football League (Bulgaria)",
+        "season": "2012/13"
+      },
+      {
+        "team": "pfc-ludogorets-1945-2001",
+        "competition": "First Professional Football League (Bulgaria)",
+        "season": "2018/19"
+      },
+      { "team": "pfc-ludogorets-1945-2001", "competition": "Bulgarian Supercup", "season": "2019/20" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3658307" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Stoycho_Stoev" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 474,
+        "sources": [
+          { "reference": "Q3658307", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Stoycho_Stoev", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Bulgarian A Group and Bulgarian Cup with Ludogorets Razgrad, along with a long career in Bulgarian football."
+      },
+      "dnaCode": "SHE",
+      "id": 11307,
+      "lookPhotoDate": "2011-02-27",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Stoev.jpg"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": { "known": "Morten Jensen", "given": "Morten", "family": "Jensen" },
+  "born": "1980",
+  "nationality": "NOR",
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "teamName": "Havørn", "from": 2013, "to": 2016 },
+      { "teamName": "Vidar", "from": 2017, "to": 2017 },
+      { "team": "viking-fk-1899", "from": 2021 }
+    ],
+    "honours": [
+      { "team": "viking-fk-1899", "competition": "Eliteserien", "season": "2025" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q104882652" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Morten_Jensen_(football_coach)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 181,
+        "sources": [
+          { "reference": "Q104882652", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Morten_Jensen_(football_coach)", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Eliteserien with Viking but has limited top-division experience and no other major honours."
+      },
+      "dnaCode": "ORJ",
+      "id": 11118
+    }
+  }
+}

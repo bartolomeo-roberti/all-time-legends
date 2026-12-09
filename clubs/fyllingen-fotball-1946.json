@@ -1,0 +1,49 @@
+{
+  "name": "Fyllingen Fotball",
+  "shortName": "FYL",
+  "country": "NOR",
+  "founded": "1946",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#0000aa",
+        "socks": "#0000aa",
+        "description": "yellow; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#0000aa",
+        "pattern": "plain",
+        "trim": "#0000aa",
+        "shorts": "#0000aa",
+        "socks": "#0000aa",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Berga Fumosa",
+      "cloneShortName": "FMS",
+      "fictionalId": 1026,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2168942",
+      "id": 1886,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fyllingen_Fotball&oldid=1279923179",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fyllingen_Fotball&oldid=1279923179",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Berga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

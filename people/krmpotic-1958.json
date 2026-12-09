@@ -1,0 +1,154 @@
+{
+  "name": { "known": "Krmpotić", "given": "Zlatko", "family": "Krmpotić", "full": "Zlatko Krmpotić" },
+  "born": "1958",
+  "nationality": "YUG",
+  "appearance": {
+    "height": 179,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1980,
+    "mainClub": "crvena-zvezda-1945",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Defender known for aerial dominance and discipline; a pillar of Yugoslavia’s defense in the early 1980s.",
+    "careerSummary": "Emerged at Red Star Belgrade; peak at Partizan Belgrade (1980); remembered as a dominant defender in Yugoslav football.",
+    "career": [
+      { "season": "1977/78", "club": "crvena-zvezda-1945" },
+      { "season": "1978/79", "club": "crvena-zvezda-1945" },
+      { "season": "1979/80", "club": "crvena-zvezda-1945" },
+      { "season": "1980/81", "club": "crvena-zvezda-1945" },
+      { "season": "1981/82", "club": "crvena-zvezda-1945" },
+      { "season": "1982/83", "club": "crvena-zvezda-1945" },
+      { "season": "1983/84", "club": "crvena-zvezda-1945" },
+      { "season": "1984/85", "club": "crvena-zvezda-1945" },
+      { "season": "1985/86", "club": "crvena-zvezda-1945" },
+      { "season": "1987/88", "club": "genclerbirligi-s-k-1923", "apps": 26, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "from": 1980, "to": 1980 },
+      { "team": "YUG", "from": 1981, "to": 1981 },
+      { "team": "YUG", "from": 1982, "to": 1982 }
+    ],
+    "honours": [
+      { "team": "YUG", "competition": "UEFA European Under-21 Championship", "season": "1978" },
+      { "team": "red-star-f-c-1897", "competition": "Yugoslav First League", "season": "1979/80" },
+      { "team": "red-star-f-c-1897", "competition": "Yugoslav First League", "season": "1980/81" },
+      { "team": "red-star-f-c-1897", "competition": "Yugoslav Cup", "season": "1981/82" },
+      { "team": "red-star-f-c-1897", "competition": "Yugoslav First League", "season": "1983/84" },
+      { "team": "red-star-f-c-1897", "competition": "Yugoslav Cup", "season": "1984/85" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2548063" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ZKM",
+      "id": 10858,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 8, "from": 1980, "goals": 0, "rows": 3, "team": "Yugoslavia", "to": 1982 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 156, "club": "crvena-zvezda-1945", "from": 1977, "goals": 6, "to": 1986 },
+          { "apps": 24, "club": "genclerbirligi-s-k-1923", "from": 1987, "goals": 1, "to": 1988 },
+          { "clubName": "FK TSC" }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Amica Wronki",
+  "shortName": "AMW",
+  "country": "POL",
+  "founded": "1992",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Polish Cup", "season": "1997/98" },
+    { "competition": "Polish Cup", "season": "1998/99" },
+    { "competition": "Polish Super Cup", "season": "1998/99" },
+    { "competition": "Polish Cup", "season": "1999/00" },
+    { "competition": "Polish Super Cup", "season": "2000/01" },
+    { "competition": "Football Junior Championships of Poland", "season": "2002" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q470796" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vroncium Piscatorum",
+      "cloneShortName": "VRO",
+      "fictionalId": 526,
+      "foundedSource": "https://www.wikidata.org/wiki/Q470796",
+      "id": 798,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Amica_Wronki&oldid=1307922086",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Amica_Wronki&oldid=1307922086",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vroncium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

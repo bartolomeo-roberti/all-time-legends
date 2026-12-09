@@ -1,0 +1,57 @@
+{
+  "name": "Dynamo Dresden",
+  "fullName": "Sportgemeinschaft Dynamo Dresden e.V.",
+  "shortName": "DRS",
+  "country": "GER",
+  "founded": "1953",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f7b910",
+        "pattern": "plain",
+        "trim": "#fdc300",
+        "shorts": "#000000",
+        "socks": "#ffcc00",
+        "description": "amber; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FDGB-Pokal", "season": "1984/85" },
+    { "competition": "DDR-Oberliga", "season": "1988/89" },
+    { "competition": "DDR-Oberliga", "season": "1989/90" },
+    { "competition": "FDGB-Pokal", "season": "1989/90" },
+    { "competition": "3. Liga", "season": "2015/16" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dresda Fortis",
+      "cloneShortName": "DRE",
+      "fictionalId": 429,
+      "foundedSource": "https://www.wikidata.org/wiki/Q141931",
+      "id": 666,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dynamo_Dresden&oldid=1381642717",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dynamo_Dresden&oldid=1381642717",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dresda",
+      "latinCitySource": "la-label"
+    }
+  }
+}

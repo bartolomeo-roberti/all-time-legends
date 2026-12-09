@@ -1,0 +1,52 @@
+{
+  "name": "1. FC Union Berlin",
+  "shortName": "BIN",
+  "country": "GER",
+  "founded": "1966",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#f30000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#444444",
+        "pattern": "plain",
+        "trim": "#171717",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark grey, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q141971" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Berolinum Custodum",
+      "cloneShortName": "CUT",
+      "fictionalId": 855,
+      "foundedSource": "https://www.wikidata.org/wiki/Q141971",
+      "id": 1601,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FC_Union_Berlin&oldid=1383336085",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FC_Union_Berlin&oldid=1383336085",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Berolinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Sundqvist", "given": "Stig", "family": "Sundqvist", "full": "Stig Sundqvist" },
+  "born": "1922",
+  "nationality": "SWE",
+  "appearance": { "height": 178, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1950,
+    "mainClub": "norrkoping-1897",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "CMF known for work rate and passing range; 1940s Swedish midfield engine.",
+    "careerSummary": "Emerged at Helsingborg; creative force at Malmö FF (1946-52); three Swedish championships.",
+    "career": [
+      { "season": "1948/49", "club": "norrkoping-1897" },
+      { "season": "1949/50", "club": "norrkoping-1897" },
+      { "season": "1950/51", "club": "norrkoping-1897" },
+      { "season": "1950/51", "club": "roma-1927" },
+      { "season": "1951/52", "club": "roma-1927" },
+      { "season": "1952/53", "club": "roma-1927" },
+      { "season": "1955/56", "club": "gif-sundsvall-1903" },
+      { "season": "1956/57", "club": "gif-sundsvall-1903" },
+      { "season": "1957/58", "club": "gif-sundsvall-1903" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1949, "to": 1949, "caps": 5, "goals": 0 },
+      { "team": "SWE", "from": 1950, "to": 1950, "caps": 6, "goals": 3 },
+      { "team": "SWE", "squad": "B", "from": 1956, "to": 1956 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1377172" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "SDQ",
+      "id": 8651,
+      "lookPhotoDate": "1950",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Stig_Sundqvist,_IFK_Norrk%C3%B6ping.jpg",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 11, "from": 1949, "goals": 3, "rows": 2, "team": "Sweden", "to": 1950 },
+          { "apps": 1, "from": 1956, "goals": 0, "rows": 1, "team": "Sweden B", "to": 1956 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 26, "club": "norrkoping-1897", "from": 1948, "goals": 15, "to": 1951 },
+          { "apps": 78, "club": "roma-1927", "from": 1950, "goals": 20, "to": 1953 },
+          { "club": "gif-sundsvall-1903", "from": 1955, "to": 1958 },
+          { "clubName": "Vittjärvs IK", "to": 1948 }
+        ]
+      }
+    }
+  }
+}

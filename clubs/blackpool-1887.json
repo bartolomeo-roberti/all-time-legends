@@ -1,0 +1,50 @@
+{
+  "name": "Blackpool",
+  "fullName": "Blackpool Football Club",
+  "shortName": "BPO",
+  "country": "ENG",
+  "founded": "1887",
+  "colours": { "primary": "#ec7820", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff8200",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff6600",
+        "description": "orange, white trim; white shorts, orange socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Second Division", "season": "1936/37" },
+    { "competition": "Football League War Cup", "season": "1942/43" },
+    { "competition": "FA Cup", "season": "1952/53" },
+    { "competition": "EFL Trophy", "season": "2001/02" },
+    { "competition": "EFL League One play-offs", "season": "2007" },
+    { "competition": "EFL Championship play-offs", "season": "2010" },
+    { "competition": "EFL League Two play-offs", "season": "2017" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19449" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Blaccpoolum Maris",
+      "cloneShortName": "BLA",
+      "fictionalId": 47,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19449",
+      "id": 94,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Blackpool_F.C.&oldid=1383938469",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Blaccpoolum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

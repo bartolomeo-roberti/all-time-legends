@@ -1,0 +1,50 @@
+{
+  "name": { "known": "Sepp Piontek", "given": "Sepp", "family": "Piontek" },
+  "born": "1940",
+  "nationality": "GER",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "team": "werder-bremen-1899", "from": 1971, "to": 1975 },
+      { "team": "fortuna-dusseldorf-1895", "from": 1975, "to": 1976 },
+      { "teamName": "Haiti", "from": 1976, "to": 1978 },
+      { "team": "fc-st-pauli-1910", "from": 1978, "to": 1979 },
+      { "team": "DEN", "from": 1979, "to": 1990 },
+      { "team": "TUR", "from": 1990, "to": 1993 },
+      { "team": "bursaspor-1963", "from": 1993, "to": 1995 },
+      { "team": "aab-fodbold-1885", "from": 1995, "to": 1996 },
+      { "teamName": "Silkeborg IF", "from": 1997, "to": 1999 },
+      { "teamName": "Greenland", "from": 2000, "to": 2002 },
+      { "teamName": "Greenland", "from": 2004, "to": 2004 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q470178" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Sepp_Piontek" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Molti dei membri della squadra non avevano il senso della disciplina né prendevano con serietà l'impegno calcistico; preferivano darsi agli eccessi notturni, bevendo spesso alcolici fino a tarda notte, e trassero giovamento dall'arrivo nel 1979 di Piontek, la cui rigidità li spronò a una maggiore professionalità.",
+            "source": "https://it.wikipedia.org/wiki/Sepp_Piontek"
+          }
+        ],
+        "id": 533,
+        "sources": [
+          { "reference": "Q470178", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Sepp_Piontek", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career with Denmark's national team, leading them to the last 4 in Euro 1984 and last 16 in World Cup 1986, but no major titles won."
+      },
+      "dnaCode": "IOT",
+      "id": 11349,
+      "lookPhotoDate": "2011",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Sepp_Piontek.jpg"
+    }
+  }
+}

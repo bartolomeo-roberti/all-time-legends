@@ -1,0 +1,58 @@
+{
+  "name": "Darlington F.C.",
+  "fullName": "Darlington Football Club",
+  "shortName": "DRL",
+  "country": "ENG",
+  "founded": "1883",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "halves",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "black and white halves, white trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#45818e",
+        "pattern": "hoops",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#45818e",
+        "socks": "#000000",
+        "description": "teal and black hoops, black trim; teal shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "National League (division)", "season": "1989/90" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q909189" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Darlingtonum Carbonis",
+      "cloneShortName": "DAR",
+      "fictionalId": 1737,
+      "foundedSource": "https://www.wikidata.org/wiki/Q909189",
+      "id": 2672,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Darlington_F.C.&oldid=1384262167",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Darlington_F.C.&oldid=1384262167",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Darlingtonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

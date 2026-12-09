@@ -1,0 +1,148 @@
+{
+  "name": { "known": "Mastantuono", "given": "Franco", "family": "Mastantuono", "full": "Franco Mastantuono" },
+  "born": "2007",
+  "nationality": "ARG",
+  "appearance": {
+    "height": 176,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "stubble",
+    "skinTone": "light",
+    "features": "Possesses a youthful, sharp look with intense eyes. His posture is often upright and alert, indicative of his quick thinking."
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2026,
+    "mainClub": "real-madrid-1902",
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "A precocious attacking midfielder with breathtaking dribbling skills, flair, and a keen eye for goal and assists. He is incredibly agile and quick, making him a joy to watch, but needs to develop his defensive work and physical strength.",
+    "careerSummary": "Emerged at River Plate; now at Real Madrid (2024-present); a prodigious talent destined for greatness.",
+    "career": [
+      { "season": "2024", "club": "river-plate-1901", "apps": 33, "goals": 1 },
+      { "season": "2025", "club": "river-plate-1901", "apps": 12, "goals": 4 },
+      { "season": "2025/26", "club": "real-madrid-1902", "apps": 23, "goals": 1 },
+      { "season": "2026/27", "club": "acf-fiorentina-1926", "apps": 10, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U17", "from": 2022, "to": 2022 },
+      { "team": "ARG", "squad": "U17", "from": 2023, "to": 2023 },
+      { "team": "ARG", "squad": "U20", "from": 2024, "to": 2024 },
+      { "team": "ARG", "squad": "U20", "from": 2025, "to": 2025 },
+      { "team": "ARG", "from": 2025, "to": 2025, "caps": 3, "goals": 0 },
+      { "team": "ARG", "from": 2026, "to": 2026, "caps": 3, "goals": 1 }
+    ],
+    "honours": [
+      { "team": "river-plate-1901", "competition": "Supercopa Argentina", "season": "2023" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q123289726" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MST",
+      "hairText": "Dark brown, short, styled",
+      "id": 1928,
+      "lookPhotoDate": "2025",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Franco_Mastantuono_in_2025_(cropped).jpg",
+      "player": {
+        "careerSources": ["table", "table", "table", "table"],
+        "confidence": "high",
+        "national": [
+          { "apps": 9, "from": 2022, "goals": 1, "rows": 2, "team": "Argentina U17", "to": 2023 },
+          { "apps": 12, "from": 2024, "goals": 2, "rows": 2, "team": "Argentina U20", "to": 2025 },
+          { "apps": 4, "from": 2026, "goals": 0, "rows": 2, "team": "Argentina", "to": 2026 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 45, "club": "river-plate-1901", "from": 2024, "goals": 5, "to": 2025 },
+          { "apps": 23, "club": "real-madrid-1902", "from": 2025, "goals": 1 },
+          { "apps": 0, "club": "acf-fiorentina-1926", "from": 2026, "goals": 0 }
+        ]
+      }
+    }
+  }
+}

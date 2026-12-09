@@ -1,0 +1,54 @@
+{
+  "name": "União São João E.C.",
+  "fullName": "União São João Esporte Clube",
+  "shortName": "USJ",
+  "country": "BRA",
+  "founded": "1981",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#008000",
+        "pattern": "hoops",
+        "patternColour": "#004000",
+        "trim": "#f5f5f5",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green and dark green hoops, white trim; green shorts, green socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2329137" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Paulopolis Mercatorum",
+      "cloneShortName": "PAU",
+      "fictionalId": 1779,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2329137",
+      "id": 2714,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%A3o_S%C3%A3o_Jo%C3%A3o_Esporte_Clube&oldid=1380799199",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%A3o_S%C3%A3o_Jo%C3%A3o_Esporte_Clube&oldid=1380799199",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Paulopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

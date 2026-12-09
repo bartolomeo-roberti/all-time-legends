@@ -1,0 +1,52 @@
+{
+  "name": "Génération Foot",
+  "shortName": "GEF",
+  "country": "SEN",
+  "founded": "2000",
+  "colours": { "primary": "#88282e", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#930a00",
+        "pattern": "plain",
+        "trim": "#9e9e9e",
+        "shorts": "#930a00",
+        "socks": "#930a00",
+        "description": "dark red, grey trim; dark red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#930a00",
+        "pattern": "plain",
+        "trim": "#930a00",
+        "shorts": "#930a00",
+        "socks": "#930a00",
+        "description": "dark red; dark red shorts, dark red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 1 (Senegal)", "season": "2022/23" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dacarum Litoris",
+      "cloneShortName": "DCR",
+      "fictionalId": 1192,
+      "foundedSource": "https://www.wikidata.org/wiki/Q23005911",
+      "id": 2068,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=G%C3%A9n%C3%A9ration_Foot&oldid=1379671126",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=G%C3%A9n%C3%A9ration_Foot&oldid=1379671126",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dacarum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

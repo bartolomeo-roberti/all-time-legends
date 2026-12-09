@@ -1,0 +1,52 @@
+{
+  "name": "U.S. Gavorrano",
+  "shortName": "GAV",
+  "country": "ITA",
+  "founded": "1930",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1416763" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caput Borreanum Montium",
+      "cloneShortName": "CAP",
+      "fictionalId": 1708,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1416763",
+      "id": 2643,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=USD_Follonica_Gavorrano&oldid=1377841007",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=USD_Follonica_Gavorrano&oldid=1377841007",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caput Borreanum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

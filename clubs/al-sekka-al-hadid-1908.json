@@ -1,0 +1,53 @@
+{
+  "name": "Al-Sekka Al-Hadid",
+  "fullName": "Al-Sekka Al-Hadid Sports Club",
+  "shortName": "SEK",
+  "country": "EGY",
+  "founded": "1908",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#048341",
+        "pattern": "plain",
+        "trim": "#048341",
+        "shorts": "#048341",
+        "socks": "#048341",
+        "description": "green; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#fffc00",
+        "socks": "#ffffff",
+        "description": "white; yellow shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2829406" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cairus Ferri",
+      "cloneShortName": "CBK",
+      "fictionalId": 1662,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2829406",
+      "id": 2562,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=El_Sekka_El_Hadid_SC&oldid=1300547699",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=El_Sekka_El_Hadid_SC&oldid=1300547699",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cairus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

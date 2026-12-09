@@ -1,0 +1,52 @@
+{
+  "name": "Fortuna Sittard",
+  "shortName": "SIT",
+  "country": "NED",
+  "founded": "1968",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-bend", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#00684b",
+        "shorts": "#00684b",
+        "socks": "#ffff00",
+        "description": "yellow, dark teal trim; dark teal shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#182e63",
+        "pattern": "plain",
+        "trim": "#f37029",
+        "shorts": "#f37029",
+        "socks": "#f37029",
+        "description": "dark blue, orange trim; orange shorts, orange socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eerste Divisie", "season": "1994/95" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sittardia Lucida",
+      "cloneShortName": "SAZ",
+      "fictionalId": 933,
+      "foundedSource": "https://www.wikidata.org/wiki/Q854167",
+      "id": 1751,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fortuna_Sittard&oldid=1379953269",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fortuna_Sittard&oldid=1379953269",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sittardia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

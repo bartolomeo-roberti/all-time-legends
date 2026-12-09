@@ -1,0 +1,62 @@
+{
+  "name": "Nice",
+  "fullName": "OGC Nice",
+  "shortName": "NIC",
+  "country": "FRA",
+  "founded": "1904",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 1", "season": "1950/51" },
+    { "competition": "Coupe de France", "season": "1951/52" },
+    { "competition": "Ligue 1", "season": "1951/52" },
+    { "competition": "Coupe de France", "season": "1953/54" },
+    { "competition": "Ligue 1", "season": "1955/56" },
+    { "competition": "Coupe de France", "season": "1996/97" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q185163" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nicaea Luminosa",
+      "cloneShortName": "NEA",
+      "fictionalId": 2,
+      "foundedSource": "https://www.wikidata.org/wiki/Q185163",
+      "id": 6,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OGC_Nice&oldid=1383445272",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OGC_Nice&oldid=1383445272",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nicaea",
+      "latinCitySource": "la-label"
+    }
+  }
+}

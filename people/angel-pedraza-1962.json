@@ -1,0 +1,159 @@
+{
+  "name": { "known": "Ángel Pedraza", "given": "Ángel", "family": "Pedraza", "full": "Ángel Pedraza Lamilla" },
+  "born": "1962",
+  "nationality": "ESP",
+  "appearance": { "height": 169, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1988,
+    "mainClub": "barcelona-1899",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CDF known for rugged tackling and leadership in organizing defenses; 1980s Spain.",
+    "careerSummary": "Barcelona academy product; backup defender (1982-88); later managed Barça B before tragic 2011 passing.",
+    "career": [
+      { "season": "1982/83", "club": "villarreal-1923" },
+      { "season": "1982/83", "club": "fc-barcelona-atletic-1970" },
+      { "season": "1983/84", "club": "fc-barcelona-atletic-1970" },
+      { "season": "1984/85", "club": "fc-barcelona-atletic-1970" },
+      { "season": "1985/86", "club": "barcelona-1899" },
+      { "season": "1986/87", "club": "barcelona-1899" },
+      { "season": "1987/88", "club": "barcelona-1899" },
+      { "season": "1988/89", "club": "mallorca-1916" },
+      { "season": "1989/90", "club": "mallorca-1916" },
+      { "season": "1990/91", "club": "mallorca-1916" },
+      { "season": "1991/92", "club": "mallorca-1916" },
+      { "season": "1992/93", "club": "mallorca-1916" },
+      { "season": "1993/94", "club": "mallorca-1916" },
+      { "season": "1994/95", "club": "mallorca-1916" },
+      { "season": "1995/96", "clubName": "CF Sóller" },
+      { "season": "1996/97", "clubName": "CF Sóller" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U18", "from": 1980, "to": 1980 },
+      { "team": "ESP", "squad": "U18", "from": 1981, "to": 1981 }
+    ],
+    "honours": [
+      { "team": "barcelona-1899", "competition": "Copa de la Liga", "season": "1986" },
+      { "team": "barcelona-1899", "competition": "Copa del Rey", "season": "1987/88" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2084361" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ADZ",
+      "id": 9642,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 9, "from": 1980, "goals": 1, "rows": 2, "team": "Spain U18", "to": 1981 }
+        ],
+        "palmares": [
+          { "competition": "Copa del Rey", "count": 1 }
+        ],
+        "stays": [
+          { "club": "villarreal-1923", "from": 1982, "to": 1983 },
+          { "apps": 67, "club": "fc-barcelona-atletic-1970", "from": 1982, "goals": 13, "to": 1985 },
+          { "apps": 45, "club": "barcelona-1899", "from": 1985, "goals": 4, "to": 1988 },
+          { "apps": 229, "club": "mallorca-1916", "from": 1988, "goals": 3, "to": 1995 },
+          { "clubName": "CF Sóller", "from": 1995, "to": 1997 }
+        ]
+      }
+    }
+  }
+}

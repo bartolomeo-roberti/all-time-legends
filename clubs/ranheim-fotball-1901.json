@@ -1,0 +1,49 @@
+{
+  "name": "Ranheim Fotball",
+  "shortName": "RNH",
+  "country": "NOR",
+  "founded": "1901",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#f5f5f5",
+        "pattern": "plain",
+        "trim": "#fcfcfc",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nidrosia Sancti",
+      "cloneShortName": "NDR",
+      "fictionalId": 777,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1112784",
+      "id": 1177,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ranheim_Fotball&oldid=1384490392",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ranheim_Fotball&oldid=1384490392",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nidrosia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

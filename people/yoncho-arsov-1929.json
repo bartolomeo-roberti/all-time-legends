@@ -1,0 +1,43 @@
+{
+  "name": { "known": "Yoncho Arsov", "given": "Yoncho", "family": "Arsov" },
+  "born": "1929",
+  "nationality": "BUL",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "levski-sofia-1914", "from": 1970, "to": 1973 },
+      { "team": "fc-lokomotiv-1929-sofia-1929", "from": 1973, "to": 1976 },
+      { "teamName": "Omonia", "from": 1979, "to": 1980 },
+      { "teamName": "Omonia", "from": 1986, "to": 1989 },
+      { "teamName": "Omonia", "from": 1992, "to": 1994 },
+      { "teamName": "Omonia", "from": 1999, "to": 2000 }
+    ],
+    "honours": [
+      {
+        "team": "levski-sofia-1914",
+        "competition": "First Professional Football League (Bulgaria)",
+        "season": "1969/70"
+      },
+      { "team": "levski-sofia-1914", "competition": "Bulgarian Cup", "season": "1970" },
+      { "team": "levski-sofia-1914", "competition": "Bulgarian Cup", "season": "1971" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q11115596" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Yoncho_Arsov" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 188,
+        "sources": [
+          { "reference": "Q11115596", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Yoncho_Arsov", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles and domestic cups in Bulgaria and Cyprus."
+      },
+      "dnaCode": "YRS",
+      "id": 11124
+    }
+  }
+}

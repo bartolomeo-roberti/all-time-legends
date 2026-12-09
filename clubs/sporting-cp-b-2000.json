@@ -1,0 +1,57 @@
+{
+  "name": "Sporting CP B",
+  "fullName": "Sporting Clube de Portugal B",
+  "shortName": "SCB",
+  "country": "POR",
+  "founded": "2000",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#06442e",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white and dark green hoops; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#d3b06c",
+        "pattern": "plain",
+        "trim": "#d3b06c",
+        "shorts": "#d3b06c",
+        "socks": "#d3b06c",
+        "description": "beige; beige shorts, beige socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "III liga, group IV", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q3494112" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Olisipo Aestuaria",
+      "cloneShortName": "OLS",
+      "fictionalId": 513,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3494112",
+      "id": 784,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sporting_CP_B&oldid=1383436447",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sporting_CP_B&oldid=1383436447",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Olisipo",
+      "latinCitySource": "la-label"
+    }
+  }
+}

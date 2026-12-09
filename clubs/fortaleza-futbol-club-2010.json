@@ -1,0 +1,56 @@
+{
+  "name": "Fortaleza Fútbol Club",
+  "shortName": "FRT",
+  "country": "COL",
+  "founded": "2010",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#192649",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#192649",
+        "pattern": "plain",
+        "trim": "#152243",
+        "shorts": "#000066",
+        "socks": "#000066",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Cearense", "season": "2005" },
+    { "competition": "Campeonato Cearense", "season": "2016" },
+    { "competition": "Campeonato Cearense", "season": "2022" },
+    { "competition": "Copa do Nordeste", "season": "2022" },
+    { "competition": "Copa do Nordeste", "season": "2024" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bogota Montium",
+      "cloneShortName": "BOG",
+      "fictionalId": 1155,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5472511",
+      "id": 2027,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fortaleza_F.C.&oldid=1379187770",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fortaleza_F.C.&oldid=1379187770",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bogota",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Skeid Fotball",
+  "shortName": "SKE",
+  "country": "NOR",
+  "founded": "1915",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "plain",
+        "trim": "#0000cf",
+        "shorts": "#0000dd",
+        "socks": "#0000dd",
+        "description": "red, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Asloa Glacialis",
+      "cloneShortName": "GLC",
+      "fictionalId": 567,
+      "foundedSource": "https://www.wikidata.org/wiki/Q775976",
+      "id": 860,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Skeid_Fotball&oldid=1351148215",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Skeid_Fotball&oldid=1351148215",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Asloa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Al Jazira Club",
+  "shortName": "AJC",
+  "country": "UAE",
+  "founded": "1974",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#2a2a2a",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "GFF Gulf Club Champions League", "season": "2007" },
+    { "competition": "UAE League Cup", "season": "2009/10" },
+    { "competition": "UAE President's Cup", "season": "2010/11" },
+    { "competition": "UAE Pro League", "season": "2010/11" },
+    { "competition": "UAE President's Cup", "season": "2011/12" },
+    { "competition": "UAE President's Cup", "season": "2015/16" },
+    { "competition": "UAE Pro League", "season": "2016/17" },
+    { "competition": "UAE Pro League", "season": "2020/21" },
+    { "competition": "UAE Super Cup", "season": "2021/22" },
+    { "competition": "UAE League Cup", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q429630" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Abu Dhabi Arenae",
+      "cloneShortName": "ABU",
+      "fictionalId": 1059,
+      "foundedSource": "https://www.wikidata.org/wiki/Q429630",
+      "id": 1924,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Jazira_Club&oldid=1381206694",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Jazira_Club&oldid=1381206694",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Abu Dhabi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

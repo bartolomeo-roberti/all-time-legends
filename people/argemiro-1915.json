@@ -1,0 +1,161 @@
+{
+  "name": {
+    "known": "Argemiro",
+    "given": "Argemiro",
+    "family": "Pinheiro da Silva",
+    "full": "Argemiro Pinheiro da Silva"
+  },
+  "born": "1915",
+  "nationality": "BRA",
+  "appearance": { "height": 174, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1940,
+    "mainClub": "vasco-da-gama-1898",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CMF known for dynamic box-to-box energy and late runs; 1910s Brazilian midfield engine.",
+    "careerSummary": "Emerged at América Mineiro; peak at Cruzeiro (1930s); celebrated as a hardworking midfielder in Brazilian football.",
+    "career": [
+      { "season": "1931", "clubName": "Rio Preto Esporte Clube" },
+      { "season": "1932", "clubName": "Rio Preto Esporte Clube" },
+      { "season": "1933", "clubName": "Rio Preto Esporte Clube" },
+      { "season": "1934", "clubName": "Rio Preto Esporte Clube" },
+      { "season": "1935", "clubName": "Rio Preto Esporte Clube" },
+      { "season": "1935", "clubName": "Associação Atlética Portuguesa" },
+      { "season": "1936", "clubName": "Associação Atlética Portuguesa" },
+      { "season": "1937", "clubName": "Associação Atlética Portuguesa" },
+      { "season": "1938", "clubName": "Associação Atlética Portuguesa" },
+      { "season": "1938", "club": "vasco-da-gama-1898" },
+      { "season": "1939", "club": "vasco-da-gama-1898" },
+      { "season": "1940", "club": "vasco-da-gama-1898" },
+      { "season": "1941", "club": "vasco-da-gama-1898" },
+      { "season": "1942", "club": "vasco-da-gama-1898" },
+      { "season": "1943", "club": "vasco-da-gama-1898" },
+      { "season": "1944", "club": "vasco-da-gama-1898" },
+      { "season": "1945", "club": "vasco-da-gama-1898" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1938, "to": 1938 },
+      { "team": "BRA", "from": 1939, "to": 1939 },
+      { "team": "BRA", "from": 1940, "to": 1940 },
+      { "team": "BRA", "from": 1941, "to": 1941 },
+      { "team": "BRA", "from": 1942, "to": 1942 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2714017" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "AEI",
+      "id": 8741,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 11, "from": 1938, "goals": 0, "rows": 5, "team": "Brazil", "to": 1942 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Rio Preto Esporte Clube", "from": 1931, "to": 1935 },
+          { "clubName": "Associação Atlética Portuguesa", "from": 1935, "to": 1938 },
+          { "club": "vasco-da-gama-1898", "from": 1938, "to": 1945 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Levante UD",
+  "fullName": "Levante Unión Deportiva",
+  "shortName": "LUD",
+  "country": "ESP",
+  "founded": "1909",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#882736",
+        "pattern": "stripes",
+        "patternColour": "#020341",
+        "trim": "#ffffff",
+        "shorts": "#222730",
+        "socks": "#222730",
+        "description": "claret and navy vertical stripes, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#f9f9f9",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División B", "season": "1995/96" },
+    { "competition": "Segunda División", "season": "2003/04" },
+    { "competition": "Segunda División", "season": "2016/17" },
+    { "competition": "Campeonato Mato-Grossense", "season": "2023" },
+    { "competition": "Segunda División", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8823" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Valentia Fertilis",
+      "cloneShortName": "VAA",
+      "fictionalId": 480,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8823",
+      "id": 734,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Levante_UD&oldid=1382880153",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Levante_UD&oldid=1382880153",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Valentia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

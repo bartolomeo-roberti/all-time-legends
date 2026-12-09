@@ -1,0 +1,61 @@
+{
+  "name": "BK Häcken",
+  "fullName": "Bollklubben Häcken",
+  "shortName": "BKH",
+  "country": "SWE",
+  "founded": "1940",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffcf00",
+        "trim": "#ffcf00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and yellow vertical stripes, yellow trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Division 3 (Swedish football)", "season": "1977" },
+    { "competition": "Ettan Fotboll", "season": "1999" },
+    { "competition": "Hessian Cup", "season": "2020/21" },
+    { "competition": "Allsvenskan", "season": "2022" },
+    { "competition": "Svenska Cupen", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q639723" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gothoburgum Salsamentorum",
+      "cloneShortName": "GAH",
+      "fictionalId": 822,
+      "foundedSource": "https://www.wikidata.org/wiki/Q639723",
+      "id": 1246,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=BK_H%C3%A4cken&oldid=1381203234",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=BK_H%C3%A4cken&oldid=1381203234",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gothoburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "K.S.K. Tongeren",
+  "fullName": "Koninklijke Sportkring Tongeren",
+  "shortName": "TON",
+  "country": "BEL",
+  "founded": "1908",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "aper" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1922656" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Atuatuca Tungrorum Ambiorigis",
+      "cloneShortName": "MBR",
+      "fictionalId": 1626,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1922656",
+      "id": 2525,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KSK_Tongeren&oldid=1384513747",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Atuatuca Tungrorum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

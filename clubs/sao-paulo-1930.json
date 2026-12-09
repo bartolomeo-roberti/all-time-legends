@@ -1,0 +1,119 @@
+{
+  "name": "São Paulo",
+  "fullName": "São Paulo Futebol Clube",
+  "shortName": "SAO",
+  "country": "BRA",
+  "founded": "1930",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Paulista", "season": "1929" },
+    { "competition": "Campeonato Paulista", "season": "1931" },
+    { "competition": "Campeonato Brasileiro de Seleções Estaduais", "season": "1942" },
+    { "competition": "Campeonato Paulista", "season": "1943" },
+    { "competition": "Campeonato Paulista", "season": "1945" },
+    { "competition": "Campeonato Paulista", "season": "1946" },
+    { "competition": "Campeonato Paulista", "season": "1948" },
+    { "competition": "Campeonato Paulista", "season": "1949" },
+    { "competition": "Campeonato Paulista", "season": "1953" },
+    { "competition": "Small Club World Cup", "season": "1955" },
+    { "competition": "Campeonato Paulista", "season": "1957" },
+    { "competition": "Campeonato Brasileiro de Seleções Estaduais", "season": "1959" },
+    { "competition": "Small Club World Cup", "season": "1963" },
+    { "competition": "Campeonato Paulista", "season": "1970" },
+    { "competition": "Campeonato Paulista", "season": "1971" },
+    { "competition": "Campeonato Paulista", "season": "1975" },
+    { "competition": "Torneio Nunes Freire", "season": "1976" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "1977" },
+    { "competition": "Campeonato Paulista Série A2", "season": "1977" },
+    { "competition": "Campeonato Paulista", "season": "1980" },
+    { "competition": "Campeonato Paulista", "season": "1981" },
+    { "competition": "Campeonato Paulista", "season": "1985" },
+    { "competition": "Taça dos Campeões Estaduais Rio – São Paulo", "season": "1985" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "1986" },
+    { "competition": "Campeonato Paulista", "season": "1987" },
+    { "competition": "Taça dos Campeões Estaduais Rio – São Paulo", "season": "1987" },
+    { "competition": "Campeonato Paulista", "season": "1989" },
+    { "competition": "Campeonato Paulista", "season": "1990" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "1991" },
+    { "competition": "Campeonato Paulista", "season": "1991" },
+    { "competition": "Campeonato Paulista", "season": "1992" },
+    { "competition": "Copa Libertadores", "season": "1992" },
+    { "competition": "Intercontinental Cup (1960–2004)", "season": "1992" },
+    { "competition": "Ramón de Carranza Trophy", "season": "1992" },
+    { "competition": "Teresa Herrera Trophy", "season": "1992" },
+    { "competition": "Copa Libertadores", "season": "1993" },
+    { "competition": "Intercontinental Cup (1960–2004)", "season": "1993" },
+    { "competition": "Recopa Sudamericana", "season": "1993" },
+    { "competition": "Supercopa Libertadores", "season": "1993" },
+    { "competition": "Copa CONMEBOL", "season": "1994" },
+    { "competition": "Recopa Sudamericana", "season": "1994" },
+    { "competition": "Campeonato Paranaense", "season": "1996" },
+    { "competition": "Copa Master de CONMEBOL", "season": "1996" },
+    { "competition": "Campeonato Paulista", "season": "1998" },
+    { "competition": "Campeonato Paulista Série A2", "season": "1999" },
+    { "competition": "Campeonato Carioca", "season": "2000" },
+    { "competition": "Campeonato Paulista", "season": "2000" },
+    { "competition": "Torneio Rio–São Paulo", "season": "2001" },
+    { "competition": "Campeonato Paulista", "season": "2002" },
+    { "competition": "Campeonato Paulista", "season": "2004" },
+    { "competition": "Campeonato Paulista", "season": "2005" },
+    { "competition": "Copa Libertadores", "season": "2005" },
+    { "competition": "FIFA Club World Cup", "season": "2005" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "2006" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "2007" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "2008" },
+    { "competition": "Copa São Paulo de Futebol Júnior", "season": "2010" },
+    { "competition": "Copa Sudamericana", "season": "2012" },
+    { "competition": "Copa Paulista", "season": "2013" },
+    { "competition": "U-20 Copa Libertadores", "season": "2016" },
+    { "competition": "Campeonato Paulista", "season": "2021" },
+    { "competition": "Copa do Brasil", "season": "2023" },
+    { "competition": "Supercopa do Brasil", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q38568" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Paulopolis Opulenta",
+      "cloneShortName": "PLN",
+      "fictionalId": 161,
+      "foundedSource": "https://www.wikidata.org/wiki/Q38568",
+      "id": 299,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S%C3%A3o_Paulo_FC&oldid=1380353598",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S%C3%A3o_Paulo_FC&oldid=1380353598",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Paulopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Bohemians 1905",
+  "fullName": "Bohemians Praha 1905",
+  "shortName": "BHM",
+  "country": "CZE",
+  "founded": "1905",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#009150",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#009150",
+        "description": "green and white vertical stripes, white trim; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#5f04b4",
+        "pattern": "plain",
+        "trim": "#ff1493",
+        "shorts": "#5f04b4",
+        "socks": "#5f04b4",
+        "description": "purple, magenta trim; purple shorts, purple socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czech National Football League", "season": "1997/98" },
+    { "competition": "Czech National Football League", "season": "1998/99" },
+    { "competition": "Czech National Football League", "season": "2012/13" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q849221" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Praga Venerabilis",
+      "cloneShortName": "PAW",
+      "fictionalId": 883,
+      "foundedSource": "https://www.wikidata.org/wiki/Q849221",
+      "id": 1659,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bohemians_1905&oldid=1375688644",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bohemians_1905&oldid=1375688644",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Praga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "name": { "known": "Hugo Bagnulo", "given": "Hugo", "family": "Bagnulo" },
+  "born": "1915",
+  "nationality": "URU",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "danubio-f-c-1932", "from": 1948, "to": 1952 },
+      { "team": "defensor-sporting-club-1913", "from": 1952, "to": 1957 },
+      { "team": "URU", "from": 1955, "to": 1957 },
+      { "team": "penarol-1891", "from": 1958, "to": 1959 },
+      { "team": "defensor-sporting-club-1913", "from": 1960, "to": 1961 },
+      { "team": "URU", "from": 1962, "to": 1962 },
+      { "team": "nacional-1899", "from": 1962, "to": 1962 },
+      { "team": "rampla-juniors-football-club-1914", "from": 1963, "to": 1964 },
+      { "teamName": "Rosario Central", "from": 1965, "to": 1965 },
+      { "team": "montevideo-wanderers-futbol-club-1902", "from": 1966, "to": 1966 },
+      { "team": "rampla-juniors-football-club-1914", "from": 1967, "to": 1967 },
+      { "teamName": "Central Español", "from": 1968, "to": 1968 },
+      { "team": "alianza-lima-1921", "from": 1969, "to": 1970 },
+      { "team": "c-a-bella-vista-1920", "from": 1971, "to": 1971 },
+      { "teamName": "Huracán Buceo", "from": 1972, "to": 1972 },
+      { "team": "penarol-1891", "from": 1973, "to": 1975 },
+      { "teamName": "Liverpool Montevideo", "from": 1976, "to": 1976 },
+      { "team": "URU", "from": 1978, "to": 1978 },
+      { "team": "penarol-1891", "from": 1982, "to": 1983 }
+    ],
+    "honours": [
+      { "team": "URU", "competition": "Copa América", "season": "1956" },
+      { "team": "penarol-1891", "competition": "Liga AUF Uruguaya", "season": "1958" },
+      { "team": "penarol-1891", "competition": "Liga AUF Uruguaya", "season": "1973" },
+      { "team": "penarol-1891", "competition": "Liga AUF Uruguaya", "season": "1974" },
+      { "team": "penarol-1891", "competition": "Liga AUF Uruguaya", "season": "1975" },
+      { "team": "penarol-1891", "competition": "Copa Libertadores", "season": "1982" },
+      { "team": "penarol-1891", "competition": "Intercontinental Cup (1960–2004)", "season": "1982" },
+      { "team": "penarol-1891", "competition": "Liga AUF Uruguaya", "season": "1982" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2347073" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Hugo_Bagnulo" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "He stayed in top roles for long stretches, including multiple spells at Peñarol and the Uruguay national team, which suggests solid control but not an especially famous disciplinarian profile.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "His 1982 Peñarol team delivered the Copa Libertadores and Intercontinental Cup in the same season, a strong sign he could adjust and manage decisive matches well.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record shows no clear reputation for producing elite youth talent, with his best-documented achievements coming in title-winning senior jobs at Peñarol rather than throughs from the academy.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He repeatedly lifted Peñarol to major success, winning five Uruguayan league titles and the 1982 Copa Libertadores and Intercontinental Cup with a club side.",
+            "source": "editor"
+          }
+        ],
+        "id": 337,
+        "sources": [
+          { "reference": "Q2347073", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Hugo_Bagnulo", "type": "wikipedia" }
+        ],
+        "starsReason": "He won five Uruguayan league titles and the Copa Libertadores with Peñarol, along with the Intercontinental Cup, but lacked sustained success outside Uruguay."
+      },
+      "dnaCode": "ULO",
+      "id": 11221
+    }
+  }
+}

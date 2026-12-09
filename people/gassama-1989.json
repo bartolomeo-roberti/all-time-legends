@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Gassama", "given": "Lamine", "family": "Gassama", "full": "Lamine Gassama" },
+  "born": "1989",
+  "nationality": "SEN",
+  "appearance": { "height": 181, "hairStyle": "curls", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2015,
+    "mainClub": "lyon-1950",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 42,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Central defender known for his physicality and aerial dominance; a reliable presence in Senegalese football during the late 2000s.",
+    "careerSummary": "Emerged at ASC Linguère; solid peak at Nîmes (2012-15); journeyman defender across French lower tiers.",
+    "career": [
+      { "season": "2008/09", "club": "lyon-1950", "apps": 7, "goals": 0 },
+      { "season": "2009/10", "club": "lyon-1950", "apps": 6, "goals": 0 },
+      { "season": "2010/11", "club": "lyon-1950", "apps": 4, "goals": 0 },
+      { "season": "2011/12", "club": "f-c-lorient-1926", "apps": 8, "goals": 0 },
+      { "season": "2012/13", "club": "f-c-lorient-1926", "apps": 16, "goals": 0 },
+      { "season": "2013/14", "club": "f-c-lorient-1926", "apps": 24, "goals": 0 },
+      { "season": "2014/15", "club": "f-c-lorient-1926", "apps": 31, "goals": 1 },
+      { "season": "2015/16", "club": "f-c-lorient-1926", "apps": 31, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "FRA", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "FRA", "squad": "U20", "from": 2009, "to": 2009 },
+      { "team": "SEN", "from": 2011, "to": 2011 }
+    ],
+    "awards": [
+      { "name": "Africa Cup of Nations Team of the Tournament", "season": "2019" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q716166" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "LGM",
+      "id": 4381,
+      "lookPhotoDate": "2013-05-24",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:FC_Lorient_-_May_24th_2013_training_-_Lamine_Gassama_(cropped).JPG",
+      "player": {
+        "awards": [
+          { "source": "wikipedia" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "apps": 4, "from": 2008, "goals": 0, "rows": 2, "team": "France U21", "to": 2009 },
+          { "from": 2009, "rows": 1, "team": "France U20", "to": 2009 },
+          { "apps": 13, "from": 2011, "goals": 0, "rows": 1, "team": "Senegal", "to": 2011 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 17, "club": "lyon-1950", "from": 2008, "goals": 0, "to": 2012 },
+          { "apps": 7, "club": "f-c-lorient-1926", "from": 2012, "goals": 0, "to": 2013 }
+        ]
+      }
+    }
+  }
+}

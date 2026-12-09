@@ -1,0 +1,52 @@
+{
+  "name": "VfR Mannheim",
+  "shortName": "VFR",
+  "country": "GER",
+  "founded": "1896",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "blue; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q666179" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Manhemium Siderum",
+      "cloneShortName": "MNH",
+      "fictionalId": 1844,
+      "foundedSource": "https://www.wikidata.org/wiki/Q666179",
+      "id": 2779,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=VfR_Mannheim&oldid=1380729835",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=VfR_Mannheim&oldid=1380729835",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Manhemium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

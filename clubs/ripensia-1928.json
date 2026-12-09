@@ -1,0 +1,61 @@
+{
+  "name": "Ripensia",
+  "fullName": "Ripensia Timișoara",
+  "shortName": "RIP",
+  "country": "ROU",
+  "founded": "1928",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "plain", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fff200",
+        "pattern": "plain",
+        "trim": "#ed1c24",
+        "shorts": "#14365c",
+        "socks": "#fff200",
+        "description": "yellow, red trim; dark blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#a5cade",
+        "pattern": "plain",
+        "trim": "#a5cade",
+        "shorts": "#0092be",
+        "socks": "#242c43",
+        "description": "light blue; teal shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga I", "season": "1932/33" },
+    { "competition": "Cupa României", "season": "1933/34" },
+    { "competition": "Liga I", "season": "1934/35" },
+    { "competition": "Cupa României", "season": "1935/36" },
+    { "competition": "Liga I", "season": "1935/36" },
+    { "competition": "Liga I", "season": "1937/38" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q186448" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Timisvaria Lyrae",
+      "cloneShortName": "LYR",
+      "fictionalId": 97,
+      "foundedSource": "https://www.wikidata.org/wiki/Q186448",
+      "id": 190,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Ripensia_Timi%C8%99oara&oldid=1380139714",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Ripensia_Timi%C8%99oara&oldid=1380139714",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Timisvaria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

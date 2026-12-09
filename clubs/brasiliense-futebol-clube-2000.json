@@ -1,0 +1,58 @@
+{
+  "name": "Brasiliense Futebol Clube",
+  "shortName": "BRF",
+  "country": "BRA",
+  "founded": "2000",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "chief", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffc000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#fabc00",
+        "shorts": "#ffd100",
+        "socks": "#ffd100",
+        "description": "amber and white vertical stripes; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Brasiliense", "season": "2005" },
+    { "competition": "Campeonato Brasiliense", "season": "2008" },
+    { "competition": "Campeonato Brasiliense", "season": "2011" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q522566" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Taguatinga Floralis",
+      "cloneShortName": "TAG",
+      "fictionalId": 1797,
+      "foundedSource": "https://www.wikidata.org/wiki/Q522566",
+      "id": 2732,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Brasiliense_FC&oldid=1378846767",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Brasiliense_FC&oldid=1378846767",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Taguatinga",
+      "latinCitySource": "latinized"
+    }
+  }
+}

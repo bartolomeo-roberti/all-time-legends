@@ -1,0 +1,58 @@
+{
+  "name": "Le Havre AC",
+  "fullName": "Le Havre Athletic Club",
+  "shortName": "LHA",
+  "country": "FRA",
+  "founded": "1884",
+  "colours": { "primary": "#2e3d7a", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-chevron", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#8ed6f9",
+        "pattern": "plain",
+        "trim": "#0c1f3f",
+        "shorts": "#0d2142",
+        "socks": "#0d2142",
+        "description": "light blue, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#f0f7ef",
+        "pattern": "plain",
+        "trim": "#f0f7ef",
+        "shorts": "#f0f7ef",
+        "socks": "#f0f7ef",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 2", "season": "1937/38" },
+    { "competition": "Ligue 2", "season": "2007/08" },
+    { "competition": "Ligue 2", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q328658" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Franciscopolis Navium",
+      "cloneShortName": "NUM",
+      "fictionalId": 256,
+      "foundedSource": "https://www.wikidata.org/wiki/Q328658",
+      "id": 418,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Le_Havre_AC&oldid=1383492530",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Le_Havre_AC&oldid=1383492530",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Franciscopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

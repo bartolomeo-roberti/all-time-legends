@@ -1,0 +1,154 @@
+{
+  "name": {
+    "known": "Díaz de Cerio",
+    "given": "Iñigo",
+    "family": "Díaz de Cerio",
+    "full": "Iñigo Díaz de Cerio Conejero"
+  },
+  "born": "1984",
+  "nationality": "ESP",
+  "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "athletic-bilbao-1898",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Center forward known for his agility and finishing prowess in the early 2010s.",
+    "careerSummary": "Emerged at Athletic Bilbao; peaked as a versatile forward in the early 2010s; known for his adaptability and contributions to Bilbao's attacking play.",
+    "career": [
+      { "season": "2000/01", "clubName": "Antiguoko" },
+      { "season": "2001/02", "clubName": "Antiguoko" },
+      { "season": "2002/03", "club": "real-sociedad-1909" },
+      { "season": "2003/04", "club": "real-sociedad-b-1951" },
+      { "season": "2004/05", "club": "real-sociedad-b-1951" },
+      { "season": "2005/06", "club": "real-sociedad-b-1951" },
+      { "season": "2006/07", "club": "real-sociedad-1909" },
+      { "season": "2007/08", "club": "real-sociedad-1909" },
+      { "season": "2008/09", "club": "real-sociedad-1909" },
+      { "season": "2009/10", "club": "athletic-bilbao-1898" },
+      { "season": "2010/11", "club": "athletic-bilbao-1898" },
+      { "season": "2010/11", "club": "cordoba-cf-1906" },
+      { "season": "2011/12", "club": "athletic-bilbao-1898" },
+      { "season": "2011/12", "club": "numancia-1945", "apps": 24, "goals": 8 },
+      { "season": "2012/13", "clubName": "CD Mirandés", "apps": 35, "goals": 8 },
+      { "season": "2013/14", "clubName": "CD Mirandés", "apps": 36, "goals": 6 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q716575" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "IDC",
+      "id": 10160,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "sonar"
+        ],
+        "confidence": "low",
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Antiguoko", "from": 2000, "to": 2002 },
+          { "club": "real-sociedad-1909", "from": 2002, "to": 2003 },
+          { "apps": 86, "club": "real-sociedad-b-1951", "from": 2003, "goals": 39, "to": 2006 },
+          { "apps": 77, "club": "real-sociedad-1909", "from": 2006, "goals": 24, "to": 2009 },
+          { "apps": 7, "club": "athletic-bilbao-1898", "from": 2009, "goals": 0, "to": 2012 },
+          { "apps": 8, "club": "cordoba-cf-1906", "from": 2010, "goals": 1, "to": 2011 },
+          { "apps": 24, "club": "numancia-1945", "from": 2011, "goals": 8, "to": 2012 },
+          { "apps": 68, "clubName": "CD Mirandés", "from": 2012, "goals": 14, "to": 2014 }
+        ]
+      }
+    }
+  }
+}

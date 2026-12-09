@@ -1,0 +1,68 @@
+{
+  "name": "PAOK FC",
+  "fullName": "PAOK Football Club",
+  "shortName": "PAO",
+  "country": "GRE",
+  "founded": "1926",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#191919",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Greek Football Cup", "season": "1971/72" },
+    { "competition": "Greek Football Cup", "season": "1973/74" },
+    { "competition": "Super League Greece", "season": "1975/76" },
+    { "competition": "Super League Greece", "season": "1984/85" },
+    { "competition": "Greek Football Cup", "season": "2000/01" },
+    { "competition": "Greek Football Cup", "season": "2002/03" },
+    { "competition": "Greek Football Cup", "season": "2016/17" },
+    { "competition": "Greek Football Cup", "season": "2017/18" },
+    { "competition": "Greek Football Cup", "season": "2018/19" },
+    { "competition": "Super League Greece", "season": "2018/19" },
+    { "competition": "Greek Football Cup", "season": "2020/21" },
+    { "competition": "Super League Greece", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q204888" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Thessalonica Egnatia",
+      "cloneShortName": "EGN",
+      "fictionalId": 388,
+      "foundedSource": "https://www.wikidata.org/wiki/Q204888",
+      "id": 609,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PAOK_FC&oldid=1383839120",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PAOK_FC&oldid=1383839120",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Thessalonica",
+      "latinCitySource": "la-label"
+    }
+  }
+}

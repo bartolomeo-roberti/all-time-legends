@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Jaú", "given": "Euclydes", "family": "Barbosa", "full": "Euclydes Barbosa" },
+  "born": "1909",
+  "nationality": "BRA",
+  "appearance": { "height": 174, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1935,
+    "mainClub": "corinthians-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 175,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "CDF known for elegant ball-playing and positional intelligence; early Brazilian defensive pioneer.",
+    "careerSummary": "Emerged at Flamengo; peak at Vasco da Gama (1920s); a defensive pillar in Brazil's early football era.",
+    "career": [
+      { "season": "1932", "club": "corinthians-1910" },
+      { "season": "1933", "club": "corinthians-1910" },
+      { "season": "1934", "club": "corinthians-1910" },
+      { "season": "1935", "club": "corinthians-1910" },
+      { "season": "1936", "club": "corinthians-1910" },
+      { "season": "1937", "club": "corinthians-1910" },
+      { "season": "1938", "club": "vasco-da-gama-1898" },
+      { "season": "1939", "club": "vasco-da-gama-1898" },
+      { "season": "1940", "club": "vasco-da-gama-1898" },
+      { "season": "1941", "club": "vasco-da-gama-1898" },
+      { "season": "1942", "club": "madureira-esporte-clube-1914" },
+      { "season": "1943", "club": "portuguesa-1920" },
+      { "season": "1944", "club": "santos-1912" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2714027" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "EUC",
+      "id": 8762,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "rows": 0, "team": "Brazil" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 143, "club": "corinthians-1910", "from": 1932, "goals": 0, "to": 1937 },
+          { "club": "vasco-da-gama-1898", "from": 1938, "to": 1941 },
+          { "club": "madureira-esporte-clube-1914", "from": 1942, "to": 1942 },
+          { "club": "portuguesa-1920", "from": 1943, "to": 1943 },
+          { "club": "santos-1912", "from": 1944, "to": 1944 }
+        ]
+      }
+    }
+  }
+}

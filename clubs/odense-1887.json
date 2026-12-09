@@ -1,0 +1,69 @@
+{
+  "name": "Odense",
+  "fullName": "Odense Boldklub",
+  "shortName": "ODE",
+  "country": "DEN",
+  "founded": "1887",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#babaff",
+        "trim": "#f8f8f8",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "blue and light blue vertical stripes, white trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "blue and black vertical stripes, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "List of Danish football champions", "season": "1977" },
+    { "competition": "List of Danish football champions", "season": "1982" },
+    { "competition": "Danish Cup", "season": "1983" },
+    { "competition": "Danish 1st Division", "season": "1989" },
+    { "competition": "Danish Superliga", "season": "1989" },
+    { "competition": "List of Danish football champions", "season": "1989" },
+    { "competition": "Danish Cup", "season": "1990/91" },
+    { "competition": "Danish Cup", "season": "1992/93" },
+    { "competition": "Danish 1st Division", "season": "1998/99" },
+    { "competition": "Danish Cup", "season": "2001/02" },
+    { "competition": "Danish Cup", "season": "2006/07" },
+    { "competition": "Danish 1st Division", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q211912" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Othania Danica",
+      "cloneShortName": "DAN",
+      "fictionalId": 73,
+      "foundedSource": "https://www.wikidata.org/wiki/Q211912",
+      "id": 143,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Odense_Boldklub&oldid=1382053627",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Odense_Boldklub&oldid=1382053627",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Othania",
+      "latinCitySource": "la-label"
+    }
+  }
+}

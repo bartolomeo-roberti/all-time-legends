@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Fruk", "given": "Toni", "family": "Fruk", "full": "Toni Fruk" },
+  "born": "2001",
+  "nationality": "CRO",
+  "appearance": { "height": 174, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2025,
+    "mainClub": "hnk-rijeka-1946",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "Modern box-to-box midfielder known for dynamic energy and late runs into the box.",
+    "careerSummary": "Emerged at Dinamo Zagreb; peak at Hajduk Split (2003-05); faded after brief stints in Austria and Croatia.",
+    "career": [
+      { "season": "2020/21", "clubName": "Dubrava", "apps": 24, "goals": 8 },
+      { "season": "2021/22", "clubName": "HNK Gorica", "apps": 29, "goals": 5 },
+      { "season": "2022/23", "clubName": "HNK Gorica", "apps": 24, "goals": 7 },
+      { "season": "2023/24", "clubName": "Rijeka", "apps": 33, "goals": 3 },
+      { "season": "2024/25", "clubName": "Rijeka", "apps": 33, "goals": 11 },
+      { "season": "2025/26", "clubName": "Rijeka", "apps": 22, "goals": 8 }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "from": 2025, "to": 2025, "caps": 5, "goals": 1 },
+      { "team": "CRO", "from": 2026, "to": 2026, "caps": 2, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "hnk-rijeka-1946", "competition": "Croatian Football Cup", "season": "2024/25" },
+      { "team": "hnk-rijeka-1946", "competition": "Croatian Football League", "season": "2024/25" }
+    ],
+    "awards": [
+      { "name": "Croatian Football League top assist provider", "season": "2023/24" },
+      { "name": "Croatian football cup top goalscorer", "season": "2024/25" },
+      { "name": "Croatian Football League Player of the year", "season": "2025" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q109587383" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TFK",
+      "id": 5443,
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 2, "team": "Croatia" }
+        ],
+        "noHonours": true
+      }
+    }
+  }
+}

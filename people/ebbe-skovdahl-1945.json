@@ -1,0 +1,56 @@
+{
+  "name": { "known": "Ebbe Skovdahl", "given": "Ebbe", "family": "Skovdahl" },
+  "born": "1945",
+  "nationality": "DEN",
+  "coach": {
+    "stature": 137,
+    "characteristics": { "pressing": 5 },
+    "spells": [
+      { "team": "brondby-if-1964", "from": 1977, "to": 1977 },
+      { "teamName": "Hvalsø", "from": 1978, "to": 1980 },
+      { "teamName": "Glostrup", "from": 1980, "to": 1981 },
+      { "teamName": "Brønshøj", "from": 1982, "to": 1985 },
+      { "team": "brondby-if-1964", "from": 1986, "to": 1987 },
+      { "team": "s-l-benfica-1904", "from": 1987, "to": 1988 },
+      { "team": "brondby-if-1964", "from": 1988, "to": 1989 },
+      { "teamName": "Vejle", "from": 1990, "to": 1991 },
+      { "team": "brondby-if-1964", "from": 1992, "to": 1999 },
+      { "team": "aberdeen-1903", "from": 1999, "to": 2002 },
+      { "teamName": "Frem", "from": 2003, "to": 2005 }
+    ],
+    "honours": [
+      { "team": "brondby-if-1964", "competition": "List of Danish football champions", "season": "1988" },
+      { "team": "brondby-if-1964", "competition": "Danish Cup", "season": "1988/89" },
+      { "team": "brondby-if-1964", "competition": "Danish Cup", "season": "1993/94" },
+      { "team": "brondby-if-1964", "competition": "List of Danish football champions", "season": "1995/96" },
+      { "team": "brondby-if-1964", "competition": "List of Danish football champions", "season": "1996/97" },
+      { "team": "brondby-if-1964", "competition": "Danish Cup", "season": "1997/98" },
+      { "team": "brondby-if-1964", "competition": "List of Danish football champions", "season": "1997/98" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4405571" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ebbe_Skovdahl" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "pressing",
+            "quote": "He went on to install a 4–4–2 system with hardworking players, whose constant pressure on the opponent, combined with the necessary technical and tactical skills, went on to dominate the Danish championship for half a decade.",
+            "source": "https://en.wikipedia.org/wiki/Ebbe_Skovdahl"
+          }
+        ],
+        "id": 508,
+        "sources": [
+          { "reference": "Q4405571", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ebbe_Skovdahl", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple Danish Superliga and Danish Cup titles at Brøndby, establishing them as the dominant Danish team in the 1990s."
+      },
+      "dnaCode": "EKH",
+      "id": 11332
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Hartlepool United F.C.",
+  "fullName": "Hartlepools United Football Club",
+  "shortName": "HRT",
+  "country": "ENG",
+  "founded": "1908",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0433ff",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white and blue vertical stripes, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19592" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Harlepolis Maris",
+      "cloneShortName": "HRL",
+      "fictionalId": 1819,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19592",
+      "id": 2754,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hartlepool_United_F.C.&oldid=1384677608",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hartlepool_United_F.C.&oldid=1384677608",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Harlepolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

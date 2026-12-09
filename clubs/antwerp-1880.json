@@ -1,0 +1,64 @@
+{
+  "name": "Antwerp",
+  "fullName": "Royal Antwerp Football Club",
+  "shortName": "ANT",
+  "country": "BEL",
+  "founded": "1880",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "white, red trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Belgian Pro League", "season": "1930/31" },
+    { "competition": "Belgian Pro League", "season": "1943/44" },
+    { "competition": "Belgian Cup", "season": "1954/55" },
+    { "competition": "Belgian Pro League", "season": "1956/57" },
+    { "competition": "Belgian Cup", "season": "1991/92" },
+    { "competition": "Belgian Cup", "season": "2019/20" },
+    { "competition": "Belgian Cup", "season": "2022/23" },
+    { "competition": "Belgian Pro League", "season": "2022/23" },
+    { "competition": "Belgian Super Cup", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q732002" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Antverpia Mercatoria",
+      "cloneShortName": "MRC",
+      "fictionalId": 13,
+      "foundedSource": "https://www.wikidata.org/wiki/Q732002",
+      "id": 33,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Royal_Antwerp_FC&oldid=1384098829",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Royal_Antwerp_FC&oldid=1384098829",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Antverpia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

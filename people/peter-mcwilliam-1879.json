@@ -1,0 +1,45 @@
+{
+  "name": { "known": "Peter McWilliam", "given": "Peter", "family": "McWilliam" },
+  "born": "1879",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 118,
+    "characteristics": { "passingStyle": 1 },
+    "spells": [
+      { "team": "tottenham-1882", "from": 1912, "to": 1927 },
+      { "team": "middlesbrough-1876", "from": 1927, "to": 1934 },
+      { "team": "tottenham-1882", "from": 1938, "to": 1942 }
+    ],
+    "honours": [
+      { "team": "tottenham-1882", "competition": "Football League Second Division", "season": "1919/20" },
+      { "team": "tottenham-1882", "competition": "FA Cup", "season": "1920/21" },
+      { "team": "tottenham-1882", "competition": "FA Community Shield", "season": "1921" },
+      { "team": "middlesbrough-1876", "competition": "Football League Second Division", "season": "1928/29" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q7175830" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Peter_McWilliam" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "passingStyle",
+            "quote": "Vic Buckingham, another player who started playing under McWilliam, was also influenced by McWilliam's ideas of a possession-based game and pass-and-move style and developed it further.",
+            "source": "https://en.wikipedia.org/wiki/Peter_McWilliam"
+          }
+        ],
+        "id": 673,
+        "sources": [
+          { "reference": "Q7175830", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Peter_McWilliam", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the FA Cup and Second Division titles with Tottenham Hotspur and Middlesbrough, with a long top-division career but no major league titles."
+      },
+      "dnaCode": "PCW",
+      "id": 11450
+    }
+  }
+}

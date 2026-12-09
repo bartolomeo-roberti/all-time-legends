@@ -1,0 +1,50 @@
+{
+  "name": "FC Zarya Leninsk-Kuznetsky",
+  "fullName": "Football Club Zarya Leninsk-Kuznetsky",
+  "shortName": "ZAL",
+  "country": "RUS",
+  "founded": "1990",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#e32626",
+        "pattern": "plain",
+        "trim": "#e32626",
+        "shorts": "#e32626",
+        "socks": "#e32626",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Leninsccuznetscia Carbonis",
+      "cloneShortName": "LNN",
+      "fictionalId": 1541,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1974830",
+      "id": 2439,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=FC_Zarya_Leninsk-Kuznetsky&oldid=170215245",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=FC_Zarya_Leninsk-Kuznetsky&oldid=170215245",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Leninsccuznetscia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

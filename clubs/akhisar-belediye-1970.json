@@ -1,0 +1,58 @@
+{
+  "name": "Akhisar Belediye",
+  "fullName": "Akhisar Belediye Gençlik ve Spor",
+  "shortName": "AKB",
+  "country": "TUR",
+  "founded": "1970",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#007711",
+        "trim": "#007711",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and dark green vertical stripes, dark green trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#007200",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green, dark green trim; green shorts, green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Turkish Cup", "season": "2017/18" },
+    { "competition": "Turkish Super Cup", "season": "2018/19" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q417685" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Achisarum Marmoreum",
+      "cloneShortName": "ACH",
+      "fictionalId": 949,
+      "foundedSource": "https://www.wikidata.org/wiki/Q417685",
+      "id": 1773,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Akhisarspor&oldid=1383699746",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Akhisarspor&oldid=1383699746",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Achisarum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

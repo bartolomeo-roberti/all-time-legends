@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Jock Stein", "given": "Jock", "family": "Stein" },
+  "born": "1922",
+  "nationality": "SCO",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 213,
+    "characteristics": { "passingStyle": 1, "discipline": -1, "reading": 1, "developing": 1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Dunfermline Athletic", "from": 1960, "to": 1964 },
+      { "teamName": "Hibernian", "from": 1964, "to": 1965 },
+      { "team": "SCO", "from": 1965, "to": 1965 },
+      { "team": "celtic-1887", "from": 1965, "to": 1978 },
+      { "team": "leeds-1919", "from": 1978, "to": 1978 },
+      { "team": "SCO", "from": 1978, "to": 1985 }
+    ],
+    "honours": [
+      { "team": "celtic-1887", "competition": "Glasgow Cup", "season": "1964/65" },
+      { "team": "celtic-1887", "competition": "Scottish Cup", "season": "1964/65" },
+      { "team": "celtic-1887", "competition": "List of Scottish football champions", "season": "1965/66" },
+      { "team": "celtic-1887", "competition": "Scottish League Cup", "season": "1965/66" },
+      { "team": "celtic-1887", "competition": "Glasgow Cup", "season": "1966/67" },
+      { "team": "celtic-1887", "competition": "List of Scottish football champions", "season": "1966/67" },
+      { "team": "celtic-1887", "competition": "Scottish Cup", "season": "1966/67" },
+      { "team": "celtic-1887", "competition": "Scottish League Cup", "season": "1966/67" },
+      { "team": "celtic-1887", "competition": "UEFA Champions League", "season": "1966/67" },
+      { "team": "celtic-1887", "competition": "Glasgow Cup", "season": "1967/68" },
+      { "team": "celtic-1887", "competition": "List of Scottish football champions", "season": "1967/68" },
+      { "team": "celtic-1887", "competition": "Scottish League Cup", "season": "1967/68" },
+      { "team": "celtic-1887", "competition": "List of Scottish football champions", "season": "1968/69" },
+      { "team": "celtic-1887", "competition": "Scottish Cup", "season": "1968/69" },
+      { "team": "celtic-1887", "competition": "Scottish League Cup", "season": "1968/69" },
+      { "team": "celtic-1887", "competition": "Glasgow Cup", "season": "1969/70" },
+      { "team": "celtic-1887", "competition": "List of Scottish football champions", "season": "1969/70" },
+      { "team": "celtic-1887", "competition": "Scottish League Cup", "season": "1969/70" },
+      { "team": "celtic-1887", "competition": "List of Scottish football champions", "season": "1970/71" },
+      { "team": "celtic-1887", "competition": "Scottish Cup", "season": "1970/71" },
+      { "team": "celtic-1887", "competition": "Scottish Cup", "season": "1971/72" },
+      { "team": "celtic-1887", "competition": "Scottish Premiership", "season": "1971/72" },
+      { "team": "celtic-1887", "competition": "List of Scottish football champions", "season": "1972/73" },
+      { "team": "celtic-1887", "competition": "Drybrough Cup", "season": "1973/74" },
+      { "team": "celtic-1887", "competition": "Scottish Cup", "season": "1973/74" },
+      { "team": "celtic-1887", "competition": "Scottish Premiership", "season": "1973/74" },
+      { "team": "celtic-1887", "competition": "Glasgow Cup", "season": "1974/75" },
+      { "team": "celtic-1887", "competition": "Scottish Cup", "season": "1974/75" },
+      { "team": "celtic-1887", "competition": "Scottish League Cup", "season": "1974/75" },
+      { "team": "celtic-1887", "competition": "Scottish Cup", "season": "1976/77" },
+      { "team": "celtic-1887", "competition": "Scottish Premiership", "season": "1976/77" },
+      { "team": "SCO", "competition": "Rous Cup", "season": "1985" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q355378" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jock_Stein" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "passingStyle",
+            "quote": "He also believed that Scotland had tended to play with too much emotion and naivety, which he wanted to replace with an emphasis on retaining possession of the football.",
+            "source": "https://en.wikipedia.org/wiki/Jock_Stein"
+          },
+          {
+            "kind": "discipline",
+            "quote": "He was known for strict standards in training and preparation, shown by persuading Celtic to buy Barrowfield and by building teams that were famously organized and hard to beat.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Stein prepared the Celtic players with tactical advice, which they had never received before.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He brought through the core of Celtic’s great side from the youth and reserve ranks, then later developed the next wave of ‘Quality Street’ talents such as Kenny Dalglish, Danny McGrain, Davie Hay and Lou Macari.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "Furthermore, his man-management style and grasp of the psychological side of the game was years ahead of its time.",
+            "source": "editor"
+          }
+        ],
+        "id": 57,
+        "sources": [
+          { "reference": "Q355378", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jock_Stein", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the European Cup with Celtic and led them to nine consecutive Scottish League titles, establishing a dominant era in Scottish football."
+      },
+      "dnaCode": "SIN",
+      "id": 11048,
+      "lookPhotoDate": "1971-03-09",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Trainer_Jock_Stein_van_Celtic_in_het_Hiltonhotel,_Bestanddeelnr_924-3395.jpg"
+    }
+  }
+}

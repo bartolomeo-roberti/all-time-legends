@@ -1,0 +1,61 @@
+{
+  "name": "F.C. Bunyodkor",
+  "shortName": "BUN",
+  "country": "UZB",
+  "founded": "2005",
+  "colours": { "primary": "#50b04a", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-chevron", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#454545",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#3e3e3e",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "dark grey and black vertical stripes; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and white vertical stripes, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Uzbekistan Cup", "season": "2008" },
+    { "competition": "Uzbekistan Super League", "season": "2008" },
+    { "competition": "Uzbekistan Super League", "season": "2009" },
+    { "competition": "Uzbekistan Cup", "season": "2010" },
+    { "competition": "Uzbekistan Super League", "season": "2010" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q628763" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Taskentum Sericum",
+      "cloneShortName": "TSK",
+      "fictionalId": 1762,
+      "foundedSource": "https://www.wikidata.org/wiki/Q628763",
+      "id": 2697,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Bunyodkor&oldid=1380608269",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Bunyodkor&oldid=1380608269",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Taskentum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

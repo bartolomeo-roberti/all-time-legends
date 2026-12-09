@@ -1,0 +1,50 @@
+{
+  "name": "Ebusua Dwarfs",
+  "fullName": "Cape Coast Ebusua Dwarfs Football Club",
+  "shortName": "DWA",
+  "country": "GHA",
+  "founded": "1939",
+  "colours": { "primary": "#50b04a", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#228b22",
+        "socks": "#ffff00",
+        "description": "yellow; green shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ff4500",
+        "pattern": "plain",
+        "trim": "#ff4500",
+        "shorts": "#ff4500",
+        "socks": "#ff4500",
+        "description": "orange; orange shorts, orange socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caput Cursum Navigantium",
+      "cloneShortName": "CPT",
+      "fictionalId": 1218,
+      "foundedSource": "https://www.wikidata.org/wiki/Q550065",
+      "id": 2095,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cape_Coast_Ebusua_Dwarfs&oldid=1360676392",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cape_Coast_Ebusua_Dwarfs&oldid=1360676392",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caput Cursum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

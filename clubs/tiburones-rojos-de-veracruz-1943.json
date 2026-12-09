@@ -1,0 +1,52 @@
+{
+  "name": "Tiburones Rojos de Veracruz",
+  "shortName": "TRV",
+  "country": "MEX",
+  "founded": "1943",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000060",
+        "description": "red, white trim; white shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#010101",
+        "pattern": "plain",
+        "trim": "#9f0000",
+        "shorts": "#ffffff",
+        "socks": "#000060",
+        "description": "black, dark red trim; white shorts, navy socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1023235" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vera Crux Indorum",
+      "cloneShortName": "IND",
+      "fictionalId": 719,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1023235",
+      "id": 1086,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Veracruz&oldid=1378160042",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Veracruz&oldid=1378160042",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vera Crux",
+      "latinCitySource": "la-label"
+    }
+  }
+}

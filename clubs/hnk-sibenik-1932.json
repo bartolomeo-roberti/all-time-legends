@@ -1,0 +1,50 @@
+{
+  "name": "HNK Šibenik",
+  "fullName": "Hrvatski Nogometni Klub Šibenik",
+  "shortName": "SIB",
+  "country": "CRO",
+  "founded": "1932",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "hasta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff5500",
+        "pattern": "plain",
+        "trim": "#ff5500",
+        "shorts": "#000000",
+        "socks": "#ff5400",
+        "description": "orange; black shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#555555",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, dark grey trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sebenicum Dalmatiae",
+      "cloneShortName": "DAL",
+      "fictionalId": 1486,
+      "foundedSource": "https://www.wikidata.org/wiki/Q833050",
+      "id": 2378,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=HNK_%C5%A0ibenik&oldid=1375360518",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=HNK_%C5%A0ibenik&oldid=1375360518",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sebenicum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

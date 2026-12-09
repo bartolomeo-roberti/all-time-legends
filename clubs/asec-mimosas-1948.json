@@ -1,0 +1,78 @@
+{
+  "name": "ASEC Mimosas",
+  "fullName": "Association Sportive des Employés de Commerce Mimosas",
+  "shortName": "MIM",
+  "country": "CIV",
+  "founded": "1948",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "hoops",
+        "patternColour": "#ffff00",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "black and yellow hoops, yellow trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, yellow trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coupe de Côte d'Ivoire", "season": "1990" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "1990" },
+    { "competition": "Coupe de Côte d'Ivoire", "season": "1991" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "1991" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "1992" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "1993" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "1994" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "1995" },
+    { "competition": "CAF Super Cup", "season": "1999" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "1999/00" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "2000" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "2000/01" },
+    { "competition": "Coupe Houphouët-Boigny", "season": "2004" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "2004" },
+    { "competition": "Coupe de Côte d'Ivoire", "season": "2005" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "2005" },
+    { "competition": "Coupe Houphouët-Boigny", "season": "2006" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "2006" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "2009/10" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "2020/21" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "2022/23" },
+    { "competition": "Coupe de Côte d'Ivoire", "season": "2023" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q852266" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Abidianum Margaritae",
+      "cloneShortName": "MRG",
+      "fictionalId": 348,
+      "foundedSource": "https://www.wikidata.org/wiki/Q852266",
+      "id": 554,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ASEC_Mimosas&oldid=1380974833",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ASEC_Mimosas&oldid=1380974833",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Abidianum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

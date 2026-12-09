@@ -1,0 +1,51 @@
+{
+  "name": "Juventud de Las Piedras",
+  "shortName": "JLP",
+  "country": "URU",
+  "founded": "1935",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-chevron", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "white and blue vertical stripes; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#00007d",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000098",
+        "description": "navy and blue vertical stripes, white trim; white shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Piedrasum Saxorum",
+      "cloneShortName": "SXR",
+      "fictionalId": 1615,
+      "foundedSource": "https://www.wikidata.org/wiki/Q217644",
+      "id": 2514,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Juventud_de_Las_Piedras&oldid=1382826990",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Juventud_de_Las_Piedras&oldid=1382826990",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Piedrasum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

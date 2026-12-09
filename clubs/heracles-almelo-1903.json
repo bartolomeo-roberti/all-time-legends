@@ -1,0 +1,41 @@
+{
+  "name": "Heracles Almelo",
+  "shortName": "HRC",
+  "country": "NED",
+  "founded": "1903",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#f7f7f7",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eerste Divisie", "season": "2022/23" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Almelum Campestre",
+      "cloneShortName": "LML",
+      "fictionalId": 559,
+      "foundedSource": "https://www.wikidata.org/wiki/Q11961",
+      "id": 844,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Heracles_Almelo&oldid=1381024402",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Almelum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

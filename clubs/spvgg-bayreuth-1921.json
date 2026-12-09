@@ -1,0 +1,53 @@
+{
+  "name": "SpVgg Bayreuth",
+  "shortName": "SGG",
+  "country": "GER",
+  "founded": "1921",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffee00",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#ffee00",
+        "socks": "#ffee00",
+        "description": "yellow and black vertical stripes, black trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "white; white shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q526949" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Baruthum Silvae",
+      "cloneShortName": "BRT",
+      "fictionalId": 1706,
+      "foundedSource": "https://www.wikidata.org/wiki/Q526949",
+      "id": 2641,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SpVgg_Bayreuth&oldid=1377017991",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SpVgg_Bayreuth&oldid=1377017991",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Baruthum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

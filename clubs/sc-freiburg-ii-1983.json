@@ -1,0 +1,55 @@
+{
+  "name": "SC Freiburg II",
+  "shortName": "FR2",
+  "country": "GER",
+  "founded": "1983",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f60000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white, red trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#b0b0b0",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "light grey, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Regionalliga Südwest", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q20631356" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Friburgum Brisgoviae Fontium",
+      "cloneShortName": "FRB",
+      "fictionalId": 1460,
+      "foundedSource": "https://www.wikidata.org/wiki/Q20631356",
+      "id": 2352,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Freiburg_II&oldid=1376549820",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Freiburg_II&oldid=1376549820",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Friburgum Brisgoviae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

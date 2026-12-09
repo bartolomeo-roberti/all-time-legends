@@ -1,0 +1,57 @@
+{
+  "name": { "known": "Osvaldo Bagnoli", "given": "Osvaldo", "family": "Bagnoli" },
+  "born": "1935",
+  "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "pressing": 4, "motivating": 1 },
+    "spells": [
+      { "teamName": "Solbiatese", "from": 1973, "to": 1974 },
+      { "team": "como-1907", "from": 1975, "to": 1977 },
+      { "team": "rimini-fc-1912", "from": 1977, "to": 1978 },
+      { "teamName": "Fano", "from": 1978, "to": 1979 },
+      { "teamName": "Cesena", "from": 1979, "to": 1981 },
+      { "team": "hellas-verona-1903", "from": 1981, "to": 1990 },
+      { "team": "genoa-cfc-1893", "from": 1990, "to": 1992 },
+      { "team": "inter-1908", "from": 1992, "to": 1994 }
+    ],
+    "honours": [
+      { "team": "rimini-fc-1912", "competition": "Serie C2", "season": "1978/79" },
+      { "team": "hellas-verona-1903", "competition": "Serie B", "season": "1981/82" },
+      { "team": "hellas-verona-1903", "competition": "Serie A", "season": "1984/85" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q524615" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Osvaldo_Bagnoli" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "pressing",
+            "quote": "His midfielders were often asked to press their opponents aggressively off the ball, while when in possession, he either asked his players to slow down the play and keep the ball by circulating possession, or hit his opponents quickly and suddenly on the counter-attack, making use of long balls out to his wingers and full-backs in order to stretch his opponents and create space for the forwards.",
+            "source": "https://en.wikipedia.org/wiki/Osvaldo_Bagnoli"
+          },
+          {
+            "kind": "motivating",
+            "quote": "In spite of his friendly and reserved character, and reputation as a man of few words, he was known to be an excellent motivator and communicated well with his players, often looking to collaborate with them in implementing his ideas.",
+            "source": "https://en.wikipedia.org/wiki/Osvaldo_Bagnoli"
+          }
+        ],
+        "id": 567,
+        "sources": [
+          { "reference": "Q524615", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Osvaldo_Bagnoli", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Serie A title (Hellas Verona, 1984/85) and a Serie B title, along with several seasons in Serie A with other clubs."
+      },
+      "dnaCode": "OOI",
+      "id": 11371,
+      "lookPhotoDate": "1985",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Osvaldo_Bagnoli,_Hellas_Verona_1985.jpg"
+    }
+  }
+}

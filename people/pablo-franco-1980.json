@@ -1,0 +1,39 @@
+{
+  "name": { "known": "Pablo Franco", "given": "Pablo", "family": "Franco" },
+  "born": "1980",
+  "nationality": "ESP",
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "teamName": "Santa Eugenia", "from": 2010, "to": 2012 },
+      { "teamName": "Illescas", "from": 2012, "to": 2013 },
+      { "teamName": "Puertollano", "from": 2013, "to": 2014 },
+      { "team": "getafe-cf-1983", "from": 2014, "to": 2015 },
+      { "teamName": "Saburtalo Tbilisi", "from": 2016, "to": 2016 },
+      { "teamName": "Qadsia", "from": 2019, "to": 2021 },
+      { "teamName": "Simba", "from": 2021, "to": 2022 },
+      { "teamName": "AmaZulu", "from": 2023, "to": 2024 },
+      { "teamName": "Al Faisaly", "from": 2024, "to": 2025 },
+      { "teamName": "Maghreb Fez", "from": 2025, "to": 2026 },
+      { "teamName": "Espérance de Tunis", "from": 2026 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q19563391" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Pablo_Franco" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 293,
+        "sources": [
+          { "reference": "Q19563391", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Pablo_Franco", "type": "wikipedia" }
+        ],
+        "starsReason": "A few top-division seasons with one league title in Morocco, but no other major honours or sustained success."
+      },
+      "dnaCode": "PFN",
+      "id": 11192
+    }
+  }
+}

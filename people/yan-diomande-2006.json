@@ -1,0 +1,149 @@
+{
+  "name": { "known": "Yan Diomande", "given": "Yan", "family": "D.Diomande", "full": "Yan Diomande" },
+  "born": "2006",
+  "nationality": "CIV",
+  "appearance": {
+    "height": 182,
+    "hairStyle": "long",
+    "hairColour": "black",
+    "beardStyle": "stubble",
+    "skinTone": "dark"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "rb-leipzig-2009",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Young striker known for his pace and finishing potential; an emerging talent in Côte d'Ivoire's youth system in the 2020s.",
+    "careerSummary": "Emerged at ASEC Mimosas; rising at Nordsjælland (2023-); Ivorian youth international, 2023 Danish Superliga top scorer.",
+    "career": [
+      { "season": "2024/25", "clubName": "CD Leganés B", "apps": 3, "goals": 0 },
+      { "season": "2024/25", "club": "cd-leganes-1928", "apps": 10, "goals": 2 },
+      { "season": "2025", "clubName": "CD Leganés B", "apps": 10, "goals": 2 },
+      { "season": "2025/26", "club": "rb-leipzig-2009", "apps": 33, "goals": 12 },
+      { "season": "2026/27", "club": "real-madrid-1902", "apps": 11, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "squad": "Olympic", "from": 2025, "to": 2025 },
+      { "team": "CIV", "from": 2025, "to": 2025, "caps": 7, "goals": 2 },
+      { "team": "CIV", "from": 2026, "to": 2026, "caps": 8, "goals": 1 }
+    ],
+    "awards": [
+      { "name": "Bundesliga Rookie of the Month", "season": "2025" },
+      { "name": "Bundesliga Rookie of the Season", "season": "2025/26" },
+      { "name": "Bundesliga Player of the Month", "season": "2026" },
+      { "name": "Bundesliga Rookie of the Month", "season": "2026" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q133698867" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "YDN",
+      "id": 7981,
+      "lookPhotoDate": "2026-06-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-17_(cropped).jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "apps": 1, "from": 2025, "goals": 0, "rows": 1, "team": "Ivory Coast Olympic", "to": 2025 },
+          { "apps": 15, "from": 2025, "goals": 3, "rows": 2, "team": "Ivory Coast", "to": 2025 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 3, "clubName": "CD Leganés B", "from": 2025, "goals": 0, "to": 2025 },
+          { "apps": 10, "club": "cd-leganes-1928", "from": 2025, "goals": 2, "to": 2025 },
+          { "apps": 33, "club": "rb-leipzig-2009", "from": 2025, "goals": 12, "to": 2026 },
+          { "apps": 8, "club": "real-madrid-1902", "from": 2026, "goals": 1 }
+        ]
+      }
+    }
+  }
+}

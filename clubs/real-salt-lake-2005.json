@@ -1,0 +1,53 @@
+{
+  "name": "Real Salt Lake",
+  "shortName": "RSL",
+  "country": "USA",
+  "founded": "2005",
+  "colours": { "primary": "#dc3a2c", "secondary": "#2e3d7a" },
+  "crest": { "partition": "bordure", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#df0000",
+        "pattern": "hoops",
+        "patternColour": "#000360",
+        "trim": "#826f55",
+        "shorts": "#000360",
+        "socks": "#df0000",
+        "description": "red and navy hoops, grey trim; navy shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ededed",
+        "pattern": "plain",
+        "trim": "#3e2d68",
+        "shorts": "#b30838",
+        "socks": "#ffffff",
+        "description": "white, dark blue trim; dark red shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "MLS Cup", "season": "2009" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sandia Montium",
+      "cloneShortName": "SND",
+      "fictionalId": 1524,
+      "foundedSource": "https://www.wikidata.org/wiki/Q391353",
+      "id": 2422,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Salt_Lake&oldid=1384436676",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Salt_Lake&oldid=1384436676",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sandia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "FC Energie Cottbus",
+  "fullName": "Fußballclub Energie Cottbus",
+  "shortName": "COT",
+  "country": "GER",
+  "founded": "1966",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ef0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q107818" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cotbusium Carbonis",
+      "cloneShortName": "COT",
+      "fictionalId": 991,
+      "foundedSource": "https://www.wikidata.org/wiki/Q107818",
+      "id": 1843,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Energie_Cottbus&oldid=1383334076",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Energie_Cottbus&oldid=1383334076",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cotbusium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

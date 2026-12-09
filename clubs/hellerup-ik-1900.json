@@ -1,0 +1,50 @@
+{
+  "name": "Hellerup IK",
+  "fullName": "Hellerup Idræts Klub",
+  "shortName": "HLL",
+  "country": "DEN",
+  "founded": "1900",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#1e90ff",
+        "socks": "#1e90ff",
+        "description": "white; turquoise shorts, turquoise socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gentofta Litoralis",
+      "cloneShortName": "GTA",
+      "fictionalId": 919,
+      "foundedSource": "https://www.wikidata.org/wiki/Q259454",
+      "id": 1728,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hellerup_IK&oldid=1378300936",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hellerup_IK&oldid=1378300936",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gentofta",
+      "latinCitySource": "latinized"
+    }
+  }
+}

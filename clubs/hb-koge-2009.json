@@ -1,0 +1,50 @@
+{
+  "name": "HB Køge",
+  "shortName": "KOG",
+  "country": "DEN",
+  "founded": "2009",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and black vertical stripes, black trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f5f5f5",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Coagium Salinarum",
+      "cloneShortName": "CGM",
+      "fictionalId": 733,
+      "foundedSource": "https://www.wikidata.org/wiki/Q541289",
+      "id": 1108,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=HB_K%C3%B8ge&oldid=1383571005",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=HB_K%C3%B8ge&oldid=1383571005",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Coagium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

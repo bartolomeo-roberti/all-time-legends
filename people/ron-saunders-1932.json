@@ -1,0 +1,41 @@
+{
+  "name": { "known": "Ron Saunders", "given": "Ron", "family": "Saunders" },
+  "born": "1932",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "yeovil-town-f-c-1895", "from": 1967, "to": 1969 },
+      { "team": "oxford-1893", "from": 1969, "to": 1969 },
+      { "team": "norwich-city-f-c-1902", "from": 1969, "to": 1973 },
+      { "team": "manchester-city-1894", "from": 1973, "to": 1974 },
+      { "team": "aston-villa-1874", "from": 1974, "to": 1982 },
+      { "team": "birmingham-city-f-c-1875", "from": 1982, "to": 1986 },
+      { "team": "west-brom-1878", "from": 1986, "to": 1987 }
+    ],
+    "honours": [
+      { "team": "norwich-city-f-c-1902", "competition": "Football League Second Division", "season": "1971/72" },
+      { "team": "aston-villa-1874", "competition": "EFL Cup", "season": "1974/75" },
+      { "team": "aston-villa-1874", "competition": "Football League First Division", "season": "1980/81" },
+      { "team": "aston-villa-1874", "competition": "FA Community Shield", "season": "1981/82" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q648720" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ron_Saunders" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 633,
+        "sources": [
+          { "reference": "Q648720", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ron_Saunders", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a league title (Aston Villa, 1980/81) and two League Cups, but no sustained success at the highest level."
+      },
+      "dnaCode": "UNR",
+      "id": 11421
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Maccabi Bucharest",
+  "shortName": "MCC",
+  "country": "ROU",
+  "founded": "1919",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#0072b6",
+        "shorts": "#0072b6",
+        "socks": "#ff0000",
+        "description": "red, teal trim; teal shorts, red socks"
+      },
+      "away": {
+        "shirt": "#0072b6",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#0072b6",
+        "description": "teal, red trim; red shorts, teal socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bucaresta Scholaris",
+      "cloneShortName": "SCS",
+      "fictionalId": 1034,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1882560",
+      "id": 1896,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Maccabi_Bucure%C8%99ti&oldid=1301918047",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Maccabi_Bucure%C8%99ti&oldid=1301918047",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bucaresta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

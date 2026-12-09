@@ -1,0 +1,36 @@
+{
+  "name": { "known": "Tony Waddington", "given": "Tony", "family": "Waddington" },
+  "born": "1924",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "stoke-city-f-c-1863", "from": 1960, "to": 1977 },
+      { "teamName": "Cleveland Stokers (USA)", "from": 1967, "to": 1967 },
+      { "teamName": "Crewe Alexandra", "from": 1979, "to": 1981 }
+    ],
+    "honours": [
+      { "team": "stoke-city-f-c-1863", "competition": "Football League Second Division", "season": "1962/63" },
+      { "team": "stoke-city-f-c-1863", "competition": "EFL Cup", "season": "1971/72" },
+      { "team": "stoke-city-f-c-1863", "competition": "Watney Cup", "season": "1973" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3993319" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Tony_Waddington" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 497,
+        "sources": [
+          { "reference": "Q3993319", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Tony_Waddington", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with Stoke City, including a Second Division title and a League Cup, but no major titles."
+      },
+      "dnaCode": "WDD",
+      "id": 11323
+    }
+  }
+}

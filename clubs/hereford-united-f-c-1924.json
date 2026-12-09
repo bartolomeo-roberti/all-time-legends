@@ -1,0 +1,51 @@
+{
+  "name": "Hereford United F.C.",
+  "fullName": "Hereford United Football Club",
+  "shortName": "HUF",
+  "country": "ENG",
+  "founded": "1924",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "hoops",
+        "patternColour": "#e30f10",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "black and red hoops; black shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Herefordia Piscosa",
+      "cloneShortName": "PSA",
+      "fictionalId": 313,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18516",
+      "id": 494,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hereford_United_F.C.&oldid=1371968576",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hereford_United_F.C.&oldid=1371968576",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Herefordia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

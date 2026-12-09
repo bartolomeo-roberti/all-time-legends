@@ -1,0 +1,50 @@
+{
+  "name": "NK Bravo",
+  "fullName": "Nogometni klub Bravo",
+  "shortName": "BRV",
+  "country": "SVN",
+  "founded": "2006",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fffd03",
+        "pattern": "plain",
+        "trim": "#454500",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "yellow, brown trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#150f40",
+        "pattern": "plain",
+        "trim": "#c0becd",
+        "shorts": "#181146",
+        "socks": "#181146",
+        "description": "navy, light grey trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Labacum Fontis",
+      "cloneShortName": "LBC",
+      "fictionalId": 1696,
+      "foundedSource": "https://www.wikidata.org/wiki/Q64363556",
+      "id": 2631,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Bravo&oldid=1368039093",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Bravo&oldid=1368039093",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Labacum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

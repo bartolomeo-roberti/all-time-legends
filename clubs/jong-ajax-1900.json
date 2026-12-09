@@ -1,0 +1,56 @@
+{
+  "name": "Jong Ajax",
+  "shortName": "JAX",
+  "country": "NED",
+  "founded": "1900",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "bordure", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#7f6341",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, brown trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eerste Divisie", "season": "2017/18" },
+    { "competition": "Eredivisie", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1770361" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Amstelodamum Tegularum",
+      "cloneShortName": "TEG",
+      "fictionalId": 382,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1770361",
+      "id": 600,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Jong_Ajax&oldid=1379969254",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Jong_Ajax&oldid=1379969254",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Amstelodamum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

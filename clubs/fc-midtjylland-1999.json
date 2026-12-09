@@ -1,0 +1,63 @@
+{
+  "name": "FC Midtjylland",
+  "fullName": "Football Club Midtjylland",
+  "shortName": "MDT",
+  "country": "DEN",
+  "founded": "1999",
+  "colours": { "primary": "#1b1712", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-fess", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#9b0000",
+        "trim": "#f30000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and dark red vertical stripes, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f30000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Danish Superliga", "season": "2014/15" },
+    { "competition": "Danish Superliga", "season": "2017/18" },
+    { "competition": "Danish Cup", "season": "2018/19" },
+    { "competition": "Danish Superliga", "season": "2019/20" },
+    { "competition": "Danish Cup", "season": "2021/22" },
+    { "competition": "Danish Superliga", "season": "2023/24" },
+    { "competition": "Danish Cup", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q618520" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Herningum Textorum",
+      "cloneShortName": "HRN",
+      "fictionalId": 551,
+      "foundedSource": "https://www.wikidata.org/wiki/Q618520",
+      "id": 833,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Midtjylland&oldid=1378533330",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Midtjylland&oldid=1378533330",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Herningum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Sportivo Tarapacá",
+  "fullName": "Sportivo Tarapacá Ferrocarril",
+  "shortName": "TAR",
+  "country": "PER",
+  "founded": "1911",
+  "colours": { "primary": "#ecc42a", "secondary": "#88282e" },
+  "crest": { "partition": "per-pale", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffff00",
+        "trim": "#ffff00",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red and yellow vertical stripes, yellow trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lima Aurea",
+      "cloneShortName": "LMA",
+      "fictionalId": 101,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7579615",
+      "id": 200,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sportivo_Tarapac%C3%A1_Ferrocarril&oldid=1350234906",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lima",
+      "latinCitySource": "la-label"
+    }
+  }
+}

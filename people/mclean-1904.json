@@ -1,0 +1,128 @@
+{
+  "name": { "known": "McLean", "given": "Willie", "family": "McLean", "full": "William Lang McLean" },
+  "born": "1904",
+  "nationality": "USA",
+  "appearance": { "height": 163, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1930,
+    "mainClub": "pullman-f-c-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "Central midfielder known for work rate and versatility; a foundational player in the United States' early football history.",
+    "careerSummary": "Emerged at Celtic; peak at Celtic (1920s); Scottish football icon.",
+    "career": [
+      { "season": "1932", "club": "stix-baer-and-fuller-f-c-1929" },
+      { "season": "1933", "club": "stix-baer-and-fuller-f-c-1929" },
+      { "season": "1934", "club": "stix-baer-and-fuller-f-c-1929" },
+      { "season": "1935", "club": "stix-baer-and-fuller-f-c-1929" },
+      { "season": "1936", "club": "stix-baer-and-fuller-f-c-1929" }
+    ],
+    "nationalTeam": [
+      { "team": "USA", "from": 1934, "to": 1934, "caps": 2, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "stix-baer-and-fuller-f-c-1929", "competition": "U.S. Open Cup", "season": "1933" },
+      { "team": "stix-baer-and-fuller-f-c-1929", "competition": "U.S. Open Cup", "season": "1934" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2631649" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "WML",
+      "id": 8822,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 2, "from": 1934, "goals": 0, "rows": 1, "team": "United States", "to": 1934 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "stix-baer-and-fuller-f-c-1929", "from": 1932, "to": 1934 },
+          { "club": "stix-baer-and-fuller-f-c-1929", "from": 1934, "to": 1935 },
+          { "club": "stix-baer-and-fuller-f-c-1929", "from": 1935, "to": 1936 },
+          { "clubName": "Bricklayers and Masons F.C." },
+          { "club": "pullman-f-c-1893" }
+        ]
+      }
+    }
+  }
+}

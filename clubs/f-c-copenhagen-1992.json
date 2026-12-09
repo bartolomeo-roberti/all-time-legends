@@ -1,0 +1,87 @@
+{
+  "name": "F.C. Copenhagen",
+  "fullName": "Football Club Copenhagen",
+  "shortName": "COP",
+  "country": "DEN",
+  "founded": "1992",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000d3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#001a97",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#001a97",
+        "socks": "#0000aa",
+        "description": "royal blue, white trim; royal blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Danish Superliga", "season": "1992/93" },
+    { "competition": "Danish Cup", "season": "1994/95" },
+    { "competition": "Danish Super Cup", "season": "1995/96" },
+    { "competition": "Danish Cup", "season": "1996/97" },
+    { "competition": "Danish Superliga", "season": "2000/01" },
+    { "competition": "Danish Super Cup", "season": "2001/02" },
+    { "competition": "Danish Superliga", "season": "2001/02" },
+    { "competition": "Danish Superliga", "season": "2002/03" },
+    { "competition": "Danish Cup", "season": "2003/04" },
+    { "competition": "Danish Superliga", "season": "2003/04" },
+    { "competition": "Danish Super Cup", "season": "2004/05" },
+    { "competition": "Royal League", "season": "2004/05" },
+    { "competition": "Danish Superliga", "season": "2005/06" },
+    { "competition": "Royal League", "season": "2005/06" },
+    { "competition": "Danish Superliga", "season": "2006/07" },
+    { "competition": "Danish Cup", "season": "2008/09" },
+    { "competition": "Danish Superliga", "season": "2008/09" },
+    { "competition": "Danish Superliga", "season": "2009/10" },
+    { "competition": "Danish Superliga", "season": "2010/11" },
+    { "competition": "Danish Cup", "season": "2011/12" },
+    { "competition": "Danish Superliga", "season": "2012/13" },
+    { "competition": "Danish Cup", "season": "2014/15" },
+    { "competition": "Danish Cup", "season": "2015/16" },
+    { "competition": "Danish Superliga", "season": "2015/16" },
+    { "competition": "Danish Cup", "season": "2016/17" },
+    { "competition": "Danish Superliga", "season": "2016/17" },
+    { "competition": "Danish Superliga", "season": "2018/19" },
+    { "competition": "Danish Superliga", "season": "2021/22" },
+    { "competition": "Danish Cup", "season": "2022/23" },
+    { "competition": "Danish Superliga", "season": "2022/23" },
+    { "competition": "Danish Cup", "season": "2024/25" },
+    { "competition": "Danish Superliga", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q188430" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hafnia Borea",
+      "cloneShortName": "BOR",
+      "fictionalId": 336,
+      "foundedSource": "https://www.wikidata.org/wiki/Q188430",
+      "id": 540,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Copenhagen&oldid=1382980998",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Copenhagen&oldid=1382980998",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hafnia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

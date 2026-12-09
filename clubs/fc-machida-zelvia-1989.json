@@ -1,0 +1,53 @@
+{
+  "name": "FC Machida Zelvia",
+  "shortName": "MAZ",
+  "country": "JPN",
+  "founded": "1989",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000d0",
+        "pattern": "plain",
+        "trim": "#000022",
+        "shorts": "#000022",
+        "socks": "#000022",
+        "description": "blue, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "J2 League", "season": "2023" },
+    { "competition": "Emperor's Cup", "season": "2025" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Machida Luminosa",
+      "cloneShortName": "MAC",
+      "fictionalId": 1371,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1366905",
+      "id": 2249,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Machida_Zelvia&oldid=1383895175",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Machida_Zelvia&oldid=1383895175",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Machida",
+      "latinCitySource": "latinized"
+    }
+  }
+}

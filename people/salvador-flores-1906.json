@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Salvador Flores", "given": "Salvador", "family": "Flores", "full": "Salvador Flores" },
+  "born": "1906",
+  "nationality": "PAR",
+  "appearance": {
+    "height": 179,
+    "build": "athletic",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "He had a balanced, athletic build that suggested good stamina. His posture was upright and confident, and his movements were economical and effective."
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1930,
+    "mainClub": "cerro-porteno-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "A sturdy, reliable Paraguayan centre-back who brought physicality and defensive discipline to Cerro Porteño and the national team. Typical of defenders from his era, Flores prioritised aggressive but clean tackling, aerial duels and positional duty over ball distribution or techn",
+    "careerSummary": "A cornerstone of Paraguay's football identity in the early 1930s, Flores was part of the national squad that competed in the inaugural 1930 FIFA World Cup held in Uruguay. He played his club football at Cerro Porteño in Asunción, one of Paraguay's most historic and prominent club",
+    "career": [
+      { "season": "1930", "club": "cerro-porteno-1912" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1929, "to": 1929 },
+      { "team": "PAR", "from": 1930, "to": 1930 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2697493" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "SVF",
+      "hairText": "Dark, short, neat",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 589,
+      "player": {
+        "careerSources": ["period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 3, "from": 1929, "goals": 0, "rows": 2, "team": "Paraguay", "to": 1930 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "cerro-porteno-1912", "from": 1930, "to": 1930 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Club Social y Deportivo Macará",
+  "shortName": "SOM",
+  "country": "ECU",
+  "founded": "1939",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#87cefa",
+        "shorts": "#0000ff",
+        "socks": "#cccccc",
+        "description": "blue, sky blue trim; blue shorts, light grey socks"
+      },
+      "away": {
+        "shirt": "#69091c",
+        "pattern": "plain",
+        "trim": "#87cefa",
+        "shorts": "#69091c",
+        "socks": "#69091c",
+        "description": "maroon, sky blue trim; maroon shorts, maroon socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q249636" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ambatum Thermarum",
+      "cloneShortName": "AMB",
+      "fictionalId": 1887,
+      "foundedSource": "https://www.wikidata.org/wiki/Q249636",
+      "id": 2836,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Deportivo_Macar%C3%A1&oldid=1382769338",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Deportivo_Macar%C3%A1&oldid=1382769338",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ambatum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

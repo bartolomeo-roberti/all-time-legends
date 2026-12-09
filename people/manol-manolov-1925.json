@@ -1,0 +1,49 @@
+{
+  "name": { "known": "Manol Manolov", "given": "Manol", "family": "Manolov" },
+  "born": "1925",
+  "nationality": "BUL",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Cherno More Varna", "from": 1962, "to": 1963 },
+      { "team": "pfc-beroe-stara-zagora-1916", "from": 1965, "to": 1966 },
+      { "team": "cska-sofia-1948", "from": 1969, "to": 1975 },
+      { "teamName": "Hebar Pazardzhik", "from": 1974, "to": 1974 },
+      { "teamName": "Apollon Athens", "from": 1975, "to": 1980 },
+      { "team": "pfc-slavia-sofia-1913", "from": 1980, "to": 1980 },
+      { "teamName": "Ethnikos Piraeus", "from": 1981, "to": 1981 },
+      { "team": "panserraikos-f-c-1964", "from": 1982, "to": 1983 },
+      { "team": "cska-sofia-1948", "from": 1984, "to": 1985 }
+    ],
+    "honours": [
+      { "team": "cska-sofia-1948", "competition": "First Professional Football League (Bulgaria)", "season": "1970/71" },
+      { "team": "cska-sofia-1948", "competition": "First Professional Football League (Bulgaria)", "season": "1971/72" },
+      { "team": "cska-sofia-1948", "competition": "Bulgarian Cup", "season": "1972" },
+      { "team": "cska-sofia-1948", "competition": "First Professional Football League (Bulgaria)", "season": "1972/73" },
+      { "team": "cska-sofia-1948", "competition": "Bulgarian Cup", "season": "1973" },
+      { "team": "cska-sofia-1948", "competition": "Bulgarian Cup", "season": "1984/85" },
+      { "team": "cska-sofia-1948", "competition": "Cup of the Soviet Army (1983–1990)", "season": "1984/85" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2404536" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Manol_Manolov" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 340,
+        "sources": [
+          { "reference": "Q2404536", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Manol_Manolov", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three Bulgarian League titles and three Bulgarian Cups with CSKA Sofia, along with a long top-division career in Bulgaria and Greece."
+      },
+      "dnaCode": "OOV",
+      "id": 11222,
+      "lookPhotoDate": "1972-11-28",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Manol_Manolov_(1972).jpg"
+    }
+  }
+}

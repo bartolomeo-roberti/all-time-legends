@@ -1,0 +1,51 @@
+{
+  "name": "Lundby IF",
+  "fullName": "Lundby Idrottsförening",
+  "shortName": "LIF",
+  "country": "SWE",
+  "founded": "1919",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00b200",
+        "pattern": "plain",
+        "trim": "#00b200",
+        "shorts": "#ffffff",
+        "socks": "#00b200",
+        "description": "green; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gothoburgum Maris",
+      "cloneShortName": "GAG",
+      "fictionalId": 1557,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1877404",
+      "id": 2455,
+      "kits": {
+        "away": {
+          "source": "https://sv.wikipedia.org/w/index.php?title=Lundby_IF&oldid=59149082",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shirt", "trim", "shorts", "socks"]
+        },
+        "home": {
+          "source": "https://sv.wikipedia.org/w/index.php?title=Lundby_IF&oldid=59149082",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gothoburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

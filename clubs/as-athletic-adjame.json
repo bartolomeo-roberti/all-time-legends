@@ -1,0 +1,48 @@
+{
+  "name": "AS Athlétic Adjamé",
+  "fullName": "Association Sportive Athlétic Adjamé",
+  "shortName": "ADJ",
+  "country": "CIV",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#001b50",
+        "pattern": "plain",
+        "trim": "#001b50",
+        "shorts": "#001b50",
+        "socks": "#001b50",
+        "description": "navy; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Abidianum Eburense",
+      "cloneShortName": "EBU",
+      "fictionalId": 1240,
+      "id": 2117,
+      "kits": {
+        "away": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Association_sportive_Athl%C3%A9tic_d'Adjam%C3%A9&oldid=138865117",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Association_sportive_Athl%C3%A9tic_d'Adjam%C3%A9&oldid=138865117",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Abidianum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

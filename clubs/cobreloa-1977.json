@@ -1,0 +1,59 @@
+{
+  "name": "Cobreloa",
+  "fullName": "Club de Deportes Cobreloa",
+  "shortName": "LOA",
+  "country": "CHI",
+  "founded": "1977",
+  "colours": { "primary": "#50b04a", "secondary": "#ec7820" },
+  "crest": { "partition": "per-pale", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fc632c",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#fc632c",
+        "socks": "#ff7f27",
+        "description": "orange, white trim; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fc632c",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, orange trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga de Primera", "season": "1980" },
+    { "competition": "Liga de Primera", "season": "1982" },
+    { "competition": "Liga de Primera", "season": "1985" },
+    { "competition": "Liga de Primera", "season": "1988" },
+    { "competition": "Liga de Primera", "season": "1992" },
+    { "competition": "Liga de Primera", "season": "2003" },
+    { "competition": "Liga de Primera", "season": "2004" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Calama Aurea",
+      "cloneShortName": "CLM",
+      "fictionalId": 582,
+      "foundedSource": "https://www.wikidata.org/wiki/Q643338",
+      "id": 884,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cobreloa&oldid=1375555115",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cobreloa&oldid=1375555115",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Calama",
+      "latinCitySource": "latinized"
+    }
+  }
+}

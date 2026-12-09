@@ -1,0 +1,59 @@
+{
+  "name": "Varese Calcio",
+  "fullName": "A.S.D. Città di Varese",
+  "shortName": "VRS",
+  "country": "ITA",
+  "founded": "1910",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1969/70" },
+    { "competition": "Serie C2", "season": "1989/90" },
+    { "competition": "Serie C2", "season": "2009" },
+    { "competition": "Indian Super League", "season": "2015" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8633" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Baretium Lacustre",
+      "cloneShortName": "LCE",
+      "fictionalId": 1855,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8633",
+      "id": 2790,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Varese_FC&oldid=1358629792",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Varese_FC&oldid=1358629792",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Baretium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

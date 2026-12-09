@@ -1,0 +1,52 @@
+{
+  "name": "Urædd FK",
+  "fullName": "Urædd Fotballklubb",
+  "shortName": "UFK",
+  "country": "NOR",
+  "founded": "1894",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Porsgrunnum Montium",
+      "cloneShortName": "PAY",
+      "fictionalId": 1650,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2225822",
+      "id": 2550,
+      "kits": {
+        "away": {
+          "source": "https://no.wikipedia.org/w/index.php?title=Ur%C3%A6dd&oldid=25091474",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shirt", "trim", "socks"]
+        },
+        "home": {
+          "source": "https://no.wikipedia.org/w/index.php?title=Ur%C3%A6dd&oldid=25091474",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shirt", "trim", "socks"]
+        }
+      },
+      "latinCity": "Porsgrunnum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

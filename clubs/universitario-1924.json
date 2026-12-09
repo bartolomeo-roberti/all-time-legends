@@ -1,0 +1,78 @@
+{
+  "name": "Universitario",
+  "fullName": "Universitario de Deportes",
+  "shortName": "UNI",
+  "country": "PER",
+  "founded": "1924",
+  "colours": { "primary": "#ecc42a", "secondary": "#88282e" },
+  "crest": { "partition": "bordure", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fefaeb",
+        "pattern": "plain",
+        "trim": "#fefaeb",
+        "shorts": "#fefaeb",
+        "socks": "#000000",
+        "description": "white; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#541221",
+        "pattern": "plain",
+        "trim": "#541221",
+        "shorts": "#000000",
+        "socks": "#541221",
+        "description": "maroon; black shorts, maroon socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga 1 (Peru)", "season": "1929" },
+    { "competition": "Liga 1 (Peru)", "season": "1939" },
+    { "competition": "Liga 1 (Peru)", "season": "1964" },
+    { "competition": "Liga 1 (Peru)", "season": "1966" },
+    { "competition": "Liga 1 (Peru)", "season": "1967" },
+    { "competition": "Liga 1 (Peru)", "season": "1969" },
+    { "competition": "Liga 1 (Peru)", "season": "1971" },
+    { "competition": "Liga 1 (Peru)", "season": "1974" },
+    { "competition": "Liga 1 (Peru)", "season": "1985" },
+    { "competition": "Liga 1 (Peru)", "season": "1987" },
+    { "competition": "Liga 1 (Peru)", "season": "1992" },
+    { "competition": "Liga 1 (Peru)", "season": "1998" },
+    { "competition": "Liga 1 (Peru)", "season": "1999" },
+    { "competition": "Liga 1 (Peru)", "season": "2000" },
+    { "competition": "Liga 1 (Peru)", "season": "2008" },
+    { "competition": "List of Peruvian football champions", "season": "2008" },
+    { "competition": "Liga 1 (Peru)", "season": "2009" },
+    { "competition": "U-20 Copa Libertadores", "season": "2011" },
+    { "competition": "Liga 1 (Peru)", "season": "2013" },
+    { "competition": "Liga 1 (Peru)", "season": "2016" },
+    { "competition": "Liga 1 (Peru)", "season": "2023" },
+    { "competition": "Liga 1 (Peru)", "season": "2024" },
+    { "competition": "Liga 1 (Peru)", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19066" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lima Silvestris",
+      "cloneShortName": "LIA",
+      "fictionalId": 106,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19066",
+      "id": 205,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Universitario_de_Deportes&oldid=1383960366",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Universitario_de_Deportes&oldid=1383960366",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lima",
+      "latinCitySource": "la-label"
+    }
+  }
+}

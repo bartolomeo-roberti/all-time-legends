@@ -1,0 +1,51 @@
+{
+  "name": "A.C. Renate",
+  "fullName": "Associazione Calcio Renate",
+  "shortName": "RNT",
+  "country": "ITA",
+  "founded": "1947",
+  "colours": { "primary": "#1b1712", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000f4",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and blue vertical stripes, blue trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Renatum Fontium",
+      "cloneShortName": "REN",
+      "fictionalId": 1127,
+      "foundedSource": "https://www.wikidata.org/wiki/Q289668",
+      "id": 1997,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Renate&oldid=1377862078",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Renate&oldid=1377862078",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Renatum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

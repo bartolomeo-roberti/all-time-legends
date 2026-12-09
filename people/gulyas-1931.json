@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Gulyás", "given": "Géza", "family": "Gulyás", "full": "Géza Gulyás" },
+  "born": "1931",
+  "nationality": "HUN",
+  "appearance": { "height": 179, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1955,
+    "mainClub": "ferencvarosi-tc-1899",
+    "categories": {
+      "technical": 42,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 194,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 80,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 80,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 99,
+        "sweeping": 80,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Goalkeeper known for his commanding presence and consistency; a foundational figure in Hungary's goalkeeping history during the 1950s.",
+    "careerSummary": "Emerged at Salgótarjáni BTC; peak at Honvéd (1950s); legendary goalkeeper, 1954 World Cup finalist.",
+    "career": [
+      { "season": "1951", "club": "ujpest-1885" },
+      { "season": "1952", "club": "ujpest-1885" },
+      { "season": "1952", "club": "ferencvarosi-tc-1899" },
+      { "season": "1953", "club": "ferencvarosi-tc-1899" },
+      { "season": "1954", "club": "ferencvarosi-tc-1899" },
+      { "season": "1955", "club": "ferencvarosi-tc-1899" },
+      { "season": "1956", "club": "ferencvarosi-tc-1899" },
+      { "season": "1957/58", "club": "ferencvarosi-tc-1899" },
+      { "season": "1970/71", "club": "ferencvarosi-tc-1899" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1954, "to": 1954 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q139687" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "GZY",
+      "id": 6794,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "from": 1954, "rows": 1, "team": "Hungary", "to": 1954 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "ujpest-1885", "from": 1951, "to": 1952 },
+          { "apps": 131, "club": "ferencvarosi-tc-1899", "from": 1952, "goals": 0, "to": 1958 },
+          { "apps": 2, "club": "ferencvarosi-tc-1899", "from": 1970, "goals": 1, "to": 1971 }
+        ]
+      }
+    }
+  }
+}

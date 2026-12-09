@@ -1,0 +1,54 @@
+{
+  "name": "Odra Opole",
+  "fullName": "Klub Sportowy Odra Opole",
+  "shortName": "ODR",
+  "country": "POL",
+  "founded": "1945",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-chevron", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#0000f3",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and red vertical stripes; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Polish League Cup (1977–1978)", "season": "1977" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Oppolia Silvana",
+      "cloneShortName": "SNA",
+      "fictionalId": 307,
+      "foundedSource": "https://www.wikidata.org/wiki/Q958856",
+      "id": 487,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Odra_Opole&oldid=1382155295",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Odra_Opole&oldid=1382155295",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Oppolia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

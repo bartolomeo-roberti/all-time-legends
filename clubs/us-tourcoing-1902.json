@@ -1,0 +1,38 @@
+{
+  "name": "US Tourcoing",
+  "shortName": "UST",
+  "country": "FRA",
+  "founded": "1902",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Turcundium Textorum",
+      "cloneShortName": "TRC",
+      "fictionalId": 1259,
+      "foundedSource": "https://www.wikidata.org/wiki/Q455221",
+      "id": 2136,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Tourquennoise&oldid=1342207023",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Turcundium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

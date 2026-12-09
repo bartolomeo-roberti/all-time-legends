@@ -1,0 +1,54 @@
+{
+  "name": "Magallanes",
+  "fullName": "Club Deportivo Magallanes",
+  "shortName": "MAG",
+  "country": "CHI",
+  "founded": "1925",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#409fff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#f4f4f4",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "sky blue and white vertical stripes, white trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#f40000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q515425" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctus Iacobus Montium",
+      "cloneShortName": "IAC",
+      "fictionalId": 102,
+      "foundedSource": "https://www.wikidata.org/wiki/Q515425",
+      "id": 201,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Magallanes&oldid=1369065380",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Magallanes&oldid=1369065380",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctus Iacobus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

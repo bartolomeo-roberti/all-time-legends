@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Toubé", "given": "Charles", "family": "Toubé", "full": "Charles Toubé" },
+  "born": "1958",
+  "nationality": "CMR",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1982,
+    "mainClub": "tonnerre-yaounde-1974",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "CMF known for box-to-box dynamism in 1980s; physical yet technical.",
+    "careerSummary": "Emerged at Canon Yaoundé; steady peak at Tonnerre Yaoundé (1978-82); retired as a Cameroonian midfield stalwart.",
+    "career": [
+      { "season": "1977/78", "club": "tonnerre-yaounde-1974" },
+      { "season": "1978/79", "club": "tonnerre-yaounde-1974" },
+      { "season": "1979/80", "club": "tonnerre-yaounde-1974" },
+      { "season": "1980/81", "club": "tonnerre-yaounde-1974" },
+      { "season": "1981/82", "club": "tonnerre-yaounde-1974" }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 1978, "to": 1978 },
+      { "team": "CMR", "from": 1979, "to": 1979 },
+      { "team": "CMR", "from": 1980, "to": 1980 },
+      { "team": "CMR", "from": 1981, "to": 1981 },
+      { "team": "CMR", "from": 1982, "to": 1982 },
+      { "team": "CMR", "from": 1983, "to": 1983 },
+      { "team": "CMR", "from": 1984, "to": 1984 }
+    ],
+    "honours": [
+      { "team": "CMR", "competition": "Africa Cup of Nations", "season": "1984" },
+      { "team": "CMR", "competition": "Afro-Asian Cup of Nations", "season": "1985" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q924718" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TUB",
+      "id": 7170,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "from": 1978, "rows": 7, "team": "Cameroon", "to": 1984 }
+        ],
+        "palmares": [
+          { "competition": "Africa Cup of Nations", "count": 1 }
+        ],
+        "stays": [
+          { "club": "tonnerre-yaounde-1974", "from": 1977, "to": 1982 },
+          { "club": "canon-yaounde-1930" }
+        ]
+      }
+    }
+  }
+}

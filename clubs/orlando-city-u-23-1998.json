@@ -1,0 +1,52 @@
+{
+  "name": "Orlando City U-23",
+  "shortName": "OCU",
+  "country": "USA",
+  "founded": "1998",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#633492",
+        "pattern": "plain",
+        "trim": "#633492",
+        "shorts": "#633394",
+        "socks": "#633394",
+        "description": "purple; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#633394",
+        "shorts": "#633394",
+        "socks": "#633394",
+        "description": "white, purple trim; purple shorts, purple socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "U.S. Open Cup", "season": "2022" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Orlandum Aestivum",
+      "cloneShortName": "ORL",
+      "fictionalId": 768,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3664500",
+      "id": 1161,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Orlando_City_U-23&oldid=1365457975",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Orlando_City_U-23&oldid=1365457975",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Orlandum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

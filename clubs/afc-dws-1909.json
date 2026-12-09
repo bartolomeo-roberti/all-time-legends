@@ -1,0 +1,42 @@
+{
+  "name": "AFC DWS",
+  "fullName": "Amsterdamsche Football Club Door Wilskracht Sterk",
+  "shortName": "DWS",
+  "country": "NED",
+  "founded": "1909",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5a8afa",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#5a8afa",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "sky blue and black vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eredivisie", "season": "1963/64" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Amstelodamum Hollandiae",
+      "cloneShortName": "HOE",
+      "fictionalId": 1265,
+      "foundedSource": "https://www.wikidata.org/wiki/Q478766",
+      "id": 2142,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AFC_DWS&oldid=1367671251",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Amstelodamum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

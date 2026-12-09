@@ -1,0 +1,51 @@
+{
+  "name": "Valencia CF Mestalla",
+  "fullName": "Valencia Club de Fútbol Mestalla",
+  "shortName": "VAM",
+  "country": "ESP",
+  "founded": "1944",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f9f9f9",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff9000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#af2638",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "orange and black vertical stripes, dark red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Valentia Florens",
+      "cloneShortName": "VAL",
+      "fictionalId": 445,
+      "foundedSource": "https://www.wikidata.org/wiki/Q918044",
+      "id": 688,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Valencia_CF_Mestalla&oldid=1384515872",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Valencia_CF_Mestalla&oldid=1384515872",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Valentia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

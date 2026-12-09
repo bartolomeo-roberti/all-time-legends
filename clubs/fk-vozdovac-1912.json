@@ -1,0 +1,49 @@
+{
+  "name": "FK Voždovac",
+  "shortName": "VOZ",
+  "country": "SRB",
+  "founded": "1912",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f90000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Belgradum Serpentum",
+      "cloneShortName": "BEL",
+      "fictionalId": 1291,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1389125",
+      "id": 2168,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Vo%C5%BEdovac&oldid=1378391328",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Vo%C5%BEdovac&oldid=1378391328",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Belgradum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

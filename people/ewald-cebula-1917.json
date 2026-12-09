@@ -1,0 +1,35 @@
+{
+  "name": { "known": "Ewald Cebula", "given": "Ewald", "family": "Cebula" },
+  "born": "1917",
+  "nationality": "POL",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Ruch Chorzów", "from": 1952, "to": 1954 },
+      { "teamName": "Ruch Chorzów", "from": 1959, "to": 1959 },
+      { "teamName": "Ruch Chorzów", "from": 1960, "to": 1960 },
+      { "team": "gornik-zabrze-1948", "from": 1962, "to": 1963 }
+    ],
+    "honours": [
+      { "team": "gornik-zabrze-1948", "competition": "Ekstraklasa", "season": "1962/63" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2479956" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ewald_Cebula" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 350,
+        "sources": [
+          { "reference": "Q2479956", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ewald_Cebula", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three Ekstraklasa titles with Ruch Chorzów and Górnik Zabrze, marking a solid but not extensive top-division career."
+      },
+      "dnaCode": "EEB",
+      "id": 11228
+    }
+  }
+}

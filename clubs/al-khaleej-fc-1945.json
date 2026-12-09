@@ -1,0 +1,49 @@
+{
+  "name": "Al-Khaleej FC",
+  "shortName": "LKH",
+  "country": "KSA",
+  "founded": "1945",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "quarterly", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#177245",
+        "pattern": "plain",
+        "trim": "#177245",
+        "shorts": "#177245",
+        "socks": "#177245",
+        "description": "dark teal; dark teal shorts, dark teal socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Qatifum Olearum",
+      "cloneShortName": "OLE",
+      "fictionalId": 894,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2027718",
+      "id": 1683,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Khaleej_FC&oldid=1381419418",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Khaleej_FC&oldid=1381419418",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Qatifum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

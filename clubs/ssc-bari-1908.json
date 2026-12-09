@@ -1,0 +1,60 @@
+{
+  "name": "SSC Bari",
+  "fullName": "Società Sportiva Calcio Bari",
+  "shortName": "SSC",
+  "country": "ITA",
+  "founded": "1908",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend-sinister", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ec0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ec0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#e91111",
+        "socks": "#e91111",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1988/89" },
+    { "competition": "Mitropa Cup", "season": "1990" },
+    { "competition": "Serie B", "season": "1996/97" },
+    { "competition": "Serie B", "season": "2008/09" },
+    { "competition": "Serie C", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q6641" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barium Salinarum",
+      "cloneShortName": "BAF",
+      "fictionalId": 218,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6641",
+      "id": 370,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SSC_Bari&oldid=1380961469",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SSC_Bari&oldid=1380961469",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

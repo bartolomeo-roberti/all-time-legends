@@ -1,0 +1,50 @@
+{
+  "name": "Torslanda IK",
+  "fullName": "Torslanda Idrottsklubb",
+  "shortName": "TIK",
+  "country": "SWE",
+  "founded": "1944",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#228b22",
+        "pattern": "plain",
+        "trim": "#228b22",
+        "shorts": "#228b22",
+        "socks": "#228b22",
+        "description": "green; green shorts, green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gothoburgum Mercatorum",
+      "cloneShortName": "GAE",
+      "fictionalId": 1539,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1536090",
+      "id": 2437,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Torslanda_IK&oldid=1361326554",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Torslanda_IK&oldid=1361326554",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gothoburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

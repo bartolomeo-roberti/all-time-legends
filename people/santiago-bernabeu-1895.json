@@ -1,0 +1,154 @@
+{
+  "name": { "known": "Santiago Bernabéu", "given": "Santiago", "family": "Yeste", "full": "Santiago Bernabéu de Yeste" },
+  "born": "1895",
+  "nationality": "ESP",
+  "appearance": {
+    "height": 172,
+    "build": "slight",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "He had a wiry frame that seemed to absorb tackles. His low center of gravity aided his quick feet and agile dribbling style."
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RFW", "level": 3 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1921,
+    "mainClub": "real-madrid-1902",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "A diminutive forward excelling in dribbling and flair. Yeste uses unpredictable movement and creative genius to unlock defenses, a pure entertainer.",
+    "careerSummary": "Emerging from Basque youth, Yeste became a cult hero for his flair and dribbling at Real Madrid. He spent his career captivating fans with individual brilliance, though team success proved elusive.",
+    "career": [
+      { "season": "1914/15", "club": "real-madrid-1902" },
+      { "season": "1915/16", "club": "real-madrid-1902" },
+      { "season": "1916/17", "club": "real-madrid-1902" },
+      { "season": "1917/18", "club": "real-madrid-1902" },
+      { "season": "1918/19", "club": "real-madrid-1902" },
+      { "season": "1919/20", "club": "real-madrid-1902" },
+      { "season": "1920/21", "club": "atletico-madrid-1903" },
+      { "season": "1921/22", "club": "real-madrid-1902" },
+      { "season": "1922/23", "club": "real-madrid-1902" },
+      { "season": "1923/24", "club": "real-madrid-1902" },
+      { "season": "1924/25", "club": "real-madrid-1902" },
+      { "season": "1925/26", "club": "real-madrid-1902" },
+      { "season": "1926/27", "club": "real-madrid-1902" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q223156" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "YST",
+      "hairText": "Dark, short, wavy",
+      "hairTextFields": ["hairColour"],
+      "id": 2282,
+      "lookPhotoDate": "1920",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Santiago_Bernab%C3%A9u_Real_Madrid.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "high",
+        "noHonours": true,
+        "stays": [
+          { "club": "real-madrid-1902", "review": true }
+        ]
+      }
+    }
+  }
+}

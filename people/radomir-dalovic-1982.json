@@ -1,0 +1,38 @@
+{
+  "name": { "known": "Radomir Đalović", "given": "Radomir", "family": "Đalović" },
+  "born": "1982",
+  "nationality": "MNE",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "light" },
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "team": "hnk-rijeka-1946", "from": 2024, "to": 2025 },
+      { "teamName": "Maribor", "from": 2025, "to": 2025 },
+      { "team": "kayserispor-1966", "from": 2025, "to": 2026 }
+    ],
+    "honours": [
+      { "team": "hnk-rijeka-1946", "competition": "Croatian Football Cup", "season": "2024/25" },
+      { "team": "hnk-rijeka-1946", "competition": "Croatian Football League", "season": "2024/25" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q715976" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Radomir_Đalović" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 672,
+        "sources": [
+          { "reference": "Q715976", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Radomir_Đalović", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Croatian league and cup with Rijeka but has a very short top-division coaching career."
+      },
+      "dnaCode": "OID",
+      "id": 11449,
+      "lookPhotoDate": "2011-05-08",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Radomir_%C4%90alovi%C4%87.jpg"
+    }
+  }
+}

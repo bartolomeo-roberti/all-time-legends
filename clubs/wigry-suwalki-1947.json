@@ -1,0 +1,51 @@
+{
+  "name": "Wigry Suwałki",
+  "shortName": "WIG",
+  "country": "POL",
+  "founded": "1947",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#bcbcff",
+        "trim": "#0000e7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and light blue vertical stripes, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#0000bc",
+        "trim": "#0000e7",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and blue vertical stripes, blue trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Suvalcium Silvestre",
+      "cloneShortName": "SIL",
+      "fictionalId": 1659,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2091717",
+      "id": 2559,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wigry_Suwa%C5%82ki&oldid=1357662097",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wigry_Suwa%C5%82ki&oldid=1357662097",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Suvalcium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

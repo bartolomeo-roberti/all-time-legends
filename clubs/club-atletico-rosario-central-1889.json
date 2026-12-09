@@ -1,0 +1,59 @@
+{
+  "name": "Club Atlético Rosario Central",
+  "shortName": "ROC",
+  "country": "ARG",
+  "founded": "1889",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffd700",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "yellow and blue vertical stripes, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000fa",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Primera Nacional", "season": "1985" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1986/87" },
+    { "competition": "Copa CONMEBOL", "season": "1995" },
+    { "competition": "Copa Argentina", "season": "2017/18" },
+    { "competition": "Copa de la Liga Profesional", "season": "2023" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2025" },
+    { "competition": "Supercopa Internacional", "season": "2026" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rosarium Florum",
+      "cloneShortName": "RSM",
+      "fictionalId": 356,
+      "foundedSource": "https://www.wikidata.org/wiki/Q318307",
+      "id": 562,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rosario_Central&oldid=1382767406",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rosario_Central&oldid=1382767406",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rosarium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

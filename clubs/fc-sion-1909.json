@@ -1,0 +1,70 @@
+{
+  "name": "FC Sion",
+  "fullName": "Football Club Sion",
+  "shortName": "SIO",
+  "country": "SUI",
+  "founded": "1909",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#dddddd",
+        "pattern": "plain",
+        "trim": "#555555",
+        "shorts": "#dddddd",
+        "socks": "#dddddd",
+        "description": "cream, dark grey trim; cream shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss Cup", "season": "1964/65" },
+    { "competition": "Swiss Cup", "season": "1973/74" },
+    { "competition": "Swiss Cup", "season": "1979/80" },
+    { "competition": "Swiss Cup", "season": "1985/86" },
+    { "competition": "Swiss Cup", "season": "1990/91" },
+    { "competition": "Swiss Super League", "season": "1991/92" },
+    { "competition": "Swiss Cup", "season": "1994/95" },
+    { "competition": "Swiss Cup", "season": "1995/96" },
+    { "competition": "Swiss Cup", "season": "1996/97" },
+    { "competition": "Swiss Super League", "season": "1996/97" },
+    { "competition": "Swiss Cup", "season": "2005/06" },
+    { "competition": "Swiss Cup", "season": "2008/09" },
+    { "competition": "Swiss Cup", "season": "2010/11" },
+    { "competition": "Swiss Cup", "season": "2014/15" },
+    { "competition": "Maltese Premier League", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q321061" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sedunum Alpium",
+      "cloneShortName": "SED",
+      "fictionalId": 434,
+      "foundedSource": "https://www.wikidata.org/wiki/Q321061",
+      "id": 672,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Sion&oldid=1384515887",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Sion&oldid=1384515887",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sedunum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

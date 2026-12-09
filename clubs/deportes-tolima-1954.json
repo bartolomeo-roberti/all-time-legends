@@ -1,0 +1,59 @@
+{
+  "name": "Deportes Tolima",
+  "fullName": "Club Deportes Tolima Sociedad Anónima",
+  "shortName": "DET",
+  "country": "COL",
+  "founded": "1954",
+  "colours": { "primary": "#88282e", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#971b27",
+        "pattern": "plain",
+        "trim": "#971b27",
+        "shorts": "#971b27",
+        "socks": "#971b27",
+        "description": "dark red; dark red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#d5d5d5",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga DIMAYOR", "season": "2003" },
+    { "competition": "Copa Colombia", "season": "2014" },
+    { "competition": "Liga DIMAYOR", "season": "2018" },
+    { "competition": "Liga DIMAYOR", "season": "2021" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q332532" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ibagua Floralis",
+      "cloneShortName": "IBA",
+      "fictionalId": 470,
+      "foundedSource": "https://www.wikidata.org/wiki/Q332532",
+      "id": 719,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Tolima&oldid=1379187378",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Tolima&oldid=1379187378",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ibagua",
+      "latinCitySource": "latinized"
+    }
+  }
+}

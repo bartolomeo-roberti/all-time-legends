@@ -1,0 +1,51 @@
+{
+  "name": "RCD Espanyol B",
+  "fullName": "Reial Club Deportiu Espanyol B",
+  "shortName": "ESB",
+  "country": "ESP",
+  "founded": "1981",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f5f5f5",
+        "pattern": "stripes",
+        "patternColour": "#0062d9",
+        "trim": "#f5f5f5",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#e70011",
+        "pattern": "plain",
+        "trim": "#f0f0f0",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barcino Militaris",
+      "cloneShortName": "MLT",
+      "fictionalId": 446,
+      "foundedSource": "https://www.wikidata.org/wiki/Q32537",
+      "id": 689,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RCD_Espanyol_B&oldid=1383575126",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RCD_Espanyol_B&oldid=1383575126",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barcino",
+      "latinCitySource": "la-label"
+    }
+  }
+}

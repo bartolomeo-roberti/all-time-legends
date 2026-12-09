@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Vanheusden", "given": "Zinho", "family": "Vanheusden", "full": "Zinho Vanheusden" },
+  "born": "1999",
+  "nationality": "BEL",
+  "appearance": { "height": 187, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "standard-liege-1898",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Modern ball-playing center-back (2020s) known for recovery speed and progressive passing from deep.",
+    "careerSummary": "Emerged at Standard Liège; Inter Milan prospect (2017); injury-plagued return to Belgium.",
+    "career": [
+      { "season": "2017/18", "club": "standard-liege-1898", "apps": 1, "goals": 0 },
+      { "season": "2018/19", "club": "standard-liege-1898", "apps": 26, "goals": 2 },
+      { "season": "2019/20", "club": "standard-liege-1898", "apps": 20, "goals": 1 },
+      { "season": "2020/21", "club": "standard-liege-1898", "apps": 8, "goals": 0 },
+      { "season": "2021/22", "club": "genoa-cfc-1893", "apps": 14, "goals": 0 },
+      { "season": "2022/23", "club": "az-alkmaar-1967", "apps": 7, "goals": 0 },
+      { "season": "2023/24", "club": "standard-liege-1898", "apps": 21, "goals": 0 },
+      { "season": "2024/25", "club": "kv-mechelen-1904", "apps": 2, "goals": 0 },
+      { "season": "2025", "clubName": "Marbella", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 2020, "to": 2020, "caps": 1, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q38777155" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ZVH",
+      "id": 5664,
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 1, "team": "Belgium" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "standard-liege-1898" },
+          { "club": "inter-1908" }
+        ]
+      }
+    }
+  }
+}

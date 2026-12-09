@@ -1,0 +1,50 @@
+{
+  "name": "Tochigi SC",
+  "fullName": "Tochigi Soccer Club",
+  "shortName": "TOH",
+  "country": "JPN",
+  "founded": "1953",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#cfb818",
+        "pattern": "plain",
+        "trim": "#1d1d1c",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "gold, black trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#cdcdcd",
+        "pattern": "plain",
+        "trim": "#161b5f",
+        "shorts": "#dddddd",
+        "socks": "#dddddd",
+        "description": "light grey, navy trim; cream shorts, cream socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Utsunomiia Fontium",
+      "cloneShortName": "FUM",
+      "fictionalId": 210,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1069091",
+      "id": 361,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tochigi_SC&oldid=1381319498",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tochigi_SC&oldid=1381319498",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Utsunomiia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

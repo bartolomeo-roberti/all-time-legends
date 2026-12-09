@@ -1,0 +1,61 @@
+{
+  "name": "New York Red Bulls",
+  "shortName": "NYR",
+  "country": "USA",
+  "founded": "1995",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#f40303",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#f3efe4",
+        "pattern": "plain",
+        "trim": "#f3efe4",
+        "shorts": "#f3efe4",
+        "socks": "#f3efe4",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eastern Conference (MLS)", "season": "2000" },
+    { "competition": "Eastern Conference (MLS)", "season": "2010" },
+    { "competition": "Eastern Conference (MLS)", "season": "2013" },
+    { "competition": "Supporters' Shield", "season": "2013" },
+    { "competition": "USL Championship", "season": "2016" },
+    { "competition": "Supporters' Shield", "season": "2018" },
+    { "competition": "Eastern Conference (MLS)", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q204220" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novum Eboracum Statuarum",
+      "cloneShortName": "NAE",
+      "fictionalId": 876,
+      "foundedSource": "https://www.wikidata.org/wiki/Q204220",
+      "id": 1648,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=New_York_Red_Bulls&oldid=1384615749",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=New_York_Red_Bulls&oldid=1384615749",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Novum Eboracum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

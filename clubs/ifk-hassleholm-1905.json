@@ -1,0 +1,49 @@
+{
+  "name": "IFK Hässleholm",
+  "shortName": "HAS",
+  "country": "SWE",
+  "founded": "1905",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f6eb14",
+        "pattern": "plain",
+        "trim": "#f6eb14",
+        "shorts": "#000000",
+        "socks": "#f6eb14",
+        "description": "yellow; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hassleholmum Sylvae",
+      "cloneShortName": "SYL",
+      "fictionalId": 1426,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1512147",
+      "id": 2312,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IFK_H%C3%A4ssleholm&oldid=1359376826",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IFK_H%C3%A4ssleholm&oldid=1359376826",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hassleholmum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Boldklubben Frem",
+  "shortName": "BOF",
+  "country": "DEN",
+  "founded": "1886",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00006e",
+        "pattern": "hoops",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "navy and red hoops, red trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hafnia Nivalis",
+      "cloneShortName": "NIS",
+      "fictionalId": 1537,
+      "foundedSource": "https://www.wikidata.org/wiki/Q780735",
+      "id": 2435,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Boldklubben_Frem&oldid=1380023233",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Boldklubben_Frem&oldid=1380023233",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hafnia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

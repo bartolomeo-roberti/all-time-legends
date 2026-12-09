@@ -1,0 +1,58 @@
+{
+  "name": "NK Domžale",
+  "shortName": "DOM",
+  "country": "SVN",
+  "founded": "1921",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#f9f900",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fafafa",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Slovenian Second League", "season": "2002/03" },
+    { "competition": "Slovenian PrvaLiga", "season": "2006/07" },
+    { "competition": "Slovenian Supercup", "season": "2007" },
+    { "competition": "Slovenian PrvaLiga", "season": "2007/08" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q384850" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Domzala Fontium",
+      "cloneShortName": "DMZ",
+      "fictionalId": 1756,
+      "foundedSource": "https://www.wikidata.org/wiki/Q384850",
+      "id": 2691,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Dom%C5%BEale&oldid=1382796767",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Dom%C5%BEale&oldid=1382796767",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Domzala",
+      "latinCitySource": "latinized"
+    }
+  }
+}

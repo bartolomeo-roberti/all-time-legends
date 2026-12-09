@@ -1,0 +1,49 @@
+{
+  "name": "Koninklijke HFC",
+  "shortName": "KHF",
+  "country": "NED",
+  "founded": "1879",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000080",
+        "shorts": "#000080",
+        "socks": "#000080",
+        "description": "white, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#000080",
+        "pattern": "plain",
+        "trim": "#000080",
+        "shorts": "#ffffff",
+        "socks": "#000080",
+        "description": "navy; white shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Harlemum Florum",
+      "cloneShortName": "HAR",
+      "fictionalId": 1275,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1781676",
+      "id": 2152,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Koninklijke_HFC&oldid=1381726436",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Koninklijke_HFC&oldid=1381726436",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Harlemum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

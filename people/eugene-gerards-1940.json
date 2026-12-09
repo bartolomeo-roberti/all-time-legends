@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Eugène Gerards", "given": "Eugène", "family": "Gerards" },
+  "born": "1940",
+  "nationality": "NED",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "roda-jc-kerkrade-1962", "from": 1984, "to": 1984, "caretaker": true },
+      { "team": "ofi-crete-f-c-1925", "from": 1985, "to": 2000 },
+      { "team": "apoel-f-c-1926", "from": 2001, "to": 2002 },
+      { "team": "g-s-iraklis-thessalonikis-mens-association-football-1908", "from": 2002, "to": 2003 },
+      { "teamName": "Panachaiki", "from": 2010, "to": 2010 }
+    ],
+    "honours": [
+      { "team": "ofi-crete-f-c-1925", "competition": "Greek Football Cup", "season": "1986/87" },
+      { "team": "apoel-f-c-1926", "competition": "Cypriot First Division", "season": "2001/02" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1943303" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Eugène_Gerards" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 292,
+        "sources": [
+          { "reference": "Q1943303", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Eugène_Gerards", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with OFI and APOEL, including a Greek Cup and a Cypriot First Division title, but no major titles beyond these."
+      },
+      "dnaCode": "EEA",
+      "id": 11191,
+      "lookPhotoDate": "1965-10-10",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:G%C3%A8ne_Gerards_1965.jpg"
+    }
+  }
+}

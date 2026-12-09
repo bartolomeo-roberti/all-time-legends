@@ -1,0 +1,50 @@
+{
+  "name": "Sydney United FC",
+  "fullName": "Sydney United Football Club",
+  "shortName": "SYD",
+  "country": "AUS",
+  "founded": "1958",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "red; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#002aff",
+        "pattern": "plain",
+        "trim": "#0018a8",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sydneium Arcani",
+      "cloneShortName": "SYD",
+      "fictionalId": 1357,
+      "foundedSource": "https://www.wikidata.org/wiki/Q582423",
+      "id": 2234,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sydney_United_58_FC&oldid=1381628408",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sydney_United_58_FC&oldid=1381628408",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sydneium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

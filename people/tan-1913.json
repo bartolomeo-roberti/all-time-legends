@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Tan", "given": "Mo Heng", "family": "Tan", "full": "Mo Heng Tan" },
+  "born": "1913",
+  "nationality": "IDN",
+  "appearance": { "height": 184, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1938,
+    "mainClub": "hbs-craeyenhout-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 23,
+        "decisions": 99,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 175,
+        "handling": 156,
+        "parrying": 156,
+        "aerialCommand": 156,
+        "oneOnOnes": 156,
+        "gkPositioning": 156,
+        "distribution": 61,
+        "sweeping": 61,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "playingStyle": "Goalkeeper known for his reflexes and shot-stopping ability; a pioneering figure in Indonesian football during the early 20th century.",
+    "careerSummary": "Emerged at HBS Craeyenhout; standout goalkeeper in Dutch East Indies; legacy faded post-independence.",
+    "nationalTeam": [
+      { "team": "DEI", "from": 1938, "to": 1938 },
+      { "team": "IDN", "from": 1951, "to": 1951 }
+    ],
+    "awards": [
+      { "name": "Dutch East Indies Championship", "season": "1950" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q302868" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "HTA",
+      "id": 8813,
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "SVB (Soerabajasche Voetbalbond)" }
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 2, "from": 1938, "goals": 0, "rows": 1, "team": "Dutch East Indies", "to": 1938 },
+          { "apps": 1, "from": 1951, "goals": 0, "rows": 1, "team": "Indonesia", "to": 1951 }
+        ],
+        "noHonours": true
+      }
+    }
+  }
+}

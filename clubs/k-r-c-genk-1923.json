@@ -1,0 +1,69 @@
+{
+  "name": "K.R.C. Genk",
+  "fullName": "Koninklijke Racing Club Genk",
+  "shortName": "GNK",
+  "country": "BEL",
+  "founded": "1923",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0080ff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue and blue vertical stripes, white trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fbfbfb",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Jules Pappaert Cup", "season": "1996" },
+    { "competition": "Belgian Cup", "season": "1997/98" },
+    { "competition": "Belgian Pro League", "season": "1998/99" },
+    { "competition": "Belgian Cup", "season": "1999/00" },
+    { "competition": "Belgian Pro League", "season": "2001/02" },
+    { "competition": "Jules Pappaert Cup", "season": "2002" },
+    { "competition": "Belgian Cup", "season": "2008/09" },
+    { "competition": "Belgian Pro League", "season": "2010/11" },
+    { "competition": "Belgian Super Cup", "season": "2011/12" },
+    { "competition": "Belgian Cup", "season": "2012/13" },
+    { "competition": "Belgian Pro League", "season": "2018/19" },
+    { "competition": "Belgian Super Cup", "season": "2019/20" },
+    { "competition": "Belgian Cup", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q216032" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Geneche Vitreum",
+      "cloneShortName": "GHE",
+      "fictionalId": 368,
+      "foundedSource": "https://www.wikidata.org/wiki/Q216032",
+      "id": 581,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KRC_Genk&oldid=1382606555",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KRC_Genk&oldid=1382606555",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Geneche",
+      "latinCitySource": "la-label"
+    }
+  }
+}

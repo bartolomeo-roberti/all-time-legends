@@ -1,0 +1,60 @@
+{
+  "name": "Sport Boys",
+  "fullName": "Club Sport Boys",
+  "shortName": "SBA",
+  "country": "PER",
+  "founded": "1927",
+  "colours": { "primary": "#ec729c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "ancora" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffbfd6",
+        "pattern": "plain",
+        "trim": "#ffaecb",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "cream, pink trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#010101",
+        "pattern": "plain",
+        "trim": "#010101",
+        "shorts": "#ffdfeb",
+        "socks": "#ffdfeb",
+        "description": "black; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga 1 (Peru)", "season": "1935" },
+    { "competition": "Liga 1 (Peru)", "season": "1938" },
+    { "competition": "Liga 1 (Peru)", "season": "1958" },
+    { "competition": "Liga 1 (Peru)", "season": "1984" },
+    { "competition": "Liga 2 (Peru)", "season": "1989" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q603060" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Callaum Tutelae",
+      "cloneShortName": "TUT",
+      "fictionalId": 94,
+      "foundedSource": "https://www.wikidata.org/wiki/Q603060",
+      "id": 186,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sport_Boys&oldid=1383764235",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sport_Boys&oldid=1383764235",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Callaum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

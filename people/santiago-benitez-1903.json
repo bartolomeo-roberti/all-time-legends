@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Santiago Benítez", "given": "Santiago", "family": "Benítez", "full": "Santiago Benítez" },
+  "born": "1903",
+  "nationality": "PAR",
+  "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1930,
+    "mainClub": "olimpia-1902",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CMF known for creative distribution and set-piece mastery; 1920s Paraguayan midfield orchestrator.",
+    "careerSummary": "Emerged at Cerro Porteño; peak at Olimpia (1928-32); influential midfielder, foundational Paraguayan football figure.",
+    "career": [
+      { "season": "1927", "club": "olimpia-1902" },
+      { "season": "1928", "club": "olimpia-1902" },
+      { "season": "1929", "club": "olimpia-1902" },
+      { "season": "1930", "club": "olimpia-1902" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1930, "to": 1930 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2703867" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "SBZ",
+      "id": 6947,
+      "player": {
+        "careerSources": ["period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 1, "from": 1930, "goals": 0, "rows": 1, "team": "Paraguay", "to": 1930 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "olimpia-1902" }
+        ]
+      }
+    }
+  }
+}

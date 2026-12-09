@@ -1,0 +1,64 @@
+{
+  "name": { "known": "Tommaso Maestrelli", "given": "Tommaso", "family": "Maestrelli" },
+  "born": "1922",
+  "nationality": "ITA",
+  "appearance": { "hairStyle": "crop", "hairColour": "grey", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 175,
+    "formation": "4-3-3",
+    "characteristics": { "discipline": 0, "reading": 0, "developing": 1, "motivating": 2 },
+    "spells": [
+      { "team": "ssc-bari-1908", "from": 1963, "to": 1964 },
+      { "team": "as-reggina-1914-1914", "from": 1964, "to": 1968 },
+      { "team": "calcio-foggia-1920-1920", "from": 1968, "to": 1970 },
+      { "team": "lazio-1900", "from": 1971, "to": 1976 }
+    ],
+    "honours": [
+      { "team": "as-reggina-1914-1914", "competition": "Serie C1", "season": "1964/65" },
+      { "team": "lazio-1900", "competition": "Serie A", "season": "1973/74" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1793842" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Tommaso_Maestrelli" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His 1973–74 Lazio side was described as tactically disciplined and resilient, conceding just 23 league goals while keeping shape well.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "In the 1973–74 title campaign he used a 4-3-3 that morphed into a compact 4-4-2 when defending, showing strong in-game adjustment.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "At Lazio he brought through Alessandro D'Amico from the youth team as a permanent first-team addition, helping a club-side feature a youth jewel in the title era.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Lazio to their first Serie A title in 1973–74, turning a side that was not the obvious favourite into champions.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "\"Le tragedie successive non aiutarono, ma il 4-3-3 lo inventò mio padre con Garlaschelli e D'amico larghi e Chinaglia punta centrale.",
+        "formationSource": "https://www.laziopress.it/news/309156810246/gds-massimo-maestrelli-io-mascotte-il-4-3-3-e-poi-con-chinaglia",
+        "id": 103,
+        "sources": [
+          { "reference": "Q1793842", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Tommaso_Maestrelli", "type": "wikipedia" }
+        ],
+        "starsReason": "Won Serie A with Lazio in 1973/74 and had a notable career in Italian football."
+      },
+      "dnaCode": "MEE",
+      "id": 11075,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Tommaso_Maestrelli.jpg"
+    }
+  }
+}

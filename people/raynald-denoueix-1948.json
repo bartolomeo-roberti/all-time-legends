@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Raynald Denoueix", "given": "Raynald", "family": "Denoueix" },
+  "born": "1948",
+  "nationality": "FRA",
+  "appearance": { "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "nantes-1943", "from": 1982, "to": 2001 },
+      { "team": "real-sociedad-1909", "from": 2002, "to": 2004 }
+    ],
+    "honours": [
+      { "team": "nantes-1943", "competition": "Coupe de France", "season": "1998/99" },
+      { "team": "nantes-1943", "competition": "Coupe de France", "season": "1999/00" },
+      { "team": "nantes-1943", "competition": "Trophée des Champions", "season": "1999/00" },
+      { "team": "nantes-1943", "competition": "Ligue 1", "season": "2000/01" },
+      { "team": "nantes-1943", "competition": "Trophée des Champions", "season": "2001/02" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q784889" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Raynald_Denoueix" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 698,
+        "sources": [
+          { "reference": "Q784889", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Raynald_Denoueix", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Ligue 1 title and multiple Coupe de France wins with Nantes."
+      },
+      "dnaCode": "DNX",
+      "id": 11466,
+      "lookPhotoDate": "1975-10-03",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Raynald_Denoueix_1975-1976.png"
+    }
+  }
+}

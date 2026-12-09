@@ -1,0 +1,52 @@
+{
+  "name": "Gainare Tottori",
+  "shortName": "GAT",
+  "country": "JPN",
+  "founded": "1983",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5fcc35",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#00b390",
+        "description": "lime, white trim; white shorts, teal socks"
+      },
+      "away": {
+        "shirt": "#ece9e2",
+        "pattern": "plain",
+        "trim": "#ece9e2",
+        "shorts": "#ffffff",
+        "socks": "#161d3f",
+        "description": "cream; white shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Japan Football League", "season": "2010" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tottorium Montium",
+      "cloneShortName": "TOT",
+      "fictionalId": 1422,
+      "foundedSource": "https://www.wikidata.org/wiki/Q957420",
+      "id": 2308,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gainare_Tottori&oldid=1371148436",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gainare_Tottori&oldid=1371148436",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tottorium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

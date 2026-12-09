@@ -1,0 +1,79 @@
+{
+  "name": "Al Sadd Sports Club",
+  "shortName": "SAD",
+  "country": "QAT",
+  "founded": "1969",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#7f7f7f",
+        "trim": "#8f8f8f",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and grey vertical stripes, grey trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Amir of Qatar Cup", "season": "2002/03" },
+    { "competition": "Qatar Cup", "season": "2003" },
+    { "competition": "Qatar Stars League", "season": "2003/04" },
+    { "competition": "Amir of Qatar Cup", "season": "2004/05" },
+    { "competition": "QSL Cup", "season": "2010" },
+    { "competition": "AFC Champions League Elite", "season": "2011" },
+    { "competition": "Qatar Stars League", "season": "2012/13" },
+    { "competition": "Amir of Qatar Cup", "season": "2014" },
+    { "competition": "Sheikh Jassim Cup", "season": "2014" },
+    { "competition": "Amir of Qatar Cup", "season": "2015" },
+    { "competition": "Amir of Qatar Cup", "season": "2017" },
+    { "competition": "Qatar Cup", "season": "2017" },
+    { "competition": "Sheikh Jassim Cup", "season": "2017" },
+    { "competition": "Qatar Stars League", "season": "2018/19" },
+    { "competition": "Sheikh Jassim Cup", "season": "2019" },
+    { "competition": "QSL Cup", "season": "2019/20" },
+    { "competition": "Amir of Qatar Cup", "season": "2020" },
+    { "competition": "Qatar Cup", "season": "2020" },
+    { "competition": "Qatar Stars League", "season": "2020/21" },
+    { "competition": "Amir of Qatar Cup", "season": "2021" },
+    { "competition": "Qatar Cup", "season": "2021" },
+    { "competition": "Qatar Stars League", "season": "2021/22" },
+    { "competition": "Qatar Stars League", "season": "2023/24" },
+    { "competition": "Amir of Qatar Cup", "season": "2024" },
+    { "competition": "Qatar Stars League", "season": "2024/25" },
+    { "competition": "Qatar Cup", "season": "2025" },
+    { "competition": "Qatar Stars League", "season": "2025/26" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Doha Arenosa",
+      "cloneShortName": "ARE",
+      "fictionalId": 403,
+      "foundedSource": "https://www.wikidata.org/wiki/Q283545",
+      "id": 630,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Sadd_SC&oldid=1383793758",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Sadd_SC&oldid=1383793758",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Doha",
+      "latinCitySource": "la-label"
+    }
+  }
+}

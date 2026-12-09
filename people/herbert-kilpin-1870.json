@@ -1,0 +1,35 @@
+{
+  "name": { "known": "Herbert Kilpin", "given": "Herbert", "family": "Kilpin" },
+  "born": "1870",
+  "nationality": "ENG",
+  "appearance": { "hairStyle": "crop", "beardStyle": "moustache" },
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "team": "milan-1899", "from": 1899, "to": 1906 }
+    ],
+    "honours": [
+      { "team": "milan-1899", "competition": "Serie A", "season": "1901" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q374252" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Herbert_Kilpin" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 480,
+        "sources": [
+          { "reference": "Q374252", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Herbert_Kilpin", "type": "wikipedia" }
+        ],
+        "starsReason": "Founded AC Milan and won the 1901 Italian Football Championship, but with limited recorded top-division coaching experience and no sustained success."
+      },
+      "dnaCode": "KII",
+      "id": 11311,
+      "lookPhotoDate": "1906",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:HerbertKilpin.jpg"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Floridsdorfer AC",
+  "fullName": "Floridsdorfer Athletiksport-Club",
+  "shortName": "FAC",
+  "country": "AUT",
+  "founded": "1904",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0037d3",
+        "pattern": "plain",
+        "trim": "#0040f1",
+        "shorts": "#0044ff",
+        "socks": "#0044ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#eaeaea",
+        "pattern": "plain",
+        "trim": "#eeeeee",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vindobona Thermarum",
+      "cloneShortName": "VAH",
+      "fictionalId": 813,
+      "foundedSource": "https://www.wikidata.org/wiki/Q696474",
+      "id": 1236,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Floridsdorfer_AC&oldid=1359683497",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Floridsdorfer_AC&oldid=1359683497",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vindobona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

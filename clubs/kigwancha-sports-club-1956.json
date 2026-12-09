@@ -1,0 +1,52 @@
+{
+  "name": "Kigwancha Sports Club",
+  "shortName": "KIG",
+  "country": "PRK",
+  "founded": "1956",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#065acd",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#065acd",
+        "socks": "#065acd",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q709805" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sinuiium Fluviale",
+      "cloneShortName": "SIN",
+      "fictionalId": 1885,
+      "foundedSource": "https://www.wikidata.org/wiki/Q709805",
+      "id": 2834,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kigwancha_Sports_Club&oldid=1384594684",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kigwancha_Sports_Club&oldid=1384594684",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sinuiium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

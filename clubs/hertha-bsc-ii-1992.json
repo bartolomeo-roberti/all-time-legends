@@ -1,0 +1,50 @@
+{
+  "name": "Hertha BSC II",
+  "shortName": "BII",
+  "country": "GER",
+  "founded": "1992",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000e3",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes, blue trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000f4",
+        "shorts": "#0000d6",
+        "socks": "#0000d6",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Berolinum Urbis",
+      "cloneShortName": "URB",
+      "fictionalId": 229,
+      "foundedSource": "https://www.wikidata.org/wiki/Q920263",
+      "id": 383,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hertha_BSC_II&oldid=1384515882",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hertha_BSC_II&oldid=1384515882",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Berolinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

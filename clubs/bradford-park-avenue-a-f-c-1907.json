@@ -1,0 +1,51 @@
+{
+  "name": "Bradford (Park Avenue) A.F.C.",
+  "shortName": "BPA",
+  "country": "ENG",
+  "founded": "1907",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#006600",
+        "trim": "#ffffff",
+        "shorts": "#01a359",
+        "socks": "#01a359",
+        "description": "white and dark green hoops; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffcc00",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow and red vertical stripes, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bradfordum Textorum",
+      "cloneShortName": "BRA",
+      "fictionalId": 1252,
+      "foundedSource": "https://www.wikidata.org/wiki/Q896965",
+      "id": 2129,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bradford_(Park_Avenue)_A.F.C.&oldid=1380853560",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bradford_(Park_Avenue)_A.F.C.&oldid=1380853560",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bradfordum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

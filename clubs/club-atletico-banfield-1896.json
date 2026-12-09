@@ -1,0 +1,56 @@
+{
+  "name": "Club Atlético Banfield",
+  "shortName": "BNF",
+  "country": "ARG",
+  "founded": "1896",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "aper" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, green trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2009" },
+    { "competition": "Primera Nacional", "season": "2013/14" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q692646" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Banfieldum Campsorum",
+      "cloneShortName": "BNF",
+      "fictionalId": 427,
+      "foundedSource": "https://www.wikidata.org/wiki/Q692646",
+      "id": 664,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Banfield&oldid=1376363348",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Banfield&oldid=1376363348",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Banfieldum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

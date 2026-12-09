@@ -1,0 +1,81 @@
+{
+  "name": "Borussia Dortmund",
+  "fullName": "Ballspielverein Borussia 09 Dortmund",
+  "shortName": "BVB",
+  "country": "GER",
+  "founded": "1909",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffe300",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "List of German football champions", "season": "1955/56" },
+    { "competition": "List of German football champions", "season": "1956/57" },
+    { "competition": "List of German football champions", "season": "1962/63" },
+    { "competition": "DFB-Pokal", "season": "1964/65" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1965/66" },
+    { "competition": "DFB-Pokal", "season": "1988/89" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "1989/90" },
+    { "competition": "Bundesliga", "season": "1994/95" },
+    { "competition": "Bundesliga", "season": "1995/96" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "1995/96" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "1996/97" },
+    { "competition": "UEFA Champions League", "season": "1996/97" },
+    { "competition": "Intercontinental Cup (1960–2004)", "season": "1997" },
+    { "competition": "Bundesliga", "season": "2001/02" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "2008/09" },
+    { "competition": "Bundesliga", "season": "2010/11" },
+    { "competition": "Bundesliga", "season": "2011/12" },
+    { "competition": "DFB-Pokal", "season": "2011/12" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "2013/14" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "2014/15" },
+    { "competition": "Under 17 Bundesliga", "season": "2014/15" },
+    { "competition": "Under 19 Bundesliga", "season": "2015/16" },
+    { "competition": "DFB-Pokal", "season": "2016/17" },
+    { "competition": "Under 19 Bundesliga", "season": "2016/17" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "2019/20" },
+    { "competition": "DFB-Pokal", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q41420" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tremonia Carbonum",
+      "cloneShortName": "TRE",
+      "fictionalId": 164,
+      "foundedSource": "https://www.wikidata.org/wiki/Q41420",
+      "id": 302,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Borussia_Dortmund&oldid=1383880979",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Borussia_Dortmund&oldid=1383880979",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tremonia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

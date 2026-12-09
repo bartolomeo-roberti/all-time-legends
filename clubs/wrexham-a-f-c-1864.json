@@ -1,0 +1,61 @@
+{
+  "name": "Wrexham A.F.C.",
+  "fullName": "Wrexham Association Football Club",
+  "shortName": "WRE",
+  "country": "WAL",
+  "founded": "1864",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#464646",
+        "pattern": "plain",
+        "trim": "#87cefa",
+        "shorts": "#87cefa",
+        "socks": "#464646",
+        "description": "dark grey, sky blue trim; sky blue shorts, dark grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Welsh Cup", "season": "1974/75" },
+    { "competition": "FAW Premier Cup", "season": "2002/03" },
+    { "competition": "FAW Premier Cup", "season": "2003/04" },
+    { "competition": "EFL Trophy", "season": "2004/05" },
+    { "competition": "National League (division)", "season": "2022/23" },
+    { "competition": "President of Ireland's Cup", "season": "2026" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18529" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Urithlesia Silvatica",
+      "cloneShortName": "URI",
+      "fictionalId": 1739,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18529",
+      "id": 2674,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wrexham_A.F.C.&oldid=1384591755",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wrexham_A.F.C.&oldid=1384591755",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Urithlesia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

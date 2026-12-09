@@ -1,0 +1,54 @@
+{
+  "name": "F.C. Crotone",
+  "fullName": "Football Club Crotone",
+  "shortName": "CRO",
+  "country": "ITA",
+  "founded": "1923",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-saltire", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000040",
+        "pattern": "stripes",
+        "patternColour": "#ef000f",
+        "trim": "#000032",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "navy and red vertical stripes, black trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#888888",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "grey, navy trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q6690" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Croto Maris",
+      "cloneShortName": "CRO",
+      "fictionalId": 364,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6690",
+      "id": 572,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Crotone&oldid=1380963403",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Crotone&oldid=1380963403",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Croto",
+      "latinCitySource": "la-label"
+    }
+  }
+}

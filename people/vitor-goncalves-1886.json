@@ -1,0 +1,33 @@
+{
+  "name": { "known": "Vítor Gonçalves", "given": "Vítor", "family": "Gonçalves" },
+  "born": "1886",
+  "nationality": "POR",
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "team": "s-l-benfica-1904", "from": 1934, "to": 1936 }
+    ],
+    "honours": [
+      { "team": "s-l-benfica-1904", "competition": "Taça de Portugal", "season": "1934/35" },
+      { "team": "s-l-benfica-1904", "competition": "Primeira Liga", "season": "1935/36" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q7944784" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Vítor_Gonçalves_(footballer,_born_1896)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 703,
+        "sources": [
+          { "reference": "Q7944784", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Vítor_Gonçalves_(footballer,_born_1896)", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Primeira Liga and Campeonato de Portugal with Benfica but had a very brief top-division coaching career."
+      },
+      "dnaCode": "VGC",
+      "id": 11470
+    }
+  }
+}

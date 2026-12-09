@@ -1,0 +1,53 @@
+{
+  "name": "Horsens",
+  "fullName": "AC Horsens",
+  "shortName": "HRS",
+  "country": "DEN",
+  "founded": "1994",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdd00",
+        "pattern": "plain",
+        "trim": "#847f5e",
+        "shorts": "#ffef00",
+        "socks": "#ffef00",
+        "description": "yellow, grey trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Danish 1st Division", "season": "2021/22" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Horsensum Maris",
+      "cloneShortName": "HRS",
+      "fictionalId": 960,
+      "foundedSource": "https://www.wikidata.org/wiki/Q289286",
+      "id": 1788,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Horsens&oldid=1377434894",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Horsens&oldid=1377434894",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Horsensum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

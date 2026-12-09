@@ -1,0 +1,57 @@
+{
+  "name": "AC Monza",
+  "fullName": "Associazione Calcio Monza",
+  "shortName": "ACM",
+  "country": "ITA",
+  "founded": "1912",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie C", "season": "1966/67" },
+    { "competition": "Coppa Italia Serie C", "season": "1973/74" },
+    { "competition": "Coppa Italia Serie C", "season": "1974/75" },
+    { "competition": "Coppa Italia Serie C", "season": "1987/88" },
+    { "competition": "Coppa Italia Serie C", "season": "1990/91" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Modicia Theodolindae",
+      "cloneShortName": "THD",
+      "fictionalId": 237,
+      "foundedSource": "https://www.wikidata.org/wiki/Q289482",
+      "id": 395,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Monza&oldid=1384274897",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Monza&oldid=1384274897",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Modicia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

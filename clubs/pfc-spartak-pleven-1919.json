@@ -1,0 +1,53 @@
+{
+  "name": "PFC Spartak Pleven",
+  "fullName": "Professional Football Club Spartak Pleven",
+  "shortName": "PLE",
+  "country": "BUL",
+  "founded": "1919",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#070095",
+        "shorts": "#0042ff",
+        "socks": "#0042ff",
+        "description": "blue, navy trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2258322" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Plevenum Murorum",
+      "cloneShortName": "PLE",
+      "fictionalId": 1085,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2258322",
+      "id": 1953,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OFC_Spartak_Pleven&oldid=1382195091",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OFC_Spartak_Pleven&oldid=1382195091",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Plevenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "1. SK Prostějov",
+  "fullName": "Sportovní klub Prostějov",
+  "shortName": "SKP",
+  "country": "CZE",
+  "founded": "1904",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#addfff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#addfff",
+        "socks": "#addfff",
+        "description": "light blue and white vertical stripes, white trim; light blue shorts, light blue socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and black vertical stripes; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Prosteiovum Textorum",
+      "cloneShortName": "PRO",
+      "fictionalId": 1054,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1956025",
+      "id": 1919,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._SK_Prost%C4%9Bjov&oldid=1374035487",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._SK_Prost%C4%9Bjov&oldid=1374035487",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Prosteiovum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": { "known": "Ange Postecoglou", "given": "Ange", "family": "Postecoglou" },
+  "born": "1965",
+  "nationality": "AUS",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "reading": 1 },
+    "spells": [
+      { "teamName": "Western Suburbs", "from": 1994, "to": 1994 },
+      { "teamName": "South Melbourne", "from": 1996, "to": 2000 },
+      { "teamName": "Australia U17", "from": 2000, "to": 2005 },
+      { "teamName": "Australia U20", "from": 2005, "to": 2007 },
+      { "teamName": "Panachaiki", "from": 2008, "to": 2008 },
+      { "teamName": "Whittlesea Zebras", "from": 2009, "to": 2009 },
+      { "teamName": "Brisbane Roar", "from": 2009, "to": 2012 },
+      { "team": "melbourne-victory-fc-2004", "from": 2012, "to": 2013 },
+      { "team": "AUS", "from": 2013, "to": 2017 },
+      { "team": "yokohama-f-marinos-1972", "from": 2017, "to": 2021 },
+      { "team": "celtic-1887", "from": 2021, "to": 2023 },
+      { "team": "tottenham-1882", "from": 2023, "to": 2025 },
+      { "team": "nottingham-forest-1865", "from": 2025, "to": 2025 },
+      { "team": "al-nassr-1955", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "AUS", "competition": "AFC Asian Cup", "season": "2015" },
+      { "team": "yokohama-f-marinos-1972", "competition": "J1 League", "season": "2019" },
+      { "team": "celtic-1887", "competition": "Scottish League Cup", "season": "2021/22" },
+      { "team": "celtic-1887", "competition": "Scottish Premiership", "season": "2021/22" },
+      { "team": "celtic-1887", "competition": "Scottish Cup", "season": "2022/23" },
+      { "team": "celtic-1887", "competition": "Scottish League Cup", "season": "2022/23" },
+      { "team": "celtic-1887", "competition": "Scottish Premiership", "season": "2022/23" },
+      { "team": "tottenham-1882", "competition": "UEFA Europa League", "season": "2024/25" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2849301" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ange_Postecoglou" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "reading",
+            "quote": "Postecoglou built on this strategy in his own coaching; however, his use of attacking full backs in a non-traditional inverted position differs from Puskás.",
+            "source": "https://en.wikipedia.org/wiki/Ange_Postecoglou"
+          }
+        ],
+        "id": 390,
+        "sources": [
+          { "reference": "Q2849301", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ange_Postecoglou", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles in Australia, Japan, and Scotland, plus an Asian Cup win with Australia."
+      },
+      "dnaCode": "OTU",
+      "id": 11257,
+      "lookPhotoDate": "2017",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Ange_Postecoglou_(cropped).jpg"
+    }
+  }
+}

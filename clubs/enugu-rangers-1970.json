@@ -1,0 +1,53 @@
+{
+  "name": "Enugu Rangers",
+  "fullName": "Enugu Rangers International Football Club",
+  "shortName": "ENU",
+  "country": "NGA",
+  "founded": "1970",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-fess", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1535290" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Enugum Carbonum",
+      "cloneShortName": "ENU",
+      "fictionalId": 1065,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1535290",
+      "id": 1932,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rangers_International_F.C.&oldid=1378098730",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rangers_International_F.C.&oldid=1378098730",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Enugum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

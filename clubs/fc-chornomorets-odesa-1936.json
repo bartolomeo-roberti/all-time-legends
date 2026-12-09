@@ -1,0 +1,56 @@
+{
+  "name": "FC Chornomorets Odesa",
+  "shortName": "CTS",
+  "country": "UKR",
+  "founded": "1936",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#567ec4",
+        "trim": "#567ec4",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and grey vertical stripes, grey trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#f8f8f8",
+        "pattern": "plain",
+        "trim": "#567ec4",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ukrainian Cup", "season": "1991/92" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q44296" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Odessa Pontica",
+      "cloneShortName": "PCA",
+      "fictionalId": 1753,
+      "foundedSource": "https://www.wikidata.org/wiki/Q44296",
+      "id": 2688,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Chornomorets_Odesa&oldid=1383436642",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Chornomorets_Odesa&oldid=1383436642",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Odessa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

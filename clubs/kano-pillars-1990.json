@@ -1,0 +1,50 @@
+{
+  "name": "Kano Pillars",
+  "fullName": "Kano Pillars FC",
+  "shortName": "PIL",
+  "country": "NGA",
+  "founded": "1990",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "quarterly", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#007819",
+        "pattern": "plain",
+        "trim": "#007819",
+        "shorts": "#007819",
+        "socks": "#007819",
+        "description": "green; green shorts, green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Canos Regalis",
+      "cloneShortName": "REL",
+      "fictionalId": 969,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1512917",
+      "id": 1804,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kano_Pillars_F.C.&oldid=1369982352",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kano_Pillars_F.C.&oldid=1369982352",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Canos",
+      "latinCitySource": "la-label"
+    }
+  }
+}

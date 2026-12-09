@@ -1,0 +1,53 @@
+{
+  "name": "Sepahan",
+  "shortName": "SEP",
+  "country": "IRN",
+  "founded": "1953",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f9f32d",
+        "pattern": "plain",
+        "trim": "#b3ae20",
+        "shorts": "#000000",
+        "socks": "#f9f32d",
+        "description": "yellow, gold trim; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Iranian Hazfi Cup", "season": "2023/24" },
+    { "competition": "Iranian Super Cup", "season": "2024/25" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gabae Artium",
+      "cloneShortName": "GAB",
+      "fictionalId": 1878,
+      "foundedSource": "https://www.wikidata.org/wiki/Q31660",
+      "id": 2822,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sepahan_S.C.&oldid=1383727098",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sepahan_S.C.&oldid=1383727098",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gabae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Waichiro Omura", "given": "Waichiro", "family": "Omura", "full": "Waichiro Omura" },
+  "born": "1933",
+  "nationality": "JPN",
+  "appearance": {
+    "height": 182,
+    "build": "athletic",
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Has a stern, focused expression even off the ball. Moves with a deliberate, grounded gait, projecting an air of authority."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1959,
+    "mainClub": "tanabe-mitsubishi-pharma-sc-1927",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "A commanding centre-back, Omura is a defensive rock known for his aerial prowess and tenacious tackling. His strength, positioning, and reading of the game make him a formidable opponent in one-on-one situations.",
+    "careerSummary": "Emerged at Tanabe Mitsubishi Pharma SC; domestic peak in late 1950s; early Japanese football pioneer.",
+    "nationalTeam": [
+      { "team": "JPN", "from": 1956, "to": 1956, "caps": 3, "goals": 0 },
+      { "team": "JPN", "from": 1957, "to": 1957, "caps": 0, "goals": 0 },
+      { "team": "JPN", "from": 1958, "to": 1958, "caps": 2, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2294938" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "OMA",
+      "hairText": "Salt and pepper, short, neatly combed",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 2450,
+      "player": {
+        "confidence": "high",
+        "national": [
+          { "apps": 5, "from": 1956, "goals": 0, "rows": 3, "team": "Japan", "to": 1958 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "tanabe-mitsubishi-pharma-sc-1927" }
+        ]
+      }
+    }
+  }
+}

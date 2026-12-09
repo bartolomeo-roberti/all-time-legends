@@ -1,0 +1,50 @@
+{
+  "name": "Deportes Ovalle",
+  "fullName": "Club de Deportes Ovalle",
+  "shortName": "OVA",
+  "country": "CHI",
+  "founded": "1963",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#237e6f",
+        "pattern": "plain",
+        "trim": "#237e6f",
+        "shorts": "#ffffff",
+        "socks": "#237e6f",
+        "description": "teal; white shorts, teal socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#339933",
+        "socks": "#ffffff",
+        "description": "white; green shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ovalla Florae",
+      "cloneShortName": "FLE",
+      "fictionalId": 1058,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3916745",
+      "id": 1923,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Ovalle&oldid=1367074776",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Ovalle&oldid=1367074776",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ovalla",
+      "latinCitySource": "latinized"
+    }
+  }
+}

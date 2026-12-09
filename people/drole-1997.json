@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Drolé", "given": "Jean Armel", "family": "Drolé", "full": "Jean Armel Drolé Boza" },
+  "born": "1997",
+  "nationality": "CIV",
+  "appearance": {
+    "height": 185,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "very-dark"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "juventus-1897",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Center forward known for his flair and goal-scoring ability; a rising star for Côte d'Ivoire in the early 2020s.",
+    "careerSummary": "Emerged at TP Mazembe; peak at Al-Hilal (2015-18); African Champions League winner.",
+    "career": [
+      { "season": "2015/16", "club": "a-c-perugia-calcio-1905", "apps": 23, "goals": 1 },
+      { "season": "2016/17", "club": "a-c-perugia-calcio-1905", "apps": 7, "goals": 0 },
+      { "season": "2017/18", "club": "antalyaspor-1966", "apps": 2, "goals": 2 },
+      { "season": "2017/18", "clubName": "Ümraniyespor", "apps": 19, "goals": 7 },
+      { "season": "2018/19", "club": "antalyaspor-1966", "apps": 20, "goals": 0 },
+      { "season": "2019/20", "club": "ud-las-palmas-1949", "apps": 6, "goals": 0 },
+      { "season": "2020/21", "club": "antalyaspor-1966", "apps": 2, "goals": 0 },
+      { "season": "2022", "clubName": "Doxa Katokopias F.C.", "apps": 3, "goals": 0 },
+      { "season": "2022/23", "clubName": "Alma Juventus Fano 1906", "apps": 24, "goals": 6 },
+      { "season": "2023/24", "club": "fc-botosani-2001", "apps": 12, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q28968118" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "DOL",
+      "id": 7814,
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "noHonours": true,
+        "stays": [
+          { "apps": 30, "club": "a-c-perugia-calcio-1905", "from": 2015, "goals": 1, "to": 2017 },
+          { "apps": 2, "club": "antalyaspor-1966", "from": 2017, "goals": 2, "to": 2017 },
+          { "apps": 21, "clubName": "Ümraniyespor", "from": 2017, "goals": 9, "to": 2018 },
+          { "apps": 22, "club": "antalyaspor-1966", "from": 2017, "goals": 0, "to": 2021 },
+          { "apps": 6, "club": "ud-las-palmas-1949", "from": 2019, "goals": 0, "to": 2020 },
+          { "apps": 10, "clubName": "Doxa Katokopias F.C.", "from": 2022, "goals": 0, "to": 2022 },
+          { "clubName": "Alma Juventus Fano 1906", "from": 2022, "to": 2023 },
+          { "apps": 12, "club": "fc-botosani-2001", "from": 2023, "goals": 1, "to": 2024 },
+          { "club": "ud-las-palmas-1949" }
+        ]
+      }
+    }
+  }
+}

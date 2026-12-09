@@ -1,0 +1,59 @@
+{
+  "name": "Union Saint-Gilloise",
+  "fullName": "Royale Union Saint-Gilloise",
+  "shortName": "USG",
+  "country": "BEL",
+  "founded": "1897",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffe000",
+        "pattern": "plain",
+        "trim": "#000055",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "yellow, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#b9e9ff",
+        "pattern": "plain",
+        "trim": "#00a8e0",
+        "shorts": "#00a8e0",
+        "socks": "#00a8e0",
+        "description": "light blue, turquoise trim; turquoise shorts, turquoise socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Challenger Pro League", "season": "2020/21" },
+    { "competition": "Belgian Cup", "season": "2023/24" },
+    { "competition": "Belgian Pro League", "season": "2024/25" },
+    { "competition": "Belgian Super Cup", "season": "2026/27" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q196160" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bruxellae Senatus",
+      "cloneShortName": "SUS",
+      "fictionalId": 31,
+      "foundedSource": "https://www.wikidata.org/wiki/Q196160",
+      "id": 72,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Royale_Union_Saint-Gilloise&oldid=1383973137",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Royale_Union_Saint-Gilloise&oldid=1383973137",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bruxellae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

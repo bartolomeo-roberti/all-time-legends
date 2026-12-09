@@ -1,0 +1,50 @@
+{
+  "name": "Söderhamns FF",
+  "fullName": "Söderhamns Fotbollsförening",
+  "shortName": "SDR",
+  "country": "SWE",
+  "founded": "1986",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#ffff00",
+        "description": "yellow; black shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Soderhamnum Scandiae",
+      "cloneShortName": "SOD",
+      "fictionalId": 1558,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1127659",
+      "id": 2456,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S%C3%B6derhamns_FF&oldid=1319379743",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S%C3%B6derhamns_FF&oldid=1319379743",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Soderhamnum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

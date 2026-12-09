@@ -1,0 +1,77 @@
+{
+  "name": { "known": "Nacho Trelles", "given": "Nacho", "family": "Trelles" },
+  "born": "1916",
+  "nationality": "MEX",
+  "appearance": { "beardStyle": "moustache" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 1, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Zacatepec", "from": 1950, "to": 1951 },
+      { "teamName": "Club Deportivo Marte", "from": 1953, "to": 1954 },
+      { "teamName": "Zacatepec", "from": 1954, "to": 1958 },
+      { "team": "club-america-1916", "from": 1958, "to": 1960 },
+      { "team": "MEX", "from": 1960, "to": 1969 },
+      { "team": "toluca-fc-1917", "from": 1966, "to": 1972 },
+      { "team": "puebla-f-c-1944", "from": 1972, "to": 1975 },
+      { "team": "MEX", "from": 1975, "to": 1975 },
+      { "team": "cruz-azul-1927", "from": 1976, "to": 1982 },
+      { "team": "atlante-1916", "from": 1983, "to": 1985 },
+      { "teamName": "UDG", "from": 1986, "to": 1989 },
+      { "team": "puebla-f-c-1944", "from": 1990, "to": 1991 }
+    ],
+    "honours": [
+      { "team": "club-america-1916", "competition": "Liga MX", "season": "1957/58" },
+      { "team": "MEX", "competition": "CONCACAF Gold Cup", "season": "1965" },
+      { "team": "toluca-fc-1917", "competition": "Liga MX", "season": "1966/67" },
+      { "team": "MEX", "competition": "Football at the Pan American Games", "season": "1967" },
+      { "team": "toluca-fc-1917", "competition": "Liga MX", "season": "1967/68" },
+      { "team": "toluca-fc-1917", "competition": "CONCACAF Champions Cup", "season": "1968" },
+      { "team": "cruz-azul-1927", "competition": "Liga MX", "season": "1978/79" },
+      { "team": "cruz-azul-1927", "competition": "Liga MX", "season": "1979/80" },
+      { "team": "atlante-1916", "competition": "CONCACAF Champions Cup", "season": "1983" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q653562" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Nacho_Trelles" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His teams were repeatedly successful over decades, including Mexico in 117 matches, which suggests strong control and structure even if the record does not highlight strict disciplinary traits directly.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He guided Mexico to three World Cups and won back-to-back league titles with different clubs, showing good match and opposition management, but not the elite in-game tactical reputation of the very best managers.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His long career produced many titles, but the record emphasizes first-team success at senior clubs rather than a clear pattern of bringing through young players into stars.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won seven Mexican league titles and 22 official titles overall, often sustaining success across Zacatepec, Toluca, and Cruz Azul over long reigns.",
+            "source": "editor"
+          }
+        ],
+        "id": 635,
+        "sources": [
+          { "reference": "Q653562", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Nacho_Trelles", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Mexican Primera División titles and CONCACAF Champions' Cups, along with leading Mexico to a Gold Cup victory and a Pan American Games gold medal."
+      },
+      "dnaCode": "NHC",
+      "id": 11423,
+      "lookPhotoDate": "1961-04-18",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Ignacio_Trelles_trainer_Mexico_(18_april_1961),_Bestanddeelnr_912-3644_(cropped).jpg"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "FC Urartu",
+  "fullName": "Football Club Urartu",
+  "shortName": "URA",
+  "country": "ARM",
+  "founded": "1992",
+  "colours": { "primary": "#ec7820", "secondary": "#8054c0" },
+  "crest": { "partition": "per-bend", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f4a601",
+        "pattern": "plain",
+        "trim": "#f8a801",
+        "shorts": "#ffad01",
+        "socks": "#ffad01",
+        "description": "amber; amber shorts, amber socks"
+      },
+      "away": {
+        "shirt": "#54a5f6",
+        "pattern": "plain",
+        "trim": "#6eb5fc",
+        "shorts": "#80bfff",
+        "socks": "#80bfff",
+        "description": "sky blue; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Erivanum Noctilucum",
+      "cloneShortName": "NCT",
+      "fictionalId": 1072,
+      "foundedSource": "https://www.wikidata.org/wiki/Q757253",
+      "id": 1939,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Urartu&oldid=1383710886",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Urartu&oldid=1383710886",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Erivanum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

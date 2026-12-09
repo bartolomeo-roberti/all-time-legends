@@ -1,0 +1,62 @@
+{
+  "name": "Al Mokawloon Al Arab SC",
+  "fullName": "Al Mokawloon Al Arab Sporting Club",
+  "shortName": "AMA",
+  "country": "EGY",
+  "founded": "1973",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffea00",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "African Cup Winners' Cup", "season": "1982" },
+    { "competition": "Egyptian Premier League", "season": "1982/83" },
+    { "competition": "African Cup Winners' Cup", "season": "1983" },
+    { "competition": "Egypt Cup", "season": "1994/95" },
+    { "competition": "Egypt Cup", "season": "2004" },
+    { "competition": "Egyptian Super Cup", "season": "2004/05" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2073915" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cairus Papyri",
+      "cloneShortName": "CBW",
+      "fictionalId": 1229,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2073915",
+      "id": 2106,
+      "kits": {
+        "away": {
+          "source": "https://ar.wikipedia.org/w/index.php?title=%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D9%88%D9%86_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8&oldid=76029107",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ar.wikipedia.org/w/index.php?title=%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D9%88%D9%86_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8&oldid=76029107",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cairus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

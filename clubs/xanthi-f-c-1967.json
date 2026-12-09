@@ -1,0 +1,57 @@
+{
+  "name": "Xanthi F.C.",
+  "fullName": "Xanthi Football Club",
+  "shortName": "XFC",
+  "country": "GRE",
+  "founded": "1967",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League (Greece)", "season": "1988/89" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q750437" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Xanthe Aurea",
+      "cloneShortName": "XAN",
+      "fictionalId": 479,
+      "foundedSource": "https://www.wikidata.org/wiki/Q750437",
+      "id": 732,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Xanthi_F.C.&oldid=1381186885",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Xanthi_F.C.&oldid=1381186885",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shirt", "shorts", "socks"]
+        }
+      },
+      "latinCity": "Xanthe",
+      "latinCitySource": "la-label"
+    }
+  }
+}

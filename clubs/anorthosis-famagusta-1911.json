@@ -1,0 +1,63 @@
+{
+  "name": "Anorthosis Famagusta",
+  "shortName": "ANO",
+  "country": "CYP",
+  "founded": "1911",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white and blue vertical stripes, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#2f2f2f",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark grey, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Cypriot Cup", "season": "2001/02" },
+    { "competition": "Cypriot Cup", "season": "2002/03" },
+    { "competition": "Cypriot First Division", "season": "2004/05" },
+    { "competition": "Cypriot Cup", "season": "2006/07" },
+    { "competition": "Cypriot Super Cup", "season": "2007" },
+    { "competition": "Cypriot First Division", "season": "2007/08" },
+    { "competition": "Cypriot Cup", "season": "2020/21" },
+    { "competition": "Scottish Championship", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q141688" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Larnaca Salinae",
+      "cloneShortName": "LAR",
+      "fictionalId": 928,
+      "foundedSource": "https://www.wikidata.org/wiki/Q141688",
+      "id": 1746,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Anorthosis_Famagusta_FC&oldid=1381778783",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Anorthosis_Famagusta_FC&oldid=1381778783",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Larnaca",
+      "latinCitySource": "latinized"
+    }
+  }
+}

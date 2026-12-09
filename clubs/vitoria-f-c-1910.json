@@ -1,0 +1,51 @@
+{
+  "name": "Vitória F.C.",
+  "fullName": "Vitória Futebol Clube",
+  "shortName": "VIT",
+  "country": "POR",
+  "founded": "1910",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#85b39c",
+        "trim": "#006030",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and grey vertical stripes, dark green trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#fff8dc",
+        "pattern": "plain",
+        "trim": "#006030",
+        "shorts": "#006030",
+        "socks": "#006030",
+        "description": "white, dark green trim; dark green shorts, dark green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caetobriga Salubris",
+      "cloneShortName": "SAS",
+      "fictionalId": 381,
+      "foundedSource": "https://www.wikidata.org/wiki/Q208585",
+      "id": 599,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vit%C3%B3ria_F.C.&oldid=1376324577",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vit%C3%B3ria_F.C.&oldid=1376324577",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caetobriga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

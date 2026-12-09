@@ -1,0 +1,57 @@
+{
+  "name": { "known": "Ernesto Fígoli", "given": "Ernesto", "family": "Fígoli" },
+  "born": "1888",
+  "nationality": "URU",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 1, "reading": 0, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "URU", "from": 1920, "to": 1922 },
+      { "team": "URU", "from": 1924, "to": 1924 },
+      { "team": "URU", "from": 1926, "to": 1926 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4483455" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ernesto_Fígoli" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Uruguay under Fígoli stayed highly consistent across his spells, including a 9-match run in 1920–1922 with five wins, one draw, and only three losses.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "His 1926 team beat Chile, Argentina, Bolivia, and Paraguay in the final round, showing strong tournament adjustment even though the available record does not show specific in-match tactical changes.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He was Uruguay’s coach at the 1920 South American Championship and in 1922, but the record provided shows no clear evidence of him introducing a stream of young first-team regulars himself.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Uruguay to South American Championship titles in 1920 and 1926, which is elite-level success with a national squad in a fiercely competitive era.",
+            "source": "editor"
+          }
+        ],
+        "id": 514,
+        "sources": [
+          { "reference": "Q4483455", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ernesto_Fígoli", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Copa América titles with Uruguay in 1920 and 1926, establishing early dominance in South American football."
+      },
+      "dnaCode": "EFI",
+      "id": 11337,
+      "lookPhotoDate": "1928-06-13",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Ernesto_F%C3%ADgoli_(1928).jpg"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Satellite FC",
+  "shortName": "SAQ",
+  "country": "GUI",
+  "founded": "2000",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "yellow; blue shorts, blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2490247" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Conacria Nigritarum",
+      "cloneShortName": "CNR",
+      "fictionalId": 1788,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2490247",
+      "id": 2723,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Satellite_FC&oldid=1384617114",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Conacria",
+      "latinCitySource": "latinized"
+    }
+  }
+}

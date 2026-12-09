@@ -1,0 +1,61 @@
+{
+  "name": { "known": "Joe Fagan", "given": "Joe", "family": "Fagan" },
+  "born": "1921",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 213,
+    "formation": "4-4-2",
+    "characteristics": { "discipline": 0, "reading": 1, "developing": 2, "motivating": 2 },
+    "spells": [
+      { "teamName": "Nelson", "from": 1951, "to": 1953 },
+      { "team": "liverpool-1892", "from": 1983, "to": 1985 }
+    ],
+    "honours": [
+      { "team": "liverpool-1892", "competition": "EFL Cup", "season": "1983/84" },
+      { "team": "liverpool-1892", "competition": "Football League First Division", "season": "1983/84" },
+      { "team": "liverpool-1892", "competition": "UEFA Champions League", "season": "1983/84" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q348271" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Joe_Fagan" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His Liverpool teams were noted for being well-drilled and controlled, and his boot-room background under Shankly and Paisley points to a highly organized dressing room.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He guided Liverpool through a treble-winning 1983-84 campaign, but the available record does not show the kind of long, publicly documented in-game tactical improvisation that marks the very greatest readers of matches.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "Paolo, 2026-12-02, on G90f's table of the great coaches whose famous trait sat under their top value: \"Raise them to tie\". His famous trait, developing, ties his top value.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Liverpool to the 1983-84 league title, European Cup, and League Cup in his first season in charge, a treble that shows strong ability to lift elite players to peak results.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "Fagan generally preferred a 4-4-2 formation.",
+        "formationSource": "https://thefalse9.com/2018/06/liverpool-1983-84-joe-fagan-tactics.html",
+        "id": 136,
+        "sources": [
+          { "reference": "Q348271", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Joe_Fagan", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the European Cup and the Football League First Division with Liverpool in his brief but highly successful tenure."
+      },
+      "dnaCode": "FAA",
+      "id": 11093
+    }
+  }
+}

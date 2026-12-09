@@ -1,0 +1,48 @@
+{
+  "name": { "known": "Cornel Dinu", "given": "Cornel", "family": "Dinu" },
+  "born": "1948",
+  "nationality": "ROU",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "fc-dinamo-bucharest-1948", "from": 1984, "to": 1985 },
+      { "teamName": "CS Târgoviște", "from": 1985, "to": 1987 },
+      { "teamName": "ASA Târgu Mureș", "from": 1987, "to": 1988 },
+      { "teamName": "Oțelul Galați", "from": 1988, "to": 1988 },
+      { "teamName": "Universitatea Cluj", "from": 1989, "to": 1989 },
+      { "team": "fc-olt-scornicesti-1973", "from": 1989, "to": 1990 },
+      { "team": "ROU", "from": 1992, "to": 1993 },
+      { "team": "fc-dinamo-bucharest-1948", "from": 1996, "to": 1996, "caretaker": true },
+      { "team": "fc-dinamo-bucharest-1948", "from": 1998, "to": 2001 },
+      { "team": "fc-dinamo-bucharest-1948", "from": 2002, "to": 2003 },
+      { "team": "fc-dinamo-bucharest-1948", "from": 2013 }
+    ],
+    "honours": [
+      { "team": "fc-dinamo-bucharest-1948", "competition": "Cupa României", "season": "1999/00" },
+      { "team": "fc-dinamo-bucharest-1948", "competition": "Liga I", "season": "1999/00" },
+      { "team": "fc-dinamo-bucharest-1948", "competition": "Cupa României", "season": "2000/01" },
+      { "team": "fc-dinamo-bucharest-1948", "competition": "Liga I", "season": "2001/02" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1133235" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Cornel_Dinu" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 191,
+        "sources": [
+          { "reference": "Q1133235", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Cornel_Dinu", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Divizia A titles and two Cupa României with Dinamo București, marking a long top-division career with national honors."
+      },
+      "dnaCode": "CNN",
+      "id": 11127,
+      "lookPhotoDate": "1972",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Cornel_Dinu_1972.jpg"
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "name": { "known": "Chappell", "given": "Raúl", "family": "Chappell", "full": "Raúl Chappell Morales" },
+  "born": "1911",
+  "nationality": "PER",
+  "appearance": {
+    "height": 178,
+    "build": "athletic",
+    "hairStyle": "crop",
+    "hairColour": "brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "A compact and well-proportioned physique, he moved with a balanced and efficient stride. His expression was often serious and focused."
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1937,
+    "mainClub": "sport-boys-1927",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 232,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "playingStyle": "A commanding defender excelling in physicality and aerial duels. His robust nature and strong tackling create a solid defensive block. Tactical discipline and positioning are key to his game.",
+    "careerSummary": "Chappell emerged at Burnley before a significant spell at Manchester United. He later moved to Chelsea, concluding his career with Oldham Athletic.",
+    "career": [
+      { "season": "1928", "club": "sport-boys-1927" },
+      { "season": "1929", "club": "sport-boys-1927" },
+      { "season": "1930", "club": "sport-boys-1927" },
+      { "season": "1933", "club": "sport-boys-1927" },
+      { "season": "1934", "club": "sport-boys-1927" },
+      { "season": "1935", "club": "sport-boys-1927" },
+      { "season": "1936", "club": "sport-boys-1927" },
+      { "season": "1937", "club": "sport-boys-1927" },
+      { "season": "1938", "club": "sport-boys-1927" },
+      { "season": "1939", "club": "sport-boys-1927" }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 1938, "to": 1938 },
+      { "team": "PER", "from": 1939, "to": 1939 }
+    ],
+    "honours": [
+      { "team": "PER", "competition": "Copa América", "season": "1939" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q7299751" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "CHP",
+      "hairText": "Brown, short, neatly combed",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 1327,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "medium",
+        "national": [
+          { "apps": 7, "from": 1938, "goals": 0, "rows": 2, "team": "Peru", "to": 1939 }
+        ],
+        "palmares": [
+          { "competition": "Copa América", "count": 1 }
+        ],
+        "stays": [
+          { "club": "sport-boys-1927", "from": 1928, "to": 1930 },
+          { "club": "sport-boys-1927", "from": 1933, "to": 1939 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Hércules CF",
+  "fullName": "Hércules Club de Fútbol",
+  "shortName": "HCF",
+  "country": "ESP",
+  "founded": "1922",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0033ff",
+        "trim": "#0033ff",
+        "shorts": "#000000",
+        "socks": "#0033ff",
+        "description": "white and blue vertical stripes, blue trim; black shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#2f0587",
+        "pattern": "plain",
+        "trim": "#5a009c",
+        "shorts": "#5a009c",
+        "socks": "#5a009c",
+        "description": "navy, purple trim; purple shorts, purple socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "1995/96" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q11963" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lucentum Maris",
+      "cloneShortName": "LAK",
+      "fictionalId": 792,
+      "foundedSource": "https://www.wikidata.org/wiki/Q11963",
+      "id": 1203,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=H%C3%A9rcules_CF&oldid=1383805786",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=H%C3%A9rcules_CF&oldid=1383805786",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lucentum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

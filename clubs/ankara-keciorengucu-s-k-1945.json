@@ -1,0 +1,50 @@
+{
+  "name": "Ankara Keçiörengücü S.K.",
+  "fullName": "Ankara Keçiörengücü Spor Kulübü",
+  "shortName": "AKS",
+  "country": "TUR",
+  "founded": "1945",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff1112",
+        "pattern": "plain",
+        "trim": "#f70e0f",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ancyra Caprina",
+      "cloneShortName": "CPR",
+      "fictionalId": 780,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1536956",
+      "id": 1181,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ankara_Ke%C3%A7i%C3%B6reng%C3%BCc%C3%BC_S.K.&oldid=1383738903",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ankara_Ke%C3%A7i%C3%B6reng%C3%BCc%C3%BC_S.K.&oldid=1383738903",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ancyra",
+      "latinCitySource": "la-label"
+    }
+  }
+}

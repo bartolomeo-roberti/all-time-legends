@@ -1,0 +1,54 @@
+{
+  "name": "S.C. Olhanense",
+  "shortName": "OLH",
+  "country": "POR",
+  "founded": "1912",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f00000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q621259" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Olhaum Piscatorum",
+      "cloneShortName": "OLH",
+      "fictionalId": 1817,
+      "foundedSource": "https://www.wikidata.org/wiki/Q621259",
+      "id": 2752,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.C._Olhanense&oldid=1380118398",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts", "socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.C._Olhanense&oldid=1380118398",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Olhaum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

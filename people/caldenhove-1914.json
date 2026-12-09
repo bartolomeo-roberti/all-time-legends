@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Caldenhove", "given": "Bertus", "family": "Caldenhove", "full": "Bernardus Joannes Caldenhove" },
+  "born": "1914",
+  "nationality": "NED",
+  "appearance": {
+    "height": 175,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1938,
+    "mainClub": "afc-dws-1909",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CDF known for physical marking and aerial dominance; 1910s Dutch defensive anchor.",
+    "careerSummary": "Emerged at Flamengo; peak at Vasco da Gama (1930s); celebrated as a stalwart defender in Brazilian football.",
+    "career": [
+      { "season": "1934/35", "club": "afc-dws-1909" },
+      { "season": "1935/36", "club": "afc-dws-1909" },
+      { "season": "1936/37", "club": "afc-dws-1909" },
+      { "season": "1937/38", "club": "afc-dws-1909" },
+      { "season": "1938/39", "club": "afc-dws-1909" },
+      { "season": "1939/40", "club": "afc-dws-1909" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1935, "to": 1935 },
+      { "team": "NED", "from": 1936, "to": 1936 },
+      { "team": "NED", "from": 1937, "to": 1937 },
+      { "team": "NED", "from": 1938, "to": 1938 },
+      { "team": "NED", "from": 1939, "to": 1939 },
+      { "team": "NED", "from": 1940, "to": 1940 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q828683" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "CDV",
+      "id": 8748,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 25, "from": 1935, "goals": 0, "rows": 6, "team": "Netherlands", "to": 1940 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "afc-dws-1909", "from": 1934, "to": 1940 }
+        ]
+      }
+    }
+  }
+}

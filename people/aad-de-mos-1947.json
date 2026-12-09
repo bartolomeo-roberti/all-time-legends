@@ -1,0 +1,56 @@
+{
+  "name": { "known": "Aad de Mos", "given": "Aad", "family": "de Mos" },
+  "born": "1947",
+  "nationality": "NED",
+  "appearance": { "hairStyle": "crop", "hairColour": "blond", "beardStyle": "none", "skinTone": "very-light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "afc-ajax-1900", "from": 1981, "to": 1981, "caretaker": true },
+      { "team": "afc-ajax-1900", "from": 1982, "to": 1985 },
+      { "team": "kv-mechelen-1904", "from": 1986, "to": 1989 },
+      { "team": "r-s-c-anderlecht-1908", "from": 1989, "to": 1992 },
+      { "team": "psv-eindhoven-1913", "from": 1993, "to": 1994 },
+      { "team": "werder-bremen-1899", "from": 1995, "to": 1996 },
+      { "team": "standard-liege-1898", "from": 1997, "to": 1998 },
+      { "team": "sporting-de-gijon-1905", "from": 1998, "to": 1999 },
+      { "teamName": "Urawa Red Diamonds", "from": 1999, "to": 1999 },
+      { "team": "kv-mechelen-1904", "from": 2000, "to": 2002 },
+      { "team": "al-hilal-club-1957", "from": 2003, "to": 2004 },
+      { "team": "UAE", "from": 2004, "to": 2005 },
+      { "team": "sbv-vitesse-1892", "from": 2006, "to": 2008 },
+      { "teamName": "Kavala", "from": 2009, "to": 2010 },
+      { "team": "sparta-rotterdam-1888", "from": 2010, "to": 2010 }
+    ],
+    "honours": [
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "1982/83" },
+      { "team": "afc-ajax-1900", "competition": "KNVB Cup", "season": "1982/83" },
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "1984/85" },
+      { "team": "kv-mechelen-1904", "competition": "Belgian Cup", "season": "1986/87" },
+      { "team": "kv-mechelen-1904", "competition": "UEFA Cup Winners' Cup", "season": "1987/88" },
+      { "team": "kv-mechelen-1904", "competition": "Belgian Pro League", "season": "1988/89" },
+      { "team": "kv-mechelen-1904", "competition": "UEFA Super Cup", "season": "1988/89" },
+      { "team": "r-s-c-anderlecht-1908", "competition": "Belgian Pro League", "season": "1990/91" },
+      { "team": "kv-mechelen-1904", "competition": "Belgian Second Division", "season": "2001/02" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q300778" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Aad_de_Mos" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 405,
+        "sources": [
+          { "reference": "Q300778", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Aad_de_Mos", "type": "wikipedia" }
+        ],
+        "starsReason": "Aad de Mos had a long top-division career with multiple league titles in the Netherlands and Belgium, including the Eredivisie with Ajax and the Belgian First Division with Mechelen and Anderlecht, as well as winning the European Cup Winners' Cup with Mechelen."
+      },
+      "dnaCode": "SAD",
+      "id": 11266,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Aad-de-mos.jpg"
+    }
+  }
+}

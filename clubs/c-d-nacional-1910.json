@@ -1,0 +1,51 @@
+{
+  "name": "C.D. Nacional",
+  "fullName": "Clube Desportivo Nacional",
+  "shortName": "CDN",
+  "country": "POR",
+  "founded": "1910",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffe000",
+        "pattern": "plain",
+        "trim": "#ffe000",
+        "shorts": "#ffe000",
+        "socks": "#ffe000",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Funchalum Vineti",
+      "cloneShortName": "VII",
+      "fictionalId": 555,
+      "foundedSource": "https://www.wikidata.org/wiki/Q216459",
+      "id": 840,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Nacional&oldid=1378621856",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Nacional&oldid=1378621856",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Funchalum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

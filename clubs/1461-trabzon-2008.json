@@ -1,0 +1,53 @@
+{
+  "name": "1461 Trabzon",
+  "shortName": "TRB",
+  "country": "TUR",
+  "founded": "2008",
+  "colours": { "primary": "#88282e", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "porta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#51b0ff",
+        "pattern": "plain",
+        "trim": "#8acbff",
+        "shorts": "#51b0ff",
+        "socks": "#51b0ff",
+        "description": "sky blue; sky blue shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#4ebeda",
+        "pattern": "stripes",
+        "patternColour": "#8d0329",
+        "trim": "#6c0220",
+        "shorts": "#6c0220",
+        "socks": "#6c0220",
+        "description": "turquoise and dark red vertical stripes, maroon trim; maroon shorts, maroon socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q189847" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Trapezus Antiqua",
+      "cloneShortName": "TRP",
+      "fictionalId": 1535,
+      "foundedSource": "https://www.wikidata.org/wiki/Q189847",
+      "id": 2433,
+      "kits": {
+        "away": {
+          "source": "https://tr.wikipedia.org/w/index.php?title=1461_Trabzon&oldid=37790403",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://tr.wikipedia.org/w/index.php?title=1461_Trabzon&oldid=37790403",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Trapezus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

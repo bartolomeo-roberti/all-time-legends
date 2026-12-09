@@ -1,0 +1,50 @@
+{
+  "name": "Sportfreunde Oestrich-Iserlohn",
+  "shortName": "SOI",
+  "country": "GER",
+  "founded": "2012",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iserlohnum Chalybis",
+      "cloneShortName": "CHL",
+      "fictionalId": 541,
+      "foundedSource": "https://www.wikidata.org/wiki/Q874663",
+      "id": 819,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Iserlohn_46%2F49&oldid=1264358165",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Iserlohn_46%2F49&oldid=1264358165",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iserlohnum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

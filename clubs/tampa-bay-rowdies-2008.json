@@ -1,0 +1,52 @@
+{
+  "name": "Tampa Bay Rowdies",
+  "shortName": "TAB",
+  "country": "USA",
+  "founded": "2008",
+  "colours": { "primary": "#50b04a", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#289728",
+        "shorts": "#ffffff",
+        "socks": "#009900",
+        "description": "white, green trim; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#009900",
+        "pattern": "plain",
+        "trim": "#ffcc00",
+        "shorts": "#009900",
+        "socks": "#009900",
+        "description": "green, yellow trim; green shorts, green socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1046445" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tampa Solaris",
+      "cloneShortName": "TMP",
+      "fictionalId": 1820,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1046445",
+      "id": 2755,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tampa_Bay_Rowdies&oldid=1382923579",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tampa_Bay_Rowdies&oldid=1382923579",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tampa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

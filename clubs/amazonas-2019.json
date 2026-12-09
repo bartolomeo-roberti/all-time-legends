@@ -1,0 +1,53 @@
+{
+  "name": "Amazonas",
+  "fullName": "Amazonas Futebol Clube",
+  "shortName": "AMZ",
+  "country": "BRA",
+  "founded": "2019",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffd800",
+        "pattern": "plain",
+        "trim": "#ffd800",
+        "shorts": "#ffdd00",
+        "socks": "#ffdd00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q86729529" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Manaus Oleagineum",
+      "cloneShortName": "OLG",
+      "fictionalId": 929,
+      "foundedSource": "https://en.wikipedia.org/w/index.php?title=Amazonas_Futebol_Clube&oldid=1381087238",
+      "id": 1747,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Amazonas_Futebol_Clube&oldid=1381087238",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Amazonas_Futebol_Clube&oldid=1381087238",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Manaus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

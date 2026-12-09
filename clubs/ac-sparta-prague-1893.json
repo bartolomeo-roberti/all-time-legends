@@ -1,0 +1,103 @@
+{
+  "name": "AC Sparta Prague",
+  "shortName": "SPA",
+  "country": "CZE",
+  "founded": "1893",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#8a1014",
+        "pattern": "plain",
+        "trim": "#0a0a0a",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "dark red, black trim; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f5f5f5",
+        "shorts": "#ffffff",
+        "socks": "#8a1014",
+        "description": "white; white shorts, dark red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czechoslovak First League", "season": "1931/32" },
+    { "competition": "Mitropa Cup", "season": "1935" },
+    { "competition": "Czechoslovak First League", "season": "1935/36" },
+    { "competition": "Czechoslovak First League", "season": "1938/39" },
+    { "competition": "Czechoslovak First League", "season": "1943/44" },
+    { "competition": "Czechoslovak Cup", "season": "1963/64" },
+    { "competition": "Czechoslovak Cup", "season": "1964" },
+    { "competition": "Mitropa Cup", "season": "1964" },
+    { "competition": "Czechoslovak First League", "season": "1964/65" },
+    { "competition": "Czechoslovak First League", "season": "1966/67" },
+    { "competition": "Czechoslovak Cup", "season": "1983/84" },
+    { "competition": "Czechoslovak First League", "season": "1983/84" },
+    { "competition": "Czechoslovak First League", "season": "1984/85" },
+    { "competition": "Czechoslovak First League", "season": "1986/87" },
+    { "competition": "Czechoslovak Cup", "season": "1987/88" },
+    { "competition": "Czechoslovak First League", "season": "1987/88" },
+    { "competition": "Czechoslovak Cup", "season": "1988/89" },
+    { "competition": "Czechoslovak First League", "season": "1988/89" },
+    { "competition": "Czechoslovak Cup", "season": "1989/90" },
+    { "competition": "Czechoslovak First League", "season": "1989/90" },
+    { "competition": "Czechoslovak First League", "season": "1990/91" },
+    { "competition": "Czechoslovak Cup", "season": "1991/92" },
+    { "competition": "Czechoslovak First League", "season": "1992/93" },
+    { "competition": "Czech First League", "season": "1993/94" },
+    { "competition": "Czech First League", "season": "1994/95" },
+    { "competition": "Czech Cup", "season": "1995/96" },
+    { "competition": "Czech First League", "season": "1996/97" },
+    { "competition": "Czech First League", "season": "1997/98" },
+    { "competition": "Chinese Jia-A League", "season": "1998" },
+    { "competition": "Czech First League", "season": "1998/99" },
+    { "competition": "Czech First League", "season": "1999/00" },
+    { "competition": "Czech First League", "season": "2000/01" },
+    { "competition": "Czech First League", "season": "2002/03" },
+    { "competition": "Czech Cup", "season": "2003/04" },
+    { "competition": "Czech Cup", "season": "2004/05" },
+    { "competition": "Czech First League", "season": "2004/05" },
+    { "competition": "Czech Cup", "season": "2005/06" },
+    { "competition": "Czech Cup", "season": "2006/07" },
+    { "competition": "Czech First League", "season": "2006/07" },
+    { "competition": "Czech Cup", "season": "2007/08" },
+    { "competition": "Czech First League", "season": "2009/10" },
+    { "competition": "Czech Supercup", "season": "2010/11" },
+    { "competition": "Czech Cup", "season": "2013/14" },
+    { "competition": "Czech First League", "season": "2013/14" },
+    { "competition": "Czech Supercup", "season": "2014/15" },
+    { "competition": "Czech Cup", "season": "2019/20" },
+    { "competition": "Czech First League", "season": "2022/23" },
+    { "competition": "Czech Cup", "season": "2023/24" },
+    { "competition": "Czech First League", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q193481" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Praga Artium",
+      "cloneShortName": "ARU",
+      "fictionalId": 401,
+      "foundedSource": "https://www.wikidata.org/wiki/Q193481",
+      "id": 623,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Sparta_Prague&oldid=1383746347",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Sparta_Prague&oldid=1383746347",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Praga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

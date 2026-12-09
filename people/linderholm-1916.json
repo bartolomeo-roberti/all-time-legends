@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Linderholm", "given": "Arne", "family": "Linderholm", "full": "Arne Linderholm" },
+  "born": "1916",
+  "nationality": "SWE",
+  "appearance": { "height": 179, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1941,
+    "mainClub": "ik-sleipner-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "Center forward known for his clinical finishing and goal-scoring instincts; a standout striker in Sweden's pre-WWII attack.",
+    "careerSummary": "Broke out at IK Sleipner; prolific scorer in 1930s Sweden; faded after brief peak.",
+    "career": [
+      { "season": "1937/38", "club": "ik-sleipner-1903" },
+      { "season": "1938/39", "club": "ik-sleipner-1903" },
+      { "season": "1939/40", "club": "ik-sleipner-1903" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1938, "to": 1938 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q692627" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "LHL",
+      "id": 8815,
+      "lookPhotoDate": "1943",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Arne_%22Monka%22_Linderholm,_IK_Sleipner_1943_(cropped).jpg",
+      "player": {
+        "careerSources": ["period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 5, "from": 1938, "goals": 0, "rows": 1, "team": "Sweden", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "ik-sleipner-1903", "from": 1937, "to": 1940 }
+        ]
+      }
+    }
+  }
+}

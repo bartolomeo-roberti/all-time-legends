@@ -1,0 +1,51 @@
+{
+  "name": "RCD Espanyol Femenino",
+  "fullName": "Reial Club Deportiu Espanyol Femenino",
+  "shortName": "SPN",
+  "country": "ESP",
+  "founded": "1970",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "hasta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#0079ff",
+        "socks": "#ffffff",
+        "description": "blue and white vertical stripes, white trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#f2f7f0",
+        "pattern": "plain",
+        "trim": "#003457",
+        "shorts": "#003457",
+        "socks": "#f32d43",
+        "description": "white, dark blue trim; dark blue shorts, magenta socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barcino Togata",
+      "cloneShortName": "TOA",
+      "fictionalId": 1532,
+      "foundedSource": "https://www.wikidata.org/wiki/Q592748",
+      "id": 2430,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RCD_Espanyol_Femen%C3%AD&oldid=1375502509",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RCD_Espanyol_Femen%C3%AD&oldid=1375502509",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barcino",
+      "latinCitySource": "la-label"
+    }
+  }
+}

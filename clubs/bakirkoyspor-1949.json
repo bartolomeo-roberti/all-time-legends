@@ -1,0 +1,50 @@
+{
+  "name": "Bakırköyspor",
+  "shortName": "BAK",
+  "country": "TUR",
+  "founded": "1949",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#808080",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "grey, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#009f00",
+        "trim": "#009f00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and green vertical stripes, green trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Constantinopolis Hippodromi",
+      "cloneShortName": "HIP",
+      "fictionalId": 819,
+      "foundedSource": "https://www.wikidata.org/wiki/Q804557",
+      "id": 1243,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bak%C4%B1rk%C3%B6yspor&oldid=1356059732",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bak%C4%B1rk%C3%B6yspor&oldid=1356059732",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Constantinopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

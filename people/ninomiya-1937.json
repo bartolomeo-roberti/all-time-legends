@@ -1,0 +1,159 @@
+{
+  "name": { "known": "Ninomiya", "given": "Hiroshi", "family": "Ninomiya", "full": "Hiroshi Ninomiya" },
+  "born": "1937",
+  "nationality": "JPN",
+  "appearance": {
+    "height": 170,
+    "build": "slight",
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "He possesses a slight, almost wiry frame that belies his agility. His posture is often low and balanced, allowing for quick changes in direction."
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1963,
+    "mainClub": "urawa-red-diamonds-1950",
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "playingStyle": "A dazzling forward with exceptional dribbling and flair, Ninomiya weaves past defenders with ease. His ability to create something out of nothing made him a standout player.",
+    "careerSummary": "Ninomiya emerged as a prodigious talent in Japanese football, captivating audiences with his mesmerizing dribbling and creative play. He starred for Urawa Red Diamonds and the national team, leading them to international success and becoming a legend.",
+    "career": [
+      { "season": "1959", "club": "urawa-red-diamonds-1950" },
+      { "season": "1960", "club": "urawa-red-diamonds-1950" },
+      { "season": "1961", "club": "urawa-red-diamonds-1950" },
+      { "season": "1962", "club": "urawa-red-diamonds-1950" },
+      { "season": "1963", "club": "urawa-red-diamonds-1950" },
+      { "season": "1964", "club": "urawa-red-diamonds-1950" },
+      { "season": "1965", "club": "urawa-red-diamonds-1950" },
+      { "season": "1966", "club": "urawa-red-diamonds-1950" },
+      { "season": "1967", "club": "urawa-red-diamonds-1950" },
+      { "season": "1968", "club": "urawa-red-diamonds-1950" }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 1958, "to": 1958, "caps": 2, "goals": 0 },
+      { "team": "JPN", "from": 1959, "to": 1959, "caps": 9, "goals": 9 },
+      { "team": "JPN", "from": 1960, "to": 1960, "caps": 0, "goals": 0 },
+      { "team": "JPN", "from": 1961, "to": 1961, "caps": 1, "goals": 0 }
+    ],
+    "awards": [
+      { "name": "Japan Football Hall of Fame", "season": "2015" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2535706" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "NIN",
+      "hairText": "Black, short, slightly receding",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 2500,
+      "player": {
+        "awards": [
+          { "source": "wikipedia" }
+        ],
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "high",
+        "national": [
+          { "apps": 12, "from": 1958, "goals": 9, "rows": 4, "team": "Japan", "to": 1961 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 45, "club": "urawa-red-diamonds-1950", "from": 1959, "goals": 8, "to": 1968 }
+        ]
+      }
+    }
+  }
+}

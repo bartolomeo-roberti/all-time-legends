@@ -1,0 +1,57 @@
+{
+  "name": "Bnei Yehuda Tel Aviv F.C.",
+  "shortName": "BNY",
+  "country": "ISR",
+  "founded": "1936",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff6000",
+        "pattern": "plain",
+        "trim": "#ff6509",
+        "shorts": "#ff6c00",
+        "socks": "#ff6c00",
+        "description": "orange; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f8f8f8",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Israel State Cup", "season": "1981" },
+    { "competition": "Toto Cup", "season": "1991/92" },
+    { "competition": "Israel State Cup", "season": "2018/19" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q737714" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Telavivum Arenatum",
+      "cloneShortName": "RNT",
+      "fictionalId": 1841,
+      "foundedSource": "https://www.wikidata.org/wiki/Q737714",
+      "id": 2776,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bnei_Yehuda_Tel_Aviv_F.C.&oldid=1375231832",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bnei_Yehuda_Tel_Aviv_F.C.&oldid=1375231832",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Telavivum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

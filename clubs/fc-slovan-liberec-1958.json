@@ -1,0 +1,56 @@
+{
+  "name": "FC Slovan Liberec",
+  "fullName": "Football Club Slovan Liberec",
+  "shortName": "SLL",
+  "country": "CZE",
+  "founded": "1958",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#77bbff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, sky blue trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#77bbff",
+        "shorts": "#ffffff",
+        "socks": "#77bbff",
+        "description": "white, sky blue trim; white shorts, sky blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czech Cup", "season": "1999/00" },
+    { "competition": "Czech First League", "season": "2001/02" },
+    { "competition": "Czech First League", "season": "2011/12" },
+    { "competition": "Czech Cup", "season": "2014/15" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Reichenberga Silvana",
+      "cloneShortName": "SAA",
+      "fictionalId": 421,
+      "foundedSource": "https://www.wikidata.org/wiki/Q221671",
+      "id": 657,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Slovan_Liberec&oldid=1383492181",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Slovan_Liberec&oldid=1383492181",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Reichenberga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

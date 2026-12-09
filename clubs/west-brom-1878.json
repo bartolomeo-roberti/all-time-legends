@@ -1,0 +1,65 @@
+{
+  "name": "West Brom",
+  "fullName": "West Bromwich Albion Football Club",
+  "shortName": "WBA",
+  "country": "ENG",
+  "founded": "1878",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#031265",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#031265",
+        "shorts": "#ffffff",
+        "socks": "#091453",
+        "description": "navy and white vertical stripes; white shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#00ab8d",
+        "pattern": "stripes",
+        "patternColour": "#fdef00",
+        "trim": "#fdef00",
+        "shorts": "#00ab8d",
+        "socks": "#00ab8d",
+        "description": "teal and yellow vertical stripes, yellow trim; teal shorts, teal socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Second Division", "season": "1901/02" },
+    { "competition": "Football League Second Division", "season": "1910/11" },
+    { "competition": "Football League First Division", "season": "1919/20" },
+    { "competition": "FA Community Shield", "season": "1920" },
+    { "competition": "FA Cup", "season": "1930/31" },
+    { "competition": "EFL Cup", "season": "1965/66" },
+    { "competition": "EFL League One play-offs", "season": "1993" },
+    { "competition": "EFL Championship", "season": "2007/08" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18744" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vestbromvichum Carbonum",
+      "cloneShortName": "VAC",
+      "fictionalId": 43,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18744",
+      "id": 89,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=West_Bromwich_Albion_F.C.&oldid=1384534560",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=West_Bromwich_Albion_F.C.&oldid=1384534560",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vestbromvichum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

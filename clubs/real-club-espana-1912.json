@@ -1,0 +1,52 @@
+{
+  "name": "Real Club España",
+  "shortName": "RES",
+  "country": "MEX",
+  "founded": "1912",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "white; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1102998" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mexicopolis Serpentis",
+      "cloneShortName": "SRP",
+      "fictionalId": 93,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1102998",
+      "id": 185,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Real_Club_Espa%C3%B1a&oldid=176093523",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Real_Club_Espa%C3%B1a&oldid=176093523",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mexicopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

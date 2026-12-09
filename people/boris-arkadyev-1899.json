@@ -1,0 +1,76 @@
+{
+  "name": { "known": "Boris Arkadyev", "given": "Boris", "family": "Arkadyev" },
+  "born": "1899",
+  "nationality": "URS",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 1 },
+    "spells": [
+      { "teamName": "Metallurg Moscow", "from": 1937, "to": 1939 },
+      { "team": "fc-dinamo-moscow-1923", "from": 1940, "to": 1944 },
+      { "team": "pfc-cska-moscow-1911", "from": 1944, "to": 1952 },
+      { "team": "URS", "from": 1952, "to": 1952 },
+      { "team": "fc-lokomotiv-moscow-1923", "from": 1953, "to": 1957 },
+      { "team": "pfc-cska-moscow-1911", "from": 1958, "to": 1959 },
+      { "teamName": "USSR (Olympics)", "from": 1959, "to": 1959 },
+      { "team": "neftchi-baku-pfc-1937", "from": 1961, "to": 1962 },
+      { "team": "fc-lokomotiv-moscow-1923", "from": 1963, "to": 1965 },
+      { "team": "pakhtakor-tashkent-fk-1956", "from": 1967, "to": 1967 },
+      { "teamName": "Neftyanik Fergana", "from": 1968, "to": 1968 },
+      { "teamName": "Shinnik Yaroslavl", "from": 1969, "to": 1969 }
+    ],
+    "honours": [
+      { "team": "pfc-cska-moscow-1911", "competition": "Soviet Cup", "season": "1945" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Soviet Top League", "season": "1946" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Soviet Top League", "season": "1947" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Soviet Cup", "season": "1948" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Soviet Top League", "season": "1948" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Soviet Top League", "season": "1950" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Soviet Cup", "season": "1951" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Soviet Top League", "season": "1951" },
+      { "team": "fc-lokomotiv-moscow-1923", "competition": "Soviet Cup", "season": "1957" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3456240" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Boris_Arkadyev" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His long, repeated spells at disciplined Army and railway clubs, plus a Soviet football reputation for strict training methods, suggest a well-controlled team environment.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "At Dinamo he took the club to the 1940 championship after joining in 1940, and later repeatedly turned CSKA and Lokomotiv into title and cup winners, showing strong in-game and seasonal adjustment.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He helped launch Dinamo Moscow’s 1940 title-winning side, but the record mainly shows established successes rather than a stream of young players becoming stars under him.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won six Soviet championships and four Soviet Cups across Dinamo, CSKA, and Lokomotiv, which points to a strong ability to lift squads over long periods.",
+            "source": "editor"
+          }
+        ],
+        "id": 135,
+        "sources": [
+          { "reference": "Q3456240", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Boris_Arkadyev", "type": "wikipedia" }
+        ],
+        "starsReason": "Won five Soviet Top League titles and four Soviet Cups with Dynamo Moscow and CSKA Moscow, establishing a strong domestic record over a long career."
+      },
+      "dnaCode": "BAA",
+      "id": 11092,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Arkadyev.jpg"
+    }
+  }
+}

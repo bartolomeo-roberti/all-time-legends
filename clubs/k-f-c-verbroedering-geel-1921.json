@@ -1,0 +1,50 @@
+{
+  "name": "K.F.C. Verbroedering Geel",
+  "fullName": "Koninklijke Football Club Verbroedering Geel",
+  "shortName": "GEE",
+  "country": "BEL",
+  "founded": "1921",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Geelum Florum",
+      "cloneShortName": "GEE",
+      "fictionalId": 1262,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1033045",
+      "id": 2139,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KFC_Verbroedering_Geel&oldid=1354311096",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KFC_Verbroedering_Geel&oldid=1354311096",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Geelum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Apollon Limassol FC",
+  "fullName": "Apollon Limassol Football Club",
+  "shortName": "APL",
+  "country": "CYP",
+  "founded": "1954",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "hoops",
+        "patternColour": "#000000",
+        "trim": "#f3f3f3",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and black hoops, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Cypriot Cup", "season": "2009/10" },
+    { "competition": "Cypriot Cup", "season": "2015/16" },
+    { "competition": "Cypriot First Division", "season": "2021/22" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lemesus Veneris",
+      "cloneShortName": "VNE",
+      "fictionalId": 298,
+      "foundedSource": "https://www.wikidata.org/wiki/Q428047",
+      "id": 476,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Apollon_Limassol_FC&oldid=1381427879",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Apollon_Limassol_FC&oldid=1381427879",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lemesus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

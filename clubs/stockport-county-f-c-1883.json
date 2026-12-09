@@ -1,0 +1,54 @@
+{
+  "name": "Stockport County F.C.",
+  "fullName": "Stockport County Football Club",
+  "shortName": "SAJ",
+  "country": "ENG",
+  "founded": "1883",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0044ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0044ff",
+        "description": "blue, white trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000036",
+        "trim": "#0040f3",
+        "shorts": "#000036",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes, blue trim; black shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18526" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Stoccportum Textorum",
+      "cloneShortName": "STC",
+      "fictionalId": 1768,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18526",
+      "id": 2703,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stockport_County_F.C.&oldid=1383407046",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stockport_County_F.C.&oldid=1383407046",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Stoccportum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

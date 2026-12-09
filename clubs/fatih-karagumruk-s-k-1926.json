@@ -1,0 +1,50 @@
+{
+  "name": "Fatih Karagümrük S.K.",
+  "fullName": "Fatih Karagümrük Spor Kulübü",
+  "shortName": "FAT",
+  "country": "TUR",
+  "founded": "1926",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Constantinopolis Mirabilis",
+      "cloneShortName": "MIR",
+      "fictionalId": 1092,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1398111",
+      "id": 1960,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fatih_Karag%C3%BCmr%C3%BCk_S.K.&oldid=1384175983",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fatih_Karag%C3%BCmr%C3%BCk_S.K.&oldid=1384175983",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Constantinopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

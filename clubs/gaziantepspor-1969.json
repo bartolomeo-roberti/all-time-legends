@@ -1,0 +1,53 @@
+{
+  "name": "Gaziantepspor",
+  "shortName": "GSP",
+  "country": "TUR",
+  "founded": "1969",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#190707",
+        "pattern": "stripes",
+        "patternColour": "#971c1b",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and dark red vertical stripes, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Spor Toto Cup", "season": "2012" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gaziantepum Ferox",
+      "cloneShortName": "GZN",
+      "fictionalId": 880,
+      "foundedSource": "https://www.wikidata.org/wiki/Q285722",
+      "id": 1654,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Gaziantepspor&oldid=167120302",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Gaziantepspor&oldid=167120302",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gaziantepum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

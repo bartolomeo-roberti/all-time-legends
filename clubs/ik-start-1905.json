@@ -1,0 +1,57 @@
+{
+  "name": "IK Start",
+  "fullName": "Idrettsklubben Start",
+  "shortName": "STA",
+  "country": "NOR",
+  "founded": "1905",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffdd00",
+        "description": "yellow, black trim; white shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black, yellow trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eliteserien", "season": "1978" },
+    { "competition": "Eliteserien", "season": "1980" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q737947" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Christiani Munitio Saxea",
+      "cloneShortName": "SXE",
+      "fictionalId": 533,
+      "foundedSource": "https://www.wikidata.org/wiki/Q737947",
+      "id": 808,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IK_Start&oldid=1384324637",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IK_Start&oldid=1384324637",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Christiani Munitio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

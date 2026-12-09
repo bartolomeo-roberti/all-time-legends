@@ -1,0 +1,49 @@
+{
+  "name": "Bridge F.C.",
+  "shortName": "BAE",
+  "country": "NGA",
+  "founded": "1975",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000dd",
+        "pattern": "plain",
+        "trim": "#0000dd",
+        "shorts": "#ffffff",
+        "socks": "#0000dd",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#dddddd",
+        "pattern": "plain",
+        "trim": "#dddddd",
+        "shorts": "#dddddd",
+        "socks": "#dddddd",
+        "description": "cream; cream shorts, cream socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lacupolis Salinarum",
+      "cloneShortName": "LCP",
+      "fictionalId": 591,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1294346",
+      "id": 896,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bridge_F.C.&oldid=1378865505",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bridge_F.C.&oldid=1378865505",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lacupolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

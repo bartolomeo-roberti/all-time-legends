@@ -1,0 +1,59 @@
+{
+  "name": "Millwall",
+  "fullName": "Millwall Football Club",
+  "shortName": "MLL",
+  "country": "ENG",
+  "founded": "1885",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#181d3b",
+        "pattern": "stripes",
+        "patternColour": "#8b8b91",
+        "trim": "#181d3b",
+        "shorts": "#181d3b",
+        "socks": "#000f36",
+        "description": "navy and grey vertical stripes; navy shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fad20d",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, yellow trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Group Cup", "season": "1982/83" },
+    { "competition": "Football League Second Division", "season": "1987/88" },
+    { "competition": "Football League Second Division", "season": "2000/01" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19487" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Aeternum",
+      "cloneShortName": "LAV",
+      "fictionalId": 1004,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19487",
+      "id": 1859,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Millwall_F.C.&oldid=1383758401",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Millwall_F.C.&oldid=1383758401",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

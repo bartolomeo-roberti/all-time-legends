@@ -1,0 +1,52 @@
+{
+  "name": "FK Mogren",
+  "shortName": "MOG",
+  "country": "MNE",
+  "founded": "1921",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdf00",
+        "pattern": "plain",
+        "trim": "#0b0bff",
+        "shorts": "#0000ff",
+        "socks": "#ffdd00",
+        "description": "yellow, blue trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0b0bff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q377494" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Butua Veneta",
+      "cloneShortName": "VNT",
+      "fictionalId": 1683,
+      "foundedSource": "https://www.wikidata.org/wiki/Q377494",
+      "id": 2584,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Mogren&oldid=1379897473",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Mogren&oldid=1379897473",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Butua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Unión de Santa Fe",
+  "shortName": "USF",
+  "country": "ARG",
+  "founded": "1907",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "falco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa Colombia", "season": "2009" },
+    { "competition": "Liga DIMAYOR", "season": "2012" },
+    { "competition": "Superliga Colombiana", "season": "2013" },
+    { "competition": "Liga DIMAYOR", "season": "2014" },
+    { "competition": "Copa Sudamericana", "season": "2015" },
+    { "competition": "Superliga Colombiana", "season": "2015" },
+    { "competition": "Liga DIMAYOR", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q80899" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sancta Fides Fulgens",
+      "cloneShortName": "SFI",
+      "fictionalId": 1280,
+      "foundedSource": "https://www.wikidata.org/wiki/Q80899",
+      "id": 2157,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%B3n_de_Santa_Fe&oldid=1369389697",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%B3n_de_Santa_Fe&oldid=1369389697",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sancta Fides",
+      "latinCitySource": "la-label"
+    }
+  }
+}

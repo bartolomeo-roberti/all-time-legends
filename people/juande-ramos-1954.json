@@ -1,0 +1,63 @@
+{
+  "name": { "known": "Juande Ramos", "given": "Juande", "family": "Ramos" },
+  "born": "1954",
+  "nationality": "ESP",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "team": "elche-1923", "from": 1989, "to": 1992 },
+      { "teamName": "Alcoyano", "from": 1992, "to": 1994 },
+      { "team": "levante-ud-1909", "from": 1994, "to": 1995 },
+      { "teamName": "Logroñés", "from": 1995, "to": 1996 },
+      { "team": "fc-barcelona-atletic-1970", "from": 1996, "to": 1997 },
+      { "teamName": "Lleida", "from": 1997, "to": 1998 },
+      { "team": "rayo-vallecano-1924", "from": 1998, "to": 2001 },
+      { "team": "real-betis-1907", "from": 2001, "to": 2002 },
+      { "team": "rcd-espanyol-de-barcelona-1900", "from": 2002, "to": 2002 },
+      { "team": "malaga-cf-1904", "from": 2003, "to": 2004 },
+      { "team": "sevilla-1890", "from": 2005, "to": 2007 },
+      { "team": "tottenham-1882", "from": 2007, "to": 2008 },
+      { "team": "real-madrid-1902", "from": 2008, "to": 2009 },
+      { "team": "pfc-cska-moscow-1911", "from": 2009, "to": 2009 },
+      { "teamName": "Dnipro Dnipropetrovsk", "from": 2010, "to": 2014 },
+      { "team": "malaga-cf-1904", "from": 2016, "to": 2016 }
+    ],
+    "honours": [
+      { "team": "sevilla-1890", "competition": "UEFA Europa League", "season": "2005/06" },
+      { "team": "sevilla-1890", "competition": "Copa del Rey", "season": "2006/07" },
+      { "team": "sevilla-1890", "competition": "UEFA Europa League", "season": "2006/07" },
+      { "team": "sevilla-1890", "competition": "UEFA Super Cup", "season": "2006/07" },
+      { "team": "tottenham-1882", "competition": "EFL Cup", "season": "2007/08" },
+      { "team": "sevilla-1890", "competition": "Supercopa de España", "season": "2007/08" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q274966" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Juande_Ramos" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "During his time at Tottenham, Ramos put his players on strict diets, eliminating sugar, swapping juice for water and serving meat with no sauce.",
+            "source": "https://en.wikipedia.org/wiki/Juande_Ramos"
+          }
+        ],
+        "id": 388,
+        "sources": [
+          { "reference": "Q274966", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Juande_Ramos", "type": "wikipedia" }
+        ],
+        "starsReason": "Juande Ramos had a long top-division career, highlighted by winning two UEFA Cups and a Copa del Rey with Sevilla, along with a League Cup with Tottenham Hotspur."
+      },
+      "dnaCode": "UAN",
+      "id": 11255,
+      "lookPhotoDate": "2011-08-21",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Juande_Ramos-ua.jpeg"
+    }
+  }
+}

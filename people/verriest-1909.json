@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Verriest", "given": "Georges", "family": "Verriest", "full": "Georges Verriest" },
+  "born": "1909",
+  "nationality": "FRA",
+  "appearance": { "height": 174, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1934,
+    "mainClub": "rc-roubaix-1895",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "CMF known for technical dribbling and creative passing in France's pre-war football era.",
+    "careerSummary": "Emerged at Cercle Brugge; peak at Daring Brussels (1920s); elegant Belgian playmaker, 5 league titles.",
+    "career": [
+      { "season": "1928/29", "club": "rc-roubaix-1895" },
+      { "season": "1929/30", "club": "rc-roubaix-1895" },
+      { "season": "1930/31", "club": "rc-roubaix-1895" },
+      { "season": "1931/32", "club": "rc-roubaix-1895" },
+      { "season": "1932/33", "club": "rc-roubaix-1895" },
+      { "season": "1933/34", "club": "rc-roubaix-1895" },
+      { "season": "1934/35", "club": "rc-roubaix-1895" },
+      { "season": "1935/36", "club": "rc-roubaix-1895" },
+      { "season": "1936/37", "club": "rc-roubaix-1895" },
+      { "season": "1937/38", "club": "rc-roubaix-1895" },
+      { "season": "1938/39", "club": "rc-roubaix-1895" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1933, "to": 1933 },
+      { "team": "FRA", "from": 1934, "to": 1934 },
+      { "team": "FRA", "from": 1935, "to": 1935 },
+      { "team": "FRA", "from": 1936, "to": 1936 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1334346" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "VIT",
+      "id": 8689,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 14, "from": 1933, "goals": 1, "rows": 4, "team": "France", "to": 1936 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "rc-roubaix-1895", "from": 1928, "to": 1939 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "name": "RCD Espanyol de Barcelona",
+  "fullName": "Reial Club Deportiu Espanyol de Barcelona",
+  "shortName": "ESP",
+  "country": "ESP",
+  "founded": "1900",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "hasta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and blue vertical stripes, blue trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, blue trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Catalonia Championship", "season": "1917/18" },
+    { "competition": "Prince of Asturias Cup", "season": "1923/24" },
+    { "competition": "Prince of Asturias Cup", "season": "1926" },
+    { "competition": "Catalonia Championship", "season": "1929" },
+    { "competition": "Copa del Rey", "season": "1929" },
+    { "competition": "Segunda División", "season": "1993/94" },
+    { "competition": "Copa Catalunya", "season": "1998/99" },
+    { "competition": "Copa del Rey", "season": "1999/00" },
+    { "competition": "Copa del Rey", "season": "2005/06" },
+    { "competition": "Segunda División", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8780" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barcino Patricia",
+      "cloneShortName": "PAT",
+      "fictionalId": 204,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8780",
+      "id": 354,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RCD_Espanyol&oldid=1383575187",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RCD_Espanyol&oldid=1383575187",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barcino",
+      "latinCitySource": "la-label"
+    }
+  }
+}

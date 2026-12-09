@@ -1,0 +1,56 @@
+{
+  "name": "Eintracht Braunschweig",
+  "fullName": "Braunschweiger Turn- und Sportverein Eintracht von 1895",
+  "shortName": "BRN",
+  "country": "GER",
+  "founded": "1895",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdd00",
+        "pattern": "plain",
+        "trim": "#0044ff",
+        "shorts": "#0044ff",
+        "socks": "#ffdd00",
+        "description": "yellow, blue trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#001796",
+        "pattern": "plain",
+        "trim": "#ffdd00",
+        "shorts": "#ffdd00",
+        "socks": "#0044ff",
+        "description": "royal blue, yellow trim; yellow shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Bundesliga", "season": "1966/67" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q154053" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Brunsvicum Leonis",
+      "cloneShortName": "LNS",
+      "fictionalId": 1470,
+      "foundedSource": "https://www.wikidata.org/wiki/Q154053",
+      "id": 2362,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Eintracht_Braunschweig&oldid=1377068880",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Eintracht_Braunschweig&oldid=1377068880",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Brunsvicum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

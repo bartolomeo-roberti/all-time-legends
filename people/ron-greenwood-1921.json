@@ -1,0 +1,36 @@
+{
+  "name": { "known": "Ron Greenwood", "given": "Ron", "family": "Greenwood" },
+  "born": "1921",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "west-ham-1895", "from": 1961, "to": 1974 },
+      { "team": "ENG", "from": 1977, "to": 1982 },
+      { "team": "arsenal-1886" }
+    ],
+    "honours": [
+      { "team": "west-ham-1895", "competition": "FA Cup", "season": "1963/64" },
+      { "team": "west-ham-1895", "competition": "FA Community Shield", "season": "1964/65" },
+      { "team": "west-ham-1895", "competition": "UEFA Cup Winners' Cup", "season": "1964/65" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q708818" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ron_Greenwood" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 664,
+        "sources": [
+          { "reference": "Q708818", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ron_Greenwood", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with West Ham United, winning the FA Cup and European Cup Winners' Cup, and leading England to two major tournaments."
+      },
+      "dnaCode": "GNW",
+      "id": 11442
+    }
+  }
+}

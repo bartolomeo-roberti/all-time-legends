@@ -1,0 +1,50 @@
+{
+  "name": "Bognor Regis Town F.C.",
+  "fullName": "Bognor Regis Town Football Club",
+  "shortName": "BRT",
+  "country": "ENG",
+  "founded": "1883",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#289728",
+        "shorts": "#007d57",
+        "socks": "#ffffff",
+        "description": "white, green trim; green shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff530f",
+        "pattern": "plain",
+        "trim": "#ff530f",
+        "shorts": "#000000",
+        "socks": "#ff530f",
+        "description": "orange; black shorts, orange socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bognorregisum Maris",
+      "cloneShortName": "BGN",
+      "fictionalId": 1184,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2450822",
+      "id": 2059,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bognor_Regis_Town_F.C.&oldid=1380531098",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bognor_Regis_Town_F.C.&oldid=1380531098",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bognorregisum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": { "known": "Zoran Lukić", "given": "Zoran", "family": "Lukić" },
+  "born": "1956",
+  "nationality": "SWE",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Djurgårdens IF Ungdom", "from": 1993, "to": 1998 },
+      { "teamName": "Nykvarns SK", "from": 1998, "to": 1999 },
+      { "team": "djurgardens-if-fotboll-1899", "from": 1999, "to": 2004 },
+      { "teamName": "Örgryte", "from": 2005, "to": 2006 },
+      { "teamName": "Qviding", "from": 2006, "to": 2008 },
+      { "team": "djurgardens-if-fotboll-1899", "from": 2008, "to": 2009 },
+      { "teamName": "IFK Lidingö FK P97", "from": 2010, "to": 2011 },
+      { "teamName": "IFK Lidingö FK", "from": 2012, "to": 2014 },
+      { "teamName": "Syrianska FC", "from": 2015, "to": 2015 },
+      { "teamName": "Ljungskile SK", "from": 2016, "to": 2016 },
+      { "teamName": "Rotebro IS FF", "from": 2019, "to": 2019 },
+      { "teamName": "Sundbybergs IK", "from": 2020, "to": 2021 },
+      { "teamName": "Syrianska FC", "from": 2022, "to": 2022 }
+    ],
+    "honours": [
+      { "team": "djurgardens-if-fotboll-1899", "competition": "Superettan", "season": "2000" },
+      { "team": "djurgardens-if-fotboll-1899", "competition": "Allsvenskan", "season": "2002" },
+      { "team": "djurgardens-if-fotboll-1899", "competition": "Svenska Cupen", "season": "2002" },
+      { "team": "djurgardens-if-fotboll-1899", "competition": "Allsvenskan", "season": "2003" },
+      { "team": "djurgardens-if-fotboll-1899", "competition": "Svenska Cupen", "season": "2004" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q220532" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Zoran_Lukić" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 326,
+        "sources": [
+          { "reference": "Q220532", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Zoran_Lukić", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Allsvenskan titles and two Svenska Cupen with Djurgårdens IF, marking a long top-division career with national titles."
+      },
+      "dnaCode": "ZUI",
+      "id": 11213
+    }
+  }
+}

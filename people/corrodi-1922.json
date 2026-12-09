@@ -1,0 +1,151 @@
+{
+  "name": { "known": "Corrodi", "given": "Eugen", "family": "Corrodi", "full": "Eugen Corrodi" },
+  "born": "1922",
+  "nationality": "SUI",
+  "appearance": { "height": 178, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1950,
+    "mainClub": "fc-lugano-1908",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 42,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 80,
+        "sweeping": 61,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Goalkeeper known for his agility and reflexes; a standout in the early 20th century Swiss football.",
+    "careerSummary": "Emerged at Grasshopper Club Zürich; steady peak at FC Zürich (1920s); remembered as a reliable Swiss goalkeeper of the interwar period.",
+    "career": [
+      { "season": "1942/43", "club": "grasshopper-1886" },
+      { "season": "1943/44", "club": "grasshopper-1886" },
+      { "season": "1944/45", "club": "grasshopper-1886" },
+      { "season": "1945/46", "club": "grasshopper-1886" },
+      { "season": "1946/47", "club": "fc-lugano-1908" },
+      { "season": "1947/48", "club": "fc-lugano-1908" },
+      { "season": "1948/49", "club": "fc-lugano-1908" },
+      { "season": "1949/50", "club": "fc-lugano-1908" },
+      { "season": "1950/51", "club": "fc-lugano-1908" },
+      { "season": "1951/52", "club": "fc-lugano-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1947, "to": 1947 },
+      { "team": "SUI", "from": 1948, "to": 1948 },
+      { "team": "SUI", "from": 1949, "to": 1949 },
+      { "team": "SUI", "from": 1950, "to": 1950 },
+      { "team": "SUI", "from": 1951, "to": 1951 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2055831" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ECD",
+      "id": 6833,
+      "lookPhotoDate": "1947-09-21",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Eugen_Corrodi_(1947).jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 12, "from": 1947, "goals": 0, "rows": 5, "team": "Switzerland", "to": 1951 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "grasshopper-1886", "from": 1942, "to": 1946 },
+          { "club": "fc-lugano-1908", "from": 1946, "to": 1952 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Magriñá", "given": "José", "family": "Magriñá", "full": "José Antonio Magriñá Rodeiro" },
+  "born": "1912",
+  "nationality": "CUB",
+  "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "dc-gallego",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 175,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 80,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 99,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 80,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CFW known for dazzling dribbling in 1935; Cuba's crafty winger with flair.",
+    "careerSummary": "Shone at DC Gallego in 1930s Havana; versatile forward in Cuba's golden amateur era; later managed in Mexican leagues.",
+    "career": [
+      { "season": "1934/35", "clubName": "Iberia Havanna" },
+      { "season": "1937/38", "club": "dc-gallego" }
+    ],
+    "nationalTeam": [
+      { "teamName": "Cuban", "from": 1935, "to": 1935 },
+      { "teamName": "Cuban", "from": 1936, "to": 1936 },
+      { "teamName": "Cuban", "from": 1937, "to": 1937 },
+      { "teamName": "Cuban", "from": 1938, "to": 1938 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2058134" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JIA",
+      "id": 10919,
+      "player": {
+        "careerSources": ["period", "period"],
+        "confidence": "low",
+        "national": [
+          { "from": 1935, "rows": 4, "team": "Cuban", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "dc-gallego" }
+        ]
+      }
+    }
+  }
+}

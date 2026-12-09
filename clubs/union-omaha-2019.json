@@ -1,0 +1,49 @@
+{
+  "name": "Union Omaha",
+  "shortName": "OMA",
+  "country": "USA",
+  "founded": "2019",
+  "colours": { "primary": "#1b1712", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#27a1ff",
+        "pattern": "plain",
+        "trim": "#00ff00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "turquoise, green trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Omaha Bisonis",
+      "cloneShortName": "BSN",
+      "fictionalId": 944,
+      "foundedSource": "https://www.wikidata.org/wiki/Q65066432",
+      "id": 1765,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Union_Omaha&oldid=1384755548",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Union_Omaha&oldid=1384755548",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Omaha",
+      "latinCitySource": "la-label"
+    }
+  }
+}

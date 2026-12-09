@@ -1,0 +1,50 @@
+{
+  "name": "FC Rouen",
+  "fullName": "Football Club de Rouen",
+  "shortName": "ROU",
+  "country": "FRA",
+  "founded": "1899",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#d80000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#d80000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#d80000",
+        "shorts": "#d80000",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rothomagus Sequanorum",
+      "cloneShortName": "SEQ",
+      "fictionalId": 375,
+      "foundedSource": "https://www.wikidata.org/wiki/Q867320",
+      "id": 593,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Rouen&oldid=1381582628",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Rouen&oldid=1381582628",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rothomagus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

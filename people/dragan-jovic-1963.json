@@ -1,0 +1,38 @@
+{
+  "name": { "known": "Dragan Jović", "given": "Dragan", "family": "Jović" },
+  "born": "1963",
+  "nationality": "BIH",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Travnik", "from": 2005, "to": 2006 },
+      { "teamName": "Posušje", "from": 2006, "to": 2007 },
+      { "teamName": "Zrinjski Mostar", "from": 2007, "to": 2010 },
+      { "teamName": "Zvijezda Gradačac", "from": 2010, "to": 2012 },
+      { "team": "fk-sarajevo-1946", "from": 2012, "to": 2013 },
+      { "teamName": "Borac Banja Luka", "from": 2013, "to": 2014 },
+      { "teamName": "Primeiro de Agosto", "from": 2014, "to": 2017 },
+      { "teamName": "Primeiro de Agosto", "from": 2018, "to": 2020 },
+      { "team": "ismaily-sc-1924", "from": 2021, "to": 2021 },
+      { "teamName": "Tuzla City", "from": 2022, "to": 2022 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5304854" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Dragan_Jović" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 572,
+        "sources": [
+          { "reference": "Q5304854", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Dragan_Jović", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles in Bosnia and Angola, but no major continental or international honours."
+      },
+      "dnaCode": "GNJ",
+      "id": 11375
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Kamo", "given": "Shogo", "family": "Kamo", "full": "Shogo Kamo" },
+  "born": "1915",
+  "nationality": "JPN",
+  "appearance": {
+    "height": 175,
+    "build": "slight",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "He has a lithe frame and an almost electric energy about him, his eyes often sparkling with mischief or determination. His movements are quick and unpredictable, like a coiled spring ready to unleash."
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1941,
+    "mainClub": "waseda-wmw-1924",
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 250,
+        "balance": 250,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 250,
+        "flexibility": 232,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 250,
+        "determination": 232,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 250,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 137,
+        "gameReading": 213,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "A dynamic winger excelling in dribbling and flair. His electric pace and off-the-ball movement create scoring chances, though his finishing is solid rather than exceptional.",
+    "careerSummary": "A prodigious attacking talent who electrified crowds with solo runs. He starred for Japan during a golden era, scoring crucial goals and leaving defenders in his wake.",
+    "nationalTeam": [
+      { "team": "JPN", "from": 1936, "to": 1936, "caps": 2, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2535823" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "SKM",
+      "hairText": "Dark, short, wavy",
+      "hairTextFields": ["hairColour"],
+      "id": 2458,
+      "lookPhotoDate": "1936-07-18",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:KAMO_Shogo.jpg",
+      "player": {
+        "confidence": "high",
+        "national": [
+          { "apps": 2, "from": 1936, "goals": 0, "rows": 1, "team": "Japan", "to": 1936 }
+        ],
+        "noHonours": true
+      }
+    }
+  }
+}

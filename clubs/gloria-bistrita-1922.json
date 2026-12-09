@@ -1,0 +1,55 @@
+{
+  "name": "Gloria Bistrița",
+  "shortName": "GLO",
+  "country": "ROU",
+  "founded": "1922",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000dff",
+        "socks": "#000dff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1989/90" },
+    { "competition": "Cupa României", "season": "1993/94" },
+    { "competition": "Cupa Ligii", "season": "2000" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bystricia Silvana",
+      "cloneShortName": "BYS",
+      "fictionalId": 829,
+      "foundedSource": "https://www.wikidata.org/wiki/Q377621",
+      "id": 1255,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ACF_Gloria_Bistri%C8%9Ba&oldid=1362160699",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ACF_Gloria_Bistri%C8%9Ba&oldid=1362160699",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts"]
+        }
+      },
+      "latinCity": "Bystricia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

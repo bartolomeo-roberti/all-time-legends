@@ -1,0 +1,51 @@
+{
+  "name": "S.C. Beira-Mar",
+  "fullName": "Sporting Clube Beira-Mar",
+  "shortName": "BEI",
+  "country": "POR",
+  "founded": "1922",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdd00",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffdd00",
+        "description": "yellow and black vertical stripes, black trim; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffdd00",
+        "description": "black; black shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aviarium Luminosum",
+      "cloneShortName": "AVM",
+      "fictionalId": 1568,
+      "foundedSource": "https://www.wikidata.org/wiki/Q688300",
+      "id": 2466,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.C._Beira-Mar&oldid=1383746330",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.C._Beira-Mar&oldid=1383746330",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aviarium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

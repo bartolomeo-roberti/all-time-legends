@@ -1,0 +1,53 @@
+{
+  "name": "FC Linz",
+  "fullName": "Fußballclub Linz",
+  "shortName": "LIN",
+  "country": "AUT",
+  "founded": "1946",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#003ba7",
+        "pattern": "plain",
+        "trim": "#003ba7",
+        "shorts": "#003ba7",
+        "socks": "#003ba7",
+        "description": "royal blue; royal blue shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Austrian Football Bundesliga", "season": "1973/74" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lentia Fontis",
+      "cloneShortName": "LNT",
+      "fictionalId": 802,
+      "foundedSource": "https://www.wikidata.org/wiki/Q595792",
+      "id": 1221,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=FC_Linz&oldid=162913833",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=FC_Linz&oldid=162913833",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lentia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

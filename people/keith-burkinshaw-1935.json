@@ -1,0 +1,44 @@
+{
+  "name": { "known": "Keith Burkinshaw", "given": "Keith", "family": "Burkinshaw" },
+  "born": "1935",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Workington", "from": 1964, "to": 1965 },
+      { "teamName": "Scunthorpe United", "from": 1966, "to": 1967, "caretaker": true },
+      { "team": "tottenham-1882", "from": 1976, "to": 1984 },
+      { "teamName": "Bahrain", "from": 1984, "to": 1986 },
+      { "team": "sporting-cp-1906", "from": 1987, "to": 1988 },
+      { "teamName": "Gillingham", "from": 1988, "to": 1989 },
+      { "teamName": "Pahang", "from": 1991, "to": 1991 },
+      { "team": "west-brom-1878", "from": 1993, "to": 1994 },
+      { "team": "aberdeen-1903", "from": 1997, "to": 1997, "caretaker": true }
+    ],
+    "honours": [
+      { "team": "tottenham-1882", "competition": "FA Cup", "season": "1980/81" },
+      { "team": "tottenham-1882", "competition": "FA Community Shield", "season": "1981/82" },
+      { "team": "tottenham-1882", "competition": "FA Cup", "season": "1981/82" },
+      { "team": "tottenham-1882", "competition": "UEFA Europa League", "season": "1983/84" },
+      { "team": "sporting-cp-1906", "competition": "Supertaça Cândido de Oliveira", "season": "1987/88" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1467788" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Keith_Burkinshaw" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 243,
+        "sources": [
+          { "reference": "Q1467788", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Keith_Burkinshaw", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with two FA Cups and a UEFA Cup at Tottenham Hotspur, along with a Supertaça Cândido de Oliveira at Sporting CP."
+      },
+      "dnaCode": "BRA",
+      "id": 11159
+    }
+  }
+}

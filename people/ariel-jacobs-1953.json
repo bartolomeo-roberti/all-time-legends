@@ -1,0 +1,48 @@
+{
+  "name": { "known": "Ariël Jacobs", "given": "Ariël", "family": "Jacobs" },
+  "born": "1953",
+  "nationality": "BEL",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 118,
+    "spells": [
+      { "teamName": "Diegem Sport", "from": 1984, "to": 1987 },
+      { "teamName": "Belgium U21", "from": 1989, "to": 1998 },
+      { "teamName": "Molenbeek", "from": 1998, "to": 2001 },
+      { "teamName": "La Louvière", "from": 2001, "to": 2004 },
+      { "team": "k-s-c-lokeren-oost-vlaanderen-1923", "from": 2006, "to": 2006 },
+      { "teamName": "Mouscron", "from": 2007, "to": 2007 },
+      { "team": "r-s-c-anderlecht-1908", "from": 2007, "to": 2012 },
+      { "team": "f-c-copenhagen-1992", "from": 2012, "to": 2013 },
+      { "teamName": "Valenciennes", "from": 2013, "to": 2014 }
+    ],
+    "honours": [
+      { "team": "r-s-c-anderlecht-1908", "competition": "Belgian Cup", "season": "2007/08" },
+      { "team": "r-s-c-anderlecht-1908", "competition": "Belgian Super Cup", "season": "2007/08" },
+      { "team": "r-s-c-anderlecht-1908", "competition": "Belgian Pro League", "season": "2009/10" },
+      { "team": "r-s-c-anderlecht-1908", "competition": "Belgian Super Cup", "season": "2010/11" },
+      { "team": "r-s-c-anderlecht-1908", "competition": "Belgian Pro League", "season": "2011/12" },
+      { "team": "f-c-copenhagen-1992", "competition": "Danish Superliga", "season": "2012/13" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q671099" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ariël_Jacobs" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 641,
+        "sources": [
+          { "reference": "Q671099", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ariël_Jacobs", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with two Belgian First Division titles and a Belgian Cup, plus a Danish Superliga title, but no continental or major international success."
+      },
+      "dnaCode": "RJB",
+      "id": 11427,
+      "lookPhotoDate": "2011-09-29",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Ari%C3%ABl_Jacobs_2011.jpg"
+    }
+  }
+}

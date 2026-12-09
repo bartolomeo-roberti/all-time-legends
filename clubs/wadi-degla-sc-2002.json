@@ -1,0 +1,50 @@
+{
+  "name": "Wadi Degla SC",
+  "fullName": "Wadi Degla Sporting Club",
+  "shortName": "WDS",
+  "country": "EGY",
+  "founded": "2002",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f7d708",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#f7d708",
+        "description": "yellow, black trim; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cairus Nilotica",
+      "cloneShortName": "NIL",
+      "fictionalId": 1123,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1966238",
+      "id": 1993,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wadi_Degla_SC&oldid=1384464734",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wadi_Degla_SC&oldid=1384464734",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cairus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

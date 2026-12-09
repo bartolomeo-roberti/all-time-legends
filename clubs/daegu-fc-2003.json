@@ -1,0 +1,53 @@
+{
+  "name": "Daegu FC",
+  "fullName": "Daegu Football Club",
+  "shortName": "DAE",
+  "country": "KOR",
+  "founded": "2003",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#49add1",
+        "pattern": "plain",
+        "trim": "#49add1",
+        "shorts": "#49add1",
+        "socks": "#49add1",
+        "description": "turquoise; turquoise shorts, turquoise socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Korea Cup (domestic)", "season": "2018" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Daegum Igniferum",
+      "cloneShortName": "DGM",
+      "fictionalId": 605,
+      "foundedSource": "https://www.wikidata.org/wiki/Q483044",
+      "id": 919,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Daegu_FC&oldid=1384435213",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Daegu_FC&oldid=1384435213",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Daegum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

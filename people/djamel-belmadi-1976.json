@@ -1,0 +1,71 @@
+{
+  "name": { "known": "Djamel Belmadi", "given": "Djamel", "family": "Belmadi" },
+  "born": "1976",
+  "nationality": "ALG",
+  "appearance": { "hairStyle": "bald", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "medium" },
+  "coach": {
+    "stature": 156,
+    "characteristics": { "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "al-duhail-sc-2009", "from": 2010, "to": 2012 },
+      { "teamName": "Qatar B", "from": 2013, "to": 2014 },
+      { "team": "QAT", "from": 2014, "to": 2015 },
+      { "team": "al-duhail-sc-2009", "from": 2015, "to": 2018 },
+      { "team": "ALG", "from": 2018, "to": 2024 },
+      { "team": "al-duhail-sc-2009", "from": 2025 }
+    ],
+    "honours": [
+      { "team": "al-duhail-sc-2009", "competition": "Qatar Stars League", "season": "2010/11" },
+      { "team": "al-duhail-sc-2009", "competition": "Qatar Stars League", "season": "2011/12" },
+      { "team": "QAT", "competition": "Arabian Gulf Cup", "season": "2014" },
+      { "team": "al-duhail-sc-2009", "competition": "Amir of Qatar Cup", "season": "2016" },
+      { "team": "al-duhail-sc-2009", "competition": "Qatar Stars League", "season": "2016/17" },
+      { "team": "al-duhail-sc-2009", "competition": "Qatar Stars League", "season": "2017/18" },
+      { "team": "al-duhail-sc-2009", "competition": "Amir of Qatar Cup", "season": "2018" },
+      { "team": "al-duhail-sc-2009", "competition": "Qatar Cup", "season": "2018" },
+      { "team": "ALG", "competition": "Africa Cup of Nations", "season": "2019" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2324197" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Djamel_Belmadi" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His teams were typically well-organized and hard to beat, illustrated by Algeria conceding only five goals in 65 matches under him from 2018 to 2024.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He showed strong in-game and tournament management by guiding Algeria through multiple knockout wins at AFCON 2019, including the final against Senegal and the comeback win over Nigeria in the semifinal.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He did not become known for producing many first-team breakthroughs, and his major record is built more on winning with established squads at Al-Duhail and Algeria than on promoting teenage regulars.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Algeria to the 2019 Africa Cup of Nations title and later put together long, high-win-rate spells at Algeria and Al-Duhail, showing strong ability to lift a squad and sustain results.",
+            "source": "editor"
+          }
+        ],
+        "id": 334,
+        "sources": [
+          { "reference": "Q2324197", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Djamel_Belmadi", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Africa Cup of Nations with Algeria and multiple domestic titles in Qatar, but with limited success outside those achievements."
+      },
+      "dnaCode": "BED",
+      "id": 11218,
+      "lookPhotoDate": "2011-11-24",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Djamel_Belmadi_2011.jpg"
+    }
+  }
+}

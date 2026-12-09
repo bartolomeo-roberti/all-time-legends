@@ -1,0 +1,57 @@
+{
+  "name": "Defensa y Justicia",
+  "fullName": "Club Social y Deportivo Defensa y Justicia",
+  "shortName": "DFN",
+  "country": "ARG",
+  "founded": "1935",
+  "colours": { "primary": "#50b04a", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-pale", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#d6d600",
+        "shorts": "#228c22",
+        "socks": "#ffff00",
+        "description": "yellow; green shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#003c2b",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark green, yellow trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa Sudamericana", "season": "2020" },
+    { "competition": "Recopa Sudamericana", "season": "2021" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1024338" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gobernadorcosta Silvestris",
+      "cloneShortName": "GOB",
+      "fictionalId": 1865,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1024338",
+      "id": 2800,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Defensa_y_Justicia&oldid=1376365980",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Defensa_y_Justicia&oldid=1376365980",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gobernadorcosta",
+      "latinCitySource": "latinized"
+    }
+  }
+}

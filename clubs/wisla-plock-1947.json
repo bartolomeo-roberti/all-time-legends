@@ -1,0 +1,55 @@
+{
+  "name": "Wisła Płock",
+  "fullName": "Wisła Płock Spółka Akcyjna",
+  "shortName": "WIO",
+  "country": "POL",
+  "founded": "1947",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#6aa4f3",
+        "pattern": "plain",
+        "trim": "#3e62fb",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "sky blue, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#81c5e0",
+        "shorts": "#ffffff",
+        "socks": "#87ceeb",
+        "description": "white, sky blue trim; white shorts, sky blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "I liga", "season": "1998/99" },
+    { "competition": "Polish Cup", "season": "2005/06" },
+    { "competition": "II liga", "season": "2012/13" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ploccum Aeternum",
+      "cloneShortName": "PLO",
+      "fictionalId": 423,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1475269",
+      "id": 659,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wis%C5%82a_P%C5%82ock&oldid=1380004279",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wis%C5%82a_P%C5%82ock&oldid=1380004279",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ploccum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

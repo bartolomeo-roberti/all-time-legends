@@ -1,0 +1,43 @@
+{
+  "name": { "known": "Chi Shangbin", "given": "Chi", "family": "Shangbin" },
+  "born": "1949",
+  "nationality": "CHN",
+  "coach": {
+    "stature": 99,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "teamName": "Dalian Wanda", "from": 1995, "to": 1997 },
+      { "teamName": "Sichuan Quanxing", "from": 1998, "to": 1998 },
+      { "teamName": "Xiamen Yuanhua", "from": 1999, "to": 2000 },
+      { "teamName": "Henan Jianye", "from": 2003, "to": 2003 },
+      { "teamName": "Jiangsu Sainty", "from": 2004, "to": 2004 },
+      { "team": "shenzhen-f-c-1994", "from": 2005, "to": 2005 },
+      { "teamName": "Dalian Aerbin", "from": 2009, "to": 2010 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5095106" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Chi_Shangbin" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "He tried to regain control of the squad with his strictness, but most of the players reacted fiercely by training and playing even more poorly.",
+            "source": "https://en.wikipedia.org/wiki/Chi_Shangbin"
+          }
+        ],
+        "id": 560,
+        "sources": [
+          { "reference": "Q5095106", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Chi_Shangbin", "type": "wikipedia" }
+        ],
+        "starsReason": "a long top-division career without a major title, winning two Chinese Jia-A League titles with Dalian Wanda and a Jia-B League title with Xiamen Yuanhua."
+      },
+      "dnaCode": "CGB",
+      "id": 11366
+    }
+  }
+}

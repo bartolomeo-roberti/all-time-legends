@@ -1,0 +1,57 @@
+{
+  "name": "FC Den Bosch",
+  "shortName": "DEB",
+  "country": "NED",
+  "founded": "1965",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000099",
+        "pattern": "stripes",
+        "patternColour": "#0052ad",
+        "trim": "#0052ad",
+        "shorts": "#ffffff",
+        "socks": "#0052ad",
+        "description": "dark blue and royal blue vertical stripes, royal blue trim; white shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, yellow trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eerste Divisie", "season": "1998/99" },
+    { "competition": "Eerste Divisie", "season": "2000/01" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q875169" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Silva Ducis Aquarum",
+      "cloneShortName": "SVA",
+      "fictionalId": 1746,
+      "foundedSource": "https://www.wikidata.org/wiki/Q875169",
+      "id": 2681,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Den_Bosch&oldid=1383726544",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Den_Bosch&oldid=1383726544",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Silva Ducis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

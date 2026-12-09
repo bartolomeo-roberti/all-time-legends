@@ -1,0 +1,50 @@
+{
+  "name": "FCR 2001 Duisburg",
+  "fullName": "Frauenfußballclub Duisburg 2001",
+  "shortName": "DUI",
+  "country": "GER",
+  "founded": "2001",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#008b00",
+        "description": "white; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#f4aaf1",
+        "pattern": "plain",
+        "trim": "#000080",
+        "shorts": "#000080",
+        "socks": "#000080",
+        "description": "pink, navy trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Thuiscoburgum Fluvii",
+      "cloneShortName": "TAN",
+      "fictionalId": 1528,
+      "foundedSource": "https://www.wikidata.org/wiki/Q492419",
+      "id": 2426,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FCR_2001_Duisburg&oldid=1353958844",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FCR_2001_Duisburg&oldid=1353958844",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Thuiscoburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Calcio Padova",
+  "shortName": "PDV",
+  "country": "ITA",
+  "founded": "1910",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#f54f4f",
+        "pattern": "stripes",
+        "patternColour": "#ffdddd",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "magenta and cream vertical stripes, red trim; red shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8428" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Patavium Antiquum",
+      "cloneShortName": "NTQ",
+      "fictionalId": 263,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8428",
+      "id": 428,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Calcio_Padova&oldid=1380963826",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Calcio_Padova&oldid=1380963826",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Patavium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

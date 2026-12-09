@@ -1,0 +1,64 @@
+{
+  "name": "Kaiserslautern",
+  "fullName": "1. Fußball-Club Kaiserslautern",
+  "shortName": "KAI",
+  "country": "GER",
+  "founded": "1900",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0019",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0019",
+        "socks": "#ff0019",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#003981",
+        "pattern": "plain",
+        "trim": "#c7c7c7",
+        "shorts": "#003981",
+        "socks": "#003981",
+        "description": "dark blue, light grey trim; dark blue shorts, dark blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "2. Bundesliga", "season": "1977/78" },
+    { "competition": "DFB-Pokal", "season": "1989/90" },
+    { "competition": "Bundesliga", "season": "1990/91" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "1991/92" },
+    { "competition": "DFB-Pokal", "season": "1995/96" },
+    { "competition": "2. Bundesliga", "season": "1996/97" },
+    { "competition": "Chatham Cup", "season": "1997" },
+    { "competition": "Bundesliga", "season": "1997/98" },
+    { "competition": "2. Bundesliga", "season": "2009/10" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8466" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caesarea Lutra Castrorum",
+      "cloneShortName": "CAL",
+      "fictionalId": 45,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8466",
+      "id": 92,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FC_Kaiserslautern&oldid=1383334917",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FC_Kaiserslautern&oldid=1383334917",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caesarea Lutra",
+      "latinCitySource": "la-label"
+    }
+  }
+}

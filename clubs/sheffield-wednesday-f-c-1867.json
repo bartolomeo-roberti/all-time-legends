@@ -1,0 +1,58 @@
+{
+  "name": "Sheffield Wednesday F.C.",
+  "fullName": "Sheffield Wednesday Football Club",
+  "shortName": "WED",
+  "country": "ENG",
+  "founded": "1867",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0257bd",
+        "trim": "#0257bd",
+        "shorts": "#000000",
+        "socks": "#0257bd",
+        "description": "white and blue vertical stripes, blue trim; black shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#f0d715",
+        "pattern": "plain",
+        "trim": "#f0d715",
+        "shorts": "#f0d715",
+        "socks": "#f0d715",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Second Division", "season": "1958/59" },
+    { "competition": "EFL Cup", "season": "1990/91" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19498" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sefelda Ferruginea",
+      "cloneShortName": "FRR",
+      "fictionalId": 325,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19498",
+      "id": 525,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sheffield_Wednesday_F.C.&oldid=1383898616",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sheffield_Wednesday_F.C.&oldid=1383898616",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sefelda",
+      "latinCitySource": "la-label"
+    }
+  }
+}

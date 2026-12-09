@@ -1,0 +1,59 @@
+{
+  "name": "Figueirense Futebol Clube",
+  "shortName": "FIG",
+  "country": "BRA",
+  "founded": "1921",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and white vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Catarinense", "season": "2003" },
+    { "competition": "Campeonato Catarinense", "season": "2004" },
+    { "competition": "Campeonato Carioca Série A2", "season": "2005" },
+    { "competition": "Campeonato Catarinense", "season": "2014" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q218334" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Florianopolis Aestiva",
+      "cloneShortName": "AVA",
+      "fictionalId": 1868,
+      "foundedSource": "https://www.wikidata.org/wiki/Q218334",
+      "id": 2803,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Figueirense_FC&oldid=1384090914",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Figueirense_FC&oldid=1384090914",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Florianopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

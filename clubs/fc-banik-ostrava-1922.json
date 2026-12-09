@@ -1,0 +1,57 @@
+{
+  "name": "FC Baník Ostrava",
+  "fullName": "Football Club Baník Ostrava",
+  "shortName": "OST",
+  "country": "CZE",
+  "founded": "1922",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffe1e1",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue, cream trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czech First League", "season": "2003/04" },
+    { "competition": "Czech Cup", "season": "2004/05" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q329471" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ostravia Carbonis",
+      "cloneShortName": "OST",
+      "fictionalId": 649,
+      "foundedSource": "https://www.wikidata.org/wiki/Q329471",
+      "id": 987,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Ban%C3%ADk_Ostrava&oldid=1376378398",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Ban%C3%ADk_Ostrava&oldid=1376378398",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ostravia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

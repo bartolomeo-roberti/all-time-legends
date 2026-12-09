@@ -1,0 +1,49 @@
+{
+  "name": "Tokyo Shukyu-Dan",
+  "shortName": "TSD",
+  "country": "JPN",
+  "founded": "1917",
+  "colours": { "primary": "#8054c0", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tokium Fulgens",
+      "cloneShortName": "TOK",
+      "fictionalId": 215,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7813992",
+      "id": 367,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tokyo_Shukyu-Dan&oldid=1321402439",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tokyo_Shukyu-Dan&oldid=1321402439",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tokium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

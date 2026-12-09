@@ -1,0 +1,49 @@
+{
+  "name": "Spezia Calcio",
+  "shortName": "SPE",
+  "country": "ITA",
+  "founded": "1906",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Spedia Fulgida",
+      "cloneShortName": "FUA",
+      "fictionalId": 839,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8615",
+      "id": 1276,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Spezia_Calcio&oldid=1384176881",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Spezia_Calcio&oldid=1384176881",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Spedia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

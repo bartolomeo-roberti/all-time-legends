@@ -1,0 +1,76 @@
+{
+  "name": { "known": "Gabriel Ochoa Uribe", "given": "Gabriel", "family": "Ochoa Uribe" },
+  "born": "1929",
+  "nationality": "COL",
+  "appearance": { "skinTone": "medium" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 2, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "millonarios-1946", "from": 1958, "to": 1960 },
+      { "team": "millonarios-1946", "from": 1961, "to": 1964 },
+      { "team": "COL", "from": 1963, "to": 1963 },
+      { "teamName": "Santa Fe", "from": 1966, "to": 1966 },
+      { "team": "millonarios-1946", "from": 1970, "to": 1977 },
+      { "team": "america-de-cali-1927", "from": 1979, "to": 1991 },
+      { "team": "COL", "from": 1985, "to": 1985 }
+    ],
+    "honours": [
+      { "team": "millonarios-1946", "competition": "Liga DIMAYOR", "season": "1959" },
+      { "team": "millonarios-1946", "competition": "Liga DIMAYOR", "season": "1961" },
+      { "team": "millonarios-1946", "competition": "Liga DIMAYOR", "season": "1962" },
+      { "team": "millonarios-1946", "competition": "Liga DIMAYOR", "season": "1963" },
+      { "team": "millonarios-1946", "competition": "Liga DIMAYOR", "season": "1964" },
+      { "team": "millonarios-1946", "competition": "Liga DIMAYOR", "season": "1972" },
+      { "team": "america-de-cali-1927", "competition": "Liga DIMAYOR", "season": "1979" },
+      { "team": "america-de-cali-1927", "competition": "Liga DIMAYOR", "season": "1982" },
+      { "team": "america-de-cali-1927", "competition": "Liga DIMAYOR", "season": "1983" },
+      { "team": "america-de-cali-1927", "competition": "Liga DIMAYOR", "season": "1984" },
+      { "team": "america-de-cali-1927", "competition": "Liga DIMAYOR", "season": "1985" },
+      { "team": "america-de-cali-1927", "competition": "Liga DIMAYOR", "season": "1986" },
+      { "team": "america-de-cali-1927", "competition": "Liga DIMAYOR", "season": "1990" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q919382" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Gabriel_Ochoa_Uribe" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His teams were repeatedly described as well-organized winners over long reigns, and his title runs across multiple clubs suggest strong control of standards and dressing-room order.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He delivered repeated championships over changing eras and clubs, including Millonarios and América de Cali, which points to strong in-game and seasonal adjustment, though no specific match-turning tactical detail is prominent in the record.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record is built on veteran-led title teams at Millonarios and América de Cali, and the sources available do not show a clear pattern of promoting and turning academy-age players into regular stars under him.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won 13 Colombian league titles across Millonarios, Santa Fe, and especially América de Cali, including a long spell of sustained dominance from 1979 to 1991.",
+            "source": "editor"
+          }
+        ],
+        "id": 725,
+        "sources": [
+          { "reference": "Q919382", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Gabriel_Ochoa_Uribe", "type": "wikipedia" }
+        ],
+        "starsReason": "Won 13 Colombian league titles across three different clubs, establishing himself as the most successful Colombian coach of all time."
+      },
+      "dnaCode": "UIE",
+      "id": 11490,
+      "lookPhotoDate": "1985",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Gabriel_ochoa_uribe_1985.jpg"
+    }
+  }
+}

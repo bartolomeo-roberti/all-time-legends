@@ -1,0 +1,68 @@
+{
+  "name": "Genoa CFC",
+  "fullName": "Genoa Cricket and Football Club",
+  "shortName": "GEO",
+  "country": "ITA",
+  "founded": "1893",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ae1919",
+        "pattern": "halves",
+        "patternColour": "#00263e",
+        "trim": "#ffffff",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "dark red and navy halves, white trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#f2e8dc",
+        "pattern": "plain",
+        "trim": "#ae1919",
+        "shorts": "#f2e8dc",
+        "socks": "#f2e8dc",
+        "description": "cream, dark red trim; cream shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie A", "season": "1915" },
+    { "competition": "Serie A", "season": "1922/23" },
+    { "competition": "Serie A", "season": "1923/24" },
+    { "competition": "Serie B", "season": "1934/35" },
+    { "competition": "Serie B", "season": "1975/76" },
+    { "competition": "Serie B", "season": "1988/89" },
+    { "competition": "Anglo-Italian Cup", "season": "1995/96" },
+    { "competition": "Coppa Italia Primavera", "season": "2008/09" },
+    { "competition": "Campionato Nazionale Primavera", "season": "2009/10" },
+    { "competition": "Supercoppa Primavera", "season": "2009/10" },
+    { "competition": "Supercoppa Primavera", "season": "2010/11" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2074" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Genua Antiqua",
+      "cloneShortName": "ANT",
+      "fictionalId": 378,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2074",
+      "id": 596,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Genoa_CFC&oldid=1381190946",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Genoa_CFC&oldid=1381190946",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Genua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

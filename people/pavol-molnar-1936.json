@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Pavol Molnár", "given": "Pavol", "family": "Molnár", "full": "Pavol Molnár" },
+  "born": "1936",
+  "nationality": "TCH",
+  "appearance": {
+    "height": 169,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1960,
+    "mainClub": "inter-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Opportunistic CFW known for quick finishes and movement; 1930s Czechoslovak goal poacher.",
+    "careerSummary": "Emerged in Czechoslovakia; brief stint at Inter (1960s); prolific scorer for Slovan Bratislava.",
+    "career": [
+      { "season": "1956", "clubName": "FK Inter Bratislava" },
+      { "season": "1957/58", "clubName": "FK Inter Bratislava" },
+      { "season": "1958/59", "clubName": "FK Inter Bratislava" },
+      { "season": "1959/60", "clubName": "FK Inter Bratislava" },
+      { "season": "1960/61", "clubName": "FK Inter Bratislava" },
+      { "season": "1961/62", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1962/63", "club": "sk-slovan-bratislava-1919" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1956, "to": 1956 },
+      { "team": "TCH", "from": 1957, "to": 1957 },
+      { "team": "TCH", "from": 1958, "to": 1958 },
+      { "team": "TCH", "from": 1959, "to": 1959 },
+      { "team": "TCH", "from": 1960, "to": 1960 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q913211" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "PVM",
+      "id": 9235,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 20, "from": 1956, "goals": 3, "rows": 5, "team": "Czechoslovakia", "to": 1960 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "FK Inter Bratislava", "from": 1956, "to": 1961 },
+          { "club": "sk-slovan-bratislava-1919", "from": 1961, "to": 1963 }
+        ]
+      }
+    }
+  }
+}

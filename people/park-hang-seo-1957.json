@@ -1,0 +1,147 @@
+{
+  "name": { "known": "Park Hang-seo", "given": "Hang-seo", "family": "Park", "full": "Park Hang-seo" },
+  "born": "1957",
+  "nationality": "KOR",
+  "appearance": {
+    "height": 167,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1983,
+    "mainClub": "gimcheon-sangmu-fc-2021",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "'60s CMF known for versatility and vision; linked defense and attack seamlessly.",
+    "careerSummary": "Rose at POSCO Atoms; midfield general for South Korea (1980s); managed Vietnam national team (2017-23).",
+    "career": [
+      { "season": "1982", "club": "gimcheon-sangmu-fc-2021" },
+      { "season": "1983", "club": "gimcheon-sangmu-fc-2021" },
+      { "season": "1984", "club": "fc-seoul-1983" },
+      { "season": "1985", "club": "fc-seoul-1983" },
+      { "season": "1986", "club": "fc-seoul-1983" },
+      { "season": "1987", "club": "fc-seoul-1983" },
+      { "season": "1988", "club": "fc-seoul-1983" }
+    ],
+    "nationalTeam": [
+      { "team": "KOR", "squad": "U20", "from": 1978, "to": 1978 },
+      { "team": "KOR", "from": 1979, "to": 1979 },
+      { "team": "KOR", "from": 1980, "to": 1980 },
+      { "team": "KOR", "from": 1981, "to": 1981, "caps": 1, "goals": 0 },
+      { "team": "KOR", "from": 1982, "to": 1982 }
+    ],
+    "honours": [
+      { "team": "KOR", "competition": "AFC U-20 Asian Cup", "season": "1978" },
+      { "team": "fc-seoul-1983", "competition": "K League 1", "season": "1985" }
+    ],
+    "awards": [
+      { "name": "Korean President's Cup", "season": "1977" },
+      { "name": "K League 1 Best XI", "season": "1985" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q7137763" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "HEO",
+      "id": 6149,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Park_Hang-seo_1_(cropped).JPG",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Hanyang University" },
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "from": 1978, "rows": 1, "team": "South Korea U20", "to": 1978 },
+          { "from": 1979, "rows": 4, "team": "South Korea", "to": 1982 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "gimcheon-sangmu-fc-2021", "from": 1982, "to": 1983 },
+          { "apps": 99, "club": "fc-seoul-1983", "from": 1984, "goals": 15, "to": 1988 }
+        ]
+      }
+    }
+  }
+}

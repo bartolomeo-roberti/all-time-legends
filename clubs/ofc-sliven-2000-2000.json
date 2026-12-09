@@ -1,0 +1,55 @@
+{
+  "name": "OFC Sliven 2000",
+  "shortName": "OFC",
+  "country": "BUL",
+  "founded": "2000",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff8800",
+        "pattern": "plain",
+        "trim": "#ff8800",
+        "shorts": "#436eee",
+        "socks": "#ff8800",
+        "description": "orange; blue shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Bulgarian Cup", "season": "1989/90" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q610456" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Slivenum Textorum",
+      "cloneShortName": "SAQ",
+      "fictionalId": 1799,
+      "foundedSource": "https://www.wikidata.org/wiki/Q610456",
+      "id": 2734,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Sliven&oldid=1378295766",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Sliven&oldid=1378295766",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Slivenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

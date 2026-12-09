@@ -1,0 +1,139 @@
+{
+  "name": {
+    "known": "Baylón",
+    "given": "Julio",
+    "family": "Baylón",
+    "full": "Julio Alberto Temístocles Baylon Aragonés"
+  },
+  "born": "1947",
+  "nationality": "PER",
+  "appearance": { "height": 183, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1972,
+    "mainClub": "rochester-lancers-1967",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "Forward known for his goal-scoring instincts and flair in the early 1970s.",
+    "careerSummary": "Emerged at Sport Boys; peak in the 1960s; remembered as a prolific goal-scorer in Peruvian football.",
+    "career": [
+      { "season": "1970", "club": "alianza-lima-1921" },
+      { "season": "1973/74", "clubName": "SC Fortuna Köln", "apps": 13, "goals": 1 },
+      { "season": "1975/76", "clubName": "SC Fortuna Köln", "apps": 12, "goals": 3 },
+      { "season": "1976/77", "clubName": "FC 08 Homburg", "apps": 19, "goals": 3 },
+      { "season": "1977/78", "clubName": "SC Fortuna Köln", "apps": 21, "goals": 4 },
+      { "season": "1978", "club": "rochester-lancers-1967" },
+      { "season": "1979", "club": "rochester-lancers-1967" },
+      { "season": "1980", "club": "rochester-lancers-1967" }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 1968, "to": 1968 },
+      { "team": "PER", "from": 1969, "to": 1969 },
+      { "team": "PER", "from": 1970, "to": 1970 },
+      { "team": "PER", "from": 1971, "to": 1971 },
+      { "team": "PER", "from": 1972, "to": 1972 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q686403" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JBY",
+      "id": 6645,
+      "lookPhotoDate": "1968-10-20",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Baylon.jpg",
+      "player": {
+        "careerSources": ["period", "sonar", "sonar", "sonar", "sonar", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 32, "from": 1968, "goals": 2, "rows": 5, "team": "Peru", "to": 1972 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "alianza-lima-1921", "from": 1970, "to": 1970 },
+          { "apps": 13, "clubName": "SC Fortuna Köln", "from": 1973, "goals": 1, "to": 1974 },
+          { "apps": 12, "clubName": "SC Fortuna Köln", "from": 1975, "goals": 3, "to": 1976 },
+          { "apps": 19, "clubName": "FC 08 Homburg", "from": 1976, "goals": 3, "to": 1977 },
+          { "apps": 21, "clubName": "SC Fortuna Köln", "from": 1977, "goals": 4, "to": 1978 },
+          { "apps": 31, "club": "rochester-lancers-1967", "from": 1978, "goals": 7, "to": 1980 }
+        ]
+      }
+    }
+  }
+}

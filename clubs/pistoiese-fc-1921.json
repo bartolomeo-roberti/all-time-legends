@@ -1,0 +1,53 @@
+{
+  "name": "Pistoiese FC",
+  "fullName": "Associazione Sportiva Dilettantistica Pistoiese",
+  "shortName": "PIS",
+  "country": "ITA",
+  "founded": "1921",
+  "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f8370e",
+        "pattern": "plain",
+        "trim": "#ff9000",
+        "shorts": "#ff9000",
+        "socks": "#ff0000",
+        "description": "red, orange trim; orange shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1279917" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pistorium Armorum",
+      "cloneShortName": "RMR",
+      "fictionalId": 1346,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1279917",
+      "id": 2223,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Pistoiese_SSD&oldid=1365712138",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Pistoiese_SSD&oldid=1365712138",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pistorium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

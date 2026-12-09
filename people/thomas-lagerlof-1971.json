@@ -1,0 +1,34 @@
+{
+  "name": { "known": "Thomas Lagerlöf", "given": "Thomas", "family": "Lagerlöf" },
+  "born": "1971",
+  "nationality": "SWE",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Väsby United", "from": 2008, "to": 2011 },
+      { "teamName": "IK Sirius", "from": 2012, "to": 2018 },
+      { "team": "djurgardens-if-fotboll-1899", "from": 2018, "to": 2025 }
+    ],
+    "honours": [
+      { "team": "djurgardens-if-fotboll-1899", "competition": "Allsvenskan", "season": "2019" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q465704" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Thomas_Lagerlöf" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 530,
+        "sources": [
+          { "reference": "Q465704", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Thomas_Lagerlöf", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Sweden with one Allsvenskan title (2019) but no other major honours."
+      },
+      "dnaCode": "LEF",
+      "id": 11347
+    }
+  }
+}

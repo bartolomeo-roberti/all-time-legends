@@ -1,0 +1,49 @@
+{
+  "name": "Aluminium Nag Hammâdi",
+  "shortName": "ANH",
+  "country": "EGY",
+  "founded": "1962",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#094ca1",
+        "pattern": "plain",
+        "trim": "#094ca1",
+        "shorts": "#000000",
+        "socks": "#094ca1",
+        "description": "royal blue; black shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ffff11",
+        "pattern": "plain",
+        "trim": "#ffff11",
+        "shorts": "#ffff11",
+        "socks": "#000000",
+        "description": "yellow; yellow shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Naghammadium Nitriae",
+      "cloneShortName": "NTR",
+      "fictionalId": 740,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2840539",
+      "id": 1120,
+      "kits": {
+        "away": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Aluminium_Nag_Hammadi&oldid=208777544",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Aluminium_Nag_Hammadi&oldid=208777544",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Naghammadium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

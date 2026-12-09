@@ -1,0 +1,49 @@
+{
+  "name": "SSV Ulm 1846 Fußball",
+  "shortName": "ULM",
+  "country": "GER",
+  "founded": "1894",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fbfbfb",
+        "pattern": "plain",
+        "trim": "#fbfbfb",
+        "shorts": "#fbfbfb",
+        "socks": "#fbfbfb",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#747474",
+        "pattern": "plain",
+        "trim": "#747474",
+        "shorts": "#747474",
+        "socks": "#747474",
+        "description": "grey; grey shorts, grey socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ulma Celsa",
+      "cloneShortName": "CSA",
+      "fictionalId": 1316,
+      "foundedSource": "https://www.wikidata.org/wiki/Q14551982",
+      "id": 2193,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SSV_Ulm_1846&oldid=1376652583",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SSV_Ulm_1846&oldid=1376652583",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ulma",
+      "latinCitySource": "la-label"
+    }
+  }
+}

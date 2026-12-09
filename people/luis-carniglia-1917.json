@@ -1,0 +1,71 @@
+{
+  "name": { "known": "Luis Carniglia", "given": "Luis", "family": "Carniglia" },
+  "born": "1917",
+  "nationality": "ARG",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 194,
+    "characteristics": { "discipline": 1, "reading": 2, "developing": -2, "motivating": 2 },
+    "spells": [
+      { "team": "nice-1904", "from": 1955, "to": 1957 },
+      { "team": "real-madrid-1902", "from": 1957, "to": 1959 },
+      { "team": "acf-fiorentina-1926", "from": 1959, "to": 1960 },
+      { "team": "ssc-bari-1908", "from": 1961, "to": 1961 },
+      { "team": "roma-1927", "from": 1961, "to": 1963 },
+      { "team": "milan-1899", "from": 1963, "to": 1964 },
+      { "team": "deportivo-la-coruna-1906", "from": 1964, "to": 1965 },
+      { "team": "bologna-1909", "from": 1965, "to": 1968 },
+      { "team": "juventus-1897", "from": 1969, "to": 1970 },
+      { "teamName": "San Lorenzo", "from": 1973, "to": 1973 },
+      { "team": "bordeaux-1881", "from": 1978, "to": 1979 }
+    ],
+    "honours": [
+      { "team": "nice-1904", "competition": "Ligue 1", "season": "1955/56" },
+      { "team": "real-madrid-1902", "competition": "La Liga", "season": "1957/58" },
+      { "team": "real-madrid-1902", "competition": "UEFA Champions League", "season": "1957/58" },
+      { "team": "real-madrid-1902", "competition": "UEFA Champions League", "season": "1958/59" },
+      { "team": "roma-1927", "competition": "Inter-Cities Fairs Cup", "season": "1960/61" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q516363" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Luis_Carniglia" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "He produced disciplined, trophy-winning teams at Real Madrid and Roma, but his many short spells at clubs such as Fiorentina, Bari, Milan and Juventus suggest mixed control over dressing rooms.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He twice won the European Cup with Real Madrid, including the 1958 final against AC Milan and the 1959 final against Reims, which points to strong match management at the highest level.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record shows no clear breakthrough of youth development, with his greatest Madrid sides built around established stars like Di Stéfano, Gento and Puskás rather than home-grown youngsters.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Real Madrid to La Liga in 1957–58 and the European Cup in both 1957–58 and 1958–59, which shows he could drive elite squads to sustained winning.",
+            "source": "editor"
+          }
+        ],
+        "id": 76,
+        "sources": [
+          { "reference": "Q516363", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Luis_Carniglia", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two European Cups and a league title with Real Madrid, plus a Ligue 1 with Nice and the Inter-Cities Fairs Cup with Roma, marking a strong but brief peak at the top level."
+      },
+      "dnaCode": "CII",
+      "id": 11057,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Luis_Antonio_Carniglia.jpg"
+    }
+  }
+}

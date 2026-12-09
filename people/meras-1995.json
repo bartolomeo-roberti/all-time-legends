@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Meraş", "given": "Umut", "family": "Meraş", "full": "Cengiz Umut Meraş" },
+  "born": "1995",
+  "nationality": "TUR",
+  "appearance": {
+    "height": 178,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2021,
+    "mainClub": "bursaspor-1963",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Contemporary CDF known for progressive passing; composed ball-playing center-back.",
+    "careerSummary": "Emerged at Viitorul Constanța; peak at Lech Poznań (2019-22); Romanian international, reliable LB.",
+    "career": [
+      { "season": "2014/15", "club": "boluspor-1965", "apps": 11, "goals": 0 },
+      { "season": "2015/16", "club": "boluspor-1965", "apps": 22, "goals": 0 },
+      { "season": "2016/17", "club": "boluspor-1965", "apps": 13, "goals": 0 },
+      { "season": "2017/18", "club": "boluspor-1965", "apps": 27, "goals": 2 },
+      { "season": "2018/19", "club": "boluspor-1965", "apps": 3, "goals": 0 },
+      { "season": "2018/19", "club": "bursaspor-1963", "apps": 27, "goals": 2 },
+      { "season": "2019/20", "club": "le-havre-ac-1884", "apps": 22, "goals": 0 },
+      { "season": "2020/21", "club": "le-havre-ac-1884", "apps": 31, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 2019, "to": 2019, "caps": 6, "goals": 0 },
+      { "team": "TUR", "from": 2020, "to": 2020, "caps": 3, "goals": 0 },
+      { "team": "TUR", "from": 2021, "to": 2021, "caps": 6, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "besiktas-j-k-football-1903", "competition": "Turkish Super Cup", "season": "2021/22" },
+      { "team": "besiktas-j-k-football-1903", "competition": "Turkish Cup", "season": "2023/24" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q23063266" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "UMR",
+      "id": 5165,
+      "lookPhotoDate": "2023-08-23",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Umut_Mera%C5%9F_(cropped).jpg",
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 3, "team": "Turkey" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "boluspor-1965", "from": 2014, "to": 2018 },
+          { "club": "bursaspor-1963", "from": 2018 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Gil Vicente F.C.",
+  "fullName": "Gil Vicente Futebol Clube",
+  "shortName": "GVF",
+  "country": "POR",
+  "founded": "1924",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e40023",
+        "pattern": "plain",
+        "trim": "#d90015",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white, blue trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barcelosum Gentium",
+      "cloneShortName": "BRC",
+      "fictionalId": 687,
+      "foundedSource": "https://www.wikidata.org/wiki/Q926438",
+      "id": 1042,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gil_Vicente_F.C.&oldid=1384348383",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gil_Vicente_F.C.&oldid=1384348383",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barcelosum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

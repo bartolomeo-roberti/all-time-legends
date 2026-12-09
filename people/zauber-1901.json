@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Zauber", "given": "Samuel", "family": "Zauber", "full": "Samuel Zauber" },
+  "born": "1901",
+  "nationality": "ROU",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1925,
+    "mainClub": "maccabi-bucharest-1919",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 61,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 137,
+        "sweeping": 99,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "Early 1900s shot-stopper known for commanding presence; pioneer of Romanian goalkeeping.",
+    "careerSummary": "Emerged at Chinezul Timișoara; peak at Ripensia Timișoara (1920s); pioneering goalkeeper, 5x league champion, interwar star.",
+    "career": [
+      { "season": "1924/25", "club": "maccabi-bucharest-1919" },
+      { "season": "1928/29", "club": "maccabi-bucharest-1919" },
+      { "season": "1929/30", "club": "maccabi-bucharest-1919" },
+      { "season": "1930/31", "club": "maccabi-bucharest-1919" },
+      { "season": "1931/32", "club": "maccabi-bucharest-1919" },
+      { "season": "1932/33", "club": "maccabi-bucharest-1919" },
+      { "season": "1933/34", "club": "maccabi-bucharest-1919" },
+      { "season": "1934/35", "club": "maccabi-bucharest-1919" },
+      { "season": "1935/36", "club": "maccabi-bucharest-1919" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1930, "to": 1930 },
+      { "team": "ROU", "from": 1931, "to": 1931 }
+    ],
+    "awards": [
+      { "name": "Liga II", "season": "1934/35" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q976287" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ZAU",
+      "id": 6593,
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Maccabi București" }
+        ],
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 3, "from": 1930, "goals": 0, "rows": 2, "team": "Romania", "to": 1931 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "maccabi-bucharest-1919", "from": 1924, "to": 1925 },
+          { "club": "maccabi-bucharest-1919", "from": 1928, "to": 1936 }
+        ]
+      }
+    }
+  }
+}

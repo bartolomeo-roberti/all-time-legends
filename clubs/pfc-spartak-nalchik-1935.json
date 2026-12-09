@@ -1,0 +1,50 @@
+{
+  "name": "PFC Spartak Nalchik",
+  "fullName": "Professional Football Club Spartak Nalchik",
+  "shortName": "NAL",
+  "country": "RUS",
+  "founded": "1935",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ed1c24",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#e31e24",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ed1c24",
+        "shorts": "#e31e24",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Naltschik Caucasi",
+      "cloneShortName": "CSI",
+      "fictionalId": 682,
+      "foundedSource": "https://www.wikidata.org/wiki/Q693951",
+      "id": 1033,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Spartak_Nalchik&oldid=1383086821",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Spartak_Nalchik&oldid=1383086821",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Naltschik",
+      "latinCitySource": "la-label"
+    }
+  }
+}

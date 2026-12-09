@@ -1,0 +1,57 @@
+{
+  "name": "SK Admira Wien",
+  "shortName": "ADM",
+  "country": "AUT",
+  "founded": "1905",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and white vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "List of Austrian football champions", "season": "1935/36" },
+    { "competition": "List of Austrian football champions", "season": "1936/37" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q459929" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vindobona Lunata",
+      "cloneShortName": "LTA",
+      "fictionalId": 977,
+      "foundedSource": "https://www.wikidata.org/wiki/Q459929",
+      "id": 1818,
+      "kits": {
+        "away": {
+          "source": "https://it.wikipedia.org/w/index.php?title=Eisenbahnersportverein_Admira_Wien&oldid=150062842",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://it.wikipedia.org/w/index.php?title=Eisenbahnersportverein_Admira_Wien&oldid=150062842",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vindobona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

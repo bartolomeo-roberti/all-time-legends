@@ -1,0 +1,51 @@
+{
+  "name": "CD Logroñés",
+  "fullName": "Club Deportivo Logroñés",
+  "shortName": "LOG",
+  "country": "ESP",
+  "founded": "1940",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and red vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lucronium Vineti",
+      "cloneShortName": "VTI",
+      "fictionalId": 709,
+      "foundedSource": "https://www.wikidata.org/wiki/Q657865",
+      "id": 1069,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Logro%C3%B1%C3%A9s&oldid=1370215065",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Logro%C3%B1%C3%A9s&oldid=1370215065",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lucronium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Tadao Kobayashi", "given": "Tadao", "family": "Kobayashi", "full": "Tadao Kobayashi" },
+  "born": "1930",
+  "nationality": "JPN",
+  "appearance": {
+    "height": 175,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "He possessed a wiry frame and a restless energy, always seeming to be on the verge of movement. His quick, darting runs were mirrored in his sharp, alert gaze."
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "RAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1956,
+    "mainClub": "keio-brb",
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 250,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 250,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 250,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "A quick forward with good dribbling and flair, Kobayashi is a threat on the wing, capable of creating chances with his pace.",
+    "careerSummary": "Stars for Keio University's alumni club Keio BRB, winning the Emperor's Cup in 1954 and 1956, and earns his first Japan cap in 1956, going on to represent Japan at that year's Melbourne Olympics.",
+    "nationalTeam": [
+      { "team": "JPN", "from": 1956, "to": 1956, "caps": 3, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2055021" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TKB",
+      "hairText": "Dark, spiky, often sweat-slicked",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 2497,
+      "player": {
+        "confidence": "high",
+        "national": [
+          { "apps": 3, "from": 1956, "goals": 0, "rows": 1, "team": "Japan", "to": 1956 }
+        ],
+        "noHonours": true
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Atlético Clube de Portugal",
+  "shortName": "PAI",
+  "country": "POR",
+  "founded": "1942",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fecd39",
+        "pattern": "stripes",
+        "patternColour": "#000066",
+        "trim": "#142753",
+        "shorts": "#142753",
+        "socks": "#142753",
+        "description": "yellow and navy vertical stripes, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#fecd39",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#fecd39",
+        "socks": "#fecd39",
+        "description": "yellow, blue trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga Portugal 2", "season": "1958/59" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q757422" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Olisipo Navigantium",
+      "cloneShortName": "LSP",
+      "fictionalId": 1711,
+      "foundedSource": "https://www.wikidata.org/wiki/Q757422",
+      "id": 2646,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Clube_de_Portugal&oldid=1376012802",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Clube_de_Portugal&oldid=1376012802",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Olisipo",
+      "latinCitySource": "la-label"
+    }
+  }
+}

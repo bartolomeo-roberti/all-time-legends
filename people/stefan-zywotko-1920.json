@@ -1,0 +1,58 @@
+{
+  "name": { "known": "Stefan Żywotko", "given": "Stefan", "family": "Żywotko" },
+  "born": "1920",
+  "nationality": "POL",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 2, "reading": 0, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Arkonia Szczecin", "from": 1956, "to": 1965 },
+      { "team": "pogon-szczecin-1948", "from": 1965, "to": 1970 },
+      { "teamName": "Arkonia Szczecin", "from": 1970, "to": 1972 },
+      { "teamName": "Warta Poznań", "from": 1972, "to": 1975 },
+      { "teamName": "Arka Gdynia", "from": 1975, "to": 1977 },
+      { "teamName": "Warta Poznań", "from": 1977, "to": 1977 },
+      { "teamName": "JS Kabylie", "from": 1977, "to": 1991 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3497910" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Stefan_Żywotko" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Żywotko preferred to keep strict discipline over his players.",
+            "source": "https://en.wikipedia.org/wiki/Stefan_%C5%BBywotko"
+          },
+          {
+            "kind": "reading",
+            "quote": "Winning the African Cup of Champions Clubs in 1981 and again in 1990 shows he could adapt effectively in major continental knockout campaigns over time.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "JS Kabylie under Żywotko produced striker Nacer Bouiche as top scorer with 36 league goals, but the available record does not clearly show repeated first-team promotion of teenage talents.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led JS Kabylie to seven Algerian league titles, two African Cup of Champions Clubs wins, and an Algerian Cup across a 14-year reign, which points to exceptional squad motivation and sustained overachievement.",
+            "source": "editor"
+          }
+        ],
+        "id": 457,
+        "sources": [
+          { "reference": "Q3497910", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Stefan_Żywotko", "type": "wikipedia" }
+        ],
+        "starsReason": "Won seven Algerian league titles, two African Cup of Champions Clubs, and an Algerian Cup with JS Kabylie over a 14-year tenure, establishing a strong continental record."
+      },
+      "dnaCode": "ZYW",
+      "id": 11299
+    }
+  }
+}

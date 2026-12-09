@@ -1,0 +1,52 @@
+{
+  "name": "Boldklubben af 1893",
+  "shortName": "BLD",
+  "country": "DEN",
+  "founded": "1893",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000080",
+        "socks": "#000080",
+        "description": "white; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#f02539",
+        "pattern": "plain",
+        "trim": "#f02539",
+        "shorts": "#f02539",
+        "socks": "#f02539",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q795173" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hafnia Borealis",
+      "cloneShortName": "HAF",
+      "fictionalId": 1750,
+      "foundedSource": "https://www.wikidata.org/wiki/Q795173",
+      "id": 2685,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Boldklubben_af_1893&oldid=1382992560",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Boldklubben_af_1893&oldid=1382992560",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hafnia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

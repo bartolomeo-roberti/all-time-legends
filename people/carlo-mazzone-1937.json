@@ -1,0 +1,53 @@
+{
+  "name": { "known": "Carlo Mazzone", "given": "Carlo", "family": "Mazzone" },
+  "born": "1937",
+  "nationality": "ITA",
+  "appearance": { "hairStyle": "bald", "beardStyle": "none" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "ascoli-calcio-1898-fc-1898", "from": 1968, "to": 1975 },
+      { "team": "acf-fiorentina-1926", "from": 1975, "to": 1977 },
+      { "team": "unione-sportiva-catanzaro-1927", "from": 1978, "to": 1980 },
+      { "team": "ascoli-calcio-1898-fc-1898", "from": 1980, "to": 1984 },
+      { "team": "bologna-1909", "from": 1985, "to": 1986 },
+      { "team": "lecce-1908", "from": 1987, "to": 1990 },
+      { "team": "pescara-1936", "from": 1990, "to": 1991 },
+      { "team": "cagliari-1920", "from": 1991, "to": 1993 },
+      { "team": "roma-1927", "from": 1993, "to": 1996 },
+      { "team": "cagliari-1920", "from": 1996, "to": 1997 },
+      { "team": "ssc-napoli-1926", "from": 1997, "to": 1998 },
+      { "team": "bologna-1909", "from": 1998, "to": 1999 },
+      { "team": "a-c-perugia-calcio-1905", "from": 1999, "to": 2000 },
+      { "team": "brescia-1911", "from": 2000, "to": 2003 },
+      { "team": "bologna-1909", "from": 2003, "to": 2005 },
+      { "team": "us-livorno-1915-1915", "from": 2006, "to": 2006 }
+    ],
+    "honours": [
+      { "team": "ascoli-calcio-1898-fc-1898", "competition": "Serie C", "season": "1971/72" },
+      { "team": "acf-fiorentina-1926", "competition": "Anglo-Italian League Cup", "season": "1975" },
+      { "team": "lecce-1908", "competition": "Serie B", "season": "1987/88" },
+      { "team": "bologna-1909", "competition": "UEFA Intertoto Cup", "season": "1998" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1042327" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Carlo_Mazzone" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 179,
+        "sources": [
+          { "reference": "Q1042327", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Carlo_Mazzone", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career without a major title, spanning 24 seasons in Serie A with various clubs."
+      },
+      "dnaCode": "COO",
+      "id": 11116,
+      "lookPhotoDate": "1968",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Serie_C_1967-68_-_Carlo_Mazzone.jpg"
+    }
+  }
+}

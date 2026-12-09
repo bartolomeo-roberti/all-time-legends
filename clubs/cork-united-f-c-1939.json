@@ -1,0 +1,40 @@
+{
+  "name": "Cork United F.C.",
+  "shortName": "CRK",
+  "country": "IRL",
+  "founded": "1939",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#008000",
+        "description": "green, white trim; white shorts, green socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q5131588" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Corcagia Aquae",
+      "cloneShortName": "AQU",
+      "fictionalId": 1735,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5131588",
+      "id": 2670,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cork_United_F.C._(1940%E2%80%931948)&oldid=1367325935",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Corcagia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

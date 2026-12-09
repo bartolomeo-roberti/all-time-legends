@@ -1,0 +1,60 @@
+{
+  "name": "Yokohama FC",
+  "fullName": "Yokohama Football Club",
+  "shortName": "YOK",
+  "country": "JPN",
+  "founded": "1999",
+  "colours": { "primary": "#7fbcdc", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-fess", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1d81fa",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#003586",
+        "socks": "#003586",
+        "description": "turquoise, white trim; dark blue shorts, dark blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#c3c3c3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Emperor's Cup", "season": "1993" },
+    { "competition": "Asian Cup Winners' Cup", "season": "1995" },
+    { "competition": "Asian Super Cup", "season": "1995" },
+    { "competition": "Emperor's Cup", "season": "1998" },
+    { "competition": "J2 League", "season": "2006" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1062259" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Yokohama Aurea",
+      "cloneShortName": "YOK",
+      "fictionalId": 225,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1062259",
+      "id": 379,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Yokohama_FC&oldid=1384753268",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Yokohama_FC&oldid=1384753268",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Yokohama",
+      "latinCitySource": "la-label"
+    }
+  }
+}

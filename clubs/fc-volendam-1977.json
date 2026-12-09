@@ -1,0 +1,58 @@
+{
+  "name": "FC Volendam",
+  "fullName": "Football Club Volendam",
+  "shortName": "VOE",
+  "country": "NED",
+  "founded": "1977",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fc6810",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#f97500",
+        "description": "orange, black trim; black shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#180f11",
+        "pattern": "plain",
+        "trim": "#91e0fe",
+        "shorts": "#9ce0ff",
+        "socks": "#000000",
+        "description": "black, light blue trim; light blue shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eerste Divisie", "season": "1966/67" },
+    { "competition": "Eerste Divisie", "season": "1969/70" },
+    { "competition": "Eerste Divisie", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q738060" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Volendamum Piscatorum",
+      "cloneShortName": "VOM",
+      "fictionalId": 1418,
+      "foundedSource": "https://www.wikidata.org/wiki/Q738060",
+      "id": 2304,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Volendam&oldid=1382209407",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Volendam&oldid=1382209407",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Volendamum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

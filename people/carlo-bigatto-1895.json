@@ -1,0 +1,34 @@
+{
+  "name": { "known": "Carlo Bigatto", "given": "Carlo", "family": "Bigatto" },
+  "born": "1895",
+  "nationality": "ITA",
+  "appearance": { "beardStyle": "moustache", "beardColour": "dark-brown", "skinTone": "very-light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "juventus-1897", "from": 1934, "to": 1935 }
+    ],
+    "honours": [
+      { "team": "juventus-1897", "competition": "Serie A", "season": "1934/35" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q67992" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Carlo_Bigatto" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 645,
+        "sources": [
+          { "reference": "Q67992", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Carlo_Bigatto", "type": "wikipedia" }
+        ],
+        "starsReason": "Won Serie A with Juventus in 1934/35 but had a very brief top-division coaching career with no other major honours."
+      },
+      "dnaCode": "ITT",
+      "id": 11429,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Carlo_Bigatto_-_Foot-Ball_Club_Juventus.jpg"
+    }
+  }
+}

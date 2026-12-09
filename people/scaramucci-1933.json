@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Scaramucci", "given": "Aldo", "family": "Scaramucci" },
+  "born": "1933",
+  "nationality": "ITA",
+  "appearance": { "height": 185, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1960,
+    "mainClub": "siena-fc-1904",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Crafty central midfielder known for his tactical intelligence and ball retention; played a pivotal role in Italy's midfield during the 1930s.",
+    "careerSummary": "Fiorentina playmaker (1950s); creative but injury-prone; brief Italy caps.",
+    "career": [
+      { "season": "1953/54", "clubName": "Montevarchi Calcio Aquila 1902" },
+      { "season": "1954/55", "club": "acf-fiorentina-1926" },
+      { "season": "1955/56", "club": "acf-fiorentina-1926" },
+      { "season": "1956/57", "club": "acf-fiorentina-1926" },
+      { "season": "1957/58", "club": "acf-fiorentina-1926" },
+      { "season": "1958/59", "club": "siena-fc-1904" },
+      { "season": "1959/60", "club": "siena-fc-1904" },
+      { "season": "1960/61", "club": "siena-fc-1904" },
+      { "season": "1961/62", "club": "siena-fc-1904" }
+    ],
+    "honours": [
+      { "team": "acf-fiorentina-1926", "competition": "Serie A", "season": "1955/56" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3609316" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ACM",
+      "id": 9791,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Aldo_Scaramucci.webp",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "palmares": [
+          { "competition": "Serie A", "count": 1 }
+        ],
+        "stays": [
+          { "apps": 125, "clubName": "Montevarchi Calcio Aquila 1902", "from": 1953, "goals": 26, "to": 1954 },
+          { "apps": 18, "club": "acf-fiorentina-1926", "from": 1954, "goals": 0, "to": 1958 },
+          { "apps": 70, "club": "siena-fc-1904", "from": 1958, "goals": 8, "to": 1962 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Forlì F.C.",
+  "fullName": "Forlì Football Club",
+  "shortName": "FOL",
+  "country": "ITA",
+  "founded": "1919",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red and white vertical stripes, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#2f2f2f",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#2f2f2f",
+        "socks": "#2f2f2f",
+        "description": "dark grey, black trim; dark grey shorts, dark grey socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Forum Livii Pulchrum",
+      "cloneShortName": "PLC",
+      "fictionalId": 1463,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3077308",
+      "id": 2355,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Forl%C3%AC_FC&oldid=1378256311",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Forl%C3%AC_FC&oldid=1378256311",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Forum Livii",
+      "latinCitySource": "la-label"
+    }
+  }
+}

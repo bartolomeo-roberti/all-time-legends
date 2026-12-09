@@ -1,0 +1,49 @@
+{
+  "name": "SC Schwarz-Weiß Bregenz",
+  "shortName": "SWB",
+  "country": "AUT",
+  "founded": "1919",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Brigantium Alpinum",
+      "cloneShortName": "BRI",
+      "fictionalId": 1097,
+      "foundedSource": "https://www.wikidata.org/wiki/Q699686",
+      "id": 1965,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Schwarz-Wei%C3%9F_Bregenz&oldid=1376328832",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Schwarz-Wei%C3%9F_Bregenz&oldid=1376328832",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Brigantium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

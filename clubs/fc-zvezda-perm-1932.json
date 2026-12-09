@@ -1,0 +1,50 @@
+{
+  "name": "FC Zvezda Perm",
+  "fullName": "Football Club Zvezda Perm",
+  "shortName": "ZVP",
+  "country": "RUS",
+  "founded": "1932",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#094422",
+        "shorts": "#ee0000",
+        "socks": "#0000ff",
+        "description": "red, dark green trim; red shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000e7",
+        "shorts": "#ee0000",
+        "socks": "#008000",
+        "description": "blue; red shorts, green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Permia Gelida",
+      "cloneShortName": "GLD",
+      "fictionalId": 1445,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1981285",
+      "id": 2331,
+      "kits": {
+        "away": {
+          "source": "https://ru.wikipedia.org/w/index.php?title=%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1%2C_%D0%9F%D0%B5%D1%80%D0%BC%D1%8C)&oldid=155713206",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ru.wikipedia.org/w/index.php?title=%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1%2C_%D0%9F%D0%B5%D1%80%D0%BC%D1%8C)&oldid=155713206",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Permia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Atlético Baleares",
+  "fullName": "Club Atlético Baleares",
+  "shortName": "BLR",
+  "country": "ESP",
+  "founded": "1920",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000cc",
+        "description": "white and blue vertical stripes; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000cc",
+        "socks": "#0000cc",
+        "description": "blue, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Palma Gemmata",
+      "cloneShortName": "PAX",
+      "fictionalId": 943,
+      "foundedSource": "https://www.wikidata.org/wiki/Q855199",
+      "id": 1764,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Atl%C3%A9tico_Baleares&oldid=1384159054",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Atl%C3%A9tico_Baleares&oldid=1384159054",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Palma",
+      "latinCitySource": "latinized"
+    }
+  }
+}

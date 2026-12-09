@@ -1,0 +1,54 @@
+{
+  "name": "FC Torpedo Kutaisi",
+  "fullName": "Football Club Torpedo Kutaisi",
+  "shortName": "KUT",
+  "country": "GEO",
+  "founded": "1946",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-fess", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fafafa",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Georgian Super Cup", "season": "2019" },
+    { "competition": "Georgian Super Cup", "season": "2024" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cytaea Florae",
+      "cloneShortName": "FLO",
+      "fictionalId": 789,
+      "foundedSource": "https://www.wikidata.org/wiki/Q38781",
+      "id": 1194,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Torpedo_Kutaisi&oldid=1384271214",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Torpedo_Kutaisi&oldid=1384271214",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cytaea",
+      "latinCitySource": "la-label"
+    }
+  }
+}

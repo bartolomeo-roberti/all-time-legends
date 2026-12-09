@@ -1,0 +1,38 @@
+{
+  "name": { "known": "Sergio Gómez", "given": "Sergio", "family": "Gómez" },
+  "born": "1981",
+  "nationality": "ARG",
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "teamName": "Fénix", "from": 2013, "to": 2014 },
+      { "teamName": "Deportivo Español", "from": 2014, "to": 2015 },
+      { "teamName": "Flandria", "from": 2015, "to": 2018 },
+      { "teamName": "Almagro", "from": 2018, "to": 2019 },
+      { "teamName": "San Martín de Tucumán", "from": 2019, "to": 2021 },
+      { "team": "ferro-carril-oeste-1904", "from": 2021, "to": 2021 },
+      { "teamName": "Godoy Cruz", "from": 2022, "to": 2022 },
+      { "teamName": "Atlético Tucumán", "from": 2023, "to": 2024 },
+      { "teamName": "Platense", "from": 2024, "to": 2025 },
+      { "team": "newells-old-boys-1903", "from": 2026, "to": 2026 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q111949572" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Sergio_Gómez_(footballer,_born_1981)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 190,
+        "sources": [
+          { "reference": "Q111949572", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Sergio_Gómez_(footballer,_born_1981)", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Argentine Primera División with Platense but has a limited top-division career and no sustained success at the highest level."
+      },
+      "dnaCode": "SOO",
+      "id": 11126
+    }
+  }
+}

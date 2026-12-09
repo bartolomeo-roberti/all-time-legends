@@ -1,0 +1,57 @@
+{
+  "name": "FC Zbrojovka Brno",
+  "shortName": "ZBR",
+  "country": "CZE",
+  "founded": "1913",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#0044ff",
+        "shorts": "#0044ff",
+        "socks": "#ff0000",
+        "description": "red and white vertical stripes, blue trim; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "UEFA Intertoto Cup", "season": "1975" },
+    { "competition": "UEFA Intertoto Cup", "season": "1976" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q724832" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bruna Velox",
+      "cloneShortName": "VEX",
+      "fictionalId": 572,
+      "foundedSource": "https://www.wikidata.org/wiki/Q724832",
+      "id": 868,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Zbrojovka_Brno&oldid=1381001473",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Zbrojovka_Brno&oldid=1381001473",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bruna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

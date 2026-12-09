@@ -1,0 +1,53 @@
+{
+  "name": { "known": "Erik ten Hag", "given": "Erik", "family": "ten Hag" },
+  "born": "1970",
+  "nationality": "NED",
+  "appearance": {
+    "hairStyle": "bald",
+    "hairColour": "dark-brown",
+    "beardStyle": "full",
+    "beardColour": "brown",
+    "skinTone": "light"
+  },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Go Ahead Eagles", "from": 2012, "to": 2013 },
+      { "teamName": "Bayern Munich II", "from": 2013, "to": 2015 },
+      { "team": "fc-utrecht-1970", "from": 2015, "to": 2017 },
+      { "team": "afc-ajax-1900", "from": 2017, "to": 2022 },
+      { "team": "manchester-united-1878", "from": 2022, "to": 2024 },
+      { "team": "bayer-leverkusen-1904", "from": 2025, "to": 2025 }
+    ],
+    "honours": [
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "2018/19" },
+      { "team": "afc-ajax-1900", "competition": "KNVB Cup", "season": "2018/19" },
+      { "team": "afc-ajax-1900", "competition": "Johan Cruyff Shield", "season": "2019/20" },
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "2020/21" },
+      { "team": "afc-ajax-1900", "competition": "KNVB Cup", "season": "2020/21" },
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "2021/22" },
+      { "team": "manchester-united-1878", "competition": "EFL Cup", "season": "2022/23" },
+      { "team": "manchester-united-1878", "competition": "FA Cup", "season": "2023/24" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2844569" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Erik_ten_Hag" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 117,
+        "sources": [
+          { "reference": "Q2844569", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Erik_ten_Hag", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple Eredivisie titles and domestic cups at Ajax, plus domestic cup success at Manchester United."
+      },
+      "dnaCode": "EIE",
+      "id": 11082,
+      "lookPhotoDate": "2018-08-27",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%B0%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900304_(Erik_ten_Hag).jpg"
+    }
+  }
+}

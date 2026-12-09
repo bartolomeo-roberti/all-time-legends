@@ -1,0 +1,66 @@
+{
+  "name": "FC Kairat",
+  "fullName": "Football Club Kairat",
+  "shortName": "KRT",
+  "country": "KAZ",
+  "founded": "1954",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#baba00",
+        "pattern": "stripes",
+        "patternColour": "#505000",
+        "trim": "#ffdd00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "lime and brown vertical stripes, yellow trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#fdfdfd",
+        "pattern": "plain",
+        "trim": "#454545",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Kazakhstan Cup", "season": "2014" },
+    { "competition": "Kazakhstan Cup", "season": "2015" },
+    { "competition": "Kazakhstan Super Cup", "season": "2016" },
+    { "competition": "Kazakhstan Cup", "season": "2017" },
+    { "competition": "Kazakhstan Super Cup", "season": "2017" },
+    { "competition": "Kazakhstan Premier League", "season": "2020" },
+    { "competition": "Kazakhstan Cup", "season": "2021" },
+    { "competition": "Kazakhstan Premier League", "season": "2024" },
+    { "competition": "Kazakhstan Premier League", "season": "2025" },
+    { "competition": "Kazakhstan Super Cup", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q420594" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Almata Alpium",
+      "cloneShortName": "LMT",
+      "fictionalId": 1068,
+      "foundedSource": "https://www.wikidata.org/wiki/Q420594",
+      "id": 1935,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Kairat&oldid=1382362540",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Kairat&oldid=1382362540",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Almata",
+      "latinCitySource": "la-label"
+    }
+  }
+}

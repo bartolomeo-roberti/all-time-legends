@@ -1,0 +1,52 @@
+{
+  "name": "Hapoel Hadera F.C.",
+  "shortName": "HAH",
+  "country": "ISR",
+  "founded": "1936",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, black trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q6073188" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hadera Lactea",
+      "cloneShortName": "LAC",
+      "fictionalId": 1785,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6073188",
+      "id": 2720,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hapoel_Hadera_F.C.&oldid=1367890685",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hapoel_Hadera_F.C.&oldid=1367890685",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hadera",
+      "latinCitySource": "latinized"
+    }
+  }
+}

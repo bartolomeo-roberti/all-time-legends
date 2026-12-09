@@ -1,0 +1,58 @@
+{
+  "name": "Jeju SK FC",
+  "shortName": "JSK",
+  "country": "KOR",
+  "founded": "1982",
+  "colours": { "primary": "#ec7820", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ec6b32",
+        "pattern": "plain",
+        "trim": "#ec6b32",
+        "shorts": "#ec6b32",
+        "socks": "#ec6b32",
+        "description": "orange; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "K League 1", "season": "1989" },
+    { "competition": "Korean League Cup", "season": "1994" },
+    { "competition": "Korean League Cup", "season": "1996" },
+    { "competition": "Korean League Cup", "season": "2000" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q482617" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ieium Montium",
+      "cloneShortName": "IEI",
+      "fictionalId": 507,
+      "foundedSource": "https://www.wikidata.org/wiki/Q482617",
+      "id": 766,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Jeju_SK_FC&oldid=1379690059",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Jeju_SK_FC&oldid=1379690059",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ieium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

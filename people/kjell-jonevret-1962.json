@@ -1,0 +1,45 @@
+{
+  "name": { "known": "Kjell Jonevret", "given": "Kjell", "family": "Jonevret" },
+  "born": "1962",
+  "nationality": "SWE",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Brommapojkarna", "from": 1995, "to": 1995 },
+      { "teamName": "Sirius", "from": 1998, "to": 1998 },
+      { "teamName": "Västerås", "from": 1999, "to": 2000 },
+      { "teamName": "Café Opera", "from": 2001, "to": 2003 },
+      { "team": "djurgardens-if-fotboll-1899", "from": 2004, "to": 2006 },
+      { "team": "molde-fk-1911", "from": 2006, "to": 2010 },
+      { "team": "viking-fk-1899", "from": 2012, "to": 2016 },
+      { "team": "orlando-pirates-f-c-1937", "from": 2017, "to": 2017 },
+      { "teamName": "Brommapojkarna", "from": 2019, "to": 2019 },
+      { "teamName": "Karlstad", "from": 2023 }
+    ],
+    "honours": [
+      { "team": "djurgardens-if-fotboll-1899", "competition": "Allsvenskan", "season": "2005" },
+      { "team": "djurgardens-if-fotboll-1899", "competition": "Svenska Cupen", "season": "2005" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1744051" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Kjell_Jonevret" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 270,
+        "sources": [
+          { "reference": "Q1744051", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Kjell_Jonevret", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career in Swedish football with one Allsvenskan title and a Svenska Cupen with Djurgården, but no sustained success at the highest level."
+      },
+      "dnaCode": "KJJ",
+      "id": 11175,
+      "lookPhotoDate": "2006-08-05",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Kjell_Jonevret_060805.jpg"
+    }
+  }
+}

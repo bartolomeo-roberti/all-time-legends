@@ -1,0 +1,61 @@
+{
+  "name": "Wigan Athletic F.C.",
+  "fullName": "Wigan Athletic Football Club",
+  "shortName": "WAF",
+  "country": "ENG",
+  "founded": "1932",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#404040",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark grey, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL Trophy", "season": "1984/85" },
+    { "competition": "Football League Second Division", "season": "2002/03" },
+    { "competition": "FA Cup", "season": "2012/13" },
+    { "competition": "EFL League One", "season": "2015/16" },
+    { "competition": "EFL League One", "season": "2017/18" },
+    { "competition": "EFL League One", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18750" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Viganus Carbonum",
+      "cloneShortName": "VGN",
+      "fictionalId": 238,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18750",
+      "id": 396,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wigan_Athletic_F.C.&oldid=1380439361",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wigan_Athletic_F.C.&oldid=1380439361",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Viganus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

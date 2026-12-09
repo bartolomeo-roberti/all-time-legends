@@ -1,0 +1,63 @@
+{
+  "name": { "known": "Manuel Giúdice", "given": "Manuel", "family": "Giúdice" },
+  "born": "1918",
+  "nationality": "ARG",
+  "appearance": { "hairStyle": "bald", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 194,
+    "characteristics": { "discipline": 2, "reading": 2, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "huracan-1908", "from": 1963, "to": 1963 },
+      { "team": "independiente-1905", "from": 1963, "to": 1966 },
+      { "teamName": "Rosario Central", "from": 1966, "to": 1966 },
+      { "team": "velez-sarsfield-1910", "from": 1968, "to": 1968 },
+      { "teamName": "San Lorenzo", "from": 1969, "to": 1969 }
+    ],
+    "honours": [
+      { "team": "independiente-1905", "competition": "Copa Libertadores", "season": "1964" },
+      { "team": "independiente-1905", "competition": "Copa Libertadores", "season": "1965" },
+      { "team": "velez-sarsfield-1910", "competition": "AFA Liga Profesional de Fútbol", "season": "1968" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4160527" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Manuel_Giúdice" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Repeatedly keeping Independiente competitive enough to win three major titles across three seasons suggests a well-organized, controlled side rather than a loose one.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Paolo, 2026-12-02, on G90f's table of the great coaches whose famous trait sat under their top value: \"Raise them to tie\". His famous trait, game reading, ties his top value.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record shows major success with Independiente and Vélez, but there is no clear evidence from the available record of bringing through notable young first-team regulars or stars.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Independiente to the Argentine league title in 1963 and back-to-back Copa Libertadores titles in 1964 and 1965, which marks him as an elite winner.",
+            "source": "editor"
+          }
+        ],
+        "id": 148,
+        "sources": [
+          { "reference": "Q4160527", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Manuel_Giúdice", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Copa Libertadores and two Argentine Primera División titles with Independiente and San Lorenzo in the 1960s."
+      },
+      "dnaCode": "GII",
+      "id": 11098,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Manuel_Gi%C3%BAdice_-_El_Gr%C3%A1fico_2383.jpg"
+    }
+  }
+}

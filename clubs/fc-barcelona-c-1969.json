@@ -1,0 +1,51 @@
+{
+  "name": "FC Barcelona C",
+  "fullName": "Futbol Club Barcelona C",
+  "shortName": "BAA",
+  "country": "ESP",
+  "founded": "1969",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#b20000",
+        "pattern": "stripes",
+        "patternColour": "#002ec5",
+        "trim": "#002ec5",
+        "shorts": "#0000bf",
+        "socks": "#0000bf",
+        "description": "dark red and blue vertical stripes, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ff9f00",
+        "pattern": "plain",
+        "trim": "#00e0a0",
+        "shorts": "#006060",
+        "socks": "#ffa000",
+        "description": "amber, turquoise trim; dark teal shorts, amber socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barcino Mercatoria",
+      "cloneShortName": "BAO",
+      "fictionalId": 266,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2346842",
+      "id": 431,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Barcelona_C&oldid=1379997792",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Barcelona_C&oldid=1379997792",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barcino",
+      "latinCitySource": "la-label"
+    }
+  }
+}

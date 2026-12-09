@@ -1,0 +1,52 @@
+{
+  "name": "Queens Park Rangers F.C.",
+  "fullName": "Queens Park Rangers Football Club",
+  "shortName": "QPR",
+  "country": "ENG",
+  "founded": "1882",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0033ff",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue and white hoops, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#d5c4ec",
+        "pattern": "plain",
+        "trim": "#969bf3",
+        "shorts": "#0033ff",
+        "socks": "#0033ff",
+        "description": "light grey, lilac trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Opulentum",
+      "cloneShortName": "OUM",
+      "fictionalId": 849,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18723",
+      "id": 1328,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Queens_Park_Rangers_F.C.&oldid=1383689856",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Queens_Park_Rangers_F.C.&oldid=1383689856",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

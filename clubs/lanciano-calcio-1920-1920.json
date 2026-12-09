@@ -1,0 +1,50 @@
+{
+  "name": "Lanciano Calcio 1920",
+  "shortName": "LNC",
+  "country": "ITA",
+  "founded": "1920",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Anxanum Fidei",
+      "cloneShortName": "ANX",
+      "fictionalId": 1631,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8648",
+      "id": 2530,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SS_Virtus_Lanciano_1924&oldid=1374106505",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SS_Virtus_Lanciano_1924&oldid=1374106505",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Anxanum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

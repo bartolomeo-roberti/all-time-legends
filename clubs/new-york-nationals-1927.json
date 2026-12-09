@@ -1,0 +1,23 @@
+{
+  "name": "New York Nationals",
+  "shortName": "NYN",
+  "country": "USA",
+  "founded": "1927",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "clavis" },
+  "sources": [
+    { "type": "wikidata", "reference": "Q7013801" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novum Eboracum Mercatus",
+      "cloneShortName": "NAF",
+      "fictionalId": 1182,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7013801",
+      "id": 2057,
+      "kits": {},
+      "latinCity": "Novum Eboracum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

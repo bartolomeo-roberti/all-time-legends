@@ -1,0 +1,38 @@
+{
+  "name": "New York Skyliners",
+  "shortName": "NYS",
+  "country": "USA",
+  "founded": "1966",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#409fff",
+        "trim": "#f5f5f5",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white and sky blue vertical stripes; black shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novum Eboracum Praepotens",
+      "cloneShortName": "PRP",
+      "fictionalId": 1442,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1807751",
+      "id": 2328,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=New_York_Skyliners&oldid=1349938756",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Novum Eboracum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

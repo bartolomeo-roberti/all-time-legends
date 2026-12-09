@@ -1,0 +1,62 @@
+{
+  "name": "Columbus Crew",
+  "shortName": "CRE",
+  "country": "USA",
+  "founded": "1994",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#191919",
+        "shorts": "#000000",
+        "socks": "#ffff00",
+        "description": "yellow, black trim; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "U.S. Open Cup", "season": "2002" },
+    { "competition": "MLS Cup", "season": "2008" },
+    { "competition": "Supporters' Shield", "season": "2008" },
+    { "competition": "Supporters' Shield", "season": "2009" },
+    { "competition": "MLS Cup", "season": "2020" },
+    { "competition": "Campeones Cup", "season": "2021" },
+    { "competition": "MLS Cup", "season": "2023" },
+    { "competition": "Leagues Cup", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q457163" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Columbus Exploratorum",
+      "cloneShortName": "EXP",
+      "fictionalId": 837,
+      "foundedSource": "https://www.wikidata.org/wiki/Q457163",
+      "id": 1268,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Columbus_Crew&oldid=1384416042",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Columbus_Crew&oldid=1384416042",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Columbus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

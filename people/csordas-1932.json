@@ -1,0 +1,163 @@
+{
+  "name": { "known": "Csordás", "given": "Lajos", "family": "Csordás", "full": "Lajos Csordás" },
+  "born": "1932",
+  "nationality": "HUN",
+  "appearance": {
+    "height": 188,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1958,
+    "mainClub": "vasas-fc-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "1950s CFW known for powerful shooting; hard-working striker with thunderous strikes.",
+    "careerSummary": "Emerged at Vasas; peak at MTK (1950s); 1952 Olympics champion.",
+    "career": [
+      { "season": "1950", "club": "vasas-fc-1911" },
+      { "season": "1951", "club": "vasas-fc-1911" },
+      { "season": "1952", "club": "vasas-fc-1911" },
+      { "season": "1953", "club": "vasas-fc-1911" },
+      { "season": "1954", "club": "vasas-fc-1911" },
+      { "season": "1955", "club": "vasas-fc-1911" },
+      { "season": "1956", "club": "vasas-fc-1911" },
+      { "season": "1957/58", "club": "vasas-fc-1911" },
+      { "season": "1958/59", "club": "vasas-fc-1911" },
+      { "season": "1959/60", "club": "vasas-fc-1911" },
+      { "season": "1960/61", "club": "vasas-fc-1911" },
+      { "season": "1961/62", "club": "vasas-fc-1911" },
+      { "season": "1962/63", "club": "csepel-sc-1912" },
+      { "season": "1963", "club": "csepel-sc-1912" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1952, "to": 1952 },
+      { "team": "HUN", "from": 1953, "to": 1953 },
+      { "team": "HUN", "from": 1954, "to": 1954 },
+      { "team": "HUN", "from": 1955, "to": 1955 },
+      { "team": "HUN", "from": 1956, "to": 1956 },
+      { "team": "HUN", "from": 1957, "to": 1957 },
+      { "team": "HUN", "from": 1958, "to": 1958 },
+      { "team": "HUN", "from": 1959, "to": 1959 }
+    ],
+    "honours": [
+      { "team": "HUN", "competition": "Football at the Summer Olympics", "season": "1952" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q254149" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "LSR",
+      "id": 4986,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 19, "from": 1952, "goals": 8, "rows": 8, "team": "Hungary", "to": 1959 }
+        ],
+        "palmares": [
+          { "competition": "Olympic Gold", "count": 1 }
+        ],
+        "stays": [
+          { "apps": 226, "club": "vasas-fc-1911", "from": 1950, "goals": 104, "to": 1962 },
+          { "apps": 226, "club": "csepel-sc-1912", "from": 1962, "goals": 104, "to": 1963 }
+        ]
+      }
+    }
+  }
+}

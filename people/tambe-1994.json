@@ -1,0 +1,149 @@
+{
+  "name": { "known": "Tambe", "given": "Robert Ndip", "family": "Tambe", "full": "Robert Ndip Tambe" },
+  "born": "1994",
+  "nationality": "CMR",
+  "appearance": { "height": 183, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2020,
+    "mainClub": "cfr-cluj-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Forward celebrated for his agility and clinical finishing; a dynamic attacker in Cameroon's football scene in the 2010s.",
+    "careerSummary": "Emerged at Akwa United; peak at Enyimba (2015-17); known for consistent goal-scoring in Nigerian leagues.",
+    "career": [
+      { "season": "2014/15", "clubName": "LZS Piotrówka", "apps": 13, "goals": 18 },
+      { "season": "2015/16", "club": "fc-spartak-trnava-1923", "apps": 11, "goals": 0 },
+      { "season": "2016/17", "club": "fc-spartak-trnava-1923", "apps": 27, "goals": 6 },
+      { "season": "2017/18", "club": "fc-spartak-trnava-1923", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "club": "adana-demirspor-1940", "apps": 28, "goals": 12 },
+      { "season": "2018/19", "club": "cfr-cluj-1907", "apps": 6, "goals": 2 },
+      { "season": "2019", "club": "fc-sheriff-tiraspol-1997", "apps": 23, "goals": 9 },
+      { "season": "2020", "clubName": "Shaanxi Chang'an Athletic F.C.", "apps": 5, "goals": 0 },
+      { "season": "2021", "clubName": "Shaanxi Chang'an Athletic F.C.", "apps": 32, "goals": 14 },
+      { "season": "2022", "clubName": "Shaanxi Chang'an Athletic F.C.", "apps": 18, "goals": 6 },
+      { "season": "2023", "clubName": "Jinan Xingzhou", "apps": 23, "goals": 13 }
+    ],
+    "honours": [
+      { "team": "CMR", "competition": "Africa Cup of Nations", "season": "2017" },
+      { "team": "cfr-cluj-1907", "competition": "Liga I", "season": "2018/19" },
+      { "team": "cfr-cluj-1907", "competition": "Supercupa României", "season": "2018/19" }
+    ],
+    "awards": [
+      { "name": "IV liga Opole", "season": "2014/15" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q23541242" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TNP",
+      "id": 6682,
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "LZS Piotrówka" }
+        ],
+        "careerSources": [
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table"
+        ],
+        "confidence": "low",
+        "palmares": [
+          { "competition": "Africa Cup of Nations", "count": 1 }
+        ],
+        "stays": [
+          { "apps": 39, "club": "fc-spartak-trnava-1923", "from": 2016, "goals": 6, "to": 2017 },
+          { "apps": 28, "club": "adana-demirspor-1940", "from": 2017, "goals": 12, "to": 2018 },
+          { "apps": 6, "club": "cfr-cluj-1907", "from": 2018, "goals": 0, "to": 2020 },
+          { "apps": 23, "club": "fc-sheriff-tiraspol-1997", "from": 2019, "goals": 9, "to": 2019 },
+          { "clubName": "Shaanxi Chang'an Athletic F.C.", "from": 2020 }
+        ]
+      }
+    }
+  }
+}

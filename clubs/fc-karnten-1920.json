@@ -1,0 +1,53 @@
+{
+  "name": "FC Kärnten",
+  "shortName": "KAR",
+  "country": "AUT",
+  "founded": "1920",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#dd0000",
+        "pattern": "plain",
+        "trim": "#dd0000",
+        "shorts": "#000000",
+        "socks": "#dd0000",
+        "description": "red; black shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Austrian Cup", "season": "2000/01" },
+    { "competition": "Austrian Supercup", "season": "2001/02" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Clagenfurtum Alpinum",
+      "cloneShortName": "CLG",
+      "fictionalId": 1048,
+      "foundedSource": "https://www.wikidata.org/wiki/Q383196",
+      "id": 1913,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_K%C3%A4rnten&oldid=1370544039",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_K%C3%A4rnten&oldid=1370544039",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Clagenfurtum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "FC Barcelona Atlètic",
+  "fullName": "Futbol Club Barcelona Atlètic",
+  "shortName": "BNA",
+  "country": "ESP",
+  "founded": "1970",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "bordure", "charge": "ancora" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#061c56",
+        "pattern": "stripes",
+        "patternColour": "#a00634",
+        "trim": "#050039",
+        "shorts": "#05003b",
+        "socks": "#05003b",
+        "description": "navy and dark red vertical stripes; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#88d9d3",
+        "pattern": "plain",
+        "trim": "#03b7c6",
+        "shorts": "#89dad4",
+        "socks": "#88d9d3",
+        "description": "sky blue, turquoise trim; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q10467" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barcino Mercatorum",
+      "cloneShortName": "BAR",
+      "fictionalId": 267,
+      "foundedSource": "https://www.wikidata.org/wiki/Q10467",
+      "id": 432,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Barcelona_Atl%C3%A8tic&oldid=1382076532",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Barcelona_Atl%C3%A8tic&oldid=1382076532",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barcino",
+      "latinCitySource": "la-label"
+    }
+  }
+}

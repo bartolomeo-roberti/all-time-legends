@@ -1,0 +1,155 @@
+{
+  "name": { "known": "Fragoso", "given": "Javier", "family": "Fragoso", "full": "Javier Gonzalo Fragoso Rodríguez" },
+  "born": "1942",
+  "nationality": "MEX",
+  "appearance": {
+    "height": 178,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1968,
+    "mainClub": "club-america-1916",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "CFW in the 1960s known for clever movement; opportunistic poacher.",
+    "careerSummary": "Emerged at Atlante; peak at Necaxa (1960-63); brief León spell.",
+    "career": [
+      { "season": "1962/63", "club": "club-america-1916" },
+      { "season": "1963/64", "club": "club-america-1916" },
+      { "season": "1964/65", "club": "club-america-1916" },
+      { "season": "1965/66", "club": "club-america-1916" },
+      { "season": "1966/67", "club": "club-america-1916" },
+      { "season": "1967/68", "club": "club-america-1916" },
+      { "season": "1968/69", "club": "club-america-1916" },
+      { "season": "1969/70", "club": "club-america-1916" },
+      { "season": "1970/71", "clubName": "CD Zacatepec" },
+      { "season": "1971/72", "clubName": "CD Zacatepec" },
+      { "season": "1972/73", "club": "puebla-f-c-1944" },
+      { "season": "1973/74", "clubName": "CD Zacatepec" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1965, "to": 1965 },
+      { "team": "MEX", "from": 1966, "to": 1966 },
+      { "team": "MEX", "from": 1967, "to": 1967 },
+      { "team": "MEX", "from": 1968, "to": 1968 },
+      { "team": "MEX", "from": 1969, "to": 1969 },
+      { "team": "MEX", "from": 1970, "to": 1970 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1516606" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "FGO",
+      "id": 6443,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Javier_Fragoso.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 46, "from": 1965, "goals": 19, "rows": 6, "team": "Mexico", "to": 1970 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "club-america-1916", "from": 1962, "to": 1970 },
+          { "clubName": "CD Zacatepec", "from": 1970, "to": 1972 },
+          { "club": "puebla-f-c-1944", "from": 1972, "to": 1973 },
+          { "clubName": "CD Zacatepec", "from": 1973, "to": 1974 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": { "known": "Thomas H. McIntosh", "given": "Thomas", "family": "H. McIntosh" },
+  "born": "1879",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "darlington-f-c-1883", "from": 1902, "to": 1911 },
+      { "team": "middlesbrough-1876", "from": 1911, "to": 1919 },
+      { "team": "everton-1878", "from": 1919, "to": 1935 }
+    ],
+    "honours": [
+      { "team": "everton-1878", "competition": "Football League First Division", "season": "1927/28" },
+      { "team": "everton-1878", "competition": "FA Community Shield", "season": "1928" },
+      { "team": "everton-1878", "competition": "Football League Second Division", "season": "1930/31" },
+      { "team": "everton-1878", "competition": "Football League First Division", "season": "1931/32" },
+      { "team": "everton-1878", "competition": "FA Community Shield", "season": "1932" },
+      { "team": "everton-1878", "competition": "FA Cup", "season": "1932/33" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3525182" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Thomas_H._McIntosh" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 461,
+        "sources": [
+          { "reference": "Q3525182", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Thomas_H._McIntosh", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with two First Division titles, a Second Division title, an FA Cup, and two FA Charity Shields with Everton."
+      },
+      "dnaCode": "TTT",
+      "id": 11303
+    }
+  }
+}

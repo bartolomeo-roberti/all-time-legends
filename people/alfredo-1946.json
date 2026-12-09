@@ -1,0 +1,157 @@
+{
+  "name": { "known": "Alfredo", "given": "Alfredo", "family": "Mostarda Filho", "full": "Alfredo Mostarda Filho" },
+  "born": "1946",
+  "nationality": "BRA",
+  "appearance": {
+    "height": 176,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1970,
+    "mainClub": "clube-nautico-marcilio-dias-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 42,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Defender known for his composure and tactical intelligence; a cornerstone of Brazil's defensive strategies in the 1970s.",
+    "careerSummary": "Emerged at Palmeiras; peak at Santos (1960s); solid defender in Pelé's era, 2 Brasileirões.",
+    "career": [
+      { "season": "1967", "club": "cruzeiro-1921" },
+      { "season": "1968", "club": "clube-nautico-marcilio-dias-1919" },
+      { "season": "1969", "club": "clube-nautico-marcilio-dias-1919" },
+      { "season": "1970", "club": "clube-nautico-marcilio-dias-1919" },
+      { "season": "1971", "club": "palmeiras-1914", "apps": 4, "goals": 0 },
+      { "season": "1972", "club": "palmeiras-1914", "apps": 29, "goals": 0 },
+      { "season": "1973", "club": "palmeiras-1914", "apps": 35, "goals": 0 },
+      { "season": "1974", "club": "palmeiras-1914" },
+      { "season": "1975", "club": "palmeiras-1914", "apps": 24, "goals": 1 },
+      { "season": "1976", "club": "coritiba-f-c-1909" },
+      { "season": "1977", "club": "santos-1912" },
+      { "season": "1978", "club": "palmeiras-1914" },
+      { "season": "1978", "club": "santos-1912" },
+      { "season": "1979", "club": "palmeiras-1914" },
+      { "season": "1980", "club": "palmeiras-1914" },
+      { "season": "1984", "clubName": "C.D. Jorge Wilstermann" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q585743" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "AMF",
+      "id": 8648,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "sonar",
+          "period",
+          "sonar",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 2, "goals": 0, "rows": 0, "team": "Brazil" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "cruzeiro-1921", "from": 1967, "to": 1967 },
+          { "club": "clube-nautico-marcilio-dias-1919", "from": 1968, "to": 1970 },
+          { "apps": 88, "club": "palmeiras-1914", "from": 1971, "goals": 1, "to": 1975 },
+          { "club": "coritiba-f-c-1909", "from": 1976, "to": 1976 },
+          { "apps": 9, "club": "santos-1912", "from": 1977, "goals": 0, "to": 1978 },
+          { "apps": 24, "club": "palmeiras-1914", "from": 1978, "goals": 1, "to": 1980 },
+          { "apps": 1, "clubName": "C.D. Jorge Wilstermann", "from": 1984, "goals": 0, "to": 1984 }
+        ]
+      }
+    }
+  }
+}

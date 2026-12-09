@@ -1,0 +1,50 @@
+{
+  "name": "Tianjin Jinmen Tiger F.C.",
+  "fullName": "Tianjin Jinmen Tiger Football Club",
+  "shortName": "TJT",
+  "country": "CHN",
+  "founded": "1998",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5a28b7",
+        "pattern": "plain",
+        "trim": "#4f23a0",
+        "shorts": "#431e88",
+        "socks": "#5a28b7",
+        "description": "purple; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f4f4f4",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tiencinum Fluctus",
+      "cloneShortName": "FLC",
+      "fictionalId": 1661,
+      "foundedSource": "https://www.wikidata.org/wiki/Q537552",
+      "id": 2561,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tianjin_Jinmen_Tiger_F.C.&oldid=1384780573",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tianjin_Jinmen_Tiger_F.C.&oldid=1384780573",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tiencinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

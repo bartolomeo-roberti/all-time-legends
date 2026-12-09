@@ -1,0 +1,49 @@
+{
+  "name": "AS Aix-en-Provence",
+  "shortName": "AIX",
+  "country": "FRA",
+  "founded": "1941",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#e50000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aquae Sextiae Thermarum",
+      "cloneShortName": "AQS",
+      "fictionalId": 1283,
+      "foundedSource": "https://www.wikidata.org/wiki/Q298188",
+      "id": 2160,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Aix-en-Provence&oldid=1341890739",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Aix-en-Provence&oldid=1341890739",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aquae Sextiae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

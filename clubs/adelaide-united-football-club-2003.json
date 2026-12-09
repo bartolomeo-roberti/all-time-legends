@@ -1,0 +1,58 @@
+{
+  "name": "Adelaide United Football Club",
+  "shortName": "ADE",
+  "country": "AUS",
+  "founded": "2003",
+  "colours": { "primary": "#dc3a2c", "secondary": "#2e3d7a" },
+  "crest": { "partition": "chief", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#dd001f",
+        "pattern": "plain",
+        "trim": "#121c33",
+        "shorts": "#121c33",
+        "socks": "#dd001f",
+        "description": "red, black trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#e1e0df",
+        "pattern": "plain",
+        "trim": "#e1e0df",
+        "shorts": "#e1e0df",
+        "socks": "#e1e0df",
+        "description": "cream; cream shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Australia Cup", "season": "2014" },
+    { "competition": "List of A-League Men honours", "season": "2015/16" },
+    { "competition": "Australia Cup", "season": "2018" },
+    { "competition": "Australia Cup", "season": "2019" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q354059" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Adelaida Opulenta",
+      "cloneShortName": "ADE",
+      "fictionalId": 1892,
+      "foundedSource": "https://www.wikidata.org/wiki/Q354059",
+      "id": 2841,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Adelaide_United_FC&oldid=1383880415",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Adelaide_United_FC&oldid=1383880415",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Adelaida",
+      "latinCitySource": "la-label"
+    }
+  }
+}

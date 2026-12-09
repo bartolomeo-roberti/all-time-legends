@@ -1,0 +1,103 @@
+{
+  "name": "Al Ittihad FC",
+  "fullName": "Al Ittihad Football Club",
+  "shortName": "ITT",
+  "country": "KSA",
+  "founded": "1927",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#070707",
+        "pattern": "stripes",
+        "patternColour": "#ffdd00",
+        "trim": "#ffdd00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and yellow vertical stripes, yellow trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#050505",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Alexandria Zone League", "season": "1944/45" },
+    { "competition": "Alexandria Zone League", "season": "1945/46" },
+    { "competition": "Alexandria Zone League", "season": "1946/47" },
+    { "competition": "Alexandria Zone League", "season": "1947/48" },
+    { "competition": "Alexandria Zone League", "season": "1948/49" },
+    { "competition": "Alexandria Zone League", "season": "1949/50" },
+    { "competition": "Alexandria Zone League", "season": "1950/51" },
+    { "competition": "Alexandria Zone League", "season": "1951/52" },
+    { "competition": "Alexandria Zone League", "season": "1952/53" },
+    { "competition": "Saudi Pro League", "season": "1981/82" },
+    { "competition": "Saudi Pro League", "season": "1985/86" },
+    { "competition": "Prince Faisal bin Fahd Cup", "season": "1986" },
+    { "competition": "Saudi Crown Prince Cup", "season": "1986" },
+    { "competition": "Arab Club Champions Cup", "season": "1987" },
+    { "competition": "Prince Faisal bin Fahd Cup", "season": "1988" },
+    { "competition": "Saudi Crown Prince Cup", "season": "1988" },
+    { "competition": "Saudi Crown Prince Cup", "season": "1991" },
+    { "competition": "Saudi Crown Prince Cup", "season": "1993" },
+    { "competition": "Arab Club Champions Cup", "season": "1994" },
+    { "competition": "Saudi Pro League", "season": "1996/97" },
+    { "competition": "Prince Faisal bin Fahd Cup", "season": "1997" },
+    { "competition": "Saudi Crown Prince Cup", "season": "1997" },
+    { "competition": "Prince Faisal bin Fahd Cup", "season": "1998" },
+    { "competition": "Asian Cup Winners' Cup", "season": "1998/99" },
+    { "competition": "Saudi Pro League", "season": "1998/99" },
+    { "competition": "Asian Cup Winners' Cup", "season": "1999" },
+    { "competition": "GFF Gulf Club Champions League", "season": "1999" },
+    { "competition": "Prince Faisal bin Fahd Cup", "season": "1999" },
+    { "competition": "Saudi Pro League", "season": "1999/00" },
+    { "competition": "Saudi Pro League", "season": "2000/01" },
+    { "competition": "Saudi Crown Prince Cup", "season": "2001" },
+    { "competition": "Saudi-Egyptian Super Cup", "season": "2001" },
+    { "competition": "Libyan Premier League", "season": "2002/03" },
+    { "competition": "Libyan Super Cup", "season": "2002/03" },
+    { "competition": "Saudi Pro League", "season": "2002/03" },
+    { "competition": "Saudi-Egyptian Super Cup", "season": "2003" },
+    { "competition": "AFC Champions League Elite", "season": "2004" },
+    { "competition": "Saudi Crown Prince Cup", "season": "2004" },
+    { "competition": "AFC Champions League Elite", "season": "2005" },
+    { "competition": "Arab Club Champions Cup", "season": "2005" },
+    { "competition": "Saudi Pro League", "season": "2006/07" },
+    { "competition": "Saudi Pro League", "season": "2008/09" },
+    { "competition": "King's Cup (Saudi Arabia)", "season": "2013" },
+    { "competition": "Saudi Pro League", "season": "2022/23" },
+    { "competition": "Saudi Super Cup", "season": "2022/23" },
+    { "competition": "King's Cup (Saudi Arabia)", "season": "2024/25" },
+    { "competition": "Saudi Pro League", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q309480" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iedda Mercatoria",
+      "cloneShortName": "IED",
+      "fictionalId": 294,
+      "foundedSource": "https://www.wikidata.org/wiki/Q309480",
+      "id": 471,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Ittihad_Club_(Jeddah)&oldid=1383685056",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Ittihad_Club_(Jeddah)&oldid=1383685056",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iedda",
+      "latinCitySource": "la-label"
+    }
+  }
+}

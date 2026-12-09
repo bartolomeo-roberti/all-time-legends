@@ -1,0 +1,39 @@
+{
+  "name": { "known": "Đorđe Milić", "given": "Đorđe", "family": "Milić" },
+  "born": "1943",
+  "nationality": "SRB",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Adanaspor", "from": 1977, "to": 1978 },
+      { "team": "besiktas-j-k-football-1903", "from": 1980, "to": 1984 },
+      { "team": "bursaspor-1963", "from": 1984, "to": 1985 },
+      { "teamName": "Novi Sad", "from": 1985, "to": 1986 },
+      { "teamName": "Šibenik", "from": 1986, "to": 1987 },
+      { "teamName": "Adanaspor", "from": 1989, "to": 1990 },
+      { "team": "bursaspor-1963", "from": 1991, "to": 1991 },
+      { "teamName": "Bečej", "from": 1993, "to": 1993 }
+    ],
+    "honours": [
+      { "team": "besiktas-j-k-football-1903", "competition": "Süper Lig", "season": "1981/82" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q8079871" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Đorđe_Milić_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 709,
+        "sources": [
+          { "reference": "Q8079871", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Đorđe_Milić_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Turkey and Yugoslavia, including a Turkish First Football League title with Beşiktaş in 1981/82."
+      },
+      "dnaCode": "DDD",
+      "id": 11476
+    }
+  }
+}

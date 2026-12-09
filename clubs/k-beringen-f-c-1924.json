@@ -1,0 +1,51 @@
+{
+  "name": "K. Beringen F.C.",
+  "fullName": "Koninklijke Beringen Football Club",
+  "shortName": "KBF",
+  "country": "BEL",
+  "founded": "1924",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#151515",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#151515",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Beringenum Carbonarii",
+      "cloneShortName": "CII",
+      "fictionalId": 764,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1982234",
+      "id": 1153,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Beringen_FC&oldid=1382069156",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Beringen_FC&oldid=1382069156",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Beringenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

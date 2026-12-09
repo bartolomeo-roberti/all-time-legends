@@ -1,0 +1,70 @@
+{
+  "name": "Al-Gharafa SC",
+  "fullName": "Al-Gharafa Sports Club",
+  "shortName": "ALG",
+  "country": "QAT",
+  "founded": "1979",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000f3",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "yellow, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ffff00",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and yellow vertical stripes, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Qatar Stars League", "season": "2004/05" },
+    { "competition": "Qatar Stars League", "season": "2008/09" },
+    { "competition": "Amir of Qatar Cup", "season": "2009" },
+    { "competition": "QSL Cup", "season": "2009" },
+    { "competition": "Qatar Stars League", "season": "2009/10" },
+    { "competition": "Qatar Cup", "season": "2010" },
+    { "competition": "Qatar Cup", "season": "2011" },
+    { "competition": "Amir of Qatar Cup", "season": "2012" },
+    { "competition": "Qatar Cup", "season": "2015" },
+    { "competition": "Qatar Super Cup", "season": "2015/16" },
+    { "competition": "QSL Cup", "season": "2017/18" },
+    { "competition": "QSL Cup", "season": "2018/19" },
+    { "competition": "Amir of Qatar Cup", "season": "2025" },
+    { "competition": "Amir of Qatar Cup", "season": "2026" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q428211" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Doha Solaris",
+      "cloneShortName": "DOA",
+      "fictionalId": 1839,
+      "foundedSource": "https://www.wikidata.org/wiki/Q428211",
+      "id": 2774,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Gharafa_SC&oldid=1383739926",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Gharafa_SC&oldid=1383739926",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Doha",
+      "latinCitySource": "la-label"
+    }
+  }
+}

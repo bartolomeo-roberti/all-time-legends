@@ -1,0 +1,150 @@
+{
+  "name": { "known": "Maarten Vandevoordt", "given": "Maarten", "family": "Vandevoordt", "full": "Maarten Vandevoordt" },
+  "born": "2002",
+  "nationality": "BEL",
+  "appearance": {
+    "height": 192,
+    "build": "athletic",
+    "hairStyle": "ponytail",
+    "hairColour": "dark-brown",
+    "beardStyle": "goatee",
+    "skinTone": "light",
+    "features": "A tall, imposing figure in goal with a lean, athletic physique. He carries himself with a confident, forward-leaning posture, always ready to react."
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2025,
+    "mainClub": "rb-leipzig-2009",
+    "categories": {
+      "technical": 42,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 194,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 232,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 137,
+        "offTheBall": 99,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 213,
+        "distribution": 194,
+        "sweeping": 194,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 99,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "playingStyle": "Commanding and decisive goalkeeper with excellent shot-stopping instincts and a dominant aerial presence. Reads crosses early, organises his backline crisply, and is brave in one-on-one situations. Comfortable in a high defensive line — his positioning and anticipation are elite ",
+    "careerSummary": "Emerged at KRC Genk as one of Belgium's most exciting young keepers, making early first-team appearances that caught European attention. Joined RB Leipzig in a major transfer and established himself as a Bundesliga regular. A Belgian international competing in a strong pool, rega",
+    "career": [
+      { "season": "2019/20", "club": "k-r-c-genk-1923", "apps": 4, "goals": 0, "conceded": 5 },
+      { "season": "2020/21", "club": "k-r-c-genk-1923", "apps": 16, "goals": 0, "conceded": 21 },
+      { "season": "2021/22", "club": "k-r-c-genk-1923", "apps": 38, "goals": 0, "conceded": 53 },
+      { "season": "2022/23", "club": "k-r-c-genk-1923", "apps": 40, "goals": 0, "conceded": 47 },
+      { "season": "2023/24", "club": "k-r-c-genk-1923", "apps": 41, "goals": 0, "conceded": 49 },
+      { "season": "2024/25", "club": "rb-leipzig-2009", "apps": 6, "goals": 0, "conceded": 0 },
+      { "season": "2025/26", "club": "rb-leipzig-2009", "apps": 12, "goals": 0 },
+      { "season": "2026/27", "club": "rb-leipzig-2009", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 2026, "to": 2026, "caps": 1, "goals": 0, "conceded": 4 }
+    ],
+    "honours": [
+      { "team": "k-r-c-genk-1923", "competition": "Belgian Cup", "season": "2020/21" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q60791064" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "VND",
+      "hairText": "Dark, short, neat",
+      "id": 236,
+      "lookPhotoDate": "2026-03-28",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Maarten_Vandevoordt_USMNT_v_Belgium_Mar_28_2026-26_(cropped).jpg",
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "medium",
+        "national": [
+          { "rows": 1, "team": "Belgium" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "k-r-c-genk-1923" }
+        ]
+      }
+    }
+  }
+}

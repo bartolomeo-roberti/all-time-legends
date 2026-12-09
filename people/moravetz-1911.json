@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Moravetz", "given": "József", "family": "Moravetz", "full": "József Moravetz" },
+  "born": "1911",
+  "nationality": "ROU",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "rgmt-timisoara",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "Central midfielder known for his work rate and ball control; a foundational player in Romanian football during the 1930s.",
+    "careerSummary": "Pre-WWII star at Rapid Wien (1930s); Austrian league champion; faded post-Anschluss.",
+    "career": [
+      { "season": "1930/31", "club": "rgmt-timisoara" },
+      { "season": "1931/32", "club": "rgmt-timisoara" },
+      { "season": "1932/33", "club": "rgmt-timisoara" },
+      { "season": "1933/34", "club": "rgmt-timisoara" },
+      { "season": "1934/35", "club": "rgmt-timisoara" },
+      { "season": "1935/36", "club": "ripensia-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1933, "to": 1933 },
+      { "team": "ROU", "from": 1934, "to": 1934 }
+    ],
+    "honours": [
+      { "team": "ripensia-1928", "competition": "Cupa României", "season": "1935/36" },
+      { "team": "ripensia-1928", "competition": "Liga I", "season": "1935/36" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2706979" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JFV",
+      "id": 6885,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 3, "from": 1933, "goals": 0, "rows": 2, "team": "Romania", "to": 1934 }
+        ],
+        "noHonours": true
+      }
+    }
+  }
+}

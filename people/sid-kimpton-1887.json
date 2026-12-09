@@ -1,0 +1,53 @@
+{
+  "name": { "known": "Sid Kimpton", "given": "Sid", "family": "Kimpton" },
+  "born": "1887",
+  "nationality": "ENG",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "teamName": "DFC Prague", "from": 1921, "to": 1921 },
+      { "teamName": "Polonia Warsaw", "from": 1921, "to": 1922 },
+      { "team": "cracovia-1906", "from": 1923, "to": 1923 },
+      { "team": "le-havre-ac-1884", "from": 1926, "to": 1926 },
+      { "team": "coventry-city-f-c-1883", "from": 1928, "to": 1928 },
+      { "team": "FRA", "from": 1934, "to": 1934 },
+      { "team": "FRA", "from": 1935, "to": 1936 },
+      { "teamName": "RC Paris", "from": 1935, "to": 1938 },
+      { "team": "fc-metz-1932", "from": 1938, "to": 1938 },
+      { "teamName": "Rouen", "from": 1939, "to": 1940 },
+      { "teamName": "Rouen", "from": 1945, "to": 1945 },
+      { "team": "le-havre-ac-1884", "from": 1945, "to": 1946 },
+      { "teamName": "Cherbourg", "from": 1946, "to": 1950 },
+      { "team": "barcelona-1899" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1607830" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Sid_Kimpton" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "(...) The French players must follow the discipline of football.\"",
+            "source": "https://en.wikipedia.org/wiki/Sid_Kimpton"
+          }
+        ],
+        "id": 253,
+        "sources": [
+          { "reference": "Q1607830", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Sid_Kimpton", "type": "wikipedia" }
+        ],
+        "starsReason": "Won Division 1 and two Coupe de France titles with RC Paris, and managed France at the 1934 World Cup, marking a solid top-division career with national and continental honours."
+      },
+      "dnaCode": "IMP",
+      "id": 11163,
+      "lookPhotoDate": "1910",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Sid_Kimpton.jpg"
+    }
+  }
+}

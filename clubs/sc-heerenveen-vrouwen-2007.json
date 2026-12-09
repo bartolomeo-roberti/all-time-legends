@@ -1,0 +1,52 @@
+{
+  "name": "SC Heerenveen Vrouwen",
+  "fullName": "Sportclub Heerenveen Vrouwen",
+  "shortName": "SCH",
+  "country": "NED",
+  "founded": "2007",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#1a1aff",
+        "trim": "#0070b8",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "white and blue vertical stripes, teal trim; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff1a1a",
+        "pattern": "stripes",
+        "patternColour": "#b31212",
+        "trim": "#ffffff",
+        "shorts": "#808080",
+        "socks": "#ff1a1a",
+        "description": "red and dark red vertical stripes, white trim; grey shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Heerenveenum Lacus",
+      "cloneShortName": "HEM",
+      "fictionalId": 1526,
+      "foundedSource": "https://www.wikidata.org/wiki/Q276848",
+      "id": 2424,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Heerenveen_(women)&oldid=1378467254",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Heerenveen_(women)&oldid=1378467254",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Heerenveenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

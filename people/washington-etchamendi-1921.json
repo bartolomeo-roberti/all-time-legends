@@ -1,0 +1,74 @@
+{
+  "name": { "known": "Washington Etchamendi", "given": "Washington", "family": "Etchamendi" },
+  "born": "1921",
+  "nationality": "URU",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "URU", "from": 1963, "to": 1963 },
+      { "team": "club-atletico-colon-1905", "from": 1965, "to": 1965 },
+      { "team": "union-de-santa-fe-1907", "from": 1965, "to": 1966 },
+      { "teamName": "Los Andes", "from": 1969, "to": 1969 },
+      { "team": "c-a-bella-vista-1920", "from": 1969, "to": 1969 },
+      { "team": "nacional-1899", "from": 1970, "to": 1972 },
+      { "team": "URU", "from": 1972, "to": 1972 },
+      { "team": "PAR", "from": 1973, "to": 1973 },
+      { "team": "c-a-bella-vista-1920", "from": 1973, "to": 1975 },
+      { "team": "deportivo-cali-1912", "from": 1976, "to": 1976 },
+      { "teamName": "Canillitas" },
+      { "teamName": "Progreso" },
+      { "team": "defensor-sporting-club-1913" },
+      { "teamName": "Liverpool Montevideo" },
+      { "teamName": "Cerro" },
+      { "team": "montevideo-wanderers-futbol-club-1902" }
+    ],
+    "honours": [
+      { "team": "nacional-1899", "competition": "Liga AUF Uruguaya", "season": "1970" },
+      { "team": "nacional-1899", "competition": "Copa Libertadores", "season": "1971" },
+      { "team": "nacional-1899", "competition": "Intercontinental Cup (1960–2004)", "season": "1971" },
+      { "team": "nacional-1899", "competition": "Liga AUF Uruguaya", "season": "1971" },
+      { "team": "nacional-1899", "competition": "Liga AUF Uruguaya", "season": "1972" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4533155" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Washington_Etchamendi" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Nacional’s 1970–72 run delivered sustained domestic success over 227 matches, suggesting a well-organized and controlled team environment.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "His 1971 Libertadores run with Nacional included wins over elite opposition and a successful two-leg Intercontinental Cup campaign, indicating solid in-game and opponent-specific adjustment.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He began at smaller Uruguayan clubs like Canillitas, Progreso and Defensor Sporting, but the record mainly highlights established teams rather than a clear pattern of developing young regulars.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Nacional to three Uruguayan league titles plus the 1971 Copa Libertadores and Intercontinental Cup, showing a strong ability to lift a squad to major wins.",
+            "source": "editor"
+          }
+        ],
+        "id": 517,
+        "sources": [
+          { "reference": "Q4533155", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Washington_Etchamendi", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three Uruguayan Primera División titles, the Copa Libertadores, and the Intercontinental Cup with Nacional."
+      },
+      "dnaCode": "ETC",
+      "id": 11339
+    }
+  }
+}

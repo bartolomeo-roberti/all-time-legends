@@ -1,0 +1,67 @@
+{
+  "name": "FK Sarajevo",
+  "fullName": "Fudbalski Klub Sarajevo",
+  "shortName": "SRJ",
+  "country": "BIH",
+  "founded": "1946",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#600020",
+        "pattern": "plain",
+        "trim": "#d6bc74",
+        "shorts": "#600020",
+        "socks": "#600020",
+        "description": "maroon, beige trim; maroon shorts, maroon socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#d6bc74",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, beige trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Yugoslav Second League", "season": "1948/49" },
+    { "competition": "Yugoslav First League", "season": "1966/67" },
+    { "competition": "Yugoslav First League", "season": "1984/85" },
+    { "competition": "Bosnia and Herzegovina Football Cup", "season": "1996/97" },
+    { "competition": "Bosnia and Herzegovina Football Cup", "season": "2004/05" },
+    { "competition": "Premier League of Bosnia and Herzegovina", "season": "2006/07" },
+    { "competition": "First League of the Federation of Bosnia and Herzegovina", "season": "2008/09" },
+    { "competition": "Premier League of Bosnia and Herzegovina", "season": "2014/15" },
+    { "competition": "Bosnia and Herzegovina Football Cup", "season": "2018/19" },
+    { "competition": "Premier League of Bosnia and Herzegovina", "season": "2018/19" },
+    { "competition": "Premier League of Bosnia and Herzegovina", "season": "2019/20" },
+    { "competition": "Bosnia and Herzegovina Football Cup", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q239663" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Seraium Montium",
+      "cloneShortName": "SRM",
+      "fictionalId": 684,
+      "foundedSource": "https://www.wikidata.org/wiki/Q239663",
+      "id": 1037,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Sarajevo&oldid=1381875745",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Sarajevo&oldid=1381875745",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Seraium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Kasımpaşa S.K.",
+  "fullName": "Kasımpaşa Spor Kulübü",
+  "shortName": "KMP",
+  "country": "TUR",
+  "founded": "1921",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000066",
+        "trim": "#f5f5f5",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and navy vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#000066",
+        "socks": "#000066",
+        "description": "blue; navy shorts, navy socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q138230" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Constantinopolis Propontidos",
+      "cloneShortName": "PRN",
+      "fictionalId": 906,
+      "foundedSource": "https://www.wikidata.org/wiki/Q138230",
+      "id": 1705,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kas%C4%B1mpa%C5%9Fa_S.K.&oldid=1384603080",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kas%C4%B1mpa%C5%9Fa_S.K.&oldid=1384603080",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Constantinopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Szombathelyi Haladás",
+  "shortName": "SZO",
+  "country": "HUN",
+  "founded": "1919",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00811c",
+        "pattern": "plain",
+        "trim": "#00811c",
+        "shorts": "#027a0f",
+        "socks": "#027a0f",
+        "description": "green; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sabaria Pannonica",
+      "cloneShortName": "PNN",
+      "fictionalId": 698,
+      "foundedSource": "https://www.wikidata.org/wiki/Q603133",
+      "id": 1056,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Szombathelyi_Halad%C3%A1s&oldid=1370403007",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Szombathelyi_Halad%C3%A1s&oldid=1370403007",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sabaria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

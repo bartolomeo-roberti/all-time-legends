@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Dárdai", "given": "Márton", "family": "Dárdai", "full": "Márton Dárdai" },
+  "born": "2002",
+  "nationality": "HUN",
+  "appearance": {
+    "height": 188,
+    "build": "athletic",
+    "hairStyle": "crop",
+    "hairColour": "brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "A sturdy, well-built defender. His posture is upright and commanding."
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2025,
+    "mainClub": "hertha-bsc-1892",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "A robust centre-back, Dárdai dominates aerial duels and excels in one-on-one defence. He reads the game well, using an aggressive style to be a formidable opponent.",
+    "careerSummary": "Emerged at Hertha BSC, Dárdai's career took a new turn with a move to Hamburg, aiming to establish his defensive presence in a new league.",
+    "career": [
+      { "season": "2019/20", "club": "hertha-bsc-ii-1992", "apps": 3, "goals": 0 },
+      { "season": "2020/21", "club": "hertha-bsc-ii-1992", "apps": 3, "goals": 0 },
+      { "season": "2020/21", "club": "hertha-bsc-1892", "apps": 12, "goals": 0 },
+      { "season": "2021/22", "club": "hertha-bsc-ii-1992", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "club": "hertha-bsc-1892", "apps": 12, "goals": 0 },
+      { "season": "2022/23", "club": "hertha-bsc-1892", "apps": 17, "goals": 1 },
+      { "season": "2023/24", "club": "hertha-bsc-1892", "apps": 29, "goals": 0 },
+      { "season": "2024/25", "club": "hertha-bsc-1892", "apps": 30, "goals": 0 },
+      { "season": "2025/26", "club": "hertha-bsc-1892", "apps": 29, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 2024, "to": 2024, "caps": 11, "goals": 0 },
+      { "team": "HUN", "from": 2025, "to": 2025, "caps": 7, "goals": 0 },
+      { "team": "HUN", "from": 2026, "to": 2026, "caps": 2, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q95145331" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "DAR",
+      "hairText": "Blond, short, crew cut",
+      "id": 1967,
+      "lookPhotoDate": "2024-10-11",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Dardaimned.jpg",
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "medium",
+        "national": [
+          { "rows": 3, "team": "Hungary" }
+        ],
+        "noHonours": true
+      }
+    }
+  }
+}

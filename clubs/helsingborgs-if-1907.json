@@ -1,0 +1,61 @@
+{
+  "name": "Helsingborgs IF",
+  "fullName": "Helsingborgs Idrottsförening",
+  "shortName": "HLS",
+  "country": "SWE",
+  "founded": "1907",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#0044ff",
+        "shorts": "#0044ff",
+        "socks": "#ff0000",
+        "description": "red, blue trim; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ededed",
+        "pattern": "plain",
+        "trim": "#f6f6f6",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Svenska Cupen", "season": "1997/98" },
+    { "competition": "Allsvenskan", "season": "1999" },
+    { "competition": "Svenska Cupen", "season": "2006" },
+    { "competition": "Svenska Cupen", "season": "2010" },
+    { "competition": "Svenska Cupen", "season": "2010/11" },
+    { "competition": "Allsvenskan", "season": "2011" },
+    { "competition": "Svenska Supercupen", "season": "2011" },
+    { "competition": "Svenska Supercupen", "season": "2012" },
+    { "competition": "Superettan", "season": "2018" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Helsingoburgum Daniae",
+      "cloneShortName": "HLS",
+      "fictionalId": 553,
+      "foundedSource": "https://www.wikidata.org/wiki/Q207503",
+      "id": 835,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Helsingborgs_IF&oldid=1383383526",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Helsingborgs_IF&oldid=1383383526",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Helsingoburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

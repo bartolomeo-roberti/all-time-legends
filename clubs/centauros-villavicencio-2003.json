@@ -1,0 +1,49 @@
+{
+  "name": "Centauros Villavicencio",
+  "shortName": "CNT",
+  "country": "COL",
+  "founded": "2003",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#a7cfe9",
+        "pattern": "plain",
+        "trim": "#000033",
+        "shorts": "#000033",
+        "socks": "#000033",
+        "description": "light blue, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#1f5239",
+        "pattern": "plain",
+        "trim": "#1f5239",
+        "shorts": "#1f5239",
+        "socks": "#ffffff",
+        "description": "dark green; dark green shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Popaianum Aurariae",
+      "cloneShortName": "AUE",
+      "fictionalId": 1589,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1053504",
+      "id": 2487,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Centauros_Villavicencio&oldid=1360547732",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Centauros_Villavicencio&oldid=1360547732",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Popaianum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

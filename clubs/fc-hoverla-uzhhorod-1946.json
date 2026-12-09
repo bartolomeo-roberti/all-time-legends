@@ -1,0 +1,50 @@
+{
+  "name": "FC Hoverla Uzhhorod",
+  "fullName": "Football Club Hoverla Uzhhorod",
+  "shortName": "HOV",
+  "country": "UKR",
+  "founded": "1946",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-fess", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00bfff",
+        "pattern": "plain",
+        "trim": "#00bfff",
+        "shorts": "#00bfff",
+        "socks": "#00bfff",
+        "description": "turquoise; turquoise shorts, turquoise socks"
+      },
+      "away": {
+        "shirt": "#0a0a33",
+        "pattern": "plain",
+        "trim": "#0a0a33",
+        "shorts": "#0a0a33",
+        "socks": "#0a0a33",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ungvarum Fontium",
+      "cloneShortName": "UNG",
+      "fictionalId": 1678,
+      "foundedSource": "https://www.wikidata.org/wiki/Q735624",
+      "id": 2578,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Hoverla_Uzhhorod&oldid=1376059878",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Hoverla_Uzhhorod&oldid=1376059878",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ungvarum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Bury Town F.C.",
+  "fullName": "Bury Town Football Club",
+  "shortName": "BTN",
+  "country": "ENG",
+  "founded": "1872",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#f0781e",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "orange, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Burgus Sancti Edmundi Martyrii",
+      "cloneShortName": "MRY",
+      "fictionalId": 361,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3647488",
+      "id": 568,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bury_Town_F.C.&oldid=1373281769",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bury_Town_F.C.&oldid=1373281769",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Burgus Sancti Edmundi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Dalian Professional F.C.",
+  "shortName": "DAL",
+  "country": "CHN",
+  "founded": "2009",
+  "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#77bbff",
+        "pattern": "plain",
+        "trim": "#63a5f7",
+        "shorts": "#000000",
+        "socks": "#77bbff",
+        "description": "sky blue; black shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f4f4f4",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ultima Sinarum Naviculariorum",
+      "cloneShortName": "ULS",
+      "fictionalId": 895,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1157920",
+      "id": 1684,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dalian_Professional_F.C.&oldid=1376676756",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dalian_Professional_F.C.&oldid=1376676756",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ultima Sinarum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

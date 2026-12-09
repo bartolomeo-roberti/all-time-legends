@@ -1,0 +1,37 @@
+{
+  "name": "Parkhead F.C.",
+  "shortName": "PRK",
+  "country": "SCO",
+  "founded": "1880",
+  "colours": { "primary": "#50b04a", "secondary": "#88282e" },
+  "crest": { "partition": "plain", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000080",
+        "pattern": "plain",
+        "trim": "#000080",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "navy; white shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Glasgovia Silvarum",
+      "cloneShortName": "GLS",
+      "fictionalId": 1279,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7138484",
+      "id": 2156,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Parkhead_F.C.&oldid=1350066867",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Glasgovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

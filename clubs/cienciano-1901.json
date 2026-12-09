@@ -1,0 +1,53 @@
+{
+  "name": "Cienciano",
+  "fullName": "Club Sportivo Cienciano",
+  "shortName": "CIE",
+  "country": "PER",
+  "founded": "1901",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#df0011",
+        "pattern": "plain",
+        "trim": "#e80011",
+        "shorts": "#ffffff",
+        "socks": "#ed0011",
+        "description": "red; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#00206a",
+        "pattern": "plain",
+        "trim": "#000f31",
+        "shorts": "#ffffff",
+        "socks": "#001851",
+        "description": "dark blue, black trim; white shorts, navy socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q602482" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cuscum Solis",
+      "cloneShortName": "CSC",
+      "fictionalId": 1191,
+      "foundedSource": "https://www.wikidata.org/wiki/Q602482",
+      "id": 2067,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cienciano&oldid=1375595140",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cienciano&oldid=1375595140",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cuscum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

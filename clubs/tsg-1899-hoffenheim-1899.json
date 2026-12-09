@@ -1,0 +1,59 @@
+{
+  "name": "TSG 1899 Hoffenheim",
+  "shortName": "TSG",
+  "country": "GER",
+  "founded": "1899",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#2727ff",
+        "pattern": "plain",
+        "trim": "#000088",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, navy trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#e0d9cc",
+        "pattern": "plain",
+        "trim": "#33384b",
+        "shorts": "#e0d9cc",
+        "socks": "#e0d9cc",
+        "description": "cream, dark grey trim; cream shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Oberliga Baden-Württemberg", "season": "2000/01" },
+    { "competition": "Baden Cup", "season": "2001/02" },
+    { "competition": "Baden Cup", "season": "2002/03" },
+    { "competition": "Baden Cup", "season": "2003/04" },
+    { "competition": "Baden Cup", "season": "2004/05" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q22707" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sinshemium Florens",
+      "cloneShortName": "FLS",
+      "fictionalId": 230,
+      "foundedSource": "https://www.wikidata.org/wiki/Q22707",
+      "id": 385,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=TSG_1899_Hoffenheim&oldid=1383481756",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=TSG_1899_Hoffenheim&oldid=1383481756",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sinshemium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

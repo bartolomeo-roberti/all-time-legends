@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Leandro Remondini", "given": "Leandro", "family": "Remondini" },
+  "born": "1917",
+  "nationality": "ITA",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "besiktas-j-k-football-1903", "from": 1957, "to": 1958 },
+      { "team": "TUR", "from": 1958, "to": 1959 },
+      { "team": "altay-s-k-1914", "from": 1959, "to": 1959 },
+      { "team": "galatasaray-s-k-1905", "from": 1959, "to": 1960 },
+      { "team": "palermo-1900", "from": 1961, "to": 1962 },
+      { "team": "unione-sportiva-catanzaro-1927", "from": 1963, "to": 1965 },
+      { "team": "calcio-foggia-1920-1920" }
+    ],
+    "honours": [
+      { "team": "besiktas-j-k-football-1903", "competition": "Süper Lig", "season": "1957/58" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2521936" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Leandro_Remondini" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 358,
+        "sources": [
+          { "reference": "Q2521936", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Leandro_Remondini", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career without a major title, including a Süper Lig win with Beşiktaş and spells with several clubs."
+      },
+      "dnaCode": "LII",
+      "id": 11235,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Leandro_Remondini_Milan.jpg"
+    }
+  }
+}

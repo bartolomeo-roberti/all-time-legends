@@ -1,0 +1,52 @@
+{
+  "name": "FK Železnik",
+  "shortName": "ZLZ",
+  "country": "SRB",
+  "founded": "1930",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e62020",
+        "pattern": "plain",
+        "trim": "#e62020",
+        "shorts": "#e62020",
+        "socks": "#e62020",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serbia and Montenegro Cup", "season": "2004/05" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Belgradum Lupatum",
+      "cloneShortName": "LPT",
+      "fictionalId": 1562,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2662692",
+      "id": 2460,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_%C5%BDeleznik_1930&oldid=1368229083",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_%C5%BDeleznik_1930&oldid=1368229083",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Belgradum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

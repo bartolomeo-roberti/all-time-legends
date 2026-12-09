@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Opabunmi", "given": "Femi", "family": "Opabunmi", "full": "Femi Opabunmi" },
+  "born": "1985",
+  "nationality": "NGA",
+  "appearance": { "height": 179, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2011,
+    "mainClub": "shooting-stars-sc-1950",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Creative attacking midfielder known for dribbling flair and incisive through balls in early 2000s Nigeria.",
+    "careerSummary": "Emerged at Sharks FC; brief peak at Standard Liège (2003-04); retired early due to injuries.",
+    "career": [
+      { "season": "2001", "club": "shooting-stars-sc-1950" },
+      { "season": "2001/02", "club": "grasshopper-1886" },
+      { "season": "2002/03", "club": "grasshopper-1886" },
+      { "season": "2003/04", "club": "grasshopper-1886" },
+      { "season": "2004/05", "club": "hapoel-beer-sheva-f-c-1949", "apps": 11, "goals": 1 },
+      { "season": "2005/06", "club": "chamois-niortais-f-c-1925" },
+      { "season": "2006", "club": "shooting-stars-sc-1950" },
+      { "season": "2010/11", "club": "shooting-stars-sc-1950" }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "squad": "U17", "from": 2001, "to": 2001 },
+      { "team": "NGA", "from": 2002, "to": 2002 },
+      { "team": "NGA", "from": 2003, "to": 2003 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q144667" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "OPB",
+      "id": 6383,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "sonar", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "from": 2001, "rows": 1, "team": "Nigeria U17", "to": 2001 },
+          { "apps": 6, "from": 2002, "goals": 1, "rows": 2, "team": "Nigeria", "to": 2003 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "shooting-stars-sc-1950", "from": 2001, "to": 2001 },
+          { "apps": 14, "club": "grasshopper-1886", "from": 2001, "goals": 0, "to": 2004 },
+          { "apps": 11, "club": "hapoel-beer-sheva-f-c-1949", "from": 2004, "goals": 1, "to": 2004 },
+          { "apps": 7, "club": "chamois-niortais-f-c-1925", "from": 2005, "goals": 0, "to": 2005 },
+          { "club": "chamois-niortais-f-c-1925", "from": 2005, "to": 2006 },
+          { "apps": 7, "club": "shooting-stars-sc-1950", "from": 2006, "goals": 0, "to": 2006 },
+          { "club": "shooting-stars-sc-1950", "from": 2010 }
+        ]
+      }
+    }
+  }
+}

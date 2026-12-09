@@ -1,0 +1,68 @@
+{
+  "name": "Seattle Sounders FC",
+  "fullName": "Seattle Sounders Football Club",
+  "shortName": "SSF",
+  "country": "USA",
+  "founded": "2009",
+  "colours": { "primary": "#50b04a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#51b749",
+        "pattern": "plain",
+        "trim": "#5b94af",
+        "shorts": "#97eae0",
+        "socks": "#97eae0",
+        "description": "green, grey trim; light blue shorts, light blue socks"
+      },
+      "away": {
+        "shirt": "#2d364b",
+        "pattern": "plain",
+        "trim": "#2d364b",
+        "shorts": "#97eae0",
+        "socks": "#97eae0",
+        "description": "dark grey; light blue shorts, light blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "U.S. Open Cup", "season": "2009" },
+    { "competition": "U.S. Open Cup", "season": "2010" },
+    { "competition": "U.S. Open Cup", "season": "2011" },
+    { "competition": "USL League Two", "season": "2012" },
+    { "competition": "Supporters' Shield", "season": "2014" },
+    { "competition": "U.S. Open Cup", "season": "2014" },
+    { "competition": "Western Conference (MLS)", "season": "2014" },
+    { "competition": "MLS Cup", "season": "2016" },
+    { "competition": "Western Conference (MLS)", "season": "2016" },
+    { "competition": "Western Conference (MLS)", "season": "2017" },
+    { "competition": "MLS Cup", "season": "2019" },
+    { "competition": "CONCACAF Champions Cup", "season": "2022" },
+    { "competition": "Leagues Cup", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q632511" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Seattlum Fulguris",
+      "cloneShortName": "STT",
+      "fictionalId": 773,
+      "foundedSource": "https://www.wikidata.org/wiki/Q632511",
+      "id": 1171,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Seattle_Sounders_FC&oldid=1384436588",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Seattle_Sounders_FC&oldid=1384436588",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Seattlum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

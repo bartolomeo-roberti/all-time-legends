@@ -1,0 +1,37 @@
+{
+  "name": { "known": "Boško Antić", "given": "Boško", "family": "Antić" },
+  "born": "1944",
+  "nationality": "YUG",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "fk-sarajevo-1946", "from": 1983, "to": 1986 },
+      { "teamName": "Togo", "from": 1987, "to": 1989 },
+      { "teamName": "Rad", "from": 1994, "to": 1995 },
+      { "teamName": "Radnički Niš", "from": 1998, "to": 1998 },
+      { "teamName": "Sartid Smederevo", "from": 1998, "to": 1999 },
+      { "teamName": "Jiangsu Suning", "from": 2001, "to": 2001 }
+    ],
+    "honours": [
+      { "team": "fk-sarajevo-1946", "competition": "Yugoslav First League", "season": "1984/85" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q786874" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Boško_Antić" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 699,
+        "sources": [
+          { "reference": "Q786874", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Boško_Antić", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Yugoslav First League with Sarajevo in 1984/85 but had a limited top-division coaching career beyond that."
+      },
+      "dnaCode": "OOT",
+      "id": 11467
+    }
+  }
+}

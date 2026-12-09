@@ -1,0 +1,69 @@
+{
+  "name": "Club Athletico Paranaense",
+  "shortName": "CAP",
+  "country": "BRA",
+  "founded": "1924",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#cc0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#cfcec8",
+        "socks": "#cfcec8",
+        "description": "white, black trim; light grey shorts, light grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Paranaense", "season": "1988" },
+    { "competition": "Campeonato Brasileiro Série B", "season": "1995" },
+    { "competition": "Campeonato Paranaense", "season": "2000" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "2001" },
+    { "competition": "Campeonato Paranaense", "season": "2001" },
+    { "competition": "Campeonato Paranaense", "season": "2005" },
+    { "competition": "Campeonato Paranaense", "season": "2016" },
+    { "competition": "Campeonato Paranaense", "season": "2018" },
+    { "competition": "Copa Sudamericana", "season": "2018" },
+    { "competition": "Copa do Brasil", "season": "2019" },
+    { "competition": "J.League Cup / Copa Sudamericana Championship", "season": "2019" },
+    { "competition": "Campeonato Paranaense", "season": "2020" },
+    { "competition": "Copa Sudamericana", "season": "2021" },
+    { "competition": "Campeonato Paranaense", "season": "2023" },
+    { "competition": "Campeonato Paranaense", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q506832" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Curitiba Silvatica",
+      "cloneShortName": "SCA",
+      "fictionalId": 344,
+      "foundedSource": "https://www.wikidata.org/wiki/Q506832",
+      "id": 548,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Athletico_Paranaense&oldid=1384782005",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Athletico_Paranaense&oldid=1384782005",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Curitiba",
+      "latinCitySource": "la-label"
+    }
+  }
+}

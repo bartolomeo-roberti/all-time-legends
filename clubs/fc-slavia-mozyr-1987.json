@@ -1,0 +1,58 @@
+{
+  "name": "FC Slavia-Mozyr",
+  "fullName": "Football Club Slavia-Mozyr",
+  "shortName": "MOZ",
+  "country": "BLR",
+  "founded": "1987",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#f40000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red and black vertical stripes; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Belarusian Cup", "season": "1995/96" },
+    { "competition": "Belarusian Premier League", "season": "1996" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1165833" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Moserum Riparum",
+      "cloneShortName": "RPR",
+      "fictionalId": 1603,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1165833",
+      "id": 2501,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Slavia_Mozyr&oldid=1377452248",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Slavia_Mozyr&oldid=1377452248",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Moserum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

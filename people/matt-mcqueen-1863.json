@@ -1,0 +1,32 @@
+{
+  "name": { "known": "Matt McQueen", "given": "Matt", "family": "McQueen" },
+  "born": "1863",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "liverpool-1892", "from": 1923, "to": 1928 }
+    ],
+    "honours": [
+      { "team": "liverpool-1892", "competition": "Football League First Division", "season": "1922/23" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2915513" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Matt_McQueen" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 392,
+        "sources": [
+          { "reference": "Q2915513", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Matt_McQueen", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a national title (Liverpool's 1923 First Division win)."
+      },
+      "dnaCode": "MQU",
+      "id": 11258
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "PFC Pirin Blagoevgrad",
+  "shortName": "PIR",
+  "country": "BUL",
+  "founded": "1928",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#228b22",
+        "pattern": "plain",
+        "trim": "#228b22",
+        "shorts": "#228b22",
+        "socks": "#228b22",
+        "description": "green; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Blagoevgradum Silvarum",
+      "cloneShortName": "SLV",
+      "fictionalId": 568,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1515410",
+      "id": 861,
+      "kits": {
+        "away": {
+          "source": "https://bg.wikipedia.org/w/index.php?title=%D0%9F%D0%A4%D0%9A_%E2%80%9E%D0%9F%D0%B8%D1%80%D0%B8%D0%BD%E2%80%9C_(%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B5%D0%B2%D0%B3%D1%80%D0%B0%D0%B4)&oldid=13052470",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://bg.wikipedia.org/w/index.php?title=%D0%9F%D0%A4%D0%9A_%E2%80%9E%D0%9F%D0%B8%D1%80%D0%B8%D0%BD%E2%80%9C_(%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B5%D0%B2%D0%B3%D1%80%D0%B0%D0%B4)&oldid=13052470",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Blagoevgradum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

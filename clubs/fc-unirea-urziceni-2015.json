@@ -1,0 +1,53 @@
+{
+  "name": "FC Unirea Urziceni",
+  "fullName": "Fotbal Club Unirea Urziceni",
+  "shortName": "URZ",
+  "country": "ROU",
+  "founded": "2015",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#43bfc7",
+        "pattern": "plain",
+        "trim": "#43bfc7",
+        "shorts": "#43bfc7",
+        "socks": "#43bfc7",
+        "description": "turquoise; turquoise shorts, turquoise socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga I", "season": "2008/09" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Urzicenium Silvestre",
+      "cloneShortName": "URZ",
+      "fictionalId": 708,
+      "foundedSource": "https://www.wikidata.org/wiki/Q324596",
+      "id": 1068,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Unirea_Urziceni&oldid=1380551898",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Unirea_Urziceni&oldid=1380551898",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Urzicenium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "FC Dynamo Vologda",
+  "fullName": "Football Club Dynamo Vologda",
+  "shortName": "DVO",
+  "country": "RUS",
+  "founded": "1926",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "ursus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vologda Borealis",
+      "cloneShortName": "VLG",
+      "fictionalId": 1578,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1974492",
+      "id": 2476,
+      "kits": {
+        "away": {
+          "source": "https://it.wikipedia.org/w/index.php?title=Futbol'nyj_Klub_Dinamo_Vologda&oldid=143970635",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://it.wikipedia.org/w/index.php?title=Futbol'nyj_Klub_Dinamo_Vologda&oldid=143970635",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vologda",
+      "latinCitySource": "la-label"
+    }
+  }
+}

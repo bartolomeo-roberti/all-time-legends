@@ -1,0 +1,39 @@
+{
+  "name": { "known": "Dušan Kosič", "given": "Dušan", "family": "Kosič" },
+  "born": "1971",
+  "nationality": "SVN",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "teamName": "ATUS Ferlach", "from": 2006, "to": 2009 },
+      { "teamName": "Olimpija Ljubljana", "from": 2010, "to": 2011 },
+      { "teamName": "Triglav Kranj", "from": 2013, "to": 2013 },
+      { "teamName": "Slovenia U16/U17", "from": 2013, "to": 2017 },
+      { "teamName": "Celje", "from": 2017, "to": 2020 },
+      { "teamName": "Tabor Sežana", "from": 2021, "to": 2023 },
+      { "team": "nk-domzale-1921", "from": 2023, "to": 2024 },
+      { "team": "lokomotiv-plovdiv-1926", "from": 2024 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3716763" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Dušan_Kosič" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 478,
+        "sources": [
+          { "reference": "Q3716763", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Dušan_Kosič", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Slovenian PrvaLiga with Celje in 2019/20 but otherwise has a limited top-division career as a head coach."
+      },
+      "dnaCode": "USK",
+      "id": 11310,
+      "lookPhotoDate": "2026-05-20",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:D._Kosic.jpg"
+    }
+  }
+}

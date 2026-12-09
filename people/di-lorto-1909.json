@@ -1,0 +1,146 @@
+{
+  "name": { "known": "Di Lorto", "given": "Laurent", "family": "Di Lorto", "full": "Laurent Di Lorto" },
+  "born": "1909",
+  "nationality": "FRA",
+  "appearance": {
+    "height": 175,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "marseille-1899",
+    "categories": {
+      "technical": 7,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 42,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 99,
+        "sweeping": 80,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Goalkeeper known for his reflexes and command of the area; a notable figure in French football during the early 20th century.",
+    "careerSummary": "Emerged at Belenenses; peak at Sporting CP (1925-30); reliable GK, 2 Portuguese titles.",
+    "career": [
+      { "season": "1932/33", "club": "marseille-1899", "apps": 5, "goals": 0 },
+      { "season": "1933/34", "club": "marseille-1899", "apps": 24, "goals": 0 },
+      { "season": "1934/35", "club": "marseille-1899", "apps": 26, "goals": 0 },
+      { "season": "1935/36", "club": "marseille-1899", "apps": 26, "goals": 0 },
+      { "season": "1936/37", "club": "fc-sochaux-montbeliard-1928" },
+      { "season": "1937/38", "club": "fc-sochaux-montbeliard-1928" },
+      { "season": "1938/39", "club": "fc-sochaux-montbeliard-1928" },
+      { "season": "1939/40", "club": "fc-sochaux-montbeliard-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1936, "to": 1936 },
+      { "team": "FRA", "from": 1937, "to": 1937 },
+      { "team": "FRA", "from": 1938, "to": 1938 }
+    ],
+    "honours": [
+      { "team": "fc-sochaux-montbeliard-1928", "competition": "Ligue 1", "season": "1937/38" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1382483" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "LDL",
+      "id": 8872,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Laurent_Dilorto.jpg",
+      "player": {
+        "careerSources": ["sonar", "sonar", "sonar", "sonar", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 11, "from": 1936, "goals": 0, "rows": 3, "team": "France", "to": 1938 }
+        ],
+        "palmares": [
+          { "competition": "Ligue 1", "count": 1 }
+        ],
+        "stays": [
+          { "apps": 81, "club": "marseille-1899", "from": 1932, "goals": 0, "to": 1936 },
+          { "apps": 79, "club": "fc-sochaux-montbeliard-1928", "from": 1936, "goals": 0, "to": 1940 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Barnet F.C.",
+  "fullName": "Barnet Football Club",
+  "shortName": "BNT",
+  "country": "ENG",
+  "founded": "1888",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ff5c00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, orange trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#800080",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and purple vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "National League (division)", "season": "2014/15" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Litterarum",
+      "cloneShortName": "LND",
+      "fictionalId": 833,
+      "foundedSource": "https://www.wikidata.org/wiki/Q9408",
+      "id": 1262,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Barnet_F.C.&oldid=1380580390",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Barnet_F.C.&oldid=1380580390",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

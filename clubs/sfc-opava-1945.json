@@ -1,0 +1,50 @@
+{
+  "name": "SFC Opava",
+  "fullName": "Slezský Fotbalový Club Opava",
+  "shortName": "OPA",
+  "country": "CZE",
+  "founded": "1945",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#fff200",
+        "shorts": "#0000ff",
+        "socks": "#ffff00",
+        "description": "yellow; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#363636",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "black, dark grey trim; black shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Oppavia Vinaria",
+      "cloneShortName": "OPP",
+      "fictionalId": 1596,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2093314",
+      "id": 2494,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SFC_Opava&oldid=1379582785",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SFC_Opava&oldid=1379582785",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Oppavia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

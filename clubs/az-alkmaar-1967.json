@@ -1,0 +1,64 @@
+{
+  "name": "AZ Alkmaar",
+  "fullName": "Alkmaar Zaanstreek",
+  "shortName": "AZA",
+  "country": "NED",
+  "founded": "1967",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0032fc",
+        "socks": "#0032fc",
+        "description": "blue, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "KNVB Cup", "season": "1977/78" },
+    { "competition": "Eredivisie", "season": "1980/81" },
+    { "competition": "KNVB Cup", "season": "1980/81" },
+    { "competition": "KNVB Cup", "season": "1981/82" },
+    { "competition": "Eerste Divisie", "season": "1997/98" },
+    { "competition": "Eredivisie", "season": "2008/09" },
+    { "competition": "Johan Cruyff Shield", "season": "2009/10" },
+    { "competition": "KNVB Cup", "season": "2012/13" },
+    { "competition": "KNVB Cup", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q191264" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alcmaria Lactea",
+      "cloneShortName": "LCT",
+      "fictionalId": 37,
+      "foundedSource": "https://www.wikidata.org/wiki/Q191264",
+      "id": 80,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AZ_Alkmaar&oldid=1378844087",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AZ_Alkmaar&oldid=1378844087",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alcmaria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

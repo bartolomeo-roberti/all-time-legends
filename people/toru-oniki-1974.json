@@ -1,0 +1,33 @@
+{
+  "name": { "known": "Toru Oniki", "given": "Toru", "family": "Oniki" },
+  "born": "1974",
+  "nationality": "JPN",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Kawasaki Frontale", "from": 2017, "to": 2024 },
+      { "team": "kashima-antlers-1947", "from": 2025 }
+    ],
+    "honours": [
+      { "team": "kashima-antlers-1947", "competition": "J1 League", "season": "2025" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1391275" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Toru_Oniki" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 237,
+        "sources": [
+          { "reference": "Q1391275", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Toru_Oniki", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple J1 League titles, Emperor's Cups, and domestic cups at Kawasaki Frontale and Kashima Antlers."
+      },
+      "dnaCode": "OIK",
+      "id": 11154
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": { "known": "Gunder Bengtsson", "given": "Gunder", "family": "Bengtsson" },
+  "born": "1946",
+  "nationality": "SWE",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "ifk-goteborg-1904", "from": 1982, "to": 1982 },
+      { "team": "valerenga-fotball-1913", "from": 1983, "to": 1984 },
+      { "team": "c-s-maritimo-1910", "from": 1984, "to": 1984 },
+      { "team": "ifk-goteborg-1904", "from": 1985, "to": 1987 },
+      { "team": "panathinaikos-f-c-1908", "from": 1988, "to": 1989 },
+      { "team": "feyenoord-1908", "from": 1990, "to": 1991 },
+      { "teamName": "Örgryte IS", "from": 1992, "to": 1996 },
+      { "team": "paok-fc-1926", "from": 1996, "to": 1996 },
+      { "teamName": "Apollon Limassol", "from": 1997, "to": 1997 },
+      { "team": "molde-fk-1911", "from": 2001, "to": 2003 }
+    ],
+    "honours": [
+      { "team": "ifk-goteborg-1904", "competition": "Allsvenskan", "season": "1982" },
+      { "team": "ifk-goteborg-1904", "competition": "List of Swedish football champions", "season": "1982" },
+      { "team": "valerenga-fotball-1913", "competition": "Eliteserien", "season": "1983" },
+      { "team": "valerenga-fotball-1913", "competition": "Eliteserien", "season": "1984" },
+      { "team": "ifk-goteborg-1904", "competition": "UEFA Europa League", "season": "1986/87" },
+      { "team": "ifk-goteborg-1904", "competition": "List of Swedish football champions", "season": "1987" },
+      { "team": "panathinaikos-f-c-1908", "competition": "Greek Football Cup", "season": "1987/88" },
+      { "team": "panathinaikos-f-c-1908", "competition": "Greek Football Cup", "season": "1988/89" },
+      { "team": "panathinaikos-f-c-1908", "competition": "Greek Super Cup", "season": "1988/89" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q931625" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Gunder_Bengtsson" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 735,
+        "sources": [
+          { "reference": "Q931625", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Gunder_Bengtsson", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple domestic titles in Sweden and Norway, and a UEFA Cup win with IFK Göteborg, but no major sustained success at the highest level."
+      },
+      "dnaCode": "UNB",
+      "id": 11495
+    }
+  }
+}

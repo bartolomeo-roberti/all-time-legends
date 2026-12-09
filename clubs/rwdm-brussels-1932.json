@@ -1,0 +1,60 @@
+{
+  "name": "RWDM Brussels",
+  "fullName": "Racing White Daring Molenbeek Brussels",
+  "shortName": "RWD",
+  "country": "BEL",
+  "founded": "1932",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "blue; blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Belgian Pro League", "season": "1974/75" },
+    { "competition": "Amsterdam Tournament", "season": "1975" },
+    { "competition": "Jules Pappaert Cup", "season": "1975" },
+    { "competition": "Challenger Pro League", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1050331" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bruxellae Mercatorum",
+      "cloneShortName": "MEO",
+      "fictionalId": 1350,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1050331",
+      "id": 2227,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RWDM_Brussels_FC&oldid=1354527459",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RWDM_Brussels_FC&oldid=1354527459",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bruxellae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

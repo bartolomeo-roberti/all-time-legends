@@ -1,0 +1,57 @@
+{
+  "name": "Sporting de Gijón",
+  "fullName": "Real Sporting de Gijón",
+  "shortName": "GIJ",
+  "country": "ESP",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red and white vertical stripes, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "1969/70" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q12278" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gigia Aestuosa",
+      "cloneShortName": "STS",
+      "fictionalId": 757,
+      "foundedSource": "https://www.wikidata.org/wiki/Q12278",
+      "id": 1140,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sporting_de_Gij%C3%B3n&oldid=1382862366",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sporting_de_Gij%C3%B3n&oldid=1382862366",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gigia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

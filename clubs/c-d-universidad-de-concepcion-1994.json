@@ -1,0 +1,53 @@
+{
+  "name": "C.D. Universidad de Concepción",
+  "fullName": "Club Deportivo Universidad de Concepción",
+  "shortName": "UDC",
+  "country": "CHI",
+  "founded": "1994",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#010633",
+        "socks": "#010633",
+        "description": "yellow, blue trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#c3c3c3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa Chile", "season": "2008" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Conceptio Viridis",
+      "cloneShortName": "CNP",
+      "fictionalId": 1142,
+      "foundedSource": "https://www.wikidata.org/wiki/Q721560",
+      "id": 2013,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Universidad_de_Concepci%C3%B3n&oldid=1382136973",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Universidad_de_Concepci%C3%B3n&oldid=1382136973",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Conceptio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "PFC Dobrudzha Dobrich",
+  "shortName": "DOD",
+  "country": "BUL",
+  "founded": "1919",
+  "colours": { "primary": "#50b04a", "secondary": "#ecc42a" },
+  "crest": { "partition": "bordure", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffee00",
+        "pattern": "plain",
+        "trim": "#ffee00",
+        "shorts": "#006633",
+        "socks": "#ffee00",
+        "description": "yellow; dark green shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#006633",
+        "pattern": "plain",
+        "trim": "#005e2f",
+        "shorts": "#ffee00",
+        "socks": "#ffee00",
+        "description": "dark green; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q762017" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dobrichum Thraciae",
+      "cloneShortName": "TAI",
+      "fictionalId": 1812,
+      "foundedSource": "https://www.wikidata.org/wiki/Q762017",
+      "id": 2747,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dobrudzha_Dobrich&oldid=1376261530",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dobrudzha_Dobrich&oldid=1376261530",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dobrichum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

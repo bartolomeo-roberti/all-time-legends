@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Bizzarri", "given": "Claudio", "family": "Bizzarri" },
+  "born": "1933",
+  "nationality": "ITA",
+  "appearance": { "height": 172, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1955,
+    "mainClub": "acf-fiorentina-1926",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "Old-school center-forward known for his physicality and goal-poaching instincts; a key figure in Italy's Serie A during the 1930s.",
+    "careerSummary": "Venezia striker (1950s); brief Serie A impact; journeyman in lower leagues.",
+    "career": [
+      { "season": "1951/52", "clubName": "Civitanovese Calcio" },
+      { "season": "1954/55", "club": "acf-fiorentina-1926" },
+      { "season": "1955/56", "club": "acf-fiorentina-1926" },
+      { "season": "1956/57", "club": "acf-fiorentina-1926" },
+      { "season": "1957/58", "club": "acf-fiorentina-1926" },
+      { "season": "1958/59", "club": "lazio-1900" },
+      { "season": "1959/60", "club": "lazio-1900" },
+      { "season": "1960/61", "club": "lazio-1900" },
+      { "season": "1961/62", "club": "lazio-1900" },
+      { "season": "1962/63", "club": "lazio-1900" }
+    ],
+    "honours": [
+      { "team": "acf-fiorentina-1926", "competition": "Serie A", "season": "1955/56" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1445565" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "CBZ",
+      "id": 9793,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "palmares": [
+          { "competition": "Serie A", "count": 1 }
+        ],
+        "stays": [
+          { "clubName": "Civitanovese Calcio", "from": 1951, "to": 1952 },
+          { "apps": 67, "club": "acf-fiorentina-1926", "from": 1954, "goals": 19, "to": 1958 },
+          { "apps": 109, "club": "lazio-1900", "from": 1958, "goals": 19, "to": 1963 },
+          { "club": "venezia-1907" }
+        ]
+      }
+    }
+  }
+}

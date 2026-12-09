@@ -1,0 +1,58 @@
+{
+  "name": "Greenock Morton F.C.",
+  "fullName": "Greenock Morton Football Club",
+  "shortName": "GRM",
+  "country": "SCO",
+  "founded": "1874",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "falco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0033ff",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#0033ff",
+        "description": "blue and white hoops; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "stripes",
+        "patternColour": "#181146",
+        "trim": "#181146",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow and navy vertical stripes, navy trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Scottish Football League First Division", "season": "1977/78" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q867876" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Greenoccum Ventorum",
+      "cloneShortName": "GRE",
+      "fictionalId": 1748,
+      "foundedSource": "https://www.wikidata.org/wiki/Q867876",
+      "id": 2683,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Greenock_Morton_F.C.&oldid=1383563627",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Greenock_Morton_F.C.&oldid=1383563627",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Greenoccum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

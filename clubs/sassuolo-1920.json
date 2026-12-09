@@ -1,0 +1,60 @@
+{
+  "name": "Sassuolo",
+  "fullName": "Unione Sportiva Sassuolo Calcio",
+  "shortName": "SAS",
+  "country": "ITA",
+  "founded": "1920",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007a31",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#00a746",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "green and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ededed",
+        "pattern": "plain",
+        "trim": "#03ab5d",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie C1", "season": "2007/08" },
+    { "competition": "Serie B", "season": "2012/13" },
+    { "competition": "Serie B", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8603" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Saxulum Rubrum",
+      "cloneShortName": "RUB",
+      "fictionalId": 190,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8603",
+      "id": 335,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Sassuolo_Calcio&oldid=1384706834",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Sassuolo_Calcio&oldid=1384706834",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Saxulum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

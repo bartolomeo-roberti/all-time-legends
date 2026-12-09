@@ -1,0 +1,63 @@
+{
+  "name": "Blackburn",
+  "fullName": "Blackburn Rovers Football Club",
+  "shortName": "BLA",
+  "country": "ENG",
+  "founded": "1875",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "halves",
+        "patternColour": "#1f97e6",
+        "trim": "#1f97e6",
+        "shorts": "#1f97e6",
+        "socks": "#1f97e6",
+        "description": "white and turquoise halves, turquoise trim; turquoise shorts, turquoise socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FA Youth Cup", "season": "1958/59" },
+    { "competition": "Full Members' Cup", "season": "1986/87" },
+    { "competition": "EFL Championship play-offs", "season": "1992" },
+    { "competition": "Premier League", "season": "1994/95" },
+    { "competition": "Football League First Division", "season": "2000/01" },
+    { "competition": "EFL Cup", "season": "2001/02" },
+    { "competition": "UEFA Intertoto Cup", "season": "2007" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19446" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Blaccburnum Textorum",
+      "cloneShortName": "TXT",
+      "fictionalId": 117,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19446",
+      "id": 224,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Blackburn_Rovers_F.C.&oldid=1381941415",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Blackburn_Rovers_F.C.&oldid=1381941415",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Blaccburnum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

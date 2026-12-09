@@ -1,0 +1,53 @@
+{
+  "name": "Nakhon Ratchasima FC",
+  "fullName": "Nakhon Ratchasima Football Club",
+  "shortName": "NRF",
+  "country": "THA",
+  "founded": "1999",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff4500",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ff4500",
+        "socks": "#ff4500",
+        "description": "orange, black trim; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1387396" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nachonratchasima Elephantina",
+      "cloneShortName": "LPH",
+      "fictionalId": 998,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1387396",
+      "id": 1851,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Nakhon_Ratchasima_F.C.&oldid=1383627756",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Nakhon_Ratchasima_F.C.&oldid=1383627756",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nachonratchasima",
+      "latinCitySource": "latinized"
+    }
+  }
+}

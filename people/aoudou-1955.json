@@ -1,0 +1,150 @@
+{
+  "name": { "known": "Aoudou", "given": "Ibrahim", "family": "Aoudou", "full": "Ibrahim Aoudou" },
+  "born": "1955",
+  "nationality": "CMR",
+  "appearance": { "height": 185, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1980,
+    "mainClub": "canon-yaounde-1930",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Central defender known for his rugged defending and leadership; a cornerstone of Cameroon's defense in the 1970s.",
+    "careerSummary": "Emerged in Cameroon; rugged defender at AS Cannes (1980s); short-lived European stint before returning home.",
+    "career": [
+      { "season": "1976/77", "club": "canon-yaounde-1930" },
+      { "season": "1977/78", "club": "canon-yaounde-1930" },
+      { "season": "1978/79", "club": "canon-yaounde-1930" },
+      { "season": "1979/80", "club": "canon-yaounde-1930" },
+      { "season": "1980/81", "club": "canon-yaounde-1930" },
+      { "season": "1981/82", "club": "as-cannes-1902", "apps": 23, "goals": 2 },
+      { "season": "1982/83", "club": "as-cannes-1902", "apps": 26, "goals": 1 },
+      { "season": "1983/84", "club": "as-cannes-1902", "apps": 20, "goals": 0 },
+      { "season": "1985/86", "clubName": "Besançon R.C.", "apps": 22, "goals": 0 },
+      { "season": "1986/87", "clubName": "USC Corte" }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 1979, "to": 1979 },
+      { "team": "CMR", "from": 1980, "to": 1980 },
+      { "team": "CMR", "from": 1981, "to": 1981 },
+      { "team": "CMR", "from": 1982, "to": 1982 },
+      { "team": "CMR", "from": 1983, "to": 1983 },
+      { "team": "CMR", "from": 1984, "to": 1984 },
+      { "team": "CMR", "from": 1985, "to": 1985 }
+    ],
+    "honours": [
+      { "team": "CMR", "competition": "Africa Cup of Nations", "season": "1984" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1997945" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "IUD",
+      "id": 7171,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 18, "from": 1979, "goals": 2, "rows": 7, "team": "Cameroon", "to": 1985 }
+        ],
+        "palmares": [
+          { "competition": "Africa Cup of Nations", "count": 1 }
+        ],
+        "stays": [
+          { "apps": 10, "club": "canon-yaounde-1930", "from": 1976, "goals": 0, "to": 1981 },
+          { "apps": 69, "club": "as-cannes-1902", "from": 1981, "goals": 3, "to": 1984 },
+          { "apps": 22, "clubName": "Besançon R.C.", "from": 1985, "goals": 0, "to": 1986 },
+          { "apps": 0, "clubName": "USC Corte", "from": 1986, "goals": 0, "to": 1987 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Bucaspor",
+  "shortName": "BCS",
+  "country": "TUR",
+  "founded": "1928",
+  "colours": { "primary": "#ecc42a", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-chevron", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000066",
+        "pattern": "plain",
+        "trim": "#000066",
+        "shorts": "#000066",
+        "socks": "#000066",
+        "description": "navy; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#000066",
+        "pattern": "stripes",
+        "patternColour": "#ffff00",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "navy and yellow vertical stripes, yellow trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Smyrna Ephesina",
+      "cloneShortName": "EPH",
+      "fictionalId": 752,
+      "foundedSource": "https://www.wikidata.org/wiki/Q630348",
+      "id": 1134,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Bucaspor&oldid=171506661",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Bucaspor&oldid=171506661",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Smyrna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

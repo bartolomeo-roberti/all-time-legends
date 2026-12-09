@@ -1,0 +1,90 @@
+{
+  "name": "FC Dinamo Tbilisi",
+  "fullName": "Football Club Dinamo Tbilisi",
+  "shortName": "DTB",
+  "country": "GEO",
+  "founded": "1925",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffee00",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "yellow, white trim; blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Soviet Top League", "season": "1964" },
+    { "competition": "Soviet Cup", "season": "1976" },
+    { "competition": "Soviet Top League", "season": "1978" },
+    { "competition": "Soviet Cup", "season": "1979" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1980/81" },
+    { "competition": "Erovnuli Liga", "season": "1990" },
+    { "competition": "Erovnuli Liga", "season": "1991" },
+    { "competition": "Erovnuli Liga", "season": "1993/94" },
+    { "competition": "Georgian Cup", "season": "1994" },
+    { "competition": "Erovnuli Liga", "season": "1994/95" },
+    { "competition": "Georgian Cup", "season": "1995" },
+    { "competition": "Erovnuli Liga", "season": "1995/96" },
+    { "competition": "Georgian Cup", "season": "1996" },
+    { "competition": "Erovnuli Liga", "season": "1996/97" },
+    { "competition": "Georgian Super Cup", "season": "1996/97" },
+    { "competition": "Georgian Cup", "season": "1997" },
+    { "competition": "Erovnuli Liga", "season": "1997/98" },
+    { "competition": "Georgian Super Cup", "season": "1997/98" },
+    { "competition": "Erovnuli Liga", "season": "1998/99" },
+    { "competition": "Erovnuli Liga", "season": "2002/03" },
+    { "competition": "Georgian Cup", "season": "2003/04" },
+    { "competition": "Commonwealth of Independent States Cup", "season": "2004" },
+    { "competition": "Erovnuli Liga", "season": "2007/08" },
+    { "competition": "Georgian Cup", "season": "2008/09" },
+    { "competition": "Georgian Super Cup", "season": "2008/09" },
+    { "competition": "Erovnuli Liga", "season": "2012/13" },
+    { "competition": "Georgian Cup", "season": "2012/13" },
+    { "competition": "Erovnuli Liga", "season": "2013/14" },
+    { "competition": "Georgian Cup", "season": "2013/14" },
+    { "competition": "Erovnuli Liga", "season": "2014/15" },
+    { "competition": "Georgian Cup", "season": "2014/15" },
+    { "competition": "Georgian Super Cup", "season": "2014/15" },
+    { "competition": "Erovnuli Liga", "season": "2015/16" },
+    { "competition": "Georgian Cup", "season": "2015/16" },
+    { "competition": "Georgian Super Cup", "season": "2015/16" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q201006" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tiphlis Georgica",
+      "cloneShortName": "GEO",
+      "fictionalId": 1248,
+      "foundedSource": "https://www.wikidata.org/wiki/Q201006",
+      "id": 2125,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dinamo_Tbilisi&oldid=1383236438",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dinamo_Tbilisi&oldid=1383236438",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tiphlis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

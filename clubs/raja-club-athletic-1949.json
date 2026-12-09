@@ -1,0 +1,49 @@
+{
+  "name": "Raja Club Athletic",
+  "shortName": "RAJ",
+  "country": "MAR",
+  "founded": "1949",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#267f55",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#267f55",
+        "socks": "#277e53",
+        "description": "green, white trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#257751",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark teal trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Casablanca Turris",
+      "cloneShortName": "CSB",
+      "fictionalId": 992,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1051514",
+      "id": 1844,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Raja_CA&oldid=1383665022",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Raja_CA&oldid=1383665022",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Casablanca",
+      "latinCitySource": "la-label"
+    }
+  }
+}

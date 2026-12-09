@@ -1,0 +1,128 @@
+{
+  "name": {
+    "known": "José Antonio Rodríguez",
+    "given": "José",
+    "family": "Antonio Rodríguez",
+    "full": "José Antonio Rodríguez Fernández"
+  },
+  "born": "1912",
+  "nationality": "CUB",
+  "appearance": { "height": 166, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1938,
+    "mainClub": "dc-gallego",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CMF known for tactical intelligence; late-1930s Cuban midfield metronome.",
+    "careerSummary": "Tenacious midfielder at DC Gallego; led Cuba's 1938 CCCF Championship campaign; retired as a domestic stalwart.",
+    "career": [
+      { "season": "1937/38", "club": "dc-gallego" },
+      { "season": "1943/44", "clubName": "Asturias F.C." },
+      { "season": "1944/45", "club": "real-club-espana-1912" },
+      { "season": "1946/47", "club": "dc-gallego" },
+      { "season": "1947/48", "club": "dc-gallego" }
+    ],
+    "nationalTeam": [
+      { "teamName": "Cuban", "from": 1938, "to": 1938 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2481249" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JSZ",
+      "id": 10929,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "from": 1938, "rows": 1, "team": "Cuban", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "dc-gallego", "from": 1937, "to": 1938 },
+          { "clubName": "Asturias F.C.", "from": 1943, "to": 1944 },
+          { "club": "real-club-espana-1912", "from": 1944, "to": 1945 },
+          { "club": "dc-gallego", "from": 1946, "to": 1948 }
+        ]
+      }
+    }
+  }
+}

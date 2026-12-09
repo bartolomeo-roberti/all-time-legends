@@ -1,0 +1,61 @@
+{
+  "name": { "known": "Carlos Timoteo Griguol", "given": "Carlos", "family": "Timoteo Griguol" },
+  "born": "1934",
+  "nationality": "ARG",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "pressing": 5, "passingStyle": 1 },
+    "spells": [
+      { "teamName": "Rosario Central", "from": 1971, "to": 1971 },
+      { "teamName": "Rosario Central", "from": 1973, "to": 1975 },
+      { "teamName": "Tecos de Guadalajara", "from": 1975, "to": 1975 },
+      { "teamName": "Rosario Central", "from": 1977, "to": 1978 },
+      { "teamName": "Kimberley", "from": 1979, "to": 1979 },
+      { "team": "ferro-carril-oeste-1904", "from": 1979, "to": 1987 },
+      { "team": "river-plate-1901", "from": 1987, "to": 1988 },
+      { "team": "ferro-carril-oeste-1904", "from": 1988, "to": 1993 },
+      { "teamName": "Gimnasia y Esgrima La Plata", "from": 1994, "to": 1999 },
+      { "team": "real-betis-1907", "from": 1999, "to": 2000 },
+      { "teamName": "Gimnasia y Esgrima La Plata", "from": 2000, "to": 2001 },
+      { "team": "union-de-santa-fe-1907", "from": 2002, "to": 2002 },
+      { "teamName": "Gimnasia y Esgrima La Plata", "from": 2003, "to": 2004 }
+    ],
+    "honours": [
+      { "team": "ferro-carril-oeste-1904", "competition": "AFA Liga Profesional de Fútbol", "season": "1982" },
+      { "team": "ferro-carril-oeste-1904", "competition": "AFA Liga Profesional de Fútbol", "season": "1984" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2009438" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Carlos_Timoteo_Griguol" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "pressing",
+            "quote": "Nel 1982 utilizzò sovente il 4-3-3, modulo che in realtà veniva modificato a seconda della partita da affrontare; il tratto distintivo della formazione in fase difensiva era il pressing, mentre quando attaccava ricorreva spesso a triangolazioni.",
+            "source": "https://it.wikipedia.org/wiki/Carlos_Griguol"
+          },
+          {
+            "kind": "passingStyle",
+            "quote": "Nel 1982 utilizzò sovente il 4-3-3, modulo che in realtà veniva modificato a seconda della partita da affrontare; il tratto distintivo della formazione in fase difensiva era il pressing, mentre quando attaccava ricorreva spesso a triangolazioni.",
+            "source": "https://it.wikipedia.org/wiki/Carlos_Griguol"
+          }
+        ],
+        "id": 299,
+        "sources": [
+          { "reference": "Q2009438", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Carlos_Timoteo_Griguol", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three Primera División titles with Rosario Central and Ferro Carril Oeste, and had a long top-division career spanning over two decades."
+      },
+      "dnaCode": "IUO",
+      "id": 11197,
+      "lookPhotoDate": "1967-05-22",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Carlos_Timoteo_Griguol-2.png"
+    }
+  }
+}

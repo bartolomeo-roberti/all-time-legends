@@ -1,0 +1,86 @@
+{
+  "name": "RB Salzburg",
+  "fullName": "FC Red Bull Salzburg",
+  "shortName": "RBS",
+  "country": "AUT",
+  "founded": "1933",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#900018",
+        "pattern": "plain",
+        "trim": "#8d0017",
+        "shorts": "#900018",
+        "socks": "#900018",
+        "description": "dark red; dark red shorts, dark red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Austrian Football Bundesliga", "season": "1993/94" },
+    { "competition": "Austrian Football Bundesliga", "season": "1994/95" },
+    { "competition": "Austrian Supercup", "season": "1994/95" },
+    { "competition": "Austrian Supercup", "season": "1995/96" },
+    { "competition": "Austrian Football Bundesliga", "season": "1996/97" },
+    { "competition": "Austrian Football Bundesliga", "season": "2006/07" },
+    { "competition": "Austrian Football Bundesliga", "season": "2007/08" },
+    { "competition": "Austrian Football Bundesliga", "season": "2008/09" },
+    { "competition": "Austrian Football Bundesliga", "season": "2009/10" },
+    { "competition": "Austrian Cup", "season": "2011/12" },
+    { "competition": "Austrian Football Bundesliga", "season": "2011/12" },
+    { "competition": "Austrian Cup", "season": "2013/14" },
+    { "competition": "Austrian Football Bundesliga", "season": "2013/14" },
+    { "competition": "Austrian Cup", "season": "2014/15" },
+    { "competition": "Austrian Football Bundesliga", "season": "2014/15" },
+    { "competition": "Austrian Cup", "season": "2015/16" },
+    { "competition": "Austrian Football Bundesliga", "season": "2015/16" },
+    { "competition": "Austrian Cup", "season": "2016/17" },
+    { "competition": "Austrian Football Bundesliga", "season": "2016/17" },
+    { "competition": "UEFA Youth League", "season": "2016/17" },
+    { "competition": "Austrian Football Bundesliga", "season": "2017/18" },
+    { "competition": "Austrian Cup", "season": "2018/19" },
+    { "competition": "Austrian Football Bundesliga", "season": "2018/19" },
+    { "competition": "Austrian Cup", "season": "2019/20" },
+    { "competition": "Austrian Football Bundesliga", "season": "2019/20" },
+    { "competition": "Austrian Cup", "season": "2020/21" },
+    { "competition": "Austrian Football Bundesliga", "season": "2020/21" },
+    { "competition": "Austrian Cup", "season": "2021/22" },
+    { "competition": "Austrian Football Bundesliga", "season": "2021/22" },
+    { "competition": "Austrian Cup", "season": "2022/23" },
+    { "competition": "Austrian Football Bundesliga", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q994811" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Salisburgum Salsum",
+      "cloneShortName": "SLM",
+      "fictionalId": 736,
+      "foundedSource": "https://www.wikidata.org/wiki/Q994811",
+      "id": 1114,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Red_Bull_Salzburg&oldid=1381015197",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Red_Bull_Salzburg&oldid=1381015197",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Salisburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

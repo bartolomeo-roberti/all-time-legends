@@ -1,0 +1,50 @@
+{
+  "name": "Tiko United F.C.",
+  "fullName": "Tiko United Football Club",
+  "shortName": "TUF",
+  "country": "CMR",
+  "founded": "1976",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffff00",
+        "socks": "#0000ff",
+        "description": "blue; yellow shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#222222",
+        "socks": "#222222",
+        "description": "white; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ticum Resinarum",
+      "cloneShortName": "RSN",
+      "fictionalId": 1164,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1854455",
+      "id": 2037,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tiko_United&oldid=1320748076",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tiko_United&oldid=1320748076",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ticum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

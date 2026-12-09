@@ -1,0 +1,77 @@
+{
+  "name": "Wisła Kraków",
+  "fullName": "Wisła Kraków Spółka Akcyjna",
+  "shortName": "WIK",
+  "country": "POL",
+  "founded": "1906",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#f7f7f7",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ekstraklasa", "season": "1949" },
+    { "competition": "Ekstraklasa", "season": "1950" },
+    { "competition": "Ekstraklasa", "season": "1951" },
+    { "competition": "UEFA Intertoto Cup", "season": "1969" },
+    { "competition": "UEFA Intertoto Cup", "season": "1970" },
+    { "competition": "UEFA Intertoto Cup", "season": "1973" },
+    { "competition": "Ekstraklasa", "season": "1977/78" },
+    { "competition": "Ekstraklasa", "season": "1998/99" },
+    { "competition": "Football Junior Championships of Poland", "season": "2000" },
+    { "competition": "Ekstraklasa", "season": "2000/01" },
+    { "competition": "Ekstraklasa Cup", "season": "2000/01" },
+    { "competition": "Polish League Cup (1999–2002)", "season": "2000/01" },
+    { "competition": "Polish Cup", "season": "2001/02" },
+    { "competition": "Polish Super Cup", "season": "2001/02" },
+    { "competition": "Ekstraklasa", "season": "2002/03" },
+    { "competition": "Polish Cup", "season": "2002/03" },
+    { "competition": "Ekstraklasa", "season": "2003/04" },
+    { "competition": "Ekstraklasa", "season": "2004/05" },
+    { "competition": "Ekstraklasa", "season": "2007/08" },
+    { "competition": "Młoda Ekstraklasa", "season": "2007/08" },
+    { "competition": "Ekstraklasa", "season": "2008/09" },
+    { "competition": "Ekstraklasa", "season": "2010/11" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q190943" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cracovia Serena",
+      "cloneShortName": "CRA",
+      "fictionalId": 302,
+      "foundedSource": "https://www.wikidata.org/wiki/Q190943",
+      "id": 480,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wis%C5%82a_Krak%C3%B3w&oldid=1377850412",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wis%C5%82a_Krak%C3%B3w&oldid=1377850412",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cracovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

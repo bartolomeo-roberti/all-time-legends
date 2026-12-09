@@ -1,0 +1,49 @@
+{
+  "name": "Jacksonville Tea Men",
+  "shortName": "JTM",
+  "country": "USA",
+  "founded": "1980",
+  "colours": { "primary": "#ec7820", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iaccsonvilla Fluvialis",
+      "cloneShortName": "CCS",
+      "fictionalId": 1131,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1132352",
+      "id": 2001,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Jacksonville_Tea_Men&oldid=1371350672",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Jacksonville_Tea_Men&oldid=1371350672",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iaccsonvilla",
+      "latinCitySource": "latinized"
+    }
+  }
+}

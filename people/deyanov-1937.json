@@ -1,0 +1,162 @@
+{
+  "name": { "known": "Deyanov", "given": "Ivan", "family": "Deyanov", "full": "Ivan Deyanov" },
+  "born": "1937",
+  "nationality": "BUL",
+  "appearance": { "height": 188, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1965,
+    "mainClub": "fc-lokomotiv-1929-sofia-1929",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 194,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 99,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 213,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 137,
+        "offTheBall": 99,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 232,
+        "distribution": 156,
+        "sweeping": 137,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "GK known for agile shot-stopping and commanding presence; 1950s-60s Bulgarian league stalwart.",
+    "careerSummary": "Emerged at Levski Sofia; stalwart keeper for Bulgaria (1950s); remembered for longevity in domestic league.",
+    "career": [
+      { "season": "1955", "club": "f-c-dimitrovgrad-1947" },
+      { "season": "1956", "club": "f-c-dimitrovgrad-1947" },
+      { "season": "1957", "club": "f-c-dimitrovgrad-1947" },
+      { "season": "1958", "club": "f-c-dimitrovgrad-1947" },
+      { "season": "1959/60", "club": "f-c-dimitrovgrad-1947" },
+      { "season": "1960/61", "club": "f-c-dimitrovgrad-1947" },
+      { "season": "1961/62", "club": "f-c-dimitrovgrad-1947" },
+      { "season": "1962/63", "club": "f-c-dimitrovgrad-1947" },
+      { "season": "1963/64", "club": "fc-lokomotiv-1929-sofia-1929" },
+      { "season": "1964/65", "club": "fc-lokomotiv-1929-sofia-1929" },
+      { "season": "1965/66", "club": "fc-lokomotiv-1929-sofia-1929" },
+      { "season": "1966/67", "club": "fc-lokomotiv-1929-sofia-1929" },
+      { "season": "1967/68", "club": "fc-lokomotiv-1929-sofia-1929" },
+      { "season": "1968/69", "club": "fc-lokomotiv-1929-sofia-1929" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 1964, "to": 1964 },
+      { "team": "BUL", "from": 1965, "to": 1965 },
+      { "team": "BUL", "from": 1966, "to": 1966 }
+    ],
+    "honours": [
+      {
+        "team": "fc-lokomotiv-1929-sofia-1929",
+        "competition": "First Professional Football League (Bulgaria)",
+        "season": "1963/64"
+      }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2055305" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "DEY",
+      "id": 7288,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 10, "from": 1964, "goals": 0, "rows": 3, "team": "Bulgaria", "to": 1966 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "f-c-dimitrovgrad-1947", "from": 1955, "to": 1963 },
+          { "club": "fc-lokomotiv-1929-sofia-1929", "from": 1963, "to": 1969 }
+        ]
+      }
+    }
+  }
+}

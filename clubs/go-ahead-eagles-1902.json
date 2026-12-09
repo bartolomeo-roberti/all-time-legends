@@ -1,0 +1,50 @@
+{
+  "name": "Go Ahead Eagles",
+  "shortName": "GAE",
+  "country": "NED",
+  "founded": "1902",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "bordure", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffe100",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "yellow and red vertical stripes, red trim; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#171c31",
+        "shorts": "#171c31",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Daventria Textoria",
+      "cloneShortName": "DAV",
+      "fictionalId": 1103,
+      "foundedSource": "https://www.wikidata.org/wiki/Q749589",
+      "id": 1971,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Go_Ahead_Eagles&oldid=1375480473",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Go_Ahead_Eagles&oldid=1375480473",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Daventria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "name": {
+    "known": "Ignacio Salcedo",
+    "given": "Ignacio",
+    "family": "Salcedo",
+    "full": "Ignacio María Salcedo Sánchez"
+  },
+  "born": "1947",
+  "nationality": "ESP",
+  "appearance": { "height": 176, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1972,
+    "mainClub": "atletico-madrid-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "Central midfielder known for his work rate and ability to link play; a versatile engine in 1970s Spanish football.",
+    "careerSummary": "Rose through Atlético Madrid's academy; midfield anchor during their 1969-70 La Liga title; cult figure for his work rate.",
+    "career": [
+      { "season": "1969/70", "club": "atletico-madrid-1903", "apps": 20, "goals": 2 },
+      { "season": "1970/71", "club": "atletico-madrid-1903", "apps": 22, "goals": 2 },
+      { "season": "1971/72", "club": "atletico-madrid-1903", "apps": 28, "goals": 1 },
+      { "season": "1972/73", "club": "atletico-madrid-1903", "apps": 19, "goals": 3 },
+      { "season": "1973/74", "club": "atletico-madrid-1903", "apps": 23, "goals": 3 },
+      { "season": "1974/75", "club": "atletico-madrid-1903", "apps": 25, "goals": 4 },
+      { "season": "1975/76", "club": "atletico-madrid-1903", "apps": 18, "goals": 3 },
+      { "season": "1976/77", "club": "atletico-madrid-1903", "apps": 12, "goals": 1 },
+      { "season": "1978", "clubName": "Toronto Blizzard" },
+      { "season": "1978", "clubName": "Southern California Lazers" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1969, "to": 1969 }
+    ],
+    "honours": [
+      { "team": "atletico-madrid-1903", "competition": "La Liga", "season": "1969/70" },
+      { "team": "atletico-madrid-1903", "competition": "Copa del Rey", "season": "1971/72" },
+      { "team": "atletico-madrid-1903", "competition": "La Liga", "season": "1972/73" },
+      { "team": "atletico-madrid-1903", "competition": "Intercontinental Cup (1960–2004)", "season": "1974" },
+      { "team": "atletico-madrid-1903", "competition": "Copa del Rey", "season": "1975/76" },
+      { "team": "atletico-madrid-1903", "competition": "La Liga", "season": "1976/77" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3792268" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ICS",
+      "id": 9714,
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 1, "from": 1969, "goals": 0, "rows": 1, "team": "Spain", "to": 1969 }
+        ],
+        "palmares": [
+          { "competition": "La Liga", "count": 3 },
+          { "competition": "Intercontinental Cup / Club World Cup", "count": 1 },
+          { "competition": "Copa del Rey", "count": 2 }
+        ],
+        "stays": [
+          { "apps": 167, "club": "atletico-madrid-1903", "from": 1969, "goals": 19, "to": 1977 },
+          { "apps": 7, "clubName": "Toronto Blizzard", "from": 1978, "goals": 0, "to": 1978 },
+          { "apps": 12, "clubName": "Southern California Lazers", "from": 1978, "goals": 6, "to": 1978 }
+        ]
+      }
+    }
+  }
+}

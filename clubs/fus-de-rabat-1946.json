@@ -1,0 +1,50 @@
+{
+  "name": "FUS de Rabat",
+  "fullName": "Fath Union Sport de Rabat",
+  "shortName": "FSR",
+  "country": "MAR",
+  "founded": "1946",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, black trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffc90e",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, amber trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rabatum Bombycinum",
+      "cloneShortName": "BMB",
+      "fictionalId": 1313,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1389863",
+      "id": 2190,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fath_Union_Sport&oldid=1378051059",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fath_Union_Sport&oldid=1378051059",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rabatum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

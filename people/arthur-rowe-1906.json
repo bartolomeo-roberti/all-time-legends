@@ -1,0 +1,45 @@
+{
+  "name": { "known": "Arthur Rowe", "given": "Arthur", "family": "Rowe" },
+  "born": "1906",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "characteristics": { "passingStyle": 1 },
+    "spells": [
+      { "teamName": "Chelmsford City", "from": 1945, "to": 1949 },
+      { "team": "tottenham-1882", "from": 1949, "to": 1955 },
+      { "team": "crystal-palace-1905", "from": 1960, "to": 1962 },
+      { "team": "crystal-palace-1905", "from": 1966, "to": 1966, "caretaker": true }
+    ],
+    "honours": [
+      { "team": "tottenham-1882", "competition": "Football League Second Division", "season": "1949/50" },
+      { "team": "tottenham-1882", "competition": "Football League First Division", "season": "1950/51" },
+      { "team": "tottenham-1882", "competition": "FA Community Shield", "season": "1951" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q472350" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Arthur_Rowe_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "passingStyle",
+            "quote": "Questi titoli sono dovuti anche alle tattiche ingegnose studiate proprio da Rowe, che decise di adattare un calcio pieno di uno-due.",
+            "source": "https://it.wikipedia.org/wiki/Arthur_Rowe_(calciatore)"
+          }
+        ],
+        "id": 535,
+        "sources": [
+          { "reference": "Q472350", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Arthur_Rowe_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Football League First Division with Tottenham Hotspur and had a notable but relatively short top-division coaching career."
+      },
+      "dnaCode": "RWE",
+      "id": 11351
+    }
+  }
+}

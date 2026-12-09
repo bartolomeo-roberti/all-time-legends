@@ -1,0 +1,50 @@
+{
+  "name": "NK Inter Zaprešić",
+  "fullName": "Nogometni Klub Inter Zaprešić",
+  "shortName": "ZAP",
+  "country": "CRO",
+  "founded": "1929",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#fbfb00",
+        "shorts": "#f8dd2d",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#0033ff",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#54a3ec",
+        "socks": "#0000ff",
+        "description": "blue, yellow trim; sky blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Zapresicum Agrorum",
+      "cloneShortName": "AGR",
+      "fictionalId": 473,
+      "foundedSource": "https://www.wikidata.org/wiki/Q723644",
+      "id": 722,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Inter_Zapre%C5%A1i%C4%87&oldid=1331166506",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Inter_Zapre%C5%A1i%C4%87&oldid=1331166506",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Zapresicum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

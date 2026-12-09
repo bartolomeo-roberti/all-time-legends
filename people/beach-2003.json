@@ -1,0 +1,145 @@
+{
+  "name": { "known": "Beach", "given": "Patrick", "family": "Beach", "full": "Patrick Thomas Beach" },
+  "born": "2003",
+  "nationality": "AUS",
+  "appearance": {
+    "height": 188,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "stubble",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "melbourne-city-fc-2009",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 61,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 137,
+        "sweeping": 118,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Young GK known for explosive reflexes and command of the box; A-League prospect with strong distribution (2020s).",
+    "careerSummary": "Emerged at youth level; early career at lower-tier clubs; developing as a promising young goalkeeper.",
+    "career": [
+      { "season": "2021/22", "club": "central-coast-mariners-fc-2004", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "club": "melbourne-city-fc-2009", "apps": 1, "goals": 0, "conceded": 0 },
+      { "season": "2023", "clubName": "Central Coast Mariners NPL", "apps": 15, "goals": 0 },
+      { "season": "2023/24", "club": "melbourne-city-fc-2009", "apps": 5, "goals": 0, "conceded": 25 },
+      { "season": "2025/26", "club": "melbourne-city-fc-2009", "apps": 24, "goals": 0, "conceded": 32 },
+      { "season": "2026/27", "club": "es-troyes-ac-1986", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "AUS", "squad": "U23", "from": 2023, "to": 2023, "caps": 2, "goals": 0 },
+      { "team": "AUS", "squad": "U23", "from": 2024, "to": 2024, "caps": 4, "goals": 0 },
+      { "team": "AUS", "squad": "U23", "from": 2025, "to": 2025, "caps": 5, "goals": 0 },
+      { "team": "AUS", "from": 2025, "to": 2025, "caps": 1, "goals": 0, "conceded": 1 },
+      { "team": "AUS", "from": 2026, "to": 2026, "caps": 5, "goals": 0, "conceded": 9 }
+    ],
+    "honours": [
+      { "team": "melbourne-city-fc-2009", "competition": "A-League Men", "season": "2024/25" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q126284601" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "PKB",
+      "id": 8309,
+      "lookPhotoDate": "2026-06-19",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Patrick_Beach_Australia_v_USA_19_June_2026-114_(cropped).jpg",
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 3, "team": "Australia U23" },
+          { "rows": 2, "team": "Australia" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "melbourne-city-fc-2009" }
+        ]
+      }
+    }
+  }
+}

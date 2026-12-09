@@ -1,0 +1,62 @@
+{
+  "name": "FC Moscow",
+  "fullName": "Football Club Moscow",
+  "shortName": "MSC",
+  "country": "RUS",
+  "founded": "1997",
+  "colours": { "primary": "#88282e", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#b02020",
+        "pattern": "plain",
+        "trim": "#b02020",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "dark red; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Soviet Cup (ice hockey)", "season": "1953" },
+    { "competition": "Soviet Top League", "season": "1954" },
+    { "competition": "Soviet Top League", "season": "1955" },
+    { "competition": "Soviet Top League", "season": "1957" },
+    { "competition": "Soviet Top League", "season": "1959" },
+    { "competition": "Soviet Top League", "season": "1963" },
+    { "competition": "Soviet Cup (ice hockey)", "season": "1966/67" },
+    { "competition": "Soviet Cup", "season": "1967" },
+    { "competition": "Soviet Cup", "season": "1984" },
+    { "competition": "Russian First League", "season": "2016/17" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Moscua Frigida",
+      "cloneShortName": "FRA",
+      "fictionalId": 705,
+      "foundedSource": "https://www.wikidata.org/wiki/Q392115",
+      "id": 1064,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Moscow&oldid=1377103836",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Moscow&oldid=1377103836",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Moscua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

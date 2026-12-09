@@ -1,0 +1,71 @@
+{
+  "name": "Reims",
+  "fullName": "Stade de Reims",
+  "shortName": "REI",
+  "country": "FRA",
+  "founded": "1931",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ddbda4",
+        "trim": "#d3b49c",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and beige vertical stripes, beige trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 1", "season": "1948/49" },
+    { "competition": "Coupe de France", "season": "1949/50" },
+    { "competition": "Ligue 1", "season": "1952/53" },
+    { "competition": "Latin Cup", "season": "1953" },
+    { "competition": "Coupe Charles Drago", "season": "1954" },
+    { "competition": "Ligue 1", "season": "1954/55" },
+    { "competition": "Trophée des Champions", "season": "1955/56" },
+    { "competition": "Coupe de France", "season": "1957/58" },
+    { "competition": "Ligue 1", "season": "1957/58" },
+    { "competition": "Trophée des Champions", "season": "1958/59" },
+    { "competition": "Ligue 1", "season": "1959/60" },
+    { "competition": "Trophée des Champions", "season": "1960/61" },
+    { "competition": "Ligue 1", "season": "1961/62" },
+    { "competition": "Ligue 2", "season": "1965/66" },
+    { "competition": "Ligue 2", "season": "2017/18" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q208228" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Durocortorum Sacerdotum",
+      "cloneShortName": "DUR",
+      "fictionalId": 115,
+      "foundedSource": "https://www.wikidata.org/wiki/Q208228",
+      "id": 220,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stade_de_Reims&oldid=1379918017",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stade_de_Reims&oldid=1379918017",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Durocortorum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

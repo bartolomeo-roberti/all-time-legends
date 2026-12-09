@@ -1,0 +1,53 @@
+{
+  "name": "AC Bellinzona",
+  "fullName": "Associazione Calcio Bellinzona",
+  "shortName": "ACB",
+  "country": "SUI",
+  "founded": "1904",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#960018",
+        "pattern": "plain",
+        "trim": "#960018",
+        "shorts": "#0070df",
+        "socks": "#960018",
+        "description": "dark red; blue shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#960018",
+        "shorts": "#ffffff",
+        "socks": "#960018",
+        "description": "white, dark red trim; white shorts, dark red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss Challenge League", "season": "1943/44" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bilitio Castrorum",
+      "cloneShortName": "BIL",
+      "fictionalId": 1199,
+      "foundedSource": "https://www.wikidata.org/wiki/Q289112",
+      "id": 2075,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Bellinzona&oldid=1377673430",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Bellinzona&oldid=1377673430",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bilitio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

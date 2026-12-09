@@ -1,0 +1,57 @@
+{
+  "name": "F.C. Etar",
+  "fullName": "Football Club Etar Veliko Tarnovo",
+  "shortName": "ETA",
+  "country": "BUL",
+  "founded": "1924",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5b0cb3",
+        "pattern": "plain",
+        "trim": "#5b0cb3",
+        "shorts": "#5b0cb3",
+        "socks": "#5b0cb3",
+        "description": "purple; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "First Professional Football League (Bulgaria)", "season": "1990/91" },
+    { "competition": "Second Professional Football League (Bulgaria)", "season": "2016/17" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q3655311" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ternobum Arcis",
+      "cloneShortName": "RCS",
+      "fictionalId": 316,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3655311",
+      "id": 499,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Etar_(Veliko_Tarnovo)&oldid=1239488458",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Etar_(Veliko_Tarnovo)&oldid=1239488458",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ternobum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

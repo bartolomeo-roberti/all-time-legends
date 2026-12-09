@@ -1,0 +1,55 @@
+{
+  "name": "C.S. Cartaginés",
+  "fullName": "Club Sportivo Cartaginés",
+  "shortName": "CAI",
+  "country": "CRC",
+  "founded": "1906",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#1f215c",
+        "shorts": "#2259b5",
+        "socks": "#1f215c",
+        "description": "white, navy trim; royal blue shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Costa Rican Cup", "season": "2014" },
+    { "competition": "Costa Rican Cup", "season": "2015" },
+    { "competition": "Costa Rican Cup", "season": "2022" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cartagum Aureorum",
+      "cloneShortName": "RRM",
+      "fictionalId": 1243,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1024460",
+      "id": 2120,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.S._Cartagin%C3%A9s&oldid=1371691324",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.S._Cartagin%C3%A9s&oldid=1371691324",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cartagum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

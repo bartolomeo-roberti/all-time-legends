@@ -1,0 +1,52 @@
+{
+  "name": "Oud-Heverlee Leuven",
+  "shortName": "OHL",
+  "country": "BEL",
+  "founded": "1957",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000050",
+        "pattern": "plain",
+        "trim": "#000042",
+        "shorts": "#000050",
+        "socks": "#000050",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q916199" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lovanium Doctum",
+      "cloneShortName": "LOV",
+      "fictionalId": 617,
+      "foundedSource": "https://www.wikidata.org/wiki/Q916199",
+      "id": 941,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Oud-Heverlee_Leuven&oldid=1384660458",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Oud-Heverlee_Leuven&oldid=1384660458",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lovanium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

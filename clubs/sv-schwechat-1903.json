@@ -1,0 +1,50 @@
+{
+  "name": "SV Schwechat",
+  "shortName": "SAT",
+  "country": "AUT",
+  "founded": "1903",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#00ccff",
+        "trim": "#00d8ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and turquoise vertical stripes, turquoise trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Schvechatum Cervisiae",
+      "cloneShortName": "SBM",
+      "fictionalId": 1638,
+      "foundedSource": "https://www.wikidata.org/wiki/Q873577",
+      "id": 2537,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Schwechat&oldid=1344341202",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Schwechat&oldid=1344341202",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Schvechatum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

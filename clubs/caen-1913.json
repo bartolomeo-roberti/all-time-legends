@@ -1,0 +1,59 @@
+{
+  "name": "Caen",
+  "fullName": "Stade Malherbe Caen",
+  "shortName": "CAE",
+  "country": "FRA",
+  "founded": "1913",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "quarterly", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#fafafa",
+        "shorts": "#dd0000",
+        "socks": "#0000dd",
+        "description": "red and blue vertical stripes, white trim; red shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#e9e9e9",
+        "pattern": "stripes",
+        "patternColour": "#000055",
+        "trim": "#ffffff",
+        "shorts": "#000040",
+        "socks": "#ffffff",
+        "description": "white and navy vertical stripes; navy shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 2", "season": "1995/96" },
+    { "competition": "Ligue 2", "season": "2009/10" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q193377" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cadomum Cenomanicum",
+      "cloneShortName": "CEN",
+      "fictionalId": 80,
+      "foundedSource": "https://www.wikidata.org/wiki/Q193377",
+      "id": 160,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stade_Malherbe_Caen&oldid=1373425057",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stade_Malherbe_Caen&oldid=1373425057",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cadomum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

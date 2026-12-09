@@ -1,0 +1,77 @@
+{
+  "name": "Wolves",
+  "fullName": "Wolverhampton Wanderers Football Club",
+  "shortName": "WLV",
+  "country": "ENG",
+  "founded": "1877",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ee891e",
+        "pattern": "plain",
+        "trim": "#ee891e",
+        "shorts": "#000000",
+        "socks": "#f4b125",
+        "description": "orange; black shorts, amber socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#191919",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FA Cup", "season": "1948/49" },
+    { "competition": "FA Community Shield", "season": "1949" },
+    { "competition": "FA Community Shield", "season": "1949/50" },
+    { "competition": "Football League First Division", "season": "1953/54" },
+    { "competition": "FA Community Shield", "season": "1954/55" },
+    { "competition": "FA Youth Cup", "season": "1957/58" },
+    { "competition": "Football League First Division", "season": "1957/58" },
+    { "competition": "Football League First Division", "season": "1958/59" },
+    { "competition": "FA Community Shield", "season": "1959/60" },
+    { "competition": "FA Cup", "season": "1959/60" },
+    { "competition": "FA Community Shield", "season": "1960/61" },
+    { "competition": "United Soccer Association", "season": "1967" },
+    { "competition": "Texaco Cup", "season": "1970/71" },
+    { "competition": "EFL Cup", "season": "1973/74" },
+    { "competition": "EFL Cup", "season": "1979/80" },
+    { "competition": "EFL Trophy", "season": "1987/88" },
+    { "competition": "National Soccer League", "season": "1999/00" },
+    { "competition": "National Soccer League", "season": "2000/01" },
+    { "competition": "OFC Men's Champions League", "season": "2000/01" },
+    { "competition": "EFL Championship play-offs", "season": "2003" },
+    { "competition": "EFL Championship", "season": "2008/09" },
+    { "competition": "EFL Championship", "season": "2017/18" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19500" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Wolvrenehamptonia Silvestris",
+      "cloneShortName": "WOL",
+      "fictionalId": 15,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19500",
+      "id": 35,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wolverhampton_Wanderers_F.C.&oldid=1383801281",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wolverhampton_Wanderers_F.C.&oldid=1383801281",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Wolvrenehamptonia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Montpellier",
+  "fullName": "Montpellier Hérault Sport Club",
+  "shortName": "MON",
+  "country": "FRA",
+  "founded": "1919",
+  "colours": { "primary": "#3a72c8", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-pale", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000055",
+        "pattern": "plain",
+        "trim": "#ff6919",
+        "shorts": "#ff6600",
+        "socks": "#000055",
+        "description": "navy, orange trim; orange shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000055",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coupe de France", "season": "1928/29" },
+    { "competition": "Ligue 2", "season": "1986/87" },
+    { "competition": "Coupe de la Réunion", "season": "1989" },
+    { "competition": "Réunion Premier League", "season": "1989" },
+    { "competition": "Coupe de France", "season": "1989/90" },
+    { "competition": "Coupe de la Ligue", "season": "1991/92" },
+    { "competition": "UEFA Intertoto Cup", "season": "1999" },
+    { "competition": "Coupe Gambardella", "season": "2008/09" },
+    { "competition": "Ligue 1", "season": "2011/12" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19513" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Monspessulanus Paganus",
+      "cloneShortName": "PAG",
+      "fictionalId": 139,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19513",
+      "id": 272,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Montpellier_HSC&oldid=1384515862",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Montpellier_HSC&oldid=1384515862",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Monspessulanus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

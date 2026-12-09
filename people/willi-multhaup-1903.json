@@ -1,0 +1,45 @@
+{
+  "name": { "known": "Willi Multhaup", "given": "Willi", "family": "Multhaup" },
+  "born": "1903",
+  "nationality": "GER",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Preußen Münster", "from": 1949, "to": 1950 },
+      { "team": "msv-duisburg-1902", "from": 1950, "to": 1951 },
+      { "teamName": "Preußen Münster", "from": 1951, "to": 1953 },
+      { "team": "stv-horst-emscher-1892", "from": 1953, "to": 1954 },
+      { "teamName": "VfB Bottrop", "from": 1954, "to": 1957 },
+      { "teamName": "Schwarz-Weiß Essen", "from": 1957, "to": 1959 },
+      { "team": "rot-weiss-essen-1907", "from": 1959, "to": 1961 },
+      { "team": "msv-duisburg-1902", "from": 1961, "to": 1963 },
+      { "team": "werder-bremen-1899", "from": 1963, "to": 1965 },
+      { "team": "borussia-dortmund-1909", "from": 1965, "to": 1966 },
+      { "team": "koln-1948", "from": 1966, "to": 1968 },
+      { "team": "werder-bremen-1899", "from": 1971, "to": 1971 }
+    ],
+    "honours": [
+      { "team": "werder-bremen-1899", "competition": "Bundesliga", "season": "1964/65" },
+      { "team": "borussia-dortmund-1909", "competition": "UEFA Cup Winners' Cup", "season": "1965/66" },
+      { "team": "koln-1948", "competition": "DFB-Pokal", "season": "1967/68" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q96866" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Willi_Multhaup" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 750,
+        "sources": [
+          { "reference": "Q96866", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Willi_Multhaup", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career without a major title, including spells at Werder Bremen, Borussia Dortmund, and 1. FC Köln, but no recorded honours as head coach."
+      },
+      "dnaCode": "WMU",
+      "id": 11506
+    }
+  }
+}

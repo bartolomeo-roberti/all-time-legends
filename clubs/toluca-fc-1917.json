@@ -1,0 +1,73 @@
+{
+  "name": "Toluca FC",
+  "fullName": "Deportivo Toluca Fútbol Club",
+  "shortName": "TOL",
+  "country": "MEX",
+  "founded": "1917",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ed1c24",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ed1c24",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga MX", "season": "1966/67" },
+    { "competition": "Liga MX", "season": "1967/68" },
+    { "competition": "CONCACAF Champions Cup", "season": "1968" },
+    { "competition": "Liga MX", "season": "1998" },
+    { "competition": "Liga MX", "season": "1999" },
+    { "competition": "Liga MX", "season": "2000" },
+    { "competition": "Liga MX", "season": "2002" },
+    { "competition": "CONCACAF Champions Cup", "season": "2003" },
+    { "competition": "Campeón de Campeones", "season": "2003/04" },
+    { "competition": "Liga MX", "season": "2005" },
+    { "competition": "Campeón de Campeones", "season": "2006/07" },
+    { "competition": "Liga MX", "season": "2008" },
+    { "competition": "Liga MX", "season": "2010" },
+    { "competition": "Campeones Cup", "season": "2025" },
+    { "competition": "Liga MX", "season": "2025" },
+    { "competition": "Campeón de Campeones", "season": "2025/26" },
+    { "competition": "CONCACAF Champions Cup", "season": "2026" },
+    { "competition": "Leagues Cup", "season": "2026" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q670186" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Toluca Ignea",
+      "cloneShortName": "IGA",
+      "fictionalId": 614,
+      "foundedSource": "https://www.wikidata.org/wiki/Q670186",
+      "id": 937,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Toluca_FC&oldid=1382141244",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Toluca_FC&oldid=1382141244",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Toluca",
+      "latinCitySource": "la-label"
+    }
+  }
+}

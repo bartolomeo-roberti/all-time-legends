@@ -1,0 +1,59 @@
+{
+  "name": "VfL Wolfsburg",
+  "fullName": "Verein für Leibesübungen Wolfsburg",
+  "shortName": "VLW",
+  "country": "GER",
+  "founded": "1945",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1a3a2f",
+        "pattern": "plain",
+        "trim": "#2fd60a",
+        "shorts": "#1a3a2f",
+        "socks": "#1a3a2f",
+        "description": "dark green, green trim; dark green shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#c6d1ce",
+        "pattern": "plain",
+        "trim": "#1c3f33",
+        "shorts": "#c6d1ce",
+        "socks": "#c6d1ce",
+        "description": "light grey, dark green trim; light grey shorts, light grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Bundesliga", "season": "2008/09" },
+    { "competition": "DFB-Pokal", "season": "2014/15" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "2015/16" },
+    { "competition": "Regionalliga Nord", "season": "2018/19" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q101859" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Wolfsburgum Mechanicae",
+      "cloneShortName": "MEE",
+      "fictionalId": 239,
+      "foundedSource": "https://www.wikidata.org/wiki/Q101859",
+      "id": 397,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=VfL_Wolfsburg&oldid=1378437521",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=VfL_Wolfsburg&oldid=1378437521",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Wolfsburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Miladinović", "given": "Jovan", "family": "Miladinović", "full": "Jovan Miladinović" },
+  "born": "1939",
+  "nationality": "YUG",
+  "appearance": { "height": 176, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1965,
+    "mainClub": "fk-partizan-1945",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Versatile 1960s Yugoslav midfielder known for creative dribbling and long-range shooting.",
+    "careerSummary": "Emerged at FK Partizan; peak in 1960s; key midfielder for Yugoslav club and national team.",
+    "career": [
+      { "season": "1956/57", "club": "fk-partizan-1945", "apps": 3, "goals": 0 },
+      { "season": "1957/58", "club": "fk-partizan-1945", "apps": 14, "goals": 1 },
+      { "season": "1958/59", "club": "fk-partizan-1945", "apps": 12, "goals": 5 },
+      { "season": "1959/60", "club": "fk-partizan-1945", "apps": 12, "goals": 2 },
+      { "season": "1960/61", "club": "fk-partizan-1945", "apps": 16, "goals": 2 },
+      { "season": "1961/62", "club": "fk-partizan-1945", "apps": 0, "goals": 0 },
+      { "season": "1962/63", "club": "fk-partizan-1945", "apps": 0, "goals": 0 },
+      { "season": "1963/64", "club": "fk-partizan-1945", "apps": 19, "goals": 0 },
+      { "season": "1964/65", "club": "fk-partizan-1945", "apps": 19, "goals": 0 },
+      { "season": "1965/66", "club": "fk-partizan-1945", "apps": 12, "goals": 0 },
+      { "season": "1966/67", "club": "nurnberg-1900", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "from": 1959, "to": 1959 },
+      { "team": "YUG", "from": 1960, "to": 1960 },
+      { "team": "YUG", "from": 1961, "to": 1961 },
+      { "team": "YUG", "from": 1962, "to": 1962 },
+      { "team": "YUG", "from": 1963, "to": 1963 },
+      { "team": "YUG", "from": 1964, "to": 1964 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1709959" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JVV",
+      "id": 9297,
+      "player": {
+        "careerSources": [
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 17, "from": 1959, "goals": 0, "rows": 6, "team": "Yugoslavia", "to": 1964 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 107, "club": "fk-partizan-1945", "from": 1956, "goals": 10, "to": 1966 },
+          { "apps": 5, "club": "nurnberg-1900", "from": 1966, "goals": 0, "to": 1967 }
+        ]
+      }
+    }
+  }
+}

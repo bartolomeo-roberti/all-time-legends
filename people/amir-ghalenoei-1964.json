@@ -1,0 +1,46 @@
+{
+  "name": { "known": "Amir Ghalenoei", "given": "Amir", "family": "Ghalenoei" },
+  "born": "1964",
+  "nationality": "IRN",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "medium" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Keshavarz", "from": 1999, "to": 2000 },
+      { "teamName": "Bargh Tehran", "from": 2001, "to": 2002 },
+      { "teamName": "Esteghlal", "from": 2002, "to": 2002, "caretaker": true },
+      { "teamName": "Esteghlal Ahvaz", "from": 2002, "to": 2003 },
+      { "teamName": "Esteghlal", "from": 2003, "to": 2006 },
+      { "team": "IRN", "from": 2006, "to": 2007 },
+      { "teamName": "Mes Kerman", "from": 2008, "to": 2008 },
+      { "teamName": "Esteghlal", "from": 2008, "to": 2009 },
+      { "teamName": "Sepahan", "from": 2009, "to": 2011 },
+      { "teamName": "Tractor", "from": 2011, "to": 2012 },
+      { "teamName": "Esteghlal", "from": 2012, "to": 2015 },
+      { "teamName": "Tractor", "from": 2015, "to": 2017 },
+      { "teamName": "Zob Ahan", "from": 2017, "to": 2018 },
+      { "teamName": "Sepahan", "from": 2018, "to": 2020 },
+      { "teamName": "Gol Gohar", "from": 2020, "to": 2023 },
+      { "team": "IRN", "from": 2023 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q472003" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Amir_Ghalenoei" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 534,
+        "sources": [
+          { "reference": "Q472003", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Amir_Ghalenoei", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Iran with multiple league titles and domestic cups, including three Iranian league titles and two Hazfi Cups, plus leading Iran to the Asian Cup semifinals in 2023."
+      },
+      "dnaCode": "IHL",
+      "id": 11350,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Amir_Ghalenoi.JPG"
+    }
+  }
+}

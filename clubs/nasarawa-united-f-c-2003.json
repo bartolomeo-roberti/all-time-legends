@@ -1,0 +1,50 @@
+{
+  "name": "Nasarawa United F.C.",
+  "fullName": "Nasarawa United Football Club",
+  "shortName": "NSR",
+  "country": "NGA",
+  "founded": "2003",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#6ebeff",
+        "pattern": "plain",
+        "trim": "#6ebeff",
+        "shorts": "#71affa",
+        "socks": "#71affa",
+        "description": "sky blue; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lafia Fertilis",
+      "cloneShortName": "LAH",
+      "fictionalId": 1522,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2599024",
+      "id": 2420,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Nasarawa_United_F.C.&oldid=1379510272",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Nasarawa_United_F.C.&oldid=1379510272",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lafia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

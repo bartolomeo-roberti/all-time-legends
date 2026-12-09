@@ -1,0 +1,48 @@
+{
+  "name": "Willem II",
+  "fullName": "Willem II Tilburg",
+  "shortName": "WII",
+  "country": "NED",
+  "founded": "1896",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and red vertical stripes, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Finnish Cup", "season": "1995" },
+    { "competition": "Eerste Divisie", "season": "2013/14" },
+    { "competition": "Indian Super League", "season": "2020/21" },
+    { "competition": "Indian Super League", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q332664" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tilliburgis Textrina",
+      "cloneShortName": "TEA",
+      "fictionalId": 999,
+      "foundedSource": "https://www.wikidata.org/wiki/Q332664",
+      "id": 1852,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Willem_II_Tilburg&oldid=1382133778",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tilliburgis",
+      "latinCitySource": "latinized"
+    }
+  }
+}

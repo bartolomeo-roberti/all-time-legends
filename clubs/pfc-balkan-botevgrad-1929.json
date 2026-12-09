@@ -1,0 +1,54 @@
+{
+  "name": "PFC Balkan Botevgrad",
+  "fullName": "Professional Football Club Balkan Botevgrad",
+  "shortName": "BAL",
+  "country": "BUL",
+  "founded": "1929",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#228b22",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "green and white hoops, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#228b22",
+        "socks": "#ffffff",
+        "description": "white; green shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "AFC Challenge League", "season": "2013" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Botevgradum Silvarum",
+      "cloneShortName": "BOT",
+      "fictionalId": 1677,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7119063",
+      "id": 2577,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Balkan_Botevgrad&oldid=1355519112",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Balkan_Botevgrad&oldid=1355519112",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Botevgradum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

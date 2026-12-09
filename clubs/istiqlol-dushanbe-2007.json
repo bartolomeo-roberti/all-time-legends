@@ -1,0 +1,50 @@
+{
+  "name": "Istiqlol Dushanbe",
+  "shortName": "ISD",
+  "country": "TJK",
+  "founded": "2007",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#e10000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dusanbe Montium",
+      "cloneShortName": "MUM",
+      "fictionalId": 809,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2350395",
+      "id": 1230,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Istiklol&oldid=1384475182",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Istiklol&oldid=1384475182",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dusanbe",
+      "latinCitySource": "la-label"
+    }
+  }
+}

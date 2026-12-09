@@ -1,0 +1,60 @@
+{
+  "name": "Los Angeles FC",
+  "fullName": "Los Angeles Football Club",
+  "shortName": "LAF",
+  "country": "USA",
+  "founded": "2014",
+  "colours": { "primary": "#1b1712", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-chevron", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5e4d2e",
+        "pattern": "plain",
+        "trim": "#0d0d0d",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "brown, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Supporters' Shield", "season": "2019" },
+    { "competition": "MLS Cup", "season": "2022" },
+    { "competition": "Supporters' Shield", "season": "2022" },
+    { "competition": "U.S. Open Cup", "season": "2024" },
+    { "competition": "U.S. Open Cup", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18380286" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Angelopolis Solaris",
+      "cloneShortName": "NGL",
+      "fictionalId": 882,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18380286",
+      "id": 1658,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Los_Angeles_FC&oldid=1384436438",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Los_Angeles_FC&oldid=1384436438",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Angelopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

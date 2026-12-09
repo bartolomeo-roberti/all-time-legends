@@ -1,0 +1,58 @@
+{
+  "name": { "known": "Jack Greenwell", "given": "Jack", "family": "Greenwell" },
+  "born": "1884",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "characteristics": { "passingStyle": 1 },
+    "spells": [
+      { "team": "barcelona-1899", "from": 1913, "to": 1923 },
+      { "teamName": "UE Sants", "from": 1923, "to": 1926 },
+      { "team": "cd-castellon-1922", "from": 1926, "to": 1928 },
+      { "team": "rcd-espanyol-de-barcelona-1900", "from": 1928, "to": 1930 },
+      { "team": "mallorca-1916", "from": 1930, "to": 1931 },
+      { "team": "barcelona-1899", "from": 1931, "to": 1933 },
+      { "team": "valencia-1919", "from": 1933, "to": 1934 },
+      { "team": "sporting-de-gijon-1905", "from": 1935, "to": 1936 },
+      { "team": "universitario-1924", "from": 1939, "to": 1940 },
+      { "team": "PER", "from": 1939, "to": 1940 },
+      { "teamName": "Independiente Santa Fe", "from": 1942, "to": 1942 }
+    ],
+    "honours": [
+      { "team": "barcelona-1899", "competition": "Catalonia Championship", "season": "1918/19" },
+      { "team": "barcelona-1899", "competition": "Catalonia Championship", "season": "1920" },
+      { "team": "barcelona-1899", "competition": "Copa del Rey", "season": "1920" },
+      { "team": "barcelona-1899", "competition": "Catalonia Championship", "season": "1920/21" },
+      { "team": "barcelona-1899", "competition": "Catalonia Championship", "season": "1922" },
+      { "team": "barcelona-1899", "competition": "Copa del Rey", "season": "1922" },
+      { "team": "barcelona-1899", "competition": "Catalonia Championship", "season": "1932" },
+      { "team": "PER", "competition": "Copa América", "season": "1939" },
+      { "team": "universitario-1924", "competition": "Liga 1 (Peru)", "season": "1939" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q279258" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jack_Greenwell" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "passingStyle",
+            "quote": "At Barcelona, Greenwell was noted for his innovative approach to tactics, focussing on developing a passing game and building attacks from the back rather than concentrating on dribbling past opponents.",
+            "source": "https://en.wikipedia.org/wiki/Jack_Greenwell"
+          }
+        ],
+        "id": 116,
+        "sources": [
+          { "reference": "Q279258", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jack_Greenwell", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple Copa del Rey and regional titles, plus leading Peru to a historic Copa América victory."
+      },
+      "dnaCode": "GEW",
+      "id": 11081
+    }
+  }
+}

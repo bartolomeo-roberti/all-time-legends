@@ -1,0 +1,54 @@
+{
+  "name": "Adana Demirspor",
+  "fullName": "Adana Demirspor Kulübü",
+  "shortName": "ADD",
+  "country": "TUR",
+  "founded": "1940",
+  "colours": { "primary": "#2e3d7a", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-pale", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#76abde",
+        "pattern": "stripes",
+        "patternColour": "#0e0f3d",
+        "trim": "#76abde",
+        "shorts": "#0e0f3d",
+        "socks": "#0e0f3d",
+        "description": "sky blue and navy vertical stripes; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "TFF 1. Lig", "season": "2020/21" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Adana Ferruginea",
+      "cloneShortName": "ADA",
+      "fictionalId": 1074,
+      "foundedSource": "https://www.wikidata.org/wiki/Q352251",
+      "id": 1941,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Adana_Demirspor&oldid=1368574137",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Adana_Demirspor&oldid=1368574137",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Adana",
+      "latinCitySource": "la-label"
+    }
+  }
+}

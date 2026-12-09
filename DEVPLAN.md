@@ -1,0 +1,40 @@
+# DEVPLAN
+
+## ✅ M-RATINGS-1 — ratings that reflect the real players, kept on the half-star grid
+
+Findings (2026-12-08, read-only audit): the 60 attributes make sense for 24 well-known players and by role, but 739 players (7%) share an identical 60-value vector with another, and the top level saturates (a stature-250 player has 19 of 60 attributes at 250 on average). `rate-player.ts` levels a goalkeeper's goalkeeping attributes on his stature, which is why top keepers are clones.
+
+Rules: every value stays on the 14-level grid (0.5 to 7 stars in half steps; file values 7, 23, 42, 61, 80, 99, 118, 137, 156, 175, 194, 213, 232, 250); stature is not changed in the first pass; the current data is the starting point and a value moves only on cited evidence. The user decided the work is done by Haiku sub-agents given the current data and a Sonar (`perplexity/sonar`, not Pro) answer per player; nothing is written to `people/` before the user has seen the before/after.
+
+- [x] Pilot of 12 players: all 12 proposals valid on the grid, 0 to 11 changes each, goalkeepers now differ (sweeping, distribution, aerial command)
+- [x] Grid check and before/after read of the pilot: sound and conservative; brief kept
+- [x] Scope: the 739 players that share an identical 60-value vector (the tool computes them); stature untouched
+- [x] Batch tool `scripts/rate-evidence.ts` + `scripts/lib/evidence-rating.ts` (executor, 9 tests green); live-tested on two players
+- [x] Batch run: 739 proposals, 2 rejected once and rated on retry, 0 left out
+- [x] Applied through the writer; validate and build pass; 0 off-grid values; players sharing a vector 739 -> 0; stature and role unchanged in all 739
+- [x] Largest changes read through (goalkeeper Calderoni, wingers Horsmann and Cooper, others); committed and pushed
+
+## ✅ M-RATINGS-2 — outfielders keep a little goalkeeping, between 0.5 and 1.5 stars
+
+Decided by the user 2026-12-09: an outfield player's ten goalkeeping attributes are not all 0.5. Each is 0.5 with 60% probability, 1.0 with 25%, 1.5 with 15% (the user's own guess at the split), except a player known to be able in goal, whose values stay as they are. The draw is deterministic (a hash of player id and attribute), so a rerun gives the same file. File values stay on the 14-level grid (0.5, 1.0, 1.5 stars = 7, 23, 42).
+
+- [x] `scripts/randomize-outfield-keeping.ts` (executor, with tests): outfielders whose goalkeeping values are all at most 1.5 get the seeded draw; any outfielder with a value above 1.5 is left alone as an exception; `categories` removed so the format recomputes them; dry run by default, `--write` through `commit`
+- [x] `validateProposal` accepts outfield goalkeeping between 0.5 and 1.5 instead of exactly 0.5 (test updated)
+- [x] Run: 9,222 outfielders, 0 exceptions found (none had goalkeeping above 1.5); shares 60.0/24.9/15.1; build passes; no other attribute, stature or role changed; stored categories dropped so the format derives them (they move by 4.8 on average, 10 at most, on the 0-255 scale)
+
+## ✅ M-LOOK-1 — appearance that matches the real players
+
+Findings (2026-12-09): the game draws `skinTone`, `hairColour`, `beardColour`, `hairStyle`, `beardStyle` as flat colours and ignores `features` and `build`; a missing value is drawn at random with global weights. `medium` skin is a warm tan darker than a Mediterranean olive, so Vieri looks mixed-race; Batistuta's file says `blond` against its own text. In the almanac: 3,374 players without `skinTone`, 3,288 without `hairColour`, 2,706 without `hairStyle`, 3,127 without `beardStyle`; 1,406 `medium` skin and 770 `blond` hair to check.
+
+Rules for the proposals: values only from the format's lists; `light` for olive Mediterranean or South American skin, `medium` only when the player is clearly dark or tanned in photos; hair and beard as in his prime; `beardColour` only with a beard; the file's `height`, `build` and `features` are not touched. Evidence per player: Sonar (`perplexity/sonar`) then a Haiku proposal. Nothing is written before the user has seen the list of changes.
+
+- [x] `scripts/rate-appearance.ts` + `scripts/lib/appearance.ts` (executor, with tests): scope `--check` (medium skin or blond hair) and `--missing`, Sonar then Haiku, validation against the lists, proposals saved under `scripts/out/appearance/`, `--apply [--write]` through `commit`
+- [x] Live check: Vieri skin medium to light, Batistuta hair blond to dark-brown, as the evidence says
+- [x] Batch on the check scope (2,157) and on the missing fields (3,838); 1 rejected (`margas-1969`, left as is)
+- [x] Changes shown to the user and approved; applied to 5,766 files after the footballReborn migration (`fdff0194`); validate and build pass
+
+## ✅ M-PUBLISH-1 — clean public repository under bartolomeo-roberti
+
+- [x] Copy without history, without `scripts/out/` and without the handover note that carries local paths
+- [x] `manifest.json`: name `All-Time Legends`, author `bartolomeo-roberti`, licence `CC-BY-SA-4.0`; `LICENSE` added; rebuild and validate pass
+- [x] First commit and push to `bartolomeo-roberti/all-time-legends`

@@ -1,0 +1,49 @@
+{
+  "name": "Club Deportivo Ñublense",
+  "shortName": "NUB",
+  "country": "CHI",
+  "founded": "1916",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#f60000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#5c5c5c",
+        "pattern": "plain",
+        "trim": "#050505",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark grey, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chillanum Ignis",
+      "cloneShortName": "IIS",
+      "fictionalId": 810,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2317539",
+      "id": 1231,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%91ublense&oldid=1382136291",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%91ublense&oldid=1382136291",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chillanum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

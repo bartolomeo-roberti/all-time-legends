@@ -1,0 +1,49 @@
+{
+  "name": "Dijon FCO",
+  "shortName": "DIJ",
+  "country": "FRA",
+  "founded": "1998",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ec0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#151515",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Divio Vitis",
+      "cloneShortName": "VTS",
+      "fictionalId": 636,
+      "foundedSource": "https://www.wikidata.org/wiki/Q503317",
+      "id": 968,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dijon_FCO&oldid=1376377581",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dijon_FCO&oldid=1376377581",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Divio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Neuchâtel Xamax FCS",
+  "fullName": "Neuchâtel Xamax Football Club Suisse",
+  "shortName": "NXF",
+  "country": "SUI",
+  "founded": "1912",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#f00000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "black, red trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffe000",
+        "pattern": "plain",
+        "trim": "#f00000",
+        "shorts": "#ffe000",
+        "socks": "#ffe000",
+        "description": "yellow, red trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss Super League", "season": "1986/87" },
+    { "competition": "Swiss Super Cup", "season": "1987/88" },
+    { "competition": "Swiss Super League", "season": "1987/88" },
+    { "competition": "Swiss Super Cup", "season": "1988/89" },
+    { "competition": "Swiss Super Cup", "season": "1990/91" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q335195" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novicastrum Lacus",
+      "cloneShortName": "NAC",
+      "fictionalId": 729,
+      "foundedSource": "https://www.wikidata.org/wiki/Q335195",
+      "id": 1103,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Neuch%C3%A2tel_Xamax_FCS&oldid=1379992383",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Neuch%C3%A2tel_Xamax_FCS&oldid=1379992383",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Novicastrum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": { "known": "Waldemar Fornalik", "given": "Waldemar", "family": "Fornalik" },
+  "born": "1963",
+  "nationality": "POL",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Polonia Bytom", "from": 1996, "to": 1996 },
+      { "team": "gornik-zabrze-1948", "from": 2001, "to": 2001 },
+      { "team": "gornik-zabrze-1948", "from": 2002, "to": 2004 },
+      { "teamName": "Odra Wodzisław", "from": 2005, "to": 2006 },
+      { "teamName": "Polonia Warsaw", "from": 2006, "to": 2007 },
+      { "teamName": "GKS Bełchatów (ME)", "from": 2008, "to": 2008 },
+      { "team": "rts-widzew-lodz-1910", "from": 2008, "to": 2009 },
+      { "teamName": "Ruch Chorzów", "from": 2009, "to": 2012 },
+      { "team": "POL", "from": 2012, "to": 2013 },
+      { "teamName": "Ruch Chorzów", "from": 2014, "to": 2017 },
+      { "teamName": "Piast Gliwice", "from": 2017, "to": 2022 },
+      { "teamName": "Zagłębie Lubin", "from": 2022, "to": 2024 },
+      { "teamName": "Ruch Chorzów", "from": 2025 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1341774" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Waldemar_Fornalik" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 223,
+        "sources": [
+          { "reference": "Q1341774", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Waldemar_Fornalik", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Poland with one Ekstraklasa title (Piast Gliwice 2018/19) but no other major honours."
+      },
+      "dnaCode": "WFO",
+      "id": 11148,
+      "lookPhotoDate": "2012-09-12",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Fornalik_Waldemar.jpg"
+    }
+  }
+}

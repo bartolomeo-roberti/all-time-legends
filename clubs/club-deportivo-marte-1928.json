@@ -1,0 +1,49 @@
+{
+  "name": "Club Deportivo Marte",
+  "shortName": "MAE",
+  "country": "MEX",
+  "founded": "1928",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "white; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mexicopolis Lunaris",
+      "cloneShortName": "LUN",
+      "fictionalId": 838,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1103050",
+      "id": 1271,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Marte&oldid=1368442243",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Marte&oldid=1368442243",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mexicopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

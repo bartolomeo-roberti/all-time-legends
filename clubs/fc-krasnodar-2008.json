@@ -1,0 +1,57 @@
+{
+  "name": "FC Krasnodar",
+  "fullName": "Football Club Krasnodar",
+  "shortName": "KRA",
+  "country": "RUS",
+  "founded": "2008",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#0e7731",
+        "trim": "#5dba00",
+        "shorts": "#0000ff",
+        "socks": "#000000",
+        "description": "black and green vertical stripes, lime trim; blue shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#177245",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark teal trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Russian Premier League", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q220854" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Crasnodaria Rubra",
+      "cloneShortName": "RUA",
+      "fictionalId": 455,
+      "foundedSource": "https://www.wikidata.org/wiki/Q220854",
+      "id": 700,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Krasnodar&oldid=1379584561",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Krasnodar&oldid=1379584561",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Crasnodaria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

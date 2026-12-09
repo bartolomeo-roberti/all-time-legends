@@ -1,0 +1,54 @@
+{
+  "name": "Dalian Shide F.C.",
+  "fullName": "Dalian Shide Football Club",
+  "shortName": "DSF",
+  "country": "CHN",
+  "founded": "1982",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00bfff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "turquoise, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Chinese FA Cup", "season": "2005" },
+    { "competition": "Chinese Super League", "season": "2005" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ultima Sinarum Aurea",
+      "cloneShortName": "ULT",
+      "fictionalId": 805,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1061615",
+      "id": 1226,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dalian_Shide_F.C.&oldid=1383488212",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dalian_Shide_F.C.&oldid=1383488212",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ultima Sinarum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

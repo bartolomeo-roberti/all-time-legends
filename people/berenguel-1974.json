@@ -1,0 +1,152 @@
+{
+  "name": { "known": "Berenguel", "given": "Héctor", "family": "Berenguel", "full": "Héctor Berenguel del Pino" },
+  "born": "1974",
+  "nationality": "ESP",
+  "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2000,
+    "mainClub": "sevilla-1890",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Central defender known for his aerial dominance and composure in the early 2000s; a reliable anchor for Spain.",
+    "careerSummary": "Emerged at Sevilla; solid peak at the club (2000); known for his defensive reliability during the early 2000s.",
+    "career": [
+      { "season": "1992/93", "clubName": "CP Almería" },
+      { "season": "1993/94", "clubName": "CP Almería" },
+      { "season": "1994/95", "clubName": "CP Almería" },
+      { "season": "1995/96", "club": "elche-1923" },
+      { "season": "1996/97", "club": "elche-1923" },
+      { "season": "1997/98", "club": "elche-1923" },
+      { "season": "1998/99", "club": "sevilla-1890" },
+      { "season": "1999/00", "club": "sevilla-1890" },
+      { "season": "2000/01", "club": "sevilla-1890" },
+      { "season": "2001/02", "club": "deportivo-la-coruna-1906", "apps": 21, "goals": 0 },
+      { "season": "2002/03", "club": "deportivo-la-coruna-1906", "apps": 22, "goals": 0 },
+      { "season": "2003/04", "club": "deportivo-la-coruna-1906", "apps": 17, "goals": 0 },
+      { "season": "2004/05", "club": "deportivo-la-coruna-1906", "apps": 6, "goals": 0 },
+      { "season": "2005/06", "club": "deportivo-la-coruna-1906", "apps": 15, "goals": 0 },
+      { "season": "2006/07", "club": "mallorca-1916", "apps": 21, "goals": 0 },
+      { "season": "2007/08", "club": "mallorca-1916", "apps": 29, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "sevilla-1890", "competition": "Segunda División", "season": "2000/01" },
+      { "team": "deportivo-la-coruna-1906", "competition": "Copa del Rey", "season": "2001/02" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3325137" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "HCB",
+      "id": 10337,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar"
+        ],
+        "confidence": "low",
+        "palmares": [
+          { "competition": "Copa del Rey", "count": 1 }
+        ],
+        "stays": [
+          { "apps": 34, "clubName": "CP Almería", "from": 1992, "goals": 3, "to": 1995 },
+          { "apps": 107, "club": "elche-1923", "from": 1995, "goals": 2, "to": 1998 },
+          { "apps": 103, "club": "sevilla-1890", "from": 1998, "goals": 8, "to": 2001 },
+          { "apps": 81, "club": "deportivo-la-coruna-1906", "from": 2001, "goals": 0, "to": 2006 },
+          { "apps": 50, "club": "mallorca-1916", "from": 2006, "to": 2008 }
+        ]
+      }
+    }
+  }
+}

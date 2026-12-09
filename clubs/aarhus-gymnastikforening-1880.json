@@ -1,0 +1,62 @@
+{
+  "name": "Aarhus Gymnastikforening",
+  "shortName": "AAR",
+  "country": "DEN",
+  "founded": "1880",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#b4b4ba",
+        "shorts": "#191c51",
+        "socks": "#191c51",
+        "description": "white, light grey trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#1f2253",
+        "pattern": "stripes",
+        "patternColour": "#8c8c98",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#191c51",
+        "description": "navy and grey vertical stripes, white trim; white shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Danish Cup", "season": "1964/65" },
+    { "competition": "Danish Superliga", "season": "1986" },
+    { "competition": "Danish Cup", "season": "1987/88" },
+    { "competition": "Danish Cup", "season": "1991/92" },
+    { "competition": "Danish Cup", "season": "1995/96" },
+    { "competition": "Danish 2nd Division", "season": "2008/09" },
+    { "competition": "Danish Superliga", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q301431" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aarhusium Danicum",
+      "cloneShortName": "DAI",
+      "fictionalId": 663,
+      "foundedSource": "https://www.wikidata.org/wiki/Q301431",
+      "id": 1007,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Aarhus_Gymnastikforening&oldid=1384186919",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Aarhus_Gymnastikforening&oldid=1384186919",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aarhusium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

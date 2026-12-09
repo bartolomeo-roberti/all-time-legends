@@ -1,0 +1,65 @@
+{
+  "name": "Huracán",
+  "fullName": "Club Atlético Huracán",
+  "shortName": "HUR",
+  "country": "ARG",
+  "founded": "1908",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "plain", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white and red vertical stripes, red trim; red shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1921" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1925" },
+    { "competition": "Copa Ibarguren", "season": "1925" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1928" },
+    { "competition": "Copa Adrián C. Escobar", "season": "1942" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1973" },
+    { "competition": "Primera Nacional", "season": "1999/00" },
+    { "competition": "Copa Argentina", "season": "2013/14" },
+    { "competition": "Supercopa Argentina", "season": "2014/15" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q327172" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bonaeropolis Pulchritudinis",
+      "cloneShortName": "BBC",
+      "fictionalId": 49,
+      "foundedSource": "https://www.wikidata.org/wiki/Q327172",
+      "id": 104,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Hurac%C3%A1n&oldid=1378089548",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Hurac%C3%A1n&oldid=1378089548",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bonaeropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

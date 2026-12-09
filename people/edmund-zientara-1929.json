@@ -1,0 +1,41 @@
+{
+  "name": { "known": "Edmund Zientara", "given": "Edmund", "family": "Zientara" },
+  "born": "1929",
+  "nationality": "POL",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "legia-warsaw-1916", "from": 1969, "to": 1971 },
+      { "team": "pogon-szczecin-1948", "from": 1972, "to": 1975 },
+      { "teamName": "Stal Mielec", "from": 1975, "to": 1977 },
+      { "teamName": "AEL Limassol", "from": 1981, "to": 1981 },
+      { "team": "wisla-krakow-1906", "from": 1983, "to": 1984 },
+      { "teamName": "Poland U21", "from": 1984, "to": 1987 },
+      { "teamName": "Pezoporikos" }
+    ],
+    "honours": [
+      { "team": "legia-warsaw-1916", "competition": "Ekstraklasa", "season": "1969/70" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5339942" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Edmund_Zientara" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 576,
+        "sources": [
+          { "reference": "Q5339942", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Edmund_Zientara", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Ekstraklasa titles with Legia Warsaw and Stal Mielec, marking a long top-division career in Poland."
+      },
+      "dnaCode": "ZNR",
+      "id": 11377,
+      "lookPhotoDate": "1970-04-01",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Edmund_Zientara_1970.jpg"
+    }
+  }
+}

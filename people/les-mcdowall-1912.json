@@ -1,0 +1,31 @@
+{
+  "name": { "known": "Les McDowall", "given": "Les", "family": "McDowall" },
+  "born": "1912",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "wrexham-a-f-c-1864", "from": 1949, "to": 1950 },
+      { "team": "manchester-city-1894", "from": 1950, "to": 1963 },
+      { "team": "oldham-athletic-a-f-c-1895", "from": 1963, "to": 1965 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3233804" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Les_McDowall" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 437,
+        "sources": [
+          { "reference": "Q3233804", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Les_McDowall", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with an FA Cup win (Manchester City, 1956) and 12 seasons in charge at the top level."
+      },
+      "dnaCode": "MCW",
+      "id": 11282
+    }
+  }
+}

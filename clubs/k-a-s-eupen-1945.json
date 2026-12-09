@@ -1,0 +1,53 @@
+{
+  "name": "K.A.S. Eupen",
+  "fullName": "Koninklijke Atletiek Sporting Eupen",
+  "shortName": "EUP",
+  "country": "BEL",
+  "founded": "1945",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#171717",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black, white trim; white shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1423718" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Oepi Aquae",
+      "cloneShortName": "AQE",
+      "fictionalId": 639,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1423718",
+      "id": 972,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KAS_Eupen&oldid=1378316854",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KAS_Eupen&oldid=1378316854",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Oepi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

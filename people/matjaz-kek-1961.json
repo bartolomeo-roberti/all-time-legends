@@ -1,0 +1,47 @@
+{
+  "name": { "known": "Matjaž Kek", "given": "Matjaž", "family": "Kek" },
+  "born": "1961",
+  "nationality": "SVN",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 118,
+    "spells": [
+      { "teamName": "Maribor", "from": 2000, "to": 2000 },
+      { "teamName": "Maribor", "from": 2001, "to": 2001, "caretaker": true },
+      { "teamName": "Maribor", "from": 2002, "to": 2004 },
+      { "teamName": "Slovenia U15", "from": 2006, "to": 2006 },
+      { "teamName": "Slovenia U16", "from": 2006, "to": 2007 },
+      { "team": "SVN", "from": 2007, "to": 2011 },
+      { "team": "al-ittihad-fc-1927", "from": 2011, "to": 2012 },
+      { "team": "hnk-rijeka-1946", "from": 2013, "to": 2018 },
+      { "team": "SVN", "from": 2018, "to": 2025 },
+      { "team": "hnk-rijeka-1946", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "hnk-rijeka-1946", "competition": "Croatian Football Cup", "season": "2013/14" },
+      { "team": "hnk-rijeka-1946", "competition": "Croatian Football Super Cup", "season": "2014/15" },
+      { "team": "hnk-rijeka-1946", "competition": "Croatian Football Cup", "season": "2016/17" },
+      { "team": "hnk-rijeka-1946", "competition": "First Football League (Croatia)", "season": "2016/17" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q353534" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Matjaž_Kek" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 465,
+        "sources": [
+          { "reference": "Q353534", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Matjaž_Kek", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple domestic titles in Slovenia and Croatia, including league titles and cups, but without major continental or international success."
+      },
+      "dnaCode": "TJZ",
+      "id": 11304,
+      "lookPhotoDate": "2009",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Matja%C5%BE_Kek.jpg"
+    }
+  }
+}

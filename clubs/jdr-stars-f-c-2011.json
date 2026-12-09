@@ -1,0 +1,50 @@
+{
+  "name": "JDR Stars F.C.",
+  "fullName": "JDR Stars Football Club",
+  "shortName": "JDR",
+  "country": "RSA",
+  "founded": "2011",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#000080",
+        "description": "red; red shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#fff200",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Praetoria Victrix",
+      "cloneShortName": "PAP",
+      "fictionalId": 1327,
+      "foundedSource": "https://en.wikipedia.org/wiki/JDR_Stars_F.C.",
+      "id": 2204,
+      "kits": {
+        "away": {
+          "source": "https://it.wikipedia.org/w/index.php?title=JDR_Stars_Football_Club&oldid=152196142",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://it.wikipedia.org/w/index.php?title=JDR_Stars_Football_Club&oldid=152196142",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Praetoria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

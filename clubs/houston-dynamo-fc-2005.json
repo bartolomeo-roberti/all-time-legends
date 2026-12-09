@@ -1,0 +1,58 @@
+{
+  "name": "Houston Dynamo FC",
+  "shortName": "HOU",
+  "country": "USA",
+  "founded": "2005",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f68326",
+        "pattern": "plain",
+        "trim": "#f68326",
+        "shorts": "#ffffff",
+        "socks": "#ff6b00",
+        "description": "orange; white shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#141b2f",
+        "pattern": "plain",
+        "trim": "#13192c",
+        "shorts": "#141b2f",
+        "socks": "#141b2f",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "MLS Cup", "season": "2006" },
+    { "competition": "MLS Cup", "season": "2007" },
+    { "competition": "U.S. Open Cup", "season": "2018" },
+    { "competition": "U.S. Open Cup", "season": "2023" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q328313" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hustonia Petrae",
+      "cloneShortName": "PEE",
+      "fictionalId": 1830,
+      "foundedSource": "https://www.wikidata.org/wiki/Q328313",
+      "id": 2765,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Houston_Dynamo_FC&oldid=1384436241",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Houston_Dynamo_FC&oldid=1384436241",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hustonia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

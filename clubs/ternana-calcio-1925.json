@@ -1,0 +1,53 @@
+{
+  "name": "Ternana Calcio",
+  "shortName": "TEA",
+  "country": "ITA",
+  "founded": "1925",
+  "colours": { "primary": "#dc3a2c", "secondary": "#50b04a" },
+  "crest": { "partition": "chief", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008433",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#a82d11",
+        "shorts": "#000000",
+        "socks": "#008433",
+        "description": "green and red vertical stripes, dark red trim; black shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8623" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Interamna Nahars Ferruginea",
+      "cloneShortName": "INT",
+      "fictionalId": 1118,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8623",
+      "id": 1987,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Nuova_Ternana_1925&oldid=1382549933",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Nuova_Ternana_1925&oldid=1382549933",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Interamna Nahars",
+      "latinCitySource": "la-label"
+    }
+  }
+}

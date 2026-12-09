@@ -1,0 +1,151 @@
+{
+  "name": { "known": "Thépot", "given": "Alex", "family": "Thépot", "full": "Alexis Thépot" },
+  "born": "1906",
+  "nationality": "FRA",
+  "appearance": {
+    "height": 175,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1930,
+    "mainClub": "red-star-f-c-1897",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 61,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 61,
+        "sweeping": 42,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "GK known for acrobatic saves; France's pioneering glovesman of 1920s.",
+    "careerSummary": "Emerged at Red Star Paris; peak at Red Star Paris (1920s); pioneering French goalkeeper.",
+    "career": [
+      { "season": "1927/28", "clubName": "Football étoile club de Levallois" },
+      { "season": "1928/29", "club": "red-star-f-c-1897" },
+      { "season": "1929/30", "club": "red-star-f-c-1897" },
+      { "season": "1930/31", "club": "red-star-f-c-1897" },
+      { "season": "1931/32", "club": "red-star-f-c-1897" },
+      { "season": "1932/33", "club": "red-star-f-c-1897" },
+      { "season": "1933/34", "club": "red-star-f-c-1897" },
+      { "season": "1934/35", "club": "red-star-f-c-1897" },
+      { "season": "1935/36", "club": "usl-dunkerque-1909" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1927, "to": 1927 },
+      { "team": "FRA", "from": 1928, "to": 1928 },
+      { "team": "FRA", "from": 1929, "to": 1929 },
+      { "team": "FRA", "from": 1930, "to": 1930 },
+      { "team": "FRA", "from": 1931, "to": 1931 },
+      { "team": "FRA", "from": 1932, "to": 1932 },
+      { "team": "FRA", "from": 1933, "to": 1933 },
+      { "team": "FRA", "from": 1934, "to": 1934 },
+      { "team": "FRA", "from": 1935, "to": 1935 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q736747" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TPO",
+      "id": 8445,
+      "lookPhotoDate": "1930-03-02",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Alexis_Th%C3%A9pot_1930_Saint_Ouen.jpg",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 31, "from": 1927, "goals": 0, "rows": 9, "team": "France", "to": 1935 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Football étoile club de Levallois", "from": 1927, "to": 1928 },
+          { "club": "red-star-f-c-1897", "from": 1928, "to": 1935 },
+          { "club": "usl-dunkerque-1909", "from": 1935, "to": 1936 },
+          { "club": "stade-brestois-29-1950", "to": 1927 }
+        ]
+      }
+    }
+  }
+}

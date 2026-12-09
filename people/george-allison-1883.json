@@ -1,0 +1,44 @@
+{
+  "name": { "known": "George Allison", "given": "George", "family": "Allison" },
+  "born": "1883",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": -2 },
+    "spells": [
+      { "team": "arsenal-1886", "from": 1934, "to": 1947 }
+    ],
+    "honours": [
+      { "team": "arsenal-1886", "competition": "FA Community Shield", "season": "1934" },
+      { "team": "arsenal-1886", "competition": "Football League First Division", "season": "1935" },
+      { "team": "arsenal-1886", "competition": "FA Cup", "season": "1936" },
+      { "team": "arsenal-1886", "competition": "FA Community Shield", "season": "1938" },
+      { "team": "arsenal-1886", "competition": "Football League First Division", "season": "1938" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q722565" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/George_Allison" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Allison took a hands-off approach to managing, unlike his predecessor Chapman; Joe Shaw and Tom Whittaker took charge of training and squad discipline, while Allison concentrated on transfer policy and the club's relationship with the media.",
+            "source": "https://en.wikipedia.org/wiki/George_Allison"
+          }
+        ],
+        "id": 678,
+        "sources": [
+          { "reference": "Q722565", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/George_Allison", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two First Division titles and an FA Cup with Arsenal over a six-year top-division career."
+      },
+      "dnaCode": "OGG",
+      "id": 11452
+    }
+  }
+}

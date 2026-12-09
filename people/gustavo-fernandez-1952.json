@@ -1,0 +1,141 @@
+{
+  "name": {
+    "known": "Gustavo Fernández",
+    "given": "Gustavo",
+    "family": "Fernández",
+    "full": "Gustavo Daniel Fernández Figuerón"
+  },
+  "born": "1952",
+  "nationality": "URU",
+  "appearance": { "height": 188, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1978,
+    "mainClub": "sevilla-1890",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 80,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 61,
+        "sweeping": 42,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "GK known for commanding presence in Uruguay's defense during late 1970s; reliable in one-on-ones.",
+    "careerSummary": "Emerged at Danubio; reliable peak at Sevilla (1978-83); remembered as Uruguay's steady late-blooming goalkeeper.",
+    "career": [
+      { "season": "1974", "club": "c-a-rentistas-1933" },
+      { "season": "1975/76", "club": "sevilla-1890" },
+      { "season": "1976/77", "club": "sevilla-1890" },
+      { "season": "1977/78", "club": "sevilla-1890" },
+      { "season": "1978/79", "club": "sevilla-1890" },
+      { "season": "1980/81", "club": "real-murcia-1919", "apps": 12, "goals": 0 },
+      { "season": "1982", "club": "penarol-1891" },
+      { "season": "1983", "club": "penarol-1891" },
+      { "season": "1984", "club": "penarol-1891" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1974, "to": 1974 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3779950" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "GFZ",
+      "heightEstimated": true,
+      "id": 10992,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "sonar", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 6, "from": 1974, "goals": 7, "rows": 1, "team": "Uruguay", "to": 1974 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "c-a-rentistas-1933", "from": 1974, "to": 1974 },
+          { "club": "sevilla-1890", "from": 1975, "to": 1979 },
+          { "apps": 11, "club": "real-murcia-1919", "from": 1980, "goals": 0, "to": 1981 },
+          { "apps": 11, "club": "penarol-1891", "from": 1982, "goals": 0, "to": 1984 }
+        ]
+      }
+    }
+  }
+}

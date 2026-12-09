@@ -1,0 +1,154 @@
+{
+  "name": { "known": "Carreño", "given": "Juan", "family": "Carreño", "full": "Juan Carreño Lara" },
+  "born": "1907",
+  "nationality": "MEX",
+  "appearance": {
+    "height": 178,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1933,
+    "mainClub": "atlante-1916",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CFW known for his goal-scoring instincts in the early 1900s; a prolific striker with a knack for positioning.",
+    "careerSummary": "Emerged at España; peak at Necaxa (1920s-30s); pioneering Mexican forward in amateur football.",
+    "career": [
+      { "season": "1927/28", "club": "atlante-1916" },
+      { "season": "1928/29", "club": "atlante-1916" },
+      { "season": "1929/30", "club": "atlante-1916" },
+      { "season": "1930/31", "club": "atlante-1916" },
+      { "season": "1931/32", "club": "atlante-1916" },
+      { "season": "1932/33", "club": "atlante-1916" },
+      { "season": "1933/34", "club": "atlante-1916" },
+      { "season": "1934/35", "club": "atlante-1916" },
+      { "season": "1935/36", "club": "atlante-1916" },
+      { "season": "1936/37", "club": "atlante-1916" },
+      { "season": "1937/38", "club": "atlante-1916" },
+      { "season": "1938/39", "club": "atlante-1916" },
+      { "season": "1939/40", "clubName": "CF Asturias" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1928, "to": 1928 },
+      { "team": "MEX", "from": 1929, "to": 1929 },
+      { "team": "MEX", "from": 1930, "to": 1930 },
+      { "team": "MEX", "from": 1931, "to": 1931 },
+      { "team": "MEX", "from": 1932, "to": 1932 },
+      { "team": "MEX", "from": 1933, "to": 1933 },
+      { "team": "MEX", "from": 1934, "to": 1934 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q165048" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JUC",
+      "id": 4941,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 8, "from": 1928, "goals": 2, "rows": 7, "team": "Mexico", "to": 1934 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "atlante-1916" }
+        ]
+      }
+    }
+  }
+}

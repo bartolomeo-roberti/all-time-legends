@@ -1,0 +1,55 @@
+{
+  "name": "FC Politehnica Timișoara",
+  "fullName": "Fotbal Club Politehnica Timișoara",
+  "shortName": "PLT",
+  "country": "ROU",
+  "founded": "1921",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5b0cb3",
+        "pattern": "plain",
+        "trim": "#5b0cb3",
+        "shorts": "#5b0cb3",
+        "socks": "#5b0cb3",
+        "description": "purple; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#5b0cb3",
+        "socks": "#ffffff",
+        "description": "white; purple shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1983/84" },
+    { "competition": "Liga II", "season": "1994/95" },
+    { "competition": "Liga III", "season": "2025/26" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Timisvaria Aurea",
+      "cloneShortName": "TAT",
+      "fictionalId": 695,
+      "foundedSource": "https://www.wikidata.org/wiki/Q723542",
+      "id": 1053,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Politehnica_Timi%C8%99oara&oldid=1375272906",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Politehnica_Timi%C8%99oara&oldid=1375272906",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Timisvaria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

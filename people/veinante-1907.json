@@ -1,0 +1,156 @@
+{
+  "name": { "known": "Veinante", "given": "Émile", "family": "Veinante", "full": "Émile Veinante" },
+  "born": "1907",
+  "nationality": "FRA",
+  "appearance": {
+    "height": 175,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1932,
+    "mainClub": "racing-club-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Forward known for his creativity and flair; a celebrated attacking talent in French football of the 1920s.",
+    "careerSummary": "Emerged at RC Paris; peak at Red Star Paris (1928-33); influential forward in French football's interwar period.",
+    "career": [
+      { "season": "1929/30", "clubName": "Racing Club de France" },
+      { "season": "1930/31", "clubName": "Racing Club de France" },
+      { "season": "1931/32", "clubName": "Racing Club de France" },
+      { "season": "1932/33", "clubName": "Racing Club de France" },
+      { "season": "1933/34", "clubName": "Racing Club de France" },
+      { "season": "1934/35", "clubName": "Racing Club de France" },
+      { "season": "1935/36", "clubName": "Racing Club de France" },
+      { "season": "1936/37", "clubName": "Racing Club de France" },
+      { "season": "1937/38", "clubName": "Racing Club de France" },
+      { "season": "1938/39", "clubName": "Racing Club de France" },
+      { "season": "1939/40", "clubName": "Racing Club de France" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1929, "to": 1929 },
+      { "team": "FRA", "from": 1930, "to": 1930 },
+      { "team": "FRA", "from": 1931, "to": 1931 },
+      { "team": "FRA", "from": 1932, "to": 1932 },
+      { "team": "FRA", "from": 1933, "to": 1933 },
+      { "team": "FRA", "from": 1934, "to": 1934 },
+      { "team": "FRA", "from": 1935, "to": 1935 },
+      { "team": "FRA", "from": 1936, "to": 1936 },
+      { "team": "FRA", "from": 1937, "to": 1937 },
+      { "team": "FRA", "from": 1938, "to": 1938 },
+      { "team": "FRA", "from": 1939, "to": 1939 },
+      { "team": "FRA", "from": 1940, "to": 1940 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q286539" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "EVI",
+      "id": 8502,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 24, "from": 1929, "goals": 14, "rows": 12, "team": "France", "to": 1940 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Racing Club de France", "from": 1929, "to": 1940 },
+          { "club": "fc-metz-1932", "to": 1929 }
+        ]
+      }
+    }
+  }
+}

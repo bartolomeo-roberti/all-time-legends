@@ -1,0 +1,54 @@
+{
+  "name": "Chonburi F.C.",
+  "shortName": "CAK",
+  "country": "THA",
+  "founded": "1997",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1144dd",
+        "pattern": "stripes",
+        "patternColour": "#587ce7",
+        "trim": "#f3f3f3",
+        "shorts": "#004899",
+        "socks": "#0645ad",
+        "description": "blue and sky blue vertical stripes, white trim; royal blue shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#c8d3f7",
+        "trim": "#1041d4",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and light blue vertical stripes, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1387004" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chonburium Piscatorum",
+      "cloneShortName": "CBD",
+      "fictionalId": 1846,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1387004",
+      "id": 2781,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chonburi_F.C.&oldid=1383852724",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chonburi_F.C.&oldid=1383852724",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chonburium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

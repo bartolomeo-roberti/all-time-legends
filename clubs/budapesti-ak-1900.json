@@ -1,0 +1,49 @@
+{
+  "name": "Budapesti AK",
+  "shortName": "BUA",
+  "country": "HUN",
+  "founded": "1900",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#004b96",
+        "socks": "#004b96",
+        "description": "black; royal blue shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#004b96",
+        "pattern": "plain",
+        "trim": "#004b96",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "royal blue; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Budapestinum Aquarum",
+      "cloneShortName": "AQR",
+      "fictionalId": 852,
+      "foundedSource": "https://www.wikidata.org/wiki/Q511895",
+      "id": 1597,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Budapesti_AK&oldid=1382956805",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Budapesti_AK&oldid=1382956805",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Budapestinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "name": { "known": "David Arellano", "given": "David", "family": "Arellano", "full": "David Alfonso Arellano Moraga" },
+  "born": "1901",
+  "nationality": "CHI",
+  "appearance": {
+    "height": 173,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1927,
+    "mainClub": "club-social-y-deportivo-colo-colo-1925",
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 250,
+        "flair": 232,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 250,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 250,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "playingStyle": "Classic 1920s center-forward known for pioneering the 'chilena' bicycle kick; a prolific goal-scorer with flair and creativity.",
+    "careerSummary": "Emerged at Magallanes; founded Colo-Colo (1925), leading as player and pioneer; tragically died in 1927, leaving a lasting legacy in Chilean football.",
+    "career": [
+      { "season": "1919", "club": "magallanes-1925" },
+      { "season": "1920", "club": "magallanes-1925" },
+      { "season": "1921", "club": "magallanes-1925" },
+      { "season": "1922", "club": "magallanes-1925" },
+      { "season": "1923", "club": "magallanes-1925" },
+      { "season": "1924", "club": "magallanes-1925" },
+      { "season": "1925", "club": "magallanes-1925" },
+      { "season": "1925", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1926", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1927", "club": "club-social-y-deportivo-colo-colo-1925" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1924, "to": 1924 },
+      { "team": "CHI", "from": 1925, "to": 1925 },
+      { "team": "CHI", "from": 1926, "to": 1926 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1173586" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ARL",
+      "id": 5700,
+      "lookPhotoDate": "1927-05-13",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:David_Arellano,_Los_Sports,_1927-05-13_(218).jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 6, "from": 1924, "goals": 8, "rows": 3, "team": "Chile", "to": 1926 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "magallanes-1925", "from": 1919, "to": 1925 },
+          { "club": "club-social-y-deportivo-colo-colo-1925", "from": 1925, "to": 1927 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "name": { "known": "Lucien Leduc", "given": "Lucien", "family": "Leduc" },
+  "born": "1918",
+  "nationality": "FRA",
+  "coach": {
+    "stature": 156,
+    "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "FC Annecy", "from": 1951, "to": 1956 },
+      { "team": "venezia-1907", "from": 1956, "to": 1957 },
+      { "teamName": "FC Annecy", "from": 1957, "to": 1958 },
+      { "team": "monaco-1924", "from": 1958, "to": 1963 },
+      { "team": "servette-1890", "from": 1963, "to": 1966 },
+      { "team": "ALG", "from": 1966, "to": 1969 },
+      { "team": "angers-sco-1919", "from": 1969, "to": 1970 },
+      { "team": "marseille-1899", "from": 1970, "to": 1972 },
+      { "team": "reims-1931", "from": 1972, "to": 1974 },
+      { "teamName": "Wydad Casablanca", "from": 1974, "to": 1975 },
+      { "team": "standard-liege-1898", "from": 1976, "to": 1976 },
+      { "team": "monaco-1924", "from": 1976, "to": 1979 },
+      { "team": "paris-saint-germain-1970", "from": 1983, "to": 1984 }
+    ],
+    "honours": [
+      { "team": "monaco-1924", "competition": "Coupe de France", "season": "1959/60" },
+      { "team": "monaco-1924", "competition": "Ligue 1", "season": "1960/61" },
+      { "team": "monaco-1924", "competition": "Coupe Charles Drago", "season": "1961" },
+      { "team": "monaco-1924", "competition": "Trophée des Champions", "season": "1961/62" },
+      { "team": "monaco-1924", "competition": "Coupe de France", "season": "1962/63" },
+      { "team": "monaco-1924", "competition": "Ligue 1", "season": "1962/63" },
+      { "team": "marseille-1899", "competition": "Ligue 1", "season": "1970/71" },
+      { "team": "monaco-1924", "competition": "Ligue 2", "season": "1976/77" },
+      { "team": "monaco-1924", "competition": "Ligue 1", "season": "1977/78" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1873422" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Lucien_Leduc" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Across long, stable tenures at Monaco, Servette and Marseille, his teams were generally competitive and structured, but the record does not show enough evidence of exceptional control or disciplinary edge.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He delivered different trophy-winning sides at Monaco in two separate eras and also took Marseille to the 1971 title, suggesting solid in-game and opponent-adjustment ability over time.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record shows long spells at Monaco and Marseille, but the available honours focus on senior success rather than a clear pattern of promoting young players into first-team regulars.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won league titles with Monaco in 1961, 1963 and 1978 and lifted Marseille to the 1971 French championship, which points to a strong ability to drive squads to major successes.",
+            "source": "editor"
+          }
+        ],
+        "id": 284,
+        "sources": [
+          { "reference": "Q1873422", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Lucien_Leduc", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three French championships and two Coupe de France titles with Monaco and Marseille, with a long top-division career spanning multiple clubs."
+      },
+      "dnaCode": "LUU",
+      "id": 11187
+    }
+  }
+}

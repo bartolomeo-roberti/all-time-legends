@@ -1,0 +1,55 @@
+{
+  "name": "Club Atlético 3 de Febrero",
+  "shortName": "FEB",
+  "country": "PAR",
+  "founded": "1970",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "APF División Intermedia", "season": "2004" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2134801" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ciudadum Aquae",
+      "cloneShortName": "CDD",
+      "fictionalId": 1796,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2134801",
+      "id": 2731,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_3_de_Febrero&oldid=1360337108",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_3_de_Febrero&oldid=1360337108",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ciudadum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

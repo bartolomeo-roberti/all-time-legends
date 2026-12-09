@@ -1,0 +1,59 @@
+{
+  "name": "TP Mazembe",
+  "shortName": "TPM",
+  "country": "COD",
+  "founded": "1932",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#f8f8f8",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black, white trim; white shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "CAF Champions League", "season": "2015" },
+    { "competition": "Linafoot", "season": "2015/16" },
+    { "competition": "CAF Confederation Cup", "season": "2016" },
+    { "competition": "CAF Super Cup", "season": "2016" },
+    { "competition": "DR Congo Super Cup", "season": "2016/17" },
+    { "competition": "Linafoot", "season": "2016/17" },
+    { "competition": "CAF Confederation Cup", "season": "2017" },
+    { "competition": "Linafoot", "season": "2018/19" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lubumbashi Gemmarum",
+      "cloneShortName": "LUB",
+      "fictionalId": 831,
+      "foundedSource": "https://www.wikidata.org/wiki/Q695340",
+      "id": 1257,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=TP_Mazembe&oldid=1380995640",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=TP_Mazembe&oldid=1380995640",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lubumbashi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

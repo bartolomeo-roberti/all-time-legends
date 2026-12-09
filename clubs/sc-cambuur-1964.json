@@ -1,0 +1,50 @@
+{
+  "name": "SC Cambuur",
+  "fullName": "Sportclub Cambuur Leeuwarden",
+  "shortName": "SCC",
+  "country": "NED",
+  "founded": "1964",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffee00",
+        "pattern": "plain",
+        "trim": "#0000f3",
+        "shorts": "#0000ff",
+        "socks": "#ffee00",
+        "description": "yellow, blue trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#888888",
+        "pattern": "plain",
+        "trim": "#191919",
+        "shorts": "#000000",
+        "socks": "#888888",
+        "description": "grey, black trim; black shorts, grey socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Leovardia Praetoria",
+      "cloneShortName": "PAA",
+      "fictionalId": 1347,
+      "foundedSource": "https://www.wikidata.org/wiki/Q875120",
+      "id": 2224,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Cambuur&oldid=1375207578",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Cambuur&oldid=1375207578",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Leovardia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

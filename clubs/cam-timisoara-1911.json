@@ -1,0 +1,51 @@
+{
+  "name": "CAM Timișoara",
+  "fullName": "Clubul Atletic Municipal Timișoara",
+  "shortName": "TIM",
+  "country": "ROU",
+  "founded": "1911",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Timisvaria Fontium",
+      "cloneShortName": "TAD",
+      "fictionalId": 1087,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1022794",
+      "id": 1955,
+      "kits": {
+        "away": {
+          "source": "https://ro.wikipedia.org/w/index.php?title=CAM_Timi%C8%99oara&oldid=17813248",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ro.wikipedia.org/w/index.php?title=CAM_Timi%C8%99oara&oldid=17813248",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Timisvaria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

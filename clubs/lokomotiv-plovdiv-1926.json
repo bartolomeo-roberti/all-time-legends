@@ -1,0 +1,60 @@
+{
+  "name": "Lokomotiv Plovdiv",
+  "fullName": "PFC Lokomotiv Plovdiv",
+  "shortName": "LPL",
+  "country": "BUL",
+  "founded": "1926",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#dbdbdb",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and cream vertical stripes, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Cup of the Soviet Army (1983–1990)", "season": "1982/83" },
+    { "competition": "First Professional Football League (Bulgaria)", "season": "2003/04" },
+    { "competition": "Bulgarian Supercup", "season": "2004/05" },
+    { "competition": "China League One", "season": "2011" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1124841" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Philippopolis Hebraica",
+      "cloneShortName": "HEB",
+      "fictionalId": 1009,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1124841",
+      "id": 1865,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Lokomotiv_Plovdiv&oldid=1379934826",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Lokomotiv_Plovdiv&oldid=1379934826",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Philippopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

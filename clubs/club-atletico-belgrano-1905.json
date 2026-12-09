@@ -1,0 +1,49 @@
+{
+  "name": "Club Atlético Belgrano",
+  "shortName": "BLG",
+  "country": "ARG",
+  "founded": "1905",
+  "colours": { "primary": "#7fbcdc", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#409fff",
+        "pattern": "plain",
+        "trim": "#409fff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "sky blue; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, red trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Corduba Pulcra",
+      "cloneShortName": "PUL",
+      "fictionalId": 1492,
+      "foundedSource": "https://www.wikidata.org/wiki/Q59962",
+      "id": 2384,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Belgrano&oldid=1376364320",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Belgrano&oldid=1376364320",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Corduba",
+      "latinCitySource": "la-label"
+    }
+  }
+}

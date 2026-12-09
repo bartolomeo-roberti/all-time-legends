@@ -1,0 +1,112 @@
+{
+  "name": { "known": "Alonzo", "given": "Juan", "family": "Alonzo", "full": "Juan Alberto Alonzo López" },
+  "born": "1911",
+  "nationality": "CUB",
+  "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "fortuna-de-la-habana",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CMF known for relentless work rate; 1930s Cuban box-to-box engine.",
+    "careerSummary": "Creative force at Fortuna de La Habana in the 1930s; pivotal in Cuba's 1935 CCCF Championship win.",
+    "nationalTeam": [
+      { "teamName": "Cuban", "from": 1938, "to": 1938 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2697565" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JZO",
+      "id": 10930,
+      "player": {
+        "confidence": "low",
+        "national": [
+          { "from": 1938, "rows": 1, "team": "Cuban", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "fortuna-de-la-habana" }
+        ]
+      }
+    }
+  }
+}

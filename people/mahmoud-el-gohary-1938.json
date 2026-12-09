@@ -1,0 +1,72 @@
+{
+  "name": { "known": "Mahmoud El-Gohary", "given": "Mahmoud", "family": "El-Gohary" },
+  "born": "1938",
+  "nationality": "EGY",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 1, "reading": 0, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "team": "al-ittihad-fc-1927", "from": 1981, "to": 1982 },
+      { "teamName": "Al Ahly", "from": 1982, "to": 1984 },
+      { "teamName": "Al-Sharjah", "from": 1984, "to": 1985 },
+      { "teamName": "Al Ahly", "from": 1985, "to": 1986 },
+      { "team": "al-ahli-sc-1937", "from": 1986, "to": 1988 },
+      { "team": "EGY", "from": 1988, "to": 1990 },
+      { "teamName": "Al Ahly", "from": 1991, "to": 1993 },
+      { "team": "zamalek-1911", "from": 1993, "to": 1994 },
+      { "team": "al-wahda-s-c-c-1974", "from": 1995, "to": 1996 },
+      { "teamName": "Oman", "from": 1996, "to": 1997 },
+      { "team": "EGY", "from": 1997, "to": 2002 },
+      { "teamName": "Jordan", "from": 2002, "to": 2007 }
+    ],
+    "honours": [
+      { "team": "al-ittihad-fc-1927", "competition": "Saudi Pro League", "season": "1981/82" },
+      { "team": "zamalek-1911", "competition": "CAF Champions League", "season": "1993" },
+      { "team": "zamalek-1911", "competition": "CAF Super Cup", "season": "1994" },
+      { "team": "EGY", "competition": "Africa Cup of Nations", "season": "1998" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2571610" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Mahmoud_El-Gohary" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His long, trusted reigns with Egypt and Jordan suggest a well-controlled dressing room and reliable team structure, even if the record highlights results more than overt defensive rigor.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He guided Egypt through key knockout and qualification campaigns, including the 1990 World Cup and 1998 AFCON runs, which reflects strong in-game and opponent-specific management.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "BBC and Ahram descriptions say he launched many careers and nurtured “virtually three separate generations of top class African superstars,” which points to strong but not all-time-great youth development.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won major titles with Al Ahly, Zamalek, and Egypt, including the 1990 World Cup qualification and the 1998 Africa Cup of Nations, showing exceptional ability to lift squads to big results.",
+            "source": "editor"
+          }
+        ],
+        "id": 366,
+        "sources": [
+          { "reference": "Q2571610", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Mahmoud_El-Gohary", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the African Cup of Nations with Egypt, multiple continental club titles (African Cup of Champions Clubs, African Cup Winners' Cup), and domestic league and cup honors in Egypt and Saudi Arabia."
+      },
+      "dnaCode": "EAY",
+      "id": 11240,
+      "lookPhotoDate": "1959",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Mahmoud_El_Gohary_(footballer).jpg"
+    }
+  }
+}

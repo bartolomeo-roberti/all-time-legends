@@ -1,0 +1,53 @@
+{
+  "name": "José Gálvez FBC",
+  "fullName": "José Gálvez Fútbol Club",
+  "shortName": "JGF",
+  "country": "PER",
+  "founded": "1951",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "plain", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#e10016",
+        "shorts": "#001e4f",
+        "socks": "#ffffff",
+        "description": "white, red trim; navy shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0d1131",
+        "pattern": "plain",
+        "trim": "#ff001a",
+        "shorts": "#0d1131",
+        "socks": "#0d1131",
+        "description": "black, red trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Torneo Intermedio", "season": "2011" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cimbotum Nitidum",
+      "cloneShortName": "NTD",
+      "fictionalId": 1023,
+      "foundedSource": "https://www.wikidata.org/wiki/Q603394",
+      "id": 1883,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Jos%C3%A9_G%C3%A1lvez_FBC&oldid=1350222540",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Jos%C3%A9_G%C3%A1lvez_FBC&oldid=1350222540",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cimbotum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

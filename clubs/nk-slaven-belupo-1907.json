@@ -1,0 +1,50 @@
+{
+  "name": "NK Slaven Belupo",
+  "fullName": "Nogometni Klub Slaven Belupo",
+  "shortName": "NKS",
+  "country": "CRO",
+  "founded": "1907",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0d0d0d",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, black trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Copriunisa Florum",
+      "cloneShortName": "COP",
+      "fictionalId": 1672,
+      "foundedSource": "https://www.wikidata.org/wiki/Q368909",
+      "id": 2572,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Slaven_Belupo&oldid=1382419668",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Slaven_Belupo&oldid=1382419668",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Copriunisa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

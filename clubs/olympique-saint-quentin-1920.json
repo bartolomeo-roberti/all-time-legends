@@ -1,0 +1,50 @@
+{
+  "name": "Olympique Saint-Quentin",
+  "shortName": "OSQ",
+  "country": "FRA",
+  "founded": "1920",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white and red vertical stripes, red trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#b22222",
+        "pattern": "plain",
+        "trim": "#b22222",
+        "shorts": "#b22222",
+        "socks": "#b22222",
+        "description": "dark red; dark red shorts, dark red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctus Quintinus Textorum",
+      "cloneShortName": "TEU",
+      "fictionalId": 474,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3351700",
+      "id": 723,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympique_Saint-Quentin&oldid=1358004069",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympique_Saint-Quentin&oldid=1358004069",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctus Quintinus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

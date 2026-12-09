@@ -1,0 +1,49 @@
+{
+  "name": "SSV Jahn Regensburg",
+  "shortName": "JAH",
+  "country": "GER",
+  "founded": "1886",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ee0000",
+        "shorts": "#ee0000",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      },
+      "away": {
+        "shirt": "#da0000",
+        "pattern": "plain",
+        "trim": "#820000",
+        "shorts": "#880000",
+        "socks": "#ee0000",
+        "description": "red, dark red trim; dark red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ratisbona Reginae",
+      "cloneShortName": "REE",
+      "fictionalId": 1292,
+      "foundedSource": "https://www.wikidata.org/wiki/Q265570",
+      "id": 2169,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SSV_Jahn_Regensburg&oldid=1383335649",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SSV_Jahn_Regensburg&oldid=1383335649",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ratisbona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

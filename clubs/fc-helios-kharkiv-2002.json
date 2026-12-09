@@ -1,0 +1,50 @@
+{
+  "name": "FC Helios Kharkiv",
+  "fullName": "Football Club Helios Kharkiv",
+  "shortName": "HEK",
+  "country": "UKR",
+  "founded": "2002",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#c9ea5b",
+        "pattern": "plain",
+        "trim": "#ababab",
+        "shorts": "#c9ea5b",
+        "socks": "#c9ea5b",
+        "description": "beige, lilac trim; beige shorts, beige socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Charcovia Lucida",
+      "cloneShortName": "CAO",
+      "fictionalId": 1359,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1819219",
+      "id": 2236,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Helios_Kharkiv&oldid=1330252904",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Helios_Kharkiv&oldid=1330252904",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Charcovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

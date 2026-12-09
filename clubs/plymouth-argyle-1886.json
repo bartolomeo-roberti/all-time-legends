@@ -1,0 +1,55 @@
+{
+  "name": "Plymouth Argyle",
+  "fullName": "Plymouth Argyle FC",
+  "shortName": "PLY",
+  "country": "ENG",
+  "founded": "1886",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#003c2b",
+        "pattern": "stripes",
+        "patternColour": "#8ba59f",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "dark green and grey vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#081d96",
+        "socks": "#081d96",
+        "description": "white and blue vertical stripes, blue trim; royal blue shorts, royal blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q48947" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Plimmuta Tintinnabulorum",
+      "cloneShortName": "TIN",
+      "fictionalId": 961,
+      "foundedSource": "https://www.wikidata.org/wiki/Q48947",
+      "id": 1791,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Plymouth_Argyle_F.C.&oldid=1384516510",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Plymouth_Argyle_F.C.&oldid=1384516510",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Plimmuta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

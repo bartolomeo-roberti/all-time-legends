@@ -1,0 +1,76 @@
+{
+  "name": "Sporting Cristal",
+  "shortName": "CRI",
+  "country": "PER",
+  "founded": "1955",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#6bc5fd",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#6bc5fd",
+        "description": "sky blue, white trim; white shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#002e79",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "dark blue, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga 1 (Peru)", "season": "1972" },
+    { "competition": "Liga 1 (Peru)", "season": "1979" },
+    { "competition": "Liga 1 (Peru)", "season": "1980" },
+    { "competition": "Liga 1 (Peru)", "season": "1983" },
+    { "competition": "Liga 1 (Peru)", "season": "1988" },
+    { "competition": "Liga 1 (Peru)", "season": "1991" },
+    { "competition": "Liga 1 (Peru)", "season": "1994" },
+    { "competition": "Liga 1 (Peru)", "season": "1995" },
+    { "competition": "Liga 1 (Peru)", "season": "1996" },
+    { "competition": "Liga 1 (Peru)", "season": "1998" },
+    { "competition": "Liga 1 (Peru)", "season": "2002" },
+    { "competition": "List of Peruvian football champions", "season": "2002" },
+    { "competition": "List of Peruvian football champions", "season": "2003" },
+    { "competition": "List of Peruvian football champions", "season": "2004" },
+    { "competition": "Liga 1 (Peru)", "season": "2005" },
+    { "competition": "Liga 1 (Peru)", "season": "2012" },
+    { "competition": "Liga 1 (Peru)", "season": "2014" },
+    { "competition": "Liga 1 (Peru)", "season": "2016" },
+    { "competition": "Liga 1 (Peru)", "season": "2018" },
+    { "competition": "Liga 1 (Peru)", "season": "2020" },
+    { "competition": "Copa Bicentenario", "season": "2021" },
+    { "competition": "Liga 1 (Peru)", "season": "2021" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q604581" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lima Lunae",
+      "cloneShortName": "LAB",
+      "fictionalId": 107,
+      "foundedSource": "https://www.wikidata.org/wiki/Q604581",
+      "id": 207,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sporting_Cristal&oldid=1384615028",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sporting_Cristal&oldid=1384615028",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lima",
+      "latinCitySource": "la-label"
+    }
+  }
+}

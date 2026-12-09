@@ -1,0 +1,44 @@
+{
+  "name": { "known": "Hein Vanhaezebrouck", "given": "Hein", "family": "Vanhaezebrouck" },
+  "born": "1964",
+  "nationality": "BEL",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "SWI Harelbeke", "from": 2003, "to": 2003 },
+      { "teamName": "White Star Lauwe", "from": 2003, "to": 2006 },
+      { "teamName": "Kortrijk", "from": 2006, "to": 2009 },
+      { "team": "k-r-c-genk-1923", "from": 2009, "to": 2009 },
+      { "teamName": "Kortrijk", "from": 2010, "to": 2014 },
+      { "team": "kaa-gent-1964", "from": 2014, "to": 2017 },
+      { "team": "r-s-c-anderlecht-1908", "from": 2017, "to": 2018 },
+      { "team": "kaa-gent-1964", "from": 2020, "to": 2024 }
+    ],
+    "honours": [
+      { "team": "kaa-gent-1964", "competition": "Belgian Pro League", "season": "2014/15" },
+      { "team": "kaa-gent-1964", "competition": "Belgian Super Cup", "season": "2015/16" },
+      { "team": "kaa-gent-1964", "competition": "Belgian Cup", "season": "2021/22" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2222953" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Hein_Vanhaezebrouck" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 330,
+        "sources": [
+          { "reference": "Q2222953", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Hein_Vanhaezebrouck", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Belgium with a league title and a cup at Gent, but no sustained success at the highest European level."
+      },
+      "dnaCode": "VAR",
+      "id": 11215,
+      "lookPhotoDate": "2016-10-23",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Schahter-Gent_(4)1.jpg"
+    }
+  }
+}

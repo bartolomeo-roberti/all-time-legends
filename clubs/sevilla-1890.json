@@ -1,0 +1,76 @@
+{
+  "name": "Sevilla",
+  "fullName": "Sevilla Fútbol Club",
+  "shortName": "SEV",
+  "country": "ESP",
+  "founded": "1890",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-fess", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f3f1ea",
+        "pattern": "plain",
+        "trim": "#d6001c",
+        "shorts": "#f3f1ea",
+        "socks": "#f3f1ea",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#d6001c",
+        "pattern": "plain",
+        "trim": "#141414",
+        "shorts": "#d6001c",
+        "socks": "#d6001c",
+        "description": "red, black trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "1933/34" },
+    { "competition": "Copa del Rey", "season": "1935" },
+    { "competition": "Copa del Rey", "season": "1939" },
+    { "competition": "La Liga", "season": "1945/46" },
+    { "competition": "Trofeo Colombino", "season": "1996" },
+    { "competition": "Segunda División", "season": "2000/01" },
+    { "competition": "Tercera División", "season": "2000/01" },
+    { "competition": "UEFA Europa League", "season": "2005/06" },
+    { "competition": "Copa del Rey", "season": "2006/07" },
+    { "competition": "Segunda División B", "season": "2006/07" },
+    { "competition": "UEFA Europa League", "season": "2006/07" },
+    { "competition": "UEFA Super Cup", "season": "2006/07" },
+    { "competition": "Supercopa de España", "season": "2007/08" },
+    { "competition": "Copa del Rey", "season": "2009/10" },
+    { "competition": "UEFA Europa League", "season": "2013/14" },
+    { "competition": "UEFA Europa League", "season": "2014/15" },
+    { "competition": "UEFA Europa League", "season": "2015/16" },
+    { "competition": "UEFA Europa League", "season": "2019/20" },
+    { "competition": "UEFA Europa League", "season": "2022/23" },
+    { "competition": "UEFA–CONMEBOL Club Challenge", "season": "2023" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q10329" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hispalis Phoeniciae",
+      "cloneShortName": "PHO",
+      "fictionalId": 149,
+      "foundedSource": "https://www.wikidata.org/wiki/Q10329",
+      "id": 284,
+      "kits": {
+        "away": {
+          "source": "https://www.footyheadlines.com/2026/04/sevilla-26-27-away-kit.html",
+          "sourceRead": "2026-11-07"
+        },
+        "home": {
+          "source": "https://www.footyheadlines.com/2026/04/sevilla-26-27-home-kit.html",
+          "sourceRead": "2026-11-07",
+          "tradition": ["shorts", "socks"]
+        }
+      },
+      "latinCity": "Hispalis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

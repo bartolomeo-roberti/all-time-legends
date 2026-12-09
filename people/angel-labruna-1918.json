@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Ángel Labruna", "given": "Ángel", "family": "Labruna" },
+  "born": "1918",
+  "nationality": "ARG",
+  "appearance": { "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "river-plate-1901", "from": 1968, "to": 1970 },
+      { "teamName": "Rosario Central", "from": 1971, "to": 1972 },
+      { "team": "racing-club-1903", "from": 1973, "to": 1973 },
+      { "team": "talleres-de-cordoba-1913", "from": 1974, "to": 1974 },
+      { "team": "river-plate-1901", "from": 1975, "to": 1981 }
+    ],
+    "honours": [
+      { "team": "river-plate-1901", "competition": "AFA Liga Profesional de Fútbol", "season": "1975" },
+      { "team": "river-plate-1901", "competition": "AFA Liga Profesional de Fútbol", "season": "1977" },
+      { "team": "river-plate-1901", "competition": "AFA Liga Profesional de Fútbol", "season": "1979" },
+      { "team": "river-plate-1901", "competition": "AFA Liga Profesional de Fútbol", "season": "1980" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q251721" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ángel_Labruna" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 356,
+        "sources": [
+          { "reference": "Q251721", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ángel_Labruna", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple Argentine Primera División titles at River Plate and Rosario Central."
+      },
+      "dnaCode": "NBA",
+      "id": 11233,
+      "lookPhotoDate": "1940-09-20",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Angel_Labruna_1940.jpg"
+    }
+  }
+}

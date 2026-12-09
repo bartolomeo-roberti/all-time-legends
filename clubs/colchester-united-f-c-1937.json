@@ -1,0 +1,55 @@
+{
+  "name": "Colchester United F.C.",
+  "fullName": "Colchester United Football Club",
+  "shortName": "COU",
+  "country": "ENG",
+  "founded": "1937",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#fafafa",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#0a0a0a",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FA Trophy", "season": "1991/92" },
+    { "competition": "National League (English football)", "season": "1991/92" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Camulodunum Castrorum",
+      "cloneShortName": "CAM",
+      "fictionalId": 233,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19578",
+      "id": 388,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Colchester_United_F.C.&oldid=1380515659",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Colchester_United_F.C.&oldid=1380515659",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Camulodunum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

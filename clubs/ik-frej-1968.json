@@ -1,0 +1,49 @@
+{
+  "name": "IK Frej",
+  "shortName": "IKF",
+  "country": "SWE",
+  "founded": "1968",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#ffff00",
+        "description": "yellow; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Holmia Borealis",
+      "cloneShortName": "BIS",
+      "fictionalId": 1233,
+      "foundedSource": "https://en.wikipedia.org/w/index.php?title=IK_Frej&oldid=1323410233",
+      "id": 2110,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IK_Frej&oldid=1323410233",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IK_Frej&oldid=1323410233",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Holmia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

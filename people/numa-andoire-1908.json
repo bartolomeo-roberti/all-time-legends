@@ -1,0 +1,39 @@
+{
+  "name": { "known": "Numa Andoire", "given": "Numa", "family": "Andoire" },
+  "born": "1908",
+  "nationality": "FRA",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "FC Antibes", "from": 1945, "to": 1946 },
+      { "team": "nice-1904", "from": 1950, "to": 1952 },
+      { "team": "nice-1904", "from": 1962, "to": 1964 }
+    ],
+    "honours": [
+      { "team": "nice-1904", "competition": "Ligue 1", "season": "1950/51" },
+      { "team": "nice-1904", "competition": "Coupe de France", "season": "1951/52" },
+      { "team": "nice-1904", "competition": "Ligue 1", "season": "1951/52" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q736358" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Numa_Andoire" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 685,
+        "sources": [
+          { "reference": "Q736358", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Numa_Andoire", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two French championships and a Coupe de France with Nice, but had a relatively short top-division coaching career."
+      },
+      "dnaCode": "NUM",
+      "id": 11456,
+      "lookPhotoDate": "1931-10-04",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Numa_Andoire_1931.jpg"
+    }
+  }
+}

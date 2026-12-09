@@ -1,0 +1,149 @@
+{
+  "name": { "known": "del Águila", "given": "Alfredo", "family": "del Águila", "full": "Alfredo del Águila Estrella" },
+  "born": "1935",
+  "nationality": "MEX",
+  "appearance": {
+    "height": 180,
+    "build": "athletic",
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "A well-built midfielder with a focused gaze. His gait was balanced and efficient, suggesting good stamina."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CAM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1961,
+    "mainClub": "toluca-fc-1917",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "A composed central midfielder known for his reliable ball control and passing. He possesses a solid work rate but lacks exceptional attacking or defensive flair.",
+    "careerSummary": "Águila emerged at a lesser-known club before reaching his peak with Club América in 1961. His later career is not documented.",
+    "career": [
+      { "season": "1955/56", "club": "necaxa-1923" },
+      { "season": "1961/62", "club": "toluca-fc-1917" },
+      { "season": "1962/63", "club": "toluca-fc-1917" },
+      { "season": "1965/66", "club": "club-america-1916" },
+      { "season": "1966/67", "club": "club-america-1916" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1956, "to": 1956 },
+      { "team": "MEX", "from": 1957, "to": 1957 },
+      { "team": "MEX", "from": 1958, "to": 1958 },
+      { "team": "MEX", "from": 1959, "to": 1959 },
+      { "team": "MEX", "from": 1960, "to": 1960 },
+      { "team": "MEX", "from": 1961, "to": 1961 },
+      { "team": "MEX", "from": 1962, "to": 1962 },
+      { "team": "MEX", "from": 1963, "to": 1963 },
+      { "team": "MEX", "from": 1964, "to": 1964 },
+      { "team": "MEX", "from": 1965, "to": 1965 },
+      { "team": "MEX", "from": 1966, "to": 1966 },
+      { "team": "MEX", "from": 1967, "to": 1967 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2577398" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "AFU",
+      "hairText": "Black, short and neat",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 1422,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period"],
+        "confidence": "medium",
+        "national": [
+          { "apps": 31, "from": 1956, "goals": 2, "rows": 12, "team": "Mexico", "to": 1967 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "necaxa-1923", "from": 1955, "to": 1956 },
+          { "club": "toluca-fc-1917", "from": 1961, "to": 1963 },
+          { "apps": 158, "club": "club-america-1916", "from": 1965, "goals": 4, "to": 1967 }
+        ]
+      }
+    }
+  }
+}

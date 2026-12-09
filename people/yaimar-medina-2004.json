@@ -1,0 +1,145 @@
+{
+  "name": { "known": "Yaimar Medina", "given": "Yaimar", "family": "Medina", "full": "Yaimar Abel Medina Ortiz" },
+  "born": "2004",
+  "nationality": "ECU",
+  "appearance": { "height": 178, "hairStyle": "curls", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "k-r-c-genk-1923",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Central defender known for his composure and tactical awareness; a promising talent in Ecuadorian football in the 2020s.",
+    "careerSummary": "Emerged at Caracas FC; peak at Deportivo Táchira (2020s); rising Venezuelan defensive talent.",
+    "career": [
+      { "season": "2021", "clubName": "Independiente Juniors", "apps": 1, "goals": 0 },
+      { "season": "2022", "clubName": "Independiente del Valle", "apps": 5, "goals": 0 },
+      { "season": "2023", "clubName": "Independiente del Valle", "apps": 18, "goals": 1 },
+      { "season": "2024/25", "club": "k-r-c-genk-1923", "apps": 3, "goals": 0 },
+      { "season": "2024", "clubName": "Independiente del Valle", "apps": 25, "goals": 5 },
+      { "season": "2025/26", "club": "k-r-c-genk-1923", "apps": 23, "goals": 0 },
+      { "season": "2026/27", "club": "k-r-c-genk-1923", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ECU", "from": 2024, "to": 2024, "caps": 1, "goals": 0 },
+      { "team": "ECU", "from": 2025, "to": 2025, "caps": 3, "goals": 0 },
+      { "team": "ECU", "from": 2026, "to": 2026, "caps": 3, "goals": 0 }
+    ],
+    "awards": [
+      { "name": "Serie A", "season": "2021" },
+      { "name": "Copa Ecuador", "season": "2022" },
+      { "name": "Copa Sudamericana", "season": "2022" },
+      { "name": "Supercopa Ecuador", "season": "2023" },
+      { "name": "Recopa Sudamericana", "season": "2023" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q116235098" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "YIM",
+      "id": 8637,
+      "lookPhotoDate": "2026-06-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Yaimar_Medina_Cote_D%27Ivoire_v_Ecuador_14_June_2026-36_(cropped).jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Independiente del Valle" },
+          { "source": "wikipedia", "team": "Independiente del Valle" },
+          { "source": "wikipedia", "team": "Independiente del Valle" },
+          { "source": "wikipedia", "team": "Independiente del Valle" },
+          { "source": "wikipedia", "team": "Independiente del Valle" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 3, "team": "Ecuador" }
+        ],
+        "palmares": [
+          { "competition": "Copa Sudamericana", "count": 1 }
+        ],
+        "stays": [
+          { "club": "k-r-c-genk-1923", "from": 2025 }
+        ]
+      }
+    }
+  }
+}

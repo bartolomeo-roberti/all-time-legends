@@ -1,0 +1,54 @@
+{
+  "name": "FBC Melgar",
+  "fullName": "Foot Ball Club Melgar",
+  "shortName": "FBC",
+  "country": "PER",
+  "founded": "1915",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0013",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga 1 (Peru)", "season": "2015" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Arequipa Ignis",
+      "cloneShortName": "RQP",
+      "fictionalId": 748,
+      "foundedSource": "https://www.wikidata.org/wiki/Q602542",
+      "id": 1129,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FBC_Melgar&oldid=1384614457",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FBC_Melgar&oldid=1384614457",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Arequipa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

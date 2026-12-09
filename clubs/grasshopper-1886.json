@@ -1,0 +1,91 @@
+{
+  "name": "Grasshopper",
+  "fullName": "Grasshopper Club Zürich",
+  "shortName": "GCZ",
+  "country": "SUI",
+  "founded": "1886",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "halves",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue and white halves, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000040",
+        "pattern": "plain",
+        "trim": "#bdd8ef",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "navy, light blue trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss Cup", "season": "1925/26" },
+    { "competition": "Swiss Cup", "season": "1926/27" },
+    { "competition": "Swiss Super League", "season": "1926/27" },
+    { "competition": "Swiss Super League", "season": "1927/28" },
+    { "competition": "Swiss Super League", "season": "1930/31" },
+    { "competition": "Swiss Cup", "season": "1931/32" },
+    { "competition": "Swiss Cup", "season": "1933/34" },
+    { "competition": "Swiss Cup", "season": "1936/37" },
+    { "competition": "Swiss Super League", "season": "1936/37" },
+    { "competition": "Swiss Cup", "season": "1937/38" },
+    { "competition": "Swiss Super League", "season": "1938/39" },
+    { "competition": "Swiss Cup", "season": "1939/40" },
+    { "competition": "Swiss Cup", "season": "1940/41" },
+    { "competition": "Swiss Super League", "season": "1941/42" },
+    { "competition": "Swiss Super League", "season": "1942/43" },
+    { "competition": "Swiss Super League", "season": "1944/45" },
+    { "competition": "Swiss Super League", "season": "1970/71" },
+    { "competition": "Swiss League Cup", "season": "1974/75" },
+    { "competition": "Swiss Super League", "season": "1981/82" },
+    { "competition": "Swiss Cup", "season": "1982/83" },
+    { "competition": "Swiss Super League", "season": "1982/83" },
+    { "competition": "Swiss Super League", "season": "1983/84" },
+    { "competition": "Swiss Cup", "season": "1987/88" },
+    { "competition": "Swiss Cup", "season": "1988/89" },
+    { "competition": "Swiss Cup", "season": "1989/90" },
+    { "competition": "Swiss Super Cup", "season": "1989/90" },
+    { "competition": "Swiss Super League", "season": "1989/90" },
+    { "competition": "Swiss Super League", "season": "1990/91" },
+    { "competition": "Swiss Cup", "season": "1993/94" },
+    { "competition": "Swiss Super League", "season": "1994/95" },
+    { "competition": "Swiss Super League", "season": "1995/96" },
+    { "competition": "Swiss Super League", "season": "1997/98" },
+    { "competition": "Swiss Super League", "season": "2000/01" },
+    { "competition": "Swiss Super League", "season": "2002/03" },
+    { "competition": "Swiss Cup", "season": "2012/13" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q201360" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Turicum Fulgidum",
+      "cloneShortName": "TAF",
+      "fictionalId": 100,
+      "foundedSource": "https://www.wikidata.org/wiki/Q201360",
+      "id": 198,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Grasshopper_Club_Zurich&oldid=1384515901",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Grasshopper_Club_Zurich&oldid=1384515901",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Turicum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

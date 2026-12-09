@@ -1,0 +1,59 @@
+{
+  "name": "Coventry City F.C.",
+  "fullName": "Coventry City Football Club",
+  "shortName": "COV",
+  "country": "ENG",
+  "founded": "1883",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#65b6e3",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#2a8bd6",
+        "shorts": "#62b5e5",
+        "socks": "#62b5e5",
+        "description": "sky blue and white vertical stripes, turquoise trim; sky blue shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#f5f3f1",
+        "pattern": "plain",
+        "trim": "#f5f3f1",
+        "shorts": "#f5f3f1",
+        "socks": "#f5f3f1",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FA Cup", "season": "1986/87" },
+    { "competition": "EFL Trophy", "season": "2016/17" },
+    { "competition": "EFL Championship", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19580" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Coventria Textoria",
+      "cloneShortName": "CVN",
+      "fictionalId": 418,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19580",
+      "id": 653,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Coventry_City_F.C.&oldid=1383033754",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Coventry_City_F.C.&oldid=1383033754",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Coventria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

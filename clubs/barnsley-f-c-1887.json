@@ -1,0 +1,56 @@
+{
+  "name": "Barnsley F.C.",
+  "shortName": "BAC",
+  "country": "ENG",
+  "founded": "1887",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#dfdfdf",
+        "pattern": "plain",
+        "trim": "#d6d6d6",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "cream, light grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL Trophy", "season": "2015/16" },
+    { "competition": "EFL League One play-offs", "season": "2016" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19442" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barnsleia Carbonaria",
+      "cloneShortName": "CIA",
+      "fictionalId": 496,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19442",
+      "id": 755,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Barnsley_F.C.&oldid=1383467832",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Barnsley_F.C.&oldid=1383467832",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barnsleia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

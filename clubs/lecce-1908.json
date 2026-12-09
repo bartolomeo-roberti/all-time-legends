@@ -1,0 +1,58 @@
+{
+  "name": "Lecce",
+  "fullName": "Unione Sportiva Lecce",
+  "shortName": "LCE",
+  "country": "ITA",
+  "founded": "1908",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-saltire", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#000055",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "yellow and red vertical stripes, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, yellow trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1987/88" },
+    { "competition": "Serie B", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q13391" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lupiae Salentinae",
+      "cloneShortName": "SAL",
+      "fictionalId": 183,
+      "foundedSource": "https://www.wikidata.org/wiki/Q13391",
+      "id": 327,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Lecce&oldid=1384110187",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Lecce&oldid=1384110187",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lupiae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

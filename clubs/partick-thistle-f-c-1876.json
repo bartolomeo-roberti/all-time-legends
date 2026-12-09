@@ -1,0 +1,42 @@
+{
+  "name": "Partick Thistle F.C.",
+  "fullName": "Partick Thistle Football Club",
+  "shortName": "PCK",
+  "country": "SCO",
+  "founded": "1876",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "quarterly", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffff00",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red and yellow vertical stripes, black trim; black shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Scottish Football League First Division", "season": "1975/76" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Glasgovia Vitellina",
+      "cloneShortName": "VTL",
+      "fictionalId": 769,
+      "foundedSource": "https://www.wikidata.org/wiki/Q822722",
+      "id": 1162,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Partick_Thistle_F.C.&oldid=1384157918",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Glasgovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

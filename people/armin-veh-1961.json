@@ -1,0 +1,45 @@
+{
+  "name": { "known": "Armin Veh", "given": "Armin", "family": "Veh" },
+  "born": "1961",
+  "nationality": "GER",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "fc-augsburg-1907", "from": 1990, "to": 1995 },
+      { "team": "spvgg-greuther-furth-1903", "from": 1996, "to": 1997 },
+      { "teamName": "SSV Reutlingen", "from": 1998, "to": 2001 },
+      { "team": "f-c-hansa-rostock-1965", "from": 2002, "to": 2003 },
+      { "team": "fc-augsburg-1907", "from": 2003, "to": 2004 },
+      { "team": "vfb-stuttgart-1893", "from": 2006, "to": 2008 },
+      { "team": "vfl-wolfsburg-1945", "from": 2009, "to": 2010 },
+      { "team": "hamburger-sv-1887", "from": 2010, "to": 2011 },
+      { "team": "eintracht-frankfurt-1899", "from": 2011, "to": 2014 },
+      { "team": "vfb-stuttgart-1893", "from": 2014, "to": 2014 },
+      { "team": "eintracht-frankfurt-1899", "from": 2015, "to": 2016 }
+    ],
+    "honours": [
+      { "team": "vfb-stuttgart-1893", "competition": "Bundesliga", "season": "2006/07" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q61392" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Armin_Veh" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 619,
+        "sources": [
+          { "reference": "Q61392", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Armin_Veh", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Bundesliga with VfB Stuttgart in 2006/07 and had a long top-division career in Germany."
+      },
+      "dnaCode": "IEH",
+      "id": 11407,
+      "lookPhotoDate": "2012-04-07",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Armin_Veh_2012_2.jpg"
+    }
+  }
+}

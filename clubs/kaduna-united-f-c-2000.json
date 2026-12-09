@@ -1,0 +1,53 @@
+{
+  "name": "Kaduna United F.C.",
+  "fullName": "Kaduna United Football Club",
+  "shortName": "KAD",
+  "country": "NGA",
+  "founded": "2000",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Nigeria Federation Cup", "season": "2010" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caduna Aurea",
+      "cloneShortName": "CDN",
+      "fictionalId": 1636,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2201074",
+      "id": 2535,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kaduna_United_F.C.&oldid=1369220987",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kaduna_United_F.C.&oldid=1369220987",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caduna",
+      "latinCitySource": "latinized"
+    }
+  }
+}

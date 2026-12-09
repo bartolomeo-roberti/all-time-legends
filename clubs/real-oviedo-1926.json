@@ -1,0 +1,56 @@
+{
+  "name": "Real Oviedo",
+  "shortName": "OVI",
+  "country": "ESP",
+  "founded": "1926",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000dd",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000dd",
+        "description": "blue, white trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#dddddd",
+        "pattern": "plain",
+        "trim": "#0000dd",
+        "shorts": "#d0d0d0",
+        "socks": "#d0d0d0",
+        "description": "cream, blue trim; light grey shorts, light grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División B", "season": "2014/15" },
+    { "competition": "La Liga play-offs", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q271574" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ovetum Silentii",
+      "cloneShortName": "OVE",
+      "fictionalId": 432,
+      "foundedSource": "https://www.wikidata.org/wiki/Q271574",
+      "id": 670,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Oviedo&oldid=1384702876",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Oviedo&oldid=1384702876",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ovetum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

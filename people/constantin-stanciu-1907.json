@@ -1,0 +1,157 @@
+{
+  "name": { "known": "Constantin Stanciu", "given": "Constantin", "family": "Stanciu", "full": "Constantin Stanciu" },
+  "born": "1907",
+  "nationality": "ROU",
+  "appearance": { "height": 177, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1937,
+    "mainClub": "fc-ploiesti-1924",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "CFW (1930s) known for technical dribbling; creative playmaker with elegant ball control.",
+    "careerSummary": "Emerged at Venus București; peak at Ripensia Timișoara (1930s); interwar Romanian football icon.",
+    "career": [
+      { "season": "1923/24", "club": "venus-bucuresti-1914" },
+      { "season": "1924/25", "club": "venus-bucuresti-1914" },
+      { "season": "1925/26", "club": "venus-bucuresti-1914" },
+      { "season": "1926/27", "club": "venus-bucuresti-1914" },
+      { "season": "1927/28", "club": "venus-bucuresti-1914" },
+      { "season": "1928/29", "club": "venus-bucuresti-1914" },
+      { "season": "1929/30", "club": "venus-bucuresti-1914" },
+      { "season": "1930/31", "club": "venus-bucuresti-1914" },
+      { "season": "1931/32", "club": "venus-bucuresti-1914" },
+      { "season": "1932/33", "club": "venus-bucuresti-1914" },
+      { "season": "1933/34", "club": "venus-bucuresti-1914" },
+      { "season": "1934/35", "club": "venus-bucuresti-1914" },
+      { "season": "1935/36", "club": "fc-ploiesti-1924" },
+      { "season": "1936/37", "club": "fc-ploiesti-1924" },
+      { "season": "1937/38", "club": "fc-ploiesti-1924" },
+      { "season": "1938/39", "club": "fc-ploiesti-1924" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1929, "to": 1929 },
+      { "team": "ROU", "from": 1930, "to": 1930 },
+      { "team": "ROU", "from": 1931, "to": 1931 }
+    ],
+    "honours": [
+      { "team": "venus-bucuresti-1914", "competition": "Liga I", "season": "1928/29" },
+      { "team": "venus-bucuresti-1914", "competition": "Liga I", "season": "1931/32" },
+      { "team": "venus-bucuresti-1914", "competition": "Liga I", "season": "1933/34" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q509109" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "SNU",
+      "id": 5348,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 8, "from": 1929, "goals": 4, "rows": 3, "team": "Romania", "to": 1931 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "venus-bucuresti-1914", "from": 1923, "to": 1927 },
+          { "apps": 62, "club": "venus-bucuresti-1914", "from": 1927, "goals": 4, "to": 1935 },
+          { "apps": 22, "club": "fc-ploiesti-1924", "from": 1935, "goals": 2, "to": 1939 }
+        ]
+      }
+    }
+  }
+}

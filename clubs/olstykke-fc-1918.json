@@ -1,0 +1,49 @@
+{
+  "name": "Ølstykke FC",
+  "shortName": "OLS",
+  "country": "DEN",
+  "founded": "1918",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffd700",
+        "pattern": "plain",
+        "trim": "#ffd700",
+        "shorts": "#0000cc",
+        "socks": "#ffd700",
+        "description": "yellow; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Egedalum Agricolarum",
+      "cloneShortName": "AGM",
+      "fictionalId": 1043,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2660060",
+      "id": 1908,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%98lstykke_FC&oldid=1382993908",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%98lstykke_FC&oldid=1382993908",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Egedalum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

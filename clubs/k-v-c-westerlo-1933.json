@@ -1,0 +1,55 @@
+{
+  "name": "K.V.C. Westerlo",
+  "fullName": "Koninklijke Voetbalclub Westerlo",
+  "shortName": "KVC",
+  "country": "BEL",
+  "founded": "1933",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdd00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#0000ff",
+        "socks": "#ffff00",
+        "description": "yellow; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000055",
+        "pattern": "plain",
+        "trim": "#000033",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "navy, black trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Belgian Cup", "season": "2000/01" },
+    { "competition": "Belgian Second Division", "season": "2013/14" },
+    { "competition": "Challenger Pro League", "season": "2021/22" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vesterlum Camporum",
+      "cloneShortName": "VST",
+      "fictionalId": 1358,
+      "foundedSource": "https://www.wikidata.org/wiki/Q849544",
+      "id": 2235,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KVC_Westerlo&oldid=1378101934",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KVC_Westerlo&oldid=1378101934",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vesterlum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

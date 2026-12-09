@@ -1,0 +1,65 @@
+{
+  "name": { "known": "Vítor Pereira", "given": "Vítor", "family": "Pereira" },
+  "born": "1968",
+  "nationality": "POR",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "full", "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "characteristics": { "reading": 2 },
+    "spells": [
+      { "teamName": "Padroense (juniors)", "from": 2002, "to": 2003 },
+      { "team": "porto-1893", "from": 2003, "to": 2004 },
+      { "team": "a-d-sanjoanense-1924", "from": 2004, "to": 2005 },
+      { "teamName": "Espinho", "from": 2005, "to": 2007 },
+      { "team": "porto-1893", "from": 2007, "to": 2008 },
+      { "teamName": "Santa Clara", "from": 2008, "to": 2010 },
+      { "team": "porto-1893", "from": 2011, "to": 2013 },
+      { "team": "al-ahli-sc-1937", "from": 2013, "to": 2014 },
+      { "team": "olympiacos-f-c-1925", "from": 2015, "to": 2015 },
+      { "team": "fenerbahce-istanbul-1907", "from": 2015, "to": 2016 },
+      { "team": "tsv-1860-munchen-1860", "from": 2017, "to": 2017 },
+      { "teamName": "Shanghai SIPG", "from": 2017, "to": 2020 },
+      { "team": "fenerbahce-istanbul-1907", "from": 2021, "to": 2021 },
+      { "team": "corinthians-1910", "from": 2022, "to": 2022 },
+      { "team": "flamengo-1895", "from": 2023, "to": 2023 },
+      { "teamName": "Al Shabab", "from": 2024, "to": 2024 },
+      { "team": "wolves-1877", "from": 2024, "to": 2025 },
+      { "team": "nottingham-forest-1865", "from": 2026, "to": 2026 }
+    ],
+    "honours": [
+      { "team": "porto-1893", "competition": "Primeira Liga", "season": "2011/12" },
+      { "team": "porto-1893", "competition": "Supertaça Cândido de Oliveira", "season": "2011/12" },
+      { "team": "porto-1893", "competition": "Primeira Liga", "season": "2012/13" },
+      { "team": "porto-1893", "competition": "Supertaça Cândido de Oliveira", "season": "2012/13" },
+      { "team": "olympiacos-f-c-1925", "competition": "Greek Football Cup", "season": "2014/15" },
+      { "team": "olympiacos-f-c-1925", "competition": "Super League Greece", "season": "2014/15" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q556610" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Vítor_Pereira_(footballer,_born_1968)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "reading",
+            "quote": "Metodico ed esperto di tattica, ha passato due anni nelle Azzorre con il Santa Clara in seconda divisione, ottenendo un terzo e un quarto posto nel 2008-2009 e nel 2009-2010.",
+            "source": "https://it.wikipedia.org/wiki/V%C3%ADtor_Pereira"
+          }
+        ],
+        "id": 595,
+        "sources": [
+          { "reference": "Q556610", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Vítor_Pereira_(footballer,_born_1968)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with spells at clubs like Porto, Olympiacos, and Shanghai SIPG, but no major titles as head coach."
+      },
+      "dnaCode": "VIP",
+      "id": 11389,
+      "lookPhotoDate": "2016",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Fener_train_2016_(1).jpg"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Śląsk Wrocław",
+  "fullName": "WKS Śląsk Wrocław",
+  "shortName": "SLW",
+  "country": "POL",
+  "founded": "1947",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#005000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#005000",
+        "socks": "#005000",
+        "description": "dark green, white trim; dark green shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#eeeeee",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "I liga", "season": "1963/64" },
+    { "competition": "Polish Cup", "season": "1975/76" },
+    { "competition": "Ekstraklasa", "season": "1976/77" },
+    { "competition": "Polish Cup", "season": "1986/87" },
+    { "competition": "Polish Super Cup", "season": "1987" },
+    { "competition": "Ekstraklasa Cup", "season": "2008/09" },
+    { "competition": "Ekstraklasa", "season": "2011/12" },
+    { "competition": "Polish Super Cup", "season": "2012/13" },
+    { "competition": "III liga", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q328655" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vratislavia Veneta",
+      "cloneShortName": "VTA",
+      "fictionalId": 1012,
+      "foundedSource": "https://www.wikidata.org/wiki/Q328655",
+      "id": 1868,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C5%9Al%C4%85sk_Wroc%C5%82aw&oldid=1383793426",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts", "socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C5%9Al%C4%85sk_Wroc%C5%82aw&oldid=1383793426",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vratislavia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

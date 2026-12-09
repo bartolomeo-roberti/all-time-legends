@@ -1,0 +1,55 @@
+{
+  "name": "Portland Timbers",
+  "shortName": "POD",
+  "country": "USA",
+  "founded": "2009",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0a4042",
+        "pattern": "plain",
+        "trim": "#0a4042",
+        "shorts": "#0a4042",
+        "socks": "#0a4042",
+        "description": "dark green; dark green shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#d9d7b6",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#dfddba",
+        "description": "cream, white trim; white shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "North American Soccer League", "season": "1975" },
+    { "competition": "MLS Cup", "season": "2015" },
+    { "competition": "Western Conference (MLS)", "season": "2015" },
+    { "competition": "MLS is Back Tournament", "season": "2020" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Portlandia Arboris",
+      "cloneShortName": "PAB",
+      "fictionalId": 774,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1031200",
+      "id": 1172,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Portland_Timbers&oldid=1384732448",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Portland_Timbers&oldid=1384732448",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Portlandia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

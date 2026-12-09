@@ -1,0 +1,56 @@
+{
+  "name": { "known": "Leonardo Jardim", "given": "Leonardo", "family": "Jardim" },
+  "born": "1974",
+  "nationality": "POR",
+  "appearance": { "hairStyle": "shaved", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Santacruzense (youth)", "from": 1996, "to": 1997 },
+      { "teamName": "Camacha", "from": 2003, "to": 2008 },
+      { "teamName": "Chaves", "from": 2008, "to": 2009 },
+      { "teamName": "Beira-Mar", "from": 2009, "to": 2011 },
+      { "team": "s-c-braga-1921", "from": 2011, "to": 2012 },
+      { "team": "olympiacos-f-c-1925", "from": 2012, "to": 2013 },
+      { "team": "sporting-cp-1906", "from": 2013, "to": 2014 },
+      { "team": "monaco-1924", "from": 2014, "to": 2018 },
+      { "team": "monaco-1924", "from": 2019, "to": 2019 },
+      { "team": "al-hilal-club-1957", "from": 2021, "to": 2022 },
+      { "team": "shabab-alahli-dubai-club-1958", "from": 2022, "to": 2023 },
+      { "teamName": "Al-Rayyan", "from": 2023, "to": 2024 },
+      { "team": "al-ain-fc-1968", "from": 2024, "to": 2025 },
+      { "team": "cruzeiro-1921", "from": 2025, "to": 2025 },
+      { "team": "flamengo-1895", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "olympiacos-f-c-1925", "competition": "Greek Football Cup", "season": "2012/13" },
+      { "team": "olympiacos-f-c-1925", "competition": "Super League Greece", "season": "2012/13" },
+      { "team": "monaco-1924", "competition": "Ligue 1", "season": "2016/17" },
+      { "team": "al-hilal-club-1957", "competition": "AFC Champions League Elite", "season": "2021" },
+      { "team": "al-hilal-club-1957", "competition": "Saudi Pro League", "season": "2021/22" },
+      { "team": "al-hilal-club-1957", "competition": "Saudi Super Cup", "season": "2021/22" },
+      { "team": "shabab-alahli-dubai-club-1958", "competition": "UAE Pro League", "season": "2022/23" },
+      { "team": "flamengo-1895", "competition": "Campeonato Carioca", "season": "2026" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2162382" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Leonardo_Jardim" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 321,
+        "sources": [
+          { "reference": "Q2162382", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Leonardo_Jardim", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles in Portugal, Greece, France, Saudi Arabia, and the UAE, including Ligue 1 with Monaco and the AFC Champions League with Al Hilal."
+      },
+      "dnaCode": "LNJ",
+      "id": 11210,
+      "lookPhotoDate": "2017-04-25",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Leonardo_Jardim_sous_les_couleurs_de_l%27AS_Monaco_en_2017.jpg"
+    }
+  }
+}

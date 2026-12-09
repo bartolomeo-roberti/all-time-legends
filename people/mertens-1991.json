@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Mertens", "given": "Gregory", "family": "Mertens", "full": "Gregory Mertens" },
+  "born": "1991",
+  "nationality": "BEL",
+  "appearance": { "height": 190, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2015,
+    "mainClub": "k-s-c-lokeren-oost-vlaanderen-1923",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "Modern ball-playing defender known for composure and progressive passing from the back.",
+    "careerSummary": "Emerged at KV Mechelen; peak at Club Brugge (2010-14); solid defender in Belgian football.",
+    "career": [
+      { "season": "2010/11", "club": "kaa-gent-1964", "apps": 0, "goals": 0 },
+      { "season": "2011/12", "club": "cercle-brugge-k-s-v-1899" },
+      { "season": "2012/13", "club": "cercle-brugge-k-s-v-1899" },
+      { "season": "2013/14", "club": "cercle-brugge-k-s-v-1899" },
+      { "season": "2014/15", "club": "k-s-c-lokeren-oost-vlaanderen-1923" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "squad": "U19", "from": 2009, "to": 2009 },
+      { "team": "BEL", "squad": "U19", "from": 2010, "to": 2010 },
+      { "team": "BEL", "squad": "U21", "from": 2011, "to": 2011 }
+    ],
+    "honours": [
+      { "team": "k-s-c-lokeren-oost-vlaanderen-1923", "competition": "Belgian Cup", "season": "2013/14" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2018066" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MTE",
+      "id": 5434,
+      "player": {
+        "careerSources": ["sonar", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 5, "from": 2009, "goals": 1, "rows": 2, "team": "Belgium U19", "to": 2010 },
+          { "apps": 7, "from": 2011, "goals": 1, "rows": 1, "team": "Belgium U21", "to": 2011 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 0, "club": "kaa-gent-1964", "from": 2010, "goals": 0, "to": 2011 },
+          { "apps": 73, "club": "cercle-brugge-k-s-v-1899", "from": 2011, "goals": 5, "to": 2014 },
+          { "apps": 28, "club": "k-s-c-lokeren-oost-vlaanderen-1923", "from": 2014, "goals": 0, "to": 2015 }
+        ]
+      }
+    }
+  }
+}

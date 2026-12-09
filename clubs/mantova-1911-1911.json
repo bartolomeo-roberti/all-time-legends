@@ -1,0 +1,50 @@
+{
+  "name": "Mantova 1911",
+  "fullName": "Associazione Calcio Mantova 1911",
+  "shortName": "MVA",
+  "country": "ITA",
+  "founded": "1911",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#fefeff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mantua Virgiliana",
+      "cloneShortName": "VIR",
+      "fictionalId": 782,
+      "foundedSource": "https://www.wikidata.org/wiki/Q430993",
+      "id": 1183,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Mantova_1911&oldid=1384701507",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Mantova_1911&oldid=1384701507",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mantua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

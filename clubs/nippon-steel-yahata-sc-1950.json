@@ -1,0 +1,53 @@
+{
+  "name": "Nippon Steel Yahata SC",
+  "fullName": "Nippon Steel Yahata Soccer Club",
+  "shortName": "NSY",
+  "country": "JPN",
+  "founded": "1950",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#b3424a",
+        "pattern": "plain",
+        "trim": "#b3424a",
+        "shorts": "#ffffff",
+        "socks": "#b3424a",
+        "description": "brown; white shorts, brown socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q3877282" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Citaciushum Ferri",
+      "cloneShortName": "CIT",
+      "fictionalId": 1415,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3877282",
+      "id": 2301,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Nippon_Steel_Yawata_SC&oldid=1370416700",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Nippon_Steel_Yawata_SC&oldid=1370416700",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Citaciushum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

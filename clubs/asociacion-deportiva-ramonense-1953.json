@@ -1,0 +1,49 @@
+{
+  "name": "Asociación Deportiva Ramonense",
+  "shortName": "ADR",
+  "country": "CRC",
+  "founded": "1953",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanramonum Montium",
+      "cloneShortName": "SNR",
+      "fictionalId": 1384,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2321569",
+      "id": 2262,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Asociaci%C3%B3n_Deportiva_Ramonense&oldid=1329756277",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Asociaci%C3%B3n_Deportiva_Ramonense&oldid=1329756277",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanramonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

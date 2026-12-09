@@ -1,0 +1,58 @@
+{
+  "name": "FK Željezničar Sarajevo",
+  "shortName": "ZES",
+  "country": "BIH",
+  "founded": "1921",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0033cc",
+        "trim": "#daad31",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white and blue vertical stripes, gold trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#001842",
+        "pattern": "plain",
+        "trim": "#87cefa",
+        "shorts": "#87cefa",
+        "socks": "#87cefa",
+        "description": "navy, sky blue trim; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Yugoslav Second League", "season": "1956/57" },
+    { "competition": "Yugoslav Second League", "season": "1961/62" },
+    { "competition": "Yugoslav First League", "season": "1971/72" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q219929" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Seraium Fonticuli",
+      "cloneShortName": "FOI",
+      "fictionalId": 1757,
+      "foundedSource": "https://www.wikidata.org/wiki/Q219929",
+      "id": 2692,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_%C5%BDeljezni%C4%8Dar_Sarajevo&oldid=1382699691",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_%C5%BDeljezni%C4%8Dar_Sarajevo&oldid=1382699691",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Seraium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

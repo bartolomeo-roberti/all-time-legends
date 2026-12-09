@@ -1,0 +1,61 @@
+{
+  "name": "Ferro Carril Oeste",
+  "fullName": "Club Ferro Carril Oeste",
+  "shortName": "FCO",
+  "country": "ARG",
+  "founded": "1904",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#004000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#004000",
+        "socks": "#004000",
+        "description": "dark green, white trim; dark green shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#00ffbf",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "turquoise and white hoops, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Primera B Metropolitana", "season": "1958" },
+    { "competition": "Primera B Metropolitana", "season": "1978" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1982" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1984" },
+    { "competition": "Campeonato Brasileiro Série C", "season": "2012" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q910444" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bonaeropolis Pacis",
+      "cloneShortName": "BAW",
+      "fictionalId": 456,
+      "foundedSource": "https://www.wikidata.org/wiki/Q910444",
+      "id": 702,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ferro_Carril_Oeste&oldid=1383467208",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ferro_Carril_Oeste&oldid=1383467208",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bonaeropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

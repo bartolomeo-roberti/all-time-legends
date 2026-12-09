@@ -1,0 +1,40 @@
+{
+  "name": "Avignon Foot 84",
+  "shortName": "AVI",
+  "country": "FRA",
+  "founded": "1931",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q790969" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Avennio Papalis",
+      "cloneShortName": "PPL",
+      "fictionalId": 1213,
+      "foundedSource": "https://www.wikidata.org/wiki/Q790969",
+      "id": 2089,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Avignonnais&oldid=1341891573",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Avennio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

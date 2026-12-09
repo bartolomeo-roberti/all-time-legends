@@ -1,0 +1,142 @@
+{
+  "name": { "known": "Jairo Arias", "given": "Jairo", "family": "Arias", "full": "Jairo Arias Serna" },
+  "born": "1938",
+  "nationality": "COL",
+  "appearance": { "height": 176, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1963,
+    "mainClub": "once-caldas-1947",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Post-war inside forward with lethal finishing; spearheaded Colombia's early counterattacking football.",
+    "careerSummary": "Emerged at Deportivo Cali; peak at Millonarios (1950s); prolific scorer in Colombian football.",
+    "career": [
+      { "season": "1957", "club": "atletico-nacional-1947" },
+      { "season": "1958", "club": "atletico-nacional-1947" },
+      { "season": "1959", "club": "atletico-nacional-1947" },
+      { "season": "1960", "clubName": "Independiente Santa Fe", "apps": 15, "goals": 2 },
+      { "season": "1961", "club": "atletico-nacional-1947" },
+      { "season": "1962", "club": "atletico-nacional-1947" },
+      { "season": "1963", "club": "once-caldas-1947" },
+      { "season": "1964", "club": "once-caldas-1947" },
+      { "season": "1964", "club": "union-magdalena-1953", "apps": 21, "goals": 0 },
+      { "season": "1965", "club": "once-caldas-1947", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 1962, "to": 1962 },
+      { "team": "COL", "from": 1963, "to": 1963 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3806204" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JAI",
+      "id": 7024,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 4, "from": 1962, "goals": 0, "rows": 2, "team": "Colombia", "to": 1963 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 82, "club": "atletico-nacional-1947", "from": 1957, "goals": 21, "to": 1959 },
+          { "apps": 15, "clubName": "Independiente Santa Fe", "from": 1960, "goals": 2, "to": 1960 },
+          { "apps": 72, "club": "atletico-nacional-1947", "from": 1961, "goals": 14, "to": 1962 },
+          { "apps": 57, "club": "once-caldas-1947", "from": 1963, "goals": 4, "to": 1964 },
+          { "apps": 21, "club": "union-magdalena-1953", "from": 1964, "goals": 0, "to": 1964 },
+          { "apps": 1, "club": "once-caldas-1947", "from": 1965, "goals": 0, "to": 1965 }
+        ]
+      }
+    }
+  }
+}

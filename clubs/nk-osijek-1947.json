@@ -1,0 +1,62 @@
+{
+  "name": "NK Osijek",
+  "fullName": "Nogometni Klub Osijek",
+  "shortName": "OSI",
+  "country": "CRO",
+  "founded": "1947",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "blue and white hoops, white trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000044",
+        "pattern": "plain",
+        "trim": "#000044",
+        "shorts": "#000044",
+        "socks": "#000044",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Yugoslav Second League", "season": "1969/70" },
+    { "competition": "Yugoslav Second League", "season": "1972/73" },
+    { "competition": "Yugoslav Second League", "season": "1976/77" },
+    { "competition": "Croatian Football Cup", "season": "1998/99" },
+    { "competition": "First League of Herzeg-Bosnia", "season": "1999/00" },
+    { "competition": "Croatian Football League", "season": "2001/02" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q738876" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mursa Fluvialis",
+      "cloneShortName": "MSA",
+      "fictionalId": 246,
+      "foundedSource": "https://www.wikidata.org/wiki/Q738876",
+      "id": 406,
+      "kits": {
+        "away": {
+          "source": "https://hr.wikipedia.org/w/index.php?title=NK_Osijek&oldid=7624046",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://hr.wikipedia.org/w/index.php?title=NK_Osijek&oldid=7624046",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mursa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "name": { "known": "Günar", "given": "Nedim", "family": "Günar", "full": "Nedim Günar" },
+  "born": "1932",
+  "nationality": "TUR",
+  "appearance": {
+    "height": 167,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1960,
+    "mainClub": "fenerbahce-istanbul-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Turkish 1950s stopper known for uncompromising tackles; man-marking dominance in a physical era.",
+    "careerSummary": "Emerged at Galatasaray; defensive anchor (1950s); key figure in early Turkish league history.",
+    "career": [
+      { "season": "1948/49", "club": "fenerbahce-istanbul-1907" },
+      { "season": "1949/50", "club": "fenerbahce-istanbul-1907" },
+      { "season": "1950/51", "club": "fenerbahce-istanbul-1907" },
+      { "season": "1951/52", "club": "fenerbahce-istanbul-1907" },
+      { "season": "1952/53", "club": "fenerbahce-istanbul-1907" },
+      { "season": "1953/54", "club": "fenerbahce-istanbul-1907" },
+      { "season": "1954/55", "club": "fenerbahce-istanbul-1907" },
+      { "season": "1955/56", "club": "fenerbahce-istanbul-1907" },
+      { "season": "1956/57", "club": "fenerbahce-istanbul-1907" },
+      { "season": "1957/58", "club": "fenerbahce-istanbul-1907" },
+      { "season": "1958/59", "club": "fenerbahce-istanbul-1907" },
+      { "season": "1959/60", "club": "fenerbahce-istanbul-1907" },
+      { "season": "1960/61", "club": "fenerbahce-istanbul-1907" },
+      { "season": "1961/62", "clubName": "Vefa SC", "apps": 22, "goals": 1 },
+      { "season": "1962/63", "club": "fenerbahce-istanbul-1907", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 1954, "to": 1954 },
+      { "team": "TUR", "from": 1955, "to": 1955 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2480100" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "NUR",
+      "id": 7275,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 2, "from": 1954, "goals": 0, "rows": 2, "team": "Turkey", "to": 1955 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 146, "club": "fenerbahce-istanbul-1907", "from": 1948, "goals": 1, "to": 1961 },
+          { "apps": 22, "clubName": "Vefa SC", "from": 1961, "goals": 1, "to": 1962 },
+          { "apps": 3, "club": "fenerbahce-istanbul-1907", "from": 1962, "goals": 0, "to": 1963 }
+        ]
+      }
+    }
+  }
+}

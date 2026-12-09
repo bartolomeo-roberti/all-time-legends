@@ -1,0 +1,37 @@
+{
+  "name": "Ikast FS",
+  "shortName": "IKA",
+  "country": "DEN",
+  "founded": "1935",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0099ff",
+        "pattern": "plain",
+        "trim": "#0099ff",
+        "shorts": "#000000",
+        "socks": "#0099ff",
+        "description": "turquoise; black shorts, turquoise socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Icastum Roboris",
+      "cloneShortName": "RBS",
+      "fictionalId": 862,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1084463",
+      "id": 1613,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ikast_FS&oldid=1383380823",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Icastum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

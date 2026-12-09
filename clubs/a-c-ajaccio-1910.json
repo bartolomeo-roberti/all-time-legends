@@ -1,0 +1,58 @@
+{
+  "name": "A.C. Ajaccio",
+  "fullName": "Athletic Club Ajaccio",
+  "shortName": "ACA",
+  "country": "FRA",
+  "founded": "1910",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "falco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ef0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#87ceeb",
+        "trim": "#87ceeb",
+        "shorts": "#87ceeb",
+        "socks": "#87ceeb",
+        "description": "white and sky blue vertical stripes, sky blue trim; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 3", "season": "1997/98" },
+    { "competition": "Ligue 2", "season": "2001/02" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q270051" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Adiacium Corsicum",
+      "cloneShortName": "DCM",
+      "fictionalId": 584,
+      "foundedSource": "https://www.wikidata.org/wiki/Q270051",
+      "id": 888,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Ajaccio&oldid=1384515864",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Ajaccio&oldid=1384515864",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Adiacium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "name": { "known": "Neury", "given": "André", "family": "Neury", "full": "André Neury" },
+  "born": "1921",
+  "nationality": "SUI",
+  "appearance": { "height": 176, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1945,
+    "mainClub": "fc-la-chaux-de-fonds-1894",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 61,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Central defender known for his physicality and aerial dominance; a key figure in 1920s Swiss football.",
+    "careerSummary": "Emerged at FC Basel; defensive anchor at Young Boys (1920s); legacy as a stalwart defender in Swiss football's early years.",
+    "career": [
+      { "season": "1944/45", "club": "fc-la-chaux-de-fonds-1894" },
+      { "season": "1945/46", "club": "fc-la-chaux-de-fonds-1894" },
+      { "season": "1946/47", "clubName": "FC Locarno" },
+      { "season": "1947/48", "clubName": "FC Locarno" },
+      { "season": "1948/49", "clubName": "FC Locarno" },
+      { "season": "1949/50", "clubName": "FC Locarno" },
+      { "season": "1950/51", "clubName": "FC Locarno" },
+      { "season": "1951/52", "club": "servette-1890" },
+      { "season": "1952/53", "club": "servette-1890" },
+      { "season": "1953/54", "club": "servette-1890" },
+      { "season": "1954/55", "club": "servette-1890" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1945, "to": 1945 },
+      { "team": "SUI", "from": 1946, "to": 1946 },
+      { "team": "SUI", "from": 1947, "to": 1947 },
+      { "team": "SUI", "from": 1948, "to": 1948 },
+      { "team": "SUI", "from": 1949, "to": 1949 },
+      { "team": "SUI", "from": 1950, "to": 1950 },
+      { "team": "SUI", "from": 1951, "to": 1951 },
+      { "team": "SUI", "from": 1952, "to": 1952 },
+      { "team": "SUI", "from": 1953, "to": 1953 },
+      { "team": "SUI", "from": 1954, "to": 1954 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2002226" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "NUY",
+      "id": 6832,
+      "lookPhotoDate": "1954-05-30",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Neury_(1954).jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 29, "from": 1945, "goals": 0, "rows": 10, "team": "Switzerland", "to": 1954 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "fc-la-chaux-de-fonds-1894", "from": 1944, "to": 1946 },
+          { "clubName": "FC Locarno", "from": 1946, "to": 1951 },
+          { "club": "servette-1890", "from": 1951, "to": 1955 }
+        ]
+      }
+    }
+  }
+}

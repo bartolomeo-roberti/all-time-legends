@@ -1,0 +1,49 @@
+{
+  "name": "Moss FK",
+  "shortName": "MSS",
+  "country": "NOR",
+  "founded": "1906",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffff00",
+        "description": "yellow, black trim; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "white, black trim; white shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mossum Gelidum",
+      "cloneShortName": "GEL",
+      "fictionalId": 593,
+      "foundedSource": "https://www.wikidata.org/wiki/Q291163",
+      "id": 900,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Moss_FK&oldid=1384501864",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Moss_FK&oldid=1384501864",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mossum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

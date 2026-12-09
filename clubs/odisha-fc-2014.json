@@ -1,0 +1,50 @@
+{
+  "name": "Odisha FC",
+  "fullName": "Odisha Football Club",
+  "shortName": "ODI",
+  "country": "IND",
+  "founded": "2014",
+  "colours": { "primary": "#8054c0", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#823fa6",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, purple trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#7cfc00",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, lime trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dellium Novum Arboreum",
+      "cloneShortName": "ABO",
+      "fictionalId": 1436,
+      "foundedSource": "https://www.wikidata.org/wiki/Q16838244",
+      "id": 2322,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Odisha_FC&oldid=1384353381",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Odisha_FC&oldid=1384353381",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dellium Novum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

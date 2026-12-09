@@ -1,0 +1,69 @@
+{
+  "name": "Yokohama F. Marinos",
+  "shortName": "YFM",
+  "country": "JPN",
+  "founded": "1972",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000a0",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "blue; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#e3e3e3",
+        "pattern": "plain",
+        "trim": "#ebebeb",
+        "shorts": "#000099",
+        "socks": "#ffffff",
+        "description": "cream, white trim; dark blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "List of Japanese football champions", "season": "1988/89" },
+    { "competition": "List of Japanese football champions", "season": "1989/90" },
+    { "competition": "Emperor's Cup", "season": "1991" },
+    { "competition": "Asian Cup Winners' Cup", "season": "1991/92" },
+    { "competition": "Emperor's Cup", "season": "1992" },
+    { "competition": "Asian Cup Winners' Cup", "season": "1993" },
+    { "competition": "J1 League", "season": "1995" },
+    { "competition": "J.League Cup", "season": "2001" },
+    { "competition": "J1 League", "season": "2002" },
+    { "competition": "J1 League", "season": "2003" },
+    { "competition": "J1 League", "season": "2004" },
+    { "competition": "Japanese Super Cup", "season": "2008" },
+    { "competition": "Emperor's Cup", "season": "2013" },
+    { "competition": "J1 League", "season": "2019" },
+    { "competition": "J1 League", "season": "2022" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q854932" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Yokohama Honesta",
+      "cloneShortName": "HON",
+      "fictionalId": 52,
+      "foundedSource": "https://www.wikidata.org/wiki/Q854932",
+      "id": 108,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Yokohama_F._Marinos&oldid=1381188001",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Yokohama_F._Marinos&oldid=1381188001",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Yokohama",
+      "latinCitySource": "la-label"
+    }
+  }
+}

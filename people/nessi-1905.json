@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Nessi", "given": "Lino", "family": "Nessi", "full": "Lino Nessi" },
+  "born": "1905",
+  "nationality": "PAR",
+  "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1925,
+    "mainClub": "libertad-2018",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 156,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 61,
+        "heading": 137,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 99,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 80,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 61,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "playingStyle": "CFW known for elusive dribbling and clinical finishing; 1900s Paraguayan pioneer.",
+    "careerSummary": "Emerged at Nacional; prolific peak at Peñarol (1920s); remembered as one of Uruguay's early football legends.",
+    "career": [
+      { "season": "1925", "club": "libertad-2018" },
+      { "season": "1926", "club": "libertad-2018" },
+      { "season": "1927", "club": "libertad-2018" },
+      { "season": "1928", "club": "libertad-2018" },
+      { "season": "1929", "club": "libertad-2018" },
+      { "season": "1930", "club": "libertad-2018" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1925, "to": 1925 },
+      { "team": "PAR", "from": 1926, "to": 1926 },
+      { "team": "PAR", "from": 1927, "to": 1927 },
+      { "team": "PAR", "from": 1928, "to": 1928 },
+      { "team": "PAR", "from": 1929, "to": 1929 },
+      { "team": "PAR", "from": 1930, "to": 1930 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2697476" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "NSI",
+      "id": 6944,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 13, "from": 1925, "goals": 1, "rows": 6, "team": "Paraguay", "to": 1930 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "libertad-2018" }
+        ]
+      }
+    }
+  }
+}

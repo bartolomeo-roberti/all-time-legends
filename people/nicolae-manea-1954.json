@@ -1,0 +1,44 @@
+{
+  "name": { "known": "Nicolae Manea", "given": "Nicolae", "family": "Manea" },
+  "born": "1954",
+  "nationality": "ROU",
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "teamName": "Drobeta-Turnu Severin", "from": 1991, "to": 1992 },
+      { "teamName": "Unirea Dej", "from": 1992, "to": 1996 },
+      { "teamName": "Bihor Oradea", "from": 1996, "to": 1997 },
+      { "team": "rapid-bucuresti-1923", "from": 1997, "to": 1997 },
+      { "teamName": "Ceahlăul Piatra Neamț", "from": 1998, "to": 1998 },
+      { "team": "rapid-bucuresti-1923", "from": 1999, "to": 1999 },
+      { "teamName": "Romania U21", "from": 1999, "to": 1999 },
+      { "teamName": "Romania U21", "from": 2002, "to": 2002 },
+      { "teamName": "Romania U21", "from": 2003, "to": 2005 },
+      { "teamName": "FC Brașov", "from": 2005, "to": 2005 },
+      { "team": "rapid-bucuresti-1923", "from": 2009, "to": 2010 },
+      { "teamName": "Gloria Bistrița", "from": 2010, "to": 2013 },
+      { "teamName": "Corona Brașov", "from": 2013, "to": 2013 }
+    ],
+    "honours": [
+      { "team": "rapid-bucuresti-1923", "competition": "Liga I", "season": "1998/99" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1986263" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Nicolae_Manea" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 295,
+        "sources": [
+          { "reference": "Q1986263", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Nicolae_Manea", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Romanian Divizia A with Rapid București in 1998/99 but had a limited top-division career as a head coach."
+      },
+      "dnaCode": "NEE",
+      "id": 11194
+    }
+  }
+}

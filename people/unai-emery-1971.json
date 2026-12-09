@@ -1,0 +1,90 @@
+{
+  "name": { "known": "Unai Emery", "given": "Unai", "family": "Emery" },
+  "born": "1971",
+  "nationality": "ESP",
+  "appearance": { "hairStyle": "crop", "hairColour": "black", "beardStyle": "stubble", "skinTone": "light" },
+  "coach": {
+    "stature": 194,
+    "otherFormations": ["4-2-3-1", "4-4-2"],
+    "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 1 },
+    "spells": [
+      { "teamName": "Lorca Deportiva", "from": 2004, "to": 2006 },
+      { "team": "union-deportiva-almeria-1989", "from": 2006, "to": 2008 },
+      { "team": "valencia-1919", "from": 2008, "to": 2012 },
+      { "team": "spartak-moscow-1922", "from": 2012, "to": 2012 },
+      { "team": "sevilla-1890", "from": 2013, "to": 2016 },
+      { "team": "paris-saint-germain-1970", "from": 2016, "to": 2018 },
+      { "team": "arsenal-1886", "from": 2018, "to": 2019 },
+      { "team": "villarreal-1923", "from": 2020, "to": 2022 },
+      { "team": "aston-villa-1874", "from": 2022 }
+    ],
+    "honours": [
+      { "team": "sevilla-1890", "competition": "UEFA Europa League", "season": "2013/14" },
+      { "team": "sevilla-1890", "competition": "UEFA Europa League", "season": "2014/15" },
+      { "team": "sevilla-1890", "competition": "UEFA Europa League", "season": "2015/16" },
+      { "team": "paris-saint-germain-1970", "competition": "Coupe de France", "season": "2016/17" },
+      { "team": "paris-saint-germain-1970", "competition": "Coupe de la Ligue", "season": "2016/17" },
+      { "team": "paris-saint-germain-1970", "competition": "Trophée des Champions", "season": "2016/17" },
+      { "team": "paris-saint-germain-1970", "competition": "Coupe de France", "season": "2017/18" },
+      { "team": "paris-saint-germain-1970", "competition": "Coupe de la Ligue", "season": "2017/18" },
+      { "team": "paris-saint-germain-1970", "competition": "Ligue 1", "season": "2017/18" },
+      { "team": "paris-saint-germain-1970", "competition": "Trophée des Champions", "season": "2017/18" },
+      { "team": "villarreal-1923", "competition": "UEFA Europa League", "season": "2020/21" },
+      { "team": "aston-villa-1874", "competition": "UEFA Europa League", "season": "2025/26" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q295610" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Unai_Emery" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His teams are usually well-drilled and compact, reflected by three straight Europa League titles with Sevilla and Villarreal’s organized run to the 2021 final under his strict structure.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He is widely praised for tactical adjustments, and Villarreal’s 2021 Europa League win over Arsenal and semifinal run in the Champions League showed his ability to adapt matches in real time.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "The page names no player aged 21 or under he promoted at any of his clubs.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "His record includes title runs and major cup success at Sevilla, PSG and Villarreal, plus the 2021 Europa League triumph with Villarreal as the underdog against Manchester United.",
+            "source": "editor"
+          }
+        ],
+        "id": 48,
+        "otherFormations": [
+          {
+            "formation": "4-2-3-1",
+            "quote": "Durante la sua carriera ha alternato l'utilizzo del 4-2-3-1 e del 4-4-2 ponendo un'attenzione maniacale sull'equilibrio della squadra oltrchè alle posizioni dei giocatori in campo.",
+            "source": "https://it.wikipedia.org/wiki/Unai_Emery"
+          },
+          {
+            "formation": "4-4-2",
+            "quote": "Durante la sua carriera ha alternato l'utilizzo del 4-2-3-1 e del 4-4-2 ponendo un'attenzione maniacale sull'equilibrio della squadra oltrchè alle posizioni dei giocatori in campo.",
+            "source": "https://it.wikipedia.org/wiki/Unai_Emery"
+          }
+        ],
+        "sources": [
+          { "reference": "Q295610", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Unai_Emery", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple UEFA Europa League titles with Sevilla and Villarreal, and Ligue 1 with Paris Saint-Germain, establishing himself as a top continental coach."
+      },
+      "dnaCode": "EEY",
+      "id": 11044,
+      "lookPhotoDate": "2016-05-05",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Unai_Emery_-_Sevilla_(cropped).jpg"
+    }
+  }
+}

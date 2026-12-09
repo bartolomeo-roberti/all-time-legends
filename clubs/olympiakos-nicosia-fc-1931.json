@@ -1,0 +1,55 @@
+{
+  "name": "Olympiakos Nicosia FC",
+  "shortName": "OLN",
+  "country": "CYP",
+  "founded": "1931",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "green; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#00a2e8",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#00a2e8",
+        "socks": "#00a2e8",
+        "description": "turquoise, black trim; turquoise shorts, turquoise socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Cypriot Second Division", "season": "1983/84" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q280814" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nicosia Fortis",
+      "cloneShortName": "NIC",
+      "fictionalId": 1843,
+      "foundedSource": "https://www.wikidata.org/wiki/Q280814",
+      "id": 2778,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympiakos_Nicosia&oldid=1377465369",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympiakos_Nicosia&oldid=1377465369",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nicosia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Östers IF",
+  "fullName": "Östers Idrottsförening",
+  "shortName": "ORS",
+  "country": "SWE",
+  "founded": "1930",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ee0000",
+        "pattern": "plain",
+        "trim": "#000066",
+        "shorts": "#000066",
+        "socks": "#ee0000",
+        "description": "red, navy trim; navy shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Allsvenskan", "season": "1968" },
+    { "competition": "Allsvenskan", "season": "1978" },
+    { "competition": "Allsvenskan", "season": "1980" },
+    { "competition": "Allsvenskan", "season": "1981" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Wexionia Lucida",
+      "cloneShortName": "LDA",
+      "fictionalId": 317,
+      "foundedSource": "https://www.wikidata.org/wiki/Q306787",
+      "id": 501,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%96sters_IF&oldid=1373069869",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%96sters_IF&oldid=1373069869",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Wexionia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

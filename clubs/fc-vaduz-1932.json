@@ -1,0 +1,54 @@
+{
+  "name": "FC Vaduz",
+  "shortName": "VAD",
+  "country": "LIE",
+  "founded": "1932",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ae0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, dark red trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#646464",
+        "pattern": "plain",
+        "trim": "#050505",
+        "shorts": "#646464",
+        "socks": "#646464",
+        "description": "dark grey, black trim; dark grey shorts, dark grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liechtenstein Football Cup", "season": "2007/08" },
+    { "competition": "Liechtenstein Football Cup", "season": "2016/17" },
+    { "competition": "Liechtenstein Football Cup", "season": "2017/18" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dulcis Vallis Luminosa",
+      "cloneShortName": "DUL",
+      "fictionalId": 1647,
+      "foundedSource": "https://www.wikidata.org/wiki/Q216773",
+      "id": 2546,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Vaduz&oldid=1384515904",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Vaduz&oldid=1384515904",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dulcis Vallis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

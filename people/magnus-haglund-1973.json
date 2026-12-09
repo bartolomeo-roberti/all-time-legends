@@ -1,0 +1,37 @@
+{
+  "name": { "known": "Magnus Haglund", "given": "Magnus", "family": "Haglund" },
+  "born": "1973",
+  "nationality": "SWE",
+  "appearance": { "hairStyle": "bald", "hairColour": "brown", "beardStyle": "stubble", "skinTone": "very-light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Stafsinge IF", "from": 1998, "to": 1999 },
+      { "teamName": "Laholms FK", "from": 2000, "to": 2003 },
+      { "teamName": "IF Elfsborg", "from": 2004, "to": 2011 },
+      { "team": "lillestrom-sk-1917", "from": 2012, "to": 2015 },
+      { "teamName": "IF Elfsborg", "from": 2015, "to": 2017 },
+      { "team": "halmstads-bk-1914", "from": 2019, "to": 2024 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1485650" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Magnus_Haglund" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 245,
+        "sources": [
+          { "reference": "Q1485650", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Magnus_Haglund", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Sweden and Norway with one Allsvenskan title (2006) but no other major honours."
+      },
+      "dnaCode": "MAD",
+      "id": 11161,
+      "lookPhotoDate": "2015-03-23",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Magnus_Haglund.jpg"
+    }
+  }
+}

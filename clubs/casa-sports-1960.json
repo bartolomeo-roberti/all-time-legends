@@ -1,0 +1,50 @@
+{
+  "name": "Casa Sports",
+  "shortName": "CAJ",
+  "country": "SEN",
+  "founded": "1960",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#008000",
+        "socks": "#ff0000",
+        "description": "green and red vertical stripes, red trim; green shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "red, yellow trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ziguinchorum Mangonis",
+      "cloneShortName": "MNG",
+      "fictionalId": 1629,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2940765",
+      "id": 2528,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Casa_Sports&oldid=1384585418",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Casa_Sports&oldid=1384585418",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ziguinchorum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

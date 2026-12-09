@@ -1,0 +1,51 @@
+{
+  "name": "TuS Duisburg",
+  "fullName": "Turn- und Spielvereinigung Duisburg",
+  "shortName": "TUD",
+  "country": "GER",
+  "founded": "1899",
+  "colours": { "primary": "#a59c8c", "secondary": "#ec7820" },
+  "crest": { "partition": "per-saltire", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Thuiscoburgum Carbonum",
+      "cloneShortName": "TAQ",
+      "fictionalId": 1395,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1542300",
+      "id": 2276,
+      "kits": {
+        "away": {
+          "source": "https://de.wikipedia.org/w/index.php?title=TuS_Duisburg_48%2F99&oldid=271271642",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shirt", "trim", "shorts", "socks"]
+        },
+        "home": {
+          "source": "https://de.wikipedia.org/w/index.php?title=TuS_Duisburg_48%2F99&oldid=271271642",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Thuiscoburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

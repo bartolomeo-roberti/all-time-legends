@@ -1,0 +1,99 @@
+{
+  "name": "Club América",
+  "shortName": "MRC",
+  "country": "MEX",
+  "founded": "1916",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#161b37",
+        "shorts": "#ffffff",
+        "socks": "#ffff00",
+        "description": "yellow, black trim; white shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#272727",
+        "pattern": "plain",
+        "trim": "#bcbcbc",
+        "shorts": "#282828",
+        "socks": "#282828",
+        "description": "black, light grey trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga MX", "season": "1957/58" },
+    { "competition": "Copa MX", "season": "1963/64" },
+    { "competition": "Copa MX", "season": "1964/65" },
+    { "competition": "Liga MX", "season": "1965/66" },
+    { "competition": "Liga MX", "season": "1970/71" },
+    { "competition": "Copa MX", "season": "1973/74" },
+    { "competition": "Liga MX", "season": "1975/76" },
+    { "competition": "Campeón de Campeones", "season": "1976/77" },
+    { "competition": "CONCACAF Champions Cup", "season": "1977" },
+    { "competition": "Copa Interamericana", "season": "1977" },
+    { "competition": "Copa Interamericana", "season": "1978" },
+    { "competition": "Liga MX", "season": "1983/84" },
+    { "competition": "Liga MX", "season": "1984/85" },
+    { "competition": "CONCACAF Champions Cup", "season": "1987" },
+    { "competition": "Liga MX", "season": "1987/88" },
+    { "competition": "Campeón de Campeones", "season": "1988/89" },
+    { "competition": "Liga MX", "season": "1988/89" },
+    { "competition": "Campeón de Campeones", "season": "1989/90" },
+    { "competition": "CONCACAF Champions Cup", "season": "1990" },
+    { "competition": "Copa Interamericana", "season": "1991" },
+    { "competition": "CONCACAF Champions Cup", "season": "1992" },
+    { "competition": "Copa Pachuca", "season": "1995" },
+    { "competition": "Copa Pachuca", "season": "1997" },
+    { "competition": "Pre-Libertadores tournament", "season": "1998" },
+    { "competition": "Pre-Libertadores tournament", "season": "1999" },
+    { "competition": "CONCACAF Giants Cup", "season": "2001" },
+    { "competition": "Pre-Libertadores tournament", "season": "2001" },
+    { "competition": "Liga MX", "season": "2002" },
+    { "competition": "InterLiga", "season": "2004" },
+    { "competition": "Liga MX", "season": "2005" },
+    { "competition": "Campeón de Campeones", "season": "2005/06" },
+    { "competition": "CONCACAF Champions Cup", "season": "2006" },
+    { "competition": "InterLiga", "season": "2007" },
+    { "competition": "InterLiga", "season": "2008" },
+    { "competition": "Liga MX", "season": "2013" },
+    { "competition": "Liga MX", "season": "2014" },
+    { "competition": "CONCACAF Champions Cup", "season": "2014/15" },
+    { "competition": "CONCACAF Champions Cup", "season": "2015/16" },
+    { "competition": "Liga MX", "season": "2018" },
+    { "competition": "Copa MX", "season": "2019" },
+    { "competition": "Campeón de Campeones", "season": "2019/20" },
+    { "competition": "Liga MX", "season": "2023" },
+    { "competition": "Campeones Cup", "season": "2024" },
+    { "competition": "Liga MX", "season": "2024" },
+    { "competition": "Campeón de Campeones", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q459090" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mexicopolis Serpentum",
+      "cloneShortName": "MXC",
+      "fictionalId": 109,
+      "foundedSource": "https://www.wikidata.org/wiki/Q459090",
+      "id": 210,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Am%C3%A9rica&oldid=1384427883",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Am%C3%A9rica&oldid=1384427883",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mexicopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Novara Calcio",
+  "shortName": "NOV",
+  "country": "ITA",
+  "founded": "1908",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1f77c1",
+        "pattern": "plain",
+        "trim": "#1f77c1",
+        "shorts": "#ffffff",
+        "socks": "#1f77c1",
+        "description": "teal; white shorts, teal socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#1f77c1",
+        "socks": "#ffffff",
+        "description": "white; teal shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1947/48" },
+    { "competition": "Serie C1", "season": "2009/10" },
+    { "competition": "Supercoppa di Serie C", "season": "2010" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8416" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novaria Gemella",
+      "cloneShortName": "GEM",
+      "fictionalId": 272,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8416",
+      "id": 441,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Novara_FC&oldid=1383841031",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Novara_FC&oldid=1383841031",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Novaria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

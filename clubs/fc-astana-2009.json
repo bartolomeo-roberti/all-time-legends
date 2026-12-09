@@ -1,0 +1,68 @@
+{
+  "name": "FC Astana",
+  "fullName": "Football Club Astana",
+  "shortName": "AST",
+  "country": "KAZ",
+  "founded": "2009",
+  "colours": { "primary": "#ecc42a", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-pale", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffee00",
+        "pattern": "plain",
+        "trim": "#fce800",
+        "shorts": "#ffef00",
+        "socks": "#ffef00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Kazakhstan Super Cup", "season": "2011" },
+    { "competition": "Kazakhstan Cup", "season": "2012" },
+    { "competition": "Kazakhstan Premier League", "season": "2014" },
+    { "competition": "Kazakhstan Premier League", "season": "2015" },
+    { "competition": "Kazakhstan Super Cup", "season": "2015" },
+    { "competition": "Kazakhstan Cup", "season": "2016" },
+    { "competition": "Kazakhstan Premier League", "season": "2016" },
+    { "competition": "Kazakhstan Premier League", "season": "2017" },
+    { "competition": "Kazakhstan Premier League", "season": "2018" },
+    { "competition": "Kazakhstan Super Cup", "season": "2018" },
+    { "competition": "Kazakhstan Premier League", "season": "2019" },
+    { "competition": "Kazakhstan Super Cup", "season": "2019" },
+    { "competition": "Kazakhstan Super Cup", "season": "2020" },
+    { "competition": "Kazakhstan Premier League", "season": "2022" },
+    { "competition": "Kazakhstan Super Cup", "season": "2023" },
+    { "competition": "Kazakhstan League Cup", "season": "2024" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Astana Sideris",
+      "cloneShortName": "SDR",
+      "fictionalId": 426,
+      "foundedSource": "https://www.wikidata.org/wiki/Q779698",
+      "id": 662,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Astana&oldid=1383712674",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Astana&oldid=1383712674",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Astana",
+      "latinCitySource": "la-label"
+    }
+  }
+}

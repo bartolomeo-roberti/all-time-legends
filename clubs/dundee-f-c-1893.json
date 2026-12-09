@@ -1,0 +1,53 @@
+{
+  "name": "Dundee F.C.",
+  "fullName": "Dundee Football Club",
+  "shortName": "DND",
+  "country": "SCO",
+  "founded": "1893",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#041e42",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#172643",
+        "description": "navy, white trim; white shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#b7d4e5",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#b7d4e5",
+        "description": "light blue, white trim; white shorts, light blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q335483" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Taodunum Rupium",
+      "cloneShortName": "RPM",
+      "fictionalId": 1738,
+      "foundedSource": "https://www.wikidata.org/wiki/Q335483",
+      "id": 2673,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dundee_F.C.&oldid=1382091735",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dundee_F.C.&oldid=1382091735",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Taodunum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

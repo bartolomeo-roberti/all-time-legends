@@ -1,0 +1,60 @@
+{
+  "name": "A.C. Perugia Calcio",
+  "fullName": "Associazione Calcio Perugia",
+  "shortName": "ACP",
+  "country": "ITA",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fe0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fe0000",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1974/75" },
+    { "competition": "Serie C2", "season": "1987/88" },
+    { "competition": "Serie C1", "season": "1993/94" },
+    { "competition": "Campionato Nazionale Primavera", "season": "1995/96" },
+    { "competition": "UEFA Intertoto Cup", "season": "2003" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q16344" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Perusia Etrusca",
+      "cloneShortName": "ETR",
+      "fictionalId": 195,
+      "foundedSource": "https://www.wikidata.org/wiki/Q16344",
+      "id": 341,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Perugia_Calcio&oldid=1380963252",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Perugia_Calcio&oldid=1380963252",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Perusia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

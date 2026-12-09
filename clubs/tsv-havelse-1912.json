@@ -1,0 +1,49 @@
+{
+  "name": "TSV Havelse",
+  "shortName": "HVL",
+  "country": "GER",
+  "founded": "1912",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ec0000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Garbsa Herbosa",
+      "cloneShortName": "HRB",
+      "fictionalId": 1617,
+      "foundedSource": "https://www.wikidata.org/wiki/Q537301",
+      "id": 2516,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=TSV_Havelse&oldid=1382228979",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=TSV_Havelse&oldid=1382228979",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Garbsa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Zalaegerszegi TE",
+  "fullName": "Zalaegerszegi Torna Egylet",
+  "shortName": "ZTE",
+  "country": "HUN",
+  "founded": "1920",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#25528b",
+        "pattern": "plain",
+        "trim": "#32367a",
+        "shorts": "#004da2",
+        "socks": "#004da2",
+        "description": "royal blue, dark blue trim; royal blue shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#a8a2cc",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "lilac, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Zalaegerszegium Piscinae",
+      "cloneShortName": "ZAL",
+      "fictionalId": 753,
+      "foundedSource": "https://www.wikidata.org/wiki/Q144952",
+      "id": 1136,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Zalaegerszegi_TE&oldid=1379309668",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Zalaegerszegi_TE&oldid=1379309668",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Zalaegerszegium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Melbourne Knights Football Club",
+  "shortName": "MKF",
+  "country": "AUS",
+  "founded": "1953",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#002394",
+        "description": "red; white shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#a6a6a6",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "lilac, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "NSL Cup", "season": "1994/95" },
+    { "competition": "National Soccer League", "season": "1994/95" },
+    { "competition": "National Soccer League", "season": "1995/96" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Melburnia Templi",
+      "cloneShortName": "TEI",
+      "fictionalId": 654,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1638649",
+      "id": 996,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Melbourne_Knights_FC&oldid=1369914067",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Melbourne_Knights_FC&oldid=1369914067",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Melburnia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

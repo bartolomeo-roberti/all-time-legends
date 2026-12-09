@@ -1,0 +1,55 @@
+{
+  "name": "Alemannia Aachen",
+  "shortName": "AAC",
+  "country": "GER",
+  "founded": "1900",
+  "colours": { "primary": "#1b1712", "secondary": "#ecc42a" },
+  "crest": { "partition": "chief", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffde00",
+        "pattern": "plain",
+        "trim": "#ffde00",
+        "shorts": "#ffde00",
+        "socks": "#ffde00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "2. Bundesliga", "season": "2005/06" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q153535" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aquisgranum Thermarum",
+      "cloneShortName": "TUM",
+      "fictionalId": 347,
+      "foundedSource": "https://www.wikidata.org/wiki/Q153535",
+      "id": 553,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alemannia_Aachen&oldid=1383335540",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alemannia_Aachen&oldid=1383335540",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aquisgranum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

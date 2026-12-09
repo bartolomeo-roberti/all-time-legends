@@ -1,0 +1,156 @@
+{
+  "name": { "known": "Pulver", "given": "Hans", "family": "Pulver", "full": "Hans Pulver" },
+  "born": "1902",
+  "nationality": "SUI",
+  "appearance": { "height": 183, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1930,
+    "mainClub": "young-boys-1898",
+    "categories": {
+      "technical": 7,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 7,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 194,
+        "vision": 61,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 99,
+        "sweeping": 61,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "GK known for agility and commanding presence; Swiss stalwart in early 1900s.",
+    "careerSummary": "Emerged at Servette; peak at Swiss national team (1920s); pioneering goalkeeper, 1924 Olympic silver medalist.",
+    "career": [
+      { "season": "1922/23", "club": "young-boys-1898" },
+      { "season": "1923/24", "club": "young-boys-1898" },
+      { "season": "1924/25", "club": "young-boys-1898" },
+      { "season": "1925/26", "club": "young-boys-1898" },
+      { "season": "1926/27", "club": "young-boys-1898" },
+      { "season": "1927/28", "club": "young-boys-1898" },
+      { "season": "1928/29", "club": "young-boys-1898" },
+      { "season": "1929/30", "club": "young-boys-1898" },
+      { "season": "1930/31", "club": "young-boys-1898" },
+      { "season": "1931/32", "club": "young-boys-1898" },
+      { "season": "1932/33", "club": "young-boys-1898" },
+      { "season": "1933/34", "club": "young-boys-1898" },
+      { "season": "1934/35", "club": "young-boys-1898" },
+      { "season": "1935/36", "club": "young-boys-1898" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1922, "to": 1922 },
+      { "team": "SUI", "from": 1923, "to": 1923 },
+      { "team": "SUI", "from": 1924, "to": 1924 },
+      { "team": "SUI", "from": 1925, "to": 1925 },
+      { "team": "SUI", "from": 1926, "to": 1926 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3025009" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "HPV",
+      "id": 6842,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 22, "from": 1922, "goals": 0, "rows": 5, "team": "Switzerland", "to": 1926 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "young-boys-1898", "from": 1922, "to": 1936 }
+        ]
+      }
+    }
+  }
+}

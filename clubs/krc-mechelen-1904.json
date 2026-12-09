@@ -1,0 +1,53 @@
+{
+  "name": "KRC Mechelen",
+  "shortName": "KRC",
+  "country": "BEL",
+  "founded": "1904",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#005a29",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#005a29",
+        "shorts": "#ffffff",
+        "socks": "#005a29",
+        "description": "dark green and white vertical stripes; white shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#cc0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#cc0000",
+        "socks": "#cc0000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q598083" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mechlinia Mercatoria",
+      "cloneShortName": "MEC",
+      "fictionalId": 1823,
+      "foundedSource": "https://www.wikidata.org/wiki/Q598083",
+      "id": 2758,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KRC_Mechelen&oldid=1354635528",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KRC_Mechelen&oldid=1354635528",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mechlinia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name": { "known": "Karl-Heinz Feldkamp", "given": "Karl-Heinz", "family": "Feldkamp" },
+  "born": "1934",
+  "nationality": "GER",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "teamName": "Wattenscheid", "from": 1972, "to": 1975 },
+      { "teamName": "Gütersloh", "from": 1975, "to": 1976 },
+      { "teamName": "Arminia Bielefeld", "from": 1976, "to": 1978 },
+      { "team": "kaiserslautern-1900", "from": 1978, "to": 1982 },
+      { "team": "borussia-dortmund-1909", "from": 1982, "to": 1983 },
+      { "teamName": "Arminia Bielefeld", "from": 1983, "to": 1984 },
+      { "team": "kfc-uerdingen-05-1905", "from": 1984, "to": 1987 },
+      { "team": "eintracht-frankfurt-1899", "from": 1987, "to": 1988 },
+      { "team": "ismaily-sc-1924", "from": 1988, "to": 1989 },
+      { "team": "kaiserslautern-1900", "from": 1990, "to": 1992 },
+      { "team": "galatasaray-s-k-1905", "from": 1992, "to": 1993 },
+      { "team": "besiktas-j-k-football-1903", "from": 1999, "to": 1999 },
+      { "team": "galatasaray-s-k-1905", "from": 2007, "to": 2008 }
+    ],
+    "honours": [
+      { "team": "kaiserslautern-1900", "competition": "2. Bundesliga", "season": "1977/78" },
+      { "team": "kfc-uerdingen-05-1905", "competition": "DFB-Pokal", "season": "1984/85" },
+      { "team": "eintracht-frankfurt-1899", "competition": "DFB-Pokal", "season": "1987/88" },
+      { "team": "kaiserslautern-1900", "competition": "DFB-Pokal", "season": "1989/90" },
+      { "team": "kaiserslautern-1900", "competition": "Bundesliga", "season": "1990/91" },
+      { "team": "kaiserslautern-1900", "competition": "Franz Beckenbauer Supercup", "season": "1991/92" },
+      { "team": "galatasaray-s-k-1905", "competition": "Süper Lig", "season": "1992/93" },
+      { "team": "galatasaray-s-k-1905", "competition": "Turkish Cup", "season": "1992/93" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q706759" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Karl-Heinz_Feldkamp" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "He was known for his rigid \"discipline\" on and off the training pitch and did not differentiate between \"star\" and \"team\" players.",
+            "source": "https://en.wikipedia.org/wiki/Karl-Heinz_Feldkamp"
+          }
+        ],
+        "id": 662,
+        "sources": [
+          { "reference": "Q706759", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Karl-Heinz_Feldkamp", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple national titles and cups, including a Bundesliga title and several DFB-Pokal wins."
+      },
+      "dnaCode": "FAP",
+      "id": 11440,
+      "lookPhotoDate": "1991-09-25",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Karl-Heinz_Feldkamp_19910925_(cropped).jpg"
+    }
+  }
+}

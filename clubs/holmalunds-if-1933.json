@@ -1,0 +1,50 @@
+{
+  "name": "Holmalunds IF",
+  "fullName": "Holmalunds Idrottsförening",
+  "shortName": "HOL",
+  "country": "SWE",
+  "founded": "1933",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#cc0000",
+        "pattern": "plain",
+        "trim": "#cc0000",
+        "shorts": "#ffffff",
+        "socks": "#cc0000",
+        "description": "red; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alingsosia Fontis",
+      "cloneShortName": "ALI",
+      "fictionalId": 1480,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1624989",
+      "id": 2372,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Holmalunds_IF&oldid=1342720427",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Holmalunds_IF&oldid=1342720427",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alingsosia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

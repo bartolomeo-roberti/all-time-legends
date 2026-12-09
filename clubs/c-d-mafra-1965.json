@@ -1,0 +1,51 @@
+{
+  "name": "C.D. Mafra",
+  "fullName": "Clube Desportivo Mafra",
+  "shortName": "MAF",
+  "country": "POR",
+  "founded": "1965",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "bordure", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdd00",
+        "pattern": "stripes",
+        "patternColour": "#32cd32",
+        "trim": "#ffdd00",
+        "shorts": "#2fbf2f",
+        "socks": "#2fbf2f",
+        "description": "yellow and green vertical stripes; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#2fbf2f",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mafra Lapidea",
+      "cloneShortName": "LAP",
+      "fictionalId": 865,
+      "foundedSource": "https://www.wikidata.org/wiki/Q618990",
+      "id": 1616,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Mafra&oldid=1382932798",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Mafra&oldid=1382932798",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mafra",
+      "latinCitySource": "latinized"
+    }
+  }
+}

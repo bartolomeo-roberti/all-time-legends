@@ -1,0 +1,57 @@
+{
+  "name": "UD Las Palmas",
+  "fullName": "Unión Deportiva Las Palmas",
+  "shortName": "UDP",
+  "country": "ESP",
+  "founded": "1949",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "falco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "yellow, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "blue, yellow trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "1984/85" },
+    { "competition": "Segunda División", "season": "1999/00" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q11979" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Palmae Canariae Ventorum",
+      "cloneShortName": "VEO",
+      "fictionalId": 615,
+      "foundedSource": "https://www.wikidata.org/wiki/Q11979",
+      "id": 939,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=UD_Las_Palmas&oldid=1382120873",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=UD_Las_Palmas&oldid=1382120873",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Palmae Canariae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

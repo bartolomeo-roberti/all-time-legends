@@ -1,0 +1,65 @@
+{
+  "name": "Norrköping",
+  "fullName": "IFK Norrköping",
+  "shortName": "NOR",
+  "country": "SWE",
+  "founded": "1897",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000d3",
+        "shorts": "#0000dd",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000dd",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#0000dd",
+        "description": "blue, white trim; white shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Allsvenskan", "season": "1944/45" },
+    { "competition": "Svenska Cupen", "season": "1945" },
+    { "competition": "Allsvenskan", "season": "1945/46" },
+    { "competition": "Allsvenskan", "season": "1946/47" },
+    { "competition": "Allsvenskan", "season": "1947/48" },
+    { "competition": "Allsvenskan", "season": "1962" },
+    { "competition": "Allsvenskan", "season": "1963" },
+    { "competition": "Division 3 (Swedish football)", "season": "2011" },
+    { "competition": "Allsvenskan", "season": "2015" },
+    { "competition": "Svenska Supercupen", "season": "2015" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q108001798" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Norcopia Papyri",
+      "cloneShortName": "PPY",
+      "fictionalId": 79,
+      "foundedSource": "https://sv.wikipedia.org/w/index.php?title=IFK_Norrk%C3%B6ping&oldid=59774138",
+      "id": 159,
+      "kits": {
+        "away": {
+          "source": "https://sv.wikipedia.org/w/index.php?title=IFK_Norrk%C3%B6ping&oldid=59774138",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://sv.wikipedia.org/w/index.php?title=IFK_Norrk%C3%B6ping&oldid=59774138",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Norcopia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

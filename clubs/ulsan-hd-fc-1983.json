@@ -1,0 +1,76 @@
+{
+  "name": "Ulsan HD FC",
+  "fullName": "Ulsan Hyundai Football Club",
+  "shortName": "UHD",
+  "country": "KOR",
+  "founded": "1983",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-saltire", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000dd",
+        "pattern": "stripes",
+        "patternColour": "#7a7273",
+        "trim": "#0000dd",
+        "shorts": "#102fdd",
+        "socks": "#102fdd",
+        "description": "blue and grey vertical stripes; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#6ab5ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "sky blue and white vertical stripes, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coupe du Gabon Interclubs", "season": "1984" },
+    { "competition": "Korean League Cup", "season": "1986" },
+    { "competition": "Korean League Cup", "season": "1995" },
+    { "competition": "K League", "season": "1996" },
+    { "competition": "K League 1", "season": "1996" },
+    { "competition": "Korean League Cup", "season": "1998" },
+    { "competition": "K League 1", "season": "2005" },
+    { "competition": "A3 Champions Cup", "season": "2006" },
+    { "competition": "K League Super Cup", "season": "2006" },
+    { "competition": "Korean League Cup", "season": "2007" },
+    { "competition": "Korean League Cup", "season": "2011" },
+    { "competition": "AFC Champions League Elite", "season": "2012" },
+    { "competition": "K League 2", "season": "2013" },
+    { "competition": "K League 2", "season": "2015" },
+    { "competition": "Korea Cup (domestic)", "season": "2017" },
+    { "competition": "AFC Champions League Elite", "season": "2020" },
+    { "competition": "K League 1", "season": "2022" },
+    { "competition": "K League 1", "season": "2023" },
+    { "competition": "K League 1", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q129673" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ulsanum Navium",
+      "cloneShortName": "NVM",
+      "fictionalId": 619,
+      "foundedSource": "https://www.wikidata.org/wiki/Q129673",
+      "id": 943,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ulsan_HD_FC&oldid=1384257826",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ulsan_HD_FC&oldid=1384257826",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ulsanum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

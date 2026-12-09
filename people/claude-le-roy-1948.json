@@ -1,0 +1,53 @@
+{
+  "name": { "known": "Claude Le Roy", "given": "Claude", "family": "Le Roy" },
+  "born": "1948",
+  "nationality": "FRA",
+  "appearance": { "hairStyle": "long", "hairColour": "blond", "beardStyle": "full", "skinTone": "very-light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "amiens-sc-1901", "from": 1980, "to": 1983 },
+      { "teamName": "Grenoble", "from": 1983, "to": 1985 },
+      { "teamName": "Al-Shabab", "from": 1985, "to": 1985 },
+      { "team": "CMR", "from": 1985, "to": 1988 },
+      { "team": "SEN", "from": 1989, "to": 1992 },
+      { "team": "MAS", "from": 1994, "to": 1995 },
+      { "team": "CMR", "from": 1998, "to": 1998 },
+      { "team": "rc-strasbourg-alsace-1906", "from": 1999, "to": 2000 },
+      { "teamName": "Shanghai Cosco", "from": 2002, "to": 2003 },
+      { "teamName": "Cambridge United", "from": 2004, "to": 2004 },
+      { "team": "COD", "from": 2004, "to": 2006 },
+      { "team": "GHA", "from": 2006, "to": 2008 },
+      { "teamName": "Oman", "from": 2008, "to": 2011 },
+      { "team": "SYR", "from": 2011, "to": 2011 },
+      { "team": "COD", "from": 2011, "to": 2013 },
+      { "teamName": "Congo", "from": 2013, "to": 2015 },
+      { "teamName": "Togo", "from": 2016, "to": 2021 },
+      { "teamName": "Congo", "from": 2026, "to": 2026 }
+    ],
+    "honours": [
+      { "team": "CMR", "competition": "Afro-Asian Cup of Nations", "season": "1985" },
+      { "team": "CMR", "competition": "Africa Cup of Nations", "season": "1988" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q719106" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Claude_Le_Roy" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 675,
+        "sources": [
+          { "reference": "Q719106", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Claude_Le_Roy", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career with national teams, highlighted by winning the Africa Cup of Nations with Cameroon in 1988 and reaching multiple continental tournament knockout stages."
+      },
+      "dnaCode": "CCY",
+      "id": 11451,
+      "lookPhotoDate": "1975-10-03",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Claude_Le_Roy_(1975,_Avignon).jpg"
+    }
+  }
+}

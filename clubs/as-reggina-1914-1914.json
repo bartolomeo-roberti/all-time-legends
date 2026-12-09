@@ -1,0 +1,57 @@
+{
+  "name": "AS Reggina 1914",
+  "fullName": "Associazione Sportiva Reggina 1914",
+  "shortName": "ASR",
+  "country": "ITA",
+  "founded": "1914",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#8d0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#8d0000",
+        "socks": "#600000",
+        "description": "dark red, white trim; dark red shorts, maroon socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#800000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie C1", "season": "1964/65" },
+    { "competition": "Serie C1", "season": "1994/95" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8476" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rhegium Stridens",
+      "cloneShortName": "STR",
+      "fictionalId": 618,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8476",
+      "id": 942,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Reggina_1914&oldid=1384082952",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Reggina_1914&oldid=1384082952",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rhegium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "US Ouakam",
+  "fullName": "Union Sportive Ouakam",
+  "shortName": "OUA",
+  "country": "SEN",
+  "founded": "1951",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#f4f4f4",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green, white trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 1 (Senegal)", "season": "2011" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dacarum Arenosum",
+      "cloneShortName": "DAD",
+      "fictionalId": 606,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2552928",
+      "id": 920,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Ouakam&oldid=1358715720",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Ouakam&oldid=1358715720",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dacarum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

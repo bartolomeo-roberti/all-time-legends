@@ -1,0 +1,51 @@
+{
+  "name": "SC Gagnoa",
+  "fullName": "Sporting Club de Gagnoa",
+  "shortName": "GAG",
+  "country": "CIV",
+  "founded": "1965",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-chevron", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fff000",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#fff000",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "yellow and blue vertical stripes; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#fffb16",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "yellow, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gagnoa Opulenta",
+      "cloneShortName": "OPA",
+      "fictionalId": 1235,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3494082",
+      "id": 2112,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Gagnoa&oldid=1362347600",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Gagnoa&oldid=1362347600",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gagnoa",
+      "latinCitySource": "latinized"
+    }
+  }
+}

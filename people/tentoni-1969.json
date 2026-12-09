@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Tentoni", "given": "Andrea", "family": "Tentoni" },
+  "born": "1969",
+  "nationality": "ITA",
+  "appearance": { "height": 190, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1995,
+    "mainClub": "us-cremonese-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 80,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 80,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Central forward known for his technical dribbling and ability to create chances in the mid-1990s; a versatile attacker in Italy.",
+    "careerSummary": "Rose at Cremonese; solid 1995 peak in Serie B; journeyman forward in Italy's second tier.",
+    "career": [
+      { "season": "1987/88", "club": "rimini-fc-1912" },
+      { "season": "1988/89", "club": "rimini-fc-1912" },
+      { "season": "1989/90", "club": "ssc-ancona-1905" },
+      { "season": "1990/91", "clubName": "Latina Calcio 1932" },
+      { "season": "1991/92", "clubName": "Vis Pesaro dal 1898" },
+      { "season": "1992/93", "club": "us-cremonese-1903" },
+      { "season": "1993/94", "club": "us-cremonese-1903" },
+      { "season": "1994/95", "club": "us-cremonese-1903" },
+      { "season": "1995/96", "club": "us-cremonese-1903" },
+      { "season": "1996/97", "club": "piacenza-1919", "apps": 31, "goals": 1 },
+      { "season": "1997/98", "club": "ac-chievoverona-1929", "apps": 12, "goals": 0 },
+      { "season": "1998/99", "club": "pescara-1936", "apps": 3, "goals": 0 },
+      { "season": "1999/00", "club": "rimini-fc-1912" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3616063" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TTO",
+      "id": 10438,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "sonar",
+          "period"
+        ],
+        "confidence": "low",
+        "noHonours": true,
+        "stays": [
+          { "apps": 26, "club": "rimini-fc-1912", "from": 1987, "goals": 0, "to": 1989 },
+          { "club": "ssc-ancona-1905", "from": 1989, "to": 1990 },
+          { "apps": 34, "clubName": "Latina Calcio 1932", "from": 1990, "goals": 9, "to": 1991 },
+          { "apps": 33, "clubName": "Vis Pesaro dal 1898", "from": 1991, "goals": 11, "to": 1992 },
+          { "apps": 132, "club": "us-cremonese-1903", "from": 1992, "goals": 43, "to": 1996 },
+          { "apps": 31, "club": "piacenza-1919", "from": 1996, "goals": 1, "to": 1997 },
+          { "apps": 11, "club": "ac-chievoverona-1929", "from": 1997, "goals": 0, "to": 1998 },
+          { "apps": 3, "club": "pescara-1936", "from": 1998, "goals": 0, "to": 1999 },
+          { "apps": 10, "club": "rimini-fc-1912", "from": 1999, "goals": 0, "to": 2000 }
+        ]
+      }
+    }
+  }
+}

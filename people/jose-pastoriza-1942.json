@@ -1,0 +1,79 @@
+{
+  "name": { "known": "José Pastoriza", "given": "José", "family": "Pastoriza" },
+  "born": "1942",
+  "nationality": "ARG",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "independiente-1905", "from": 1976, "to": 1979 },
+      { "team": "talleres-de-cordoba-1913", "from": 1980, "to": 1980 },
+      { "team": "racing-club-1903", "from": 1981, "to": 1982 },
+      { "team": "millonarios-1946", "from": 1982, "to": 1983 },
+      { "team": "independiente-1905", "from": 1983, "to": 1984 },
+      { "team": "fluminense-1902", "from": 1985, "to": 1985 },
+      { "team": "independiente-1905", "from": 1985, "to": 1987 },
+      { "team": "boca-juniors-1905", "from": 1988, "to": 1989 },
+      { "team": "independiente-1905", "from": 1990, "to": 1991 },
+      { "team": "atletico-madrid-1903", "from": 1992, "to": 1992 },
+      { "team": "talleres-de-cordoba-1913", "from": 1993, "to": 1993 },
+      { "teamName": "Bolívar", "from": 1994, "to": 1994 },
+      { "team": "argentinos-juniors-1904", "from": 1995, "to": 1995 },
+      { "teamName": "El Salvador", "from": 1995, "to": 1996 },
+      { "team": "talleres-de-cordoba-1913", "from": 1998, "to": 1998 },
+      { "team": "VEN", "from": 1998, "to": 2000 },
+      { "team": "talleres-de-cordoba-1913", "from": 2003, "to": 2003 },
+      { "team": "independiente-1905", "from": 2003, "to": 2004 }
+    ],
+    "honours": [
+      { "team": "independiente-1905", "competition": "AFA Liga Profesional de Fútbol", "season": "1977" },
+      { "team": "independiente-1905", "competition": "AFA Liga Profesional de Fútbol", "season": "1978" },
+      { "team": "independiente-1905", "competition": "AFA Liga Profesional de Fútbol", "season": "1983" },
+      { "team": "independiente-1905", "competition": "Copa Libertadores", "season": "1984" },
+      { "team": "independiente-1905", "competition": "Intercontinental Cup (1960–2004)", "season": "1984" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q665767" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/José_Pastoriza" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His long spell at Independiente suggests he could keep squads functioning over time, but the record provided does not show strong evidence of exceptional control or strictness.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He delivered major knockout successes in 1984, including beating Grêmio in the Libertadores and Liverpool in the Intercontinental Cup, which points to good in-game adjustment.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record shows repeated returns to Independiente but no clear evidence of bringing through notable young players into first-team stars under him.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won three Argentine league titles, a Copa Libertadores and the 1984 Intercontinental Cup with Independiente, including a famous final against Liverpool.",
+            "source": "editor"
+          }
+        ],
+        "id": 639,
+        "sources": [
+          { "reference": "Q665767", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/José_Pastoriza", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three Argentine Primera División titles and the Copa Libertadores with Independiente, along with the Intercontinental Cup, marking a successful but regionally concentrated career."
+      },
+      "dnaCode": "PAA",
+      "id": 11426,
+      "lookPhotoDate": "1967",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Pastoriza_independiente.jpg"
+    }
+  }
+}

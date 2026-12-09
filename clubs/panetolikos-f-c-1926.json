@@ -1,0 +1,50 @@
+{
+  "name": "Panetolikos F.C.",
+  "fullName": "Panetolikos Football Club",
+  "shortName": "PTK",
+  "country": "GRE",
+  "founded": "1926",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffea00",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffea00",
+        "socks": "#ffea00",
+        "description": "yellow, blue trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffea00",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, yellow trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Agrinium Aethereum",
+      "cloneShortName": "GRN",
+      "fictionalId": 562,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1460053",
+      "id": 854,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Panetolikos_F.C.&oldid=1383749984",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Panetolikos_F.C.&oldid=1383749984",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Agrinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": { "known": "Dave Mackay", "given": "Dave", "family": "Mackay" },
+  "born": "1934",
+  "nationality": "SCO",
+  "appearance": { "skinTone": "very-light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Swindon Town", "from": 1971, "to": 1972 },
+      { "team": "nottingham-forest-1865", "from": 1972, "to": 1973 },
+      { "team": "derby-county-f-c-1884", "from": 1973, "to": 1976 },
+      { "teamName": "Walsall", "from": 1977, "to": 1978 },
+      { "teamName": "Al-Arabi Kuwait", "from": 1978, "to": 1986 },
+      { "teamName": "Al-Shabab", "from": 1983, "to": 1983 },
+      { "teamName": "Al-Arabi Kuwait", "from": 1987, "to": 1987 },
+      { "team": "doncaster-rovers-f-c-1879", "from": 1987, "to": 1989 },
+      { "team": "birmingham-city-f-c-1875", "from": 1989, "to": 1991 },
+      { "team": "zamalek-1911", "from": 1991, "to": 1993 },
+      { "team": "QAT", "from": 1994, "to": 1995 }
+    ],
+    "honours": [
+      { "team": "derby-county-f-c-1884", "competition": "Football League First Division", "season": "1974/75" },
+      { "team": "derby-county-f-c-1884", "competition": "FA Community Shield", "season": "1975/76" },
+      { "team": "zamalek-1911", "competition": "Egyptian Premier League", "season": "1991/92" },
+      { "team": "zamalek-1911", "competition": "Egyptian Premier League", "season": "1992/93" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q500417" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Dave_Mackay" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 549,
+        "sources": [
+          { "reference": "Q500417", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Dave_Mackay", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the English First Division with Derby County and multiple league titles in Kuwait and Egypt, with a long top-division career spanning several clubs and countries."
+      },
+      "dnaCode": "ECY",
+      "id": 11361,
+      "lookPhotoDate": "2006-12-26",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:DaveMackay01_(cropped).JPG"
+    }
+  }
+}

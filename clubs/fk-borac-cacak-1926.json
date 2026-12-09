@@ -1,0 +1,52 @@
+{
+  "name": "FK Borac Čačak",
+  "fullName": "Fudbalski Klub Borac Čačak",
+  "shortName": "BOR",
+  "country": "SRB",
+  "founded": "1926",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#ff0000",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white and red hoops; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and white hoops, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cacacum Roboris",
+      "cloneShortName": "ROB",
+      "fictionalId": 540,
+      "foundedSource": "https://www.wikidata.org/wiki/Q754310",
+      "id": 818,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Borac_1926&oldid=1370709280",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Borac_1926&oldid=1370709280",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cacacum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "IFK Eskilstuna",
+  "shortName": "ESK",
+  "country": "SWE",
+  "founded": "1897",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red; white shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1637856" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Eskilstuna Clavium",
+      "cloneShortName": "SKL",
+      "fictionalId": 1258,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1637856",
+      "id": 2135,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IFK_Eskilstuna&oldid=1319379107",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IFK_Eskilstuna&oldid=1319379107",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Eskilstuna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

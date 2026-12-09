@@ -1,0 +1,53 @@
+{
+  "name": "Fort Lauderdale Strikers",
+  "shortName": "FLS",
+  "country": "USA",
+  "founded": "2006",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdf00",
+        "pattern": "hoops",
+        "patternColour": "#ff0000",
+        "trim": "#020202",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow and red hoops, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "American Professional Soccer League", "season": "1991" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Fortlauderdala Luminosa",
+      "cloneShortName": "FAJ",
+      "fictionalId": 1396,
+      "foundedSource": "https://www.wikidata.org/wiki/Q972741",
+      "id": 2277,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fort_Lauderdale_Strikers_(2006%E2%80%932016)&oldid=1364719655",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fort_Lauderdale_Strikers_(2006%E2%80%932016)&oldid=1364719655",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Fortlauderdala",
+      "latinCitySource": "latinized"
+    }
+  }
+}

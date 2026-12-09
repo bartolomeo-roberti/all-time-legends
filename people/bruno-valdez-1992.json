@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Bruno Valdez", "given": "Bruno", "family": "Valdez", "full": "Bruno Amílcar Valdez Rojas" },
+  "born": "1992",
+  "nationality": "PAR",
+  "appearance": {
+    "height": 183,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2018,
+    "mainClub": "club-america-1916",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CDF known for aggressive tackles and aerial dominance; modern Paraguayan enforcer.",
+    "careerSummary": "Emerged at Cerro Porteño; peak at América (2016-19); solid defender with international caps.",
+    "career": [
+      { "season": "2010", "club": "club-sol-de-america-1909" },
+      { "season": "2011", "club": "club-sol-de-america-1909", "apps": 3, "goals": 0 },
+      { "season": "2012", "club": "club-sol-de-america-1909", "apps": 34, "goals": 2 },
+      { "season": "2013", "club": "club-sol-de-america-1909", "apps": 42, "goals": 1 },
+      { "season": "2014", "club": "club-sol-de-america-1909", "apps": 18, "goals": 2 },
+      { "season": "2014", "club": "cerro-porteno-1912", "apps": 16, "goals": 2 },
+      { "season": "2015", "club": "cerro-porteno-1912", "apps": 35, "goals": 2 },
+      { "season": "2016", "club": "cerro-porteno-1912", "apps": 9, "goals": 0 },
+      { "season": "2016/17", "club": "club-america-1916", "apps": 30, "goals": 4 },
+      { "season": "2017/18", "club": "club-america-1916", "apps": 31, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 2015, "to": 2015 }
+    ],
+    "honours": [
+      { "team": "cerro-porteno-1912", "competition": "APF División de Honor", "season": "2015" },
+      { "team": "club-america-1916", "competition": "Liga MX", "season": "2018" },
+      { "team": "club-america-1916", "competition": "Copa MX", "season": "2019" },
+      { "team": "club-america-1916", "competition": "Campeón de Campeones", "season": "2019/20" },
+      { "team": "boca-juniors-1905", "competition": "Supercopa Argentina", "season": "2022" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q17364536" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "BVZ",
+      "id": 6943,
+      "lookPhotoDate": "2021-10-28",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Bruno_Valdez.jpg",
+      "player": {
+        "careerSources": ["period", "table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "from": 2015, "rows": 1, "team": "Paraguay", "to": 2015 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 97, "club": "club-sol-de-america-1909", "from": 2010, "goals": 5, "to": 2014 },
+          { "apps": 49, "club": "cerro-porteno-1912", "from": 2014, "goals": 4, "to": 2016 },
+          { "club": "club-america-1916", "from": 2014 },
+          { "club": "club-america-1916", "from": 2016 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "New England Revolution",
+  "shortName": "NER",
+  "country": "USA",
+  "founded": "1995",
+  "colours": { "primary": "#2e3d7a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-chevron", "charge": "aper" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#112844",
+        "pattern": "plain",
+        "trim": "#112742",
+        "shorts": "#122946",
+        "socks": "#122946",
+        "description": "navy; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#34c5b5",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, turquoise trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eastern Conference (MLS)", "season": "2005" },
+    { "competition": "Eastern Conference (MLS)", "season": "2006" },
+    { "competition": "Eastern Conference (MLS)", "season": "2014" },
+    { "competition": "Supporters' Shield", "season": "2021" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Foxboroughum Vulpium",
+      "cloneShortName": "VLP",
+      "fictionalId": 365,
+      "foundedSource": "https://www.wikidata.org/wiki/Q309095",
+      "id": 574,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=New_England_Revolution&oldid=1384512581",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=New_England_Revolution&oldid=1384512581",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Foxboroughum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

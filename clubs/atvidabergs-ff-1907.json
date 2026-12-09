@@ -1,0 +1,56 @@
+{
+  "name": "Åtvidabergs FF",
+  "fullName": "Åtvidabergs Fotbollförening",
+  "shortName": "ATV",
+  "country": "SWE",
+  "founded": "1907",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#303090",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#cc0000",
+        "description": "royal blue, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#cc0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#cc0000",
+        "socks": "#ffffff",
+        "description": "red, white trim; red shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Svenska Cupen", "season": "1969/70" },
+    { "competition": "Svenska Cupen", "season": "1970/71" },
+    { "competition": "Allsvenskan", "season": "1972" },
+    { "competition": "Allsvenskan", "season": "1973" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Atvidabergum Silvarum",
+      "cloneShortName": "ATV",
+      "fictionalId": 315,
+      "foundedSource": "https://www.wikidata.org/wiki/Q271349",
+      "id": 496,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%85tvidabergs_FF&oldid=1384327891",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%85tvidabergs_FF&oldid=1384327891",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Atvidabergum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Real Valladolid",
+  "fullName": "Real Valladolid Club de Fútbol",
+  "shortName": "VLL",
+  "country": "ESP",
+  "founded": "1928",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#8b55a0",
+        "trim": "#845199",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and purple vertical stripes, purple trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#8b55a0",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "purple and black vertical stripes, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Tercera División", "season": "1945/46" },
+    { "competition": "Tercera División", "season": "1946/47" },
+    { "competition": "Copa de la Liga", "season": "1984" },
+    { "competition": "Tercera División", "season": "1988/89" },
+    { "competition": "Segunda División", "season": "2006/07" },
+    { "competition": "La Liga play-offs", "season": "2018" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q10319" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Valdoletum Vallis",
+      "cloneShortName": "VLD",
+      "fictionalId": 460,
+      "foundedSource": "https://www.wikidata.org/wiki/Q10319",
+      "id": 706,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Valladolid&oldid=1382274119",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Valladolid&oldid=1382274119",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Valdoletum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

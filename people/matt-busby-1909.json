@@ -1,0 +1,81 @@
+{
+  "name": { "known": "Matt Busby", "given": "Matt", "family": "Busby" },
+  "born": "1909",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 232,
+    "formation": "2-3-5",
+    "otherFormations": ["3-2-2-3"],
+    "characteristics": { "discipline": -1, "reading": -1, "developing": 2, "motivating": 1 },
+    "spells": [
+      { "team": "manchester-united-1878", "from": 1945, "to": 1969 },
+      { "teamName": "Great Britain", "from": 1948, "to": 1948 },
+      { "team": "SCO", "from": 1958, "to": 1958 },
+      { "team": "manchester-united-1878", "from": 1970, "to": 1971 }
+    ],
+    "honours": [
+      { "team": "manchester-united-1878", "competition": "FA Cup", "season": "1947/48" },
+      { "team": "manchester-united-1878", "competition": "Football League First Division", "season": "1951/52" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1952" },
+      { "team": "manchester-united-1878", "competition": "Football League First Division", "season": "1955/56" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1956/57" },
+      { "team": "manchester-united-1878", "competition": "Football League First Division", "season": "1956/57" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1957/58" },
+      { "team": "manchester-united-1878", "competition": "FA Cup", "season": "1962/63" },
+      { "team": "manchester-united-1878", "competition": "Football League First Division", "season": "1964/65" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1965/66" },
+      { "team": "manchester-united-1878", "competition": "Football League First Division", "season": "1966/67" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1967/68" },
+      { "team": "manchester-united-1878", "competition": "UEFA Champions League", "season": "1967/68" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q206237" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Matt_Busby" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Busby demanded an unprecedented level of control over team selection, player transfers and training sessions, but his great teams were remembered more for flair and youth than for rigid discipline.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "His sides repeatedly adapted across eras to win the 1968 European Cup after the Munich disaster, but the record is stronger for long-term team building than for in-match tactical innovation.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "Busby is the clear leader here because he built Manchester United around the Busby Babes, repeatedly turning teenagers and early-20s players into first-team regulars and stars from the late 1940s through the 1950s.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He took a war-ravaged United to FA Cup glory in 1948, the First Division title in 1952, and rebuilt again after Munich to win the FA Cup in 1963 and the league in 1965 and 1967.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "During his time, United usually played in a 2-3-5 formation early on, later moving to a WM (3-2-2-3) formation.",
+        "formationSource": "https://www.mufcinfo.com/manupag/articles/article_pages/evolution-of-manchester-united-tactical-systems.html",
+        "id": 4,
+        "otherFormations": [
+          {
+            "formation": "3-2-2-3",
+            "quote": "During his time, United usually played in a 2-3-5 formation early on, later moving to a WM (3-2-2-3) formation.",
+            "source": "https://www.mufcinfo.com/manupag/articles/article_pages/evolution-of-manchester-united-tactical-systems.html"
+          }
+        ],
+        "sources": [
+          { "reference": "Q206237", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Matt_Busby", "type": "wikipedia" }
+        ],
+        "starsReason": "Won five First Division titles and the European Cup with Manchester United, rebuilding the club post-Munich disaster and establishing them as a European powerhouse over a 24-year tenure."
+      },
+      "dnaCode": "BUS",
+      "id": 11023
+    }
+  }
+}

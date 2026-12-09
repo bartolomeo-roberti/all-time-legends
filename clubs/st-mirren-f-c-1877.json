@@ -1,0 +1,43 @@
+{
+  "name": "St. Mirren F.C.",
+  "fullName": "St. Mirren Football Club",
+  "shortName": "SMF",
+  "country": "SCO",
+  "founded": "1877",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f3f3f3",
+        "pattern": "stripes",
+        "patternColour": "#969696",
+        "trim": "#191919",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white and grey vertical stripes, black trim; black shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Scottish Cup", "season": "1986/87" },
+    { "competition": "Scottish League Cup", "season": "2025/26" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Paeslium Textorum",
+      "cloneShortName": "PAE",
+      "fictionalId": 1634,
+      "foundedSource": "https://www.wikidata.org/wiki/Q319136",
+      "id": 2533,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=St_Mirren_F.C.&oldid=1383675305",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Paeslium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

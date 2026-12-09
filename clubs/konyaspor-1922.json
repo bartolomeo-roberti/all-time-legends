@@ -1,0 +1,58 @@
+{
+  "name": "Konyaspor",
+  "fullName": "Konyaspor Kulübü",
+  "shortName": "KON",
+  "country": "TUR",
+  "founded": "1922",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#01753a",
+        "trim": "#008250",
+        "shorts": "#008250",
+        "socks": "#008250",
+        "description": "white and green vertical stripes, green trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#01753a",
+        "shorts": "#006030",
+        "socks": "#ffffff",
+        "description": "white, green trim; dark green shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Turkish Cup", "season": "2016/17" },
+    { "competition": "Turkish Super Cup", "season": "2017/18" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q513840" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iconium Rotarum",
+      "cloneShortName": "ICO",
+      "fictionalId": 645,
+      "foundedSource": "https://www.wikidata.org/wiki/Q513840",
+      "id": 981,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Konyaspor&oldid=1383139139",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Konyaspor&oldid=1383139139",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iconium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

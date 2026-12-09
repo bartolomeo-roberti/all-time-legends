@@ -1,0 +1,153 @@
+{
+  "name": { "known": "Krčil", "given": "Rudolf", "family": "Krčil", "full": "Rudolf Krčil" },
+  "born": "1906",
+  "nationality": "TCH",
+  "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1930,
+    "mainClub": "teplitzer-fk-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CMF known for tactical intelligence and distribution; 1920s-30s Czechoslovakian midfield organizer.",
+    "careerSummary": "Emerged at SK Kladno; peak at Sparta Prague (1920s); midfield stalwart, multiple league titles.",
+    "career": [
+      { "season": "1927/28", "club": "teplitzer-fk-1903" },
+      { "season": "1928/29", "club": "teplitzer-fk-1903" },
+      { "season": "1929/30", "club": "teplitzer-fk-1903" },
+      { "season": "1930/31", "club": "teplitzer-fk-1903" },
+      { "season": "1931/32", "club": "teplitzer-fk-1903" },
+      { "season": "1932/33", "club": "teplitzer-fk-1903" },
+      { "season": "1933/34", "club": "sk-slavia-prague-1892" },
+      { "season": "1934/35", "club": "sk-slavia-prague-1892" },
+      { "season": "1935/36", "club": "sk-slavia-prague-1892" },
+      { "season": "1936/37", "club": "sk-slavia-prague-1892" },
+      { "season": "1937/38", "club": "floriana-f-c-1894" },
+      { "season": "1938/39", "club": "floriana-f-c-1894" },
+      { "season": "1942/43", "club": "fc-st-pauli-1910" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1929, "to": 1929 },
+      { "team": "TCH", "from": 1930, "to": 1930 },
+      { "team": "TCH", "from": 1931, "to": 1931 },
+      { "team": "TCH", "from": 1932, "to": 1932 },
+      { "team": "TCH", "from": 1933, "to": 1933 },
+      { "team": "TCH", "from": 1934, "to": 1934 },
+      { "team": "TCH", "from": 1935, "to": 1935 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1326954" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "RFK",
+      "id": 8498,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Rudolf_Kr%C4%8Dil.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 20, "from": 1929, "goals": 0, "rows": 7, "team": "Czechoslovakia", "to": 1935 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "teplitzer-fk-1903", "from": 1927, "goals": 0, "to": 1933 },
+          { "club": "sk-slavia-prague-1892", "from": 1933, "goals": 0, "to": 1937 },
+          { "club": "floriana-f-c-1894", "from": 1937, "to": 1939 },
+          { "club": "fc-st-pauli-1910", "from": 1942, "to": 1942 },
+          { "club": "fk-teplice-1945" }
+        ]
+      }
+    }
+  }
+}

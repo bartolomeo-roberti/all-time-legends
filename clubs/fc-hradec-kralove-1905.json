@@ -1,0 +1,54 @@
+{
+  "name": "FC Hradec Králové",
+  "fullName": "Football Club Hradec Králové",
+  "shortName": "HKR",
+  "country": "CZE",
+  "founded": "1905",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#454545",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and dark grey vertical stripes; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czech National Football League", "season": "2000/01" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Reginogradecium Regum",
+      "cloneShortName": "RAF",
+      "fictionalId": 536,
+      "foundedSource": "https://www.wikidata.org/wiki/Q581423",
+      "id": 813,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Hradec_Kr%C3%A1lov%C3%A9&oldid=1384353624",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Hradec_Kr%C3%A1lov%C3%A9&oldid=1384353624",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Reginogradecium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "FC Zirka Kropyvnytskyi",
+  "fullName": "Football Club Zirka Kropyvnytskyi",
+  "shortName": "ZIR",
+  "country": "UKR",
+  "founded": "1911",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ff0000",
+        "socks": "#fff000",
+        "description": "red, yellow trim; red shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, yellow trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Elisabethopolis Aurorarum",
+      "cloneShortName": "RRR",
+      "fictionalId": 1321,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2617777",
+      "id": 2198,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Zirka_Kropyvnytskyi&oldid=1342125184",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Zirka_Kropyvnytskyi&oldid=1342125184",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Elisabethopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

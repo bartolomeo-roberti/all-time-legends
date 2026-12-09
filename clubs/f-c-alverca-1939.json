@@ -1,0 +1,49 @@
+{
+  "name": "F.C. Alverca",
+  "shortName": "ALV",
+  "country": "POR",
+  "founded": "1939",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "plain", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, red trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vilafranca Bovis",
+      "cloneShortName": "BVS",
+      "fictionalId": 1622,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1386850",
+      "id": 2521,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Alverca&oldid=1383371132",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Alverca&oldid=1383371132",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vilafranca",
+      "latinCitySource": "latinized"
+    }
+  }
+}

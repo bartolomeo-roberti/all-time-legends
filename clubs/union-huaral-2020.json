@@ -1,0 +1,55 @@
+{
+  "name": "Union Huaral",
+  "fullName": "Unión Deportiva Huaral",
+  "shortName": "HUA",
+  "country": "PER",
+  "founded": "2020",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0013",
+        "trim": "#99000c",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and red vertical stripes, dark red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#fe4d01",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#fe4d01",
+        "socks": "#fe4d01",
+        "description": "orange, white trim; orange shorts, orange socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga 1 (Peru)", "season": "1976" },
+    { "competition": "Liga 2 (Peru)", "season": "1994" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Huaralum Agricolarum",
+      "cloneShortName": "HUA",
+      "fictionalId": 948,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1847803",
+      "id": 1772,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%B3n_Huaral&oldid=1344341363",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%B3n_Huaral&oldid=1344341363",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Huaralum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

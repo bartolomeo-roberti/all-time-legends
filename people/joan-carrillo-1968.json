@@ -1,0 +1,41 @@
+{
+  "name": { "known": "Joan Carrillo", "given": "Joan", "family": "Carrillo" },
+  "born": "1968",
+  "nationality": "ESP",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "girona-fc-1930", "from": 2006, "to": 2007 },
+      { "team": "fehervar-fc-1941", "from": 2014, "to": 2015 },
+      { "team": "union-deportiva-almeria-1989", "from": 2015, "to": 2015 },
+      { "team": "hajduk-split-1911", "from": 2016, "to": 2017 },
+      { "team": "wisla-krakow-1906", "from": 2018, "to": 2018 },
+      { "team": "fehervar-fc-1941", "from": 2019, "to": 2020 },
+      { "teamName": "AEK Larnaca", "from": 2020, "to": 2020 },
+      { "teamName": "Debrecen", "from": 2021, "to": 2022 },
+      { "team": "club-deportivo-lugo-1953", "from": 2023, "to": 2023 },
+      { "team": "rcd-espanyol-de-barcelona-1900" }
+    ],
+    "honours": [
+      { "team": "fehervar-fc-1941", "competition": "Nemzeti Bajnokság I", "season": "2014/15" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q17000581" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Joan_Carrillo" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 265,
+        "sources": [
+          { "reference": "Q17000581", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Joan_Carrillo", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career without a major title, highlighted by winning the Hungarian Premier League with Videoton in 2014/15."
+      },
+      "dnaCode": "ILL",
+      "id": 11170
+    }
+  }
+}

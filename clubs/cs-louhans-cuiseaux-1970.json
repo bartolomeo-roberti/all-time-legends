@@ -1,0 +1,52 @@
+{
+  "name": "CS Louhans-Cuiseaux",
+  "shortName": "LOU",
+  "country": "FRA",
+  "founded": "1970",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-chevron", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ece605",
+        "pattern": "plain",
+        "trim": "#ece605",
+        "shorts": "#c60606",
+        "socks": "#c60606",
+        "description": "yellow; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q747693" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Louhans Castrorum",
+      "cloneShortName": "LOU",
+      "fictionalId": 1787,
+      "foundedSource": "https://www.wikidata.org/wiki/Q747693",
+      "id": 2722,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Louhans-Cuiseaux_FC&oldid=1359715001",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Louhans-Cuiseaux_FC&oldid=1359715001",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Louhans",
+      "latinCitySource": "la-label"
+    }
+  }
+}

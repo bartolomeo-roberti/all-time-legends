@@ -1,0 +1,54 @@
+{
+  "name": "SV Ried",
+  "fullName": "Sportverein Ried",
+  "shortName": "RID",
+  "country": "AUT",
+  "founded": "1912",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#02693b",
+        "pattern": "plain",
+        "trim": "#02693b",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark green; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "UEFA Intertoto Cup", "season": "2006" },
+    { "competition": "Austrian Cup", "season": "2010/11" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rieda Fontis",
+      "cloneShortName": "RIE",
+      "fictionalId": 478,
+      "foundedSource": "https://www.wikidata.org/wiki/Q457460",
+      "id": 730,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Ried&oldid=1382845990",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Ried&oldid=1382845990",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rieda",
+      "latinCitySource": "la-label"
+    }
+  }
+}

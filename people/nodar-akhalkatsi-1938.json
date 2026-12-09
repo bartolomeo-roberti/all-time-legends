@@ -1,0 +1,64 @@
+{
+  "name": { "known": "Nodar Akhalkatsi", "given": "Nodar", "family": "Akhalkatsi" },
+  "born": "1938",
+  "nationality": "GEO",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 0, "reading": 0, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "teamName": "Lokomotivi Tbilisi", "from": 1967, "to": 1970 },
+      { "team": "fc-dinamo-tbilisi-1925", "from": 1974, "to": 1975 },
+      { "team": "fc-dinamo-tbilisi-1925", "from": 1976, "to": 1983 },
+      { "team": "fc-dinamo-tbilisi-1925", "from": 1985, "to": 1986 }
+    ],
+    "honours": [
+      { "team": "fc-dinamo-tbilisi-1925", "competition": "Soviet Cup", "season": "1976" },
+      { "team": "fc-dinamo-tbilisi-1925", "competition": "Soviet Top League", "season": "1978" },
+      { "team": "fc-dinamo-tbilisi-1925", "competition": "Soviet Cup", "season": "1979" },
+      { "team": "fc-dinamo-tbilisi-1925", "competition": "UEFA Cup Winners' Cup", "season": "1980/81" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2980095" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Nodar_Akhalkatsi" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Across his main Dinamo Tbilisi spell the team produced strong defensive results over 330 matches, suggesting an organized side, though the record does not show extreme discipline hallmarks like exceptional disciplinary figures.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "His Dinamo Tbilisi sides won the 1979 and 1980 Soviet Cups after the league title, indicating he could adjust successfully across knockout games and different opponents.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He brought through the Dinamo Tbilisi core of David Kipiani, Ramaz Shengelia, Vitaly Daraselia, Tengiz Sulakvelidze, and Aleksandr Chivadze into a team that won the 1978 Soviet league and the 1981 European Cup Winners' Cup.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He guided Dinamo Tbilisi to the 1978 Soviet Top League title and the 1981 European Cup Winners' Cup, achievements that show he could lift a squad to major honors.",
+            "source": "editor"
+          }
+        ],
+        "id": 121,
+        "sources": [
+          { "reference": "Q2980095", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Nodar_Akhalkatsi", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Soviet Top League, two Soviet Cups, and the UEFA Cup Winners' Cup with Dinamo Tbilisi, marking a successful tenure at a top-division club."
+      },
+      "dnaCode": "NAA",
+      "id": 11085,
+      "lookPhotoDate": "1981-04-21",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Nodar_Akhalkatsi._1981.jpg"
+    }
+  }
+}

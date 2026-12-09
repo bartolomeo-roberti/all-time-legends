@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Bajić", "given": "Mane", "family": "Bajić", "full": "Mane Bajić" },
+  "born": "1941",
+  "nationality": "YUG",
+  "appearance": {
+    "height": 178,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1967,
+    "mainClub": "fk-partizan-1945",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Central midfielder known for his tactical intelligence and ball control; a pivotal player in Yugoslavia’s 1960s football.",
+    "careerSummary": "Emerged at FK Partizan; peak years at Partizan (1960s); celebrated as a midfield legend in Yugoslav football.",
+    "career": [
+      { "season": "1962/63", "club": "fk-partizan-1945", "apps": 4, "goals": 0 },
+      { "season": "1963/64", "club": "fk-partizan-1945", "apps": 8, "goals": 0 },
+      { "season": "1964/65", "club": "fk-partizan-1945", "apps": 5, "goals": 1 },
+      { "season": "1965/66", "club": "fk-partizan-1945", "apps": 26, "goals": 3 },
+      { "season": "1966/67", "club": "fk-partizan-1945", "apps": 30, "goals": 5 },
+      { "season": "1967/68", "club": "fk-partizan-1945", "apps": 30, "goals": 5 },
+      { "season": "1968/69", "club": "fk-partizan-1945", "apps": 31, "goals": 1 },
+      { "season": "1969/70", "club": "fk-partizan-1945", "apps": 20, "goals": 0 },
+      { "season": "1970/71", "club": "lille-osc-1944", "apps": 21, "goals": 3 },
+      { "season": "1971/72", "club": "lille-osc-1944", "apps": 17, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "from": 1966, "to": 1966, "caps": 1, "goals": 0 },
+      { "team": "YUG", "from": 1967, "to": 1967 },
+      { "team": "YUG", "from": 1968, "to": 1968 },
+      { "team": "YUG", "from": 1969, "to": 1969, "caps": 1, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2067061" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "BJC",
+      "id": 9733,
+      "lookPhotoDate": "1966-05-11",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Mane_Baji%C4%87_(1966).jpg",
+      "player": {
+        "careerSources": ["sonar", "sonar", "sonar", "sonar", "sonar", "sonar", "sonar", "sonar", "sonar", "sonar"],
+        "confidence": "low",
+        "national": [
+          { "apps": 2, "from": 1966, "goals": 0, "rows": 4, "team": "Yugoslavia", "to": 1969 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 154, "club": "fk-partizan-1945", "from": 1962, "goals": 15, "to": 1970 },
+          { "apps": 38, "club": "lille-osc-1944", "from": 1970, "goals": 4, "to": 1972 }
+        ]
+      }
+    }
+  }
+}

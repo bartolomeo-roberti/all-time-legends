@@ -1,0 +1,41 @@
+{
+  "name": { "known": "Özkan Sümer", "given": "Özkan", "family": "Sümer" },
+  "born": "1940",
+  "nationality": "TUR",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "trabzonspor-1967", "from": 1978, "to": 1981 },
+      { "team": "TUR", "from": 1981, "to": 1981 },
+      { "team": "galatasaray-s-k-1905", "from": 1981, "to": 1983 },
+      { "team": "trabzonspor-1967", "from": 1984, "to": 1985 },
+      { "team": "trabzonspor-1967", "from": 1990, "to": 1991 },
+      { "team": "trabzonspor-1967", "from": 1998, "to": 1998 },
+      { "teamName": "Mobellaspor", "from": 2000, "to": 2001 }
+    ],
+    "honours": [
+      { "team": "trabzonspor-1967", "competition": "Süper Lig", "season": "1978/79" },
+      { "team": "trabzonspor-1967", "competition": "Süper Lig", "season": "1980/81" },
+      { "team": "galatasaray-s-k-1905", "competition": "Turkish Cup", "season": "1981/82" },
+      { "team": "trabzonspor-1967", "competition": "Prime Minister's Cup (Turkey)", "season": "1984/85" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q307905" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Özkan_Sümer" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 412,
+        "sources": [
+          { "reference": "Q307905", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Özkan_Sümer", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Turkish league titles and several domestic cups with Trabzonspor and Galatasaray, marking a long top-division career with national honors."
+      },
+      "dnaCode": "SUE",
+      "id": 11271
+    }
+  }
+}

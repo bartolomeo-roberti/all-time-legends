@@ -1,0 +1,52 @@
+{
+  "name": "Club Tijuana",
+  "shortName": "TIJ",
+  "country": "MEX",
+  "founded": "2007",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#d10000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f00000",
+        "shorts": "#f00000",
+        "socks": "#f00000",
+        "description": "white, red trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga MX", "season": "2012" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tiiuana Transmarina",
+      "cloneShortName": "TRA",
+      "fictionalId": 548,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1103168",
+      "id": 830,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Tijuana&oldid=1384074784",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Tijuana&oldid=1384074784",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tiiuana",
+      "latinCitySource": "latinized"
+    }
+  }
+}

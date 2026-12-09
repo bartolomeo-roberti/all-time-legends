@@ -1,0 +1,59 @@
+{
+  "name": "Hellas Verona",
+  "fullName": "Hellas Verona Football Club",
+  "shortName": "VRN",
+  "country": "ITA",
+  "founded": "1903",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#203664",
+        "pattern": "plain",
+        "trim": "#f3f300",
+        "shorts": "#203664",
+        "socks": "#203664",
+        "description": "dark blue, yellow trim; dark blue shorts, dark blue socks"
+      },
+      "away": {
+        "shirt": "#ffdc00",
+        "pattern": "plain",
+        "trim": "#203664",
+        "shorts": "#ffdc00",
+        "socks": "#ffdc00",
+        "description": "yellow, dark blue trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1981/82" },
+    { "competition": "Serie A", "season": "1984/85" },
+    { "competition": "Serie B", "season": "1998/99" },
+    { "competition": "Lega Pro", "season": "2015/16" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8639" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Verona Graeca",
+      "cloneShortName": "GRA",
+      "fictionalId": 179,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8639",
+      "id": 323,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hellas_Verona_FC&oldid=1380790359",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hellas_Verona_FC&oldid=1380790359",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Verona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

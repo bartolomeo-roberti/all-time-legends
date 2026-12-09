@@ -1,0 +1,51 @@
+{
+  "name": "Anagennisi Deryneia FC",
+  "shortName": "ADF",
+  "country": "CYP",
+  "founded": "1920",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#00782f",
+        "trim": "#00792b",
+        "shorts": "#00792b",
+        "socks": "#00792b",
+        "description": "white and green vertical stripes, green trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "black and red vertical stripes, red trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Derineia Florum",
+      "cloneShortName": "DRN",
+      "fictionalId": 1086,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2394731",
+      "id": 1954,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Anagennisi_Deryneia_FC&oldid=1375073275",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Anagennisi_Deryneia_FC&oldid=1375073275",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Derineia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

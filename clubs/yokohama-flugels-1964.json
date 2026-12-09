@@ -1,0 +1,54 @@
+{
+  "name": "Yokohama Flügels",
+  "shortName": "YOF",
+  "country": "JPN",
+  "founded": "1964",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000040",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Asian Cup Winners' Cup", "season": "1995" },
+    { "competition": "Asian Super Cup", "season": "1995" },
+    { "competition": "Emperor's Cup", "season": "1998" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Yokohama Serica",
+      "cloneShortName": "YKH",
+      "fictionalId": 197,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1368488",
+      "id": 344,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Yokohama_Fl%C3%BCgels&oldid=1367135588",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Yokohama_Fl%C3%BCgels&oldid=1367135588",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Yokohama",
+      "latinCitySource": "la-label"
+    }
+  }
+}

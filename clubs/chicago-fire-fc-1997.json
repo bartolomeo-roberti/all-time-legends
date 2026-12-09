@@ -1,0 +1,63 @@
+{
+  "name": "Chicago Fire FC",
+  "shortName": "FIR",
+  "country": "USA",
+  "founded": "1997",
+  "colours": { "primary": "#dc3a2c", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-bend", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#d6dde0",
+        "pattern": "plain",
+        "trim": "#d6dde0",
+        "shorts": "#d6dde0",
+        "socks": "#d6dde0",
+        "description": "light grey; light grey shorts, light grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "MLS Cup", "season": "1998" },
+    { "competition": "U.S. Open Cup", "season": "1998" },
+    { "competition": "Central Division (MLS)", "season": "2000" },
+    { "competition": "U.S. Open Cup", "season": "2000" },
+    { "competition": "Central Division (MLS)", "season": "2001" },
+    { "competition": "Supporters' Shield", "season": "2003" },
+    { "competition": "U.S. Open Cup", "season": "2003" },
+    { "competition": "USL League Two", "season": "2008" },
+    { "competition": "USL League Two", "season": "2009" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q308683" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sicagum Aquilonis",
+      "cloneShortName": "SCG",
+      "fictionalId": 892,
+      "foundedSource": "https://www.wikidata.org/wiki/Q308683",
+      "id": 1674,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chicago_Fire_FC&oldid=1384710606",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chicago_Fire_FC&oldid=1384710606",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sicagum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

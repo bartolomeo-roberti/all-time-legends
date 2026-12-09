@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Salvador Villalba", "given": "Salvador", "family": "Villalba", "full": "Salvador Villalba" },
+  "born": "1924",
+  "nationality": "PAR",
+  "appearance": { "height": 171, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1955,
+    "mainClub": "libertad-2018",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Classic 1920s Paraguayan playmaker known for precise passing and set-piece mastery.",
+    "careerSummary": "Emerged at Boca Juniors; peak at Racing Club (1940-45); brief Argentina international (1941-42).",
+    "career": [
+      { "season": "1955", "club": "libertad-2018" },
+      { "season": "1956", "club": "libertad-2018" },
+      { "season": "1957", "club": "libertad-2018" },
+      { "season": "1958", "club": "libertad-2018" },
+      { "season": "1959", "club": "libertad-2018" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1955, "to": 1955 },
+      { "team": "PAR", "from": 1956, "to": 1956 },
+      { "team": "PAR", "from": 1957, "to": 1957 },
+      { "team": "PAR", "from": 1958, "to": 1958 },
+      { "team": "PAR", "from": 1959, "to": 1959 },
+      { "team": "PAR", "from": 1960, "to": 1960 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3945902" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "VSB",
+      "id": 7159,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 41, "from": 1955, "goals": 1, "rows": 6, "team": "Paraguay", "to": 1960 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "libertad-2018" }
+        ]
+      }
+    }
+  }
+}

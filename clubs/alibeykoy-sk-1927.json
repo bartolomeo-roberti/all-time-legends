@@ -1,0 +1,51 @@
+{
+  "name": "Alibeyköy SK",
+  "fullName": "Alibeyköy Spor Kulübü",
+  "shortName": "LBY",
+  "country": "TUR",
+  "founded": "1927",
+  "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff7f00",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ff7f00",
+        "description": "orange and blue vertical stripes, blue trim; blue shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ff7f00",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "orange, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Constantinopolis Obryzorum",
+      "cloneShortName": "OBR",
+      "fictionalId": 873,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1636001",
+      "id": 1635,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alibeyk%C3%B6y_S.K.&oldid=1364348738",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alibeyk%C3%B6y_S.K.&oldid=1364348738",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Constantinopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

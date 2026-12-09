@@ -1,0 +1,49 @@
+{
+  "name": "FC Volgar Astrakhan",
+  "shortName": "VGA",
+  "country": "RUS",
+  "founded": "1925",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000060",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000060",
+        "socks": "#000060",
+        "description": "navy, white trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Astrachanum Piscatorum",
+      "cloneShortName": "PUM",
+      "fictionalId": 1378,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2299795",
+      "id": 2256,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Volgar_Astrakhan&oldid=1376167883",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Volgar_Astrakhan&oldid=1376167883",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Astrachanum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

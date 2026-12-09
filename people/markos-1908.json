@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Markos", "given": "Imre", "family": "Markos", "full": "Imre Markos" },
+  "born": "1908",
+  "nationality": "HUN",
+  "appearance": { "height": 179, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "bocskai-fc-1926",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "CFW known for prolific scoring and pioneering play; early-1900s Hungarian football legend.",
+    "careerSummary": "Emerged at MTK Budapest; peak in the 1920s; legendary forward in early Hungarian football.",
+    "career": [
+      { "season": "1935/36", "club": "bocskai-fc-1926" },
+      { "season": "1936/37", "club": "stade-rennais-f-c-1901" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1929, "to": 1929 },
+      { "team": "HUN", "from": 1930, "to": 1930 },
+      { "team": "HUN", "from": 1931, "to": 1931 },
+      { "team": "HUN", "from": 1932, "to": 1932 },
+      { "team": "HUN", "from": 1933, "to": 1933 },
+      { "team": "HUN", "from": 1934, "to": 1934 },
+      { "team": "HUN", "from": 1935, "to": 1935 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q905390" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "IMO",
+      "id": 6806,
+      "player": {
+        "careerSources": ["period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 20, "from": 1929, "goals": 5, "rows": 7, "team": "Hungary", "to": 1935 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "stade-rennais-f-c-1901", "from": 1936, "to": 1937 },
+          { "club": "bocskai-fc-1926" }
+        ]
+      }
+    }
+  }
+}

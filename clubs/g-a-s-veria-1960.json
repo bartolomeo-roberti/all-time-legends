@@ -1,0 +1,51 @@
+{
+  "name": "G.A.S. Veria",
+  "fullName": "Gymnastikos Athlītikos Syllogos Veria",
+  "shortName": "GAS",
+  "country": "GRE",
+  "founded": "1960",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-fess", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000a0",
+        "pattern": "hoops",
+        "patternColour": "#ad0101",
+        "trim": "#0000a0",
+        "shorts": "#0000a0",
+        "socks": "#ad0000",
+        "description": "blue and dark red hoops; blue shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Beroea Macedonum",
+      "cloneShortName": "MCD",
+      "fictionalId": 1106,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1348189",
+      "id": 1974,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=PAE_Veria&oldid=160510219",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=PAE_Veria&oldid=160510219",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Beroea",
+      "latinCitySource": "la-label"
+    }
+  }
+}

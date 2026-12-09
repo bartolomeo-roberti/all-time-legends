@@ -1,0 +1,39 @@
+{
+  "name": { "known": "Konstantin Beskov", "given": "Konstantin", "family": "Beskov" },
+  "born": "1920",
+  "nationality": "URS",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "fc-torpedo-moscow-1924", "from": 1956, "to": 1956 },
+      { "team": "pfc-cska-moscow-1911", "from": 1961, "to": 1962 },
+      { "team": "URS", "from": 1963, "to": 1964 },
+      { "team": "fc-zorya-luhansk-1923", "from": 1964, "to": 1965 },
+      { "team": "fc-lokomotiv-moscow-1923", "from": 1966, "to": 1966 },
+      { "team": "fc-dinamo-moscow-1923", "from": 1967, "to": 1972 },
+      { "team": "URS", "from": 1974, "to": 1974 },
+      { "team": "spartak-moscow-1922", "from": 1977, "to": 1988 },
+      { "team": "URS", "from": 1979, "to": 1982 },
+      { "teamName": "Asmaral", "from": 1991, "to": 1992 },
+      { "team": "fc-dinamo-moscow-1923", "from": 1994, "to": 1995 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q715307" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Konstantin_Beskov" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 669,
+        "sources": [
+          { "reference": "Q715307", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Konstantin_Beskov", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a European Championship final as national team coach, but no major club titles."
+      },
+      "dnaCode": "NTB",
+      "id": 11446
+    }
+  }
+}

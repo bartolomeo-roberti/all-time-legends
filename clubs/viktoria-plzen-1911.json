@@ -1,0 +1,67 @@
+{
+  "name": "Viktoria Plzeň",
+  "fullName": "FC Viktoria Plzeň",
+  "shortName": "PLZ",
+  "country": "CZE",
+  "founded": "1911",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ff0000",
+        "description": "blue and red vertical stripes, white trim; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#3c2324",
+        "pattern": "plain",
+        "trim": "#3c2324",
+        "shorts": "#3c2324",
+        "socks": "#3c2324",
+        "description": "maroon; maroon shorts, maroon socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czech National Football League", "season": "2002/03" },
+    { "competition": "Czech Cup", "season": "2009/10" },
+    { "competition": "Czech First League", "season": "2010/11" },
+    { "competition": "Czech Supercup", "season": "2011/12" },
+    { "competition": "Czech First League", "season": "2012/13" },
+    { "competition": "Czech First League", "season": "2014/15" },
+    { "competition": "Czech First League", "season": "2015/16" },
+    { "competition": "Czech Supercup", "season": "2015/16" },
+    { "competition": "Czech First League", "season": "2017/18" },
+    { "competition": "Czech First League", "season": "2021/22" },
+    { "competition": "Czech First League", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q206838" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pilsna Fontis",
+      "cloneShortName": "PIL",
+      "fictionalId": 286,
+      "foundedSource": "https://www.wikidata.org/wiki/Q206838",
+      "id": 460,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Viktoria_Plze%C5%88&oldid=1380090877",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Viktoria_Plze%C5%88&oldid=1380090877",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pilsna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

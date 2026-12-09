@@ -1,0 +1,161 @@
+{
+  "name": { "known": "Scherfke", "given": "Friedrich", "family": "Scherfke", "full": "Friedrich Egon Scherfke" },
+  "born": "1909",
+  "nationality": "POL",
+  "appearance": {
+    "height": 182,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "warta-poznan-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 156,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "Early 20th-century CFW known for technical dribbling; pre-war playmaking.",
+    "careerSummary": "Emerged at Warta Poznań; peak at Poland national team (1930s); pre-WWII pioneer of Polish football.",
+    "career": [
+      { "season": "1925", "club": "warta-poznan-1912" },
+      { "season": "1926", "club": "warta-poznan-1912" },
+      { "season": "1927", "club": "warta-poznan-1912" },
+      { "season": "1928", "club": "warta-poznan-1912" },
+      { "season": "1929", "club": "warta-poznan-1912" },
+      { "season": "1930", "club": "warta-poznan-1912" },
+      { "season": "1931", "club": "warta-poznan-1912" },
+      { "season": "1932", "club": "warta-poznan-1912" },
+      { "season": "1933", "club": "warta-poznan-1912" },
+      { "season": "1934", "club": "warta-poznan-1912" },
+      { "season": "1935", "club": "warta-poznan-1912" },
+      { "season": "1936", "club": "warta-poznan-1912" },
+      { "season": "1937", "club": "warta-poznan-1912" },
+      { "season": "1938", "club": "warta-poznan-1912" },
+      { "season": "1939", "club": "warta-poznan-1912" }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 1932, "to": 1932, "caps": 1, "goals": 0 },
+      { "team": "POL", "from": 1933, "to": 1933 },
+      { "team": "POL", "from": 1934, "to": 1934 },
+      { "team": "POL", "from": 1935, "to": 1935, "caps": 3, "goals": 0 },
+      { "team": "POL", "from": 1936, "to": 1936, "caps": 4, "goals": 0 },
+      { "team": "POL", "from": 1937, "to": 1937, "caps": 1, "goals": 0 },
+      { "team": "POL", "from": 1938, "to": 1938, "caps": 3, "goals": 1 }
+    ],
+    "honours": [
+      { "team": "warta-poznan-1912", "competition": "Ekstraklasa", "season": "1929" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q69223" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "FHK",
+      "id": 6233,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 12, "from": 1932, "goals": 1, "rows": 7, "team": "Poland", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 235, "club": "warta-poznan-1912", "from": 1925, "goals": 134, "to": 1939 }
+        ]
+      }
+    }
+  }
+}

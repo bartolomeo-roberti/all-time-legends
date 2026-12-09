@@ -1,0 +1,38 @@
+{
+  "name": { "known": "Nenad Bjeković", "given": "Nenad", "family": "Bjeković" },
+  "born": "1947",
+  "nationality": "YUG",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "fk-partizan-1945", "from": 1984, "to": 1987 },
+      { "team": "nice-1904", "from": 1987, "to": 1989 },
+      { "team": "fk-partizan-1945", "from": 1990, "to": 1990 }
+    ],
+    "honours": [
+      { "team": "fk-partizan-1945", "competition": "Yugoslav First League", "season": "1985/86" },
+      { "team": "fk-partizan-1945", "competition": "Yugoslav First League", "season": "1986/87" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2058161" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Nenad_Bjeković" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 309,
+        "sources": [
+          { "reference": "Q2058161", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Nenad_Bjeković", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Yugoslav First League titles with Partizan and had a brief stint with Nice, marking a solid but not extensive top-division coaching career."
+      },
+      "dnaCode": "NJI",
+      "id": 11204,
+      "lookPhotoDate": "2021-07-19",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Nenad_Bjekovi%C4%87_crop.jpg"
+    }
+  }
+}

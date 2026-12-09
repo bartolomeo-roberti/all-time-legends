@@ -1,0 +1,71 @@
+{
+  "name": "E.C. Vitória",
+  "fullName": "Esporte Clube Vitória",
+  "shortName": "ECV",
+  "country": "BRA",
+  "founded": "1899",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black and red vertical stripes, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#f8f7e7",
+        "pattern": "plain",
+        "trim": "#f8f7e7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Baiano", "season": "1992" },
+    { "competition": "Campeonato Baiano", "season": "1995" },
+    { "competition": "Copa do Nordeste", "season": "1997" },
+    { "competition": "Campeonato Baiano", "season": "1999" },
+    { "competition": "Copa do Nordeste", "season": "1999" },
+    { "competition": "Campeonato Baiano", "season": "2002" },
+    { "competition": "Campeonato Baiano", "season": "2003" },
+    { "competition": "Copa do Nordeste", "season": "2003" },
+    { "competition": "Campeonato Baiano", "season": "2004" },
+    { "competition": "Campeonato Baiano", "season": "2005" },
+    { "competition": "Campeonato Baiano", "season": "2007" },
+    { "competition": "Campeonato Baiano", "season": "2008" },
+    { "competition": "Campeonato Baiano", "season": "2009" },
+    { "competition": "Campeonato Baiano", "season": "2010" },
+    { "competition": "Campeonato Baiano", "season": "2017" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q274465" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Soteropolis Salutis",
+      "cloneShortName": "SOT",
+      "fictionalId": 398,
+      "foundedSource": "https://www.wikidata.org/wiki/Q274465",
+      "id": 620,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Esporte_Clube_Vit%C3%B3ria&oldid=1383670274",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Esporte_Clube_Vit%C3%B3ria&oldid=1383670274",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Soteropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

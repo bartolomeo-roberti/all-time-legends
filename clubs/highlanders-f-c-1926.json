@@ -1,0 +1,53 @@
+{
+  "name": "Highlanders F.C.",
+  "shortName": "HIG",
+  "country": "ZIM",
+  "founded": "1926",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1617971" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bulavaium Luporum",
+      "cloneShortName": "LUP",
+      "fictionalId": 1731,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1617971",
+      "id": 2666,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Highlanders_F.C.&oldid=1366663050",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Highlanders_F.C.&oldid=1366663050",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bulavaium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

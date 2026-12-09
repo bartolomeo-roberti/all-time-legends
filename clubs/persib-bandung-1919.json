@@ -1,0 +1,53 @@
+{
+  "name": "Persib Bandung",
+  "fullName": "Persatuan Sepakbola Indonesia Bandung",
+  "shortName": "PEB",
+  "country": "IDN",
+  "founded": "1919",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0a246f",
+        "pattern": "plain",
+        "trim": "#0a246f",
+        "shorts": "#0d2d8b",
+        "socks": "#0d2d8b",
+        "description": "dark blue; royal blue shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ececec",
+        "pattern": "plain",
+        "trim": "#ececec",
+        "shorts": "#000019",
+        "socks": "#000019",
+        "description": "white; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Super League (Indonesia)", "season": "2025/26" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bandungum Fertile",
+      "cloneShortName": "FEE",
+      "fictionalId": 1393,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1630834",
+      "id": 2274,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Persib_Bandung&oldid=1384698593",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Persib_Bandung&oldid=1384698593",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bandungum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Seongnam FC",
+  "fullName": "Seongnam Football Club",
+  "shortName": "SNG",
+  "country": "KOR",
+  "founded": "1989",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#050d10",
+        "pattern": "plain",
+        "trim": "#050d10",
+        "shorts": "#050d10",
+        "socks": "#050d10",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#14654d",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark teal trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Korean League Cup", "season": "1992" },
+    { "competition": "K League 1", "season": "1993" },
+    { "competition": "K League 1", "season": "1994" },
+    { "competition": "AFC Champions League Elite", "season": "1994/95" },
+    { "competition": "K League 1", "season": "1995" },
+    { "competition": "AFC Champions League Elite", "season": "1995/96" },
+    { "competition": "Asian Super Cup", "season": "1996" },
+    { "competition": "Korea Cup (domestic)", "season": "1999" },
+    { "competition": "K League 1", "season": "2001" },
+    { "competition": "K League 1", "season": "2002" },
+    { "competition": "K League Super Cup", "season": "2002" },
+    { "competition": "Korean League Cup", "season": "2002" },
+    { "competition": "K League 1", "season": "2003" },
+    { "competition": "A3 Champions Cup", "season": "2004" },
+    { "competition": "Korean League Cup", "season": "2004" },
+    { "competition": "K League 1", "season": "2006" },
+    { "competition": "AFC Champions League Elite", "season": "2010" },
+    { "competition": "Korea Cup (domestic)", "season": "2011" },
+    { "competition": "Korea Cup (domestic)", "season": "2014" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q482540" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Seongnamum Opulentum",
+      "cloneShortName": "OPM",
+      "fictionalId": 583,
+      "foundedSource": "https://www.wikidata.org/wiki/Q482540",
+      "id": 885,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Seongnam_FC&oldid=1383797405",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Seongnam_FC&oldid=1383797405",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Seongnamum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

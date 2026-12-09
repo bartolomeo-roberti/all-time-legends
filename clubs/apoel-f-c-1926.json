@@ -1,0 +1,90 @@
+{
+  "name": "APOEL F.C.",
+  "shortName": "APO",
+  "country": "CYP",
+  "founded": "1926",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffc80c",
+        "pattern": "plain",
+        "trim": "#0a0e20",
+        "shorts": "#0e00d9",
+        "socks": "#ffdd00",
+        "description": "amber, black trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#f85200",
+        "pattern": "plain",
+        "trim": "#802a00",
+        "shorts": "#000000",
+        "socks": "#ff5500",
+        "description": "orange, dark red trim; black shorts, orange socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Cypriot First Division", "season": "1986" },
+    { "competition": "Cypriot Super Cup", "season": "1986/87" },
+    { "competition": "Cypriot First Division", "season": "1991/92" },
+    { "competition": "Cypriot Cup", "season": "1992/93" },
+    { "competition": "Cypriot Super Cup", "season": "1992/93" },
+    { "competition": "Cypriot Cup", "season": "1994/95" },
+    { "competition": "Cypriot Cup", "season": "1995/96" },
+    { "competition": "Cypriot First Division", "season": "1995/96" },
+    { "competition": "Cypriot Cup", "season": "1996" },
+    { "competition": "Cypriot First Division", "season": "1996" },
+    { "competition": "Cypriot Super Cup", "season": "1996/97" },
+    { "competition": "Cypriot First Division", "season": "2001/02" },
+    { "competition": "Cypriot Super Cup", "season": "2002/03" },
+    { "competition": "Cypriot First Division", "season": "2003/04" },
+    { "competition": "Cypriot Super Cup", "season": "2004" },
+    { "competition": "Cypriot First Division", "season": "2006/07" },
+    { "competition": "Cypriot Cup", "season": "2007/08" },
+    { "competition": "Cypriot Super Cup", "season": "2008" },
+    { "competition": "Cypriot First Division", "season": "2008/09" },
+    { "competition": "Cypriot Super Cup", "season": "2008/09" },
+    { "competition": "Cypriot Super Cup", "season": "2009" },
+    { "competition": "Cypriot First Division", "season": "2010/11" },
+    { "competition": "Cypriot Super Cup", "season": "2011/12" },
+    { "competition": "Cypriot First Division", "season": "2012/13" },
+    { "competition": "Cypriot Cup", "season": "2013/14" },
+    { "competition": "Cypriot First Division", "season": "2013/14" },
+    { "competition": "Cypriot Super Cup", "season": "2013/14" },
+    { "competition": "Cypriot Cup", "season": "2014/15" },
+    { "competition": "Cypriot First Division", "season": "2014/15" },
+    { "competition": "Cypriot First Division", "season": "2015/16" },
+    { "competition": "Cypriot First Division", "season": "2016/17" },
+    { "competition": "Cypriot First Division", "season": "2017/18" },
+    { "competition": "Cypriot First Division", "season": "2018/19" },
+    { "competition": "Cypriot Super Cup", "season": "2019/20" },
+    { "competition": "Cypriot First Division", "season": "2023/24" },
+    { "competition": "Cypriot Super Cup", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q131378" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nicosia Veneris",
+      "cloneShortName": "VES",
+      "fictionalId": 629,
+      "foundedSource": "https://www.wikidata.org/wiki/Q131378",
+      "id": 959,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=APOEL_FC&oldid=1379735710",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=APOEL_FC&oldid=1379735710",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nicosia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

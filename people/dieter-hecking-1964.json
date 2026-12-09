@@ -1,0 +1,47 @@
+{
+  "name": { "known": "Dieter Hecking", "given": "Dieter", "family": "Hecking" },
+  "born": "1964",
+  "nationality": "GER",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "SC Verl", "from": 2000, "to": 2001 },
+      { "teamName": "VfB Lübeck", "from": 2001, "to": 2004 },
+      { "team": "alemannia-aachen-1900", "from": 2004, "to": 2006 },
+      { "team": "hannover-96-1896", "from": 2006, "to": 2009 },
+      { "team": "nurnberg-1900", "from": 2009, "to": 2012 },
+      { "team": "vfl-wolfsburg-1945", "from": 2012, "to": 2016 },
+      { "team": "borussia-monchengladbach-1900", "from": 2016, "to": 2019 },
+      { "team": "hamburger-sv-1887", "from": 2019, "to": 2020 },
+      { "team": "nurnberg-1900", "from": 2023, "to": 2023 },
+      { "team": "vfl-bochum-1938", "from": 2024, "to": 2025 },
+      { "team": "vfl-wolfsburg-1945", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "alemannia-aachen-1900", "competition": "2. Bundesliga", "season": "2005/06" },
+      { "team": "vfl-wolfsburg-1945", "competition": "DFB-Pokal", "season": "2014/15" },
+      { "team": "vfl-wolfsburg-1945", "competition": "Franz Beckenbauer Supercup", "season": "2015/16" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q73135" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Dieter_Hecking" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 683,
+        "sources": [
+          { "reference": "Q73135", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Dieter_Hecking", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career without a major title, highlighted by a DFB-Pokal win with VfL Wolfsburg."
+      },
+      "dnaCode": "DHG",
+      "id": 11454,
+      "lookPhotoDate": "2013-08-16",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Dieter_Hecking_-_Pressekonferenz_zur_Vorstellung_von_Luiz_Gustavo_2013_(cropped).jpg"
+    }
+  }
+}

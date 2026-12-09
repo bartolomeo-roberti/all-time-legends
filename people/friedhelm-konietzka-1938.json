@@ -1,0 +1,49 @@
+{
+  "name": { "known": "Friedhelm Konietzka", "given": "Friedhelm", "family": "Konietzka" },
+  "born": "1938",
+  "nationality": "GER",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 118,
+    "spells": [
+      { "team": "zurich-1896", "from": 1971, "to": 1978 },
+      { "team": "young-boys-1898", "from": 1978, "to": 1980 },
+      { "team": "grasshopper-1886", "from": 1980, "to": 1982 },
+      { "teamName": "Hessen Kassel", "from": 1982, "to": 1983 },
+      { "team": "kfc-uerdingen-05-1905", "from": 1983, "to": 1984 },
+      { "team": "borussia-dortmund-1909", "from": 1984, "to": 1985 },
+      { "team": "grasshopper-1886", "from": 1985, "to": 1986 },
+      { "teamName": "Grasshoppers", "from": 1985, "to": 1986 },
+      { "team": "zurich-1896", "from": 1987, "to": 1988 },
+      { "team": "kfc-uerdingen-05-1905", "from": 1990, "to": 1991 },
+      { "teamName": "Bayer Uerdingen", "from": 1990, "to": 1991 },
+      { "team": "fc-luzern-1901", "from": 1993, "to": 1994 }
+    ],
+    "honours": [
+      { "team": "zurich-1896", "competition": "Swiss Super League", "season": "1973/74" },
+      { "team": "zurich-1896", "competition": "Swiss Super League", "season": "1974/75" },
+      { "team": "zurich-1896", "competition": "Swiss Super League", "season": "1975/76" },
+      { "team": "grasshopper-1886", "competition": "Swiss Super League", "season": "1981/82" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q486573" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Friedhelm_Konietzka" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 545,
+        "sources": [
+          { "reference": "Q486573", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Friedhelm_Konietzka", "type": "wikipedia" }
+        ],
+        "starsReason": "Won four Swiss top-division titles with FC Zürich and Grasshoppers, but lacked sustained success at higher levels or in other countries."
+      },
+      "dnaCode": "FKZ",
+      "id": 11358,
+      "lookPhotoDate": "1967-09",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:ETH-BIB-FC_Winterthur-Com_C16-064-005-001_Timo_Konietzka.tif"
+    }
+  }
+}

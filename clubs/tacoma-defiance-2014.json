@@ -1,0 +1,50 @@
+{
+  "name": "Tacoma Defiance",
+  "shortName": "TAD",
+  "country": "USA",
+  "founded": "2014",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "hoops",
+        "patternColour": "#406270",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and dark teal hoops; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#d6eff8",
+        "pattern": "plain",
+        "trim": "#84cae7",
+        "shorts": "#87ceeb",
+        "socks": "#ffffff",
+        "description": "white, sky blue trim; sky blue shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tacoma Fumosa",
+      "cloneShortName": "TCM",
+      "fictionalId": 1581,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18378129",
+      "id": 2479,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tacoma_Defiance&oldid=1383861019",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tacoma_Defiance&oldid=1383861019",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tacoma",
+      "latinCitySource": "latinized"
+    }
+  }
+}

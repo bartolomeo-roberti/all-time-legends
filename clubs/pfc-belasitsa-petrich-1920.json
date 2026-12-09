@@ -1,0 +1,50 @@
+{
+  "name": "PFC Belasitsa Petrich",
+  "fullName": "Professional Football Club Belasitsa Petrich",
+  "shortName": "BEP",
+  "country": "BUL",
+  "founded": "1920",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Petrichum Veterum",
+      "cloneShortName": "VER",
+      "fictionalId": 1443,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6707867",
+      "id": 2329,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OFC_Belasitsa_Petrich&oldid=1376984882",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OFC_Belasitsa_Petrich&oldid=1376984882",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Petrichum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

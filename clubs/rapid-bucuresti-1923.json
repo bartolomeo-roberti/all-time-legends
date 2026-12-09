@@ -1,0 +1,80 @@
+{
+  "name": "Rapid București",
+  "fullName": "Fotbal Club Rapid București",
+  "shortName": "RAP",
+  "country": "ROU",
+  "founded": "1923",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#843037",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#843037",
+        "description": "claret and white hoops, white trim; white shorts, claret socks"
+      },
+      "away": {
+        "shirt": "#843037",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#843037",
+        "socks": "#843037",
+        "description": "claret, white trim; claret shorts, claret socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Cupa României", "season": "1934/35" },
+    { "competition": "Cupa României", "season": "1936/37" },
+    { "competition": "Cupa României", "season": "1937/38" },
+    { "competition": "Cupa României", "season": "1938/39" },
+    { "competition": "Cupa României", "season": "1939/40" },
+    { "competition": "Romanian Hockey League", "season": "1940" },
+    { "competition": "Cupa României", "season": "1940/41" },
+    { "competition": "Cupa României", "season": "1941/42" },
+    { "competition": "Balkans Cup", "season": "1963/64" },
+    { "competition": "Liga I", "season": "1966/67" },
+    { "competition": "Cupa României", "season": "1971/72" },
+    { "competition": "Cupa României", "season": "1974/75" },
+    { "competition": "Liga II", "season": "1974/75" },
+    { "competition": "Liga I", "season": "1993/94" },
+    { "competition": "Cupa României", "season": "1997/98" },
+    { "competition": "Liga I", "season": "1998/99" },
+    { "competition": "Supercupa României", "season": "1999/00" },
+    { "competition": "Cupa României", "season": "2001/02" },
+    { "competition": "Liga I", "season": "2002/03" },
+    { "competition": "Supercupa României", "season": "2002/03" },
+    { "competition": "Supercupa României", "season": "2003/04" },
+    { "competition": "Cupa României", "season": "2005/06" },
+    { "competition": "Cupa României", "season": "2006/07" },
+    { "competition": "Supercupa României", "season": "2007/08" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q245162" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bucaresta Draconum",
+      "cloneShortName": "DRM",
+      "fictionalId": 51,
+      "foundedSource": "https://www.wikidata.org/wiki/Q245162",
+      "id": 107,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Rapid_Bucure%C8%99ti&oldid=1383773921",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Rapid_Bucure%C8%99ti&oldid=1383773921",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bucaresta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

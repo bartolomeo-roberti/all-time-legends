@@ -1,0 +1,63 @@
+{
+  "name": "Hertha BSC",
+  "fullName": "Hertha Berliner Sport-Club",
+  "shortName": "HER",
+  "country": "GER",
+  "founded": "1892",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#040404",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000055",
+        "pattern": "plain",
+        "trim": "#0088ff",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "navy, turquoise trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "NOFV-Oberliga", "season": "1998/99" },
+    { "competition": "DFL-Ligapokal", "season": "2001" },
+    { "competition": "DFL-Ligapokal", "season": "2002" },
+    { "competition": "UEFA Intertoto Cup", "season": "2006" },
+    { "competition": "2. Bundesliga", "season": "2010/11" },
+    { "competition": "2. Bundesliga", "season": "2011/12" },
+    { "competition": "2. Bundesliga", "season": "2012/13" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q102720" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Berolinum Vigilum",
+      "cloneShortName": "VGL",
+      "fictionalId": 72,
+      "foundedSource": "https://www.wikidata.org/wiki/Q102720",
+      "id": 142,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hertha_BSC&oldid=1383881885",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hertha_BSC&oldid=1383881885",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Berolinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

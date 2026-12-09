@@ -1,0 +1,50 @@
+{
+  "name": "Dos Hermanas CF",
+  "fullName": "Dos Hermanas Club de Fútbol",
+  "shortName": "DOS",
+  "country": "ESP",
+  "founded": "1971",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0010d0",
+        "socks": "#0010d0",
+        "description": "red, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#e10000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Doshermanasum Fratrum",
+      "cloneShortName": "DOS",
+      "fictionalId": 1417,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5299159",
+      "id": 2303,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dos_Hermanas_CF&oldid=1377863227",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dos_Hermanas_CF&oldid=1377863227",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Doshermanasum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

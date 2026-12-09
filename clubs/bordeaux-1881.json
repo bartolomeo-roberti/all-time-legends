@@ -1,0 +1,72 @@
+{
+  "name": "Bordeaux",
+  "fullName": "Girondins de Bordeaux",
+  "shortName": "GIR",
+  "country": "FRA",
+  "founded": "1881",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#101434",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "black, white trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 1", "season": "1949/50" },
+    { "competition": "Ligue 1", "season": "1983/84" },
+    { "competition": "Ligue 1", "season": "1984/85" },
+    { "competition": "Coupe de France", "season": "1985/86" },
+    { "competition": "Coupe de France", "season": "1986/87" },
+    { "competition": "Ligue 1", "season": "1986/87" },
+    { "competition": "Trophée des Champions", "season": "1986/87" },
+    { "competition": "Ligue 2", "season": "1991/92" },
+    { "competition": "UEFA Intertoto Cup", "season": "1995" },
+    { "competition": "Ligue 1", "season": "1998/99" },
+    { "competition": "Coupe de la Ligue", "season": "2001/02" },
+    { "competition": "Coupe de la Ligue", "season": "2006/07" },
+    { "competition": "Coupe de la Ligue", "season": "2008/09" },
+    { "competition": "Ligue 1", "season": "2008/09" },
+    { "competition": "Trophée des Champions", "season": "2008/09" },
+    { "competition": "Trophée des Champions", "season": "2009/10" },
+    { "competition": "Coupe de France", "season": "2012/13" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q172476" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Burdigala Nitida",
+      "cloneShortName": "NDA",
+      "fictionalId": 123,
+      "foundedSource": "https://www.wikidata.org/wiki/Q172476",
+      "id": 237,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Girondins_de_Bordeaux&oldid=1382218351",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Girondins_de_Bordeaux&oldid=1382218351",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Burdigala",
+      "latinCitySource": "la-label"
+    }
+  }
+}

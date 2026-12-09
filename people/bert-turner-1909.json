@@ -1,0 +1,41 @@
+{
+  "name": { "known": "Bert Turner", "given": "Bert", "family": "Turner" },
+  "born": "1909",
+  "nationality": "WAL",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Dartford", "from": 1947, "to": 1949 },
+      { "teamName": "Dordrecht", "from": 1950, "to": 1950 },
+      { "team": "malmo-ff-1910", "from": 1951, "to": 1955 },
+      { "teamName": "Kalmar FF", "from": 1955, "to": 1956 }
+    ],
+    "honours": [
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "1950/51" },
+      { "team": "malmo-ff-1910", "competition": "Svenska Cupen", "season": "1951" },
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "1953" },
+      { "team": "malmo-ff-1910", "competition": "Svenska Cupen", "season": "1953" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4895348" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Bert_Turner_(footballer,_born_1909)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 547,
+        "sources": [
+          { "reference": "Q4895348", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Bert_Turner_(footballer,_born_1909)", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Allsvenskan titles and two Svenska Cupen with Malmö FF, but had a relatively short top-division coaching career."
+      },
+      "dnaCode": "UNE",
+      "id": 11359,
+      "lookPhotoDate": "1955-01-22",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Bert_Turner,_Estadio,_1955-01-22_(610).jpg"
+    }
+  }
+}

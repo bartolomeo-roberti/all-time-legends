@@ -1,0 +1,49 @@
+{
+  "name": "Sandvikens IF",
+  "shortName": "SNS",
+  "country": "SWE",
+  "founded": "1918",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000066",
+        "pattern": "plain",
+        "trim": "#f40000",
+        "shorts": "#000066",
+        "socks": "#000066",
+        "description": "navy, red trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sandvicenum Ferri",
+      "cloneShortName": "SNV",
+      "fictionalId": 734,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1662983",
+      "id": 1109,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sandvikens_IF&oldid=1382846777",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sandvikens_IF&oldid=1382846777",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sandvicenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

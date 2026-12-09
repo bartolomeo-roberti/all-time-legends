@@ -1,0 +1,53 @@
+{
+  "name": "Grenchen",
+  "fullName": "FC Grenchen",
+  "shortName": "GRN",
+  "country": "SUI",
+  "founded": "1906",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "white; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#a60c33",
+        "pattern": "plain",
+        "trim": "#a60c33",
+        "shorts": "#ffffff",
+        "socks": "#a60c33",
+        "description": "dark red; white shorts, dark red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q671966" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Grenchenum Horologii",
+      "cloneShortName": "HOR",
+      "fictionalId": 32,
+      "foundedSource": "https://www.wikidata.org/wiki/Q671966",
+      "id": 73,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Grenchen&oldid=1345686434",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Grenchen&oldid=1345686434",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Grenchenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

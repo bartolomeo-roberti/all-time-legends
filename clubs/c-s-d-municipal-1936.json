@@ -1,0 +1,50 @@
+{
+  "name": "C.S.D. Municipal",
+  "fullName": "Club Social y Deportivo Municipal",
+  "shortName": "MAH",
+  "country": "GUA",
+  "founded": "1936",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ca001a",
+        "pattern": "plain",
+        "trim": "#112353",
+        "shorts": "#112353",
+        "socks": "#ff0020",
+        "description": "red, navy trim; navy shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#363636",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, dark grey trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Guatimala Arboris",
+      "cloneShortName": "GTM",
+      "fictionalId": 1441,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1024341",
+      "id": 2327,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.S.D._Municipal&oldid=1370614731",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.S.D._Municipal&oldid=1370614731",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Guatimala",
+      "latinCitySource": "la-label"
+    }
+  }
+}

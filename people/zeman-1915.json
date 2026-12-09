@@ -1,0 +1,155 @@
+{
+  "name": { "known": "Zeman", "given": "Josef", "family": "Zeman", "full": "Josef Zeman" },
+  "born": "1915",
+  "nationality": "TCH",
+  "appearance": { "height": 179, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1938,
+    "mainClub": "ac-sparta-prague-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CFW known for technical dribbling and inventive playmaking; interwar Czechoslovak virtuoso.",
+    "careerSummary": "Emerged at Slavia Prague; peak at Sparta Prague (1930s); prolific scorer, WC 1934 standout.",
+    "career": [
+      { "season": "1932/33", "club": "sk-dynamo-ceske-budejovice-1900" },
+      { "season": "1933/34", "club": "sk-dynamo-ceske-budejovice-1900" },
+      { "season": "1934/35", "club": "sk-dynamo-ceske-budejovice-1900" },
+      { "season": "1935/36", "club": "sk-dynamo-ceske-budejovice-1900" },
+      { "season": "1936/37", "club": "viktoria-plzen-1911" },
+      { "season": "1937/38", "club": "ac-sparta-prague-1893" },
+      { "season": "1938/39", "club": "ac-sparta-prague-1893" },
+      { "season": "1939/40", "club": "ac-sparta-prague-1893" },
+      { "season": "1940/41", "club": "ac-sparta-prague-1893" },
+      { "season": "1941/42", "club": "ac-sparta-prague-1893" },
+      { "season": "1942/43", "club": "ac-sparta-prague-1893" },
+      { "season": "1943/44", "clubName": "SK Pardubice" },
+      { "season": "1944/45", "clubName": "SK Nusle" },
+      { "season": "1945/46", "clubName": "SK Čechie Karlín" },
+      { "season": "1946/47", "club": "sk-dynamo-ceske-budejovice-1900" },
+      { "season": "1947/48", "club": "sk-dynamo-ceske-budejovice-1900" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1937, "to": 1937 },
+      { "team": "TCH", "from": 1938, "to": 1938 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q725652" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ZEM",
+      "id": 8601,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 4, "from": 1937, "goals": 2, "rows": 2, "team": "Czechoslovakia", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "sk-dynamo-ceske-budejovice-1900", "from": 1932, "to": 1936 },
+          { "club": "viktoria-plzen-1911", "from": 1936, "to": 1936 },
+          { "club": "ac-sparta-prague-1893", "from": 1937, "to": 1943 },
+          { "clubName": "SK Pardubice", "from": 1943, "to": 1944 },
+          { "clubName": "SK Nusle", "from": 1944, "to": 1944 },
+          { "clubName": "SK Čechie Karlín", "from": 1945, "to": 1946 },
+          { "club": "sk-dynamo-ceske-budejovice-1900", "from": 1946, "to": 1948 }
+        ]
+      }
+    }
+  }
+}

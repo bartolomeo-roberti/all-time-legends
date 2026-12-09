@@ -1,0 +1,162 @@
+{
+  "name": { "known": "Vernati", "given": "Sirio", "family": "Vernati", "full": "Sirio Vernati" },
+  "born": "1907",
+  "nationality": "SUI",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1930,
+    "mainClub": "zurich-1896",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Central midfielder known for his technical skills and vision; a standout in Switzerland's early football history.",
+    "careerSummary": "Emerged at Bologna; peak at Inter Milan (1925-29); technical CMF, 2 Serie A titles, 1 Coppa Italia.",
+    "career": [
+      { "season": "1928/29", "club": "zurich-1896" },
+      { "season": "1929/30", "club": "zurich-1896" },
+      { "season": "1930/31", "club": "zurich-1896" },
+      { "season": "1931/32", "club": "zurich-1896" },
+      { "season": "1932/33", "club": "zurich-1896" },
+      { "season": "1933/34", "club": "grasshopper-1886" },
+      { "season": "1934/35", "club": "grasshopper-1886" },
+      { "season": "1935/36", "club": "grasshopper-1886" },
+      { "season": "1936/37", "club": "grasshopper-1886" },
+      { "season": "1937/38", "club": "grasshopper-1886" },
+      { "season": "1938/39", "club": "grasshopper-1886" },
+      { "season": "1939/40", "club": "grasshopper-1886" },
+      { "season": "1940/41", "club": "fc-luzern-1901" },
+      { "season": "1941/42", "club": "fc-luzern-1901" },
+      { "season": "1942/43", "club": "fc-luzern-1901" },
+      { "season": "1943/44", "clubName": "SC Young Fellows Juventus" },
+      { "season": "1944/45", "clubName": "SC Young Fellows Juventus" },
+      { "season": "1945/46", "clubName": "SC Young Fellows Juventus" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1936, "to": 1936 },
+      { "team": "SUI", "from": 1937, "to": 1937 },
+      { "team": "SUI", "from": 1938, "to": 1938 },
+      { "team": "SUI", "from": 1939, "to": 1939 },
+      { "team": "SUI", "from": 1940, "to": 1940 },
+      { "team": "SUI", "from": 1941, "to": 1941 },
+      { "team": "SUI", "from": 1942, "to": 1942 },
+      { "team": "SUI", "from": 1943, "to": 1943 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q676782" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "VAT",
+      "id": 8878,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 37, "from": 1936, "goals": 0, "rows": 8, "team": "Switzerland", "to": 1943 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "zurich-1896", "from": 1928, "to": 1933 },
+          { "club": "grasshopper-1886", "from": 1933, "to": 1940 },
+          { "club": "fc-luzern-1901", "from": 1940, "to": 1943 },
+          { "clubName": "SC Young Fellows Juventus", "from": 1943, "to": 1946 }
+        ]
+      }
+    }
+  }
+}

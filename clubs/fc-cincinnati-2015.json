@@ -1,0 +1,53 @@
+{
+  "name": "FC Cincinnati",
+  "shortName": "CIN",
+  "country": "USA",
+  "founded": "2015",
+  "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "aper" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#03134c",
+        "pattern": "plain",
+        "trim": "#ff5400",
+        "shorts": "#032be4",
+        "socks": "#032be4",
+        "description": "navy, orange trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#2a3e7e",
+        "shorts": "#f0582a",
+        "socks": "#f0582a",
+        "description": "white, royal blue trim; orange shorts, orange socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Supporters' Shield", "season": "2023" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cincinnati Porcorum",
+      "cloneShortName": "CIN",
+      "fictionalId": 956,
+      "foundedSource": "https://www.wikidata.org/wiki/Q20855983",
+      "id": 1781,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Cincinnati&oldid=1384693629",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Cincinnati&oldid=1384693629",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cincinnati",
+      "latinCitySource": "la-label"
+    }
+  }
+}

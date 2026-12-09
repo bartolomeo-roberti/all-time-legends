@@ -1,0 +1,49 @@
+{
+  "name": "Rochester Lancers",
+  "shortName": "ROL",
+  "country": "USA",
+  "founded": "1967",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-chevron", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffcc00",
+        "pattern": "plain",
+        "trim": "#ffcc00",
+        "shorts": "#ffcc00",
+        "socks": "#ffcc00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#0000cc",
+        "pattern": "plain",
+        "trim": "#0000cc",
+        "shorts": "#0000cc",
+        "socks": "#0000cc",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rochesterum Navium",
+      "cloneShortName": "ROC",
+      "fictionalId": 688,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2627193",
+      "id": 1043,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rochester_Lancers_(1967%E2%80%931980)&oldid=1341120462",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rochester_Lancers_(1967%E2%80%931980)&oldid=1341120462",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rochesterum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

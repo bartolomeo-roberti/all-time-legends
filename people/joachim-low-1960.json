@@ -1,0 +1,89 @@
+{
+  "name": { "known": "Joachim Löw", "given": "Joachim", "family": "Löw" },
+  "born": "1960",
+  "nationality": "FRG",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 213,
+    "otherFormations": ["4-4-2", "4-2-3-1"],
+    "characteristics": { "tempo": 4, "discipline": -2, "reading": 2, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "teamName": "FC Winterthur (youth)", "from": 1992, "to": 1994 },
+      { "teamName": "FC Frauenfeld", "from": 1994, "to": 1995 },
+      { "team": "vfb-stuttgart-1893", "from": 1995, "to": 1998 },
+      { "team": "fenerbahce-istanbul-1907", "from": 1998, "to": 1999 },
+      { "team": "karlsruher-sc-1894", "from": 1999, "to": 2000 },
+      { "teamName": "Adanaspor", "from": 2000, "to": 2001 },
+      { "team": "fc-wacker-innsbruck-1915", "from": 2001, "to": 2002 },
+      { "teamName": "Tirol Innsbruck", "from": 2001, "to": 2002 },
+      { "team": "austria-wien-1911", "from": 2003, "to": 2004 },
+      { "team": "GER", "from": 2006, "to": 2021 }
+    ],
+    "honours": [
+      { "team": "vfb-stuttgart-1893", "competition": "DFB-Pokal", "season": "1996/97" },
+      { "team": "fenerbahce-istanbul-1907", "competition": "Atatürk Cup", "season": "1998" },
+      { "team": "austria-wien-1911", "competition": "Austrian Supercup", "season": "2003/04" },
+      { "team": "GER", "competition": "FIFA World Cup", "season": "2014" },
+      { "team": "GER", "competition": "FIFA Confederations Cup", "season": "2017" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4462" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Joachim_Löw" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "tempo",
+            "quote": "During his tenure, he reduced this time significantly, increasing the pace of the German game.",
+            "source": "https://en.wikipedia.org/wiki/Joachim_L%C3%B6w"
+          },
+          {
+            "kind": "discipline",
+            "quote": "Germany under Löw were usually compact and controlled, but his squads also went through visible defensive instability, such as the heavily criticized four-centre-back setup at the 2014 World Cup.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Löw changed the 4–4–2 system after the group stages to a 4–2–3–1 system, and left striker Mario Gómez out of the starting lineup.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He helped bring through players like Thomas Müller, Mesut Özil, Mario Götze and Manuel Neuer into major roles with Germany, with Müller and Götze becoming World Cup-winning regulars under him.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "Löw led Germany for 15 years and won the 2014 World Cup plus the 2017 Confederations Cup, showing long-term squad management and a winning mentality at the highest level.",
+            "source": "editor"
+          }
+        ],
+        "id": 70,
+        "otherFormations": [
+          {
+            "formation": "4-4-2",
+            "quote": "Löw changed the 4–4–2 system after the group stages to a 4–2–3–1 system, and left striker Mario Gómez out of the starting lineup.",
+            "source": "https://en.wikipedia.org/wiki/Joachim_Löw"
+          },
+          {
+            "formation": "4-2-3-1",
+            "quote": "Löw changed the 4–4–2 system after the group stages to a 4–2–3–1 system, and left striker Mario Gómez out of the starting lineup.",
+            "source": "https://en.wikipedia.org/wiki/Joachim_Löw"
+          }
+        ],
+        "sources": [
+          { "reference": "Q4462", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Joachim_Löw", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the 2014 FIFA World Cup with Germany and consistently led the national team to deep tournament runs, including multiple semi-finals in major competitions."
+      },
+      "dnaCode": "LOW",
+      "id": 11055,
+      "lookPhotoDate": "2018-06-02",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:20180602_FIFA_Friendly_Match_Austria_vs._Germany_Jogi_L%C3%B6w_850_1386.jpg"
+    }
+  }
+}

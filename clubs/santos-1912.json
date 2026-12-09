@@ -1,0 +1,113 @@
+{
+  "name": "Santos",
+  "fullName": "Santos Futebol Clube",
+  "shortName": "SAN",
+  "country": "BRA",
+  "founded": "1912",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f9f9f9",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and white vertical stripes; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Paulista", "season": "1955" },
+    { "competition": "Campeonato Paulista", "season": "1956" },
+    { "competition": "Campeonato Paulista", "season": "1958" },
+    { "competition": "Torneio Rio–São Paulo", "season": "1959" },
+    { "competition": "Campeonato Paulista", "season": "1960" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "1961" },
+    { "competition": "Campeonato Paulista", "season": "1961" },
+    { "competition": "Taça Brasil", "season": "1961" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "1962" },
+    { "competition": "Campeonato Paulista", "season": "1962" },
+    { "competition": "Copa Libertadores", "season": "1962" },
+    { "competition": "Intercontinental Cup (1960–2004)", "season": "1962" },
+    { "competition": "Taça Brasil", "season": "1962" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "1963" },
+    { "competition": "Copa Libertadores", "season": "1963" },
+    { "competition": "Intercontinental Cup (1960–2004)", "season": "1963" },
+    { "competition": "Taça Brasil", "season": "1963" },
+    { "competition": "Torneio Rio–São Paulo", "season": "1963" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "1964" },
+    { "competition": "Campeonato Paulista", "season": "1964" },
+    { "competition": "Taça Brasil", "season": "1964" },
+    { "competition": "Torneio Rio–São Paulo", "season": "1964" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "1965" },
+    { "competition": "Campeonato Paulista", "season": "1965" },
+    { "competition": "Taça Brasil", "season": "1965" },
+    { "competition": "Torneio Rio–São Paulo", "season": "1966" },
+    { "competition": "Campeonato Paulista", "season": "1967" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "1968" },
+    { "competition": "Campeonato Paulista", "season": "1968" },
+    { "competition": "Intercontinental Champions' Supercup", "season": "1968" },
+    { "competition": "Recopa Sudamericana", "season": "1968" },
+    { "competition": "Torneio Roberto Gomes Pedrosa", "season": "1968" },
+    { "competition": "Campeonato Paulista", "season": "1969" },
+    { "competition": "Campeonato Paulista", "season": "1973" },
+    { "competition": "Campeonato Paulista", "season": "1978" },
+    { "competition": "Campeonato Nacional Primera B", "season": "1980" },
+    { "competition": "Campeonato Paulista", "season": "1984" },
+    { "competition": "Torneio Rio–São Paulo", "season": "1997" },
+    { "competition": "Copa CONMEBOL", "season": "1998" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "2002" },
+    { "competition": "Tercera A (Chile)", "season": "2003" },
+    { "competition": "Ascenso MX", "season": "2004" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "2004" },
+    { "competition": "Ascenso MX", "season": "2005" },
+    { "competition": "Campeonato Paulista", "season": "2006" },
+    { "competition": "Campeonato Paulista", "season": "2007" },
+    { "competition": "Campeonato Paulista", "season": "2010" },
+    { "competition": "Copa do Brasil", "season": "2010" },
+    { "competition": "Campeonato Paulista", "season": "2011" },
+    { "competition": "Copa Libertadores", "season": "2011" },
+    { "competition": "Campeonato Paulista", "season": "2012" },
+    { "competition": "Recopa Sudamericana", "season": "2012" },
+    { "competition": "Campeonato Nacional Primera B", "season": "2014/15" },
+    { "competition": "Campeonato Paulista", "season": "2015" },
+    { "competition": "Indian Super League", "season": "2015" },
+    { "competition": "Campeonato Paulista", "season": "2016" },
+    { "competition": "Campeonato Brasileiro Série B", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q80955" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Urbs Sanctorum Sacellorum",
+      "cloneShortName": "SCL",
+      "fictionalId": 114,
+      "foundedSource": "https://www.wikidata.org/wiki/Q80955",
+      "id": 219,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Santos_FC&oldid=1382900401",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Santos_FC&oldid=1382900401",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Urbs Sanctorum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

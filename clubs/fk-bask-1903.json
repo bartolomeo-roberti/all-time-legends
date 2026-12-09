@@ -1,0 +1,59 @@
+{
+  "name": "FK BASK",
+  "shortName": "BSK",
+  "country": "SRB",
+  "founded": "1903",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#cc0000",
+        "pattern": "plain",
+        "trim": "#000080",
+        "shorts": "#cc0000",
+        "socks": "#cc0000",
+        "description": "red, navy trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Yugoslav First League", "season": "1931" },
+    { "competition": "Yugoslav First League", "season": "1933" },
+    { "competition": "Yugoslav First League", "season": "1935" },
+    { "competition": "Yugoslav First League", "season": "1936" },
+    { "competition": "Yugoslav First League", "season": "1939" },
+    { "competition": "Serbian Football League (1940–1944)", "season": "1942/43" },
+    { "competition": "Serbian Football League (1940–1944)", "season": "1943/44" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Belgradum Serbiae",
+      "cloneShortName": "SRB",
+      "fictionalId": 1290,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1264207",
+      "id": 2167,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_BASK&oldid=1383497307",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_BASK&oldid=1383497307",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Belgradum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

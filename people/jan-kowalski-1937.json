@@ -1,0 +1,36 @@
+{
+  "name": { "known": "Jan Kowalski", "given": "Jan", "family": "Kowalski" },
+  "born": "1937",
+  "nationality": "POL",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "gornik-zabrze-1948", "from": 1972, "to": 1973 },
+      { "team": "gornik-zabrze-1948", "from": 1990, "to": 1992 },
+      { "team": "gornik-zabrze-1948", "from": 1996, "to": 1996 },
+      { "team": "gornik-zabrze-1948", "from": 1997, "to": 1997 }
+    ],
+    "honours": [
+      { "team": "gornik-zabrze-1948", "competition": "Ekstraklasa", "season": "1971/72" },
+      { "team": "gornik-zabrze-1948", "competition": "Polish Cup", "season": "1971/72" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q11717535" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jan_Kowalski_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 196,
+        "sources": [
+          { "reference": "Q11717535", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jan_Kowalski_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career without a major title, winning the Ekstraklasa and Polish Cup once with Górnik Zabrze."
+      },
+      "dnaCode": "JKW",
+      "id": 11130
+    }
+  }
+}

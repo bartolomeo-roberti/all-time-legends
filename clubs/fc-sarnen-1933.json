@@ -1,0 +1,50 @@
+{
+  "name": "FC Sarnen",
+  "shortName": "SAR",
+  "country": "SUI",
+  "founded": "1933",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-saltire", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red and white vertical stripes; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sarnenum Montium",
+      "cloneShortName": "SBF",
+      "fictionalId": 1536,
+      "foundedSource": "https://www.wikidata.org/wiki/Q17321577",
+      "id": 2434,
+      "kits": {
+        "away": {
+          "source": "https://de.wikipedia.org/w/index.php?title=FC_Sarnen&oldid=269952461",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://de.wikipedia.org/w/index.php?title=FC_Sarnen&oldid=269952461",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sarnenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

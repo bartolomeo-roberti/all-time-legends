@@ -1,0 +1,50 @@
+{
+  "name": "Club Atlético Excursionistas",
+  "shortName": "EXC",
+  "country": "ARG",
+  "founded": "1910",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007744",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "green and white vertical stripes, white trim; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#cef6e3",
+        "pattern": "plain",
+        "trim": "#004000",
+        "shorts": "#ffffff",
+        "socks": "#cef6e3",
+        "description": "cream, dark green trim; white shorts, cream socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bonaeropolis Aureata",
+      "cloneShortName": "BAN",
+      "fictionalId": 1294,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5419730",
+      "id": 2171,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Excursionistas&oldid=1381900991",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Excursionistas&oldid=1381900991",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bonaeropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Olympique Club de Safi",
+  "shortName": "OCS",
+  "country": "MAR",
+  "founded": "1921",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend-sinister", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00004f",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ffffff",
+        "shorts": "#000077",
+        "socks": "#000077",
+        "description": "navy and red vertical stripes, white trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Safium Opulentum",
+      "cloneShortName": "SFM",
+      "fictionalId": 1361,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1972015",
+      "id": 2239,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympic_Club_Safi&oldid=1371280368",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympic_Club_Safi&oldid=1371280368",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Safium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

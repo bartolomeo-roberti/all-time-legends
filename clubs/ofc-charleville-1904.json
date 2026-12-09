@@ -1,0 +1,38 @@
+{
+  "name": "OFC Charleville",
+  "fullName": "Olympique Football Club Charleville",
+  "shortName": "CHA",
+  "country": "FRA",
+  "founded": "1904",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caroli Villa Fortis",
+      "cloneShortName": "CLI",
+      "fictionalId": 428,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2006188",
+      "id": 665,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OFC_Charleville&oldid=1341893456",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caroli Villa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

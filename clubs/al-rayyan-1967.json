@@ -1,0 +1,65 @@
+{
+  "name": "Al-Rayyan",
+  "fullName": "Al-Rayyan Sports Club",
+  "shortName": "ALR",
+  "country": "QAT",
+  "founded": "1967",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ec0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#08e8de",
+        "pattern": "plain",
+        "trim": "#07d8cd",
+        "shorts": "#08e8de",
+        "socks": "#08e8de",
+        "description": "turquoise; turquoise shorts, turquoise socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Amir of Qatar Cup", "season": "2003/04" },
+    { "competition": "Amir of Qatar Cup", "season": "2004/05" },
+    { "competition": "Amir of Qatar Cup", "season": "2005/06" },
+    { "competition": "Amir of Qatar Cup", "season": "2011" },
+    { "competition": "Qatar Cup", "season": "2012" },
+    { "competition": "Sheikh Jassim Cup", "season": "2012" },
+    { "competition": "Amir of Qatar Cup", "season": "2013" },
+    { "competition": "Sheikh Jassim Cup", "season": "2013" },
+    { "competition": "Qatar Stars League 2", "season": "2014/15" },
+    { "competition": "Sheikh Jassim Cup", "season": "2018" },
+    { "competition": "GFF Gulf Club Champions League", "season": "2025/26" },
+    { "competition": "QSL Cup", "season": "2025/26" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alraiianum Litorum",
+      "cloneShortName": "ALR",
+      "fictionalId": 1607,
+      "foundedSource": "https://www.wikidata.org/wiki/Q311268",
+      "id": 2505,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Rayyan_SC&oldid=1383978557",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Rayyan_SC&oldid=1383978557",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alraiianum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

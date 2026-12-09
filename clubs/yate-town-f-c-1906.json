@@ -1,0 +1,53 @@
+{
+  "name": "Yate Town F.C.",
+  "fullName": "Yate Town Football Club",
+  "shortName": "YAT",
+  "country": "ENG",
+  "founded": "1906",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#000080",
+        "socks": "#ffffff",
+        "description": "white, blue trim; navy shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow, blue trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Gloucestershire Senior Cup", "season": "2010/11" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iata Silvana",
+      "cloneShortName": "IAT",
+      "fictionalId": 1489,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3913642",
+      "id": 2381,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Yate_Town_F.C.&oldid=1375594660",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Yate_Town_F.C.&oldid=1375594660",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iata",
+      "latinCitySource": "latinized"
+    }
+  }
+}

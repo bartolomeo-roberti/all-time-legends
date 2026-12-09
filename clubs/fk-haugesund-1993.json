@@ -1,0 +1,50 @@
+{
+  "name": "FK Haugesund",
+  "fullName": "Fotballklubben Haugesund",
+  "shortName": "HAU",
+  "country": "NOR",
+  "founded": "1993",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f5f5f5",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ea",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Haugesundum Hercyniae",
+      "cloneShortName": "HRC",
+      "fictionalId": 989,
+      "foundedSource": "https://www.wikidata.org/wiki/Q750097",
+      "id": 1841,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Haugesund&oldid=1384534743",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Haugesund&oldid=1384534743",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Haugesundum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

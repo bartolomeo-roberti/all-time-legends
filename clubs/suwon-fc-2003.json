@@ -1,0 +1,51 @@
+{
+  "name": "Suwon FC",
+  "fullName": "Suwon Football Club",
+  "shortName": "SUW",
+  "country": "KOR",
+  "founded": "2003",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend-sinister", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#162752",
+        "pattern": "stripes",
+        "patternColour": "#94151c",
+        "trim": "#162752",
+        "shorts": "#162752",
+        "socks": "#162752",
+        "description": "navy and dark red vertical stripes; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Suvonum Agriculturae",
+      "cloneShortName": "SVN",
+      "fictionalId": 811,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3455793",
+      "id": 1233,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Suwon_FC&oldid=1384619063",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Suwon_FC&oldid=1384619063",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Suvonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

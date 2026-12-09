@@ -1,0 +1,53 @@
+{
+  "name": "Sint-Truidense V.V.",
+  "fullName": "Sint-Truidense Voetbalvereniging",
+  "shortName": "TRU",
+  "country": "BEL",
+  "founded": "1924",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ffff00",
+        "description": "yellow, blue trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#d4b134",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, gold trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Belgian Second Division", "season": "2014/15" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctus Trudo Ferox",
+      "cloneShortName": "FRX",
+      "fictionalId": 442,
+      "foundedSource": "https://www.wikidata.org/wiki/Q138248",
+      "id": 684,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sint-Truidense_VV&oldid=1383974017",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sint-Truidense_VV&oldid=1383974017",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctus Trudo",
+      "latinCitySource": "la-label"
+    }
+  }
+}

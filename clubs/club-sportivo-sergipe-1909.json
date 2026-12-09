@@ -1,0 +1,53 @@
+{
+  "name": "Club Sportivo Sergipe",
+  "shortName": "SVO",
+  "country": "BRA",
+  "founded": "1909",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f50000",
+        "pattern": "plain",
+        "trim": "#e00000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#ff0000",
+        "trim": "#faa8a8",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and red hoops, pink trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2280399" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aracaium Fulminis",
+      "cloneShortName": "RCM",
+      "fictionalId": 1761,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2280399",
+      "id": 2696,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Sportivo_Sergipe&oldid=1384198486",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Sportivo_Sergipe&oldid=1384198486",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aracaium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

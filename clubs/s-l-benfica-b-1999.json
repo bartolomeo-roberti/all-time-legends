@@ -1,0 +1,60 @@
+{
+  "name": "S.L. Benfica B",
+  "shortName": "BEA",
+  "country": "POR",
+  "founded": "1999",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff2323",
+        "pattern": "plain",
+        "trim": "#ff2323",
+        "shorts": "#ffffff",
+        "socks": "#fe0000",
+        "description": "red; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Terceira Divisão", "season": "2004/05" },
+    { "competition": "Campeonato Nacional de Juniores", "season": "2017/18" },
+    { "competition": "Supertaça Cândido de Oliveira", "season": "2019/20" },
+    { "competition": "Campeonato Nacional de Juniores", "season": "2021/22" },
+    { "competition": "UEFA Youth League", "season": "2021/22" },
+    { "competition": "Under-20 Intercontinental Cup", "season": "2022" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q7387221" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Olisipo Tagica",
+      "cloneShortName": "TGC",
+      "fictionalId": 861,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7387221",
+      "id": 1611,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.L._Benfica_B&oldid=1384515898",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.L._Benfica_B&oldid=1384515898",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Olisipo",
+      "latinCitySource": "la-label"
+    }
+  }
+}

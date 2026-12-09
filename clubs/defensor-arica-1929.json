@@ -1,0 +1,50 @@
+{
+  "name": "Defensor Arica",
+  "fullName": "Club Defensor Arica",
+  "shortName": "DEA",
+  "country": "PER",
+  "founded": "1929",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00bfff",
+        "pattern": "plain",
+        "trim": "#00bfff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "turquoise; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#00bfff",
+        "pattern": "plain",
+        "trim": "#00bfff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "turquoise; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lima Muraria",
+      "cloneShortName": "MRR",
+      "fictionalId": 1022,
+      "foundedSource": "https://www.wikidata.org/wiki/Q948958",
+      "id": 1882,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Club_Defensor_Arica&oldid=176230354",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Club_Defensor_Arica&oldid=176230354",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lima",
+      "latinCitySource": "la-label"
+    }
+  }
+}

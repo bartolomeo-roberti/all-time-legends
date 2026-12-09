@@ -1,0 +1,43 @@
+{
+  "name": { "known": "Kálmán Konrád", "given": "Kálmán", "family": "Konrád" },
+  "born": "1896",
+  "nationality": "HUN",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "bayern-munich-1900", "from": 1928, "to": 1930 },
+      { "team": "zurich-1896", "from": 1930, "to": 1931 },
+      { "team": "sk-slavia-prague-1892", "from": 1933, "to": 1935 },
+      { "team": "rapid-bucuresti-1923", "from": 1936, "to": 1937 },
+      { "team": "fc-zbrojovka-brno-1913", "from": 1937, "to": 1939 },
+      { "teamName": "Örebro SK", "from": 1939, "to": 1942 },
+      { "teamName": "Åtvidabergs FF", "from": 1942, "to": 1947 },
+      { "team": "malmo-ff-1910", "from": 1947, "to": 1950 },
+      { "teamName": "Råå IF", "from": 1950, "to": 1951 },
+      { "teamName": "BK Derby", "from": 1951, "to": 1955 },
+      { "teamName": "Junsele IF", "from": 1955, "to": 1956 }
+    ],
+    "honours": [
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "1948/49" },
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "1949/50" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q329144" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Kálmán_Konrád" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 441,
+        "sources": [
+          { "reference": "Q329144", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Kálmán_Konrád", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with two Allsvenskan titles at Malmö FF but no major continental or national team success."
+      },
+      "dnaCode": "NNN",
+      "id": 11285
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": { "known": "Urbain Braems", "given": "Urbain", "family": "Braems" },
+  "born": "1933",
+  "nationality": "BEL",
+  "appearance": { "hairStyle": "crop", "hairColour": "grey", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "cercle-brugge-k-s-v-1899", "from": 1967, "to": 1972 },
+      { "team": "antwerp-1880", "from": 1972, "to": 1973 },
+      { "team": "r-s-c-anderlecht-1908", "from": 1973, "to": 1975 },
+      { "team": "k-s-k-beveren-1935", "from": 1975, "to": 1978 },
+      { "team": "k-s-c-lokeren-oost-vlaanderen-1923", "from": 1978, "to": 1979 },
+      { "team": "r-s-c-anderlecht-1908", "from": 1979, "to": 1981 },
+      { "team": "k-s-k-beveren-1935", "from": 1981, "to": 1985 },
+      { "team": "panionios-f-c-1890", "from": 1985, "to": 1988 },
+      { "team": "standard-liege-1898", "from": 1988, "to": 1989 },
+      { "team": "trabzonspor-1967", "from": 1989, "to": 1992 }
+    ],
+    "honours": [
+      { "team": "cercle-brugge-k-s-v-1899", "competition": "Belgian Second Division", "season": "1970/71" },
+      { "team": "r-s-c-anderlecht-1908", "competition": "Belgian Pro League", "season": "1973/74" },
+      { "team": "r-s-c-anderlecht-1908", "competition": "Belgian Cup", "season": "1974/75" },
+      { "team": "k-s-k-beveren-1935", "competition": "Belgian Cup", "season": "1977/78" },
+      { "team": "k-s-k-beveren-1935", "competition": "Belgian Cup", "season": "1982/83" },
+      { "team": "k-s-k-beveren-1935", "competition": "Belgian Pro League", "season": "1983/84" },
+      { "team": "k-s-k-beveren-1935", "competition": "Belgian Super Cup", "season": "1984/85" },
+      { "team": "trabzonspor-1967", "competition": "Turkish Cup", "season": "1991/92" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2241976" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Urbain_Braems" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 332,
+        "sources": [
+          { "reference": "Q2241976", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Urbain_Braems", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple Belgian league titles and cups, including successes with Anderlecht and Beveren."
+      },
+      "dnaCode": "UBR",
+      "id": 11216,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Urbainbraems.jpg"
+    }
+  }
+}

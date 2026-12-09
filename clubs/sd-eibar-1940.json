@@ -1,0 +1,52 @@
+{
+  "name": "SD Eibar",
+  "shortName": "EIB",
+  "country": "ESP",
+  "founded": "1940",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#520721",
+        "pattern": "plain",
+        "trim": "#520721",
+        "shorts": "#192030",
+        "socks": "#192030",
+        "description": "maroon; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q770740" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Eibarum Fabrorum",
+      "cloneShortName": "EIB",
+      "fictionalId": 1686,
+      "foundedSource": "https://www.wikidata.org/wiki/Q770740",
+      "id": 2588,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SD_Eibar&oldid=1382815855",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SD_Eibar&oldid=1382815855",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Eibarum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

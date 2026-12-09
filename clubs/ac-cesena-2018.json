@@ -1,0 +1,53 @@
+{
+  "name": "AC Cesena",
+  "fullName": "Associazione Calcio Cesena",
+  "shortName": "ACC",
+  "country": "ITA",
+  "founded": "2018",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black, white trim; white shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q16848949" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caesena Rupestris",
+      "cloneShortName": "RUP",
+      "fictionalId": 408,
+      "foundedSource": "https://www.wikidata.org/wiki/Q16848949",
+      "id": 638,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cesena_FC&oldid=1383263216",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cesena_FC&oldid=1383263216",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caesena",
+      "latinCitySource": "la-label"
+    }
+  }
+}

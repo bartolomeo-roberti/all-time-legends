@@ -1,0 +1,51 @@
+{
+  "name": "Gimnasia y Esgrima de Mendoza",
+  "fullName": "Club de Gimnasia y Esgrima de Mendoza",
+  "shortName": "GEM",
+  "country": "ARG",
+  "founded": "1908",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#bf0000",
+        "pattern": "plain",
+        "trim": "#bf0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mendoza Vinetorum",
+      "cloneShortName": "MEN",
+      "fictionalId": 1388,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2707037",
+      "id": 2266,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gimnasia_y_Esgrima_de_Mendoza&oldid=1376373824",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gimnasia_y_Esgrima_de_Mendoza&oldid=1376373824",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mendoza",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "name": {
+    "known": "Wetterström",
+    "given": "Gustav",
+    "family": "Wetterström",
+    "full": "Karl Gustav Evert Wetterström"
+  },
+  "born": "1911",
+  "nationality": "SWE",
+  "appearance": { "height": 176, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1937,
+    "mainClub": "ik-sleipner-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 232,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "playingStyle": "1930s Swedish striker known for clinical finishing; prolific goal-scoring in early professional era.",
+    "careerSummary": "Emerged at Örgryte IS (1920s); peak as GAIS goal machine (1930s); early Swedish football legend.",
+    "career": [
+      { "season": "1931/32", "club": "ik-sleipner-1903" },
+      { "season": "1932/33", "club": "ik-sleipner-1903" },
+      { "season": "1933/34", "club": "ik-sleipner-1903" },
+      { "season": "1934/35", "club": "ik-sleipner-1903" },
+      { "season": "1935/36", "club": "ik-sleipner-1903" },
+      { "season": "1936/37", "club": "ik-sleipner-1903" },
+      { "season": "1937/38", "club": "ik-sleipner-1903" },
+      { "season": "1938/39", "club": "ik-sleipner-1903" },
+      { "season": "1939/40", "club": "ik-sleipner-1903" },
+      { "season": "1940/41", "club": "ik-sleipner-1903" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1934, "to": 1934, "caps": 1, "goals": 0 },
+      { "team": "SWE", "from": 1935, "to": 1935, "caps": 0, "goals": 0 },
+      { "team": "SWE", "from": 1936, "to": 1936, "caps": 0, "goals": 0 },
+      { "team": "SWE", "from": 1937, "to": 1937, "caps": 3, "goals": 4 },
+      { "team": "SWE", "from": 1938, "to": 1938, "caps": 3, "goals": 3 }
+    ],
+    "honours": [
+      { "team": "ik-sleipner-1903", "competition": "Allsvenskan", "season": "1937/38" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q721072" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "WTT",
+      "id": 5296,
+      "lookPhotoDate": "1935",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Swefootball_gustav_wetterstrom.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 7, "from": 1934, "goals": 7, "rows": 5, "team": "Sweden", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "ik-sleipner-1903", "from": 1931, "to": 1941 }
+        ]
+      }
+    }
+  }
+}

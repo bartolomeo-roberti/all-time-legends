@@ -1,0 +1,59 @@
+{
+  "name": "San Jose Earthquakes",
+  "shortName": "SJE",
+  "country": "USA",
+  "founded": "1995",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0079fb",
+        "pattern": "plain",
+        "trim": "#00499d",
+        "shorts": "#000000",
+        "socks": "#0079fb",
+        "description": "blue, royal blue trim; black shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#9bbfda",
+        "pattern": "plain",
+        "trim": "#94b6d0",
+        "shorts": "#9bbfda",
+        "socks": "#9bbfda",
+        "description": "sky blue; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "MLS Cup", "season": "2001" },
+    { "competition": "MLS Cup", "season": "2003" },
+    { "competition": "Western Conference (MLS)", "season": "2003" },
+    { "competition": "Supporters' Shield", "season": "2005" },
+    { "competition": "Supporters' Shield", "season": "2012" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q575370" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iosephopolis Silicea",
+      "cloneShortName": "IAD",
+      "fictionalId": 903,
+      "foundedSource": "https://www.wikidata.org/wiki/Q575370",
+      "id": 1698,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=San_Jose_Earthquakes&oldid=1384689465",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=San_Jose_Earthquakes&oldid=1384689465",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iosephopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

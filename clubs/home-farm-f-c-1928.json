@@ -1,0 +1,54 @@
+{
+  "name": "Home Farm F.C.",
+  "fullName": "Home Farm Football Club",
+  "shortName": "HOM",
+  "country": "IRL",
+  "founded": "1928",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#3232cd",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#0033cc",
+        "socks": "#0033cc",
+        "description": "blue and white hoops, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000ee",
+        "shorts": "#febd11",
+        "socks": "#ffff00",
+        "description": "yellow, blue trim; amber shorts, yellow socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q629300" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Eblana Scriptorum",
+      "cloneShortName": "EBA",
+      "fictionalId": 1724,
+      "foundedSource": "https://www.wikidata.org/wiki/Q629300",
+      "id": 2659,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Home_Farm_F.C.&oldid=1384766413",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Home_Farm_F.C.&oldid=1384766413",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Eblana",
+      "latinCitySource": "la-label"
+    }
+  }
+}

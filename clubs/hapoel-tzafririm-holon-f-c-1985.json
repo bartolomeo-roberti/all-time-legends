@@ -1,0 +1,50 @@
+{
+  "name": "Hapoel Tzafririm Holon F.C.",
+  "fullName": "Hapoel Tzafririm Holon Football Club",
+  "shortName": "HTH",
+  "country": "ISR",
+  "founded": "1985",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffff00",
+        "socks": "#0000ff",
+        "description": "blue; yellow shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#0000ff",
+        "socks": "#ffff00",
+        "description": "yellow; blue shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Holonum Artificum",
+      "cloneShortName": "HLN",
+      "fictionalId": 1033,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2468781",
+      "id": 1895,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hapoel_Tzafririm_Holon_F.C.&oldid=1295678633",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hapoel_Tzafririm_Holon_F.C.&oldid=1295678633",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Holonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

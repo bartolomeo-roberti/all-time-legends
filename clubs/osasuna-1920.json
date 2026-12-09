@@ -1,0 +1,53 @@
+{
+  "name": "Osasuna",
+  "fullName": "Club Atlético Osasuna",
+  "shortName": "OSA",
+  "country": "ESP",
+  "founded": "1920",
+  "colours": { "primary": "#dc3a2c", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-fess", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#000055",
+        "shorts": "#000055",
+        "socks": "#000000",
+        "description": "red, navy trim; navy shorts, black socks"
+      },
+      "away": {
+        "shirt": "#eae9e5",
+        "pattern": "plain",
+        "trim": "#9fcfdd",
+        "shorts": "#f0efeb",
+        "socks": "#f0efeb",
+        "description": "white, light blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q10286" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pompaelo Pyrenaea",
+      "cloneShortName": "PYR",
+      "fictionalId": 9,
+      "foundedSource": "https://www.wikidata.org/wiki/Q10286",
+      "id": 17,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CA_Osasuna&oldid=1384400621",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CA_Osasuna&oldid=1384400621",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pompaelo",
+      "latinCitySource": "la-label"
+    }
+  }
+}

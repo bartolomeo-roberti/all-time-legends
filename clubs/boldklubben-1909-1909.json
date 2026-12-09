@@ -1,0 +1,52 @@
+{
+  "name": "Boldklubben 1909",
+  "shortName": "BON",
+  "country": "DEN",
+  "founded": "1909",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#add8e6",
+        "pattern": "plain",
+        "trim": "#add8e6",
+        "shorts": "#ffffff",
+        "socks": "#add8e6",
+        "description": "light blue; white shorts, light blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q654223" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Othania Luminosa",
+      "cloneShortName": "OTH",
+      "fictionalId": 1751,
+      "foundedSource": "https://www.wikidata.org/wiki/Q654223",
+      "id": 2686,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Boldklubben_1909&oldid=1381156348",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Boldklubben_1909&oldid=1381156348",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Othania",
+      "latinCitySource": "la-label"
+    }
+  }
+}

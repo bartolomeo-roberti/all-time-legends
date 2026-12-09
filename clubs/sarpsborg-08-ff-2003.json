@@ -1,0 +1,53 @@
+{
+  "name": "Sarpsborg 08 FF",
+  "fullName": "Sarpsborg 08 Fotballforening",
+  "shortName": "SRP",
+  "country": "NOR",
+  "founded": "2003",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#aa0000",
+        "socks": "#0e1ce1",
+        "description": "white, blue trim; dark red shorts, blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1151909" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sarpsborgum Fertile",
+      "cloneShortName": "SBE",
+      "fictionalId": 1520,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1151909",
+      "id": 2418,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sarpsborg_08_FF&oldid=1383254421",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sarpsborg_08_FF&oldid=1383254421",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sarpsborgum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

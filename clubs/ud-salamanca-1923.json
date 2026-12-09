@@ -1,0 +1,56 @@
+{
+  "name": "UD Salamanca",
+  "fullName": "Unión Deportiva Salamanca",
+  "shortName": "UDS",
+  "country": "ESP",
+  "founded": "1923",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black and white vertical stripes; white shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Tercera División", "season": "1947/48" },
+    { "competition": "Segunda División", "season": "1996/97" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Salmantica Docta",
+      "cloneShortName": "DCT",
+      "fictionalId": 261,
+      "foundedSource": "https://www.wikidata.org/wiki/Q697353",
+      "id": 426,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=UD_Salamanca&oldid=1372481741",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=UD_Salamanca&oldid=1372481741",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Salmantica",
+      "latinCitySource": "la-label"
+    }
+  }
+}

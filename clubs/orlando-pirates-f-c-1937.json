@@ -1,0 +1,70 @@
+{
+  "name": "Orlando Pirates F.C.",
+  "fullName": "Orlando Pirates Football Club",
+  "shortName": "OPF",
+  "country": "RSA",
+  "founded": "1937",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#171717",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#fdf1e6",
+        "pattern": "plain",
+        "trim": "#f7ece1",
+        "shorts": "#fdf1e6",
+        "socks": "#fdf1e6",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "National Soccer League (South Africa)", "season": "1994" },
+    { "competition": "CAF Champions League", "season": "1995" },
+    { "competition": "MTN 8", "season": "1996" },
+    { "competition": "Nedbank Cup", "season": "1996" },
+    { "competition": "Carling Knockout Cup", "season": "2011" },
+    { "competition": "MTN 8", "season": "2011" },
+    { "competition": "Premier Soccer League", "season": "2011/12" },
+    { "competition": "Nedbank Cup", "season": "2022/23" },
+    { "competition": "MTN 8", "season": "2023" },
+    { "competition": "Nedbank Cup", "season": "2023/24" },
+    { "competition": "MTN 8", "season": "2024" },
+    { "competition": "Carling Black Label Cup", "season": "2025" },
+    { "competition": "Carling Knockout Cup", "season": "2025" },
+    { "competition": "MTN 8", "season": "2025" },
+    { "competition": "South African Premiership", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q607939" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ioannesburgum Auriferum",
+      "cloneShortName": "RFR",
+      "fictionalId": 637,
+      "foundedSource": "https://www.wikidata.org/wiki/Q607939",
+      "id": 970,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Orlando_Pirates_F.C.&oldid=1382382690",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Orlando_Pirates_F.C.&oldid=1382382690",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ioannesburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

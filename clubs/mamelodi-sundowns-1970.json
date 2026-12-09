@@ -1,0 +1,80 @@
+{
+  "name": "Mamelodi Sundowns",
+  "fullName": "Mamelodi Sundowns Football Club",
+  "shortName": "SUN",
+  "country": "RSA",
+  "founded": "1970",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "yellow, white trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0044ff",
+        "pattern": "plain",
+        "trim": "#0040f3",
+        "shorts": "#ffffff",
+        "socks": "#0044ff",
+        "description": "blue; white shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "United Soccer League (1984–85)", "season": "1984" },
+    { "competition": "United Soccer League (1984–85)", "season": "1985" },
+    { "competition": "National Soccer League (South Africa)", "season": "1993" },
+    { "competition": "Premier Soccer League", "season": "2005/06" },
+    { "competition": "Premier Soccer League", "season": "2013/14" },
+    { "competition": "Nedbank Cup", "season": "2014/15" },
+    { "competition": "Carling Knockout Cup", "season": "2015" },
+    { "competition": "CAF Champions League", "season": "2015/16" },
+    { "competition": "Premier Soccer League", "season": "2015/16" },
+    { "competition": "Premier Soccer League", "season": "2017/18" },
+    { "competition": "South African Premiership", "season": "2017/18" },
+    { "competition": "Premier Soccer League", "season": "2018/19" },
+    { "competition": "Carling Knockout Cup", "season": "2019" },
+    { "competition": "Nedbank Cup", "season": "2019/20" },
+    { "competition": "Premier Soccer League", "season": "2019/20" },
+    { "competition": "MTN 8", "season": "2021" },
+    { "competition": "Nedbank Cup", "season": "2021/22" },
+    { "competition": "South African Premiership", "season": "2021/22" },
+    { "competition": "South African Premiership", "season": "2022/23" },
+    { "competition": "African Football League", "season": "2023" },
+    { "competition": "South African Premiership", "season": "2023/24" },
+    { "competition": "South African Premiership", "season": "2024/25" },
+    { "competition": "CAF Champions League", "season": "2025/26" },
+    { "competition": "FIFA African–Asian–Pacific Cup", "season": "2026" },
+    { "competition": "MTN 8", "season": "2026" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q784965" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Praetoria Regalis",
+      "cloneShortName": "PIA",
+      "fictionalId": 1389,
+      "foundedSource": "https://www.wikidata.org/wiki/Q784965",
+      "id": 2268,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Mamelodi_Sundowns_F.C.&oldid=1383882464",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Mamelodi_Sundowns_F.C.&oldid=1383882464",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Praetoria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

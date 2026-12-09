@@ -1,0 +1,52 @@
+{
+  "name": "Stal Rzeszów",
+  "shortName": "SRZ",
+  "country": "POL",
+  "founded": "1944",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#00adff",
+        "pattern": "plain",
+        "trim": "#00a5f3",
+        "shorts": "#00adff",
+        "socks": "#00adff",
+        "description": "turquoise; turquoise shorts, turquoise socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2329203" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Resovia Silvana",
+      "cloneShortName": "RAB",
+      "fictionalId": 1814,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2329203",
+      "id": 2749,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stal_Rzesz%C3%B3w_(football)&oldid=1379370836",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stal_Rzesz%C3%B3w_(football)&oldid=1379370836",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Resovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Southampton F.C.",
+  "fullName": "Southampton Football Club",
+  "shortName": "SOT",
+  "country": "ENG",
+  "founded": "1885",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#f30000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and red vertical stripes, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0044ff",
+        "pattern": "stripes",
+        "patternColour": "#ffef00",
+        "trim": "#181818",
+        "shorts": "#ffffff",
+        "socks": "#ffef00",
+        "description": "blue and yellow vertical stripes, black trim; white shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FA Cup", "season": "1975/76" },
+    { "competition": "Latvian Football Cup", "season": "1998" },
+    { "competition": "Latvian Higher League", "season": "1998" },
+    { "competition": "Wessex Football League", "season": "2002/03" },
+    { "competition": "EFL Trophy", "season": "2009/10" },
+    { "competition": "Premier League Cup (football)", "season": "2014/15" },
+    { "competition": "EFL Championship play-offs", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18732" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hantonia Classiaria",
+      "cloneShortName": "CLA",
+      "fictionalId": 275,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18732",
+      "id": 446,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Southampton_Football_Club&oldid=175870055",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Southampton_Football_Club&oldid=175870055",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hantonia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

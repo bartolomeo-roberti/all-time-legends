@@ -1,0 +1,53 @@
+{
+  "name": "Newport County A.F.C.",
+  "fullName": "Newport County Association Football Club",
+  "shortName": "NCA",
+  "country": "WAL",
+  "founded": "1912",
+  "colours": { "primary": "#1b1712", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "hasta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffc840",
+        "pattern": "plain",
+        "trim": "#ffc840",
+        "shorts": "#ffc840",
+        "socks": "#ffc840",
+        "description": "amber; amber shorts, amber socks"
+      },
+      "away": {
+        "shirt": "#03221d",
+        "pattern": "plain",
+        "trim": "#03221d",
+        "shorts": "#03221d",
+        "socks": "#03221d",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Welsh Cup", "season": "1979/80" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novus Burgus Moenium",
+      "cloneShortName": "NOB",
+      "fictionalId": 1508,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18523",
+      "id": 2400,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Newport_County_A.F.C.&oldid=1383622678",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Newport_County_A.F.C.&oldid=1383622678",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Novus Burgus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

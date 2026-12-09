@@ -1,0 +1,64 @@
+{
+  "name": "RC Strasbourg Alsace",
+  "fullName": "Racing Club de Strasbourg Alsace",
+  "shortName": "STR",
+  "country": "FRA",
+  "founded": "1906",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#0000dd",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#faf7f0",
+        "pattern": "plain",
+        "trim": "#faf7f0",
+        "shorts": "#faf7f0",
+        "socks": "#faf7f0",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coupe de France", "season": "1965/66" },
+    { "competition": "Ligue 2", "season": "1976/77" },
+    { "competition": "Ligue 1", "season": "1978/79" },
+    { "competition": "Ligue 2", "season": "1987/88" },
+    { "competition": "UEFA Intertoto Cup", "season": "1995" },
+    { "competition": "Coupe de la Ligue", "season": "1996/97" },
+    { "competition": "Coupe de France", "season": "2000/01" },
+    { "competition": "Coupe de la Ligue", "season": "2004/05" },
+    { "competition": "Coupe de la Ligue", "season": "2018/19" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q126334" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Argentoratum Confluentis",
+      "cloneShortName": "AAG",
+      "fictionalId": 366,
+      "foundedSource": "https://www.wikidata.org/wiki/Q126334",
+      "id": 575,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RC_Strasbourg_Alsace&oldid=1381293683",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RC_Strasbourg_Alsace&oldid=1381293683",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Argentoratum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

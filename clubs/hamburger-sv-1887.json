@@ -1,0 +1,71 @@
+{
+  "name": "Hamburger SV",
+  "fullName": "Hamburger Sport-Verein",
+  "shortName": "HSV",
+  "country": "GER",
+  "founded": "1887",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000f7",
+        "shorts": "#ff0000",
+        "socks": "#0000ff",
+        "description": "white, blue trim; red shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#214b98",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "royal blue, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "List of German football champions", "season": "1959/60" },
+    { "competition": "DFB-Pokal", "season": "1962/63" },
+    { "competition": "DFL-Ligapokal", "season": "1972/73" },
+    { "competition": "DFB-Pokal", "season": "1975/76" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1976/77" },
+    { "competition": "Bundesliga", "season": "1978/79" },
+    { "competition": "Bundesliga", "season": "1981/82" },
+    { "competition": "Bundesliga", "season": "1982/83" },
+    { "competition": "UEFA Champions League", "season": "1982/83" },
+    { "competition": "DFB-Pokal", "season": "1986/87" },
+    { "competition": "DFL-Ligapokal", "season": "2003" },
+    { "competition": "UEFA Intertoto Cup", "season": "2005" },
+    { "competition": "Dubai Challenge Cup", "season": "2007" },
+    { "competition": "UEFA Intertoto Cup", "season": "2007" },
+    { "competition": "Dubai Challenge Cup", "season": "2008" },
+    { "competition": "Emirates Cup", "season": "2008" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q51974" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gambrivium Hammonis",
+      "cloneShortName": "HAM",
+      "fictionalId": 232,
+      "foundedSource": "https://www.wikidata.org/wiki/Q51974",
+      "id": 387,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hamburger_SV&oldid=1383922085",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hamburger_SV&oldid=1383922085",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gambrivium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

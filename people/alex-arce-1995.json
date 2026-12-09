@@ -1,0 +1,147 @@
+{
+  "name": { "known": "Álex Arce", "given": "Alex", "family": "Arce", "full": "Álex Adrián Arce Barrios" },
+  "born": "1995",
+  "nationality": "PAR",
+  "appearance": {
+    "height": 187,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2020,
+    "mainClub": "ldu-quito-1930",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "2010s CFW known for clinical finishing; opportunistic striker with quick reactions.",
+    "careerSummary": "Emerged at Cerro Porteño; flashy peak at Libertad (2017-19); inconsistent Paraguayan forward.",
+    "career": [
+      { "season": "2017", "club": "cerro-porteno-1912", "apps": 1, "goals": 0 },
+      { "season": "2018", "club": "cerro-porteno-1912", "apps": 0, "goals": 0 },
+      { "season": "2019", "clubName": "Rubio Nu", "apps": 22, "goals": 7 },
+      { "season": "2020", "clubName": "Rubio Nu", "apps": 0, "goals": 0 },
+      { "season": "2021", "clubName": "Sportivo Ameliano", "apps": 30, "goals": 24 },
+      { "season": "2022", "clubName": "Sportivo Ameliano", "apps": 35, "goals": 9 },
+      { "season": "2023", "clubName": "Sportivo Ameliano", "apps": 1, "goals": 1 },
+      { "season": "2024", "club": "independiente-rivadavia-1913", "apps": 31, "goals": 28 },
+      { "season": "2025", "club": "ldu-quito-1930", "apps": 12, "goals": 3 },
+      { "season": "2026", "club": "independiente-rivadavia-1913", "apps": 17, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 2024, "to": 2024, "caps": 9, "goals": 0 },
+      { "team": "PAR", "from": 2025, "to": 2025, "caps": 4, "goals": 1 },
+      { "team": "PAR", "from": 2026, "to": 2026, "caps": 6, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "cerro-porteno-1912", "competition": "APF División de Honor", "season": "2017" },
+      { "team": "independiente-rivadavia-1913", "competition": "Primera Nacional", "season": "2023" },
+      { "team": "ldu-quito-1930", "competition": "LigaPro Serie A", "season": "2024" },
+      { "team": "independiente-rivadavia-1913", "competition": "Copa Argentina", "season": "2025" },
+      { "team": "ldu-quito-1930", "competition": "Supercopa Ecuador", "season": "2025" }
+    ],
+    "awards": [
+      { "name": "Copa Paraguay", "season": "2022" },
+      { "name": "Supercopa Paraguay", "season": "2022" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q118935199" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "AXR",
+      "id": 7460,
+      "lookPhotoDate": "2026-07-04",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Alex_Arce_France_v_Paraguay_4_July_2026-005.jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Sportivo Ameliano" },
+          { "source": "wikipedia", "team": "Sportivo Ameliano" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 3, "team": "Paraguay" }
+        ],
+        "noHonours": true
+      }
+    }
+  }
+}

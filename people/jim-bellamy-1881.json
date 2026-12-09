@@ -1,0 +1,35 @@
+{
+  "name": { "known": "Jim Bellamy", "given": "Jim", "family": "Bellamy" },
+  "born": "1881",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "brescia-1911", "from": 1926, "to": 1928 },
+      { "team": "barcelona-1899", "from": 1929, "to": 1931 }
+    ],
+    "honours": [
+      { "team": "barcelona-1899", "competition": "La Liga", "season": "1928/29" },
+      { "team": "barcelona-1899", "competition": "Catalonia Championship", "season": "1930" },
+      { "team": "barcelona-1899", "competition": "Catalonia Championship", "season": "1931" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1680031" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jim_Bellamy" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 263,
+        "sources": [
+          { "reference": "Q1680031", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jim_Bellamy", "type": "wikipedia" }
+        ],
+        "starsReason": "Won La Liga and two Campionat de Catalunya titles with Barcelona in a brief but successful top-division coaching career."
+      },
+      "dnaCode": "JJB",
+      "id": 11168
+    }
+  }
+}

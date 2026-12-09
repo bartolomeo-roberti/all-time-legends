@@ -1,0 +1,70 @@
+{
+  "name": { "known": "Artur Jorge", "given": "Artur", "family": "Jorge" },
+  "born": "1972",
+  "nationality": "POR",
+  "appearance": { "skinTone": "medium" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": -1, "reading": 0, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "team": "fc-famalicao-1931", "from": 2009, "to": 2010 },
+      { "team": "s-c-braga-1921", "from": 2010, "to": 2012 },
+      { "teamName": "Braga B", "from": 2012, "to": 2012 },
+      { "teamName": "Tirsense", "from": 2013, "to": 2013 },
+      { "teamName": "Limianos", "from": 2017, "to": 2017 },
+      { "team": "s-c-braga-1921", "from": 2017, "to": 2020 },
+      { "teamName": "Braga B", "from": 2021, "to": 2022 },
+      { "team": "s-c-braga-1921", "from": 2022, "to": 2024 },
+      { "team": "botafogo-f-r-1904", "from": 2024, "to": 2025 },
+      { "teamName": "Al-Rayyan", "from": 2025, "to": 2026 },
+      { "team": "cruzeiro-1921", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "s-c-braga-1921", "competition": "Taça da Liga", "season": "2023/24" },
+      { "team": "botafogo-f-r-1904", "competition": "Campeonato Brasileiro Série A", "season": "2024" },
+      { "team": "botafogo-f-r-1904", "competition": "Copa Libertadores", "season": "2024" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4801622" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Artur_Jorge_(footballer,_born_1972)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His teams were typically well-organized across long Braga and Botafogo spells, but the available record does not show exceptional discipline markers like a uniquely low-card or strict-control profile.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He managed decisive runs in Braga’s 2023–24 Taça da Liga win and Botafogo’s 2024 Libertadores campaign, suggesting strong in-game adjustment and opponent-specific planning.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He worked extensively with Braga’s youth and B/U23 sides before promoting players into the first team, but the record shown is stronger on team success than on producing standout academy stars.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He turned Braga into a consistent winner and then delivered Botafogo’s first Copa Libertadores and a Brasileirão title in 2024, which is elite evidence of lifting squads.",
+            "source": "editor"
+          }
+        ],
+        "id": 539,
+        "sources": [
+          { "reference": "Q4801622", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Artur_Jorge_(footballer,_born_1972)", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Campeonato Brasileiro Série A and Copa Libertadores with Botafogo in 2024, along with the Taça da Liga with Braga in 2023/24."
+      },
+      "dnaCode": "RTJ",
+      "id": 11354,
+      "lookPhotoDate": "2023-06-05",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Artur_jorge_06_2023.png"
+    }
+  }
+}

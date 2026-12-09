@@ -1,0 +1,51 @@
+{
+  "name": { "known": "Erich Ribbeck", "given": "Erich", "family": "Ribbeck" },
+  "born": "1937",
+  "nationality": "GER",
+  "appearance": { "hairStyle": "curls", "beardStyle": "none" },
+  "coach": {
+    "stature": 118,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "team": "rot-weiss-essen-1907", "from": 1967, "to": 1968 },
+      { "team": "eintracht-frankfurt-1899", "from": 1968, "to": 1973 },
+      { "team": "kaiserslautern-1900", "from": 1973, "to": 1978 },
+      { "team": "borussia-dortmund-1909", "from": 1984, "to": 1985 },
+      { "team": "bayer-leverkusen-1904", "from": 1985, "to": 1988 },
+      { "team": "bayern-munich-1900", "from": 1992, "to": 1993 },
+      { "team": "bayer-leverkusen-1904", "from": 1995, "to": 1996 },
+      { "team": "GER", "from": 1998, "to": 2000 },
+      { "team": "borussia-monchengladbach-1900" }
+    ],
+    "honours": [
+      { "team": "bayer-leverkusen-1904", "competition": "UEFA Europa League", "season": "1987/88" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q507698" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Erich_Ribbeck" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Ribbeck aveva insistito affinché Matthäus raggiungesse la sua 150esima presenza in nazionale, minacciando al contempo qualsiasi membro ribelle della nazionale con una multa o l'esclusione dalla squadra.",
+            "source": "https://it.wikipedia.org/wiki/Erich_Ribbeck"
+          }
+        ],
+        "id": 556,
+        "sources": [
+          { "reference": "Q507698", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Erich_Ribbeck", "type": "wikipedia" }
+        ],
+        "starsReason": "A long Bundesliga career with a UEFA Cup win (Bayer Leverkusen, 1988) but no major domestic titles."
+      },
+      "dnaCode": "EEC",
+      "id": 11365,
+      "lookPhotoDate": "1980",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Erich_Ribbeck_~1980.jpg"
+    }
+  }
+}

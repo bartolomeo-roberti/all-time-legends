@@ -1,0 +1,73 @@
+{
+  "name": { "known": "Héctor Veira", "given": "Héctor", "family": "Veira" },
+  "born": "1946",
+  "nationality": "ARG",
+  "appearance": { "hairStyle": "long", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": -1, "reading": 2, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "San Lorenzo", "from": 1980, "to": 1980 },
+      { "teamName": "San Lorenzo", "from": 1983, "to": 1984 },
+      { "team": "velez-sarsfield-1910", "from": 1984, "to": 1984 },
+      { "team": "river-plate-1901", "from": 1985, "to": 1987 },
+      { "teamName": "San Lorenzo", "from": 1987, "to": 1990 },
+      { "team": "cadiz-club-de-futbol-1910", "from": 1990, "to": 1991 },
+      { "teamName": "San Lorenzo", "from": 1992, "to": 1996 },
+      { "team": "boca-juniors-1905", "from": 1996, "to": 1998 },
+      { "team": "BOL", "from": 1998, "to": 2000 },
+      { "team": "club-atletico-lanus-1915", "from": 2000, "to": 2001 },
+      { "team": "newells-old-boys-1903", "from": 2002, "to": 2002 },
+      { "teamName": "San Lorenzo", "from": 2004, "to": 2004 },
+      { "teamName": "Quilmes", "from": 2004, "to": 2004 },
+      { "team": "club-atletico-banfield-1896" }
+    ],
+    "honours": [
+      { "team": "river-plate-1901", "competition": "AFA Liga Profesional de Fútbol", "season": "1985/86" },
+      { "team": "river-plate-1901", "competition": "Copa Libertadores", "season": "1986" },
+      { "team": "river-plate-1901", "competition": "Intercontinental Cup (1960–2004)", "season": "1986" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2511393" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Héctor_Veira" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His long, uneven spells at San Lorenzo and later short tenures at Cádiz, Newell's Old Boys, and Quilmes suggest mixed control rather than the iron discipline associated with the very best.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He guided River Plate through a successful 1985–87 period and won the 1986 Libertadores, showing above-average match management at the highest level.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His major club success came with established senior squads at River Plate and San Lorenzo, and the available record does not show a clear pattern of repeatedly promoting teenagers into first-team regulars.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led River Plate to the 1986 Copa Libertadores and Intercontinental Cup, which is a strong sign of a manager who could lift a group to historic heights.",
+            "source": "editor"
+          }
+        ],
+        "id": 354,
+        "sources": [
+          { "reference": "Q2511393", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Héctor_Veira", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Primera División Argentina, Copa Libertadores, and Copa Intercontinental with River Plate in 1986, along with other domestic titles with San Lorenzo."
+      },
+      "dnaCode": "EOI",
+      "id": 11231,
+      "lookPhotoDate": "1974",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Bambino_veira_banfield.jpg"
+    }
+  }
+}

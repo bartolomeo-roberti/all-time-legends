@@ -1,0 +1,50 @@
+{
+  "name": "Podbeskidzie Bielsko-Biała",
+  "fullName": "Podbeskidzie Bielsko-Biała Spółka Akcyjna",
+  "shortName": "PBB",
+  "country": "POL",
+  "founded": "1907",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white, red trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000da",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#000000",
+        "socks": "#0000ff",
+        "description": "blue, white trim; black shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bielscobiala Textorum",
+      "cloneShortName": "BIE",
+      "fictionalId": 1550,
+      "foundedSource": "https://www.wikidata.org/wiki/Q836279",
+      "id": 2448,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Podbeskidzie_Bielsko-Bia%C5%82a&oldid=1375090606",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Podbeskidzie_Bielsko-Bia%C5%82a&oldid=1375090606",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bielscobiala",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Stoke City F.C.",
+  "fullName": "Stoke City Football Club",
+  "shortName": "STC",
+  "country": "ENG",
+  "founded": "1863",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red and white vertical stripes, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#628267",
+        "pattern": "plain",
+        "trim": "#c2af86",
+        "shorts": "#5e5e5e",
+        "socks": "#5e5e5e",
+        "description": "grey, beige trim; dark grey shorts, dark grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Second Division", "season": "1932/33" },
+    { "competition": "Staffordshire Senior Cup", "season": "1933/34" },
+    { "competition": "Football League Second Division", "season": "1962/63" },
+    { "competition": "EFL Cup", "season": "1971/72" },
+    { "competition": "Watney Cup", "season": "1973" },
+    { "competition": "EFL Trophy", "season": "1991/92" },
+    { "competition": "Football League Second Division", "season": "1992/93" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18736" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Stoca Carbonis",
+      "cloneShortName": "STO",
+      "fictionalId": 362,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18736",
+      "id": 569,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stoke_City_F.C.&oldid=1383654159",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stoke_City_F.C.&oldid=1383654159",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Stoca",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": { "known": "Josef Csaplár", "given": "Josef", "family": "Csaplár" },
+  "born": "1962",
+  "nationality": "CZE",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Příbram", "from": 1989, "to": 1998 },
+      { "teamName": "Příbram", "from": 2000, "to": 2001 },
+      { "teamName": "Slovan Liberec", "from": 2001, "to": 2003 },
+      { "team": "sk-slavia-prague-1892", "from": 2003, "to": 2005 },
+      { "team": "panionios-f-c-1890", "from": 2005, "to": 2005 },
+      { "teamName": "Wisła Płock", "from": 2005, "to": 2007 },
+      { "teamName": "Viktoria Žižkov", "from": 2008, "to": 2008 },
+      { "team": "wisla-krakow-1906", "from": 2009, "to": 2010 },
+      { "teamName": "Czech Republic U17", "from": 2010, "to": 2012 },
+      { "teamName": "Czech Republic U19", "from": 2012, "to": 2013 },
+      { "teamName": "Slovan Liberec", "from": 2014, "to": 2015 },
+      { "teamName": "Al-Ittihad Kalba", "from": 2015, "to": 2017 },
+      { "teamName": "Příbram", "from": 2017, "to": 2019 },
+      { "teamName": "Zlín", "from": 2019, "to": 2019 },
+      { "teamName": "Arsenal Česká Lípa", "from": 2024, "to": 2025 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q331554" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Josef_Csaplár" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 446,
+        "sources": [
+          { "reference": "Q331554", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Josef_Csaplár", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career in Czech and Polish football with a Czech First League title and a Polish Cup, but no sustained success at the highest level."
+      },
+      "dnaCode": "OSF",
+      "id": 11289
+    }
+  }
+}

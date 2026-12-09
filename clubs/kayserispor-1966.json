@@ -1,0 +1,61 @@
+{
+  "name": "Kayserispor",
+  "fullName": "Kayserispor Kulübü",
+  "shortName": "KAY",
+  "country": "TUR",
+  "founded": "1966",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffee00",
+        "pattern": "hoops",
+        "patternColour": "#ef0000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow and red hoops, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#c2b280",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and beige vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "UEFA Intertoto Cup", "season": "2006" },
+    { "competition": "Turkish Cup", "season": "2007/08" },
+    { "competition": "TFF 1. Lig", "season": "2014/15" },
+    { "competition": "Turkish Cup", "season": "2017/18" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q608122" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caesarea Cappadociae Aurea",
+      "cloneShortName": "CAC",
+      "fictionalId": 683,
+      "foundedSource": "https://www.wikidata.org/wiki/Q608122",
+      "id": 1035,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kayserispor&oldid=1383406624",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kayserispor&oldid=1383406624",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caesarea Cappadociae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

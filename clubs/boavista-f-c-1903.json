@@ -1,0 +1,63 @@
+{
+  "name": "Boavista F.C.",
+  "fullName": "Boavista Futebol Clube",
+  "shortName": "BOA",
+  "country": "POR",
+  "founded": "1903",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffee00",
+        "pattern": "plain",
+        "trim": "#ffee00",
+        "shorts": "#ffee00",
+        "socks": "#ffee00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Taça de Portugal", "season": "1974/75" },
+    { "competition": "Taça de Portugal", "season": "1975/76" },
+    { "competition": "Taça de Portugal", "season": "1978/79" },
+    { "competition": "Taça de Portugal", "season": "1991/92" },
+    { "competition": "Supertaça Cândido de Oliveira", "season": "1992/93" },
+    { "competition": "Taça de Portugal", "season": "1996/97" },
+    { "competition": "Supertaça Cândido de Oliveira", "season": "1997/98" },
+    { "competition": "Primeira Liga", "season": "2000/01" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q219703" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Portus Cale Navigantium",
+      "cloneShortName": "NAA",
+      "fictionalId": 558,
+      "foundedSource": "https://www.wikidata.org/wiki/Q219703",
+      "id": 843,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Boavista_F.C.&oldid=1382097589",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Boavista_F.C.&oldid=1382097589",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Portus Cale",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "name": { "known": "Fritz Keller", "given": "Fritz", "family": "Keller", "full": "Frédéric Keller" },
+  "born": "1913",
+  "nationality": "FRA",
+  "appearance": { "height": 174, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1936,
+    "mainClub": "rc-strasbourg-alsace-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CFW known for his technical skill and playmaking ability; a prominent French forward in the pre-WWI era.",
+    "careerSummary": "Emerged at VfR Mannheim; peak at Eintracht Frankfurt (1920s); pioneering German center-forward.",
+    "career": [
+      { "season": "1929/30", "clubName": "Karlsruher FV" },
+      { "season": "1930/31", "clubName": "Karlsruher FV" },
+      { "season": "1931/32", "clubName": "Karlsruher FV" },
+      { "season": "1932/33", "clubName": "Karlsruher FV" },
+      { "season": "1933/34", "club": "rc-strasbourg-alsace-1906" },
+      { "season": "1934/35", "club": "rc-strasbourg-alsace-1906" },
+      { "season": "1935/36", "club": "rc-strasbourg-alsace-1906" },
+      { "season": "1936/37", "club": "rc-strasbourg-alsace-1906" },
+      { "season": "1937/38", "club": "rc-strasbourg-alsace-1906" },
+      { "season": "1938/39", "club": "rc-strasbourg-alsace-1906" },
+      { "season": "1940/41", "clubName": "SG SS Straßburg" },
+      { "season": "1941/42", "clubName": "SG SS Straßburg" },
+      { "season": "1942/43", "clubName": "SG SS Straßburg" },
+      { "season": "1943/44", "clubName": "SG SS Straßburg" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1934, "to": 1934 },
+      { "team": "FRA", "from": 1935, "to": 1935 },
+      { "team": "FRA", "from": 1936, "to": 1936 },
+      { "team": "FRA", "from": 1937, "to": 1937 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q115030" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "FKE",
+      "id": 8799,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 8, "from": 1934, "goals": 3, "rows": 4, "team": "France", "to": 1937 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Karlsruher FV", "from": 1929, "to": 1933 },
+          { "apps": 155, "club": "rc-strasbourg-alsace-1906", "from": 1933, "goals": 90, "to": 1939 },
+          { "clubName": "SG SS Straßburg", "from": 1940, "to": 1944 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "name": { "known": "Vojta", "given": "Josef", "family": "Vojta", "full": "Josef Vojta" },
+  "born": "1935",
+  "nationality": "TCH",
+  "appearance": { "height": 173, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1960,
+    "mainClub": "ac-sparta-prague-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Box-to-box midfielder known for work rate and long shots; Czechoslovak Iron Curtain-era engine.",
+    "careerSummary": "Sparta Prague legend (1954-66); 1964 Czechoslovak League title; 22 caps.",
+    "career": [
+      { "season": "1960/61", "club": "ac-sparta-prague-1893" },
+      { "season": "1961/62", "club": "ac-sparta-prague-1893" },
+      { "season": "1962/63", "club": "ac-sparta-prague-1893" },
+      { "season": "1963/64", "club": "ac-sparta-prague-1893" },
+      { "season": "1964/65", "club": "ac-sparta-prague-1893" },
+      { "season": "1965/66", "club": "ac-sparta-prague-1893" },
+      { "season": "1966/67", "club": "ac-sparta-prague-1893" },
+      { "season": "1967/68", "club": "ac-sparta-prague-1893" },
+      { "season": "1968/69", "clubName": "FC Chomutov" },
+      { "season": "1969/70", "clubName": "FC Chomutov" },
+      { "season": "1970/71", "clubName": "FC Chomutov" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1960, "to": 1960 },
+      { "team": "TCH", "from": 1961, "to": 1961 },
+      { "team": "TCH", "from": 1962, "to": 1962 },
+      { "team": "TCH", "from": 1963, "to": 1963 },
+      { "team": "TCH", "from": 1964, "to": 1964 },
+      { "team": "TCH", "from": 1965, "to": 1965 },
+      { "team": "TCH", "from": 1966, "to": 1966 }
+    ],
+    "honours": [
+      { "team": "ac-sparta-prague-1893", "competition": "Czechoslovak Cup", "season": "1964" },
+      { "team": "ac-sparta-prague-1893", "competition": "Mitropa Cup", "season": "1964" },
+      { "team": "ac-sparta-prague-1893", "competition": "Czechoslovak First League", "season": "1964/65" },
+      { "team": "ac-sparta-prague-1893", "competition": "Czechoslovak First League", "season": "1966/67" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2479709" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "VJT",
+      "id": 9278,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 7, "from": 1960, "goals": 0, "rows": 7, "team": "Czechoslovakia", "to": 1966 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 351, "club": "ac-sparta-prague-1893", "from": 1960, "goals": 77, "to": 1968 },
+          { "clubName": "FC Chomutov", "from": 1968, "to": 1971 }
+        ]
+      }
+    }
+  }
+}

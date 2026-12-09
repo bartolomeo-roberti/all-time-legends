@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Gärd", "given": "Ingvar", "family": "Gärd", "full": "Gustaf Ingvar Bertil Gärd" },
+  "born": "1921",
+  "nationality": "SWE",
+  "appearance": { "height": 181, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1946,
+    "mainClub": "malmo-ff-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "Center-back known for disciplined positioning and composure; a key figure in Sweden's defense during the early 1920s.",
+    "careerSummary": "Emerged at AIK; peak years at IFK Göteborg (1930-35); Swedish defensive stalwart of the interwar era.",
+    "career": [
+      { "season": "1944/45", "club": "malmo-ff-1910" },
+      { "season": "1945/46", "club": "malmo-ff-1910" },
+      { "season": "1946/47", "club": "malmo-ff-1910" },
+      { "season": "1947/48", "club": "malmo-ff-1910" },
+      { "season": "1948/49", "club": "malmo-ff-1910" },
+      { "season": "1949/50", "club": "malmo-ff-1910" },
+      { "season": "1950/51", "club": "u-c-sampdoria-1946", "apps": 19, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1950, "to": 1950 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1663468" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "IGD",
+      "id": 8719,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "sonar"],
+        "confidence": "low",
+        "national": [
+          { "apps": 6, "from": 1950, "goals": 0, "rows": 1, "team": "Sweden", "to": 1950 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 89, "club": "malmo-ff-1910", "from": 1944, "goals": 1, "to": 1950 },
+          { "apps": 20, "club": "u-c-sampdoria-1946", "from": 1950, "goals": 0, "to": 1951 }
+        ]
+      }
+    }
+  }
+}

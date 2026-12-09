@@ -1,0 +1,56 @@
+{
+  "name": "Oldham Athletic A.F.C.",
+  "shortName": "OAA",
+  "country": "ENG",
+  "founded": "1895",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0044ff",
+        "shorts": "#0044ff",
+        "socks": "#0044ff",
+        "description": "white, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#0040f3",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red, blue trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL Championship", "season": "1990/91" },
+    { "competition": "Football League Second Division", "season": "1990/91" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19601" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Oldhamum Textorum",
+      "cloneShortName": "OLD",
+      "fictionalId": 1282,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19601",
+      "id": 2159,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Oldham_Athletic_A.F.C.&oldid=1382388438",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Oldham_Athletic_A.F.C.&oldid=1382388438",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Oldhamum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

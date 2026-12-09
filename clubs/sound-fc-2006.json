@@ -1,0 +1,50 @@
+{
+  "name": "Sound FC",
+  "fullName": "Sound Football Club",
+  "shortName": "SOU",
+  "country": "USA",
+  "founded": "2006",
+  "colours": { "primary": "#2e3d7a", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5d9731",
+        "pattern": "plain",
+        "trim": "#1047ab",
+        "shorts": "#005294",
+        "socks": "#83c552",
+        "description": "green, royal blue trim; royal blue shorts, lime socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#5d9731",
+        "shorts": "#ffffff",
+        "socks": "#83c552",
+        "description": "white, green trim; white shorts, lime socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sumnerum Sonorum",
+      "cloneShortName": "SBV",
+      "fictionalId": 1348,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7442179",
+      "id": 2225,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sound_FC_(men)&oldid=1324380119",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sound_FC_(men)&oldid=1324380119",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sumnerum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

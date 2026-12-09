@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Luciano Spalletti", "given": "Luciano", "family": "Spalletti" },
+  "born": "1959",
+  "nationality": "ITA",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 175,
+    "formation": "4-2-3-1",
+    "otherFormations": ["4-6-0", "4-3-3", "3-4-2-1", "4-4-2"],
+    "characteristics": {
+      "tempo": 4,
+      "passingStyle": 1,
+      "discipline": 0,
+      "reading": 2,
+      "developing": 1,
+      "motivating": 0
+    },
+    "spells": [
+      { "team": "empoli-fc-1920", "from": 1993, "to": 1994 },
+      { "team": "empoli-fc-1920", "from": 1995, "to": 1998 },
+      { "team": "u-c-sampdoria-1946", "from": 1998, "to": 1998 },
+      { "team": "u-c-sampdoria-1946", "from": 1999, "to": 1999 },
+      { "team": "venezia-1907", "from": 1999, "to": 2000 },
+      { "team": "udinese-1896", "from": 2001, "to": 2001 },
+      { "teamName": "Ancona", "from": 2001, "to": 2002 },
+      { "team": "udinese-1896", "from": 2002, "to": 2005 },
+      { "team": "roma-1927", "from": 2005, "to": 2009 },
+      { "team": "fc-zenit-saint-petersburg-1925", "from": 2009, "to": 2014 },
+      { "team": "roma-1927", "from": 2016, "to": 2017 },
+      { "team": "inter-1908", "from": 2017, "to": 2019 },
+      { "team": "ssc-napoli-1926", "from": 2021, "to": 2023 },
+      { "team": "ITA", "from": 2023, "to": 2025 },
+      { "team": "juventus-1897", "from": 2025 }
+    ],
+    "honours": [
+      { "team": "empoli-fc-1920", "competition": "Coppa Italia Serie C", "season": "1995/96" },
+      { "team": "empoli-fc-1920", "competition": "Serie C1", "season": "1995/96" },
+      { "team": "empoli-fc-1920", "competition": "Serie B", "season": "1996/97" },
+      { "team": "roma-1927", "competition": "Coppa Italia", "season": "2006/07" },
+      { "team": "roma-1927", "competition": "Coppa Italia", "season": "2007/08" },
+      { "team": "roma-1927", "competition": "Supercoppa Italiana", "season": "2007/08" },
+      { "team": "fc-zenit-saint-petersburg-1925", "competition": "Russian Cup (football)", "season": "2009/10" },
+      { "team": "fc-zenit-saint-petersburg-1925", "competition": "Russian Premier League", "season": "2010" },
+      { "team": "fc-zenit-saint-petersburg-1925", "competition": "Russian Premier League", "season": "2011/12" },
+      { "team": "fc-zenit-saint-petersburg-1925", "competition": "Russian Super Cup", "season": "2011/12" },
+      { "team": "ssc-napoli-1926", "competition": "Serie A", "season": "2022/23" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q310813" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Luciano_Spalletti" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "tempo",
+            "quote": "The team's offensive play was based on fluid movement and quick passing to build-attacks, centred around the distribution of midfielders David Pizarro and Alberto Aquilani.",
+            "source": "https://en.wikipedia.org/wiki/Luciano_Spalletti"
+          },
+          {
+            "kind": "passingStyle",
+            "quote": "The team's offensive play was based on fluid movement and quick passing to build-attacks, centred around the distribution of midfielders David Pizarro and Alberto Aquilani.",
+            "source": "https://en.wikipedia.org/wiki/Luciano_Spalletti"
+          },
+          {
+            "kind": "discipline",
+            "quote": "His Roma side was famous for tactical control and shape, especially the strikerless 4-6-0 centered on Totti, which reflected a highly organized and demanding dressing-room structure.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "At Roma Totti played a false-9 role in a 4–6–0 formation, a system that proved effective on its introduction in 2005–06 and won a Serie A record eleven matches in a row; the page also names his tactical prowess.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He brought through Daniele De Rossi at Roma and gave Sebastian Giovinco, Mirko Pieri and others major roles at Empoli and Udinese, but his greatest teams were built more around established players than academy production.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He turned Roma into a title-chasing side with back-to-back Coppa Italia wins in 2007 and 2008 and led Napoli to the 2022–23 Serie A title with a squad not widely regarded as the league’s strongest.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "Spalletti's favoured formation while in charge of Roma was the 4–2–3–1 system, which used four defenders, two defensive midfielders, two wingers (both sides of the three), one attacking midfielder and one striker (Francesco Totti), who typically functioned also as an attacking midfielder in previous seasons.",
+        "formationSource": "https://en.wikipedia.org/wiki/Luciano_Spalletti",
+        "id": 49,
+        "otherFormations": [
+          {
+            "formation": "4-6-0",
+            "quote": "As such, the team played without any real striker, as Totti occupied what later came to be described as a false-9 role, in a 4–6–0 formation.",
+            "source": "https://en.wikipedia.org/wiki/Luciano_Spalletti"
+          },
+          {
+            "formation": "4-3-3",
+            "quote": "With Napoli, Spalletti also implemented an attacking-minded style, but instead used a 4–3–3 formation.",
+            "source": "https://en.wikipedia.org/wiki/Luciano_Spalletti"
+          },
+          {
+            "formation": "3-4-2-1",
+            "quote": "In the lead-up to Euro 2024, he often used a fluid 4–3–3 formation, which could become a 4–2–3–1 formation, as well as the 3–4–2–1 and 4–4–2 formations on occasion.",
+            "source": "https://en.wikipedia.org/wiki/Luciano_Spalletti"
+          },
+          {
+            "formation": "4-4-2",
+            "quote": "In the lead-up to Euro 2024, he often used a fluid 4–3–3 formation, which could become a 4–2–3–1 formation, as well as the 3–4–2–1 and 4–4–2 formations on occasion.",
+            "source": "https://en.wikipedia.org/wiki/Luciano_Spalletti"
+          }
+        ],
+        "sources": [
+          { "reference": "Q310813", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Luciano_Spalletti", "type": "wikipedia" }
+        ],
+        "starsReason": "Won Serie A with Napoli, two Russian Premier League titles with Zenit, and multiple domestic cups in Italy and Russia over a long top-division career."
+      },
+      "dnaCode": "LLL",
+      "id": 11045,
+      "lookPhotoDate": "1985",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Luciano_Spalletti_Entella_Chiavari_1985-1986.jpg"
+    }
+  }
+}

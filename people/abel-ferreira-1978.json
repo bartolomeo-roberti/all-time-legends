@@ -1,0 +1,74 @@
+{
+  "name": { "known": "Abel Ferreira", "given": "Abel", "family": "Ferreira" },
+  "born": "1978",
+  "nationality": "POR",
+  "appearance": { "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": -2, "reading": 1, "developing": 0, "motivating": 2 },
+    "spells": [
+      { "teamName": "Sporting CP (juniors)", "from": 2011, "to": 2013 },
+      { "team": "sporting-cp-b-2000", "from": 2013, "to": 2014 },
+      { "teamName": "Braga B", "from": 2015, "to": 2017 },
+      { "team": "s-c-braga-1921", "from": 2016, "to": 2016, "caretaker": true },
+      { "team": "s-c-braga-1921", "from": 2017, "to": 2019 },
+      { "team": "paok-fc-1926", "from": 2019, "to": 2020 },
+      { "team": "palmeiras-1914", "from": 2020 }
+    ],
+    "honours": [
+      { "team": "palmeiras-1914", "competition": "Copa Libertadores", "season": "2020" },
+      { "team": "palmeiras-1914", "competition": "Copa do Brasil", "season": "2020" },
+      { "team": "palmeiras-1914", "competition": "Copa Libertadores", "season": "2021" },
+      { "team": "palmeiras-1914", "competition": "Campeonato Brasileiro Série A", "season": "2022" },
+      { "team": "palmeiras-1914", "competition": "Campeonato Paulista", "season": "2022" },
+      { "team": "palmeiras-1914", "competition": "Recopa Sudamericana", "season": "2022" },
+      { "team": "palmeiras-1914", "competition": "Campeonato Brasileiro Série A", "season": "2023" },
+      { "team": "palmeiras-1914", "competition": "Campeonato Paulista", "season": "2023" },
+      { "team": "palmeiras-1914", "competition": "Supercopa do Brasil", "season": "2023" },
+      { "team": "palmeiras-1914", "competition": "Campeonato Paulista", "season": "2024" },
+      { "team": "palmeiras-1914", "competition": "Campeonato Paulista", "season": "2026" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q318415" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Abel_Ferreira" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His passion has repeatedly spilled into punishment, including numerous red cards and a ten-match suspension, which weighs against elite discipline.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He has repeatedly shown tactical adaptability, such as changing shape and personnel in big Palmeiras matches and sustaining long title-winning runs.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He worked in Sporting’s youth setup and at Braga B, but his senior record shows no widely documented breakthrough of a homegrown star into a top-level regular under him.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He turned Palmeiras into the most successful coach in the club’s history, winning multiple Libertadores and league titles, which points to exceptional squad-raising ability.",
+            "source": "editor"
+          }
+        ],
+        "id": 133,
+        "sources": [
+          { "reference": "Q318415", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Abel_Ferreira", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Campeonato Brasileiro Série A titles, two Copa Libertadores, and multiple domestic cups with Palmeiras, establishing himself as a successful coach in Brazil."
+      },
+      "dnaCode": "EEI",
+      "id": 11090,
+      "lookPhotoDate": "2009-02-08",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Abel-Ferreira-Sporting.jpg"
+    }
+  }
+}

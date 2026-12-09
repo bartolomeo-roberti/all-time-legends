@@ -1,0 +1,38 @@
+{
+  "name": "Högaborgs BK",
+  "shortName": "HOG",
+  "country": "SWE",
+  "founded": "1927",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008b45",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#008b45",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "green and black vertical stripes; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Helsingoburgum Maris",
+      "cloneShortName": "HEL",
+      "fictionalId": 1428,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3106294",
+      "id": 2314,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=H%C3%B6gaborgs_BK&oldid=1319379518",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Helsingoburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

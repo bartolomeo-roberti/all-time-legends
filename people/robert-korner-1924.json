@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Robert Körner", "given": "Robert", "family": "Körner" },
+  "born": "1924",
+  "nationality": "AUT",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "rapid-wien-1899", "from": 1958, "to": 1966 },
+      { "teamName": "Waldhof Mannheim", "from": 1966, "to": 1967 },
+      { "team": "rapid-wien-1899", "from": 1969, "to": 1970 },
+      { "team": "rapid-wien-1899", "from": 1971, "to": 1972 },
+      { "team": "rapid-wien-1899", "from": 1975, "to": 1976 }
+    ],
+    "honours": [
+      { "team": "rapid-wien-1899", "competition": "Austrian Football Bundesliga", "season": "1960" },
+      { "team": "rapid-wien-1899", "competition": "Austrian Cup", "season": "1961" },
+      { "team": "rapid-wien-1899", "competition": "Austrian Football Bundesliga", "season": "1964" },
+      { "team": "rapid-wien-1899", "competition": "Austrian Cup", "season": "1971/72" },
+      { "team": "rapid-wien-1899", "competition": "Austrian Cup", "season": "1975/76" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q692066" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Robert_Körner" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 654,
+        "sources": [
+          { "reference": "Q692066", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Robert_Körner", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Austrian Bundesliga titles and three Austrian Cups with Rapid Wien over multiple spells, marking a solid top-division career."
+      },
+      "dnaCode": "OOB",
+      "id": 11435
+    }
+  }
+}

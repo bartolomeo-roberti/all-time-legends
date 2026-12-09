@@ -1,0 +1,50 @@
+{
+  "name": "Umm Salal SC",
+  "fullName": "Umm Salal Sports Club",
+  "shortName": "USS",
+  "country": "QAT",
+  "founded": "1979",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff8c00",
+        "pattern": "plain",
+        "trim": "#0d0d0d",
+        "shorts": "#ff8d00",
+        "socks": "#ff8d00",
+        "description": "orange, black trim; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ededed",
+        "pattern": "plain",
+        "trim": "#f6f6f6",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Doha Aurea",
+      "cloneShortName": "DOH",
+      "fictionalId": 1584,
+      "foundedSource": "https://www.wikidata.org/wiki/Q958008",
+      "id": 2482,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Umm_Salal_SC&oldid=1379855355",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Umm_Salal_SC&oldid=1379855355",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Doha",
+      "latinCitySource": "la-label"
+    }
+  }
+}

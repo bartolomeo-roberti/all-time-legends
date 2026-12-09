@@ -1,0 +1,165 @@
+{
+  "name": { "known": "Puerta", "given": "Antonio", "family": "Puerta", "full": "Antonio José Puerta Pérez" },
+  "born": "1984",
+  "nationality": "ESP",
+  "appearance": {
+    "height": 185,
+    "build": "athletic",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "stubble",
+    "beardColour": "dark-brown",
+    "skinTone": "light",
+    "features": "He possesses a sturdy build and a determined look. His gait is powerful and purposeful, conveying a sense of unwavering commitment to defense."
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 2 },
+      { "position": "CDM", "level": 2 },
+      { "position": "LDM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2007,
+    "mainClub": "sevilla-1890",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 250,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 232,
+        "aggression": 232,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "A physically imposing centre-back who excels in aerial duels and tackling. He is a no-nonsense defender who prioritizes his primary defensive duties.",
+    "careerSummary": "Puerta rose through the youth ranks of Sevilla Atlético, earning a regular starting spot in their defense. He became a consistent performer in La Liga, known for his leadership and defensive strength.",
+    "career": [
+      { "season": "2002/03", "club": "sevilla-atletico-1958" },
+      { "season": "2003/04", "club": "sevilla-1890", "apps": 1, "goals": 0 },
+      { "season": "2003/04", "club": "sevilla-atletico-1958" },
+      { "season": "2004/05", "club": "sevilla-1890", "apps": 6, "goals": 1 },
+      { "season": "2004/05", "club": "sevilla-atletico-1958" },
+      { "season": "2005/06", "club": "sevilla-1890", "apps": 17, "goals": 2 },
+      { "season": "2006/07", "club": "sevilla-1890", "apps": 30, "goals": 2 },
+      { "season": "2007/08", "club": "sevilla-1890", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U21", "from": 2004, "to": 2004 },
+      { "team": "ESP", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "ESP", "squad": "U23", "from": 2005, "to": 2005 },
+      { "team": "ESP", "from": 2006, "to": 2006, "caps": 1, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "ESP", "competition": "Football at the Mediterranean Games", "season": "2005" },
+      { "team": "sevilla-1890", "competition": "UEFA Europa League", "season": "2005/06" },
+      { "team": "sevilla-1890", "competition": "Copa del Rey", "season": "2006/07" },
+      { "team": "sevilla-1890", "competition": "UEFA Europa League", "season": "2006/07" },
+      { "team": "sevilla-1890", "competition": "UEFA Super Cup", "season": "2006/07" },
+      { "team": "sevilla-1890", "competition": "Supercopa de España", "season": "2007/08" }
+    ],
+    "awards": [
+      { "name": "Gold Medal of the Royal Order of Sports Merit", "season": "2007" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q207586" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "APR",
+      "hairText": "Dark brown, short, slightly wavy",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 2791,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Antonio_Puerta_Perez.jpg",
+      "player": {
+        "awards": [
+          { "source": "wikidata" }
+        ],
+        "careerSources": ["period", "table", "period", "table", "period", "table", "table", "table"],
+        "confidence": "medium",
+        "national": [
+          { "apps": 5, "from": 2004, "goals": 0, "rows": 2, "team": "Spain U21", "to": 2005 },
+          { "apps": 5, "from": 2005, "goals": 2, "rows": 1, "team": "Spain U23", "to": 2005 },
+          { "apps": 1, "from": 2006, "goals": 0, "rows": 1, "team": "Spain", "to": 2006 }
+        ],
+        "palmares": [
+          { "competition": "UEFA Europa League / UEFA Cup", "count": 2 },
+          { "competition": "UEFA Super Cup", "count": 1 },
+          { "competition": "Copa del Rey", "count": 1 },
+          { "competition": "Supercopa de España", "count": 1 }
+        ],
+        "stays": [
+          { "apps": 69, "club": "sevilla-atletico-1958", "from": 2002, "goals": 6, "to": 2005 },
+          { "apps": 55, "club": "sevilla-1890", "from": 2004, "goals": 5, "to": 2007 }
+        ]
+      }
+    }
+  }
+}

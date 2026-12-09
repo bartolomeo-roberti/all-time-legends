@@ -1,0 +1,65 @@
+{
+  "name": { "known": "Stan Cullis", "given": "Stan", "family": "Cullis" },
+  "born": "1916",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 2, "reading": 0, "developing": 0, "motivating": 2 },
+    "spells": [
+      { "team": "wolves-1877", "from": 1948, "to": 1964 },
+      { "team": "birmingham-city-f-c-1875", "from": 1965, "to": 1970 }
+    ],
+    "honours": [
+      { "team": "wolves-1877", "competition": "FA Cup", "season": "1948/49" },
+      { "team": "wolves-1877", "competition": "FA Community Shield", "season": "1949" },
+      { "team": "wolves-1877", "competition": "Football League First Division", "season": "1953/54" },
+      { "team": "wolves-1877", "competition": "FA Community Shield", "season": "1954/55" },
+      { "team": "wolves-1877", "competition": "FA Youth Cup", "season": "1957/58" },
+      { "team": "wolves-1877", "competition": "Football League First Division", "season": "1957/58" },
+      { "team": "wolves-1877", "competition": "Football League First Division", "season": "1958/59" },
+      { "team": "wolves-1877", "competition": "FA Community Shield", "season": "1959/60" },
+      { "team": "wolves-1877", "competition": "FA Cup", "season": "1959/60" },
+      { "team": "wolves-1877", "competition": "FA Community Shield", "season": "1960/61" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q182705" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Stan_Cullis" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His Wolves sides were known for power, shape and control, and contemporary accounts described him as a manager who “ruled with a rod of iron.”",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Wolves under Cullis were tactically effective and adaptable enough to beat top opposition, but the record points more to a fixed direct system than to a manager famed for live in-game adjustments.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "Cullis helped bring through young Wolves players such as Ron Flowers and Eddie Clamp into a title-winning side, but his reputation rests more on maximizing an already strong club than on elite academy-style development.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Wolves to three First Division titles and two FA Cups across the 1950s, repeatedly driving one club to major honours over a long reign.",
+            "source": "editor"
+          }
+        ],
+        "id": 35,
+        "sources": [
+          { "reference": "Q182705", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Stan_Cullis", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three First Division titles and two FA Cups with Wolverhampton Wanderers over a 16-year top-division career."
+      },
+      "dnaCode": "STI",
+      "id": 11039
+    }
+  }
+}

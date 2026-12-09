@@ -1,0 +1,53 @@
+{
+  "name": "NK Istra 1961",
+  "fullName": "Nogometni klub Istra 1961",
+  "shortName": "IST",
+  "country": "CRO",
+  "founded": "1961",
+  "colours": { "primary": "#50b04a", "secondary": "#ecc42a" },
+  "crest": { "partition": "bordure", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#008000",
+        "socks": "#ffff00",
+        "description": "yellow; green shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#ffff00",
+        "socks": "#008000",
+        "description": "green; yellow shorts, green socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1807380" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pietas Iulia Romana",
+      "cloneShortName": "ROA",
+      "fictionalId": 603,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1807380",
+      "id": 916,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Istra&oldid=1372569428",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Istra&oldid=1372569428",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pietas Iulia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

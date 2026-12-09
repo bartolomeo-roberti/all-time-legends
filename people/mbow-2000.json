@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Mbow", "given": "Moustapha", "family": "Mbow", "full": "Mamadou Moustapha Mbow" },
+  "born": "2000",
+  "nationality": "SEN",
+  "appearance": { "height": 192, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "reims-1931",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Central defender known for his athleticism and potential; a promising talent for Senegal in the mid-2020s.",
+    "careerSummary": "Emerged at Diambars; promising at Nantes (2019-21); loan spells before dropping to French third tier.",
+    "career": [
+      { "season": "2019/20", "club": "reims-1931", "apps": 2, "goals": 0 },
+      { "season": "2020/21", "club": "reims-1931", "apps": 3, "goals": 0 },
+      { "season": "2021/22", "club": "reims-1931", "apps": 7, "goals": 0 },
+      { "season": "2021/22", "club": "nimes-olympique-1937", "apps": 12, "goals": 0 },
+      { "season": "2022/23", "club": "rfc-seraing-1900", "apps": 25, "goals": 1 },
+      { "season": "2023/24", "club": "paris-fc-1969", "apps": 38, "goals": 0 },
+      { "season": "2024/25", "club": "paris-fc-1969", "apps": 32, "goals": 2 },
+      { "season": "2025/26", "club": "paris-fc-1969", "apps": 18, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "from": 2026, "to": 2026, "caps": 1, "goals": 0 }
+    ],
+    "awards": [
+      { "name": "UNFP Ligue 2 Team of the Year", "season": "2024/25" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q61749038" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MBW",
+      "id": 7766,
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 0, "team": "Senegal U20" },
+          { "rows": 1, "team": "Senegal" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "reims-1931" }
+        ]
+      }
+    }
+  }
+}

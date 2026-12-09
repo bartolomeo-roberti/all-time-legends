@@ -1,0 +1,48 @@
+{
+  "name": { "known": "František Komňacký", "given": "František", "family": "Komňacký" },
+  "born": "1951",
+  "nationality": "TCH",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Drnovice", "from": 1986, "to": 1988 },
+      { "teamName": "Slavia Kroměříž", "from": 1994, "to": 1995 },
+      { "teamName": "Tatran Poštorná", "from": 1995, "to": 1997 },
+      { "teamName": "1. FC Synot", "from": 1997, "to": 2001 },
+      { "teamName": "Zlín", "from": 2001, "to": 2002 },
+      { "teamName": "Žilina", "from": 2002, "to": 2002 },
+      { "teamName": "Púchov", "from": 2002, "to": 2003 },
+      { "team": "fc-banik-ostrava-1922", "from": 2003, "to": 2004 },
+      { "teamName": "MFK Ružomberok", "from": 2005, "to": 2007 },
+      { "teamName": "SKA Rostov-on-Don", "from": 2007, "to": 2007 },
+      { "team": "fk-jablonec-1945", "from": 2007, "to": 2012 },
+      { "teamName": "Vysočina Jihlava", "from": 2012, "to": 2013 },
+      { "team": "fc-banik-ostrava-1922", "from": 2013, "to": 2014 },
+      { "teamName": "Hodonín", "from": 2015, "to": 2017 }
+    ],
+    "honours": [
+      { "team": "fc-banik-ostrava-1922", "competition": "Czech First League", "season": "2003/04" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q726300" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/František_Komňacký" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 681,
+        "sources": [
+          { "reference": "Q726300", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/František_Komňacký", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career without a major title, including a Czech league win and Slovak league and cup wins."
+      },
+      "dnaCode": "FKK",
+      "id": 11453,
+      "lookPhotoDate": "2009-07-15",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Frantisek_Komnacky_-_FK_Jablonec_(1).jpg"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": { "known": "Carlinhos", "given": "Carlos Luís", "family": "Carlinhos" },
+  "born": "1937",
+  "nationality": "BRA",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "flamengo-1895", "from": 1983, "to": 1983 },
+      { "team": "flamengo-1895", "from": 1987, "to": 1988 },
+      { "team": "flamengo-1895", "from": 1991, "to": 1993 },
+      { "team": "guarani-1911", "from": 1993, "to": 1993 },
+      { "team": "flamengo-1895", "from": 1994, "to": 1994 },
+      { "team": "flamengo-1895", "from": 1999, "to": 1999 },
+      { "team": "flamengo-1895", "from": 2000, "to": 2000 }
+    ],
+    "honours": [
+      { "team": "flamengo-1895", "competition": "Copa União", "season": "1987" },
+      { "team": "flamengo-1895", "competition": "Campeonato Carioca", "season": "1991" },
+      { "team": "flamengo-1895", "competition": "Campeonato Brasileiro Série A", "season": "1992" },
+      { "team": "flamengo-1895", "competition": "Campeonato Carioca", "season": "1999" },
+      { "team": "flamengo-1895", "competition": "Copa Mercosur", "season": "1999" },
+      { "team": "flamengo-1895", "competition": "Campeonato Carioca", "season": "2000" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q693043" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Carlinhos_(footballer,_born_1937)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 655,
+        "sources": [
+          { "reference": "Q693043", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Carlinhos_(footballer,_born_1937)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career with Flamengo, winning the Campeonato Brasileiro Série A in 1992 and several Campeonato Carioca titles, but without sustained success at the highest level."
+      },
+      "dnaCode": "OUO",
+      "id": 11436
+    }
+  }
+}

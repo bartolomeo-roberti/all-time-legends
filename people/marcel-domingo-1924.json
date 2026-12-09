@@ -1,0 +1,55 @@
+{
+  "name": { "known": "Marcel Domingo", "given": "Marcel", "family": "Domingo" },
+  "born": "1924",
+  "nationality": "FRA",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 118,
+    "spells": [
+      { "team": "rcd-espanyol-de-barcelona-1900", "from": 1958, "to": 1959 },
+      { "team": "ud-las-palmas-1949", "from": 1959, "to": 1960 },
+      { "teamName": "Lleida", "from": 1962, "to": 1963 },
+      { "teamName": "Pontevedra", "from": 1964, "to": 1965 },
+      { "team": "cordoba-cf-1906", "from": 1966, "to": 1968 },
+      { "team": "granada-cf-1931", "from": 1968, "to": 1969 },
+      { "team": "atletico-madrid-1903", "from": 1969, "to": 1972 },
+      { "teamName": "Málaga", "from": 1972, "to": 1975 },
+      { "team": "elche-1923", "from": 1975, "to": 1976 },
+      { "teamName": "Burgos", "from": 1976, "to": 1977 },
+      { "team": "valencia-1919", "from": 1977, "to": 1979 },
+      { "team": "recreativo-de-huelva-1889", "from": 1979, "to": 1979 },
+      { "team": "atletico-madrid-1903", "from": 1979, "to": 1980 },
+      { "team": "nice-1904", "from": 1981, "to": 1982 },
+      { "team": "real-betis-1907", "from": 1982, "to": 1983 },
+      { "team": "mallorca-1916", "from": 1983, "to": 1984 },
+      { "team": "nimes-olympique-1937", "from": 1984, "to": 1986 },
+      { "team": "hercules-cf-1922", "from": 1989, "to": 1989 },
+      { "team": "ac-arles-1912" }
+    ],
+    "honours": [
+      { "team": "atletico-madrid-1903", "competition": "La Liga", "season": "1969/70" },
+      { "team": "atletico-madrid-1903", "competition": "Copa del Rey", "season": "1971/72" },
+      { "team": "valencia-1919", "competition": "Copa del Rey", "season": "1978/79" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q507447" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Marcel_Domingo" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 555,
+        "sources": [
+          { "reference": "Q507447", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Marcel_Domingo", "type": "wikipedia" }
+        ],
+        "starsReason": "Won a Spanish League title and two domestic cups with Atlético Madrid and Valencia, alongside a long top-division career spanning multiple clubs."
+      },
+      "dnaCode": "DOG",
+      "id": 11364,
+      "lookPhotoDate": "1971",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Marcel_Domingo_(1971).jpg"
+    }
+  }
+}

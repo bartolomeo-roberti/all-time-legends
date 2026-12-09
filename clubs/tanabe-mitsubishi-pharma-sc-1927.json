@@ -1,0 +1,50 @@
+{
+  "name": "Tanabe Mitsubishi Pharma SC",
+  "fullName": "Tanabe Mitsubishi Pharmaceutical Soccer Club",
+  "shortName": "TMP",
+  "country": "JPN",
+  "founded": "1927",
+  "colours": { "primary": "#2e3d7a", "secondary": "#a59c8c" },
+  "crest": { "partition": "quarterly", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#00995b",
+        "pattern": "plain",
+        "trim": "#00995b",
+        "shorts": "#ffffff",
+        "socks": "#e40d0d",
+        "description": "green; white shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tanaba Umbratica",
+      "cloneShortName": "UMB",
+      "fictionalId": 209,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7682191",
+      "id": 360,
+      "kits": {
+        "away": {
+          "source": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B0%E8%BE%BA%E4%B8%89%E8%8F%B1%E8%A3%BD%E8%96%AC%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E9%83%A8&oldid=109332181",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B0%E8%BE%BA%E4%B8%89%E8%8F%B1%E8%A3%BD%E8%96%AC%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E9%83%A8&oldid=109332181",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tanaba",
+      "latinCitySource": "latinized"
+    }
+  }
+}

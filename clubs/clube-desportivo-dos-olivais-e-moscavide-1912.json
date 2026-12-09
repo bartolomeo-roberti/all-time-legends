@@ -1,0 +1,52 @@
+{
+  "name": "Clube Desportivo dos Olivais e Moscavide",
+  "shortName": "DED",
+  "country": "POR",
+  "founded": "1912",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#800080",
+        "pattern": "plain",
+        "trim": "#002fa7",
+        "shorts": "#002fa7",
+        "socks": "#800080",
+        "description": "purple, royal blue trim; royal blue shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffb71d",
+        "pattern": "plain",
+        "trim": "#800080",
+        "shorts": "#800080",
+        "socks": "#ffb71d",
+        "description": "amber, purple trim; purple shorts, amber socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda Divisão", "season": "2005/06" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Olisipo Aurea",
+      "cloneShortName": "OLI",
+      "fictionalId": 1467,
+      "foundedSource": "https://www.wikidata.org/wiki/Q925147",
+      "id": 2359,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Olivais_e_Moscavide&oldid=1363317439",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Olivais_e_Moscavide&oldid=1363317439",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Olisipo",
+      "latinCitySource": "la-label"
+    }
+  }
+}

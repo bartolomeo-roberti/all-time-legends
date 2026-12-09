@@ -1,0 +1,153 @@
+{
+  "name": { "known": "Boumal", "given": "Petrus", "family": "Boumal", "full": "Petrus Boumal Mayega" },
+  "born": "1993",
+  "nationality": "HUN",
+  "appearance": {
+    "height": 177,
+    "hairStyle": "crest",
+    "hairColour": "black",
+    "beardStyle": "stubble",
+    "skinTone": "dark"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2020,
+    "mainClub": "fc-lovech-1921",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Central midfielder known for his energy and box-to-box contributions; a dynamic force in Hungary's midfield in the early 2020s.",
+    "careerSummary": "Emerged at Nantes; steady peak at Panathinaikos (2016-18); journeyman career across Europe/Asia.",
+    "career": [
+      { "season": "2010/11", "club": "fc-sochaux-montbeliard-1928", "apps": 15, "goals": 1 },
+      { "season": "2011/12", "club": "fc-sochaux-montbeliard-1928", "apps": 22, "goals": 2 },
+      { "season": "2012/13", "club": "fc-sochaux-montbeliard-1928", "apps": 17, "goals": 0 },
+      { "season": "2013/14", "club": "fc-sochaux-montbeliard-1928", "apps": 14, "goals": 0 },
+      { "season": "2014/15", "club": "fc-lovech-1921", "apps": 25, "goals": 0 },
+      { "season": "2015/16", "clubName": "PFC Litex Lovech II", "apps": 16, "goals": 1 },
+      { "season": "2016/17", "clubName": "PFC Litex Lovech II", "apps": 1, "goals": 1 },
+      { "season": "2016/17", "club": "cska-sofia-1948", "apps": 22, "goals": 2 },
+      { "season": "2017/18", "club": "fc-ural-yekaterinburg-1930", "apps": 19, "goals": 0 },
+      { "season": "2018/19", "club": "fc-ural-yekaterinburg-1930", "apps": 23, "goals": 0 },
+      { "season": "2019/20", "club": "fc-ural-yekaterinburg-1930", "apps": 16, "goals": 0 },
+      { "season": "2020/21", "clubName": "Atlético Morelia", "apps": 31, "goals": 0 },
+      { "season": "2021/22", "club": "fc-nizhny-novgorod-2015", "apps": 3, "goals": 0 },
+      { "season": "2021/22", "club": "ujpest-1885", "apps": 12, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q7179198" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "PBU",
+      "id": 7160,
+      "lookPhotoDate": "2015",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Petrus_Boumal_1.JPG",
+      "player": {
+        "careerSources": [
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table"
+        ],
+        "confidence": "low",
+        "noHonours": true,
+        "stays": [
+          { "apps": 8, "club": "fc-sochaux-montbeliard-1928", "from": 2011, "goals": 0, "to": 2014 },
+          { "club": "fc-lovech-1921", "from": 2014 },
+          { "clubName": "PFC Litex Lovech II", "from": 2016 },
+          { "club": "fc-nizhny-novgorod-2015" },
+          { "club": "ujpest-1885" }
+        ]
+      }
+    }
+  }
+}

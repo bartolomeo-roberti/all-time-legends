@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Holek", "given": "Mario", "family": "Holek", "full": "Mario Holek" },
+  "born": "1986",
+  "nationality": "CZE",
+  "appearance": { "height": 185, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2013,
+    "mainClub": "ac-sparta-prague-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CMF known for late arrivals; 2010s Czech goal-scoring midfielder.",
+    "careerSummary": "Emerged at Sparta Prague; reliable at Slovan Liberec (2010-16); later moved to Teplice.",
+    "career": [
+      { "season": "2005/06", "club": "fc-zbrojovka-brno-1913" },
+      { "season": "2006/07", "club": "fc-zbrojovka-brno-1913" },
+      { "season": "2008/09", "club": "fc-dnipro-1918" },
+      { "season": "2009/10", "club": "fc-dnipro-1918" },
+      { "season": "2010/11", "club": "fc-dnipro-1918" },
+      { "season": "2012/13", "club": "ac-sparta-prague-1893" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "squad": "U17", "from": 2003, "to": 2003 },
+      { "team": "CZE", "squad": "U18", "from": 2003, "to": 2003 },
+      { "team": "CZE", "squad": "U19", "from": 2004, "to": 2004 },
+      { "team": "CZE", "squad": "U19", "from": 2005, "to": 2005 },
+      { "team": "CZE", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "CZE", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "CZE", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "CZE", "from": 2009, "to": 2009 },
+      { "team": "CZE", "from": 2010, "to": 2010 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1334418" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "HOK",
+      "id": 7050,
+      "lookPhotoDate": "2011-11-12",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D0%B8%D0%BE_%D0%A5%D0%BE%D0%BB%D0%B5%D0%BA3.jpg",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 2, "from": 2003, "goals": 0, "rows": 1, "team": "Czech Republic U17", "to": 2003 },
+          { "apps": 8, "from": 2003, "goals": 0, "rows": 1, "team": "Czech Republic U18", "to": 2003 },
+          { "apps": 10, "from": 2004, "goals": 0, "rows": 2, "team": "Czech Republic U19", "to": 2005 },
+          { "apps": 19, "from": 2006, "goals": 1, "rows": 3, "team": "Czech Republic U21", "to": 2008 },
+          { "apps": 6, "from": 2009, "goals": 0, "rows": 2, "team": "Czechia", "to": 2010 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 67, "club": "fc-zbrojovka-brno-1913", "from": 2005, "goals": 4, "to": 2007 },
+          { "apps": 58, "club": "fc-dnipro-1918", "from": 2008, "goals": 1, "to": 2011 },
+          { "club": "ac-sparta-prague-1893", "from": 2012 }
+        ]
+      }
+    }
+  }
+}

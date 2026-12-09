@@ -1,0 +1,51 @@
+{
+  "name": "Floriana F.C.",
+  "fullName": "Floriana Football Club",
+  "shortName": "FLO",
+  "country": "MLT",
+  "founded": "1894",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007520",
+        "pattern": "plain",
+        "trim": "#baddc3",
+        "shorts": "#007733",
+        "socks": "#007733",
+        "description": "dark green, light grey trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#008022",
+        "trim": "#008000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and green hoops, green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Floriana Rosae",
+      "cloneShortName": "ROS",
+      "fictionalId": 1312,
+      "foundedSource": "https://www.wikidata.org/wiki/Q728557",
+      "id": 2189,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Floriana_F.C.&oldid=1370141489",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Floriana_F.C.&oldid=1370141489",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Floriana",
+      "latinCitySource": "la-label"
+    }
+  }
+}

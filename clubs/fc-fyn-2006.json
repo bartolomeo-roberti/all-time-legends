@@ -1,0 +1,50 @@
+{
+  "name": "FC Fyn",
+  "shortName": "FYN",
+  "country": "DEN",
+  "founded": "2006",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#b30638",
+        "pattern": "halves",
+        "patternColour": "#005480",
+        "trim": "#fcb815",
+        "shorts": "#005480",
+        "socks": "#b30538",
+        "description": "dark red and royal blue halves, amber trim; royal blue shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#fcb815",
+        "pattern": "plain",
+        "trim": "#fcb815",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "amber; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Othania Frugifera",
+      "cloneShortName": "OIA",
+      "fictionalId": 1514,
+      "foundedSource": "https://www.wikidata.org/wiki/Q994727",
+      "id": 2411,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Fyn&oldid=1315562101",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Fyn&oldid=1315562101",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Othania",
+      "latinCitySource": "la-label"
+    }
+  }
+}

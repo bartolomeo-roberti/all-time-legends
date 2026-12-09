@@ -1,0 +1,51 @@
+{
+  "name": "FC Kakheti Telavi",
+  "fullName": "Football Club Kakheti Telavi",
+  "shortName": "KAK",
+  "country": "GEO",
+  "founded": "1936",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#008000",
+        "shorts": "#000000",
+        "socks": "#008000",
+        "description": "green and black vertical stripes; black shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Telavium Vinitorum",
+      "cloneShortName": "TLV",
+      "fictionalId": 1340,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1387238",
+      "id": 2217,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Kakheti_Telavi&oldid=1379591097",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Kakheti_Telavi&oldid=1379591097",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Telavium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

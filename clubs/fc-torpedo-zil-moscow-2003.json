@@ -1,0 +1,49 @@
+{
+  "name": "FC Torpedo-ZIL Moscow",
+  "shortName": "ZIL",
+  "country": "RUS",
+  "founded": "2003",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "ursus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#009155",
+        "pattern": "plain",
+        "trim": "#009155",
+        "shorts": "#009155",
+        "socks": "#000000",
+        "description": "green; green shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Moscua Borealis",
+      "cloneShortName": "BOS",
+      "fictionalId": 379,
+      "foundedSource": "https://www.wikidata.org/wiki/Q391090",
+      "id": 597,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Torpedo-ZIL_Moscow_(2003)&oldid=1280629819",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Torpedo-ZIL_Moscow_(2003)&oldid=1280629819",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Moscua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

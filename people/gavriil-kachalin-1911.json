@@ -1,0 +1,69 @@
+{
+  "name": { "known": "Gavriil Kachalin", "given": "Gavriil", "family": "Kachalin" },
+  "born": "1911",
+  "nationality": "URS",
+  "coach": {
+    "stature": 194,
+    "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Trudovye Rezervy Moscow", "from": 1945, "to": 1948 },
+      { "team": "fc-lokomotiv-moscow-1923", "from": 1949, "to": 1952 },
+      { "team": "URS", "from": 1955, "to": 1958 },
+      { "teamName": "USSR", "from": 1960, "to": 1962 },
+      { "team": "pakhtakor-tashkent-fk-1956", "from": 1963, "to": 1963 },
+      { "team": "fc-dinamo-tbilisi-1925", "from": 1964, "to": 1965 },
+      { "teamName": "USSR U-21", "from": 1965, "to": 1965 },
+      { "teamName": "USSR Olympic", "from": 1966, "to": 1968 },
+      { "teamName": "USSR", "from": 1968, "to": 1970 },
+      { "team": "fc-dinamo-tbilisi-1925", "from": 1971, "to": 1972 },
+      { "team": "fc-dinamo-moscow-1923", "from": 1973, "to": 1974 },
+      { "team": "pakhtakor-tashkent-fk-1956", "from": 1975, "to": 1975 }
+    ],
+    "honours": [
+      { "team": "URS", "competition": "Football at the Summer Olympics", "season": "1956" },
+      { "team": "fc-dinamo-tbilisi-1925", "competition": "Soviet Top League", "season": "1964" }
+    ]
+  },
+  "referee": {},
+  "sources": [
+    { "type": "wikidata", "reference": "Q1496517" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Gavriil_Kachalin" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His long, repeated appointments with the USSR and Dynamo clubs suggest trusted control and order, especially in international tournaments where his sides stayed organized enough to win titles.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "His USSR team won the 1960 European Championship and the 1956 Olympic title, achievements that point to strong in-game and tournament management against top opposition.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He did not build a reputation as a youth-promoter, with his best-known work coming from established senior sides and the USSR team rather than a stream of young breakthroughs.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led the USSR to the 1956 Olympic gold and the 1960 European Championship, which shows outstanding ability to lift elite squads to major tournament success.",
+            "source": "editor"
+          }
+        ],
+        "id": 96,
+        "sources": [
+          { "reference": "Q1496517", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Gavriil_Kachalin", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the UEFA European Championship in 1960 with the Soviet Union and had multiple strong World Cup performances, along with a Soviet Top League title with Dinamo Tbilisi."
+      },
+      "dnaCode": "KAA",
+      "id": 11071,
+      "referee": { "id": 172, "pages": 23 }
+    }
+  }
+}

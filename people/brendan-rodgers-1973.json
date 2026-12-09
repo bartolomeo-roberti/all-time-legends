@@ -1,0 +1,69 @@
+{
+  "name": { "known": "Brendan Rodgers", "given": "Brendan", "family": "Rodgers" },
+  "born": "1973",
+  "nationality": "NIR",
+  "appearance": { "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "pressing": 5, "passingStyle": 1 },
+    "spells": [
+      { "teamName": "Chelsea Reserves", "from": 2006, "to": 2008 },
+      { "team": "watford-f-c-1881", "from": 2008, "to": 2009 },
+      { "team": "reading-f-c-1871", "from": 2009, "to": 2009 },
+      { "team": "swansea-city-a-f-c-1912", "from": 2010, "to": 2012 },
+      { "team": "liverpool-1892", "from": 2012, "to": 2015 },
+      { "team": "celtic-1887", "from": 2016, "to": 2019 },
+      { "team": "leicester-1884", "from": 2019, "to": 2023 },
+      { "team": "celtic-1887", "from": 2023, "to": 2025 },
+      { "teamName": "Al Qadsiah", "from": 2025 }
+    ],
+    "honours": [
+      { "team": "swansea-city-a-f-c-1912", "competition": "EFL Championship play-offs", "season": "2011" },
+      { "team": "celtic-1887", "competition": "Scottish Cup", "season": "2016/17" },
+      { "team": "celtic-1887", "competition": "Scottish League Cup", "season": "2016/17" },
+      { "team": "celtic-1887", "competition": "Scottish Premiership", "season": "2016/17" },
+      { "team": "celtic-1887", "competition": "Scottish Cup", "season": "2017/18" },
+      { "team": "celtic-1887", "competition": "Scottish League Cup", "season": "2017/18" },
+      { "team": "celtic-1887", "competition": "Scottish Premiership", "season": "2017/18" },
+      { "team": "celtic-1887", "competition": "Scottish League Cup", "season": "2018/19" },
+      { "team": "leicester-1884", "competition": "FA Cup", "season": "2020/21" },
+      { "team": "leicester-1884", "competition": "FA Community Shield", "season": "2021/22" },
+      { "team": "celtic-1887", "competition": "Scottish Cup", "season": "2023/24" },
+      { "team": "celtic-1887", "competition": "Scottish Premiership", "season": "2023/24" },
+      { "team": "celtic-1887", "competition": "Scottish League Cup", "season": "2024/25" },
+      { "team": "celtic-1887", "competition": "Scottish Premiership", "season": "2024/25" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q310623" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Brendan_Rodgers" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "pressing",
+            "quote": "Rodgers believes in his teams keeping possession of the ball and playing a flowing passing and attacking game with the ball always moving; defensively, he likes his team to put a lot of pressure on the opposing team.",
+            "source": "https://en.wikipedia.org/wiki/Brendan_Rodgers"
+          },
+          {
+            "kind": "passingStyle",
+            "quote": "Rodgers believes in his teams keeping possession of the ball and playing a flowing passing and attacking game with the ball always moving; defensively, he likes his team to put a lot of pressure on the opposing team.",
+            "source": "https://en.wikipedia.org/wiki/Brendan_Rodgers"
+          }
+        ],
+        "id": 416,
+        "sources": [
+          { "reference": "Q310623", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Brendan_Rodgers", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple domestic titles in Scotland (Celtic) and an FA Cup with Leicester City, but no major continental or international success."
+      },
+      "dnaCode": "ENG",
+      "id": 11272,
+      "lookPhotoDate": "2014-08-02",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Brendan_Rodgers_2014_(cropped).jpg"
+    }
+  }
+}

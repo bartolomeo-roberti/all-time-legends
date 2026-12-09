@@ -1,0 +1,54 @@
+{
+  "name": "1. FFC Turbine Potsdam",
+  "fullName": "1. Frauen-Fußball-Club Turbine Potsdam",
+  "shortName": "POT",
+  "country": "GER",
+  "founded": "1999",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "porta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "halves",
+        "patternColour": "#0404b4",
+        "trim": "#000080",
+        "shorts": "#0404b4",
+        "socks": "#0404b4",
+        "description": "white and blue halves, navy trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#1c1c1c",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, red trim; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q162450" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Potestampium Castrorum",
+      "cloneShortName": "PTS",
+      "fictionalId": 1530,
+      "foundedSource": "https://www.wikidata.org/wiki/Q162450",
+      "id": 2428,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FFC_Turbine_Potsdam&oldid=1368544356",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FFC_Turbine_Potsdam&oldid=1368544356",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Potestampium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "name": { "known": "Salvá", "given": "Héctor", "family": "Salva", "full": "Héctor Salvá González" },
+  "born": "1939",
+  "nationality": "URU",
+  "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1965,
+    "mainClub": "rampla-juniors-football-club-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CFW known for clinical finishing and off-ball movement; prime in mid-1960s.",
+    "careerSummary": "Emerged at Valencia; peak at Atlético Madrid (1960s); remembered as a clinical finisher in Spain.",
+    "career": [
+      { "season": "1959", "club": "nacional-1899" },
+      { "season": "1960", "club": "nacional-1899" },
+      { "season": "1961", "club": "nacional-1899" },
+      { "season": "1962", "club": "rampla-juniors-football-club-1914" },
+      { "season": "1963", "club": "rampla-juniors-football-club-1914" },
+      { "season": "1964", "club": "rampla-juniors-football-club-1914" },
+      { "season": "1965", "club": "rampla-juniors-football-club-1914" },
+      { "season": "1966", "club": "danubio-f-c-1932" },
+      { "season": "1967", "club": "danubio-f-c-1932" },
+      { "season": "1968", "club": "danubio-f-c-1932" },
+      { "season": "1968", "clubName": "Club de Gimnasia y Esgrima La Plata" },
+      { "season": "1969", "clubName": "Club de Gimnasia y Esgrima La Plata" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1960, "to": 1960 },
+      { "team": "URU", "from": 1961, "to": 1961 },
+      { "team": "URU", "from": 1962, "to": 1962 },
+      { "team": "URU", "from": 1963, "to": 1963 },
+      { "team": "URU", "from": 1964, "to": 1964 },
+      { "team": "URU", "from": 1965, "to": 1965 },
+      { "team": "URU", "from": 1966, "to": 1966 },
+      { "team": "URU", "from": 1967, "to": 1967 }
+    ],
+    "honours": [
+      { "team": "URU", "competition": "Copa América", "season": "1967" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3144566" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "HSV",
+      "id": 8730,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 18, "from": 1960, "goals": 2, "rows": 8, "team": "Uruguay", "to": 1967 }
+        ],
+        "palmares": [
+          { "competition": "Copa América", "count": 1 }
+        ],
+        "stays": [
+          { "club": "nacional-1899", "from": 1959, "to": 1961 },
+          { "club": "rampla-juniors-football-club-1914", "from": 1962, "to": 1965 },
+          { "club": "danubio-f-c-1932", "from": 1966, "to": 1968 },
+          { "apps": 31, "clubName": "Club de Gimnasia y Esgrima La Plata", "from": 1968, "goals": 2, "to": 1969 }
+        ]
+      }
+    }
+  }
+}

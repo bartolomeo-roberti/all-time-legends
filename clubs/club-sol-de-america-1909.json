@@ -1,0 +1,58 @@
+{
+  "name": "Club Sol de América",
+  "shortName": "CSA",
+  "country": "PAR",
+  "founded": "1909",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#0038a2",
+        "shorts": "#0000ff",
+        "socks": "#0038a2",
+        "description": "blue and white vertical stripes, royal blue trim; blue shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000f8",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "UEFA Champions League", "season": "1985/86" },
+    { "competition": "APF División Intermedia", "season": "2006" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q605055" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Assumptio Caelestis",
+      "cloneShortName": "CLS",
+      "fictionalId": 1078,
+      "foundedSource": "https://www.wikidata.org/wiki/Q605055",
+      "id": 1946,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Sol_de_Am%C3%A9rica&oldid=1316209240",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Sol_de_Am%C3%A9rica&oldid=1316209240",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Assumptio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

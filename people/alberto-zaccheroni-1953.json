@@ -1,0 +1,71 @@
+{
+  "name": { "known": "Alberto Zaccheroni", "given": "Alberto", "family": "Zaccheroni" },
+  "born": "1953",
+  "nationality": "ITA",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "width": 5, "pressing": 5, "passingStyle": 5 },
+    "spells": [
+      { "teamName": "Cesenatico", "from": 1983, "to": 1985 },
+      { "teamName": "Riccione", "from": 1985, "to": 1987 },
+      { "teamName": "Boca San Lazzaro", "from": 1987, "to": 1988 },
+      { "teamName": "Baracca Lugo", "from": 1988, "to": 1990 },
+      { "team": "venezia-1907", "from": 1990, "to": 1993 },
+      { "team": "bologna-1909", "from": 1993, "to": 1994 },
+      { "teamName": "Cosenza", "from": 1994, "to": 1995 },
+      { "team": "udinese-1896", "from": 1995, "to": 1998 },
+      { "team": "milan-1899", "from": 1998, "to": 2001 },
+      { "team": "lazio-1900", "from": 2001, "to": 2002 },
+      { "team": "inter-1908", "from": 2003, "to": 2004 },
+      { "team": "torino-2005", "from": 2006, "to": 2007 },
+      { "team": "juventus-1897", "from": 2010, "to": 2010 },
+      { "team": "JPN", "from": 2010, "to": 2014 },
+      { "team": "beijing-guoan-1992", "from": 2016, "to": 2016 },
+      { "team": "UAE", "from": 2017, "to": 2019 }
+    ],
+    "honours": [
+      { "team": "venezia-1907", "competition": "Serie C2", "season": "1989/90" },
+      { "team": "venezia-1907", "competition": "Serie C1", "season": "1990/91" },
+      { "team": "milan-1899", "competition": "Serie A", "season": "1998/99" },
+      { "team": "JPN", "competition": "AFC Asian Cup", "season": "2011" },
+      { "team": "JPN", "competition": "EAFF E-1 Football Championship", "season": "2013" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q316633" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Alberto_Zaccheroni" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "width",
+            "quote": "His system made use of a back-three and wing-backs in lieu of wide midfielders, who would make attacking runs up the flank, looking to provide crosses to the team's centre-forward, rather than tracking back.",
+            "source": "https://en.wikipedia.org/wiki/Alberto_Zaccheroni"
+          },
+          {
+            "kind": "pressing",
+            "quote": "Off the ball, his team made use of pressing.",
+            "source": "https://en.wikipedia.org/wiki/Alberto_Zaccheroni"
+          },
+          {
+            "kind": "passingStyle",
+            "quote": "Zaccheroni's direct game-play sought to bring the forwards into play as quickly as possible, through long balls from the back.",
+            "source": "https://en.wikipedia.org/wiki/Alberto_Zaccheroni"
+          }
+        ],
+        "id": 430,
+        "sources": [
+          { "reference": "Q316633", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Alberto_Zaccheroni", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career including a Serie A title with AC Milan and an AFC Asian Cup with Japan."
+      },
+      "dnaCode": "ZAE",
+      "id": 11279,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Alberto_Zaccheroni.jpg"
+    }
+  }
+}

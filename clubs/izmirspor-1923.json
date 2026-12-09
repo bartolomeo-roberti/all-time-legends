@@ -1,0 +1,50 @@
+{
+  "name": "İzmirspor",
+  "shortName": "IZM",
+  "country": "TUR",
+  "founded": "1923",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0033cc",
+        "pattern": "plain",
+        "trim": "#0033cc",
+        "shorts": "#0033cc",
+        "socks": "#0033cc",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Smyrna Luminosa",
+      "cloneShortName": "SMA",
+      "fictionalId": 1458,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1676156",
+      "id": 2350,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C4%B0zmirspor&oldid=1269712632",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C4%B0zmirspor&oldid=1269712632",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Smyrna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

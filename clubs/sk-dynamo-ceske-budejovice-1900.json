@@ -1,0 +1,54 @@
+{
+  "name": "SK Dynamo České Budějovice",
+  "fullName": "Sportovní Klub Dynamo České Budějovice",
+  "shortName": "SKD",
+  "country": "CZE",
+  "founded": "1900",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#e7c458",
+        "pattern": "plain",
+        "trim": "#e7c458",
+        "shorts": "#000000",
+        "socks": "#e7c458",
+        "description": "beige; black shorts, beige socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czech National Football League", "season": "2018/19" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Budovicium Regium",
+      "cloneShortName": "REG",
+      "fictionalId": 1611,
+      "foundedSource": "https://www.wikidata.org/wiki/Q839313",
+      "id": 2510,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SK_Dynamo_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice&oldid=1368293479",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SK_Dynamo_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice&oldid=1368293479",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Budovicium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

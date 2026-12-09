@@ -1,0 +1,50 @@
+{
+  "name": "Liverpool F.C. Women",
+  "fullName": "Liverpool Football Club Women",
+  "shortName": "LIW",
+  "country": "ENG",
+  "founded": "1989",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#d70000",
+        "pattern": "plain",
+        "trim": "#8f1e32",
+        "shorts": "#8f1e32",
+        "socks": "#8f1e32",
+        "description": "red, claret trim; claret shorts, claret socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#e4b3b3",
+        "shorts": "#8f1e32",
+        "socks": "#ffffff",
+        "description": "white, beige trim; claret shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Liverpolium Maris",
+      "cloneShortName": "LVR",
+      "fictionalId": 1521,
+      "foundedSource": "https://www.wikidata.org/wiki/Q588085",
+      "id": 2419,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Liverpool_F.C._Women&oldid=1380827925",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Liverpool_F.C._Women&oldid=1380827925",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Liverpolium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

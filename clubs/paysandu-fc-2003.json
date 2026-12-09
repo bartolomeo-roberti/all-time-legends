@@ -1,0 +1,54 @@
+{
+  "name": "Paysandú FC",
+  "shortName": "PAY",
+  "country": "URU",
+  "founded": "2003",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ff0000",
+        "description": "red and blue vertical stripes, blue trim; blue shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Paraense", "season": "2010" },
+    { "competition": "Campeonato Paraense", "season": "2013" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Paisandum Bovum",
+      "cloneShortName": "BVM",
+      "fictionalId": 957,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2065449",
+      "id": 1785,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Paysand%C3%BA_F.C.&oldid=1366818638",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Paysand%C3%BA_F.C.&oldid=1366818638",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Paisandum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

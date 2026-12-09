@@ -1,0 +1,56 @@
+{
+  "name": "Hammarby Fotboll",
+  "shortName": "HAM",
+  "country": "SWE",
+  "founded": "1915",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#16a452",
+        "shorts": "#16a452",
+        "socks": "#ffffff",
+        "description": "white, green trim; green shorts, white socks"
+      },
+      "away": {
+        "shirt": "#36584a",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#36584a",
+        "socks": "#36584a",
+        "description": "dark teal, white trim; dark teal shorts, dark teal socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Allsvenskan", "season": "2001" },
+    { "competition": "Superettan", "season": "2014" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q460724" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Holmia Lacustris",
+      "cloneShortName": "HIA",
+      "fictionalId": 337,
+      "foundedSource": "https://www.wikidata.org/wiki/Q460724",
+      "id": 541,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hammarby_Fotboll&oldid=1373012599",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hammarby_Fotboll&oldid=1373012599",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Holmia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Ankara Demirspor",
+  "shortName": "ANK",
+  "country": "TUR",
+  "founded": "1932",
+  "colours": { "primary": "#2e3d7a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#82c7f4",
+        "pattern": "stripes",
+        "patternColour": "#0c2d72",
+        "trim": "#000080",
+        "shorts": "#000080",
+        "socks": "#000080",
+        "description": "sky blue and dark blue vertical stripes, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000080",
+        "socks": "#000080",
+        "description": "white; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ancyra Castrensis",
+      "cloneShortName": "CST",
+      "fictionalId": 1104,
+      "foundedSource": "https://www.wikidata.org/wiki/Q556437",
+      "id": 1972,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ankara_Demirspor&oldid=1352651366",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ankara_Demirspor&oldid=1352651366",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ancyra",
+      "latinCitySource": "la-label"
+    }
+  }
+}

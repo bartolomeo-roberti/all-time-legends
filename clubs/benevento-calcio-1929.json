@@ -1,0 +1,54 @@
+{
+  "name": "Benevento Calcio",
+  "fullName": "Benevento Football Club",
+  "shortName": "BEN",
+  "country": "ITA",
+  "founded": "1929",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-saltire", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffe500",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and yellow vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fbfbfb",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q652516" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Beneventum Sabellorum",
+      "cloneShortName": "SBL",
+      "fictionalId": 1792,
+      "foundedSource": "https://www.wikidata.org/wiki/Q652516",
+      "id": 2727,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Benevento_Calcio&oldid=1382184515",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Benevento_Calcio&oldid=1382184515",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Beneventum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

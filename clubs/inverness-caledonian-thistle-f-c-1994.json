@@ -1,0 +1,54 @@
+{
+  "name": "Inverness Caledonian Thistle F.C.",
+  "fullName": "Inverness Caledonian Thistle Football Club",
+  "shortName": "ICT",
+  "country": "SCO",
+  "founded": "1994",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0044ff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#0044ff",
+        "socks": "#0044ff",
+        "description": "blue and red vertical stripes, red trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ff1493",
+        "pattern": "plain",
+        "trim": "#191919",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "magenta, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q309059" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Invernessum Silvestre",
+      "cloneShortName": "NVR",
+      "fictionalId": 1566,
+      "foundedSource": "https://www.wikidata.org/wiki/Q309059",
+      "id": 2464,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Inverness_Caledonian_Thistle_F.C.&oldid=1383984898",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Inverness_Caledonian_Thistle_F.C.&oldid=1383984898",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Invernessum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

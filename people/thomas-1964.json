@@ -1,0 +1,151 @@
+{
+  "name": { "known": "Thomas", "given": "Jean-Christophe", "family": "Thomas", "full": "Jean-Christophe Thomas" },
+  "born": "1964",
+  "nationality": "FRA",
+  "appearance": { "height": 183, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1988,
+    "mainClub": "fc-sochaux-montbeliard-1928",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CMF known for dynamic box-to-box energy and technical flair; French midfield engine of the late 1980s.",
+    "careerSummary": "Saint-Étienne’s dynamic midfielder in the 1980s; part of their late glory years; remembered for his energy.",
+    "career": [
+      { "season": "1982/83", "club": "fc-sochaux-montbeliard-1928" },
+      { "season": "1983/84", "club": "fc-sochaux-montbeliard-1928" },
+      { "season": "1984/85", "club": "fc-sochaux-montbeliard-1928" },
+      { "season": "1985/86", "club": "fc-sochaux-montbeliard-1928" },
+      { "season": "1986/87", "club": "fc-sochaux-montbeliard-1928" },
+      { "season": "1987/88", "club": "fc-sochaux-montbeliard-1928" },
+      { "season": "1988/89", "club": "fc-sochaux-montbeliard-1928" },
+      { "season": "1989/90", "club": "fc-sochaux-montbeliard-1928" },
+      { "season": "1990/91", "club": "fc-sochaux-montbeliard-1928" },
+      { "season": "1991/92", "club": "fc-sochaux-montbeliard-1928" },
+      { "season": "1992/93", "club": "marseille-1899", "apps": 17, "goals": 1 },
+      { "season": "1993/94", "club": "marseille-1899", "apps": 18, "goals": 0 },
+      { "season": "1994/95", "club": "stade-rennais-f-c-1901" },
+      { "season": "1995/96", "club": "stade-rennais-f-c-1901" },
+      { "season": "1996/97", "club": "saint-etienne-1919", "apps": 7, "goals": 0 },
+      { "season": "1997/98", "club": "saint-etienne-1919", "apps": 20, "goals": 1 }
+    ],
+    "honours": [
+      { "team": "fc-sochaux-montbeliard-1928", "competition": "Coupe Gambardella", "season": "1983" },
+      { "team": "marseille-1899", "competition": "UEFA Champions League", "season": "1992/93" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q768211" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "THH",
+      "id": 9746,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "period",
+          "period",
+          "sonar",
+          "sonar"
+        ],
+        "confidence": "low",
+        "palmares": [
+          { "competition": "UEFA Champions League / European Cup", "count": 1 }
+        ],
+        "stays": [
+          { "club": "fc-sochaux-montbeliard-1928", "from": 1982, "to": 1992 },
+          { "apps": 35, "club": "marseille-1899", "from": 1992, "goals": 0, "to": 1994 },
+          { "apps": 58, "club": "stade-rennais-f-c-1901", "from": 1994, "goals": 2, "to": 1996 },
+          { "apps": 26, "club": "saint-etienne-1919", "from": 1996, "goals": 0, "to": 1998 }
+        ]
+      }
+    }
+  }
+}

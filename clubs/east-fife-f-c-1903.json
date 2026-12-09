@@ -1,0 +1,54 @@
+{
+  "name": "East Fife F.C.",
+  "shortName": "EAS",
+  "country": "SCO",
+  "founded": "1903",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ed8600",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#df8100",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "orange and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#8cd3f3",
+        "trim": "#eeeeee",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and light blue vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1059430" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Methilum Carbonum",
+      "cloneShortName": "MET",
+      "fictionalId": 1713,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1059430",
+      "id": 2648,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=East_Fife_F.C.&oldid=1384666651",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=East_Fife_F.C.&oldid=1384666651",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Methilum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

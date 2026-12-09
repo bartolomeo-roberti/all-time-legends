@@ -1,0 +1,49 @@
+{
+  "name": "SC Schwanenstadt",
+  "shortName": "SDT",
+  "country": "AUT",
+  "founded": "1946",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Schvanenstadtum Candidum",
+      "cloneShortName": "CNU",
+      "fictionalId": 1188,
+      "foundedSource": "https://www.wikidata.org/wiki/Q372191",
+      "id": 2064,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Schwanenstadt&oldid=1217957735",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Schwanenstadt&oldid=1217957735",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Schvanenstadtum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

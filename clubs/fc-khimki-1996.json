@@ -1,0 +1,53 @@
+{
+  "name": "FC Khimki",
+  "fullName": "Football Club Khimki",
+  "shortName": "KHI",
+  "country": "RUS",
+  "founded": "1996",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffdd00",
+        "pattern": "plain",
+        "trim": "#ffdd00",
+        "shorts": "#ffff00",
+        "socks": "#ffde00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Russian First League", "season": "2006" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chimcium Silvestre",
+      "cloneShortName": "SIV",
+      "fictionalId": 351,
+      "foundedSource": "https://www.wikidata.org/wiki/Q727147",
+      "id": 557,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Khimki&oldid=1376726149",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Khimki&oldid=1376726149",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chimcium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

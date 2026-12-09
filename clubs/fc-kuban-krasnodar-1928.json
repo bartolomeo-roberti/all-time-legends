@@ -1,0 +1,49 @@
+{
+  "name": "FC Kuban Krasnodar",
+  "shortName": "KUB",
+  "country": "RUS",
+  "founded": "1928",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-bend", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdf00",
+        "pattern": "plain",
+        "trim": "#007500",
+        "shorts": "#008000",
+        "socks": "#ffff00",
+        "description": "yellow, dark green trim; green shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#f4f4f4",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green, white trim; green shorts, green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Crasnodaria Cosacorum",
+      "cloneShortName": "CBI",
+      "fictionalId": 835,
+      "foundedSource": "https://www.wikidata.org/wiki/Q29103",
+      "id": 1265,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Kuban_Krasnodar&oldid=1380844966",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Kuban_Krasnodar&oldid=1380844966",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Crasnodaria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

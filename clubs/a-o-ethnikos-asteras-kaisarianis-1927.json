@@ -1,0 +1,51 @@
+{
+  "name": "A.O. Ethnikos Asteras Kaisarianis",
+  "fullName": "Athlitikos Omilos Ethnikos Asteras Kaisarianis",
+  "shortName": "AOE",
+  "country": "GRE",
+  "founded": "1927",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "halves",
+        "patternColour": "#ff0000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and red halves; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caisarianium Mysticum",
+      "cloneShortName": "MYM",
+      "fictionalId": 1172,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1371330",
+      "id": 2045,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ethnikos_Asteras_F.C.&oldid=1383648229",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ethnikos_Asteras_F.C.&oldid=1383648229",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caisarianium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

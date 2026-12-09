@@ -1,0 +1,53 @@
+{
+  "name": "Rampla Juniors Football Club",
+  "shortName": "RAM",
+  "country": "URU",
+  "founded": "1914",
+  "colours": { "primary": "#50b04a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008022",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#008022",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "green and red vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q509801" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mons Videi Maris",
+      "cloneShortName": "MOV",
+      "fictionalId": 923,
+      "foundedSource": "https://www.wikidata.org/wiki/Q509801",
+      "id": 1737,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rampla_Juniors&oldid=1345290242",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rampla_Juniors&oldid=1345290242",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mons Videi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "name": { "known": "James", "given": "Monday", "family": "James", "full": "Monday James" },
+  "born": "1986",
+  "nationality": "NGA",
+  "appearance": { "height": 188, "hairStyle": "curls", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2014,
+    "mainClub": "bayelsa-united-f-c-2000",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 156,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "playingStyle": "CDF known for physicality and last-ditch tackles; prime in Nigeria's 2014 high-intensity defensive era.",
+    "careerSummary": "Emerged at Plateau United; peak at Enyimba (2000s); remembered for defensive solidity in Nigerian leagues.",
+    "career": [
+      { "season": "2002", "club": "bendel-insurance-f-c-1972" },
+      { "season": "2003", "club": "bendel-insurance-f-c-1972" },
+      { "season": "2004", "club": "bendel-insurance-f-c-1972" },
+      { "season": "2005", "club": "bendel-insurance-f-c-1972" },
+      { "season": "2006", "club": "bayelsa-united-f-c-2000" },
+      { "season": "2009", "club": "hammarby-fotboll-1915" },
+      { "season": "2010", "club": "hammarby-fotboll-1915" },
+      { "season": "2011", "club": "hammarby-fotboll-1915" },
+      { "season": "2012", "club": "hammarby-fotboll-1915" },
+      { "season": "2013", "club": "hammarby-fotboll-1915" },
+      { "season": "2014", "club": "bayelsa-united-f-c-2000", "apps": 30, "goals": 3 },
+      { "season": "2015", "club": "bayelsa-united-f-c-2000" }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "squad": "U20", "from": 2005, "to": 2005 },
+      { "team": "NGA", "from": 2008, "to": 2008 },
+      { "team": "NGA", "squad": "U23", "from": 2008, "to": 2008 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2604384" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JAM",
+      "id": 6672,
+      "lookPhotoDate": "2013-04-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Monday_James,_2013-04-14d.JPG",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 20, "from": 2005, "goals": 0, "rows": 1, "team": "Nigeria U20", "to": 2005 },
+          { "apps": 4, "from": 2008, "goals": 1, "rows": 1, "team": "Nigeria", "to": 2008 },
+          { "apps": 11, "from": 2008, "goals": 0, "rows": 1, "team": "Nigeria U23", "to": 2008 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 70, "club": "bendel-insurance-f-c-1972", "from": 2002, "goals": 5, "to": 2005 },
+          { "club": "bayelsa-united-f-c-2000", "from": 2006 },
+          { "apps": 8, "club": "hammarby-fotboll-1915", "from": 2009, "goals": 0, "to": 2009 },
+          { "apps": 24, "club": "hammarby-fotboll-1915", "from": 2009, "to": 2013 },
+          { "apps": 30, "club": "bayelsa-united-f-c-2000", "from": 2014, "goals": 3, "to": 2015 }
+        ]
+      }
+    }
+  }
+}

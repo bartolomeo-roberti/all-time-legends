@@ -1,0 +1,52 @@
+{
+  "name": "FC Metalist Kharkiv",
+  "shortName": "MST",
+  "country": "UKR",
+  "founded": "1925",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow, black trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000040",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q207462" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Charcovia Fulguris",
+      "cloneShortName": "CAG",
+      "fictionalId": 1685,
+      "foundedSource": "https://www.wikidata.org/wiki/Q207462",
+      "id": 2587,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Metalist_Kharkiv&oldid=1382389960",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Metalist_Kharkiv&oldid=1382389960",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Charcovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

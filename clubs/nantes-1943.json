@@ -1,0 +1,73 @@
+{
+  "name": "Nantes",
+  "fullName": "Football Club de Nantes",
+  "shortName": "NAN",
+  "country": "FRA",
+  "founded": "1943",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-pale", "charge": "ancora" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "stripes",
+        "patternColour": "#ffff59",
+        "trim": "#00b211",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow and yellow vertical stripes, green trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 1", "season": "1964/65" },
+    { "competition": "Ligue 1", "season": "1965/66" },
+    { "competition": "Ligue 1", "season": "1972/73" },
+    { "competition": "Ligue 1", "season": "1976/77" },
+    { "competition": "Coupe de France", "season": "1978/79" },
+    { "competition": "Ligue 1", "season": "1979/80" },
+    { "competition": "Yugoslav Cup", "season": "1980/81" },
+    { "competition": "Ligue 1", "season": "1982/83" },
+    { "competition": "Botola Pro", "season": "1992/93" },
+    { "competition": "Ligue 1", "season": "1994/95" },
+    { "competition": "Coupe de France", "season": "1998/99" },
+    { "competition": "Coupe de France", "season": "1999/00" },
+    { "competition": "Trophée des Champions", "season": "1999/00" },
+    { "competition": "Ligue 1", "season": "2000/01" },
+    { "competition": "Trophée des Champions", "season": "2001/02" },
+    { "competition": "Ligue 2", "season": "2012/13" },
+    { "competition": "Coupe de France", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q192071" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Portus Namnetum Navigii",
+      "cloneShortName": "NVG",
+      "fictionalId": 167,
+      "foundedSource": "https://www.wikidata.org/wiki/Q192071",
+      "id": 305,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Nantes&oldid=1376732038",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Nantes&oldid=1376732038",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Portus Namnetum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

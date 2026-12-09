@@ -1,0 +1,59 @@
+{
+  "name": "Zamora F.C.",
+  "shortName": "ZMR",
+  "country": "VEN",
+  "founded": "2002",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0e0e0e",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#515151",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and white vertical stripes, dark grey trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#0e5020",
+        "pattern": "plain",
+        "trim": "#196839",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "dark green; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga FUTVE", "season": "2012/13" },
+    { "competition": "Liga FUTVE", "season": "2014" },
+    { "competition": "Liga FUTVE", "season": "2015" },
+    { "competition": "Liga FUTVE", "season": "2016" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q145885" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barinasum Pecoris",
+      "cloneShortName": "PCR",
+      "fictionalId": 1867,
+      "foundedSource": "https://www.wikidata.org/wiki/Q145885",
+      "id": 2802,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Zamora_F.C.&oldid=1382831815",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Zamora_F.C.&oldid=1382831815",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barinasum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

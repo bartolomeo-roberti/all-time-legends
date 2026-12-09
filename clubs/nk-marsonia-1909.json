@@ -1,0 +1,54 @@
+{
+  "name": "NK Marsonia",
+  "shortName": "NKM",
+  "country": "CRO",
+  "founded": "1909",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and white vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Second Football League (Croatia)", "season": "1999/00" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Marsonia Castrensis",
+      "cloneShortName": "MAJ",
+      "fictionalId": 1425,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1274317",
+      "id": 2311,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Marsonia&oldid=1360749469",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Marsonia&oldid=1360749469",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Marsonia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

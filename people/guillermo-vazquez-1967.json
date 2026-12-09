@@ -1,0 +1,43 @@
+{
+  "name": { "known": "Guillermo Vázquez", "given": "Guillermo", "family": "Vázquez" },
+  "born": "1967",
+  "nationality": "MEX",
+  "appearance": { "hairStyle": "bald", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "medium" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "pumas-unam-1954", "from": 2006, "to": 2006, "caretaker": true },
+      { "team": "pumas-unam-1954", "from": 2010, "to": 2012 },
+      { "team": "cruz-azul-1927", "from": 2012, "to": 2013 },
+      { "team": "pumas-unam-1954", "from": 2014, "to": 2016 },
+      { "team": "tiburones-rojos-de-veracruz-1943", "from": 2017, "to": 2018 },
+      { "team": "necaxa-1923", "from": 2018, "to": 2019 },
+      { "teamName": "Atlético San Luis", "from": 2020, "to": 2020 },
+      { "team": "necaxa-1923", "from": 2021, "to": 2021 }
+    ],
+    "honours": [
+      { "team": "pumas-unam-1954", "competition": "Liga MX", "season": "2011" },
+      { "team": "cruz-azul-1927", "competition": "Copa MX", "season": "2013" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q522726" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Guillermo_Vázquez_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 566,
+        "sources": [
+          { "reference": "Q522726", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Guillermo_Vázquez_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Mexico with a league title and a domestic cup, but no sustained success at the highest level."
+      },
+      "dnaCode": "VQU",
+      "id": 11370,
+      "lookPhotoDate": "2012-01-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Guillermo_Vazquez.jpg"
+    }
+  }
+}

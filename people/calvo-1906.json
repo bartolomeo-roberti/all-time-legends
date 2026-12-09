@@ -1,0 +1,153 @@
+{
+  "name": { "known": "Calvo", "given": "Juan Carlos", "family": "Calvo", "full": "Juan Carlos Calvo" },
+  "born": "1906",
+  "nationality": "URU",
+  "appearance": { "height": 183, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1932,
+    "mainClub": "miramar-misiones-1980",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "1900s pioneering CF who revolutionized positioning; scored tap-ins via early off-ball movement.",
+    "careerSummary": "Emerged at Nacional; peak in 1920s; early Uruguayan star, two Olympic gold medals (1924, 1928).",
+    "career": [
+      { "season": "1926", "club": "miramar-misiones-1980" },
+      { "season": "1927", "club": "miramar-misiones-1980" },
+      { "season": "1928", "club": "miramar-misiones-1980" },
+      { "season": "1929", "club": "miramar-misiones-1980" },
+      { "season": "1930", "club": "miramar-misiones-1980" },
+      { "season": "1931", "club": "miramar-misiones-1980" },
+      { "season": "1932", "club": "miramar-misiones-1980" },
+      { "season": "1933", "club": "miramar-misiones-1980" },
+      { "season": "1934", "club": "miramar-misiones-1980" },
+      { "season": "1935", "club": "miramar-misiones-1980" },
+      { "season": "1936", "club": "miramar-misiones-1980" },
+      { "season": "1937", "club": "miramar-misiones-1980" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1930, "to": 1930 }
+    ],
+    "honours": [
+      { "team": "URU", "competition": "FIFA World Cup", "season": "1930" }
+    ],
+    "awards": [
+      { "name": "Divisional Intermedia (2nd level)", "season": "1935" },
+      { "name": "Divisional Extra (3rd level)", "season": "1937" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q972873" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "CLV",
+      "id": 5079,
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Miramar Misiones" },
+          { "source": "wikipedia", "team": "Miramar Misiones" }
+        ],
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "from": 1930, "rows": 1, "team": "Uruguay", "to": 1930 }
+        ],
+        "palmares": [
+          { "competition": "FIFA World Cup", "count": 1 }
+        ],
+        "stays": [
+          { "club": "miramar-misiones-1980", "from": 1929, "to": 1930 }
+        ]
+      }
+    }
+  }
+}

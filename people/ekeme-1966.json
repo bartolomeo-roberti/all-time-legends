@@ -1,0 +1,154 @@
+{
+  "name": { "known": "Ekemé", "given": "Samuel", "family": "Ekeme", "full": "Samuel Ekemé Ndiba" },
+  "born": "1966",
+  "nationality": "CMR",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1995,
+    "mainClub": "kansas-city-attack-1989",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "CDF known for physical man-marking and rugged tackles; 1990s African defensive enforcer.",
+    "careerSummary": "Cameroonian defender; indoor soccer star with Kansas City Attack (1990s); physical NPSL presence.",
+    "career": [
+      { "season": "1989/90", "club": "canon-yaounde-1930" },
+      { "season": "1990/91", "club": "canon-yaounde-1930" },
+      { "season": "1991/92", "club": "canon-yaounde-1930" },
+      { "season": "1992/93", "club": "canon-yaounde-1930" },
+      { "season": "1993/94", "club": "canon-yaounde-1930" },
+      { "season": "1994/95", "clubName": "Racing F.C. Bafoussam" },
+      { "season": "1995", "clubName": "Hawaii Tsunami" },
+      { "season": "1995/96", "clubName": "Monterrey La Raza", "apps": 6, "goals": 0 },
+      { "season": "1996", "club": "sporting-kansas-city-1995", "apps": 23, "goals": 0 },
+      { "season": "1997", "clubName": "Nashville Metros", "apps": 13, "goals": 0 },
+      { "season": "1997", "club": "kansas-city-attack-1989" },
+      { "season": "1998", "club": "kansas-city-attack-1989" },
+      { "season": "1999", "club": "kansas-city-attack-1989" },
+      { "season": "2000", "club": "kansas-city-attack-1989" },
+      { "season": "2001", "club": "kansas-city-attack-1989" },
+      { "season": "2003", "clubName": "Kansas City Comets" },
+      { "season": "2004", "clubName": "Kansas City Comets" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2439028" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "EKE",
+      "id": 7620,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "sonar",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 32, "goals": 0, "rows": 0, "team": "Cameroon" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "canon-yaounde-1930", "from": 1989, "to": 1994 },
+          { "clubName": "Racing F.C. Bafoussam", "from": 1994, "to": 1994 },
+          { "clubName": "Hawaii Tsunami", "from": 1995, "to": 1995 },
+          { "apps": 6, "clubName": "Monterrey La Raza", "from": 1995, "goals": 0, "to": 1995 },
+          { "apps": 23, "club": "sporting-kansas-city-1995", "from": 1996, "goals": 0, "to": 1996 },
+          { "apps": 13, "clubName": "Nashville Metros", "from": 1997, "goals": 0, "to": 1997 },
+          { "apps": 139, "club": "kansas-city-attack-1989", "from": 1997, "goals": 32, "to": 2001 },
+          { "apps": 4, "clubName": "Kansas City Comets", "from": 2003, "goals": 1, "to": 2004 }
+        ]
+      }
+    }
+  }
+}

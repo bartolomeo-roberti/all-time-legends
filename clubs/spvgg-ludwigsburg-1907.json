@@ -1,0 +1,52 @@
+{
+  "name": "SpVgg Ludwigsburg",
+  "shortName": "SPL",
+  "country": "GER",
+  "founded": "1907",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#000000",
+        "description": "yellow; yellow shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q316786" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ludovicoburgum Gentium",
+      "cloneShortName": "LUD",
+      "fictionalId": 1704,
+      "foundedSource": "https://www.wikidata.org/wiki/Q316786",
+      "id": 2639,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SpVgg_Ludwigsburg&oldid=1288665310",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SpVgg_Ludwigsburg&oldid=1288665310",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ludovicoburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

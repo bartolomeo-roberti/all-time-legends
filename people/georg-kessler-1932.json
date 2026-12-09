@@ -1,0 +1,53 @@
+{
+  "name": { "known": "Georg Keßler", "given": "Georg", "family": "Keßler" },
+  "born": "1932",
+  "nationality": "GER",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "NED", "from": 1966, "to": 1970 },
+      { "team": "sparta-rotterdam-1888", "from": 1970, "to": 1971 },
+      { "team": "r-s-c-anderlecht-1908", "from": 1971, "to": 1972 },
+      { "team": "pec-zwolle-1910", "from": 1972, "to": 1974 },
+      { "team": "hertha-bsc-1892", "from": 1974, "to": 1977 },
+      { "team": "fc-wacker-innsbruck-1915", "from": 1977, "to": 1978 },
+      { "team": "az-alkmaar-1967", "from": 1978, "to": 1982 },
+      { "team": "club-brugge-k-v-1891", "from": 1982, "to": 1984 },
+      { "team": "olympiacos-f-c-1925", "from": 1984, "to": 1985 },
+      { "team": "koln-1948", "from": 1986, "to": 1986 },
+      { "team": "antwerp-1880", "from": 1986, "to": 1989 },
+      { "team": "standard-liege-1898", "from": 1989, "to": 1990 },
+      { "teamName": "Fortuna Sittard", "from": 1991, "to": 1992 },
+      { "team": "antwerp-1880", "from": 1996, "to": 1998 }
+    ],
+    "honours": [
+      { "team": "r-s-c-anderlecht-1908", "competition": "Belgian Cup", "season": "1971/72" },
+      { "team": "r-s-c-anderlecht-1908", "competition": "Belgian Pro League", "season": "1971/72" },
+      { "team": "fc-wacker-innsbruck-1915", "competition": "Austrian Cup", "season": "1977/78" },
+      { "team": "az-alkmaar-1967", "competition": "Eredivisie", "season": "1980/81" },
+      { "team": "az-alkmaar-1967", "competition": "KNVB Cup", "season": "1980/81" },
+      { "team": "az-alkmaar-1967", "competition": "KNVB Cup", "season": "1981/82" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q464040" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Georg_Keßler" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 527,
+        "sources": [
+          { "reference": "Q464040", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Georg_Keßler", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a national title (Eredivisie 1980/81 with AZ Alkmaar) and multiple KNVB Cups."
+      },
+      "dnaCode": "OGK",
+      "id": 11345,
+      "lookPhotoDate": "1969-10-20",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Training_Nederlands_elftal_in_Zeist._Trainer_George_Kessler,_Bestanddeelnr_922-8861.jpg"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "name": "Manchester City",
+  "fullName": "Manchester City Football Club",
+  "shortName": "MCI",
+  "country": "ENG",
+  "founded": "1894",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#9fcef2",
+        "pattern": "plain",
+        "trim": "#e9f6ff",
+        "shorts": "#ffffff",
+        "socks": "#1c214f",
+        "description": "light blue, white trim; white shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#f1d363",
+        "shorts": "#000000",
+        "socks": "#fccd10",
+        "description": "black, beige trim; black shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FA Cup", "season": "1934" },
+    { "competition": "FA Community Shield", "season": "1937" },
+    { "competition": "Football League First Division", "season": "1937" },
+    { "competition": "Football League Second Division", "season": "1965/66" },
+    { "competition": "Football League First Division", "season": "1967/68" },
+    { "competition": "FA Community Shield", "season": "1968/69" },
+    { "competition": "FA Cup", "season": "1968/69" },
+    { "competition": "EFL Cup", "season": "1969/70" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1969/70" },
+    { "competition": "FA Community Shield", "season": "1972/73" },
+    { "competition": "EFL Cup", "season": "1975/76" },
+    { "competition": "Football League Second Division", "season": "1984/85" },
+    { "competition": "EFL League One play-offs", "season": "1999" },
+    { "competition": "Football League First Division", "season": "2001/02" },
+    { "competition": "FA Youth Cup", "season": "2007/08" },
+    { "competition": "FA Cup", "season": "2010/11" },
+    { "competition": "Premier League", "season": "2011/12" },
+    { "competition": "FA Community Shield", "season": "2012/13" },
+    { "competition": "EFL Cup", "season": "2013/14" },
+    { "competition": "Premier League", "season": "2013/14" },
+    { "competition": "EFL Cup", "season": "2015/16" },
+    { "competition": "EFL Cup", "season": "2017/18" },
+    { "competition": "Premier League", "season": "2017/18" },
+    { "competition": "EFL Cup", "season": "2018/19" },
+    { "competition": "FA Community Shield", "season": "2018/19" },
+    { "competition": "FA Cup", "season": "2018/19" },
+    { "competition": "Premier League", "season": "2018/19" },
+    { "competition": "EFL Cup", "season": "2019/20" },
+    { "competition": "FA Community Shield", "season": "2019/20" },
+    { "competition": "EFL Cup", "season": "2020/21" },
+    { "competition": "Premier League", "season": "2020/21" },
+    { "competition": "Premier League", "season": "2021/22" },
+    { "competition": "FA Cup", "season": "2022/23" },
+    { "competition": "Premier League", "season": "2022/23" },
+    { "competition": "UEFA Champions League", "season": "2022/23" },
+    { "competition": "FIFA Club World Cup", "season": "2023" },
+    { "competition": "Premier League", "season": "2023/24" },
+    { "competition": "UEFA Super Cup", "season": "2023/24" },
+    { "competition": "FA Community Shield", "season": "2024/25" },
+    { "competition": "EFL Cup", "season": "2025/26" },
+    { "competition": "FA Cup", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q50602" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mancunium Mercatorum",
+      "cloneShortName": "MAN",
+      "fictionalId": 145,
+      "foundedSource": "https://www.wikidata.org/wiki/Q50602",
+      "id": 279,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Manchester_City_F.C.&oldid=1383213267",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Manchester_City_F.C.&oldid=1383213267",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mancunium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

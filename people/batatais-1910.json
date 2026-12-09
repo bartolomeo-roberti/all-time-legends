@@ -1,0 +1,164 @@
+{
+  "name": { "known": "Batatais", "given": "Algisto", "family": "Lorenzato", "full": "Algisto Lorenzato" },
+  "born": "1910",
+  "nationality": "BRA",
+  "appearance": { "height": 182, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1934,
+    "mainClub": "portuguesa-1920",
+    "categories": {
+      "technical": 23,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 99,
+        "sweeping": 61,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Reliable goalkeeper noted for his composure and command of the box in early Brazilian football.",
+    "careerSummary": "Emerged at Paulistano; peak at Paulistano (1920s); early Brazilian goalkeeping pioneer.",
+    "career": [
+      { "season": "1933", "club": "portuguesa-1920" },
+      { "season": "1934", "club": "portuguesa-1920" },
+      { "season": "1935", "club": "palmeiras-1914" },
+      { "season": "1935", "club": "fluminense-1902" },
+      { "season": "1936", "club": "fluminense-1902" },
+      { "season": "1937", "club": "fluminense-1902" },
+      { "season": "1938", "club": "fluminense-1902" },
+      { "season": "1939", "club": "fluminense-1902" },
+      { "season": "1940", "club": "fluminense-1902" },
+      { "season": "1941", "club": "fluminense-1902" },
+      { "season": "1942", "club": "fluminense-1902" },
+      { "season": "1942", "club": "america-football-club-1904" },
+      { "season": "1943", "club": "fluminense-1902" },
+      { "season": "1943", "club": "america-football-club-1904" },
+      { "season": "1944", "club": "fluminense-1902" },
+      { "season": "1945", "club": "fluminense-1902" },
+      { "season": "1946", "club": "fluminense-1902" },
+      { "season": "1947", "club": "fluminense-1902" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1938, "to": 1938 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1365820" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "BSB",
+      "id": 8663,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 3, "from": 1938, "goals": 0, "rows": 1, "team": "Brazil", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "portuguesa-1920", "from": 1933, "to": 1934 },
+          { "apps": 4, "club": "palmeiras-1914", "from": 1935, "goals": 0, "to": 1935 },
+          { "apps": 309, "club": "fluminense-1902", "from": 1935, "goals": 458, "to": 1947 },
+          { "club": "america-football-club-1904", "from": 1942, "to": 1943 },
+          { "club": "corinthians-1910" }
+        ]
+      }
+    }
+  }
+}

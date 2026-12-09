@@ -1,0 +1,53 @@
+{
+  "name": "Teplitzer FK",
+  "shortName": "TPL",
+  "country": "GER",
+  "founded": "1903",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q877741" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Toplicium Thermarum",
+      "cloneShortName": "TPL",
+      "fictionalId": 1775,
+      "foundedSource": "https://www.wikidata.org/wiki/Q877741",
+      "id": 2710,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Teplitzer_FK&oldid=157500918",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts"]
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Teplitzer_FK&oldid=157500918",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Toplicium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

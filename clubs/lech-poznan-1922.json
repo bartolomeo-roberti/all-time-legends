@@ -1,0 +1,79 @@
+{
+  "name": "Lech Poznań",
+  "fullName": "KKS Lech Poznań",
+  "shortName": "LEP",
+  "country": "POL",
+  "founded": "1922",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#0000f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue and white vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#001544",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white, navy trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Polish Cup", "season": "1981/82" },
+    { "competition": "Ekstraklasa", "season": "1982/83" },
+    { "competition": "Ekstraklasa", "season": "1983/84" },
+    { "competition": "Polish Cup", "season": "1983/84" },
+    { "competition": "Ekstraklasa", "season": "1989/90" },
+    { "competition": "Polish Super Cup", "season": "1990" },
+    { "competition": "Polish Super Cup", "season": "1990/91" },
+    { "competition": "Ekstraklasa", "season": "1991/92" },
+    { "competition": "Ekstraklasa", "season": "1992/93" },
+    { "competition": "Polish Super Cup", "season": "1992/93" },
+    { "competition": "Polish Cup", "season": "2003/04" },
+    { "competition": "Polish Super Cup", "season": "2004/05" },
+    { "competition": "Polish Cup", "season": "2008/09" },
+    { "competition": "Ekstraklasa", "season": "2009/10" },
+    { "competition": "Polish Super Cup", "season": "2009/10" },
+    { "competition": "Ekstraklasa", "season": "2014/15" },
+    { "competition": "Polish Super Cup", "season": "2015/16" },
+    { "competition": "Polish Super Cup", "season": "2016/17" },
+    { "competition": "III liga", "season": "2018/19" },
+    { "competition": "Ekstraklasa", "season": "2021/22" },
+    { "competition": "Ekstraklasa", "season": "2024/25" },
+    { "competition": "Ekstraklasa", "season": "2025/26" },
+    { "competition": "Polish Super Cup", "season": "2026/27" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q52942" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Posnania Solis",
+      "cloneShortName": "POS",
+      "fictionalId": 285,
+      "foundedSource": "https://www.wikidata.org/wiki/Q52942",
+      "id": 459,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lech_Pozna%C5%84&oldid=1380544744",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lech_Pozna%C5%84&oldid=1380544744",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Posnania",
+      "latinCitySource": "la-label"
+    }
+  }
+}

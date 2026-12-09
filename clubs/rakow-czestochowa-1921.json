@@ -1,0 +1,61 @@
+{
+  "name": "Raków Częstochowa",
+  "shortName": "RAK",
+  "country": "POL",
+  "founded": "1921",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "halves",
+        "patternColour": "#0000ff",
+        "trim": "#ff0000",
+        "shorts": "#0000ff",
+        "socks": "#ff0000",
+        "description": "red and blue halves; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Polish Cup", "season": "2020/21" },
+    { "competition": "IV liga Silesia", "season": "2021/22" },
+    { "competition": "Polish Cup", "season": "2021/22" },
+    { "competition": "Polish Super Cup", "season": "2021/22" },
+    { "competition": "Ekstraklasa", "season": "2022/23" },
+    { "competition": "Polish Super Cup", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q287236" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Czanstochova Lucida",
+      "cloneShortName": "CZA",
+      "fictionalId": 1749,
+      "foundedSource": "https://www.wikidata.org/wiki/Q287236",
+      "id": 2684,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rak%C3%B3w_Cz%C4%99stochowa&oldid=1381287106",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rak%C3%B3w_Cz%C4%99stochowa&oldid=1381287106",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Czanstochova",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Shooting Stars SC",
+  "fullName": "Shooting Stars Sports Club",
+  "shortName": "SSS",
+  "country": "NGA",
+  "founded": "1950",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and white vertical stripes; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "halves",
+        "patternColour": "#ffffff",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue and white halves; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Nigeria Premier Football League", "season": "1983" },
+    { "competition": "Nigeria Premier Football League", "season": "1995" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ibadanum Fulgens",
+      "cloneShortName": "FLG",
+      "fictionalId": 841,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1512943",
+      "id": 1280,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Shooting_Stars_S.C.&oldid=1384163778",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Shooting_Stars_S.C.&oldid=1384163778",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ibadanum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

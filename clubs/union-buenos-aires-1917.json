@@ -1,0 +1,52 @@
+{
+  "name": "Unión Buenos Aires",
+  "fullName": "Club Unión Buenos Aires",
+  "shortName": "UBA",
+  "country": "ARG",
+  "founded": "1917",
+  "colours": { "primary": "#2e3d7a", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-chevron", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#993366",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#993366",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "claret and white vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#993366",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#993366",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "claret and white vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bonaeropolis Matris",
+      "cloneShortName": "MTI",
+      "fictionalId": 321,
+      "foundedSource": "https://www.wikidata.org/wiki/Q960996",
+      "id": 505,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%B3n_Buenos_Aires&oldid=1350161231",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%B3n_Buenos_Aires&oldid=1350161231",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bonaeropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

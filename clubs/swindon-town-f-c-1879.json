@@ -1,0 +1,57 @@
+{
+  "name": "Swindon Town F.C.",
+  "fullName": "Swindon Town Football Club",
+  "shortName": "SWI",
+  "country": "ENG",
+  "founded": "1879",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "stripes",
+        "patternColour": "#f77a7a",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#ef0000",
+        "description": "red and pink vertical stripes, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#f3f3f3",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and blue vertical stripes, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL Championship play-offs", "season": "1990" },
+    { "competition": "EFL Championship play-offs", "season": "1993" },
+    { "competition": "Football League Second Division", "season": "1995/96" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Svindonum Carbonum",
+      "cloneShortName": "SVI",
+      "fictionalId": 1351,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19634",
+      "id": 2228,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Swindon_Town_F.C.&oldid=1381493478",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Swindon_Town_F.C.&oldid=1381493478",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Svindonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

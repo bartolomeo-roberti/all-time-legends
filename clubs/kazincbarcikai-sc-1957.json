@@ -1,0 +1,50 @@
+{
+  "name": "Kazincbarcikai SC",
+  "fullName": "Kazincbarcikai Sport Club",
+  "shortName": "KZN",
+  "country": "HUN",
+  "founded": "1957",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0037d3",
+        "pattern": "plain",
+        "trim": "#0040f1",
+        "shorts": "#0042ff",
+        "socks": "#0042ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffbf00",
+        "pattern": "plain",
+        "trim": "#ffd500",
+        "shorts": "#ffde00",
+        "socks": "#ffde00",
+        "description": "amber, yellow trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cazincbarcica Carbonis",
+      "cloneShortName": "CZN",
+      "fictionalId": 1549,
+      "foundedSource": "https://www.wikidata.org/wiki/Q744758",
+      "id": 2447,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kazincbarcikai_SC&oldid=1374898476",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kazincbarcikai_SC&oldid=1374898476",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cazincbarcica",
+      "latinCitySource": "latinized"
+    }
+  }
+}

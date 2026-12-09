@@ -1,0 +1,63 @@
+{
+  "name": { "known": "Fulvio Bernardini", "given": "Fulvio", "family": "Bernardini" },
+  "born": "1905",
+  "nationality": "ITA",
+  "coach": {
+    "stature": 156,
+    "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "roma-1927", "from": 1949, "to": 1950 },
+      { "teamName": "Vicenza", "from": 1951, "to": 1953 },
+      { "team": "acf-fiorentina-1926", "from": 1953, "to": 1958 },
+      { "team": "lazio-1900", "from": 1958, "to": 1960 },
+      { "team": "bologna-1909", "from": 1961, "to": 1965 },
+      { "team": "u-c-sampdoria-1946", "from": 1966, "to": 1971 },
+      { "team": "ITA", "from": 1974, "to": 1975 }
+    ],
+    "honours": [
+      { "team": "acf-fiorentina-1926", "competition": "Serie A", "season": "1955/56" },
+      { "team": "lazio-1900", "competition": "Coppa Italia", "season": "1957/58" },
+      { "team": "bologna-1909", "competition": "Serie A", "season": "1963/64" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q963445" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Fulvio_Bernardini" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His long tenures at Fiorentina and Bologna suggest he maintained control and standards, but the available record does not show the kind of hard, regimented profile associated with the strictest elite managers.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "A Firenze dette prova della sua straordinaria sapienza tattica mettendo a punto un meccanismo che anticipa i temi del calcio di impronta italianistica.",
+            "source": "https://it.wikipedia.org/wiki/Fulvio_Bernardini"
+          },
+          {
+            "kind": "developing",
+            "quote": "He was not especially known for promoting youth, and his major record is built around experienced squads rather than a clear stream of first-team breakthroughs.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won two Serie A titles with Fiorentina in 1955–56 and Bologna in 1963–64, plus the 1957–58 Coppa Italia with Lazio, showing he could drive squads to major trophies over long spells.",
+            "source": "editor"
+          }
+        ],
+        "id": 747,
+        "sources": [
+          { "reference": "Q963445", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Fulvio_Bernardini", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Serie A titles (Fiorentina, Bologna) and a Coppa Italia (Lazio) over a 16-season top-division coaching career in Italy."
+      },
+      "dnaCode": "FUV",
+      "id": 11503
+    }
+  }
+}

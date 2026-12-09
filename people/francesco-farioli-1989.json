@@ -1,0 +1,63 @@
+{
+  "name": { "known": "Francesco Farioli", "given": "Francesco", "family": "Farioli" },
+  "born": "1989",
+  "nationality": "ITA",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "full", "skinTone": "light" },
+  "coach": {
+    "stature": 61,
+    "characteristics": { "tempo": 1, "pressing": 5, "lineHeight": 5, "passingStyle": 1 },
+    "spells": [
+      { "teamName": "Fatih Karagümrük", "from": 2021, "to": 2021 },
+      { "teamName": "Alanyaspor", "from": 2021, "to": 2023 },
+      { "team": "nice-1904", "from": 2023, "to": 2024 },
+      { "team": "afc-ajax-1900", "from": 2024, "to": 2025 },
+      { "team": "porto-1893", "from": 2025 }
+    ],
+    "honours": [
+      { "team": "porto-1893", "competition": "Primeira Liga", "season": "2025/26" },
+      { "team": "porto-1893", "competition": "Supertaça Cândido de Oliveira", "season": "2026/27" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q106247695" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Francesco_Farioli" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "tempo",
+            "quote": "Farioli emphasises retaining possession, with methodical, structured build up play ensuring his team create chances from sustained passing sequences whilst retaining a compact rest defence to protect against counter-attacks in case the ball is lost.",
+            "source": "https://en.wikipedia.org/wiki/Francesco_Farioli"
+          },
+          {
+            "kind": "pressing",
+            "quote": "Defensively, Farioli emphasizes aggressive high pressing – seeking to force turnovers as close as possible to the opposition goal, with his teams frequently top of their respective leagues in passes per defensive actions and high turnovers.",
+            "source": "https://en.wikipedia.org/wiki/Francesco_Farioli"
+          },
+          {
+            "kind": "lineHeight",
+            "quote": "During his time at Nice, Farioli implemented a distinctive tactical system with influences from his previous mentor, Roberto De Zerbi, emphasizing possession-based football and a high defensive line.",
+            "source": "https://en.wikipedia.org/wiki/Francesco_Farioli"
+          },
+          {
+            "kind": "passingStyle",
+            "quote": "His teams often concentrate players centrally, using short passes to dictate the game's pace, with an emphasis placed on regaining possession quickly after losing the ball.",
+            "source": "https://en.wikipedia.org/wiki/Francesco_Farioli"
+          }
+        ],
+        "id": 185,
+        "sources": [
+          { "reference": "Q106247695", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Francesco_Farioli", "type": "wikipedia" }
+        ],
+        "starsReason": "A few top-division seasons with no major titles recorded, including a recent Primeira Liga win with Porto."
+      },
+      "dnaCode": "FII",
+      "id": 11122,
+      "lookPhotoDate": "2025-09-19",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Francesco_Farioli_2025.jpg"
+    }
+  }
+}

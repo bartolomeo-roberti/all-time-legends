@@ -1,0 +1,69 @@
+{
+  "name": "Goiás Esporte Clube",
+  "shortName": "GOI",
+  "country": "BRA",
+  "founded": "1943",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00563b",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#00563b",
+        "description": "dark green, white trim; white shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#00563b",
+        "shorts": "#005510",
+        "socks": "#ffffff",
+        "description": "white, dark green trim; dark green shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Goiano", "season": "1994" },
+    { "competition": "Campeonato Goiano", "season": "1996" },
+    { "competition": "Campeonato Goiano", "season": "1997" },
+    { "competition": "Campeonato Goiano", "season": "1998" },
+    { "competition": "Campeonato Brasileiro Série B", "season": "1999" },
+    { "competition": "Campeonato Goiano", "season": "1999" },
+    { "competition": "Campeonato Goiano", "season": "2000" },
+    { "competition": "Copa Centro-Oeste", "season": "2000" },
+    { "competition": "Copa Centro-Oeste", "season": "2001" },
+    { "competition": "Campeonato Goiano", "season": "2006" },
+    { "competition": "Campeonato Goiano", "season": "2009" },
+    { "competition": "Campeonato Brasileiro Série B", "season": "2012" },
+    { "competition": "Campeonato Goiano", "season": "2012" },
+    { "competition": "Campeonato Goiano", "season": "2013" },
+    { "competition": "Campeonato Goiano", "season": "2015" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q816779" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Goiania Rubra",
+      "cloneShortName": "GOI",
+      "fictionalId": 1697,
+      "foundedSource": "https://www.wikidata.org/wiki/Q816779",
+      "id": 2632,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Goi%C3%A1s_Esporte_Clube&oldid=1382874481",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Goi%C3%A1s_Esporte_Clube&oldid=1382874481",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Goiania",
+      "latinCitySource": "la-label"
+    }
+  }
+}

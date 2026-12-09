@@ -1,0 +1,57 @@
+{
+  "name": "Yeovil Town F.C.",
+  "fullName": "Yeovil Town Football Club",
+  "shortName": "YEO",
+  "country": "ENG",
+  "founded": "1895",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1a5f36",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#164126",
+        "socks": "#164126",
+        "description": "dark green, white trim; dark green shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#971f57",
+        "pattern": "plain",
+        "trim": "#32091f",
+        "shorts": "#000000",
+        "socks": "#851b4c",
+        "description": "claret, black trim; black shorts, claret socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL League One", "season": "2005/06" },
+    { "competition": "EFL League One play-offs", "season": "2013" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19651" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Giuela Textrina",
+      "cloneShortName": "GIU",
+      "fictionalId": 1506,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19651",
+      "id": 2398,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Yeovil_Town_F.C.&oldid=1382376243",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Yeovil_Town_F.C.&oldid=1382376243",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Giuela",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Legionovia Legionowo",
+  "shortName": "LEL",
+  "country": "POL",
+  "founded": "1930",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ff0000",
+        "socks": "#ffff00",
+        "description": "yellow; red shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "III liga, group A", "season": "2012/13" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Legionovum Luminosum",
+      "cloneShortName": "LEG",
+      "fictionalId": 1600,
+      "foundedSource": "https://www.wikidata.org/wiki/Q11753768",
+      "id": 2498,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Legionovia_Legionowo_(football)&oldid=1370576163",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Legionovia_Legionowo_(football)&oldid=1370576163",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Legionovum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

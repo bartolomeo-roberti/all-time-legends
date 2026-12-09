@@ -1,0 +1,56 @@
+{
+  "name": "1. FC Lokomotive Leipzig",
+  "shortName": "LOK",
+  "country": "GER",
+  "founded": "1893",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdd00",
+        "pattern": "plain",
+        "trim": "#ffdd00",
+        "shorts": "#0044ff",
+        "socks": "#ffdd00",
+        "description": "yellow; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#0044ff",
+        "pattern": "plain",
+        "trim": "#0044ff",
+        "shorts": "#1e3a60",
+        "socks": "#0044ff",
+        "description": "blue; dark blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FDGB-Pokal", "season": "1985/86" },
+    { "competition": "FDGB-Pokal", "season": "1986/87" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q162317" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lipsia Scientiae",
+      "cloneShortName": "LIP",
+      "fictionalId": 1862,
+      "foundedSource": "https://www.wikidata.org/wiki/Q162317",
+      "id": 2797,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FC_Lokomotive_Leipzig&oldid=1376339935",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FC_Lokomotive_Leipzig&oldid=1376339935",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lipsia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "name": "C.D. Guadalajara",
+  "fullName": "Club Deportivo Guadalajara",
+  "shortName": "CDG",
+  "country": "MEX",
+  "founded": "1906",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#000040",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "white and red vertical stripes, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga MX", "season": "1956/57" },
+    { "competition": "Liga MX", "season": "1958/59" },
+    { "competition": "Campeón de Campeones", "season": "1959" },
+    { "competition": "Liga MX", "season": "1959/60" },
+    { "competition": "Campeón de Campeones", "season": "1960" },
+    { "competition": "Liga MX", "season": "1960/61" },
+    { "competition": "Campeón de Campeones", "season": "1961" },
+    { "competition": "Liga MX", "season": "1961/62" },
+    { "competition": "CONCACAF Champions Cup", "season": "1962" },
+    { "competition": "Copa MX", "season": "1962/63" },
+    { "competition": "Liga MX", "season": "1963/64" },
+    { "competition": "Campeón de Campeones", "season": "1964" },
+    { "competition": "Liga MX", "season": "1964/65" },
+    { "competition": "Campeón de Campeones", "season": "1965" },
+    { "competition": "Liga MX", "season": "1965/66" },
+    { "competition": "Liga MX", "season": "1969/70" },
+    { "competition": "Liga MX", "season": "1986/87" },
+    { "competition": "Liga MX", "season": "1997" },
+    { "competition": "Pre-Libertadores tournament", "season": "1998" },
+    { "competition": "Copa Pachuca", "season": "1999" },
+    { "competition": "InterLiga", "season": "2005" },
+    { "competition": "InterLiga", "season": "2006" },
+    { "competition": "Liga MX", "season": "2006" },
+    { "competition": "InterLiga", "season": "2009" },
+    { "competition": "Copa MX", "season": "2015" },
+    { "competition": "Supercopa MX", "season": "2016/17" },
+    { "competition": "Copa MX", "season": "2017" },
+    { "competition": "Liga MX", "season": "2017" },
+    { "competition": "CONCACAF Champions Cup", "season": "2018" },
+    { "competition": "Liga de Expansión MX", "season": "2023" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q503321" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Guadalaxara Occidentalis",
+      "cloneShortName": "CCD",
+      "fictionalId": 277,
+      "foundedSource": "https://www.wikidata.org/wiki/Q503321",
+      "id": 448,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Guadalajara&oldid=1384008757",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Guadalajara&oldid=1384008757",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Guadalaxara",
+      "latinCitySource": "la-label"
+    }
+  }
+}

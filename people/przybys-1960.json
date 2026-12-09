@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Przybyś", "given": "Kazimierz", "family": "Przybyś", "full": "Kazimierz Przybyś" },
+  "born": "1960",
+  "nationality": "POL",
+  "appearance": {
+    "height": 185,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1985,
+    "mainClub": "rts-widzew-lodz-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CDF known for rugged man-marking and tactical discipline in 1980s Polish Ekstraklasa; hard-nosed stopper.",
+    "careerSummary": "Emerged at Górnik Zabrze; solid Legia Warsaw defender (1982-87); Poland's Euro 1988 squad member.",
+    "career": [
+      { "season": "1983/84", "club": "slask-wroclaw-1947", "apps": 38, "goals": 0 },
+      { "season": "1984/85", "club": "rts-widzew-lodz-1910" },
+      { "season": "1985/86", "club": "rts-widzew-lodz-1910" },
+      { "season": "1986/87", "club": "rts-widzew-lodz-1910" },
+      { "season": "1987/88", "club": "rts-widzew-lodz-1910" },
+      { "season": "1988/89", "club": "rts-widzew-lodz-1910" },
+      { "season": "1989/90", "club": "rts-widzew-lodz-1910" }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 1985, "to": 1985 },
+      { "team": "POL", "from": 1986, "to": 1986 },
+      { "team": "POL", "from": 1987, "to": 1987 }
+    ],
+    "honours": [
+      { "team": "rts-widzew-lodz-1910", "competition": "Polish Cup", "season": "1984/85" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2444066" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "PYB",
+      "id": 8908,
+      "player": {
+        "careerSources": ["sonar", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 15, "from": 1985, "goals": 0, "rows": 3, "team": "Poland", "to": 1987 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 38, "club": "slask-wroclaw-1947", "from": 1983, "goals": 0, "to": 1984 },
+          { "apps": 147, "club": "rts-widzew-lodz-1910", "from": 1984, "goals": 1, "to": 1990 }
+        ]
+      }
+    }
+  }
+}

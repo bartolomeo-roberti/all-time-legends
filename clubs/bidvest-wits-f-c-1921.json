@@ -1,0 +1,58 @@
+{
+  "name": "Bidvest Wits F.C.",
+  "shortName": "BID",
+  "country": "RSA",
+  "founded": "1921",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#000080",
+        "socks": "#ffffff",
+        "description": "white, navy trim; navy shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000080",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000080",
+        "socks": "#000080",
+        "description": "navy, white trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "MTN 8", "season": "2016" },
+    { "competition": "Premier Soccer League", "season": "2016/17" },
+    { "competition": "South African Premiership", "season": "2016/17" },
+    { "competition": "Carling Knockout Cup", "season": "2017" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q857048" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ioannesburgum Aureum",
+      "cloneShortName": "ARM",
+      "fictionalId": 1718,
+      "foundedSource": "https://www.wikidata.org/wiki/Q857048",
+      "id": 2653,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bidvest_Wits_F.C.&oldid=1361287210",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bidvest_Wits_F.C.&oldid=1361287210",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ioannesburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

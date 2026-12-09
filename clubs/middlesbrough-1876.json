@@ -1,0 +1,65 @@
+{
+  "name": "Middlesbrough",
+  "fullName": "Middlesbrough Football Club",
+  "shortName": "MID",
+  "country": "ENG",
+  "founded": "1876",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#142054",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Second Division", "season": "1928/29" },
+    { "competition": "North Riding Senior Cup", "season": "1954/55" },
+    { "competition": "Football League Second Division", "season": "1973/74" },
+    { "competition": "Anglo-Scottish Cup", "season": "1975/76" },
+    { "competition": "EFL Championship play-offs", "season": "1988" },
+    { "competition": "EFL Trophy", "season": "1992/93" },
+    { "competition": "Football League First Division", "season": "1994/95" },
+    { "competition": "Football League First Division", "season": "1997/98" },
+    { "competition": "EFL Cup", "season": "2003/04" },
+    { "competition": "FA Youth Cup", "season": "2003/04" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18661" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Middlesbroughum Textorum",
+      "cloneShortName": "MID",
+      "fictionalId": 40,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18661",
+      "id": 85,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Middlesbrough_F.C.&oldid=1382973261",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Middlesbrough_F.C.&oldid=1382973261",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Middlesbroughum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

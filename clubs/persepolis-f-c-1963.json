@@ -1,0 +1,59 @@
+{
+  "name": "Persepolis F.C.",
+  "fullName": "Persepolis Football Club",
+  "shortName": "PAJ",
+  "country": "IRN",
+  "founded": "1963",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e40001",
+        "pattern": "plain",
+        "trim": "#ec4c4d",
+        "shorts": "#e50000",
+        "socks": "#e50000",
+        "description": "red, magenta trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#fbfbfb",
+        "pattern": "plain",
+        "trim": "#fbfbfb",
+        "shorts": "#fbfbfb",
+        "socks": "#fbfbfb",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Iranian Hazfi Cup", "season": "2022/23" },
+    { "competition": "Persian Gulf Pro League", "season": "2022/23" },
+    { "competition": "Iranian Super Cup", "season": "2023/24" },
+    { "competition": "Persian Gulf Pro League", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q242260" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Teheranum Ignium",
+      "cloneShortName": "GNM",
+      "fictionalId": 1805,
+      "foundedSource": "https://www.wikidata.org/wiki/Q242260",
+      "id": 2740,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Persepolis_F.C.&oldid=1384715912",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Persepolis_F.C.&oldid=1384715912",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Teheranum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

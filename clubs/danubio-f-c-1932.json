@@ -1,0 +1,59 @@
+{
+  "name": "Danubio F.C.",
+  "fullName": "Danubio Fútbol Club",
+  "shortName": "DAN",
+  "country": "URU",
+  "founded": "1932",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga AUF Uruguaya", "season": "2004" },
+    { "competition": "A3 Champions Cup", "season": "2007" },
+    { "competition": "Liga AUF Uruguaya", "season": "2007" },
+    { "competition": "Liga AUF Uruguaya", "season": "2013/14" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q584316" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mons Videi Ventorum",
+      "cloneShortName": "MAV",
+      "fictionalId": 279,
+      "foundedSource": "https://www.wikidata.org/wiki/Q584316",
+      "id": 452,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Danubio_F.C.&oldid=1363950975",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Danubio_F.C.&oldid=1363950975",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mons Videi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

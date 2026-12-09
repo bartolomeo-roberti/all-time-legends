@@ -1,0 +1,53 @@
+{
+  "name": { "known": "Gustavo Alfaro", "given": "Gustavo", "family": "Alfaro" },
+  "born": "1962",
+  "nationality": "ARG",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 118,
+    "spells": [
+      { "teamName": "Rafaela", "from": 1992, "to": 1995 },
+      { "teamName": "Patronato", "from": 1995, "to": 1996 },
+      { "teamName": "Quilmes", "from": 1996, "to": 1997 },
+      { "teamName": "Rafaela", "from": 1998, "to": 2000 },
+      { "teamName": "Belgrano", "from": 2000, "to": 2001 },
+      { "teamName": "Olimpo", "from": 2001, "to": 2002 },
+      { "teamName": "Quilmes", "from": 2003, "to": 2004 },
+      { "teamName": "San Lorenzo", "from": 2005, "to": 2006 },
+      { "teamName": "Sarandí", "from": 2006, "to": 2008 },
+      { "teamName": "Rosario Central", "from": 2008, "to": 2009 },
+      { "team": "al-ahli-sc-1937", "from": 2009, "to": 2010 },
+      { "teamName": "Sarandí", "from": 2010, "to": 2014 },
+      { "team": "club-atletico-tigre-1902", "from": 2014, "to": 2015 },
+      { "teamName": "Gimnasia", "from": 2016, "to": 2017 },
+      { "team": "huracan-1908", "from": 2017, "to": 2018 },
+      { "team": "boca-juniors-1905", "from": 2018, "to": 2020 },
+      { "team": "ECU", "from": 2020, "to": 2023 },
+      { "team": "CRC", "from": 2023, "to": 2024 },
+      { "team": "PAR", "from": 2024 }
+    ],
+    "honours": [
+      { "team": "boca-juniors-1905", "competition": "Supercopa Argentina", "season": "2018/19" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5621337" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Gustavo_Alfaro" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 599,
+        "sources": [
+          { "reference": "Q5621337", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Gustavo_Alfaro", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Copa Sudamericana and domestic cups, but no major league titles or deep international tournament runs."
+      },
+      "dnaCode": "GVF",
+      "id": 11392,
+      "lookPhotoDate": "2026-06-04",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Ignacio_Villalba_con_Alfaro_(cropped).jpg"
+    }
+  }
+}

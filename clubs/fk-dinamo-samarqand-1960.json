@@ -1,0 +1,50 @@
+{
+  "name": "FK Dinamo Samarqand",
+  "fullName": "Futbol Klubi Dinamo Samarqand",
+  "shortName": "SND",
+  "country": "UZB",
+  "founded": "1960",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ededed",
+        "pattern": "plain",
+        "trim": "#f6f6f6",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0037d3",
+        "pattern": "plain",
+        "trim": "#0040f1",
+        "shorts": "#0042ff",
+        "socks": "#0042ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Maracanda Silicea",
+      "cloneShortName": "SLC",
+      "fictionalId": 469,
+      "foundedSource": "https://www.wikidata.org/wiki/Q770541",
+      "id": 718,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dinamo_Samarqand&oldid=1384559555",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dinamo_Samarqand&oldid=1384559555",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Maracanda",
+      "latinCitySource": "la-label"
+    }
+  }
+}

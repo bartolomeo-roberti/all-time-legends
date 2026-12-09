@@ -1,0 +1,53 @@
+{
+  "name": "Paris FC",
+  "fullName": "Paris Football Club",
+  "shortName": "PRS",
+  "country": "FRA",
+  "founded": "1969",
+  "colours": { "primary": "#2e3d7a", "secondary": "#7fbcdc" },
+  "crest": { "partition": "plain", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000060",
+        "pattern": "plain",
+        "trim": "#000060",
+        "shorts": "#000060",
+        "socks": "#000060",
+        "description": "navy; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#87ceeb",
+        "pattern": "plain",
+        "trim": "#00005b",
+        "shorts": "#ffffff",
+        "socks": "#16234e",
+        "description": "sky blue, navy trim; white shorts, navy socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1051013" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lutetia Artistica",
+      "cloneShortName": "ACA",
+      "fictionalId": 449,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1051013",
+      "id": 693,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Paris_FC&oldid=1384702283",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Paris_FC&oldid=1384702283",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lutetia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

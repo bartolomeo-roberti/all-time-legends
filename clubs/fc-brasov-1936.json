@@ -1,0 +1,55 @@
+{
+  "name": "FC Brașov",
+  "fullName": "Fotbal Club Brașov",
+  "shortName": "BRA",
+  "country": "ROU",
+  "founded": "1936",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdf00",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffdf00",
+        "description": "yellow, white trim; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1968/69" },
+    { "competition": "Liga II", "season": "1979/80" },
+    { "competition": "Liga II", "season": "2007/08" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Corona Saxonica",
+      "cloneShortName": "SXN",
+      "fictionalId": 644,
+      "foundedSource": "https://www.wikidata.org/wiki/Q593270",
+      "id": 980,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Bra%C8%99ov_(1936)&oldid=1382128475",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Bra%C8%99ov_(1936)&oldid=1382128475",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Corona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

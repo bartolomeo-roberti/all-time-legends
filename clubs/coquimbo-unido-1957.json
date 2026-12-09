@@ -1,0 +1,54 @@
+{
+  "name": "Coquimbo Unido",
+  "shortName": "COQ",
+  "country": "CHI",
+  "founded": "1957",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffde00",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#fff000",
+        "description": "yellow and black vertical stripes, black trim; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffde00",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, yellow trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Nacional Primera B", "season": "2021" },
+    { "competition": "Supercopa de Chile", "season": "2026" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Coquimbum Litorum",
+      "cloneShortName": "COQ",
+      "fictionalId": 501,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2407595",
+      "id": 760,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Coquimbo_Unido&oldid=1381652488",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Coquimbo_Unido&oldid=1381652488",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Coquimbum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

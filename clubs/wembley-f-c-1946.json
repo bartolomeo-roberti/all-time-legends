@@ -1,0 +1,50 @@
+{
+  "name": "Wembley F.C.",
+  "fullName": "Wembley Football Club",
+  "shortName": "WEM",
+  "country": "ENG",
+  "founded": "1946",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Lapidum",
+      "cloneShortName": "LAZ",
+      "fictionalId": 1478,
+      "foundedSource": "https://www.wikidata.org/wiki/Q890769",
+      "id": 2370,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wembley_F.C.&oldid=1345088328",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wembley_F.C.&oldid=1345088328",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

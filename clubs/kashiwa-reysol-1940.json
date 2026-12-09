@@ -1,0 +1,63 @@
+{
+  "name": "Kashiwa Reysol",
+  "shortName": "KSW",
+  "country": "JPN",
+  "founded": "1940",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fff200",
+        "pattern": "stripes",
+        "patternColour": "#141414",
+        "trim": "#fff200",
+        "shorts": "#0f0f0f",
+        "socks": "#0f0f0f",
+        "description": "yellow and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#141414",
+        "pattern": "stripes",
+        "patternColour": "#fff200",
+        "trim": "#141414",
+        "shorts": "#0f0f0f",
+        "socks": "#0f0f0f",
+        "description": "black and yellow vertical stripes; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "J.League Cup", "season": "1999" },
+    { "competition": "J2 League", "season": "2010" },
+    { "competition": "J1 League", "season": "2011" },
+    { "competition": "Emperor's Cup", "season": "2012" },
+    { "competition": "Japanese Super Cup", "season": "2012" },
+    { "competition": "J.League Cup", "season": "2013" },
+    { "competition": "J.League Cup / Copa Sudamericana Championship", "season": "2014" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q844931" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cashiva Solaris",
+      "cloneShortName": "SOL",
+      "fictionalId": 42,
+      "foundedSource": "https://www.wikidata.org/wiki/Q844931",
+      "id": 88,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kashiwa_Reysol&oldid=1383585482",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kashiwa_Reysol&oldid=1383585482",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cashiva",
+      "latinCitySource": "latinized"
+    }
+  }
+}

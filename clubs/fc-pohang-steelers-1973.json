@@ -1,0 +1,72 @@
+{
+  "name": "FC Pohang Steelers",
+  "fullName": "Football Club Pohang Steelers",
+  "shortName": "POH",
+  "country": "KOR",
+  "founded": "1973",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "hoops",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red hoops, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Korean President's Cup National Football Tournament", "season": "1974" },
+    { "competition": "National Semi-professional Football League (South Korea)", "season": "1975" },
+    { "competition": "National Semi-professional Football League (South Korea)", "season": "1981" },
+    { "competition": "National Semi-professional Football League (South Korea)", "season": "1982" },
+    { "competition": "K League 1", "season": "1986" },
+    { "competition": "K League 1", "season": "1988" },
+    { "competition": "K League 1", "season": "1992" },
+    { "competition": "Korean League Cup", "season": "1993" },
+    { "competition": "Korea Cup (domestic)", "season": "1996" },
+    { "competition": "AFC Champions League Elite", "season": "1996/97" },
+    { "competition": "AFC Champions League Elite", "season": "1997/98" },
+    { "competition": "K League 1", "season": "2007" },
+    { "competition": "Korea Cup (domestic)", "season": "2008" },
+    { "competition": "AFC Champions League Elite", "season": "2009" },
+    { "competition": "Korean League Cup", "season": "2009" },
+    { "competition": "Korea Cup (domestic)", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q169985" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pohangum Ignium",
+      "cloneShortName": "PBJ",
+      "fictionalId": 544,
+      "foundedSource": "https://www.wikidata.org/wiki/Q169985",
+      "id": 823,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pohang_Steelers&oldid=1383926520",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pohang_Steelers&oldid=1383926520",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pohangum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Wycombe Wanderers F.C.",
+  "fullName": "Wycombe Wanderers Football Club",
+  "shortName": "WYC",
+  "country": "ENG",
+  "founded": "1887",
+  "colours": { "primary": "#7fbcdc", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-pale", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#76c3ee",
+        "pattern": "plain",
+        "trim": "#050037",
+        "shorts": "#05003a",
+        "socks": "#05003a",
+        "description": "sky blue, black trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffdf00",
+        "pattern": "plain",
+        "trim": "#0000f3",
+        "shorts": "#ffdf00",
+        "socks": "#ffdf00",
+        "description": "yellow, blue trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Magna Wycombe Montium",
+      "cloneShortName": "MAW",
+      "fictionalId": 1057,
+      "foundedSource": "https://www.wikidata.org/wiki/Q48953",
+      "id": 1922,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wycombe_Wanderers_F.C.&oldid=1384731225",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wycombe_Wanderers_F.C.&oldid=1384731225",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Magna Wycombe",
+      "latinCitySource": "la-label"
+    }
+  }
+}

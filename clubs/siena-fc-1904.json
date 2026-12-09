@@ -1,0 +1,58 @@
+{
+  "name": "Siena FC",
+  "shortName": "SIE",
+  "country": "ITA",
+  "founded": "1904",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#afafaf",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and lilac vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "2002/03" },
+    { "competition": "Serie C2", "season": "2008/09" },
+    { "competition": "Supercoppa di Lega di Seconda Divisione", "season": "2008/09" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2756" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sena Iulia Etrusca",
+      "cloneShortName": "TRS",
+      "fictionalId": 897,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2756",
+      "id": 1686,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Siena_FC&oldid=1383842940",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Siena_FC&oldid=1383842940",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sena Iulia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

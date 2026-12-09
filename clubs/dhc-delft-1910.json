@@ -1,0 +1,38 @@
+{
+  "name": "DHC Delft",
+  "fullName": "Delftsche Hockey en Cricket Club Delft",
+  "shortName": "DEL",
+  "country": "NED",
+  "founded": "1910",
+  "colours": { "primary": "#1b1712", "secondary": "#50b04a" },
+  "crest": { "partition": "per-pale", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#009933",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black, green trim; white shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Delfum Artium",
+      "cloneShortName": "DEL",
+      "fictionalId": 1266,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1153560",
+      "id": 2143,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=DHC_Delft&oldid=1354438838",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Delfum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": { "known": "Władysław Król", "given": "Władysław", "family": "Król" },
+  "born": "1907",
+  "nationality": "POL",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "ŁKS Łódź", "from": 1939, "to": 1939 },
+      { "teamName": "ŁKS Łódź", "from": 1945, "to": 1946 },
+      { "teamName": "ŁKS Łódź", "from": 1948, "to": 1949 },
+      { "team": "rts-widzew-lodz-1910", "from": 1950, "to": 1951 },
+      { "teamName": "ŁKS Łódź", "from": 1952, "to": 1959 },
+      { "teamName": "ŁKS Łódź", "from": 1963, "to": 1964 },
+      { "teamName": "ŁKS Łódź", "from": 1965, "to": 1966 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2484167" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Władysław_Król" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 352,
+        "sources": [
+          { "reference": "Q2484167", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Władysław_Król", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a national title (Ekstraklasa 1958) and a Polish Cup (1956/57)."
+      },
+      "dnaCode": "WLW",
+      "id": 11230
+    }
+  }
+}

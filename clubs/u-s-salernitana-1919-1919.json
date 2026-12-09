@@ -1,0 +1,62 @@
+{
+  "name": "U.S. Salernitana 1919",
+  "shortName": "SLR",
+  "country": "ITA",
+  "founded": "1919",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#671912",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#671912",
+        "socks": "#671912",
+        "description": "maroon, white trim; maroon shorts, maroon socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#2fb6fe",
+        "trim": "#601710",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and turquoise vertical stripes, maroon trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1947/48" },
+    { "competition": "Serie C1", "season": "1965/66" },
+    { "competition": "Coppa Italia Serie C", "season": "1978/79" },
+    { "competition": "Serie B", "season": "1997/98" },
+    { "competition": "Serie B", "season": "1998/99" },
+    { "competition": "Serie C1", "season": "2008" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q847587" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Salernum Thermarum",
+      "cloneShortName": "SAH",
+      "fictionalId": 1752,
+      "foundedSource": "https://www.wikidata.org/wiki/Q847587",
+      "id": 2687,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Salernitana_1919&oldid=1383815339",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Salernitana_1919&oldid=1383815339",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Salernum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

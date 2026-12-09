@@ -1,0 +1,57 @@
+{
+  "name": "Séwé FC",
+  "shortName": "SEW",
+  "country": "CIV",
+  "founded": "1977",
+  "colours": { "primary": "#3a72c8", "secondary": "#7fbcdc" },
+  "crest": { "partition": "quarterly", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#3e8fde",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#3e8fde",
+        "socks": "#ffffff",
+        "description": "turquoise, white trim; turquoise shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#565769",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and dark grey hoops; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coupe Houphouët-Boigny", "season": "2012" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "2012/13" },
+    { "competition": "Coupe Houphouët-Boigny", "season": "2013" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "2013/14" },
+    { "competition": "Coupe Houphouët-Boigny", "season": "2014" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanpedrum Ferax",
+      "cloneShortName": "SNP",
+      "fictionalId": 635,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3141789",
+      "id": 967,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S%C3%A9w%C3%A9_FC&oldid=1362349252",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S%C3%A9w%C3%A9_FC&oldid=1362349252",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanpedrum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

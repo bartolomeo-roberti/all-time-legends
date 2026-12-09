@@ -1,0 +1,57 @@
+{
+  "name": "S.C. Ravenna Sport",
+  "shortName": "RAV",
+  "country": "ITA",
+  "founded": "1913",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "quarterly", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000055",
+        "pattern": "plain",
+        "trim": "#000055",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "navy; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie D", "season": "1984/85" },
+    { "competition": "Serie C2", "season": "1991/92" },
+    { "competition": "Serie C1", "season": "1992/93" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1349814" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ravenna Artificis",
+      "cloneShortName": "RAV",
+      "fictionalId": 1850,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1349814",
+      "id": 2785,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ravenna_FC&oldid=1384177297",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ravenna_FC&oldid=1384177297",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ravenna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Olimpia",
+  "fullName": "Club Olimpia",
+  "shortName": "OLI",
+  "country": "PAR",
+  "founded": "1902",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#010101",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#010101",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and white hoops; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "APF División de Honor", "season": "1962" },
+    { "competition": "APF División de Honor", "season": "1969" },
+    { "competition": "APF División de Honor", "season": "1975" },
+    { "competition": "APF División de Honor", "season": "1978" },
+    { "competition": "APF División de Honor", "season": "1979" },
+    { "competition": "Copa Interamericana", "season": "1979" },
+    { "competition": "Copa Libertadores", "season": "1979" },
+    { "competition": "Intercontinental Cup (1960–2004)", "season": "1979" },
+    { "competition": "APF División de Honor", "season": "1980" },
+    { "competition": "APF División de Honor", "season": "1981" },
+    { "competition": "APF División de Honor", "season": "1982" },
+    { "competition": "APF División de Honor", "season": "1983" },
+    { "competition": "APF División de Honor", "season": "1985" },
+    { "competition": "APF División de Honor", "season": "1988" },
+    { "competition": "APF División de Honor", "season": "1989" },
+    { "competition": "Copa Libertadores", "season": "1990" },
+    { "competition": "Recopa Sudamericana", "season": "1990" },
+    { "competition": "Supercopa Libertadores", "season": "1990" },
+    { "competition": "Recopa Sudamericana", "season": "1991" },
+    { "competition": "Torneo República", "season": "1992" },
+    { "competition": "APF División de Honor", "season": "1993" },
+    { "competition": "APF División de Honor", "season": "1995" },
+    { "competition": "APF División de Honor", "season": "1997" },
+    { "competition": "APF División de Honor", "season": "1998" },
+    { "competition": "APF División de Honor", "season": "1999" },
+    { "competition": "APF División de Honor", "season": "2000" },
+    { "competition": "Copa Libertadores", "season": "2002" },
+    { "competition": "Recopa Sudamericana", "season": "2003" },
+    { "competition": "APF División de Honor", "season": "2011" },
+    { "competition": "APF División de Honor", "season": "2015" },
+    { "competition": "APF División de Honor", "season": "2018" },
+    { "competition": "APF División de Honor", "season": "2019" },
+    { "competition": "APF División de Honor", "season": "2020" },
+    { "competition": "Copa Paraguay", "season": "2021" },
+    { "competition": "Supercopa Paraguay", "season": "2021" },
+    { "competition": "APF División de Honor", "season": "2022" },
+    { "competition": "APF División de Honor", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q604589" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Assumptio Pacata",
+      "cloneShortName": "PAC",
+      "fictionalId": 88,
+      "foundedSource": "https://www.wikidata.org/wiki/Q604589",
+      "id": 175,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Olimpia&oldid=1374465332",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Olimpia&oldid=1374465332",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Assumptio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

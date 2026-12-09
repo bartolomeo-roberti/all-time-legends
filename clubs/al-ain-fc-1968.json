@@ -1,0 +1,80 @@
+{
+  "name": "Al Ain FC",
+  "shortName": "AIN",
+  "country": "UAE",
+  "founded": "1968",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#8754b0",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#8754b0",
+        "socks": "#8754b0",
+        "description": "purple, white trim; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#7e4ea4",
+        "shorts": "#ffffff",
+        "socks": "#8754b0",
+        "description": "white, purple trim; white shorts, purple socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "United Arab Emirates football records", "season": "1983" },
+    { "competition": "UAE President's Cup", "season": "1999" },
+    { "competition": "UAE Pro League", "season": "1999/00" },
+    { "competition": "UAE President's Cup", "season": "2000/01" },
+    { "competition": "GFF Gulf Club Champions League", "season": "2001" },
+    { "competition": "UAE Pro League", "season": "2001/02" },
+    { "competition": "UAE President's Cup", "season": "2004/05" },
+    { "competition": "UAE League Cup", "season": "2007/08" },
+    { "competition": "UAE League Cup", "season": "2008/09" },
+    { "competition": "UAE President's Cup", "season": "2008/09" },
+    { "competition": "Emirates Cup", "season": "2009" },
+    { "competition": "UAE Super Cup", "season": "2009/10" },
+    { "competition": "UAE Pro League", "season": "2011/12" },
+    { "competition": "UAE Pro League", "season": "2012/13" },
+    { "competition": "UAE Super Cup", "season": "2012/13" },
+    { "competition": "UAE President's Cup", "season": "2013/14" },
+    { "competition": "UAE Pro League", "season": "2014/15" },
+    { "competition": "UAE Super Cup", "season": "2015/16" },
+    { "competition": "UAE President's Cup", "season": "2017/18" },
+    { "competition": "UAE Pro League", "season": "2017/18" },
+    { "competition": "CAF Confederation Cup", "season": "2020/21" },
+    { "competition": "UAE League Cup", "season": "2021/22" },
+    { "competition": "UAE Pro League", "season": "2021/22" },
+    { "competition": "AFC Champions League Elite", "season": "2024" },
+    { "competition": "UAE President's Cup", "season": "2025/26" },
+    { "competition": "UAE Pro League", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q812720" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alainum Desertorum",
+      "cloneShortName": "ALN",
+      "fictionalId": 891,
+      "foundedSource": "https://www.wikidata.org/wiki/Q812720",
+      "id": 1672,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Ain_FC&oldid=1384426387",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Ain_FC&oldid=1384426387",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alainum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

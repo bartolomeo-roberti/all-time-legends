@@ -1,0 +1,52 @@
+{
+  "name": "Deportes Puerto Montt",
+  "shortName": "DPM",
+  "country": "CHI",
+  "founded": "1983",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#009242",
+        "shorts": "#009242",
+        "socks": "#ffffff",
+        "description": "white, green trim; green shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Nacional Primera B", "season": "2002" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Portus Monttii Ventorum",
+      "cloneShortName": "VNO",
+      "fictionalId": 1624,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2550130",
+      "id": 2523,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Puerto_Montt&oldid=1374571991",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Puerto_Montt&oldid=1374571991",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Portus Monttii",
+      "latinCitySource": "la-label"
+    }
+  }
+}

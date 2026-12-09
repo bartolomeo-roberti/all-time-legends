@@ -1,0 +1,103 @@
+{
+  "name": "FC Basel",
+  "fullName": "Fussball Club Basel 1893",
+  "shortName": "BAS",
+  "country": "SUI",
+  "founded": "1893",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ff0000",
+        "description": "blue; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffcc",
+        "pattern": "plain",
+        "trim": "#fffe00",
+        "shorts": "#e8e8e8",
+        "socks": "#ffff00",
+        "description": "white, yellow trim; white shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss Cup", "season": "1932/33" },
+    { "competition": "Swiss Cup", "season": "1947" },
+    { "competition": "Swiss Super League", "season": "1952/53" },
+    { "competition": "Swiss Cup", "season": "1962/63" },
+    { "competition": "Swiss Cup", "season": "1966/67" },
+    { "competition": "Swiss Super League", "season": "1966/67" },
+    { "competition": "Swiss Super League", "season": "1968/69" },
+    { "competition": "Cup of the Alps", "season": "1969" },
+    { "competition": "Uhrencup", "season": "1969" },
+    { "competition": "Swiss Super League", "season": "1969/70" },
+    { "competition": "Cup of the Alps", "season": "1970" },
+    { "competition": "Uhrencup", "season": "1970" },
+    { "competition": "Swiss League Cup", "season": "1971/72" },
+    { "competition": "Swiss Super League", "season": "1971/72" },
+    { "competition": "Swiss League Cup", "season": "1972/73" },
+    { "competition": "Swiss Super League", "season": "1972/73" },
+    { "competition": "Swiss Cup", "season": "1974/75" },
+    { "competition": "Swiss Super League", "season": "1976/77" },
+    { "competition": "Swiss Super League", "season": "1979/80" },
+    { "competition": "Cup of the Alps", "season": "1981" },
+    { "competition": "Swiss Cup", "season": "2001/02" },
+    { "competition": "Swiss Super League", "season": "2001/02" },
+    { "competition": "Swiss Cup", "season": "2002/03" },
+    { "competition": "Uhrencup", "season": "2003" },
+    { "competition": "Swiss Super League", "season": "2003/04" },
+    { "competition": "Swiss Super League", "season": "2004/05" },
+    { "competition": "Uhrencup", "season": "2006" },
+    { "competition": "Swiss Cup", "season": "2006/07" },
+    { "competition": "Swiss Super League", "season": "2006/07" },
+    { "competition": "Swiss Cup", "season": "2007/08" },
+    { "competition": "Swiss Super League", "season": "2007/08" },
+    { "competition": "Uhrencup", "season": "2008" },
+    { "competition": "Swiss Cup", "season": "2009/10" },
+    { "competition": "Swiss Super League", "season": "2009/10" },
+    { "competition": "Swiss Super League", "season": "2010/11" },
+    { "competition": "Uhrencup", "season": "2011" },
+    { "competition": "Swiss Cup", "season": "2011/12" },
+    { "competition": "Swiss Super League", "season": "2011/12" },
+    { "competition": "Swiss Super League", "season": "2012/13" },
+    { "competition": "Uhrencup", "season": "2013" },
+    { "competition": "Swiss Super League", "season": "2013/14" },
+    { "competition": "Swiss Super League", "season": "2014/15" },
+    { "competition": "Swiss Super League", "season": "2015/16" },
+    { "competition": "Swiss Cup", "season": "2016/17" },
+    { "competition": "Swiss Super League", "season": "2016/17" },
+    { "competition": "Swiss Cup", "season": "2018/19" },
+    { "competition": "Swiss Cup", "season": "2024/25" },
+    { "competition": "Swiss Super League", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q189671" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Basilia Rhenana",
+      "cloneShortName": "RHE",
+      "fictionalId": 245,
+      "foundedSource": "https://www.wikidata.org/wiki/Q189671",
+      "id": 405,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Basel&oldid=1384515893",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Basel&oldid=1384515893",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Basilia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

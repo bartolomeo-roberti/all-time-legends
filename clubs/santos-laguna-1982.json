@@ -1,0 +1,65 @@
+{
+  "name": "Santos Laguna",
+  "fullName": "Club Santos Laguna",
+  "shortName": "SNT",
+  "country": "MEX",
+  "founded": "1982",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#218c5a",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#01af54",
+        "socks": "#ffffff",
+        "description": "green and white hoops, white trim; green shorts, white socks"
+      },
+      "away": {
+        "shirt": "#171717",
+        "pattern": "plain",
+        "trim": "#006a33",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, dark green trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga MX", "season": "1996" },
+    { "competition": "Liga MX", "season": "2001" },
+    { "competition": "InterLiga", "season": "2004" },
+    { "competition": "Liga MX", "season": "2008" },
+    { "competition": "Liga MX", "season": "2012" },
+    { "competition": "Copa MX", "season": "2014" },
+    { "competition": "Liga MX", "season": "2015" },
+    { "competition": "Campeón de Campeones", "season": "2015/16" },
+    { "competition": "Liga MX", "season": "2018" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q745246" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Torreonum Deserti",
+      "cloneShortName": "DTI",
+      "fictionalId": 391,
+      "foundedSource": "https://www.wikidata.org/wiki/Q745246",
+      "id": 612,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Santos_Laguna&oldid=1383327707",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Santos_Laguna&oldid=1383327707",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Torreonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

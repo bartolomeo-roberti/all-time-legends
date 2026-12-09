@@ -1,0 +1,52 @@
+{
+  "name": "G.D. Fabril",
+  "fullName": "Grupo Desportivo Fabril",
+  "shortName": "GDF",
+  "country": "POR",
+  "founded": "1937",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "white; green shorts, green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barreirum Maris",
+      "cloneShortName": "BAM",
+      "fictionalId": 1288,
+      "foundedSource": "https://www.wikidata.org/wiki/Q808788",
+      "id": 2165,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=G.D._Fabril&oldid=1375736371",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shirt", "trim", "socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=G.D._Fabril&oldid=1375736371",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts"]
+        }
+      },
+      "latinCity": "Barreirum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

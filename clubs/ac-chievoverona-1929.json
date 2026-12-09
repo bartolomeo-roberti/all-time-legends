@@ -1,0 +1,57 @@
+{
+  "name": "AC ChievoVerona",
+  "fullName": "Associazione Calcio ChievoVerona",
+  "shortName": "CHV",
+  "country": "ITA",
+  "founded": "1929",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "falco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fffb00",
+        "pattern": "plain",
+        "trim": "#0b2db8",
+        "shorts": "#0b2db8",
+        "socks": "#0b2db8",
+        "description": "yellow, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#2b2c45",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie C1", "season": "1993/94" },
+    { "competition": "Serie B", "season": "2007/08" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2037" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Verona Volans",
+      "cloneShortName": "VOL",
+      "fictionalId": 871,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2037",
+      "id": 1629,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_ChievoVerona&oldid=1383715841",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_ChievoVerona&oldid=1383715841",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Verona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

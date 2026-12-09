@@ -1,0 +1,164 @@
+{
+  "name": { "known": "Noack", "given": "Rudolf", "family": "Noack", "full": "Rudolf Noack" },
+  "born": "1913",
+  "nationality": "GER",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1938,
+    "mainClub": "hamburger-sv-1887",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 99,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 137,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 118,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 80,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 99,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 99,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "playingStyle": "Role known for clinical finishing and positional awareness; precise 1910s German center forward.",
+    "careerSummary": "Emerged at Germânia; peak at Palestra Itália (1913-22); defensive stalwart in Paulista league.",
+    "career": [
+      { "season": "1931/32", "club": "hamburger-sv-1887" },
+      { "season": "1932/33", "club": "hamburger-sv-1887" },
+      { "season": "1933/34", "club": "hamburger-sv-1887" },
+      { "season": "1934/35", "club": "hamburger-sv-1887" },
+      { "season": "1935/36", "club": "hamburger-sv-1887" },
+      { "season": "1936/37", "club": "hamburger-sv-1887" },
+      { "season": "1937/38", "club": "hamburger-sv-1887" },
+      { "season": "1938/39", "club": "hamburger-sv-1887" },
+      { "season": "1939/40", "club": "hamburger-sv-1887" },
+      { "season": "1940/41", "club": "hamburger-sv-1887" },
+      { "season": "1941/42", "club": "hamburger-sv-1887" },
+      { "season": "1942/43", "club": "hamburger-sv-1887" },
+      { "season": "1942/43", "club": "first-vienna-1894" },
+      { "season": "1943/44", "club": "hamburger-sv-1887" },
+      { "season": "1943/44", "club": "first-vienna-1894" },
+      { "season": "1944/45", "club": "hamburger-sv-1887" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1934, "to": 1934 },
+      { "team": "GER", "from": 1935, "to": 1935 },
+      { "team": "GER", "from": 1936, "to": 1936 },
+      { "team": "GER", "from": 1937, "to": 1937 }
+    ],
+    "honours": [
+      { "team": "first-vienna-1894", "competition": "List of Austrian football champions", "season": "1943" },
+      { "team": "first-vienna-1894", "competition": "List of Austrian football champions", "season": "1944" }
+    ],
+    "awards": [
+      { "name": "Reichsbundpokal", "season": "1938" },
+      { "name": "Tschammerpokal", "season": "1943" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q674656" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "NOA",
+      "id": 8488,
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Nordmark regional select" },
+          { "source": "wikipedia", "team": "First Vienna FC (wartime guest)" }
+        ],
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 3, "from": 1934, "goals": 1, "rows": 4, "team": "Germany", "to": 1937 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "hamburger-sv-1887", "from": 1931, "to": 1945 },
+          { "club": "first-vienna-1894", "from": 1942, "to": 1944 }
+        ]
+      }
+    }
+  }
+}

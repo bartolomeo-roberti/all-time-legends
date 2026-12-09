@@ -1,0 +1,141 @@
+{
+  "name": { "known": "de Fougerolles", "given": "Luc", "family": "de Fougerolles", "full": "Luc Rollet de Fougerolles" },
+  "born": "2005",
+  "nationality": "CAN",
+  "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2026,
+    "mainClub": "fulham-1879",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "CDF known for positional discipline and anticipation; a 2020s Canadian defensive prospect.",
+    "careerSummary": "Emerged at Stade Rennais; solid peak at FC Lorient (2005-08); Ligue 2 veteran post-prime.",
+    "career": [
+      { "season": "2023/24", "club": "fulham-1879", "apps": 0, "goals": 0 },
+      { "season": "2024/25", "club": "fulham-1879", "apps": 0, "goals": 0 },
+      { "season": "2025/26", "club": "f-c-verbroedering-dender-eendracht-hekelgem-1935", "apps": 27, "goals": 0 },
+      { "season": "2026/27", "club": "fulham-1879", "apps": 0, "goals": 0 },
+      { "season": "2026", "club": "real-salt-lake-2005", "apps": 6, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "teamName": "Canadian", "from": 2024, "to": 2024, "caps": 2, "goals": 0 },
+      { "teamName": "Canadian", "from": 2025, "to": 2025, "caps": 9, "goals": 0 },
+      { "teamName": "Canadian", "from": 2026, "to": 2026, "caps": 10, "goals": 0 },
+      { "team": "CAN", "from": 2024, "to": 2024, "caps": 2, "goals": 0 },
+      { "team": "CAN", "from": 2025, "to": 2025, "caps": 9, "goals": 0 },
+      { "team": "CAN", "from": 2026, "to": 2026, "caps": 10, "goals": 0 }
+    ],
+    "awards": [
+      { "name": "Canada Soccer Youth Player of the Year", "season": "2025" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q121829403" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "LFG",
+      "id": 8418,
+      "lookPhotoDate": "2026-06-18",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Luc_de_Fougerolles_Canada_v_Qatar_18_June_2026-092.jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "apps": 18, "from": 2024, "goals": 0, "rows": 3, "team": "Canadian", "to": 2024 },
+          { "rows": 3, "team": "Canada" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 0, "club": "fulham-1879", "from": 2023, "goals": 0 },
+          {
+            "apps": 28,
+            "club": "f-c-verbroedering-dender-eendracht-hekelgem-1935",
+            "from": 2025,
+            "goals": 0,
+            "to": 2026
+          }
+        ]
+      }
+    }
+  }
+}

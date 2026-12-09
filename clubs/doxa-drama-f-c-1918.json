@@ -1,0 +1,50 @@
+{
+  "name": "Doxa Drama F.C.",
+  "fullName": "Doxa Drama Football Club",
+  "shortName": "DDF",
+  "country": "GRE",
+  "founded": "1918",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Drama Musarum",
+      "cloneShortName": "DMA",
+      "fictionalId": 674,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1253467",
+      "id": 1021,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Doxa_Drama_F.C.&oldid=1384095774",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Doxa_Drama_F.C.&oldid=1384095774",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Drama",
+      "latinCitySource": "la-label"
+    }
+  }
+}

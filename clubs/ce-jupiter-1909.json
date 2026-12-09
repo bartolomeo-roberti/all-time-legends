@@ -1,0 +1,51 @@
+{
+  "name": "CE Júpiter",
+  "fullName": "Club Esportiu Júpiter",
+  "shortName": "CEJ",
+  "country": "ESP",
+  "founded": "1909",
+  "colours": { "primary": "#a59c8c", "secondary": "#50b04a" },
+  "crest": { "partition": "plain", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#c0c0c0",
+        "pattern": "stripes",
+        "patternColour": "#960018",
+        "trim": "#960018",
+        "shorts": "#000080",
+        "socks": "#960018",
+        "description": "light grey and dark red vertical stripes, dark red trim; navy shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barcino Naviculariorum",
+      "cloneShortName": "BNO",
+      "fictionalId": 1311,
+      "foundedSource": "https://www.wikidata.org/wiki/Q856211",
+      "id": 2188,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CE_J%C3%BApiter&oldid=1377526644",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CE_J%C3%BApiter&oldid=1377526644",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barcino",
+      "latinCitySource": "la-label"
+    }
+  }
+}

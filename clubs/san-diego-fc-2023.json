@@ -1,0 +1,50 @@
+{
+  "name": "San Diego FC",
+  "shortName": "SDG",
+  "country": "USA",
+  "founded": "2023",
+  "colours": { "primary": "#2e3d7a", "secondary": "#7fbcdc" },
+  "crest": { "partition": "plain", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#04182c",
+        "pattern": "plain",
+        "trim": "#04182c",
+        "shorts": "#02152b",
+        "socks": "#02152b",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#0052a4",
+        "socks": "#0052a4",
+        "description": "white; royal blue shorts, royal blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctus Didacus Solis",
+      "cloneShortName": "SNC",
+      "fictionalId": 962,
+      "foundedSource": "https://www.wikidata.org/wiki/Q118945347",
+      "id": 1793,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=San_Diego_FC&oldid=1384436971",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=San_Diego_FC&oldid=1384436971",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctus Didacus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

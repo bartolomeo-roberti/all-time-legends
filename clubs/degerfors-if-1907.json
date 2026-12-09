@@ -1,0 +1,50 @@
+{
+  "name": "Degerfors IF",
+  "fullName": "Degerfors Idrottsförening",
+  "shortName": "DEG",
+  "country": "SWE",
+  "founded": "1907",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#de0609",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000055",
+        "pattern": "plain",
+        "trim": "#000051",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Degerforsum Chalybis",
+      "cloneShortName": "DEG",
+      "fictionalId": 1465,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1140767",
+      "id": 2357,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Degerfors_IF&oldid=1380611270",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Degerfors_IF&oldid=1380611270",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Degerforsum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "FC Universitatea Cluj",
+  "fullName": "Fotbal Club Universitatea Cluj",
+  "shortName": "UCJ",
+  "country": "ROU",
+  "founded": "1919",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#f3f3f3",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1984/85" },
+    { "competition": "Liga III", "season": "2000/01" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Claudiopolis Dacica",
+      "cloneShortName": "DCC",
+      "fictionalId": 1652,
+      "foundedSource": "https://www.wikidata.org/wiki/Q753462",
+      "id": 2552,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Universitatea_Cluj&oldid=1383465069",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Universitatea_Cluj&oldid=1383465069",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Claudiopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

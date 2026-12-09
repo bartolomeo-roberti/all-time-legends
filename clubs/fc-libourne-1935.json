@@ -1,0 +1,50 @@
+{
+  "name": "FC Libourne",
+  "fullName": "Football Club Libourne",
+  "shortName": "LBR",
+  "country": "FRA",
+  "founded": "1935",
+  "colours": { "primary": "#3a72c8", "secondary": "#ec729c" },
+  "crest": { "partition": "bordure", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000f66",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000f66",
+        "socks": "#000f66",
+        "description": "navy, black trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#e5e5e5",
+        "pattern": "plain",
+        "trim": "#e5e5e5",
+        "shorts": "#000f66",
+        "socks": "#000f66",
+        "description": "cream; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Liburnia Aquitaniae",
+      "cloneShortName": "QTN",
+      "fictionalId": 1437,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1387311",
+      "id": 2323,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Libourne&oldid=1376626880",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Libourne&oldid=1376626880",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Liburnia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

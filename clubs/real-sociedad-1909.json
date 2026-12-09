@@ -1,0 +1,63 @@
+{
+  "name": "Real Sociedad",
+  "fullName": "Real Sociedad de Fútbol",
+  "shortName": "RSO",
+  "country": "ESP",
+  "founded": "1909",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0013ad",
+        "trim": "#0042ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#0d0d0d",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "La Liga", "season": "1980/81" },
+    { "competition": "La Liga", "season": "1981/82" },
+    { "competition": "Supercopa de España", "season": "1982/83" },
+    { "competition": "Copa del Rey", "season": "1986/87" },
+    { "competition": "Segunda División", "season": "2009/10" },
+    { "competition": "Copa del Rey", "season": "2019/20" },
+    { "competition": "Copa del Rey", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q10315" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Fanum Sancti Sebastiani Aestivum",
+      "cloneShortName": "AEI",
+      "fictionalId": 7,
+      "foundedSource": "https://www.wikidata.org/wiki/Q10315",
+      "id": 14,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Sociedad&oldid=1383840546",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Sociedad&oldid=1383840546",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Fanum Sancti Sebastiani",
+      "latinCitySource": "la-label"
+    }
+  }
+}

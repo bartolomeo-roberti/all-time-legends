@@ -1,0 +1,41 @@
+{
+  "name": { "known": "Jerzy Wyrobek", "given": "Jerzy", "family": "Wyrobek" },
+  "born": "1949",
+  "nationality": "POL",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Ruch Chorzów", "from": 1987, "to": 1990 },
+      { "teamName": "Ruch Chorzów", "from": 1995, "to": 1996 },
+      { "teamName": "Sokół Tychy", "from": 1997, "to": 1997 },
+      { "teamName": "GKS Bełchatów", "from": 1997, "to": 1998 },
+      { "teamName": "Odra Wodzisław", "from": 1998, "to": 2001 },
+      { "teamName": "Zagłębie Lubin", "from": 2001, "to": 2002 },
+      { "team": "pogon-szczecin-1948", "from": 2002, "to": 2003 },
+      { "teamName": "Ruch Chorzów", "from": 2003, "to": 2005 },
+      { "teamName": "KSZO Ostrowiec Świętokrzyski", "from": 2005, "to": 2006 },
+      { "teamName": "Tur Turek", "from": 2008, "to": 2008 },
+      { "teamName": "GKS Jastrzębie", "from": 2008, "to": 2010 },
+      { "teamName": "Tur Turek", "from": 2010, "to": 2011 },
+      { "teamName": "Zagłębie Sosnowiec", "from": 2011, "to": 2012 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q8762904" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jerzy_Wyrobek" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 719,
+        "sources": [
+          { "reference": "Q8762904", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jerzy_Wyrobek", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Polish league title and a Polish Cup with Ruch Chorzów."
+      },
+      "dnaCode": "WYR",
+      "id": 11485
+    }
+  }
+}

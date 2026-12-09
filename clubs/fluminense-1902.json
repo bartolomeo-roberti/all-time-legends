@@ -1,0 +1,107 @@
+{
+  "name": "Fluminense",
+  "fullName": "Fluminense Football Club",
+  "shortName": "FLU",
+  "country": "BRA",
+  "founded": "1902",
+  "colours": { "primary": "#88282e", "secondary": "#50b04a" },
+  "crest": { "partition": "per-chevron", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#a00101",
+        "pattern": "stripes",
+        "patternColour": "#d0e3d9",
+        "trim": "#005c30",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "dark red and light grey vertical stripes, dark green trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#a00101",
+        "shorts": "#9f0000",
+        "socks": "#9f0000",
+        "description": "white, dark red trim; dark red shorts, dark red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Carioca", "season": "1936" },
+    { "competition": "Campeonato Carioca", "season": "1937" },
+    { "competition": "Campeonato Carioca", "season": "1938" },
+    { "competition": "Campeonato Carioca", "season": "1940" },
+    { "competition": "Campeonato Carioca", "season": "1941" },
+    { "competition": "Campeonato Carioca", "season": "1946" },
+    { "competition": "Campeonato Carioca", "season": "1951" },
+    { "competition": "Copa Rio (international tournament)", "season": "1952" },
+    { "competition": "Torneio Rio–São Paulo", "season": "1957" },
+    { "competition": "Campeonato Carioca", "season": "1959" },
+    { "competition": "Torneio Rio–São Paulo", "season": "1960" },
+    { "competition": "Campeonato Carioca", "season": "1964" },
+    { "competition": "Taça Guanabara", "season": "1966" },
+    { "competition": "Campeonato Carioca", "season": "1969" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "1970" },
+    { "competition": "Campeonato Carioca", "season": "1971" },
+    { "competition": "Campeonato Carioca", "season": "1973" },
+    { "competition": "Campeonato Carioca", "season": "1975" },
+    { "competition": "Taça Guanabara", "season": "1975" },
+    { "competition": "Campeonato Carioca", "season": "1976" },
+    { "competition": "Taça Guanabara", "season": "1976" },
+    { "competition": "Tournoi de Paris", "season": "1976" },
+    { "competition": "Teresa Herrera Trophy", "season": "1977" },
+    { "competition": "Campeonato Carioca", "season": "1980" },
+    { "competition": "Campeonato Carioca", "season": "1983" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "1984" },
+    { "competition": "Campeonato Carioca", "season": "1984" },
+    { "competition": "Campeonato Carioca", "season": "1985" },
+    { "competition": "Campeonato Carioca", "season": "1995" },
+    { "competition": "Campeonato Brasileiro Série C", "season": "1999" },
+    { "competition": "Campeonato Carioca", "season": "2002" },
+    { "competition": "Campeonato Carioca", "season": "2005" },
+    { "competition": "Taça Rio", "season": "2005" },
+    { "competition": "Copa do Brasil", "season": "2007" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "2010" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "2012" },
+    { "competition": "Campeonato Carioca", "season": "2012" },
+    { "competition": "Taça Guanabara", "season": "2012" },
+    { "competition": "Copa do Nordeste", "season": "2015" },
+    { "competition": "Primeira Liga (Brazil)", "season": "2016" },
+    { "competition": "Taça Guanabara", "season": "2017" },
+    { "competition": "Taça Rio", "season": "2018" },
+    { "competition": "Taça Rio", "season": "2020" },
+    { "competition": "Campeonato Carioca", "season": "2022" },
+    { "competition": "Taça Guanabara", "season": "2022" },
+    { "competition": "Campeonato Carioca", "season": "2023" },
+    { "competition": "Copa Libertadores", "season": "2023" },
+    { "competition": "Taça Guanabara", "season": "2023" },
+    { "competition": "Recopa Sudamericana", "season": "2024" },
+    { "competition": "Campeonato Carioca", "season": "2026" },
+    { "competition": "Taça Guanabara", "season": "2026" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q80987" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Flumen Ianuarii Solis",
+      "cloneShortName": "SLS",
+      "fictionalId": 162,
+      "foundedSource": "https://www.wikidata.org/wiki/Q80987",
+      "id": 300,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fluminense_FC&oldid=1376181966",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fluminense_FC&oldid=1376181966",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Flumen Ianuarii",
+      "latinCitySource": "la-label"
+    }
+  }
+}

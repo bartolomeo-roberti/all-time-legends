@@ -1,0 +1,54 @@
+{
+  "name": "Kocaelispor",
+  "shortName": "KOC",
+  "country": "TUR",
+  "founded": "1966",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "porta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007711",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#006600",
+        "socks": "#006600",
+        "description": "dark green, black trim; dark green shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#007110",
+        "shorts": "#004400",
+        "socks": "#004400",
+        "description": "white, dark green trim; dark green shorts, dark green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Turkish Cup", "season": "1996/97" },
+    { "competition": "Turkish Cup", "season": "2001/02" },
+    { "competition": "TFF 1. Lig", "season": "2024/25" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nicomedia Templorum",
+      "cloneShortName": "NCM",
+      "fictionalId": 671,
+      "foundedSource": "https://www.wikidata.org/wiki/Q513237",
+      "id": 1018,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kocaelispor&oldid=1381059042",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kocaelispor&oldid=1381059042",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nicomedia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

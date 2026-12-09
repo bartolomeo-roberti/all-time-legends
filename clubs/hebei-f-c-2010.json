@@ -1,0 +1,57 @@
+{
+  "name": "Hebei F.C.",
+  "fullName": "Hebei Football Club",
+  "shortName": "HEI",
+  "country": "CHN",
+  "founded": "2010",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-pale", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#d20000",
+        "pattern": "plain",
+        "trim": "#fff200",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, yellow trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Throne Cup", "season": "2018" },
+    { "competition": "Botola Pro", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q402038" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Qinhuangdaum Murorum",
+      "cloneShortName": "QIN",
+      "fictionalId": 881,
+      "foundedSource": "https://www.wikidata.org/wiki/Q402038",
+      "id": 1655,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hebei_F.C.&oldid=1383633983",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hebei_F.C.&oldid=1383633983",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Qinhuangdaum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

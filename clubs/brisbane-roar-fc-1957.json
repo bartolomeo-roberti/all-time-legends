@@ -1,0 +1,53 @@
+{
+  "name": "Brisbane Roar FC",
+  "shortName": "BRR",
+  "country": "AUS",
+  "founded": "1957",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff6700",
+        "pattern": "plain",
+        "trim": "#ff6700",
+        "shorts": "#691f5d",
+        "socks": "#ff6700",
+        "description": "orange; claret shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#691f5d",
+        "pattern": "plain",
+        "trim": "#691f5d",
+        "shorts": "#f8f7f6",
+        "socks": "#691f5d",
+        "description": "claret; white shorts, claret socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "List of A-League Men honours", "season": "2010/11" },
+    { "competition": "A-League Youth", "season": "2018/19" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Brisbana Solaris",
+      "cloneShortName": "BRS",
+      "fictionalId": 1257,
+      "foundedSource": "https://www.wikidata.org/wiki/Q839997",
+      "id": 2134,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Brisbane_Roar_FC&oldid=1384743161",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Brisbane_Roar_FC&oldid=1384743161",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Brisbana",
+      "latinCitySource": "latinized"
+    }
+  }
+}

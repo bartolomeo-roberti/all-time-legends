@@ -1,0 +1,82 @@
+{
+  "name": "Universidad de Chile",
+  "fullName": "Club Universidad de Chile",
+  "shortName": "UCH",
+  "country": "CHI",
+  "founded": "1927",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "bordure", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000a0",
+        "shorts": "#0000bf",
+        "socks": "#0000bf",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga de Primera", "season": "1959" },
+    { "competition": "Liga de Primera", "season": "1962" },
+    { "competition": "Liga de Primera", "season": "1964" },
+    { "competition": "Liga de Primera", "season": "1965" },
+    { "competition": "Liga de Primera", "season": "1967" },
+    { "competition": "Liga de Primera", "season": "1969" },
+    { "competition": "Copa Chile", "season": "1979" },
+    { "competition": "Segunda División Profesional de Chile", "season": "1989" },
+    { "competition": "Liga de Primera", "season": "1994" },
+    { "competition": "Liga de Primera", "season": "1995" },
+    { "competition": "Copa Chile", "season": "1998" },
+    { "competition": "Liga de Primera", "season": "1999" },
+    { "competition": "Copa Chile", "season": "2000" },
+    { "competition": "Liga de Primera", "season": "2000" },
+    { "competition": "Liga de Primera", "season": "2004" },
+    { "competition": "Liga de Primera", "season": "2009" },
+    { "competition": "Copa Sudamericana", "season": "2011" },
+    { "competition": "Liga de Primera", "season": "2011" },
+    { "competition": "Copa Chile", "season": "2012" },
+    { "competition": "Liga de Primera", "season": "2012" },
+    { "competition": "Copa Chile", "season": "2013" },
+    { "competition": "Liga de Primera", "season": "2014" },
+    { "competition": "Copa Chile", "season": "2014/15" },
+    { "competition": "Copa Chile", "season": "2015" },
+    { "competition": "Supercopa de Chile", "season": "2015" },
+    { "competition": "Supercopa de Chile", "season": "2015/16" },
+    { "competition": "Liga de Primera", "season": "2017" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q737753" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctus Iacobus Peregrini",
+      "cloneShortName": "PER",
+      "fictionalId": 71,
+      "foundedSource": "https://www.wikidata.org/wiki/Q737753",
+      "id": 141,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Universidad_de_Chile&oldid=1383657506",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Universidad_de_Chile&oldid=1383657506",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctus Iacobus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

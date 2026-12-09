@@ -1,0 +1,50 @@
+{
+  "name": "Larvik Turn",
+  "fullName": "Larvik Turn Idrettsforening",
+  "shortName": "LAR",
+  "country": "NOR",
+  "founded": "1865",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "red; blue shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Larvicum Profundum",
+      "cloneShortName": "PRF",
+      "fictionalId": 1401,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1806407",
+      "id": 2282,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Larvik_Turn&oldid=1383900995",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Larvik_Turn&oldid=1383900995",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Larvicum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

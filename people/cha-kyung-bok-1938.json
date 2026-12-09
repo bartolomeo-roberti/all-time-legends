@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Cha Kyung-bok", "given": "Cha", "family": "Kyung-bok" },
+  "born": "1938",
+  "nationality": "KOR",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Incheon National University", "from": 1983, "to": 1985 },
+      { "teamName": "Kyung Hee University", "from": 1986, "to": 1990 },
+      { "teamName": "Jeonbuk Dinos", "from": 1995, "to": 1996 },
+      { "team": "seongnam-fc-1989", "from": 1998, "to": 2004 }
+    ],
+    "honours": [
+      { "team": "seongnam-fc-1989", "competition": "Korea Cup (domestic)", "season": "1999" },
+      { "team": "seongnam-fc-1989", "competition": "K League 1", "season": "2001" },
+      { "team": "seongnam-fc-1989", "competition": "K League 1", "season": "2002" },
+      { "team": "seongnam-fc-1989", "competition": "K League Super Cup", "season": "2002" },
+      { "team": "seongnam-fc-1989", "competition": "Korean League Cup", "season": "2002" },
+      { "team": "seongnam-fc-1989", "competition": "K League 1", "season": "2003" },
+      { "team": "seongnam-fc-1989", "competition": "A3 Champions Cup", "season": "2004" },
+      { "team": "seongnam-fc-1989", "competition": "Korean League Cup", "season": "2004" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q626839" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Cha_Kyung-bok" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 622,
+        "sources": [
+          { "reference": "Q626839", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Cha_Kyung-bok", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three K League 1 titles, two Korean League Cups, a Korean FA Cup, and a Korean Super Cup with Seongnam Ilhwa Chunma over a six-year span."
+      },
+      "dnaCode": "KGB",
+      "id": 11410
+    }
+  }
+}

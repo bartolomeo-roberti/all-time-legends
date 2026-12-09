@@ -1,0 +1,154 @@
+{
+  "name": {
+    "known": "Martim Mércio",
+    "given": "Martim Mércio",
+    "family": "da Silveira",
+    "full": "Martim Mércio da Silveira"
+  },
+  "born": "1911",
+  "nationality": "BRA",
+  "appearance": { "height": 183, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1935,
+    "mainClub": "botafogo-f-r-1904",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CMF known for flair, close control, and inventive play in 1930s Brazilian football.",
+    "careerSummary": "Emerged at Fluminense; peak at Botafogo (1930s); Brazilian midfield pioneer, 2 Rio state titles.",
+    "career": [
+      { "season": "1929", "club": "guarani-1911" },
+      { "season": "1930", "club": "botafogo-f-r-1904" },
+      { "season": "1931", "club": "botafogo-f-r-1904" },
+      { "season": "1932", "club": "botafogo-f-r-1904" },
+      { "season": "1933", "club": "boca-juniors-1905" },
+      { "season": "1934", "club": "botafogo-f-r-1904" },
+      { "season": "1934", "club": "boca-juniors-1905" },
+      { "season": "1935", "club": "botafogo-f-r-1904" },
+      { "season": "1936", "club": "botafogo-f-r-1904" },
+      { "season": "1937", "club": "botafogo-f-r-1904" },
+      { "season": "1938", "club": "botafogo-f-r-1904" },
+      { "season": "1939", "club": "botafogo-f-r-1904" },
+      { "season": "1940", "club": "botafogo-f-r-1904" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1934, "to": 1934 },
+      { "team": "BRA", "from": 1935, "to": 1935 },
+      { "team": "BRA", "from": 1936, "to": 1936 },
+      { "team": "BRA", "from": 1937, "to": 1937 },
+      { "team": "BRA", "from": 1938, "to": 1938 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q642717" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MCD",
+      "id": 8681,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "from": 1934, "rows": 5, "team": "Brazil", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "guarani-1911", "from": 1929, "to": 1929 },
+          { "club": "botafogo-f-r-1904", "from": 1930, "to": 1932 },
+          { "club": "boca-juniors-1905", "from": 1933, "to": 1934 },
+          { "club": "botafogo-f-r-1904", "from": 1934, "to": 1940 }
+        ]
+      }
+    }
+  }
+}

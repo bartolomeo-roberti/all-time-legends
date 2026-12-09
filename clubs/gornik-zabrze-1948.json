@@ -1,0 +1,79 @@
+{
+  "name": "Górnik Zabrze",
+  "fullName": "Klub Sportowy Górnik Zabrze",
+  "shortName": "GOK",
+  "country": "POL",
+  "founded": "1948",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, red trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ekstraklasa", "season": "1957" },
+    { "competition": "Ekstraklasa", "season": "1960/61" },
+    { "competition": "Ekstraklasa", "season": "1962/63" },
+    { "competition": "Ekstraklasa", "season": "1963/64" },
+    { "competition": "Ekstraklasa", "season": "1964/65" },
+    { "competition": "Polish Cup", "season": "1964/65" },
+    { "competition": "Ekstraklasa", "season": "1965/66" },
+    { "competition": "Ekstraklasa", "season": "1966/67" },
+    { "competition": "Polish Cup", "season": "1967/68" },
+    { "competition": "Polish Cup", "season": "1968/69" },
+    { "competition": "Polish Cup", "season": "1969/70" },
+    { "competition": "Ekstraklasa", "season": "1970/71" },
+    { "competition": "Polish Cup", "season": "1970/71" },
+    { "competition": "Ekstraklasa", "season": "1971/72" },
+    { "competition": "Polish Cup", "season": "1971/72" },
+    { "competition": "I liga", "season": "1978/79" },
+    { "competition": "Ekstraklasa", "season": "1984/85" },
+    { "competition": "Ekstraklasa", "season": "1985/86" },
+    { "competition": "Ekstraklasa", "season": "1986/87" },
+    { "competition": "Ekstraklasa", "season": "1987/88" },
+    { "competition": "Polish Super Cup", "season": "1988/89" },
+    { "competition": "Ekstraklasa Cup", "season": "2006/07" },
+    { "competition": "Polish Cup", "season": "2006/07" },
+    { "competition": "Polish Cup", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q134255" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sadbre Carbonum",
+      "cloneShortName": "CRB",
+      "fictionalId": 60,
+      "foundedSource": "https://www.wikidata.org/wiki/Q134255",
+      "id": 122,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=G%C3%B3rnik_Zabrze&oldid=1381183507",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=G%C3%B3rnik_Zabrze&oldid=1381183507",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sadbre",
+      "latinCitySource": "la-label"
+    }
+  }
+}

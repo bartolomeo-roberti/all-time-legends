@@ -1,0 +1,156 @@
+{
+  "name": { "known": "Canalli", "given": "Heitor", "family": "Canalli", "full": "Heitor Canalli" },
+  "born": "1907",
+  "nationality": "BRA",
+  "appearance": { "height": 178, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1930,
+    "mainClub": "botafogo-f-r-1904",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Midfielder known for creativity and dribbling; inventive Brazilian playmaker of the 1920s.",
+    "careerSummary": "Emerged at Boca Juniors; peak at Independiente (1920s); a creative midfielder in Argentina's early football era.",
+    "career": [
+      { "season": "1929", "club": "botafogo-f-r-1904" },
+      { "season": "1930", "club": "botafogo-f-r-1904" },
+      { "season": "1931", "club": "botafogo-f-r-1904" },
+      { "season": "1932", "club": "botafogo-f-r-1904" },
+      { "season": "1933", "club": "botafogo-f-r-1904" },
+      { "season": "1933", "club": "flamengo-1895" },
+      { "season": "1933/34", "club": "torino-2005" },
+      { "season": "1934/35", "club": "torino-2005" },
+      { "season": "1935", "club": "botafogo-f-r-1904" },
+      { "season": "1936", "club": "botafogo-f-r-1904" },
+      { "season": "1937", "club": "botafogo-f-r-1904" },
+      { "season": "1938", "club": "botafogo-f-r-1904" },
+      { "season": "1939", "club": "botafogo-f-r-1904" },
+      { "season": "1940", "club": "botafogo-f-r-1904" },
+      { "season": "1941", "clubName": "Canto do Rio Foot-Ball Club" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1932, "to": 1932 },
+      { "team": "BRA", "from": 1933, "to": 1933 },
+      { "team": "BRA", "from": 1934, "to": 1934 },
+      { "team": "BRA", "from": 1935, "to": 1935 },
+      { "team": "BRA", "from": 1936, "to": 1936 },
+      { "team": "BRA", "from": 1937, "to": 1937 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2538606" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "HCI",
+      "id": 8623,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 4, "from": 1932, "goals": 0, "rows": 6, "team": "Brazil", "to": 1937 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 35, "club": "botafogo-f-r-1904", "from": 1929, "goals": 0, "to": 1933 },
+          { "apps": 5, "club": "flamengo-1895", "from": 1933, "goals": 0, "to": 1933 },
+          { "club": "torino-2005", "from": 1933, "to": 1934 },
+          { "club": "torino-2005", "from": 1934, "to": 1935 },
+          { "club": "botafogo-f-r-1904", "from": 1935, "to": 1940 },
+          { "clubName": "Canto do Rio Foot-Ball Club", "from": 1941, "to": 1941 }
+        ]
+      }
+    }
+  }
+}

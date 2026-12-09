@@ -1,0 +1,55 @@
+{
+  "name": "1. FC Slovácko",
+  "fullName": "1. Fotbalový Club Slovácko",
+  "shortName": "SLO",
+  "country": "CZE",
+  "founded": "2000",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000060",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and navy vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000060",
+        "pattern": "plain",
+        "trim": "#00005b",
+        "shorts": "#000060",
+        "socks": "#000060",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czech Cup", "season": "2021/22" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Uherscehradista Silvestris",
+      "cloneShortName": "UHE",
+      "fictionalId": 453,
+      "foundedSource": "https://www.wikidata.org/wiki/Q847499",
+      "id": 698,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FC_Slov%C3%A1cko&oldid=1383888312",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FC_Slov%C3%A1cko&oldid=1383888312",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        }
+      },
+      "latinCity": "Uherscehradista",
+      "latinCitySource": "latinized"
+    }
+  }
+}

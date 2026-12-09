@@ -1,0 +1,57 @@
+{
+  "name": "Philadelphia Union",
+  "shortName": "PHU",
+  "country": "USA",
+  "founded": "2008",
+  "colours": { "primary": "#2e3d7a", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#244566",
+        "pattern": "plain",
+        "trim": "#16222d",
+        "shorts": "#182430",
+        "socks": "#182430",
+        "description": "dark teal, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#8cd3ff",
+        "pattern": "plain",
+        "trim": "#8cd3ff",
+        "shorts": "#f3f5a3",
+        "socks": "#8cd3ff",
+        "description": "light blue; cream shorts, light blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Supporters' Shield", "season": "2020" },
+    { "competition": "Eastern Conference (MLS)", "season": "2022" },
+    { "competition": "Supporters' Shield", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q689874" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Philadelphia Amicitiae",
+      "cloneShortName": "AMI",
+      "fictionalId": 742,
+      "foundedSource": "https://www.wikidata.org/wiki/Q689874",
+      "id": 1123,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Philadelphia_Union&oldid=1384415948",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Philadelphia_Union&oldid=1384415948",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Philadelphia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

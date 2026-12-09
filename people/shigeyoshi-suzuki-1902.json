@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Shigeyoshi Suzuki", "given": "Shigeyoshi", "family": "Suzuki", "full": "Shigeyoshi Suzuki" },
+  "born": "1902",
+  "nationality": "JPN",
+  "appearance": {
+    "height": 175,
+    "build": "strong",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "A sturdy build that suggested power and resilience. Shigeyoshi Suzuki carried himself with a determined posture, his gait purposeful and direct."
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RFW", "level": 3 },
+      { "position": "LFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1928,
+    "mainClub": "waseda-university-1924",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 250,
+        "finishing": 232,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 250,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 137,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "Target forward known for aerial ability and holding up play; 1902 CFW.",
+    "careerSummary": "Emerged in early Japanese football; prolific scorer in pre-war era; pioneer of the center forward role in Japan.",
+    "nationalTeam": [
+      { "team": "JPN", "from": 1927, "to": 1927, "caps": 2, "goals": 1 }
+    ],
+    "awards": [
+      { "name": "Japan Football Hall of Fame", "season": "2007" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2321731" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "SYU",
+      "hairText": "Dark, short, often slicked back",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 2398,
+      "player": {
+        "awards": [
+          { "source": "wikipedia" }
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 2, "from": 1927, "goals": 1, "rows": 1, "team": "Japan", "to": 1927 }
+        ],
+        "noHonours": true
+      }
+    }
+  }
+}

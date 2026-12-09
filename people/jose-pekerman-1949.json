@@ -1,0 +1,86 @@
+{
+  "name": { "known": "José Pékerman", "given": "José", "family": "Pékerman" },
+  "born": "1949",
+  "nationality": "ARG",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 175,
+    "characteristics": {
+      "width": 5,
+      "pressing": 1,
+      "passingStyle": 5,
+      "discipline": -1,
+      "reading": 1,
+      "developing": 2,
+      "motivating": 0
+    },
+    "spells": [
+      { "teamName": "Chacarita Juniors (youth)", "from": 1981, "to": 1982 },
+      { "team": "argentinos-juniors-1904", "from": 1982, "to": 1992 },
+      { "team": "club-social-y-deportivo-colo-colo-1925", "from": 1992, "to": 1994 },
+      { "teamName": "Argentina U20", "from": 1994, "to": 2001 },
+      { "team": "ARG", "from": 2004, "to": 2006 },
+      { "team": "toluca-fc-1917", "from": 2007, "to": 2008 },
+      { "team": "tigres-uanl-1960", "from": 2009, "to": 2009 },
+      { "team": "COL", "from": 2012, "to": 2018 },
+      { "team": "VEN", "from": 2021, "to": 2023 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q315800" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/José_Pékerman" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "width",
+            "quote": "Nella transizione offensiva è fondamentale il compito degli esterni che devono creare superiorità numerica e occasioni da rete, sfruttando molto il gioco sulle fasce, la punta invece è solitamente un attaccante anch'esso molto veloce e abile ad attaccare la profondità garantendo quindi ampiezza alla squadra.",
+            "source": "https://it.wikipedia.org/wiki/Jos%C3%A9_Pekerman"
+          },
+          {
+            "kind": "pressing",
+            "quote": "Propone un gioco vecchio stampo: grande solidità difensiva con un blocco squadra che si abbassa per chiudere gli spazi in modo da creare così veloci ripartenze dirette.",
+            "source": "https://it.wikipedia.org/wiki/Jos%C3%A9_Pekerman"
+          },
+          {
+            "kind": "passingStyle",
+            "quote": "Pékerman, however, was criticized for using a long-range style of play rather than a close midfield passing control.",
+            "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_P%C3%A9kerman"
+          },
+          {
+            "kind": "discipline",
+            "quote": "Across his senior international jobs his sides were generally organized and hard to beat, with Colombia conceding only 13 goals in their 2014 qualifying campaign.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Pékerman is known for his tactical management style, often selecting the players that fit his style of coaching, regardless of how talented a player is.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He won three FIFA U-20 World Cups with Argentina’s youth teams, and that generation produced players like Messi’s early Argentina pathway and the 2001 side that featured D'Alessandro, Maxi Rodríguez and Saviola as standout names.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He took Colombia from a poor start in 2012 to the 2014 World Cup quarter-finals, their best-ever finish, and later kept them competitive across two World Cup cycles.",
+            "source": "editor"
+          }
+        ],
+        "id": 428,
+        "sources": [
+          { "reference": "Q315800", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/José_Pékerman", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three FIFA U-20 World Cups and two South American Youth Championships with Argentina U20, and led Colombia to their best World Cup result in 2014."
+      },
+      "dnaCode": "PKA",
+      "id": 11278,
+      "lookPhotoDate": "2007-09-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Pekerman_Deportivo_Toluca_2007.jpg"
+    }
+  }
+}

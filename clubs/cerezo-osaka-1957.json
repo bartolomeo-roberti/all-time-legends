@@ -1,0 +1,58 @@
+{
+  "name": "Cerezo Osaka",
+  "shortName": "CRZ",
+  "country": "JPN",
+  "founded": "1957",
+  "colours": { "primary": "#ec729c", "secondary": "#2e3d7a" },
+  "crest": { "partition": "plain", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e80951",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000040",
+        "socks": "#001e43",
+        "description": "magenta, white trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Emperor's Cup", "season": "2017" },
+    { "competition": "J.League Cup", "season": "2017" },
+    { "competition": "Japanese Super Cup", "season": "2018" },
+    { "competition": "VFF Cup", "season": "2022" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q855809" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Osaca Mercatoria",
+      "cloneShortName": "MEA",
+      "fictionalId": 70,
+      "foundedSource": "https://www.wikidata.org/wiki/Q855809",
+      "id": 140,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cerezo_Osaka&oldid=1384459717",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cerezo_Osaka&oldid=1384459717",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Osaca",
+      "latinCitySource": "la-label"
+    }
+  }
+}

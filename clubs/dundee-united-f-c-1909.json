@@ -1,0 +1,70 @@
+{
+  "name": "Dundee United F.C.",
+  "fullName": "Dundee United Football Club",
+  "shortName": "DUU",
+  "country": "SCO",
+  "founded": "1909",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f16622",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#f16622",
+        "description": "orange, black trim; black shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#a6a3a8",
+        "pattern": "plain",
+        "trim": "#fefefe",
+        "shorts": "#a6a3a8",
+        "socks": "#a6a3a8",
+        "description": "lilac, white trim; lilac shorts, lilac socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Forfarshire Cup", "season": "1971/72" },
+    { "competition": "Forfarshire Cup", "season": "1974/75" },
+    { "competition": "Forfarshire Cup", "season": "1975/76" },
+    { "competition": "Forfarshire Cup", "season": "1976/77" },
+    { "competition": "Forfarshire Cup", "season": "1979/80" },
+    { "competition": "Scottish League Cup", "season": "1979/80" },
+    { "competition": "Scottish League Cup", "season": "1980/81" },
+    { "competition": "Scottish Football League Premier Division", "season": "1982/83" },
+    { "competition": "Forfarshire Cup", "season": "1984/85" },
+    { "competition": "Forfarshire Cup", "season": "1986/87" },
+    { "competition": "Forfarshire Cup", "season": "1987/88" },
+    { "competition": "Scottish Cup", "season": "1993/94" },
+    { "competition": "Scottish Football League First Division", "season": "1994/95" },
+    { "competition": "Scottish League Cup", "season": "1994/95" },
+    { "competition": "Scottish Championship", "season": "2019/20" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q192873" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Taodunum Altum",
+      "cloneShortName": "TAO",
+      "fictionalId": 1824,
+      "foundedSource": "https://www.wikidata.org/wiki/Q192873",
+      "id": 2759,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dundee_United_F.C.&oldid=1384380454",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dundee_United_F.C.&oldid=1384380454",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Taodunum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

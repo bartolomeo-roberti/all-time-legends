@@ -1,0 +1,59 @@
+{
+  "name": "Polonia Warsaw",
+  "fullName": "Polonia Warszawa",
+  "shortName": "POW",
+  "country": "POL",
+  "founded": "1911",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "List of Polish football champions", "season": "1942" },
+    { "competition": "List of Polish football champions", "season": "1943" },
+    { "competition": "Ekstraklasa", "season": "1946" },
+    { "competition": "I liga", "season": "1995/96" },
+    { "competition": "Ekstraklasa", "season": "1999/00" },
+    { "competition": "Polish League Cup (1999–2002)", "season": "1999/00" },
+    { "competition": "Polish Super Cup", "season": "2000/01" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Varsovia Invicta",
+      "cloneShortName": "INV",
+      "fictionalId": 821,
+      "foundedSource": "https://www.wikidata.org/wiki/Q262569",
+      "id": 1245,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Polonia_Warsaw&oldid=1382992146",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Polonia_Warsaw&oldid=1382992146",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Varsovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

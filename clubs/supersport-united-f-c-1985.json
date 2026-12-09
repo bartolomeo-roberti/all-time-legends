@@ -1,0 +1,54 @@
+{
+  "name": "SuperSport United F.C.",
+  "fullName": "SuperSport United Football Club",
+  "shortName": "SSU",
+  "country": "RSA",
+  "founded": "1985",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000de",
+        "pattern": "plain",
+        "trim": "#0000cb",
+        "shorts": "#0000cd",
+        "socks": "#0000cd",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f5f5f5",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Nedbank Cup", "season": "2017" },
+    { "competition": "MTN 8", "season": "2019" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Praetoria Militaris",
+      "cloneShortName": "PRT",
+      "fictionalId": 1330,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1281608",
+      "id": 2207,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SuperSport_United_F.C.&oldid=1364243178",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SuperSport_United_F.C.&oldid=1364243178",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Praetoria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

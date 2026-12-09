@@ -1,0 +1,50 @@
+{
+  "name": "Club Cristóbal Colón",
+  "shortName": "CCC",
+  "country": "PAR",
+  "founded": "1925",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-saltire", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#feef37",
+        "pattern": "hoops",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#fe1937",
+        "socks": "#fe1937",
+        "description": "yellow and red hoops, red trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#feef37",
+        "socks": "#feef37",
+        "description": "red; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Assumptio Divina",
+      "cloneShortName": "DIV",
+      "fictionalId": 1495,
+      "foundedSource": "https://en.wikipedia.org/w/index.php?title=Club_Crist%C3%B3bal_Col%C3%B3n&oldid=1316649145",
+      "id": 2387,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Crist%C3%B3bal_Col%C3%B3n&oldid=1316649145",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Crist%C3%B3bal_Col%C3%B3n&oldid=1316649145",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Assumptio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

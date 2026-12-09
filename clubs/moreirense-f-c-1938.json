@@ -1,0 +1,53 @@
+{
+  "name": "Moreirense F.C.",
+  "fullName": "Moreirense Futebol Clube",
+  "shortName": "MRR",
+  "country": "POR",
+  "founded": "1938",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#007b33",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#e16c4a",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, orange trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Taça da Liga", "season": "2016/17" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vimaranes Castrorum",
+      "cloneShortName": "VMR",
+      "fictionalId": 1507,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1346314",
+      "id": 2399,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Moreirense_F.C.&oldid=1380093716",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Moreirense_F.C.&oldid=1380093716",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vimaranes",
+      "latinCitySource": "la-label"
+    }
+  }
+}

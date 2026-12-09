@@ -1,0 +1,49 @@
+{
+  "name": "V-Varen Nagasaki",
+  "shortName": "NAG",
+  "country": "JPN",
+  "founded": "2005",
+  "colours": { "primary": "#3a72c8", "secondary": "#ec7820" },
+  "crest": { "partition": "quarterly", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#01359c",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "royal blue, blue trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#c7d1e2",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#c0c0c0",
+        "description": "light grey, white trim; white shorts, light grey socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nagasacium Ignis",
+      "cloneShortName": "NAG",
+      "fictionalId": 924,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3029309",
+      "id": 1739,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=V-Varen_Nagasaki&oldid=1381037850",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=V-Varen_Nagasaki&oldid=1381037850",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nagasacium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

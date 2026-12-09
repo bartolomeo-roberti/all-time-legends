@@ -1,0 +1,50 @@
+{
+  "name": "Gangwon FC",
+  "fullName": "Gangwon Football Club",
+  "shortName": "GAN",
+  "country": "KOR",
+  "founded": "2008",
+  "colours": { "primary": "#ec7820", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f53a45",
+        "pattern": "plain",
+        "trim": "#f53a45",
+        "shorts": "#000000",
+        "socks": "#f53a45",
+        "description": "magenta; black shorts, magenta socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gangneungum Lunae",
+      "cloneShortName": "GAN",
+      "fictionalId": 1120,
+      "foundedSource": "https://www.wikidata.org/wiki/Q484569",
+      "id": 1990,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gangwon_FC&oldid=1383906022",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gangwon_FC&oldid=1383906022",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gangneungum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

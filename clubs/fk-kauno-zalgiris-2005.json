@@ -1,0 +1,50 @@
+{
+  "name": "FK Kauno Žalgiris",
+  "fullName": "Futbolo Klubas Kauno Žalgiris",
+  "shortName": "KAU",
+  "country": "LTU",
+  "founded": "2005",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00924f",
+        "pattern": "plain",
+        "trim": "#008a4b",
+        "shorts": "#ffffff",
+        "socks": "#00924f",
+        "description": "green; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f9f9f9",
+        "shorts": "#00924f",
+        "socks": "#ffffff",
+        "description": "white; green shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Couna Nemorum",
+      "cloneShortName": "NEM",
+      "fictionalId": 1609,
+      "foundedSource": "https://www.wikidata.org/wiki/Q12654411",
+      "id": 2507,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Kauno_%C5%BDalgiris&oldid=1384760856",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Kauno_%C5%BDalgiris&oldid=1384760856",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Couna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

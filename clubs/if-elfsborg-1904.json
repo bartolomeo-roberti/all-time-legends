@@ -1,0 +1,65 @@
+{
+  "name": "IF Elfsborg",
+  "fullName": "Idrottsföreningen Elfsborg",
+  "shortName": "IFE",
+  "country": "SWE",
+  "founded": "1904",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdd00",
+        "pattern": "plain",
+        "trim": "#f9d800",
+        "shorts": "#000000",
+        "socks": "#ffdd00",
+        "description": "yellow; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#f80000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Allsvenskan", "season": "1935/36" },
+    { "competition": "Allsvenskan", "season": "1938/39" },
+    { "competition": "Allsvenskan", "season": "1939/40" },
+    { "competition": "Allsvenskan", "season": "1961" },
+    { "competition": "Ettan Fotboll", "season": "1996" },
+    { "competition": "Svenska Cupen", "season": "2001" },
+    { "competition": "Svenska Cupen", "season": "2003" },
+    { "competition": "Allsvenskan", "season": "2006" },
+    { "competition": "Svenska Supercupen", "season": "2007" },
+    { "competition": "The Atlantic Cup (football)", "season": "2011" },
+    { "competition": "Allsvenskan", "season": "2012" },
+    { "competition": "Svenska Cupen", "season": "2012/13" },
+    { "competition": "Svenska Cupen", "season": "2013/14" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Borasum Textorum",
+      "cloneShortName": "BOM",
+      "fictionalId": 454,
+      "foundedSource": "https://www.wikidata.org/wiki/Q211753",
+      "id": 699,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IF_Elfsborg&oldid=1384751508",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IF_Elfsborg&oldid=1384751508",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Borasum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

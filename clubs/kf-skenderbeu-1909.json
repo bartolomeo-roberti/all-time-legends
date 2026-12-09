@@ -1,0 +1,54 @@
+{
+  "name": "KF Skënderbeu",
+  "fullName": "Klubi Futbollistik Skënderbeu Korçë",
+  "shortName": "KFS",
+  "country": "ALB",
+  "founded": "1909",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffdbdb",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red and cream vertical stripes; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Kategoria Superiore", "season": "2014/15" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Coryza Nivosa",
+      "cloneShortName": "NIV",
+      "fictionalId": 745,
+      "foundedSource": "https://www.wikidata.org/wiki/Q73996",
+      "id": 1126,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KF_Sk%C3%ABnderbeu&oldid=1380138035",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KF_Sk%C3%ABnderbeu&oldid=1380138035",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Coryza",
+      "latinCitySource": "la-label"
+    }
+  }
+}

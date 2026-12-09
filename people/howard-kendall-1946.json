@@ -1,0 +1,73 @@
+{
+  "name": { "known": "Howard Kendall", "given": "Howard", "family": "Kendall" },
+  "born": "1946",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 175,
+    "formation": "4-4-2",
+    "characteristics": { "discipline": 0, "reading": 0, "developing": 0, "motivating": 2 },
+    "spells": [
+      { "team": "blackburn-1875", "from": 1979, "to": 1981 },
+      { "team": "everton-1878", "from": 1981, "to": 1987 },
+      { "team": "athletic-bilbao-1898", "from": 1987, "to": 1989 },
+      { "team": "manchester-city-1894", "from": 1989, "to": 1990 },
+      { "team": "everton-1878", "from": 1990, "to": 1993 },
+      { "team": "xanthi-f-c-1967", "from": 1994, "to": 1994 },
+      { "team": "notts-county-f-c-1862", "from": 1995, "to": 1995 },
+      { "team": "sheffield-united-f-c-1889", "from": 1995, "to": 1997 },
+      { "team": "everton-1878", "from": 1997, "to": 1998 },
+      { "teamName": "Ethnikos Piraeus", "from": 1998, "to": 1999 }
+    ],
+    "honours": [
+      { "team": "everton-1878", "competition": "FA Cup", "season": "1983/84" },
+      { "team": "everton-1878", "competition": "FA Community Shield", "season": "1984/85" },
+      { "team": "everton-1878", "competition": "Football League First Division", "season": "1984/85" },
+      { "team": "everton-1878", "competition": "UEFA Cup Winners' Cup", "season": "1984/85" },
+      { "team": "everton-1878", "competition": "FA Community Shield", "season": "1985/86" },
+      { "team": "everton-1878", "competition": "FA Community Shield", "season": "1986/87" },
+      { "team": "everton-1878", "competition": "Football League First Division", "season": "1986/87" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q556898" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Howard_Kendall" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His longest reign at Everton produced a team with sustained success and strong structure, but later spells such as Manchester City and his 1990s Everton return were much less controlled and successful.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He showed tactical adaptability by succeeding in England and then taking Athletic Bilbao to fourth place in 1987–88, but his later short spells suggest he was not among the very best in-game adjusters.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He did not become known for producing elite youth talent, though his Everton sides did promote players from the club’s system around the 1980s title-winning era.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Everton to two Football League titles, an FA Cup, and the 1985 European Cup Winners' Cup, turning them into one of the era’s dominant sides.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "Tactically he was fairly flexible, though almost always within the framework of a 4-4-2 formation, suiting his tactics to the players at his disposal.",
+        "formationSource": "https://www.player-profiles.co.uk/player-profiles/manager-profiles-howard-kendall.php",
+        "id": 161,
+        "sources": [
+          { "reference": "Q556898", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Howard_Kendall", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two First Division titles, an FA Cup, and a European Cup Winners' Cup with Everton, marking a successful period in English football."
+      },
+      "dnaCode": "HOW",
+      "id": 11103
+    }
+  }
+}

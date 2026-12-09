@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Ivan Stevović", "given": "Ivan", "family": "Stevović" },
+  "born": "1910",
+  "nationality": "YUG",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Apollon Athens", "from": 1956, "to": 1957 },
+      { "team": "aris-thessaloniki-f-c-1914", "from": 1957, "to": 1958 },
+      { "team": "zamalek-1911", "from": 1958, "to": 1960 },
+      { "teamName": "Niki Volos", "from": 1962, "to": 1963 },
+      { "teamName": "Panelefsiniakos", "from": 1967, "to": 1968 },
+      { "teamName": "Kastoria", "from": 1968, "to": 1969 }
+    ],
+    "honours": [
+      { "team": "zamalek-1911", "competition": "Egypt Cup", "season": "1957/58" },
+      { "team": "zamalek-1911", "competition": "Egypt Cup", "season": "1958/59" },
+      { "team": "zamalek-1911", "competition": "Egypt Cup", "season": "1959/60" },
+      { "team": "zamalek-1911", "competition": "Egyptian Premier League", "season": "1959/60" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q85994802" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ivan_Stevović" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 715,
+        "sources": [
+          { "reference": "Q85994802", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ivan_Stevović", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Egyptian Premier League and three Egypt Cups with Zamalek, but had a short and sporadic top-division coaching career."
+      },
+      "dnaCode": "ITV",
+      "id": 11481
+    }
+  }
+}

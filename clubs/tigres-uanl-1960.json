@@ -1,0 +1,80 @@
+{
+  "name": "Tigres UANL",
+  "fullName": "Tigres de la Universidad Autónoma de Nuevo León",
+  "shortName": "TUA",
+  "country": "MEX",
+  "founded": "1960",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffc300",
+        "pattern": "plain",
+        "trim": "#0067f7",
+        "shorts": "#ffcb09",
+        "socks": "#ffcb09",
+        "description": "amber, blue trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#092080",
+        "pattern": "plain",
+        "trim": "#f2bc3f",
+        "shorts": "#092080",
+        "socks": "#092080",
+        "description": "dark blue, gold trim; dark blue shorts, dark blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa MX", "season": "1975/76" },
+    { "competition": "Liga MX", "season": "1977/78" },
+    { "competition": "Liga MX", "season": "1981/82" },
+    { "competition": "Copa MX", "season": "1995/96" },
+    { "competition": "Honduran Liga Nacional de Ascenso", "season": "1996" },
+    { "competition": "Honduran Liga Nacional de Ascenso", "season": "1997" },
+    { "competition": "InterLiga", "season": "2005" },
+    { "competition": "InterLiga", "season": "2006" },
+    { "competition": "North American SuperLiga", "season": "2009" },
+    { "competition": "Liga MX", "season": "2011" },
+    { "competition": "Copa MX", "season": "2014" },
+    { "competition": "Liga MX", "season": "2015" },
+    { "competition": "Liga MX", "season": "2016" },
+    { "competition": "Campeón de Campeones", "season": "2016/17" },
+    { "competition": "Liga MX", "season": "2017" },
+    { "competition": "Campeón de Campeones", "season": "2017/18" },
+    { "competition": "Campeones Cup", "season": "2018" },
+    { "competition": "Campeón de Campeones", "season": "2018/19" },
+    { "competition": "Liga MX", "season": "2019" },
+    { "competition": "Campeón de Campeones", "season": "2019/20" },
+    { "competition": "CONCACAF Champions Cup", "season": "2020" },
+    { "competition": "Campeones Cup", "season": "2023" },
+    { "competition": "Liga MX", "season": "2023" },
+    { "competition": "Campeón de Campeones", "season": "2023/24" },
+    { "competition": "Primera Divisió", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q849823" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Monterreia Cerratensis",
+      "cloneShortName": "CEI",
+      "fictionalId": 481,
+      "foundedSource": "https://www.wikidata.org/wiki/Q849823",
+      "id": 735,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tigres_UANL&oldid=1383507913",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tigres_UANL&oldid=1383507913",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Monterreia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

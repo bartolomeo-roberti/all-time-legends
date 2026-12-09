@@ -1,0 +1,60 @@
+{
+  "name": "Karlsruher SC",
+  "fullName": "Karlsruher Sport-Club Mühlburg-Phönix e.V.",
+  "shortName": "KSC",
+  "country": "GER",
+  "founded": "1894",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#9b9bf7",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, lilac trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#edece7",
+        "pattern": "plain",
+        "trim": "#192038",
+        "shorts": "#edece7",
+        "socks": "#edece7",
+        "description": "white, navy trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Oberliga Süd (1945–1963)", "season": "1959/60" },
+    { "competition": "Verbandsliga Nordbaden", "season": "1988/89" },
+    { "competition": "Oberliga Baden-Württemberg", "season": "1989/90" },
+    { "competition": "UEFA Intertoto Cup", "season": "1996" },
+    { "competition": "3. Liga", "season": "2012/13" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q105853" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Carolsruha Regalis",
+      "cloneShortName": "RGL",
+      "fictionalId": 417,
+      "foundedSource": "https://www.wikidata.org/wiki/Q105853",
+      "id": 652,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Karlsruher_SC&oldid=1375621454",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Karlsruher_SC&oldid=1375621454",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Carolsruha",
+      "latinCitySource": "la-label"
+    }
+  }
+}

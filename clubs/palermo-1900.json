@@ -1,0 +1,47 @@
+{
+  "name": "Palermo",
+  "fullName": "Palermo Football Club",
+  "shortName": "PAL",
+  "country": "ITA",
+  "founded": "1900",
+  "colours": { "primary": "#ec729c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f7c7c7",
+        "pattern": "plain",
+        "trim": "#f7c7c7",
+        "shorts": "#ffb8ca",
+        "socks": "#ffb8ca",
+        "description": "cream; pink shorts, pink socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1967/68" },
+    { "competition": "Serie C1", "season": "2000/01" },
+    { "competition": "Serie B", "season": "2003/04" },
+    { "competition": "Serie B", "season": "2013/14" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2674" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Panormus Felix",
+      "cloneShortName": "FEL",
+      "fictionalId": 184,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2674",
+      "id": 328,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Palermo_FC&oldid=1384166926",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Panormus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Oshaniwa", "given": "Juwon", "family": "Oshaniwa", "full": "Juwon Oshaniwa" },
+  "born": "1990",
+  "nationality": "NGA",
+  "appearance": { "height": 184, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2016,
+    "mainClub": "heart-of-midlothian-f-c-1874",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CDF known for tenacious defending and overlapping runs; a versatile full-back in the 2010s.",
+    "careerSummary": "Rose at Sharks FC; peak at Ashdod (2013-15); brief Hearts stint, known for 2015 AFCON final with Nigeria.",
+    "career": [
+      { "season": "2007/08", "clubName": "Kwara United F.C." },
+      { "season": "2008/09", "clubName": "Lobi Stars F.C." },
+      { "season": "2009/10", "club": "sharks-f-c-1972" },
+      { "season": "2010/11", "club": "sharks-f-c-1972" },
+      { "season": "2011/12", "club": "sharks-f-c-1972" },
+      { "season": "2012/13", "club": "f-c-ashdod-1999" },
+      { "season": "2013/14", "club": "f-c-ashdod-1999" },
+      { "season": "2014/15", "club": "f-c-ashdod-1999" },
+      { "season": "2015/16", "club": "heart-of-midlothian-f-c-1874" }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "from": 2012, "to": 2012 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3078601" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "OSW",
+      "id": 5041,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "from": 2012, "rows": 1, "team": "Nigeria", "to": 2012 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Kwara United F.C.", "from": 2007, "to": 2008 },
+          { "clubName": "Lobi Stars F.C.", "from": 2008, "to": 2009 },
+          { "club": "sharks-f-c-1972", "from": 2009, "to": 2012 },
+          { "apps": 47, "club": "f-c-ashdod-1999", "from": 2012, "goals": 1, "to": 2015 },
+          { "club": "heart-of-midlothian-f-c-1874", "from": 2015 }
+        ]
+      }
+    }
+  }
+}

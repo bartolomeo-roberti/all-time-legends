@@ -1,0 +1,61 @@
+{
+  "name": "NK Olimpija Ljubljana",
+  "fullName": "Nogometni Klub Olimpija Ljubljana",
+  "shortName": "LMP",
+  "country": "SVN",
+  "founded": "1911",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#34925e",
+        "pattern": "plain",
+        "trim": "#34925e",
+        "shorts": "#34925e",
+        "socks": "#34925e",
+        "description": "green; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Slovenian Football Cup", "season": "2002/03" },
+    { "competition": "Slovenian Second League", "season": "2008/09" },
+    { "competition": "Slovenian PrvaLiga", "season": "2015/16" },
+    { "competition": "Slovenian Football Cup", "season": "2017/18" },
+    { "competition": "Slovenian PrvaLiga", "season": "2017/18" },
+    { "competition": "Slovenian Football Cup", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q13363064" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Labacum Draconis",
+      "cloneShortName": "DRA",
+      "fictionalId": 825,
+      "foundedSource": "https://www.wikidata.org/wiki/Q13363064",
+      "id": 1249,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Olimpija_Ljubljana_(1945%E2%80%932005)&oldid=1356258035",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Olimpija_Ljubljana_(1945%E2%80%932005)&oldid=1356258035",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Labacum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

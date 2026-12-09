@@ -1,0 +1,123 @@
+{
+  "name": {
+    "known": "Raymundo Rodríguez",
+    "given": "Raymundo",
+    "family": "Rodríguez",
+    "full": "Raymundo Rodríguez González"
+  },
+  "born": "1905",
+  "nationality": "MEX",
+  "appearance": {
+    "height": 169,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1931,
+    "mainClub": "club-deportivo-marte-1928",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Early 20th-century midfielder known for his stamina and ball distribution; a hardworking CMF.",
+    "careerSummary": "Emerged at Racing de Madrid; peak at Real Madrid (1920s); early Spanish football pioneer with technical flair.",
+    "nationalTeam": [
+      { "team": "MEX", "from": 1930, "to": 1930 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q968691" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "RYG",
+      "id": 6439,
+      "player": {
+        "confidence": "low",
+        "national": [
+          { "apps": 1, "from": 1930, "goals": 0, "rows": 1, "team": "Mexico", "to": 1930 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "club-deportivo-marte-1928" }
+        ]
+      }
+    }
+  }
+}

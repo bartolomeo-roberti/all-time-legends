@@ -1,0 +1,62 @@
+{
+  "name": "Qarabağ FK",
+  "shortName": "QAR",
+  "country": "AZE",
+  "founded": "1951",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#2f2f2f",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark grey, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f8f8f8",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Azerbaijan Cup", "season": "2008/09" },
+    { "competition": "Azerbaijan Cup", "season": "2015/16" },
+    { "competition": "Azerbaijan Premier League", "season": "2015/16" },
+    { "competition": "Azerbaijan Premier League", "season": "2017/18" },
+    { "competition": "Azerbaijan Premier League", "season": "2018/19" },
+    { "competition": "Azerbaijan Premier League", "season": "2019/20" },
+    { "competition": "Azerbaijan Cup", "season": "2021/22" },
+    { "competition": "Azerbaijan Premier League", "season": "2021/22" },
+    { "competition": "Azerbaijan Premier League", "season": "2022/23" },
+    { "competition": "Azerbaijan Cup", "season": "2023/24" },
+    { "competition": "Azerbaijan Premier League", "season": "2023/24" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bacua Ignifera",
+      "cloneShortName": "IGN",
+      "fictionalId": 859,
+      "foundedSource": "https://www.wikidata.org/wiki/Q723476",
+      "id": 1608,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Qaraba%C4%9F_FK&oldid=1384359035",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Qaraba%C4%9F_FK&oldid=1384359035",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bacua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "SSC Ancona",
+  "fullName": "Società Sportiva Calcio Ancona",
+  "shortName": "ANC",
+  "country": "ITA",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0100",
+        "socks": "#ff0100",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q289029" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ancona Trapezuntia",
+      "cloneShortName": "NCN",
+      "fictionalId": 1475,
+      "foundedSource": "https://www.wikidata.org/wiki/Q289029",
+      "id": 2367,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SSC_Ancona_ASD&oldid=1377851128",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SSC_Ancona_ASD&oldid=1377851128",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ancona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

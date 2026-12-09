@@ -1,0 +1,50 @@
+{
+  "name": "Hutnik Nowa Huta",
+  "fullName": "Klub Sportowy Hutnik Nowa Huta",
+  "shortName": "HNH",
+  "country": "POL",
+  "founded": "1950",
+  "colours": { "primary": "#efe6d4", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-pale", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#454545",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark grey trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#489fff",
+        "pattern": "plain",
+        "trim": "#208aff",
+        "shorts": "#489fff",
+        "socks": "#489fff",
+        "description": "sky blue, turquoise trim; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cracovia Carbonum",
+      "cloneShortName": "COU",
+      "fictionalId": 731,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1056679",
+      "id": 1106,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hutnik_Krak%C3%B3w&oldid=1375087579",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hutnik_Krak%C3%B3w&oldid=1375087579",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cracovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

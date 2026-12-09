@@ -1,0 +1,57 @@
+{
+  "name": "Watford F.C.",
+  "fullName": "Watford Football Club",
+  "shortName": "WAT",
+  "country": "ENG",
+  "founded": "1881",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fdf200",
+        "pattern": "stripes",
+        "patternColour": "#feb200",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "yellow and amber vertical stripes, red trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#111111",
+        "pattern": "plain",
+        "trim": "#131313",
+        "shorts": "#111111",
+        "socks": "#111111",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL Championship play-offs", "season": "2006" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2714" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Watfordia Silvana",
+      "cloneShortName": "WAT",
+      "fictionalId": 484,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2714",
+      "id": 741,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Watford_F.C.&oldid=1380694201",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Watford_F.C.&oldid=1380694201",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Watfordia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

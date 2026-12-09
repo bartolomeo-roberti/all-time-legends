@@ -1,0 +1,89 @@
+{
+  "name": "Trabzonspor",
+  "fullName": "Trabzonspor Kulübü",
+  "shortName": "TRA",
+  "country": "TUR",
+  "founded": "1967",
+  "colours": { "primary": "#88282e", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-pale", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5a1129",
+        "pattern": "stripes",
+        "patternColour": "#74b7e6",
+        "trim": "#561027",
+        "shorts": "#5a1129",
+        "socks": "#5a1129",
+        "description": "maroon and sky blue vertical stripes; maroon shorts, maroon socks"
+      },
+      "away": {
+        "shirt": "#74b7e6",
+        "pattern": "plain",
+        "trim": "#6eafdc",
+        "shorts": "#74b7e6",
+        "socks": "#74b7e6",
+        "description": "sky blue; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "TFF 2. Lig", "season": "1973/74" },
+    { "competition": "Prime Minister's Cup (Turkey)", "season": "1975/76" },
+    { "competition": "Süper Lig", "season": "1975/76" },
+    { "competition": "Süper Lig", "season": "1976/77" },
+    { "competition": "Turkish Cup", "season": "1976/77" },
+    { "competition": "Turkish Super Cup", "season": "1976/77" },
+    { "competition": "Prime Minister's Cup (Turkey)", "season": "1977/78" },
+    { "competition": "Turkish Cup", "season": "1977/78" },
+    { "competition": "Turkish Super Cup", "season": "1977/78" },
+    { "competition": "Süper Lig", "season": "1978/79" },
+    { "competition": "Turkish Super Cup", "season": "1978/79" },
+    { "competition": "Süper Lig", "season": "1979/80" },
+    { "competition": "Turkish Super Cup", "season": "1979/80" },
+    { "competition": "Süper Lig", "season": "1980/81" },
+    { "competition": "Turkish Super Cup", "season": "1980/81" },
+    { "competition": "Süper Lig", "season": "1983/84" },
+    { "competition": "Turkish Cup", "season": "1983/84" },
+    { "competition": "Turkish Super Cup", "season": "1983/84" },
+    { "competition": "Prime Minister's Cup (Turkey)", "season": "1984/85" },
+    { "competition": "Turkish Cup", "season": "1991/92" },
+    { "competition": "Prime Minister's Cup (Turkey)", "season": "1994" },
+    { "competition": "Turkish Cup", "season": "1994/95" },
+    { "competition": "Turkish Super Cup", "season": "1995/96" },
+    { "competition": "Prime Minister's Cup (Turkey)", "season": "1996" },
+    { "competition": "Turkish Cup", "season": "2002/03" },
+    { "competition": "Turkish Cup", "season": "2003/04" },
+    { "competition": "Turkish Cup", "season": "2009/10" },
+    { "competition": "Turkish Super Cup", "season": "2010/11" },
+    { "competition": "Turkish Cup", "season": "2019/20" },
+    { "competition": "Turkish Super Cup", "season": "2020/21" },
+    { "competition": "Süper Lig", "season": "2021/22" },
+    { "competition": "Turkish Super Cup", "season": "2022/23" },
+    { "competition": "Turkish Cup", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q192641" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Trapezus Ponti",
+      "cloneShortName": "POI",
+      "fictionalId": 448,
+      "foundedSource": "https://www.wikidata.org/wiki/Q192641",
+      "id": 691,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Trabzonspor&oldid=1381468553",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Trabzonspor&oldid=1381468553",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Trapezus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

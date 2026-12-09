@@ -1,0 +1,57 @@
+{
+  "name": "Pescara",
+  "fullName": "Delfino Pescara 1936",
+  "shortName": "PES",
+  "country": "ITA",
+  "founded": "1936",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0092d3",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "turquoise and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#fd6a02",
+        "pattern": "plain",
+        "trim": "#00009f",
+        "shorts": "#ff6219",
+        "socks": "#ff6219",
+        "description": "orange, royal blue trim; orange shorts, orange socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "2011/12" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2710" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aternum Fluviale",
+      "cloneShortName": "ATE",
+      "fictionalId": 187,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2710",
+      "id": 332,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Delfino_Pescara_1936&oldid=1384588422",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Delfino_Pescara_1936&oldid=1384588422",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aternum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

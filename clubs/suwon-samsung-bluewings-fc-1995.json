@@ -1,0 +1,79 @@
+{
+  "name": "Suwon Samsung Bluewings FC",
+  "fullName": "Suwon Samsung Bluewings Football Club",
+  "shortName": "SSB",
+  "country": "KOR",
+  "founded": "1995",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0044ff",
+        "pattern": "plain",
+        "trim": "#0040f1",
+        "shorts": "#0042ff",
+        "socks": "#0042ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f6f6f6",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "K League 1", "season": "1998" },
+    { "competition": "K League 1", "season": "1999" },
+    { "competition": "K League Super Cup", "season": "1999" },
+    { "competition": "Korean League Cup", "season": "1999" },
+    { "competition": "K League Super Cup", "season": "2000" },
+    { "competition": "Korean League Cup", "season": "2000" },
+    { "competition": "AFC Champions League Elite", "season": "2000/01" },
+    { "competition": "Asian Super Cup", "season": "2001" },
+    { "competition": "Korean League Cup", "season": "2001" },
+    { "competition": "AFC Champions League Elite", "season": "2001/02" },
+    { "competition": "Asian Super Cup", "season": "2002" },
+    { "competition": "Korea Cup (domestic)", "season": "2002" },
+    { "competition": "K League", "season": "2004" },
+    { "competition": "K League 1", "season": "2004" },
+    { "competition": "A3 Champions Cup", "season": "2005" },
+    { "competition": "K League Super Cup", "season": "2005" },
+    { "competition": "Korean League Cup", "season": "2005" },
+    { "competition": "K League 1", "season": "2008" },
+    { "competition": "Korean League Cup", "season": "2008" },
+    { "competition": "Korea Cup (domestic)", "season": "2009" },
+    { "competition": "Pan-Pacific Championship", "season": "2009" },
+    { "competition": "Korea Cup (domestic)", "season": "2010" },
+    { "competition": "Korea Cup (domestic)", "season": "2016" },
+    { "competition": "Korea Cup (domestic)", "season": "2019" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q482449" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Suvonum Murorum",
+      "cloneShortName": "SUV",
+      "fictionalId": 655,
+      "foundedSource": "https://www.wikidata.org/wiki/Q482449",
+      "id": 997,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Suwon_Samsung_Bluewings&oldid=1383910516",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Suwon_Samsung_Bluewings&oldid=1383910516",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Suvonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

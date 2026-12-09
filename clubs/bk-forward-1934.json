@@ -1,0 +1,40 @@
+{
+  "name": "BK Forward",
+  "shortName": "BKF",
+  "country": "SWE",
+  "founded": "1934",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#ffff00",
+        "description": "yellow; black shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Division 3 (Swedish football)", "season": "1986" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Orebrogia Fluvialis",
+      "cloneShortName": "ORE",
+      "fictionalId": 1613,
+      "foundedSource": "https://www.wikidata.org/wiki/Q796170",
+      "id": 2512,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=BK_Forward&oldid=1332259616",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Orebrogia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

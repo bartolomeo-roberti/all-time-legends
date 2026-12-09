@@ -1,0 +1,43 @@
+{
+  "name": { "known": "José Guadalupe Cruz", "given": "José", "family": "Guadalupe Cruz" },
+  "born": "1967",
+  "nationality": "MEX",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "atlante-1916", "from": 2004, "to": 2010 },
+      { "team": "chiapas-f-c-2002", "from": 2010, "to": 2013 },
+      { "team": "monterrey-1945", "from": 2013, "to": 2014 },
+      { "team": "club-atletico-morelia-1950", "from": 2014, "to": 2014 },
+      { "team": "puebla-f-c-1944", "from": 2015, "to": 2015 },
+      { "team": "dorados-de-sinaloa-2003", "from": 2016, "to": 2016 },
+      { "teamName": "Atlas", "from": 2016, "to": 2018 },
+      { "team": "dorados-de-sinaloa-2003", "from": 2019, "to": 2019 },
+      { "team": "necaxa-1923", "from": 2020, "to": 2021 },
+      { "teamName": "Malacateco", "from": 2025, "to": 2025 }
+    ],
+    "honours": [
+      { "team": "atlante-1916", "competition": "Liga MX", "season": "2007" },
+      { "team": "atlante-1916", "competition": "CONCACAF Champions Cup", "season": "2008/09" },
+      { "team": "puebla-f-c-1944", "competition": "Copa MX", "season": "2015" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q524632" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/José_Guadalupe_Cruz_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 568,
+        "sources": [
+          { "reference": "Q524632", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/José_Guadalupe_Cruz_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Mexico with a league title and a CONCACAF Champions League, but no sustained success at the highest level."
+      },
+      "dnaCode": "JUU",
+      "id": 11372
+    }
+  }
+}

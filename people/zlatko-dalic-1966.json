@@ -1,0 +1,71 @@
+{
+  "name": { "known": "Zlatko Dalić", "given": "Zlatko", "family": "Dalić" },
+  "born": "1966",
+  "nationality": "CRO",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 0, "reading": 2, "developing": 0, "motivating": 2 },
+    "spells": [
+      { "teamName": "Varteks", "from": 2004, "to": 2004, "caretaker": true },
+      { "teamName": "Varteks", "from": 2005, "to": 2007 },
+      { "team": "hnk-rijeka-1946", "from": 2007, "to": 2008 },
+      { "teamName": "Dinamo Tirana", "from": 2008, "to": 2009 },
+      { "teamName": "Slaven Belupo", "from": 2009, "to": 2010 },
+      { "teamName": "Al Faisaly", "from": 2010, "to": 2012 },
+      { "team": "al-hilal-club-1957", "from": 2012, "to": 2013 },
+      { "team": "al-ain-fc-1968", "from": 2014, "to": 2017 },
+      { "team": "CRO", "from": 2017, "to": 2026 },
+      { "team": "UAE", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "al-hilal-club-1957", "competition": "Saudi Crown Prince Cup", "season": "2012/13" },
+      { "team": "al-ain-fc-1968", "competition": "UAE President's Cup", "season": "2013/14" },
+      { "team": "al-ain-fc-1968", "competition": "UAE Pro League", "season": "2014/15" },
+      { "team": "al-ain-fc-1968", "competition": "UAE Super Cup", "season": "2015/16" },
+      { "team": "CRO", "competition": "FIFA Series", "season": "2024" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q8072990" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Zlatko_Dalić" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His Croatia sides were notable for control and structure, and he credited the long-term success to repeating the same 4-3-3 and 4-2-3-1 framework rather than constant chaos.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "The New York Times found that he was \"forward-thinking\" with gameplay analysis and uses reactive on-field player feedback to switch in-game tactics dynamically.",
+            "source": "https://en.wikipedia.org/wiki/Zlatko_Dali%C4%87"
+          },
+          {
+            "kind": "developing",
+            "quote": "He publicly said he introduced several younger players into the Croatia squad who could become future mainstays, but his best-known teams were built around established stars like Modrić, Perišić and Subašić rather than youth breakthroughs.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Croatia to the 2018 World Cup final and the 2022 semi-finals, repeatedly getting deep tournament runs out of a side not rated among the tournament favorites.",
+            "source": "editor"
+          }
+        ],
+        "id": 708,
+        "sources": [
+          { "reference": "Q8072990", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Zlatko_Dalić", "type": "wikipedia" }
+        ],
+        "starsReason": "Led Croatia to the 2018 World Cup final and the 2022 World Cup semifinals, along with winning domestic trophies in the Middle East."
+      },
+      "dnaCode": "ZDL",
+      "id": 11475,
+      "lookPhotoDate": "2018-07-07",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Zlatko_Dali%C4%87_Croatia.jpg"
+    }
+  }
+}

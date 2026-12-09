@@ -1,0 +1,57 @@
+{
+  "name": { "known": "Roberto De Zerbi", "given": "Roberto", "family": "De Zerbi" },
+  "born": "1979",
+  "nationality": "ITA",
+  "appearance": { "hairStyle": "crop", "hairColour": "black", "beardStyle": "full", "skinTone": "light" },
+  "coach": {
+    "stature": 80,
+    "characteristics": { "pressing": 5, "passingStyle": 1 },
+    "spells": [
+      { "teamName": "Darfo Boario", "from": 2013, "to": 2014 },
+      { "team": "calcio-foggia-1920-1920", "from": 2014, "to": 2016 },
+      { "team": "palermo-1900", "from": 2016, "to": 2016 },
+      { "team": "benevento-calcio-1929", "from": 2017, "to": 2018 },
+      { "team": "sassuolo-1920", "from": 2018, "to": 2021 },
+      { "team": "fc-shakhtar-donetsk-1936", "from": 2021, "to": 2022 },
+      { "team": "brighton-1901", "from": 2022, "to": 2024 },
+      { "team": "marseille-1899", "from": 2024, "to": 2026 },
+      { "team": "tottenham-1882", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "calcio-foggia-1920-1920", "competition": "Coppa Italia Serie C", "season": "2015/16" },
+      { "team": "fc-shakhtar-donetsk-1936", "competition": "Ukrainian Super Cup", "season": "2021/22" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2032119" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Roberto_De_Zerbi" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "pressing",
+            "quote": "He also favours a deep double pivot approach in a 4–2–3–1 system whilst deploying an aggressive high press off the ball.",
+            "source": "https://en.wikipedia.org/wiki/Roberto_De_Zerbi"
+          },
+          {
+            "kind": "passingStyle",
+            "quote": "De Zerbi has developed a reputation for playing an attacking–minded possession-based style of football, focusing heavily on shorter build-up from the goalkeeper rather than quick counter-attacks.",
+            "source": "https://en.wikipedia.org/wiki/Roberto_De_Zerbi"
+          }
+        ],
+        "id": 303,
+        "sources": [
+          { "reference": "Q2032119", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Roberto_De_Zerbi", "type": "wikipedia" }
+        ],
+        "starsReason": "A few top-division seasons with minor honours like the Coppa Italia Lega Pro and Ukrainian Super Cup, but no major titles or sustained success at the highest level."
+      },
+      "dnaCode": "ZBI",
+      "id": 11200,
+      "lookPhotoDate": "2021-10-03",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A8%D0%B0%D1%85%D1%82%D0%B0%D1%80%C2%BB_0-0._3_%D0%B6%D0%BE%D0%B2%D1%82%D0%BD%D1%8F_2021_%D1%80%D0%BE%D0%BA%D1%83_%E2%80%94_1279025_(cropped).jpg"
+    }
+  }
+}

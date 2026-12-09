@@ -1,0 +1,56 @@
+{
+  "name": "A.C. Reggiana 1919",
+  "fullName": "Associazione Calcio Reggiana 1919",
+  "shortName": "REG",
+  "country": "ITA",
+  "founded": "1919",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#4f0e14",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#000020",
+        "socks": "#7c0201",
+        "description": "maroon, blue trim; black shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1992/93" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q289707" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Regium Lepidi Aemiliae",
+      "cloneShortName": "AML",
+      "fictionalId": 580,
+      "foundedSource": "https://www.wikidata.org/wiki/Q289707",
+      "id": 882,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Reggiana_1919&oldid=1384262571",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Reggiana_1919&oldid=1384262571",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Regium Lepidi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

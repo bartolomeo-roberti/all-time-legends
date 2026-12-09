@@ -1,0 +1,53 @@
+{
+  "name": "MFK Karviná",
+  "fullName": "Městský fotbalový klub Karviná",
+  "shortName": "MFK",
+  "country": "CZE",
+  "founded": "2003",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#dadfea",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, light grey trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czech National Football League", "season": "2022/23" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Carvina Carbonaria",
+      "cloneShortName": "CRV",
+      "fictionalId": 784,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1881407",
+      "id": 1186,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MFK_Karvin%C3%A1&oldid=1373388733",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MFK_Karvin%C3%A1&oldid=1373388733",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Carvina",
+      "latinCitySource": "latinized"
+    }
+  }
+}

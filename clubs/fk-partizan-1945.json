@@ -1,0 +1,111 @@
+{
+  "name": "FK Partizan",
+  "fullName": "Fudbalski Klub Partizan",
+  "shortName": "PAA",
+  "country": "SRB",
+  "founded": "1945",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#f3f3f3",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#003d90",
+        "pattern": "stripes",
+        "patternColour": "#802a69",
+        "trim": "#003d90",
+        "shorts": "#003d90",
+        "socks": "#003d90",
+        "description": "royal blue and purple vertical stripes; royal blue shorts, royal blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Yugoslav First League", "season": "1946/47" },
+    { "competition": "Yugoslav Cup", "season": "1947" },
+    { "competition": "Yugoslav First League", "season": "1948/49" },
+    { "competition": "Yugoslav Cup", "season": "1952" },
+    { "competition": "Yugoslav Cup", "season": "1954" },
+    { "competition": "Yugoslav Cup", "season": "1956/57" },
+    { "competition": "Yugoslav Cup", "season": "1960/61" },
+    { "competition": "Yugoslav First League", "season": "1960/61" },
+    { "competition": "Yugoslav First League", "season": "1961/62" },
+    { "competition": "Yugoslav First League", "season": "1962/63" },
+    { "competition": "Yugoslav First League", "season": "1964/65" },
+    { "competition": "Yugoslav First League", "season": "1975/76" },
+    { "competition": "Yugoslav First League", "season": "1977/78" },
+    { "competition": "Yugoslav First League", "season": "1982/83" },
+    { "competition": "Yugoslav First League", "season": "1985/86" },
+    { "competition": "Yugoslav First League", "season": "1986/87" },
+    { "competition": "Yugoslav Cup", "season": "1988/89" },
+    { "competition": "Yugoslav Super Cup", "season": "1989/90" },
+    { "competition": "Yugoslav Cup", "season": "1991/92" },
+    { "competition": "First League of Serbia and Montenegro", "season": "1992/93" },
+    { "competition": "Yugoslav First League", "season": "1992/93" },
+    { "competition": "First League of Serbia and Montenegro", "season": "1993/94" },
+    { "competition": "Serbia and Montenegro Cup", "season": "1993/94" },
+    { "competition": "Yugoslav Cup", "season": "1993/94" },
+    { "competition": "First League of Serbia and Montenegro", "season": "1995/96" },
+    { "competition": "Serbian SuperLiga", "season": "1995/96" },
+    { "competition": "First League of Serbia and Montenegro", "season": "1996/97" },
+    { "competition": "Serbian SuperLiga", "season": "1996/97" },
+    { "competition": "Serbia and Montenegro Cup", "season": "1997/98" },
+    { "competition": "Serbian Cup", "season": "1997/98" },
+    { "competition": "First League of Serbia and Montenegro", "season": "1998/99" },
+    { "competition": "Serbian SuperLiga", "season": "1998/99" },
+    { "competition": "Serbia and Montenegro Cup", "season": "2000/01" },
+    { "competition": "First League of Serbia and Montenegro", "season": "2001/02" },
+    { "competition": "First League of Serbia and Montenegro", "season": "2002/03" },
+    { "competition": "First League of Serbia and Montenegro", "season": "2004/05" },
+    { "competition": "Serbian SuperLiga", "season": "2004/05" },
+    { "competition": "Serbian Cup", "season": "2007/08" },
+    { "competition": "Serbian SuperLiga", "season": "2007/08" },
+    { "competition": "Serbian Cup", "season": "2008/09" },
+    { "competition": "Serbian SuperLiga", "season": "2008/09" },
+    { "competition": "Serbian SuperLiga", "season": "2009/10" },
+    { "competition": "Serbian Cup", "season": "2010/11" },
+    { "competition": "Serbian SuperLiga", "season": "2010/11" },
+    { "competition": "Serbian SuperLiga", "season": "2011/12" },
+    { "competition": "Serbian SuperLiga", "season": "2012/13" },
+    { "competition": "Serbian SuperLiga", "season": "2014/15" },
+    { "competition": "Veikkausliiga", "season": "2015" },
+    { "competition": "Serbian Cup", "season": "2015/16" },
+    { "competition": "Serbian Cup", "season": "2016/17" },
+    { "competition": "Serbian League Belgrade", "season": "2016/17" },
+    { "competition": "Serbian SuperLiga", "season": "2016/17" },
+    { "competition": "Serbian Cup", "season": "2017/18" },
+    { "competition": "Serbian Cup", "season": "2018/19" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q188656" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Belgradum Confluentium",
+      "cloneShortName": "COM",
+      "fictionalId": 265,
+      "foundedSource": "https://www.wikidata.org/wiki/Q188656",
+      "id": 430,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Partizan&oldid=1382286698",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Partizan&oldid=1382286698",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Belgradum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

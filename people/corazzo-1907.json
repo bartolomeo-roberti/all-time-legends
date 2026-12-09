@@ -1,0 +1,164 @@
+{
+  "name": { "known": "Corazzo", "given": "Juan Carlos", "family": "Corazzo", "full": "Juan Carlos Corazzo" },
+  "born": "1907",
+  "nationality": "URU",
+  "appearance": {
+    "height": 178,
+    "build": "strong",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Broad-shouldered with a robust physique. Moved with a determined, grounded gait, always looking to impose himself."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1930,
+    "mainClub": "sud-america-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "A combative and physically strong midfielder who excels in breaking up play. Good tackler and capable of dictating the midfield battle.",
+    "careerSummary": "Corazzo began his career at Montevideo Wanderers before moving to Sud América, then Racing Club, and reached his peak as a commanding defender at Independiente in the 1930s, becoming one of the era's finest markers.",
+    "career": [
+      { "season": "1925", "club": "sud-america-1914" },
+      { "season": "1926", "club": "sud-america-1914" },
+      { "season": "1927", "club": "sud-america-1914" },
+      { "season": "1928", "club": "sud-america-1914" },
+      { "season": "1929", "club": "sud-america-1914" },
+      { "season": "1930", "club": "sud-america-1914" },
+      { "season": "1931", "club": "sud-america-1914" },
+      { "season": "1931", "club": "racing-club-1903", "apps": 1, "goals": 0 },
+      { "season": "1931", "club": "independiente-1905", "apps": 17, "goals": 1 },
+      { "season": "1932", "club": "independiente-1905", "apps": 34, "goals": 1 },
+      { "season": "1933", "club": "independiente-1905", "apps": 34, "goals": 1 },
+      { "season": "1934", "club": "independiente-1905", "apps": 38, "goals": 0 },
+      { "season": "1935", "club": "independiente-1905", "apps": 32, "goals": 2 },
+      { "season": "1936", "club": "independiente-1905", "apps": 16, "goals": 0 },
+      { "season": "1937", "club": "independiente-1905", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1928, "to": 1928, "caps": 2, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1710403" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "CZZ",
+      "hairText": "Black, closely cropped",
+      "id": 1280,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Corazzo_(Independiente)_-_El_Gr%C3%A1fico_666.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar"
+        ],
+        "confidence": "medium",
+        "national": [
+          { "apps": 2, "from": 1928, "goals": 0, "rows": 1, "team": "Uruguay", "to": 1928 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "sud-america-1914", "from": 1925, "to": 1931 },
+          { "apps": 1, "club": "racing-club-1903", "from": 1931, "goals": 0, "to": 1931 },
+          { "apps": 191, "club": "independiente-1905", "from": 1931, "goals": 6, "to": 1937 }
+        ]
+      }
+    }
+  }
+}

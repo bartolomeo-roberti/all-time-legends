@@ -1,0 +1,53 @@
+{
+  "name": "La Equidad",
+  "fullName": "Club Deportivo La Equidad Seguros",
+  "shortName": "EQU",
+  "country": "COL",
+  "founded": "1982",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1b5f3d",
+        "pattern": "plain",
+        "trim": "#195d3b",
+        "shorts": "#174145",
+        "socks": "#174145",
+        "description": "dark green; dark teal shorts, dark teal socks"
+      },
+      "away": {
+        "shirt": "#f1f1f1",
+        "pattern": "plain",
+        "trim": "#f0f0f0",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q332668" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bogota Altissima",
+      "cloneShortName": "LTS",
+      "fictionalId": 1801,
+      "foundedSource": "https://www.wikidata.org/wiki/Q332668",
+      "id": 2736,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=La_Equidad&oldid=1379191247",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=La_Equidad&oldid=1379191247",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bogota",
+      "latinCitySource": "la-label"
+    }
+  }
+}

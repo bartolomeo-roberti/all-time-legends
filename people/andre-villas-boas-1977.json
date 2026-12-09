@@ -1,0 +1,47 @@
+{
+  "name": { "known": "André Villas-Boas", "given": "André", "family": "Villas-Boas" },
+  "born": "1977",
+  "nationality": "POR",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "full", "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Académica", "from": 2009, "to": 2010 },
+      { "team": "porto-1893", "from": 2010, "to": 2011 },
+      { "team": "chelsea-1905", "from": 2011, "to": 2012 },
+      { "team": "tottenham-1882", "from": 2012, "to": 2013 },
+      { "team": "fc-zenit-saint-petersburg-1925", "from": 2014, "to": 2016 },
+      { "teamName": "Shanghai SIPG", "from": 2016, "to": 2017 },
+      { "team": "marseille-1899", "from": 2019, "to": 2021 }
+    ],
+    "honours": [
+      { "team": "porto-1893", "competition": "Primeira Liga", "season": "2010/11" },
+      { "team": "porto-1893", "competition": "Supertaça Cândido de Oliveira", "season": "2010/11" },
+      { "team": "porto-1893", "competition": "Taça de Portugal", "season": "2010/11" },
+      { "team": "porto-1893", "competition": "UEFA Europa League", "season": "2010/11" },
+      { "team": "fc-zenit-saint-petersburg-1925", "competition": "Russian Premier League", "season": "2014/15" },
+      { "team": "fc-zenit-saint-petersburg-1925", "competition": "Russian Cup (football)", "season": "2015/16" },
+      { "team": "fc-zenit-saint-petersburg-1925", "competition": "Russian Super Cup", "season": "2015/16" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q212914" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/André_Villas-Boas" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 317,
+        "sources": [
+          { "reference": "Q212914", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/André_Villas-Boas", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles and domestic cups in Portugal and Russia, but no major continental or international success."
+      },
+      "dnaCode": "IAO",
+      "id": 11208,
+      "lookPhotoDate": "2012-02-18",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Villas-Boas-Feb_2012.jpg"
+    }
+  }
+}

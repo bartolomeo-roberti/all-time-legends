@@ -1,0 +1,55 @@
+{
+  "name": { "known": "Reinaldo Merlo", "given": "Reinaldo", "family": "Merlo" },
+  "born": "1950",
+  "nationality": "ARG",
+  "appearance": { "hairStyle": "long", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Los Andes", "from": 1986, "to": 1987 },
+      { "team": "river-plate-1901", "from": 1989, "to": 1990 },
+      { "teamName": "Argentina U20", "from": 1991, "to": 1991 },
+      { "teamName": "Argentina U17", "from": 1993, "to": 1993 },
+      { "teamName": "Bolívar", "from": 1995, "to": 1995 },
+      { "teamName": "Deportes Temuco", "from": 1998, "to": 1998 },
+      { "teamName": "Chacarita Juniors", "from": 1998, "to": 1999 },
+      { "team": "atletico-nacional-1947", "from": 1999, "to": 1999 },
+      { "teamName": "Belgrano", "from": 2000, "to": 2000 },
+      { "team": "racing-club-1903", "from": 2001, "to": 2002 },
+      { "team": "estudiantes-1905", "from": 2004, "to": 2005 },
+      { "team": "river-plate-1901", "from": 2005, "to": 2006 },
+      { "team": "racing-club-1903", "from": 2006, "to": 2007 },
+      { "teamName": "Barcelona SC", "from": 2008, "to": 2008 },
+      { "teamName": "Rosario Central", "from": 2009, "to": 2009 },
+      { "teamName": "Douglas Haig", "from": 2013, "to": 2013 },
+      { "team": "racing-club-1903", "from": 2013, "to": 2014 },
+      { "team": "club-atletico-colon-1905", "from": 2014, "to": 2015 },
+      { "teamName": "Fuerza Amarilla", "from": 2017, "to": 2017 },
+      { "team": "racing-club-1903", "from": 2018, "to": 2019 },
+      { "teamName": "Defensores Unidos", "from": 2021, "to": 2022 }
+    ],
+    "honours": [
+      { "team": "racing-club-1903", "competition": "AFA Liga Profesional de Fútbol", "season": "2001" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2435943" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Reinaldo_Merlo" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 344,
+        "sources": [
+          { "reference": "Q2435943", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Reinaldo_Merlo", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with one Argentine Primera División title (Racing Club, 2001) but no sustained success at the highest level."
+      },
+      "dnaCode": "EAO",
+      "id": 11224,
+      "lookPhotoDate": "1979",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Merlo_river.jpg"
+    }
+  }
+}

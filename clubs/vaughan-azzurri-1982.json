@@ -1,0 +1,50 @@
+{
+  "name": "Vaughan Azzurri",
+  "shortName": "VAU",
+  "country": "CAN",
+  "founded": "1982",
+  "colours": { "primary": "#2e3d7a", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-bend", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#00008b",
+        "pattern": "plain",
+        "trim": "#00008b",
+        "shorts": "#00008b",
+        "socks": "#00008b",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vaughanum Silvestre",
+      "cloneShortName": "VAU",
+      "fictionalId": 1365,
+      "foundedSource": "https://en.wikipedia.org/w/index.php?title=Vaughan_Azzurri&oldid=1352798950",
+      "id": 2243,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vaughan_Azzurri&oldid=1352798950",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vaughan_Azzurri&oldid=1352798950",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shirt", "socks"]
+        }
+      },
+      "latinCity": "Vaughanum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

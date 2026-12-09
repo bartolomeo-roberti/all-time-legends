@@ -1,0 +1,56 @@
+{
+  "name": "US Livorno 1915",
+  "fullName": "Unione Sportiva Livorno 1915",
+  "shortName": "LVR",
+  "country": "ITA",
+  "founded": "1915",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "ancora" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#8d0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark red, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie C1", "season": "2001/02" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q6767" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Labro Salutis",
+      "cloneShortName": "LRO",
+      "fictionalId": 611,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6767",
+      "id": 931,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Livorno_1915&oldid=1383736673",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Livorno_1915&oldid=1383736673",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Labro",
+      "latinCitySource": "la-label"
+    }
+  }
+}

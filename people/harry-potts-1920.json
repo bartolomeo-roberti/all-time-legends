@@ -1,0 +1,36 @@
+{
+  "name": { "known": "Harry Potts", "given": "Harry", "family": "Potts" },
+  "born": "1920",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Shrewsbury Town", "from": 1957, "to": 1958 },
+      { "team": "burnley-f-c-1882", "from": 1958, "to": 1970 },
+      { "team": "blackpool-1887", "from": 1972, "to": 1976 },
+      { "team": "burnley-f-c-1882", "from": 1977, "to": 1979 }
+    ],
+    "honours": [
+      { "team": "burnley-f-c-1882", "competition": "Football League First Division", "season": "1959/60" },
+      { "team": "burnley-f-c-1882", "competition": "Anglo-Scottish Cup", "season": "1978/79" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3783527" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Harry_Potts" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 482,
+        "sources": [
+          { "reference": "Q3783527", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Harry_Potts", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Football League First Division with Burnley and had a long top-division career, including 12 seasons in charge of top-division clubs."
+      },
+      "dnaCode": "HPO",
+      "id": 11312
+    }
+  }
+}

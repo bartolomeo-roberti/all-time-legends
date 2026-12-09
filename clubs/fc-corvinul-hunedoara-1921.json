@@ -1,0 +1,56 @@
+{
+  "name": "FC Corvinul Hunedoara",
+  "shortName": "CUL",
+  "country": "ROU",
+  "founded": "1921",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#87ceeb",
+        "trim": "#f5f5f5",
+        "shorts": "#87ceeb",
+        "socks": "#87ceeb",
+        "description": "white and sky blue vertical stripes; sky blue shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#0000fe",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1979/80" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1135735" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hunnopolis Coriacea",
+      "cloneShortName": "CRC",
+      "fictionalId": 1691,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1135735",
+      "id": 2593,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Corvinul_Hunedoara&oldid=1382444804",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Corvinul_Hunedoara&oldid=1382444804",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hunnopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

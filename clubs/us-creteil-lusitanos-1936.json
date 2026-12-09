@@ -1,0 +1,50 @@
+{
+  "name": "US Créteil-Lusitanos",
+  "fullName": "Union Sportive Créteil-Lusitanos",
+  "shortName": "CRL",
+  "country": "FRA",
+  "founded": "1936",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000dd",
+        "pattern": "plain",
+        "trim": "#debc55",
+        "shorts": "#0000dd",
+        "socks": "#0000dd",
+        "description": "blue, gold trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffdd00",
+        "pattern": "plain",
+        "trim": "#0000d4",
+        "shorts": "#ffdd00",
+        "socks": "#ffdd00",
+        "description": "yellow, blue trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cristolium Fontium",
+      "cloneShortName": "CRI",
+      "fictionalId": 303,
+      "foundedSource": "https://www.wikidata.org/wiki/Q492159",
+      "id": 481,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Union_Sportive_Cr%C3%A9teil_Football&oldid=1370886526",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Union_Sportive_Cr%C3%A9teil_Football&oldid=1370886526",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cristolium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Étoile Sportive du Sahel",
+  "shortName": "SAH",
+  "country": "TUN",
+  "founded": "1925",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0f0f",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ed1c24",
+        "shorts": "#d40000",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hadrumetum Solis",
+      "cloneShortName": "HAD",
+      "fictionalId": 1145,
+      "foundedSource": "https://www.wikidata.org/wiki/Q290540",
+      "id": 2017,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%89toile_Sportive_du_Sahel&oldid=1381902692",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%89toile_Sportive_du_Sahel&oldid=1381902692",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hadrumetum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

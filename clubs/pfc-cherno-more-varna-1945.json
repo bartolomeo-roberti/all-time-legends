@@ -1,0 +1,52 @@
+{
+  "name": "PFC Cherno More Varna",
+  "fullName": "Professional Football Club Cherno More Varna",
+  "shortName": "CHM",
+  "country": "BUL",
+  "founded": "1945",
+  "colours": { "primary": "#efe6d4", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-saltire", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#138016",
+        "trim": "#34b36b",
+        "shorts": "#000000",
+        "socks": "#007711",
+        "description": "white and green hoops, green trim; black shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#87cefa",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#9fcfff",
+        "description": "sky blue and white vertical stripes, white trim; white shorts, light blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Odessus Maris",
+      "cloneShortName": "ODE",
+      "fictionalId": 1148,
+      "foundedSource": "https://www.wikidata.org/wiki/Q290629",
+      "id": 2020,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Cherno_More_Varna&oldid=1384301580",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Cherno_More_Varna&oldid=1384301580",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Odessus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

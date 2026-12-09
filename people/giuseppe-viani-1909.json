@@ -1,0 +1,65 @@
+{
+  "name": { "known": "Giuseppe Viani", "given": "Giuseppe", "family": "Viani" },
+  "born": "1909",
+  "nationality": "ITA",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "width": 5, "pressing": 1, "lineHeight": 1 },
+    "spells": [
+      { "team": "benevento-calcio-1929", "from": 1945, "to": 1946 },
+      { "team": "u-s-salernitana-1919-1919", "from": 1946, "to": 1948 },
+      { "team": "lucchese-1905-1905", "from": 1948, "to": 1949 },
+      { "team": "palermo-1900", "from": 1949, "to": 1951 },
+      { "team": "roma-1927", "from": 1951, "to": 1952 },
+      { "team": "bologna-1909", "from": 1952, "to": 1956 },
+      { "team": "milan-1899", "from": 1956, "to": 1965 },
+      { "team": "hellas-verona-1903", "from": 1958, "to": 1958 },
+      { "team": "ITA", "from": 1960, "to": 1960 },
+      { "team": "bologna-1909", "from": 1968, "to": 1968 },
+      { "teamName": "Siracusa" }
+    ],
+    "honours": [
+      { "team": "u-s-salernitana-1919-1919", "competition": "Serie B", "season": "1947/48" },
+      { "team": "roma-1927", "competition": "Serie B", "season": "1951/52" },
+      { "team": "milan-1899", "competition": "Serie A", "season": "1956/57" },
+      { "team": "milan-1899", "competition": "Serie A", "season": "1958/59" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2517844" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Giuseppe_Viani" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "width",
+            "quote": "Il sistema, detto Vianema in onore dell'allenatore, prevedeva l'assenza dell'attaccante centrale, impiegato come un libero, e una manovra offensiva molto efficace avviata sulle fasce laterali.",
+            "source": "https://it.wikipedia.org/wiki/Giuseppe_Viani"
+          },
+          {
+            "kind": "pressing",
+            "quote": "His team would defend behind the ball and subsequently look to score from counter–attacks.",
+            "source": "https://en.wikipedia.org/wiki/Giuseppe_Viani"
+          },
+          {
+            "kind": "lineHeight",
+            "quote": "His team would defend behind the ball and subsequently look to score from counter–attacks.",
+            "source": "https://en.wikipedia.org/wiki/Giuseppe_Viani"
+          }
+        ],
+        "id": 357,
+        "sources": [
+          { "reference": "Q2517844", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Giuseppe_Viani", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with two Serie A titles at AC Milan and promotions from Serie B with Salernitana and Roma."
+      },
+      "dnaCode": "VII",
+      "id": 11234,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Gipo_viani.jpg"
+    }
+  }
+}

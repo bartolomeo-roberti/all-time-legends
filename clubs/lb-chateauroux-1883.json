@@ -1,0 +1,54 @@
+{
+  "name": "LB Châteauroux",
+  "fullName": "La Berrichonne de Châteauroux",
+  "shortName": "LBC",
+  "country": "FRA",
+  "founded": "1883",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e5001a",
+        "pattern": "stripes",
+        "patternColour": "#00458f",
+        "trim": "#ffffff",
+        "shorts": "#00458f",
+        "socks": "#ec1b00",
+        "description": "red and royal blue vertical stripes, white trim; royal blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#e50000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q845067" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Castrum Radulphi Arduum",
+      "cloneShortName": "ARD",
+      "fictionalId": 228,
+      "foundedSource": "https://www.wikidata.org/wiki/Q845067",
+      "id": 382,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=LB_Ch%C3%A2teauroux&oldid=1362983814",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=LB_Ch%C3%A2teauroux&oldid=1362983814",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Castrum Radulphi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

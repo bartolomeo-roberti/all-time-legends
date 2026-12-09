@@ -1,0 +1,67 @@
+{
+  "name": { "known": "Rui Borges", "given": "Rui", "family": "Borges" },
+  "born": "1981",
+  "nationality": "POR",
+  "appearance": { "hairStyle": "crop", "beardStyle": "full", "skinTone": "light" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 0, "reading": 0, "developing": 0, "motivating": 2 },
+    "spells": [
+      { "teamName": "Mirandela", "from": 2017, "to": 2019 },
+      { "teamName": "Académico de Viseu", "from": 2019, "to": 2020 },
+      { "teamName": "Académica", "from": 2020, "to": 2021 },
+      { "teamName": "Nacional", "from": 2021, "to": 2022 },
+      { "teamName": "Vilafranquense", "from": 2022, "to": 2023 },
+      { "teamName": "Mafra", "from": 2023, "to": 2023 },
+      { "teamName": "Moreirense", "from": 2023, "to": 2024 },
+      { "team": "vitoria-s-c-1922", "from": 2024, "to": 2024 },
+      { "team": "sporting-cp-1906", "from": 2024, "to": 2026 }
+    ],
+    "honours": [
+      { "team": "sporting-cp-1906", "competition": "Primeira Liga", "season": "2024/25" },
+      { "team": "sporting-cp-1906", "competition": "Taça de Portugal", "season": "2024/25" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q121147850" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Rui_Borges" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His Sporting team set a club record of 17 consecutive home wins in one campaign, which points to a well-organized side with strong control.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He turned Sporting’s season around after taking over in December 2024 and guided them to the title, but his record does not show enough long-term elite in-game adaptation to rate him among the very best.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He did not become known for producing elite academy breakthroughs, though his Sporting side gave trust to young players like Salvador Blopa and Rafael Nel in 2026.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He delivered Sporting’s 2024–25 league-and-cup double after arriving midseason, showing strong ability to lift a squad and generate winning momentum.",
+            "source": "editor"
+          }
+        ],
+        "id": 200,
+        "sources": [
+          { "reference": "Q121147850", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Rui_Borges", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Primeira Liga and Taça de Portugal with Sporting CP in his first season in charge of a top-division club."
+      },
+      "dnaCode": "RUS",
+      "id": 11133,
+      "lookPhotoDate": "2025-01-02",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:RuiBorges1.png"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Csepel SC",
+  "fullName": "Csepel Sport Club",
+  "shortName": "CSL",
+  "country": "HUN",
+  "founded": "1912",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0e22e9",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#0e22e9",
+        "shorts": "#0e22e9",
+        "socks": "#ea0c0c",
+        "description": "blue and red vertical stripes; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Budapestinum Fabrorum",
+      "cloneShortName": "BBJ",
+      "fictionalId": 803,
+      "foundedSource": "https://www.wikidata.org/wiki/Q871743",
+      "id": 1222,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Csepel_SC&oldid=1384782687",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Csepel_SC&oldid=1384782687",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Budapestinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

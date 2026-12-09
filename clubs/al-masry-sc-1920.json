@@ -1,0 +1,60 @@
+{
+  "name": "Al Masry SC",
+  "fullName": "Al Masry Sporting Club",
+  "shortName": "MAS",
+  "country": "EGY",
+  "founded": "1920",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00924f",
+        "pattern": "plain",
+        "trim": "#008a4b",
+        "shorts": "#00924f",
+        "socks": "#00924f",
+        "description": "green; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ededed",
+        "pattern": "plain",
+        "trim": "#f6f6f6",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Canal Zone League", "season": "1931/32" },
+    { "competition": "Canal Zone League", "season": "1932/33" },
+    { "competition": "Sultan Hussein Cup", "season": "1933" },
+    { "competition": "Canal Zone League", "season": "1933/34" },
+    { "competition": "Sultan Hussein Cup", "season": "1934" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q286490" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Portsaidum Canopicum",
+      "cloneShortName": "PBA",
+      "fictionalId": 701,
+      "foundedSource": "https://www.wikidata.org/wiki/Q286490",
+      "id": 1060,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Masry_SC&oldid=1383488251",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Masry_SC&oldid=1383488251",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Portsaidum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

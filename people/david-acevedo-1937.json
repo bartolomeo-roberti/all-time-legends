@@ -1,0 +1,162 @@
+{
+  "name": { "known": "David Acevedo", "given": "David", "family": "Acevedo", "full": "David Acevedo" },
+  "born": "1937",
+  "nationality": "ARG",
+  "appearance": {
+    "height": 178,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1960,
+    "mainClub": "independiente-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Defender known for his tough marking and resilience; a reliable presence in Argentine football during the 1960s.",
+    "careerSummary": "Emerged at Independiente; defensive leader in 1960; Copa Libertadores winner.",
+    "career": [
+      { "season": "1956", "club": "independiente-1905" },
+      { "season": "1957", "club": "independiente-1905" },
+      { "season": "1958", "club": "independiente-1905" },
+      { "season": "1959", "club": "independiente-1905" },
+      { "season": "1960", "club": "independiente-1905" },
+      { "season": "1961", "club": "independiente-1905" },
+      { "season": "1962", "club": "independiente-1905" },
+      { "season": "1963", "club": "independiente-1905" },
+      { "season": "1964", "club": "independiente-1905" },
+      { "season": "1965", "club": "independiente-1905" },
+      { "season": "1966", "club": "independiente-1905" },
+      { "season": "1967", "club": "independiente-1905" },
+      { "season": "1968", "club": "independiente-1905" },
+      { "season": "1969", "club": "club-atletico-banfield-1896" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1967, "to": 1967 }
+    ],
+    "honours": [
+      { "team": "independiente-1905", "competition": "AFA Liga Profesional de Fútbol", "season": "1960" },
+      { "team": "independiente-1905", "competition": "AFA Liga Profesional de Fútbol", "season": "1963" },
+      { "team": "independiente-1905", "competition": "Copa Libertadores", "season": "1964" },
+      { "team": "independiente-1905", "competition": "Copa Libertadores", "season": "1965" },
+      { "team": "independiente-1905", "competition": "AFA Liga Profesional de Fútbol", "season": "1967" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q974664" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "DCV",
+      "id": 10720,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:David_Acevedo_(Independiente)_-_El_Gr%C3%A1fico_2019.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 5, "from": 1967, "goals": 0, "rows": 1, "team": "Argentina", "to": 1967 }
+        ],
+        "palmares": [
+          { "competition": "Copa Libertadores", "count": 2 },
+          { "competition": "Argentine Primera División", "count": 3 }
+        ],
+        "stays": [
+          { "apps": 229, "club": "independiente-1905", "from": 1956, "goals": 4, "to": 1968 },
+          { "apps": 19, "club": "club-atletico-banfield-1896", "from": 1969, "goals": 0, "to": 1969 }
+        ]
+      }
+    }
+  }
+}

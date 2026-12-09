@@ -1,0 +1,50 @@
+{
+  "name": "Ludwigsfelder FC",
+  "fullName": "Ludwigsfelder Fußball Club",
+  "shortName": "LDW",
+  "country": "GER",
+  "founded": "1996",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#3cb371",
+        "socks": "#3cb371",
+        "description": "yellow; green shorts, green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ludvigsfelda Viatorum",
+      "cloneShortName": "VAT",
+      "fictionalId": 1352,
+      "foundedSource": "https://www.wikidata.org/wiki/Q479301",
+      "id": 2229,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ludwigsfelder_FC&oldid=1288662109",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ludwigsfelder_FC&oldid=1288662109",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ludvigsfelda",
+      "latinCitySource": "latinized"
+    }
+  }
+}

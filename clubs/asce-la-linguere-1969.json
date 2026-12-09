@@ -1,0 +1,50 @@
+{
+  "name": "ASCE La Linguère",
+  "fullName": "Association Sportive et Culturelle Espoir de La Linguère",
+  "shortName": "ASL",
+  "country": "SEN",
+  "founded": "1969",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#008000",
+        "description": "green, white trim; white shorts, green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Saintlouisum Lacustre",
+      "cloneShortName": "SBU",
+      "fictionalId": 886,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2189940",
+      "id": 1663,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ASCE_La_Lingu%C3%A8re&oldid=1382837712",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ASCE_La_Lingu%C3%A8re&oldid=1382837712",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Saintlouisum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

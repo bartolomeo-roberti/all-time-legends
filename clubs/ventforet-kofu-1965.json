@@ -1,0 +1,49 @@
+{
+  "name": "Ventforet Kofu",
+  "shortName": "KOF",
+  "country": "JPN",
+  "founded": "1965",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend-sinister", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000044",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000dc",
+        "socks": "#0000dc",
+        "description": "navy, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cofum Ventorum",
+      "cloneShortName": "COF",
+      "fictionalId": 227,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1061696",
+      "id": 381,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ventforet_Kofu&oldid=1384748254",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ventforet_Kofu&oldid=1384748254",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cofum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

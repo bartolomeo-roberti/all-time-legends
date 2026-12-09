@@ -1,0 +1,81 @@
+{
+  "name": { "known": "George Graham", "given": "George", "family": "Graham" },
+  "born": "1944",
+  "nationality": "SCO",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 175,
+    "formation": "4-4-2",
+    "otherFormations": ["5-3-2"],
+    "characteristics": { "discipline": 2, "reading": 0, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "team": "millwall-1885", "from": 1982, "to": 1986 },
+      { "team": "arsenal-1886", "from": 1986, "to": 1995 },
+      { "team": "leeds-1919", "from": 1996, "to": 1998 },
+      { "team": "tottenham-1882", "from": 1998, "to": 2001 }
+    ],
+    "honours": [
+      { "team": "millwall-1885", "competition": "Football League Group Cup", "season": "1982/83" },
+      { "team": "arsenal-1886", "competition": "EFL Cup", "season": "1986/87" },
+      { "team": "arsenal-1886", "competition": "Football League Centenary Trophy", "season": "1988" },
+      { "team": "arsenal-1886", "competition": "Football League First Division", "season": "1988/89" },
+      { "team": "arsenal-1886", "competition": "Football League First Division", "season": "1990/91" },
+      { "team": "arsenal-1886", "competition": "FA Community Shield", "season": "1991/92" },
+      { "team": "arsenal-1886", "competition": "EFL Cup", "season": "1992/93" },
+      { "team": "arsenal-1886", "competition": "FA Cup", "season": "1992/93" },
+      { "team": "arsenal-1886", "competition": "UEFA Cup Winners' Cup", "season": "1993/94" },
+      { "team": "tottenham-1882", "competition": "EFL Cup", "season": "1998/99" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q313763" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/George_Graham" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "He also imposed much stricter discipline than his predecessors, both in the dressing room and on the pitch and told the team he expected them to be dressed in club blazers on match day.",
+            "source": "https://en.wikipedia.org/wiki/George_Graham"
+          },
+          {
+            "kind": "reading",
+            "quote": "The clearest sign of his in-game management was the highly drilled, opponent-specific offside trap and defensive structure that powered Arsenal’s 1991 title run, but he is not chiefly remembered for wide-ranging tactical improvisation during matches.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He helped bring through Alan Miller into the first-team squad at Arsenal after the 1988 FA Youth Cup win, but his greatest successes came from established defenders and signings rather than a conveyor belt of elite youth talent.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won two First Division titles, two League Cups and the 1994 Cup Winners' Cup with Arsenal, showing a strong winning mentality over a long, highly successful reign.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "The 4-4-2 that he had used almost exclusively was switched to a 5-3-2 utilising David O’Leary as a third central defender alongside Bould and Adams.",
+        "formationSource": "https://goonerholic.com/2012/10/1989-remembered/",
+        "id": 128,
+        "otherFormations": [
+          {
+            "formation": "5-3-2",
+            "quote": "The 4-4-2 that he had used almost exclusively was switched to a 5-3-2 utilising David O’Leary as a third central defender alongside Bould and Adams.",
+            "source": "https://goonerholic.com/2012/10/1989-remembered/"
+          }
+        ],
+        "sources": [
+          { "reference": "Q313763", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/George_Graham", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two First Division titles, an FA Cup, two League Cups, and a European Cup Winners' Cup with Arsenal, along with a League Cup at Tottenham Hotspur, marking a successful top-division career."
+      },
+      "dnaCode": "GGG",
+      "id": 11087,
+      "lookPhotoDate": "1970-04-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:George_Graham_(1970).png"
+    }
+  }
+}

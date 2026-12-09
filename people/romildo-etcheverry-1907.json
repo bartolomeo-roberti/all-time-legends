@@ -1,0 +1,138 @@
+{
+  "name": {
+    "known": "Romildo Etcheverry",
+    "given": "Romildo",
+    "family": "Etcheverry",
+    "full": "Romildo Jorge Etcheverry"
+  },
+  "born": "1907",
+  "nationality": "PAR",
+  "appearance": {
+    "height": 175,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "A wiry and agile frame, he looked quick on his feet. His posture was often slightly hunched, ready to spring into action, and his gait was nimble."
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CDF", "level": 2 },
+      { "position": "CMF", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1934,
+    "mainClub": "boca-juniors-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 232,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 175,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "playingStyle": "A versatile and energetic Paraguayan who operated effectively as both defensive midfielder and centre-back, combining South American flair with the organisational discipline demanded by Argentine top-flight football. Comfortable in possession, strong in the tackle and capable of ",
+    "careerSummary": "Developed at Club Rubio Ñu and Olimpia in Asunción before transferring to Boca Juniors in Buenos Aires, where he won the 1934 Argentine First Division championship. Represented Paraguay in the inaugural 1930 FIFA World Cup in Uruguay. His career arc — from Asunción to one of Sout",
+    "career": [
+      { "season": "1933", "club": "boca-juniors-1905", "apps": 22, "goals": 0 },
+      { "season": "1934", "club": "boca-juniors-1905", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1929, "to": 1929 },
+      { "team": "PAR", "from": 1930, "to": 1930 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2697456" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ETH",
+      "hairText": "Dark, short, slightly tousled",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 590,
+      "player": {
+        "careerSources": ["sonar", "sonar"],
+        "confidence": "medium",
+        "national": [
+          { "apps": 3, "from": 1929, "goals": 0, "rows": 2, "team": "Paraguay", "to": 1930 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 25, "club": "boca-juniors-1905", "from": 1933, "goals": 0, "to": 1934 },
+          { "club": "olimpia-1902" }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": { "known": "Illés Spitz", "given": "Illés", "family": "Spitz" },
+  "born": "1902",
+  "nationality": "HUN",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "hajduk-split-1911", "from": 1937, "to": 1939 },
+      { "teamName": "Građanski Skopje", "from": 1939, "to": 1946 },
+      { "teamName": "SR Macedonia", "from": 1946, "to": 1946 },
+      { "team": "fk-partizan-1945", "from": 1946, "to": 1951 },
+      { "team": "fk-partizan-1945", "from": 1953, "to": 1953 },
+      { "team": "fk-partizan-1945", "from": 1954, "to": 1955 },
+      { "team": "fk-radnicki-beograd-1920", "from": 1955, "to": 1957 },
+      { "team": "fk-partizan-1945", "from": 1958, "to": 1960 },
+      { "teamName": "Vardar (technical director)", "from": 1960, "to": 1961 }
+    ],
+    "honours": [
+      { "team": "fk-partizan-1945", "competition": "Yugoslav First League", "season": "1946/47" },
+      { "team": "fk-partizan-1945", "competition": "Yugoslav Cup", "season": "1947" },
+      { "team": "fk-partizan-1945", "competition": "Yugoslav First League", "season": "1948/49" },
+      { "team": "fk-partizan-1945", "competition": "Yugoslav Cup", "season": "1954" },
+      { "team": "fk-partizan-1945", "competition": "Yugoslav Cup", "season": "1960/61" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q261514" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Illés_Spitz" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 372,
+        "sources": [
+          { "reference": "Q261514", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Illés_Spitz", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple Yugoslav First League titles and Yugoslav Cup wins with Partizan."
+      },
+      "dnaCode": "ISP",
+      "id": 11244,
+      "lookPhotoDate": "1925",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Spitz_1925.jpg"
+    }
+  }
+}

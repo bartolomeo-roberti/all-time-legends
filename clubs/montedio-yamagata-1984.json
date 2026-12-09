@@ -1,0 +1,49 @@
+{
+  "name": "Montedio Yamagata",
+  "shortName": "YAM",
+  "country": "JPN",
+  "founded": "1984",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000cd",
+        "socks": "#0000cd",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tendoshium Silentii",
+      "cloneShortName": "TEN",
+      "fictionalId": 350,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1045524",
+      "id": 556,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Montedio_Yamagata&oldid=1382386830",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Montedio_Yamagata&oldid=1382386830",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tendoshium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

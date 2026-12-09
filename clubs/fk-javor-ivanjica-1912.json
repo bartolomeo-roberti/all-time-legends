@@ -1,0 +1,50 @@
+{
+  "name": "FK Javor Ivanjica",
+  "fullName": "Fudbalski Klub Javor Ivanjica",
+  "shortName": "IVA",
+  "country": "SRB",
+  "founded": "1912",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#63348d",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, purple trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ivaniica Florum",
+      "cloneShortName": "VNC",
+      "fictionalId": 1386,
+      "foundedSource": "https://www.wikidata.org/wiki/Q218724",
+      "id": 2264,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Javor_Ivanjica&oldid=1378712978",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Javor_Ivanjica&oldid=1378712978",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ivaniica",
+      "latinCitySource": "latinized"
+    }
+  }
+}

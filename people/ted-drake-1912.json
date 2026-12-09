@@ -1,0 +1,46 @@
+{
+  "name": { "known": "Ted Drake", "given": "Ted", "family": "Drake" },
+  "born": "1912",
+  "nationality": "ENG",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": 1 },
+    "spells": [
+      { "teamName": "Hendon", "from": 1946, "to": 1947 },
+      { "team": "reading-f-c-1871", "from": 1947, "to": 1952 },
+      { "team": "chelsea-1905", "from": 1952, "to": 1961 }
+    ],
+    "honours": [
+      { "team": "chelsea-1905", "competition": "Football League First Division", "season": "1954/55" },
+      { "team": "chelsea-1905", "competition": "FA Community Shield", "season": "1955/56" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q319355" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ted_Drake" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "He introduced scouting reports and a new, tougher, training regime based on ballwork, a rare practice in English football at the time.",
+            "source": "https://en.wikipedia.org/wiki/Ted_Drake"
+          }
+        ],
+        "id": 434,
+        "sources": [
+          { "reference": "Q319355", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ted_Drake", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Football League First Division with Chelsea and had a long top-division career, but with limited other major honours."
+      },
+      "dnaCode": "TEE",
+      "id": 11280,
+      "lookPhotoDate": "1939",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Ted_Drake_crop_(Tolnai_Vil%C3%A1glapja,_1939).jpg"
+    }
+  }
+}

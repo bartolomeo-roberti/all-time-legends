@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Mario Carrillo", "given": "Mario", "family": "Carrillo" },
+  "born": "1956",
+  "nationality": "MEX",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "puebla-f-c-1944", "from": 1999, "to": 2001 },
+      { "team": "club-america-1916", "from": 2002, "to": 2002 },
+      { "team": "puebla-f-c-1944", "from": 2003, "to": 2003 },
+      { "team": "cruz-azul-1927", "from": 2003, "to": 2003 },
+      { "team": "club-america-1916", "from": 2004, "to": 2005 },
+      { "team": "tigres-uanl-1960", "from": 2006, "to": 2007 },
+      { "team": "puebla-f-c-1944", "from": 2008, "to": 2008 },
+      { "team": "pumas-unam-1954", "from": 2012, "to": 2012 }
+    ],
+    "honours": [
+      { "team": "club-america-1916", "competition": "Liga MX", "season": "2005" },
+      { "team": "club-america-1916", "competition": "Campeón de Campeones", "season": "2005/06" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q524655" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Mario_Carrillo" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 569,
+        "sources": [
+          { "reference": "Q524655", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Mario_Carrillo", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Mexico with one league title (2005 with Club América) but no other major honours."
+      },
+      "dnaCode": "IOI",
+      "id": 11373
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Libiih", "given": "Thomas", "family": "Libiih", "full": "Thomas Libiih" },
+  "born": "1967",
+  "nationality": "CMR",
+  "appearance": {
+    "height": 177,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1995,
+    "mainClub": "ohod-club-1936",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CMF known for creative dribbling; 1990s Cameroon playmaker.",
+    "careerSummary": "Emerged at Canon Yaoundé; midfield maestro at Tonnerre Yaoundé (1985-90); retired as a Cameroonian icon.",
+    "career": [
+      { "season": "1990/91", "club": "tonnerre-yaounde-1974" },
+      { "season": "1994/95", "club": "ohod-club-1936" },
+      { "season": "2001", "clubName": "Liga Deportiva Universitaria de Portoviejo" }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 1989, "to": 1989 },
+      { "team": "CMR", "from": 1990, "to": 1990 },
+      { "team": "CMR", "from": 1991, "to": 1991 },
+      { "team": "CMR", "from": 1992, "to": 1992 },
+      { "team": "CMR", "from": 1993, "to": 1993 },
+      { "team": "CMR", "from": 1994, "to": 1994 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2439687" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "LIH",
+      "id": 7561,
+      "player": {
+        "careerSources": ["period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "from": 1989, "rows": 6, "team": "Cameroon", "to": 1994 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "tonnerre-yaounde-1974", "from": 1990, "to": 1991 },
+          { "club": "ohod-club-1936", "from": 1994, "to": 1995 },
+          { "clubName": "Liga Deportiva Universitaria de Portoviejo", "from": 2001, "to": 2001 }
+        ]
+      }
+    }
+  }
+}

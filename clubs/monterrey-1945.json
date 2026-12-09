@@ -1,0 +1,69 @@
+{
+  "name": "Monterrey",
+  "fullName": "Club de Fútbol Monterrey",
+  "shortName": "MNT",
+  "country": "MEX",
+  "founded": "1945",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000040",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#000047",
+        "shorts": "#000040",
+        "socks": "#ff0000",
+        "description": "navy and white vertical stripes; navy shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#000040",
+        "socks": "#ffffff",
+        "description": "white, navy trim; navy shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "CONCACAF Cup Winners Cup", "season": "1993" },
+    { "competition": "Liga MX", "season": "2003" },
+    { "competition": "Liga MX", "season": "2009" },
+    { "competition": "InterLiga", "season": "2010" },
+    { "competition": "Liga MX", "season": "2010" },
+    { "competition": "CONCACAF Champions Cup", "season": "2010/11" },
+    { "competition": "CONCACAF Champions Cup", "season": "2011/12" },
+    { "competition": "CONCACAF Champions Cup", "season": "2012/13" },
+    { "competition": "Copa MX", "season": "2017" },
+    { "competition": "CONCACAF Champions Cup", "season": "2019" },
+    { "competition": "Liga MX", "season": "2019" },
+    { "competition": "Copa MX", "season": "2020" },
+    { "competition": "CONCACAF Champions Cup", "season": "2021" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q768253" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Monterreia Fontis",
+      "cloneShortName": "FNI",
+      "fictionalId": 735,
+      "foundedSource": "https://www.wikidata.org/wiki/Q768253",
+      "id": 1113,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.F._Monterrey&oldid=1384287413",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.F._Monterrey&oldid=1384287413",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Monterreia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

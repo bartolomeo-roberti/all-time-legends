@@ -1,0 +1,65 @@
+{
+  "name": "Urawa Red Diamonds",
+  "shortName": "URD",
+  "country": "JPN",
+  "founded": "1950",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "red, black trim; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#d3d3d3",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; black shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "J.League Cup", "season": "2003" },
+    { "competition": "J1 League", "season": "2004" },
+    { "competition": "Emperor's Cup", "season": "2005" },
+    { "competition": "Emperor's Cup", "season": "2006" },
+    { "competition": "J1 League", "season": "2006" },
+    { "competition": "Japanese Super Cup", "season": "2006" },
+    { "competition": "AFC Champions League Elite", "season": "2007" },
+    { "competition": "J.League Cup", "season": "2016" },
+    { "competition": "AFC Champions League Elite", "season": "2017" },
+    { "competition": "J.League Cup / Copa Sudamericana Championship", "season": "2017" },
+    { "competition": "Emperor's Cup", "season": "2018" },
+    { "competition": "Emperor's Cup", "season": "2021" },
+    { "competition": "AFC Champions League Elite", "season": "2022" },
+    { "competition": "Japanese Super Cup", "season": "2022" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Saitama Floralis",
+      "cloneShortName": "FLR",
+      "fictionalId": 78,
+      "foundedSource": "https://www.wikidata.org/wiki/Q218883",
+      "id": 157,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Urawa_Red_Diamonds&oldid=1383992540",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Urawa_Red_Diamonds&oldid=1383992540",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Saitama",
+      "latinCitySource": "la-label"
+    }
+  }
+}

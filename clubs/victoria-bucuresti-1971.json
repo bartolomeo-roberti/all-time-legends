@@ -1,0 +1,50 @@
+{
+  "name": "Victoria București",
+  "fullName": "Clubul Sportiv Victoria București",
+  "shortName": "VIC",
+  "country": "ROU",
+  "founded": "1971",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bucaresta Palustris",
+      "cloneShortName": "PLS",
+      "fictionalId": 801,
+      "foundedSource": "https://www.wikidata.org/wiki/Q298498",
+      "id": 1219,
+      "kits": {
+        "away": {
+          "source": "https://ro.wikipedia.org/w/index.php?title=Victoria_Bucure%C8%99ti&oldid=17813341",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ro.wikipedia.org/w/index.php?title=Victoria_Bucure%C8%99ti&oldid=17813341",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bucaresta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

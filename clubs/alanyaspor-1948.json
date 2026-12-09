@@ -1,0 +1,50 @@
+{
+  "name": "Alanyaspor",
+  "fullName": "Aytemiz Alanyaspor",
+  "shortName": "LNY",
+  "country": "TUR",
+  "founded": "1948",
+  "colours": { "primary": "#ec7820", "secondary": "#50b04a" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#df671e",
+        "pattern": "plain",
+        "trim": "#1f8633",
+        "shorts": "#1f8633",
+        "socks": "#e67019",
+        "description": "orange, green trim; green shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#fcfcfc",
+        "pattern": "plain",
+        "trim": "#eb6027",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, orange trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Coracesium Rupis",
+      "cloneShortName": "CBA",
+      "fictionalId": 938,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1636019",
+      "id": 1757,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alanyaspor&oldid=1380404687",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alanyaspor&oldid=1380404687",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Coracesium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

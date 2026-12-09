@@ -1,0 +1,52 @@
+{
+  "name": "FK Teplice",
+  "shortName": "TEP",
+  "country": "CZE",
+  "founded": "1945",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdd00",
+        "pattern": "plain",
+        "trim": "#0033ff",
+        "shorts": "#0033ff",
+        "socks": "#ffffff",
+        "description": "yellow, blue trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#0a0a0a",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czech Cup", "season": "2002/03" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Toplicium Fontium",
+      "cloneShortName": "TOP",
+      "fictionalId": 1053,
+      "foundedSource": "https://www.wikidata.org/wiki/Q738886",
+      "id": 1918,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Teplice&oldid=1375676796",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Teplice&oldid=1375676796",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Toplicium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

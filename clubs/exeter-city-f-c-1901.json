@@ -1,0 +1,51 @@
+{
+  "name": "Exeter City F.C.",
+  "fullName": "Exeter City Football Club",
+  "shortName": "ECF",
+  "country": "ENG",
+  "founded": "1901",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "stripes",
+        "patternColour": "#f89090",
+        "trim": "#fafafa",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "red and pink vertical stripes, white trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#9edbec",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#9edbec",
+        "socks": "#9edbec",
+        "description": "light blue, white trim; light blue shorts, light blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Exonia Fluvialis",
+      "cloneShortName": "EXO",
+      "fictionalId": 393,
+      "foundedSource": "https://www.wikidata.org/wiki/Q48939",
+      "id": 615,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Exeter_City_F.C.&oldid=1381892650",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Exeter_City_F.C.&oldid=1381892650",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Exonia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

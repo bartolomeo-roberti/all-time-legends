@@ -1,0 +1,62 @@
+{
+  "name": "Sydney FC",
+  "fullName": "Sydney Football Club",
+  "shortName": "SYY",
+  "country": "AUS",
+  "founded": "2004",
+  "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#87ceeb",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#1c2a47",
+        "socks": "#87ceeb",
+        "description": "sky blue, navy trim; navy shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#f6f6f7",
+        "pattern": "stripes",
+        "patternColour": "#cccccc",
+        "trim": "#f6f6f7",
+        "shorts": "#f2f3f2",
+        "socks": "#ffffff",
+        "description": "white and light grey vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "A-League Men", "season": "2005/06" },
+    { "competition": "A-League Men", "season": "2009/10" },
+    { "competition": "List of A-League Men seasons", "season": "2010" },
+    { "competition": "List of A-League Men honours", "season": "2016/17" },
+    { "competition": "Australia Cup", "season": "2017" },
+    { "competition": "List of A-League Men honours", "season": "2017/18" },
+    { "competition": "List of A-League Men honours", "season": "2018/19" },
+    { "competition": "List of A-League Men honours", "season": "2019/20" },
+    { "competition": "Australia Cup", "season": "2023" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sydneium Luminosum",
+      "cloneShortName": "LUM",
+      "fictionalId": 1381,
+      "foundedSource": "https://www.wikidata.org/wiki/Q330143",
+      "id": 2259,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sydney_FC&oldid=1384251146",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sydney_FC&oldid=1384251146",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sydneium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

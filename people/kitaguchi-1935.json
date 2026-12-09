@@ -1,0 +1,153 @@
+{
+  "name": { "known": "Kitaguchi", "given": "Akira", "family": "Kitaguchi", "full": "Akira Kitaguchi" },
+  "born": "1935",
+  "nationality": "JPN",
+  "appearance": {
+    "height": 176,
+    "build": "strong",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "A solid, muscular frame that provided a strong presence in the box. He moves with a determined gait, often looking to hold up the ball and bring others into play."
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1961,
+    "mainClub": "urawa-red-diamonds-1950",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "A strong centre-forward excelling in the air and finishing. He uses his power and positioning to beat defenders, scoring from crosses and set pieces.",
+    "careerSummary": "Kitaguchi emerged as a reliable striker in the late 1950s, becoming a key goalscorer for Urawa Red Diamonds. His peak years saw him represent Japan, though international trophies eluded him.",
+    "career": [
+      { "season": "1957", "club": "urawa-red-diamonds-1950" },
+      { "season": "1958", "club": "urawa-red-diamonds-1950" },
+      { "season": "1959", "club": "urawa-red-diamonds-1950" },
+      { "season": "1960", "club": "urawa-red-diamonds-1950" },
+      { "season": "1961", "club": "urawa-red-diamonds-1950" },
+      { "season": "1962", "club": "urawa-red-diamonds-1950" },
+      { "season": "1963", "club": "urawa-red-diamonds-1950" },
+      { "season": "1964", "club": "urawa-red-diamonds-1950" },
+      { "season": "1965", "club": "urawa-red-diamonds-1950", "goals": 0 },
+      { "season": "1966", "club": "urawa-red-diamonds-1950", "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 1958, "to": 1958, "caps": 3, "goals": 1 },
+      { "team": "JPN", "from": 1959, "to": 1959, "caps": 7, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q418769" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "KTG",
+      "hairText": "Dark, short, slightly receding",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 2377,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "table",
+          "table"
+        ],
+        "confidence": "medium",
+        "national": [
+          { "apps": 10, "from": 1958, "goals": 1, "rows": 2, "team": "Japan", "to": 1959 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 4, "club": "urawa-red-diamonds-1950", "from": 1957, "goals": 0, "to": 1966 }
+        ]
+      }
+    }
+  }
+}

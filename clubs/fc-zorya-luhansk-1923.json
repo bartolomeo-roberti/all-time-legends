@@ -1,0 +1,58 @@
+{
+  "name": "FC Zorya Luhansk",
+  "fullName": "Football Club Zorya Luhansk",
+  "shortName": "ZOR",
+  "country": "UKR",
+  "founded": "1923",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#cfcfcf",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "light grey and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#646464",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark grey and black vertical stripes, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Soviet Top League", "season": "1972" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q754307" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pratalia Camporum",
+      "cloneShortName": "PRA",
+      "fictionalId": 564,
+      "foundedSource": "https://www.wikidata.org/wiki/Q754307",
+      "id": 857,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Zorya_Luhansk&oldid=1380622203",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Zorya_Luhansk&oldid=1380622203",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pratalia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "name": {
+    "known": "Rosendo Hernández",
+    "given": "Rosendo",
+    "family": "Hernández",
+    "full": "Rosendo Hernández González"
+  },
+  "born": "1922",
+  "nationality": "ESP",
+  "appearance": { "height": 178, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1946,
+    "mainClub": "rcd-espanyol-de-barcelona-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CFW known for dribbling and creativity; 1940s Spanish flair player.",
+    "careerSummary": "Emerged at Real Madrid; prolific at Atlético Madrid (1945-50); post-war Spanish football icon.",
+    "career": [
+      { "season": "1942/43", "clubName": "Cultural y Deportiva Leonesa" },
+      { "season": "1943/44", "club": "atletico-madrid-1903", "apps": 0, "goals": 0 },
+      { "season": "1944/45", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1945/46", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1946/47", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1947/48", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1948/49", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1949/50", "club": "rcd-espanyol-de-barcelona-1900" },
+      { "season": "1950/51", "club": "zaragoza-1932" },
+      { "season": "1951/52", "club": "zaragoza-1932" },
+      { "season": "1952/53", "club": "ud-las-palmas-1949" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1949, "to": 1949 },
+      { "team": "ESP", "from": 1950, "to": 1950 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q726846" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "RHZ",
+      "id": 8657,
+      "player": {
+        "careerSources": [
+          "period",
+          "sonar",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 4, "from": 1949, "goals": 0, "rows": 2, "team": "Spain", "to": 1950 },
+          { "rows": 0, "team": "Catalonia" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Cultural y Deportiva Leonesa", "from": 1942, "to": 1943 },
+          { "apps": 0, "club": "atletico-madrid-1903", "from": 1943, "goals": 0, "to": 1944 },
+          { "apps": 129, "club": "rcd-espanyol-de-barcelona-1900", "from": 1944, "goals": 52, "to": 1950 },
+          { "apps": 43, "club": "zaragoza-1932", "from": 1950, "goals": 22, "to": 1952 },
+          { "apps": 19, "club": "ud-las-palmas-1949", "from": 1952, "goals": 7, "to": 1953 },
+          { "club": "real-betis-1907" }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Molde FK",
+  "fullName": "Molde Fotballklubb",
+  "shortName": "MOL",
+  "country": "NOR",
+  "founded": "1911",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000dd",
+        "pattern": "plain",
+        "trim": "#0000dd",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000d3",
+        "shorts": "#87ceeb",
+        "socks": "#87ceeb",
+        "description": "white, blue trim; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Norwegian Football Cup", "season": "1994" },
+    { "competition": "Norwegian Football Cup", "season": "2005" },
+    { "competition": "Norwegian First Division", "season": "2007" },
+    { "competition": "Eliteserien", "season": "2011" },
+    { "competition": "Eliteserien", "season": "2012" },
+    { "competition": "Norwegian Football Cup", "season": "2013" },
+    { "competition": "Eliteserien", "season": "2014" },
+    { "competition": "Norwegian Football Cup", "season": "2014" },
+    { "competition": "Eliteserien", "season": "2019" },
+    { "competition": "Norwegian Football Cup", "season": "2021" },
+    { "competition": "Eliteserien", "season": "2022" },
+    { "competition": "Norwegian Football Cup", "season": "2022" },
+    { "competition": "Norwegian Football Cup", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q208552" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Molda Tranquilla",
+      "cloneShortName": "TLA",
+      "fictionalId": 517,
+      "foundedSource": "https://www.wikidata.org/wiki/Q208552",
+      "id": 788,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Molde_FK&oldid=1383214796",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Molde_FK&oldid=1383214796",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Molda",
+      "latinCitySource": "latinized"
+    }
+  }
+}

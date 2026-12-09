@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Szőke", "given": "István", "family": "Szőke", "full": "István Szőke" },
+  "born": "1947",
+  "nationality": "HUN",
+  "appearance": { "height": 173, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1975,
+    "mainClub": "ferencvarosi-tc-1899",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Technically gifted midfielder known for vision and passing range; part of Hungary's post-Mighty Magyars era in 1960s.",
+    "careerSummary": "Emerged at Újpest FC; creative force at Ferencvárosi TC (1960s); Hungarian league champion.",
+    "career": [
+      { "season": "1965", "club": "ferencvarosi-tc-1899" },
+      { "season": "1966", "club": "ferencvarosi-tc-1899" },
+      { "season": "1967", "club": "ferencvarosi-tc-1899" },
+      { "season": "1968", "club": "ferencvarosi-tc-1899" },
+      { "season": "1969", "club": "ferencvarosi-tc-1899" },
+      { "season": "1970/71", "club": "ferencvarosi-tc-1899" },
+      { "season": "1971/72", "club": "ferencvarosi-tc-1899" },
+      { "season": "1972/73", "club": "ferencvarosi-tc-1899" },
+      { "season": "1973/74", "club": "ferencvarosi-tc-1899" },
+      { "season": "1975/76", "clubName": "Volan" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1969, "to": 1969 },
+      { "team": "HUN", "from": 1970, "to": 1970 },
+      { "team": "HUN", "from": 1971, "to": 1971 },
+      { "team": "HUN", "from": 1972, "to": 1972 },
+      { "team": "HUN", "from": 1973, "to": 1973 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q650181" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ITK",
+      "id": 9348,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 13, "from": 1969, "goals": 3, "rows": 5, "team": "Hungary", "to": 1973 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 191, "club": "ferencvarosi-tc-1899", "from": 1965, "goals": 71, "to": 1974 }
+        ]
+      }
+    }
+  }
+}

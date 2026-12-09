@@ -1,0 +1,55 @@
+{
+  "name": "Santiago Morning",
+  "fullName": "Club Deportivo Santiago Morning",
+  "shortName": "SGO",
+  "country": "CHI",
+  "founded": "1903",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "hasta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffd700",
+        "pattern": "plain",
+        "trim": "#ffd700",
+        "shorts": "#ffd700",
+        "socks": "#ffd700",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Nacional Primera B", "season": "1959" },
+    { "competition": "Campeonato Nacional Primera B", "season": "1974" },
+    { "competition": "Campeonato Nacional Primera B", "season": "2005" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctus Iacobus Crucis",
+      "cloneShortName": "CRU",
+      "fictionalId": 1002,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1023222",
+      "id": 1855,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Santiago_Morning&oldid=1369771248",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Santiago_Morning&oldid=1369771248",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctus Iacobus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

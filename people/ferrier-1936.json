@@ -1,0 +1,156 @@
+{
+  "name": { "known": "Ferrier", "given": "René", "family": "Ferrier", "full": "René Ferrier" },
+  "born": "1936",
+  "nationality": "FRA",
+  "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1960,
+    "mainClub": "saint-etienne-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "CMF known for creative passing; pre-WW2 French midfield orchestrator.",
+    "careerSummary": "Emerged in France; midfield linchpin at Saint-Étienne (1960s); key to domestic success.",
+    "career": [
+      { "season": "1955/56", "club": "saint-etienne-1919" },
+      { "season": "1956/57", "club": "saint-etienne-1919" },
+      { "season": "1957/58", "club": "saint-etienne-1919" },
+      { "season": "1958/59", "club": "saint-etienne-1919" },
+      { "season": "1959/60", "club": "saint-etienne-1919" },
+      { "season": "1960/61", "club": "saint-etienne-1919" },
+      { "season": "1961/62", "club": "saint-etienne-1919" },
+      { "season": "1962/63", "club": "saint-etienne-1919" },
+      { "season": "1963/64", "club": "saint-etienne-1919" },
+      { "season": "1964/65", "club": "saint-etienne-1919" },
+      { "season": "1965/66", "club": "sc-bastia-1905", "apps": 36, "goals": 5 },
+      { "season": "1966/67", "club": "sc-bastia-1905", "apps": 28, "goals": 7 },
+      { "season": "1967/68", "club": "sc-bastia-1905", "apps": 26, "goals": 4 },
+      { "season": "1968/69", "club": "sc-bastia-1905", "apps": 23, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1958, "to": 1958 },
+      { "team": "FRA", "from": 1959, "to": 1959 },
+      { "team": "FRA", "from": 1960, "to": 1960 },
+      { "team": "FRA", "from": 1961, "to": 1961 },
+      { "team": "FRA", "from": 1962, "to": 1962 },
+      { "team": "FRA", "from": 1963, "to": 1963 },
+      { "team": "FRA", "from": 1964, "to": 1964 }
+    ],
+    "honours": [
+      { "team": "saint-etienne-1919", "competition": "Coupe de France", "season": "1961/62" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1372002" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "FIE",
+      "id": 9341,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 24, "from": 1958, "goals": 0, "rows": 7, "team": "France", "to": 1964 }
+        ],
+        "palmares": [
+          { "competition": "Coupe de France", "count": 1 }
+        ],
+        "stays": [
+          { "club": "saint-etienne-1919", "from": 1955, "to": 1965 },
+          { "apps": 113, "club": "sc-bastia-1905", "from": 1965, "goals": 20, "to": 1969 }
+        ]
+      }
+    }
+  }
+}

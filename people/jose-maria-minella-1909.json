@@ -1,0 +1,74 @@
+{
+  "name": { "known": "José María Minella", "given": "José", "family": "María Minella" },
+  "born": "1909",
+  "nationality": "ARG",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 175,
+    "formation": "2-3-5",
+    "characteristics": { "discipline": 1, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Green Cross", "from": 1944, "to": 1944 },
+      { "team": "river-plate-1901", "from": 1947, "to": 1959 },
+      { "team": "newells-old-boys-1903", "from": 1960, "to": 1960 },
+      { "team": "river-plate-1901", "from": 1963, "to": 1963 },
+      { "team": "ARG", "from": 1964, "to": 1965 },
+      { "team": "america-de-cali-1927", "from": 1966, "to": 1966 }
+    ],
+    "honours": [
+      { "team": "river-plate-1901", "competition": "AFA Liga Profesional de Fútbol", "season": "1947" },
+      { "team": "river-plate-1901", "competition": "Copa Aldao", "season": "1947" },
+      { "team": "river-plate-1901", "competition": "AFA Liga Profesional de Fútbol", "season": "1952" },
+      { "team": "river-plate-1901", "competition": "Copa Ibarguren", "season": "1952" },
+      { "team": "river-plate-1901", "competition": "AFA Liga Profesional de Fútbol", "season": "1953" },
+      { "team": "river-plate-1901", "competition": "AFA Liga Profesional de Fútbol", "season": "1955" },
+      { "team": "river-plate-1901", "competition": "AFA Liga Profesional de Fútbol", "season": "1956" },
+      { "team": "river-plate-1901", "competition": "AFA Liga Profesional de Fútbol", "season": "1957" },
+      { "team": "ARG", "competition": "Taça das Nações", "season": "1964" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1709463" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/José_María_Minella" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "A six-year title run at River Plate suggests a well-drilled, controlled side that stayed competitive over a long period.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "His repeated league success at River Plate implies sound in-game management, but the record provided does not show specific tactical turnarounds or famous match-day adjustments.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record shows sustained success with River Plate, but the available career summaries do not show him regularly bringing through young first-teamers into major stars.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won seven Primera División titles and a Copa Aldao with River Plate across a long spell, including the club’s first three-title run in 1955-57.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "Minella schierò la squadra seguendo il 2-3-5, il cosiddetto \"MW\", modulo particolarmente diffuso in Sudamerica in quegli anni.",
+        "formationSource": "https://it.wikipedia.org/wiki/José_Minella",
+        "id": 102,
+        "sources": [
+          { "reference": "Q1709463", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/José_María_Minella", "type": "wikipedia" }
+        ],
+        "starsReason": "Won seven Argentine Primera División titles with River Plate and led Argentina to the Taça das Nações, marking a strong domestic career with continental success."
+      },
+      "dnaCode": "JEE",
+      "id": 11074,
+      "lookPhotoDate": "1941",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Jose_Minella_1941.jpeg"
+    }
+  }
+}

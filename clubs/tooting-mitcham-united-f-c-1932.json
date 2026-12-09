@@ -1,0 +1,54 @@
+{
+  "name": "Tooting & Mitcham United F.C.",
+  "fullName": "Tooting & Mitcham United Football Club",
+  "shortName": "TOO",
+  "country": "ENG",
+  "founded": "1932",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff06a4",
+        "pattern": "plain",
+        "trim": "#ff06a4",
+        "shorts": "#ff06a4",
+        "socks": "#ff06a4",
+        "description": "magenta; magenta shorts, magenta socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q5213308" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Navigantium",
+      "cloneShortName": "LOM",
+      "fictionalId": 1740,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5213308",
+      "id": 2675,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tooting_%26_Mitcham_United_F.C.&oldid=1381274293",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tooting_%26_Mitcham_United_F.C.&oldid=1381274293",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "PFC Svetkavitsa",
+  "shortName": "SVE",
+  "country": "BUL",
+  "founded": "1922",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1a2d69",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#1a2d69",
+        "socks": "#1a2d69",
+        "description": "dark blue, white trim; dark blue shorts, dark blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Targovishta Castrensis",
+      "cloneShortName": "TRG",
+      "fictionalId": 1230,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1388695",
+      "id": 2107,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFK_Svetkavitsa_1922&oldid=1335570296",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFK_Svetkavitsa_1922&oldid=1335570296",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Targovishta",
+      "latinCitySource": "latinized"
+    }
+  }
+}

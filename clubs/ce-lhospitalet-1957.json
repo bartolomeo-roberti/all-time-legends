@@ -1,0 +1,50 @@
+{
+  "name": "CE L'Hospitalet",
+  "fullName": "Club Esportiu L'Hospitalet",
+  "shortName": "HOS",
+  "country": "ESP",
+  "founded": "1957",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, red trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#efd647",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "yellow, red trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hospitaletum Fullonum",
+      "cloneShortName": "FLL",
+      "fictionalId": 1500,
+      "foundedSource": "https://www.wikidata.org/wiki/Q856225",
+      "id": 2392,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CE_L'Hospitalet&oldid=1377873853",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CE_L'Hospitalet&oldid=1377873853",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hospitaletum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

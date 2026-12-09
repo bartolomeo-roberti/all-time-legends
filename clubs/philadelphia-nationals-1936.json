@@ -1,0 +1,50 @@
+{
+  "name": "Philadelphia Nationals",
+  "shortName": "NAT",
+  "country": "USA",
+  "founded": "1936",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#940000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#940000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#940000",
+        "socks": "#940000",
+        "description": "dark red, white trim; dark red shorts, dark red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Philadelphia Fraternitatis",
+      "cloneShortName": "PAH",
+      "fictionalId": 1368,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7182751",
+      "id": 2246,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Philadelphia_Nationals&oldid=168968192",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Philadelphia_Nationals&oldid=168968192",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts"]
+        }
+      },
+      "latinCity": "Philadelphia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

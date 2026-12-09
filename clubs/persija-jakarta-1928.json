@@ -1,0 +1,54 @@
+{
+  "name": "Persija Jakarta",
+  "fullName": "Persatuan Sepakbola Indonesia Jakarta",
+  "shortName": "PEJ",
+  "country": "IDN",
+  "founded": "1928",
+  "colours": { "primary": "#ec7820", "secondary": "#dc3a2c" },
+  "crest": { "partition": "plain", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "plain",
+        "trim": "#d6bc74",
+        "shorts": "#ef0000",
+        "socks": "#ef0000",
+        "description": "red, beige trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#bebebe",
+        "trim": "#dcbe64",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and light grey hoops, beige trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Menpora Cup", "season": "2021" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iacarta Mercatoria",
+      "cloneShortName": "MAA",
+      "fictionalId": 1392,
+      "foundedSource": "https://www.wikidata.org/wiki/Q593708",
+      "id": 2273,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Persija_Jakarta&oldid=1384448200",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Persija_Jakarta&oldid=1384448200",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iacarta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

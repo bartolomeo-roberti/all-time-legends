@@ -1,0 +1,56 @@
+{
+  "name": "C.A. Bella Vista",
+  "shortName": "BVI",
+  "country": "URU",
+  "founded": "1920",
+  "colours": { "primary": "#ecc42a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#faed01",
+        "pattern": "halves",
+        "patternColour": "#ffffff",
+        "trim": "#faed01",
+        "shorts": "#00275d",
+        "socks": "#faed01",
+        "description": "yellow and white halves; navy shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#efd647",
+        "pattern": "plain",
+        "trim": "#00275d",
+        "shorts": "#00275d",
+        "socks": "#00275d",
+        "description": "yellow, navy trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Uruguayan Segunda División", "season": "1997" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q645684" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mons Videi Observatoris",
+      "cloneShortName": "BSR",
+      "fictionalId": 632,
+      "foundedSource": "https://www.wikidata.org/wiki/Q645684",
+      "id": 964,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.A._Bella_Vista&oldid=1362315512",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.A._Bella_Vista&oldid=1362315512",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mons Videi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

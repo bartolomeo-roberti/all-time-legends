@@ -1,0 +1,53 @@
+{
+  "name": "JEF United Chiba",
+  "shortName": "JEF",
+  "country": "JPN",
+  "founded": "1946",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-fess", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#026f3c",
+        "pattern": "plain",
+        "trim": "#fee001",
+        "shorts": "#c8fe2e",
+        "socks": "#009939",
+        "description": "dark green, yellow trim; lime shorts, green socks"
+      },
+      "away": {
+        "shirt": "#031b30",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#009939",
+        "socks": "#c8fe2e",
+        "description": "black, white trim; green shorts, lime socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "J.League Cup", "season": "2005" },
+    { "competition": "J.League Cup", "season": "2006" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chiba Ventosa",
+      "cloneShortName": "VSA",
+      "fictionalId": 67,
+      "foundedSource": "https://www.wikidata.org/wiki/Q646204",
+      "id": 132,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=JEF_United_Chiba&oldid=1379912624",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=JEF_United_Chiba&oldid=1379912624",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chiba",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Dresdner SC",
+  "fullName": "Dresdner Sport-Club 1898",
+  "shortName": "DRE",
+  "country": "GER",
+  "founded": "1990",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red and black vertical stripes, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "DFB-Pokal", "season": "1940" },
+    { "competition": "DFB-Pokal", "season": "1941" },
+    { "competition": "DFB-Pokal", "season": "1942" },
+    { "competition": "List of German football champions", "season": "1943" },
+    { "competition": "List of German football champions", "season": "1944" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dresda Serena",
+      "cloneShortName": "SRN",
+      "fictionalId": 46,
+      "foundedSource": "https://www.wikidata.org/wiki/Q300355",
+      "id": 93,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dresdner_SC&oldid=1364404998",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dresdner_SC&oldid=1364404998",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dresda",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Garcete", "given": "Tranquilino", "family": "Garcete", "full": "Tranquilino Garcete" },
+  "born": "1907",
+  "nationality": "PAR",
+  "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1930,
+    "mainClub": "libertad-2018",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "CMF known for relentless work rate and ball-winning; 1920s Paraguayan midfield destroyer.",
+    "careerSummary": "Emerged at Libertad; peak at Olimpia (1925-30); early Paraguayan midfield pioneer, league dominance.",
+    "career": [
+      { "season": "1930", "club": "libertad-2018" },
+      { "season": "1932", "club": "club-atletico-atlanta-1904" },
+      { "season": "1933", "club": "club-atletico-atlanta-1904" },
+      { "season": "1934", "club": "club-atletico-atlanta-1904" },
+      { "season": "1935", "club": "club-atletico-atlanta-1904" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1930, "to": 1930 },
+      { "team": "PAR", "from": 1931, "to": 1931 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3123736" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TGC",
+      "id": 6949,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 3, "from": 1930, "goals": 0, "rows": 2, "team": "Paraguay", "to": 1931 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "libertad-2018" },
+          { "club": "club-atletico-atlanta-1904" }
+        ]
+      }
+    }
+  }
+}

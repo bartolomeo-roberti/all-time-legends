@@ -1,0 +1,56 @@
+{
+  "name": "RNK Split",
+  "fullName": "Radnički Nogometni Klub Split",
+  "shortName": "RNK",
+  "country": "CRO",
+  "founded": "1912",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#cf1020",
+        "pattern": "plain",
+        "trim": "#cf1020",
+        "shorts": "#cf1020",
+        "socks": "#cf1020",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#fbfafa",
+        "pattern": "plain",
+        "trim": "#fbfafa",
+        "shorts": "#fbfafa",
+        "socks": "#fbfafa",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Croatian Republic Football League", "season": "1983/84" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1255000" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Spalatum Salutare",
+      "cloneShortName": "SBX",
+      "fictionalId": 722,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1255000",
+      "id": 1090,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RNK_Split&oldid=1377882693",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RNK_Split&oldid=1377882693",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Spalatum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

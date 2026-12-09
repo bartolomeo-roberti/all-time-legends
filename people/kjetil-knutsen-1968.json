@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Kjetil Knutsen", "given": "Kjetil", "family": "Knutsen" },
+  "born": "1968",
+  "nationality": "NOR",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Hovding", "from": 1995, "to": 2004 },
+      { "teamName": "Fyllingsdalen", "from": 2009, "to": 2013 },
+      { "teamName": "Åsane", "from": 2014, "to": 2016 },
+      { "team": "fk-bodo-glimt-1916", "from": 2018 }
+    ],
+    "honours": [
+      { "team": "fk-bodo-glimt-1916", "competition": "Eliteserien", "season": "2020" },
+      { "team": "fk-bodo-glimt-1916", "competition": "Eliteserien", "season": "2021" },
+      { "team": "fk-bodo-glimt-1916", "competition": "Eliteserien", "season": "2023" },
+      { "team": "fk-bodo-glimt-1916", "competition": "Eliteserien", "season": "2024" },
+      { "team": "fk-bodo-glimt-1916", "competition": "Norwegian Football Cup", "season": "2025/26" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q12716110" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Kjetil_Knutsen" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 211,
+        "sources": [
+          { "reference": "Q12716110", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Kjetil_Knutsen", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with four Eliteserien titles and a Norwegian Cup with Bodø/Glimt, plus notable European runs."
+      },
+      "dnaCode": "NUT",
+      "id": 11140,
+      "lookPhotoDate": "2025-08-26",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Kjetil_Knutsen_-_August_2025.jpg"
+    }
+  }
+}

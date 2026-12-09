@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Chang Woon-soo", "given": "Chang", "family": "Woon-soo" },
+  "born": "1928",
+  "nationality": "KOR",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "South Korea U20", "from": 1969, "to": 1969 },
+      { "teamName": "South Korea U20", "from": 1973, "to": 1973 },
+      { "teamName": "Yonsei University", "from": 1976, "to": 1980 },
+      { "team": "busan-ipark-fc-1979", "from": 1981, "to": 1983 },
+      { "team": "busan-ipark-fc-1979", "from": 1984, "to": 1986 }
+    ],
+    "honours": [
+      {
+        "team": "busan-ipark-fc-1979",
+        "competition": "National Semi-professional Football League (South Korea)",
+        "season": "1981"
+      },
+      { "team": "busan-ipark-fc-1979", "competition": "K League 1", "season": "1984" },
+      { "team": "busan-ipark-fc-1979", "competition": "AFC Champions League Elite", "season": "1985/86" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5071686" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Chang_Woon-soo" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 554,
+        "sources": [
+          { "reference": "Q5071686", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Chang_Woon-soo", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career in South Korean football with a national title (K League 1) and an Asian Club Championship, but without sustained success at the highest levels globally."
+      },
+      "dnaCode": "CWS",
+      "id": 11363
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": { "known": "Jean Prouff", "given": "Jean", "family": "Prouff" },
+  "born": "1919",
+  "nationality": "FRA",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 118,
+    "spells": [
+      { "team": "caen-1913", "from": 1952, "to": 1953 },
+      { "teamName": "AS Aix", "from": 1953, "to": 1954 },
+      { "team": "en-avant-de-guingamp-1912", "from": 1955, "to": 1956 },
+      { "team": "us-boulogne-1898", "from": 1956, "to": 1958 },
+      { "team": "red-star-f-c-1897", "from": 1958, "to": 1959 },
+      { "team": "POL", "from": 1960, "to": 1960 },
+      { "team": "GAB", "from": 1960, "to": 1960 },
+      { "teamName": "RES Philippeville", "from": 1961, "to": 1961 },
+      { "team": "standard-liege-1898", "from": 1962, "to": 1963 },
+      { "team": "reims-1931", "from": 1963, "to": 1964 },
+      { "team": "stade-rennais-f-c-1901", "from": 1964, "to": 1971 },
+      { "teamName": "US Berné", "from": 1973, "to": 1976 }
+    ],
+    "honours": [
+      { "team": "standard-liege-1898", "competition": "Belgian Pro League", "season": "1962/63" },
+      { "team": "stade-rennais-f-c-1901", "competition": "Coupe de France", "season": "1964/65" },
+      { "team": "stade-rennais-f-c-1901", "competition": "Coupe de France", "season": "1970/71" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1685775" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jean_Prouff" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 264,
+        "sources": [
+          { "reference": "Q1685775", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jean_Prouff", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Belgian League and two Coupe de France titles, with a career spanning multiple clubs but limited top-division success."
+      },
+      "dnaCode": "POF",
+      "id": 11169,
+      "lookPhotoDate": "1935-05-05",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Jean_Prouff.jpg"
+    }
+  }
+}

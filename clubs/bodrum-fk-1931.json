@@ -1,0 +1,49 @@
+{
+  "name": "Bodrum FK",
+  "shortName": "BDR",
+  "country": "TUR",
+  "founded": "1931",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000e8",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Halicarnassus Felix",
+      "cloneShortName": "HAL",
+      "fictionalId": 968,
+      "foundedSource": "https://en.wikipedia.org/w/index.php?title=Bodrum_F.K.&oldid=1381523043",
+      "id": 1802,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bodrum_F.K.&oldid=1381523043",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bodrum_F.K.&oldid=1381523043",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Halicarnassus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

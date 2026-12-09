@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Sano", "given": "Rihei", "family": "Sano", "full": "Rihei Sano" },
+  "born": "1912",
+  "nationality": "JPN",
+  "appearance": {
+    "height": 185,
+    "build": "strong",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "A sturdy, imposing figure in goal, he maintained a focused and grounded stance. His movements were economical, emphasizing positioning over flashy dives."
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1937,
+    "mainClub": "waseda-wmw-1924",
+    "categories": {
+      "technical": 61,
+      "physical": 99,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 213,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 61,
+        "agility": 80,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 61,
+        "reactions": 232,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 118,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 61,
+        "anticipation": 194,
+        "vision": 80,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 232,
+        "parrying": 213,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 156,
+        "sweeping": 175,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "A dependable goalkeeper, Sano excelled in shot-stopping and positioning. His concentration and anticipation made him a stable presence, though he lacked flair.",
+    "careerSummary": "Sano was a consistent domestic performer, a dependable presence for years. His focus and crucial saves were vital for his club, the Japan men's national football team.",
+    "career": [
+      { "season": "1937", "club": "waseda-wmw-1924" }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 1936, "to": 1936, "caps": 2, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2062337" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "RHI",
+      "hairText": "Dark, short, neatly combed",
+      "hairTextFields": ["hairColour"],
+      "id": 2344,
+      "lookPhotoDate": "1936-07-18",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:SANO_Rihei.jpg",
+      "player": {
+        "careerSources": ["period"],
+        "confidence": "medium",
+        "national": [
+          { "apps": 2, "from": 1936, "goals": 0, "rows": 1, "team": "Japan", "to": 1936 }
+        ],
+        "noHonours": true
+      }
+    }
+  }
+}

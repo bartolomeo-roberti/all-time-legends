@@ -1,0 +1,52 @@
+{
+  "name": "Real Madrid Castilla",
+  "shortName": "RMC",
+  "country": "ESP",
+  "founded": "1930",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#194d50",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark teal trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#162e32",
+        "pattern": "plain",
+        "trim": "#e8e5d1",
+        "shorts": "#162e32",
+        "socks": "#162e32",
+        "description": "dark green, cream trim; dark green shorts, dark green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "1983/84" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Matritum Regium",
+      "cloneShortName": "RGM",
+      "fictionalId": 205,
+      "foundedSource": "https://www.wikidata.org/wiki/Q12217",
+      "id": 355,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Madrid_Castilla&oldid=1383790932",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Madrid_Castilla&oldid=1383790932",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Matritum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

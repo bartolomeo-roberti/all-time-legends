@@ -1,0 +1,58 @@
+{
+  "name": { "known": "Luis Fernando Montoya", "given": "Luis", "family": "Fernando Montoya" },
+  "born": "1957",
+  "nationality": "COL",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": -1, "reading": 1, "developing": 0, "motivating": 2 },
+    "spells": [
+      { "teamName": "Colombia U20", "from": 1995, "to": 1995 },
+      { "team": "atletico-nacional-1947", "from": 2001, "to": 2002 },
+      { "team": "once-caldas-1947", "from": 2003, "to": 2004 }
+    ],
+    "honours": [
+      { "team": "once-caldas-1947", "competition": "Liga DIMAYOR", "season": "2003" },
+      { "team": "once-caldas-1947", "competition": "Copa Libertadores", "season": "2004" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2152407" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Luis_Fernando_Montoya" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His teams were organized enough to win the 2004 Copa Libertadores and reach the 2002 league final, but the record provided does not show enough on day-to-day control to rate him among the strictest elites.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "In the 2004 Copa Libertadores final, Once Caldas kept Boca Juniors scoreless over two legs and won on penalties, which suggests effective in-game and tactical adjustment.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He worked with Colombia U20 in 1995 and had earlier youth-team success at the Politécnico Jaime Isaza Cadavid, which points to real ability to bring young players through.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He turned Once Caldas into 2004 Copa Libertadores champions and also took Atlético Nacional to the 2002 Colombian league runner-up spot, showing strong overachievement with limited resources.",
+            "source": "editor"
+          }
+        ],
+        "id": 319,
+        "sources": [
+          { "reference": "Q2152407", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Luis_Fernando_Montoya", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Copa Libertadores with Once Caldas, a major continental trophy, but lacked a sustained top-division career or multiple major honors."
+      },
+      "dnaCode": "LSF",
+      "id": 11209
+    }
+  }
+}

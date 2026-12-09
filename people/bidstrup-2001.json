@@ -1,0 +1,142 @@
+{
+  "name": { "known": "Bidstrup", "given": "Mads", "family": "Bidstrup", "full": "Mads Bidstrup" },
+  "born": "2001",
+  "nationality": "DEN",
+  "appearance": {
+    "height": 175,
+    "hairStyle": "long",
+    "hairColour": "blond",
+    "beardStyle": "none",
+    "skinTone": "very-light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "rb-salzburg-1933",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "CMF (2020s) known for high pressing; tenacious ball recovery.",
+    "careerSummary": "Emerged at Brentford; loaned to Nordsjælland (2022-23); Danish U21 midfielder, developing playmaker.",
+    "career": [
+      { "season": "2020/21", "club": "brentford-1889", "apps": 4, "goals": 0 },
+      { "season": "2021/22", "club": "brentford-1889", "apps": 4, "goals": 0 },
+      { "season": "2021/22", "club": "fc-nordsjaelland-1991", "apps": 13, "goals": 0 },
+      { "season": "2022/23", "club": "fc-nordsjaelland-1991", "apps": 30, "goals": 0 },
+      { "season": "2023/24", "club": "rb-salzburg-1933", "apps": 25, "goals": 2 },
+      { "season": "2024/25", "club": "rb-salzburg-1933", "apps": 30, "goals": 1 },
+      { "season": "2025/26", "club": "rb-salzburg-1933", "apps": 25, "goals": 0 },
+      { "season": "2026/27", "club": "lyon-1950", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 2026, "to": 2026, "caps": 1, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "brentford-1889", "competition": "EFL Championship play-offs", "season": "2021" }
+    ],
+    "awards": [
+      { "name": "Nordsjælland Player of the Year", "season": "2022/23" },
+      { "name": "Red Bull Salzburg Player of the Month", "season": "2024" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q66433337" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "BIP",
+      "id": 5998,
+      "lookPhotoDate": "2023-08-06",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_WSG_Tirol_(2023-08-06)_18.jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 1, "team": "Denmark" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "f-c-copenhagen-1992" }
+        ]
+      }
+    }
+  }
+}

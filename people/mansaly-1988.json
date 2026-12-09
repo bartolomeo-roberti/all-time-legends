@@ -1,0 +1,154 @@
+{
+  "name": { "known": "Mansaly", "given": "Boubacar", "family": "Mansaly", "full": "Boubacar Mansaly" },
+  "born": "1988",
+  "nationality": "SEN",
+  "appearance": {
+    "height": 174,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2014,
+    "mainClub": "fc-dinamo-bucharest-1948",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Role known for box-to-box energy and long-range shooting; late 2000s dynamic midfielder.",
+    "careerSummary": "Emerged in Senegal; key midfielder at FC Dinamo Bucharest (2010-12); later played in Turkey and Romania.",
+    "career": [
+      { "season": "2006/07", "club": "saint-etienne-1919" },
+      { "season": "2007/08", "club": "saint-etienne-1919" },
+      { "season": "2008/09", "club": "saint-etienne-1919" },
+      { "season": "2009/10", "club": "saint-etienne-1919" },
+      { "season": "2010/11", "club": "saint-etienne-1919" },
+      { "season": "2011/12", "clubName": "JA Drancy" },
+      { "season": "2011/12", "clubName": "ASC Jeanne d'Arc" },
+      { "season": "2012/13", "club": "fc-dinamo-bucharest-1948" },
+      { "season": "2013/14", "club": "fc-dinamo-bucharest-1948" },
+      { "season": "2014/15", "club": "fc-dinamo-bucharest-1948" },
+      { "season": "2015/16", "club": "fc-astra-giurgiu-1934", "apps": 14, "goals": 0 },
+      { "season": "2016/17", "club": "fc-astra-giurgiu-1934", "apps": 19, "goals": 0 },
+      { "season": "2017/18", "clubName": "Atlético Morelia" },
+      { "season": "2018/19", "clubName": "Salam Zgharta" }
+    ],
+    "honours": [
+      { "team": "fc-dinamo-bucharest-1948", "competition": "Supercupa României", "season": "2012/13" },
+      { "team": "fc-astra-giurgiu-1934", "competition": "Liga I", "season": "2015/16" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2786592" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "BMY",
+      "id": 7724,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "noHonours": true,
+        "stays": [
+          { "apps": 100, "club": "saint-etienne-1919", "from": 2006, "goals": 6, "to": 2011 },
+          { "clubName": "JA Drancy", "from": 2011, "review": true, "to": 2012 },
+          { "clubName": "ASC Jeanne d'Arc", "from": 2011, "review": true, "to": 2012 },
+          { "apps": 72, "club": "fc-dinamo-bucharest-1948", "from": 2012, "goals": 3, "to": 2015 },
+          { "apps": 32, "club": "fc-astra-giurgiu-1934", "from": 2015, "goals": 0, "to": 2017 },
+          { "apps": 9, "clubName": "Atlético Morelia", "from": 2017, "goals": 0, "to": 2018 },
+          { "apps": 11, "clubName": "Salam Zgharta", "from": 2018, "goals": 0 }
+        ]
+      }
+    }
+  }
+}

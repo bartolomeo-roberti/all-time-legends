@@ -1,0 +1,59 @@
+{
+  "name": "Club Africain",
+  "shortName": "AFR",
+  "country": "TUN",
+  "founded": "1920",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red and white hoops, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#003366",
+        "pattern": "hoops",
+        "patternColour": "#db070f",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#003366",
+        "description": "dark blue and red hoops, red trim; white shorts, dark blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Tunisian Ligue Professionnelle 1", "season": "1989/90" },
+    { "competition": "Tunisian Ligue Professionnelle 1", "season": "2014/15" },
+    { "competition": "Tunisian Ligue Professionnelle 1", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1102938" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Radesum Maris",
+      "cloneShortName": "MRS",
+      "fictionalId": 607,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1102938",
+      "id": 922,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Africain&oldid=1381902000",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Africain&oldid=1381902000",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Radesum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

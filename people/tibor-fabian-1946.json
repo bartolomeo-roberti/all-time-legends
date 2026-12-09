@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Tibor Fábián", "given": "Tibor", "family": "Fábián", "full": "Tibor Fábián" },
+  "born": "1946",
+  "nationality": "HUN",
+  "appearance": { "height": 182, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1972,
+    "mainClub": "vasas-fc-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Central defender known for his physicality and commanding presence in the 1970s Hungarian league.",
+    "careerSummary": "Ferencváros defensive stalwart (1965-75); key to 1965 Hungarian title; brief national team stint.",
+    "career": [
+      { "season": "1965", "club": "ferencvarosi-tc-1899" },
+      { "season": "1966", "club": "ferencvarosi-tc-1899" },
+      { "season": "1967", "club": "ferencvarosi-tc-1899" },
+      { "season": "1970/71", "club": "vasas-fc-1911" },
+      { "season": "1971/72", "club": "vasas-fc-1911" },
+      { "season": "1972/73", "club": "vasas-fc-1911" },
+      { "season": "1973/74", "club": "vasas-fc-1911" },
+      { "season": "1974/75", "club": "vasas-fc-1911" },
+      { "season": "1975/76", "club": "vasas-fc-1911" },
+      { "season": "1976/77", "club": "vasas-fc-1911" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1971, "to": 1971 },
+      { "team": "HUN", "from": 1972, "to": 1972 },
+      { "team": "HUN", "from": 1973, "to": 1973 },
+      { "team": "HUN", "from": 1974, "to": 1974 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q778127" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TFB",
+      "id": 9362,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 16, "from": 1971, "goals": 0, "rows": 4, "team": "Hungary", "to": 1974 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "ferencvarosi-tc-1899", "from": 1965, "to": 1967 },
+          { "apps": 171, "club": "vasas-fc-1911", "from": 1970, "goals": 2, "to": 1977 }
+        ]
+      }
+    }
+  }
+}

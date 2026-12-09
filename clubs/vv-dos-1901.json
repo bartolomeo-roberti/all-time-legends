@@ -1,0 +1,40 @@
+{
+  "name": "VV DOS",
+  "shortName": "VVD",
+  "country": "NED",
+  "founded": "1901",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#191970",
+        "pattern": "plain",
+        "trim": "#191970",
+        "shorts": "#191970",
+        "socks": "#191970",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q784572" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Traiectum Rheni",
+      "cloneShortName": "TIC",
+      "fictionalId": 1744,
+      "foundedSource": "https://www.wikidata.org/wiki/Q784572",
+      "id": 2679,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=DHSC_(football_club)&oldid=1324513083",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Traiectum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

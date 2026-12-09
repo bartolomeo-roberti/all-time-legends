@@ -1,0 +1,46 @@
+{
+  "name": { "known": "Michał Matyas", "given": "Michał", "family": "Matyas" },
+  "born": "1910",
+  "nationality": "POL",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "wisla-krakow-1906", "from": 1950, "to": 1954 },
+      { "teamName": "Warta Poznań", "from": 1955, "to": 1956 },
+      { "teamName": "Stal Mielec", "from": 1957, "to": 1958 },
+      { "team": "cracovia-1906", "from": 1959, "to": 1961 },
+      { "teamName": "Stal Mielec", "from": 1962, "to": 1963 },
+      { "teamName": "Polonia Bytom", "from": 1963, "to": 1965 },
+      { "team": "POL", "from": 1966, "to": 1967 },
+      { "team": "cracovia-1906", "from": 1968, "to": 1969 },
+      { "team": "gornik-zabrze-1948", "from": 1969, "to": 1970 },
+      { "team": "wisla-krakow-1906", "from": 1970, "to": 1971 },
+      { "team": "cracovia-1906", "from": 1972, "to": 1973 }
+    ],
+    "honours": [
+      { "team": "wisla-krakow-1906", "competition": "Ekstraklasa", "season": "1951" },
+      { "team": "gornik-zabrze-1948", "competition": "Polish Cup", "season": "1969/70" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q970485" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Michał_Matyas" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 753,
+        "sources": [
+          { "reference": "Q970485", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Michał_Matyas", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Poland with an Ekstraklasa title and a Polish Cup, but no major international success."
+      },
+      "dnaCode": "ICY",
+      "id": 11509,
+      "lookPhotoDate": "1939",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Michal_Matyas.jpg"
+    }
+  }
+}

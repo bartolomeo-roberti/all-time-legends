@@ -1,0 +1,151 @@
+{
+  "name": {
+    "known": "Kristiansen",
+    "given": "Victor",
+    "family": "Kristiansen",
+    "full": "Victor Bernth Flesner Kristiansen"
+  },
+  "born": "2002",
+  "nationality": "DEN",
+  "appearance": {
+    "height": 185,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "blond",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Possesses a wiry frame and a sharp, alert look. He moves with agility and a quick, darting motion."
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 2 },
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2025,
+    "mainClub": "leicester-1884",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "A physically imposing and aggressive centre-back who excels in defensive duels and aerial battles. His pace allows him to cover ground effectively and track back.",
+    "careerSummary": "Emerged at FC Nordsjælland; peak at Leicester City (ongoing); a promising young defender forging his path.",
+    "career": [
+      { "season": "2020/21", "club": "f-c-copenhagen-1992", "apps": 15, "goals": 0 },
+      { "season": "2021/22", "club": "f-c-copenhagen-1992", "apps": 21, "goals": 0 },
+      { "season": "2022/23", "club": "f-c-copenhagen-1992", "apps": 14, "goals": 1 },
+      { "season": "2022/23", "club": "leicester-1884", "apps": 12, "goals": 0 },
+      { "season": "2023/24", "club": "bologna-1909", "apps": 32, "goals": 0 },
+      { "season": "2024/25", "club": "leicester-1884", "apps": 30, "goals": 0 },
+      { "season": "2025/26", "club": "leicester-1884", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "squad": "U21", "from": 2021, "to": 2021 },
+      { "team": "DEN", "from": 2023, "to": 2023, "caps": 4, "goals": 0 },
+      { "team": "DEN", "from": 2024, "to": 2024, "caps": 13, "goals": 0 },
+      { "team": "DEN", "from": 2025, "to": 2025, "caps": 1, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "f-c-copenhagen-1992", "competition": "Danish Superliga", "season": "2021/22" },
+      { "team": "f-c-copenhagen-1992", "competition": "Danish Superliga", "season": "2022/23" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q104773462" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "KRI",
+      "hairText": "Blond, short, swept back",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 1993,
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "medium",
+        "national": [
+          { "apps": 8, "from": 2021, "goals": 0, "rows": 1, "team": "Denmark U21", "to": 2021 },
+          { "apps": 1, "from": 2023, "goals": 0, "rows": 3, "team": "Denmark", "to": 2023 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 51, "club": "f-c-copenhagen-1992", "from": 2020, "goals": 1, "to": 2023 },
+          { "club": "bologna-1909", "from": 2023 },
+          { "club": "leicester-1884", "from": 2023 }
+        ]
+      }
+    }
+  }
+}

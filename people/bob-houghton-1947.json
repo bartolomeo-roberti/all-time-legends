@@ -1,0 +1,80 @@
+{
+  "name": { "known": "Bob Houghton", "given": "Bob", "family": "Houghton" },
+  "born": "1947",
+  "nationality": "ENG",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 118,
+    "characteristics": { "pressing": 5, "lineHeight": 5, "passingStyle": 5 },
+    "spells": [
+      { "teamName": "Hastings United", "from": 1970, "to": 1971 },
+      { "teamName": "Maidstone United", "from": 1971, "to": 1972 },
+      { "team": "malmo-ff-1910", "from": 1974, "to": 1980 },
+      { "teamName": "Ethnikos Piraeus", "from": 1980, "to": 1980 },
+      { "teamName": "Bristol City", "from": 1980, "to": 1982 },
+      { "teamName": "Toronto Blizzard", "from": 1982, "to": 1984 },
+      { "team": "al-ittihad-fc-1927", "from": 1984, "to": 1986 },
+      { "team": "orgryte-is-fotboll-1887", "from": 1987, "to": 1988 },
+      { "team": "al-ittihad-fc-1927", "from": 1989, "to": 1989 },
+      { "team": "malmo-ff-1910", "from": 1990, "to": 1992 },
+      { "team": "al-ittihad-fc-1927", "from": 1993, "to": 1993 },
+      { "team": "zurich-1896", "from": 1994, "to": 1995 },
+      { "team": "colorado-rapids-1995", "from": 1996, "to": 1996 },
+      { "team": "CHN", "from": 1997, "to": 1999 },
+      { "teamName": "Shanghai Pudong", "from": 2000, "to": 2000 },
+      { "teamName": "Sichuan Quanxing", "from": 2001, "to": 2001 },
+      { "teamName": "Zhejiang Greentown", "from": 2002, "to": 2003 },
+      { "team": "UZB", "from": 2005, "to": 2005 },
+      { "teamName": "Changsha Ginde", "from": 2005, "to": 2006 },
+      { "team": "IND", "from": 2006, "to": 2011 }
+    ],
+    "honours": [
+      { "team": "malmo-ff-1910", "competition": "Svenska Cupen", "season": "1973/74" },
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "1974" },
+      { "team": "malmo-ff-1910", "competition": "Svenska Cupen", "season": "1974/75" },
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "1975" },
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "1977" },
+      { "team": "malmo-ff-1910", "competition": "Svenska Cupen", "season": "1977/78" },
+      { "team": "malmo-ff-1910", "competition": "Svenska Cupen", "season": "1979/80" },
+      { "team": "IND", "competition": "Nehru Cup", "season": "2007" },
+      { "team": "IND", "competition": "Nehru Cup", "season": "2009" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q888004" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Bob_Houghton" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "pressing",
+            "quote": "In a 2012 article for The Guardian, Jonathan Wilson said that Houghton, like his compatriot Roy Hodgson, employed a zonal defence while coaching in the Allsvenskan, and that his teams pressed hard and maintained a high back-line, making use of the offside trap.",
+            "source": "https://en.wikipedia.org/wiki/Bob_Houghton"
+          },
+          {
+            "kind": "lineHeight",
+            "quote": "In a 2012 article for The Guardian, Jonathan Wilson said that Houghton, like his compatriot Roy Hodgson, employed a zonal defence while coaching in the Allsvenskan, and that his teams pressed hard and maintained a high back-line, making use of the offside trap.",
+            "source": "https://en.wikipedia.org/wiki/Bob_Houghton"
+          },
+          {
+            "kind": "passingStyle",
+            "quote": "They also utilised counter-attacks that were initiated with long passes played in behind the opposing defensive line.",
+            "source": "https://en.wikipedia.org/wiki/Bob_Houghton"
+          }
+        ],
+        "id": 720,
+        "sources": [
+          { "reference": "Q888004", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Bob_Houghton", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Allsvenskan titles and Svenska Cupen with Malmö FF, and led them to the 1979 European Cup final, but had limited success outside Sweden."
+      },
+      "dnaCode": "BUT",
+      "id": 11486,
+      "lookPhotoDate": "1979-10-23",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Bob_Houghton_(1979).jpg"
+    }
+  }
+}

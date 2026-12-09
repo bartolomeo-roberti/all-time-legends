@@ -1,0 +1,155 @@
+{
+  "name": { "known": "Marcos Rivas", "given": "Marcos", "family": "Rivas", "full": "Marcos Rivas Barrales" },
+  "born": "1947",
+  "nationality": "MEX",
+  "appearance": {
+    "height": 172,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1973,
+    "mainClub": "atlante-1916",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CMF in the 1960s-70s known for precise passing; deep-lying orchestrator.",
+    "careerSummary": "Emerged at Zacatepec; peak at Cruz Azul (1970-74); retired at Toluca.",
+    "career": [
+      { "season": "1968/69", "club": "atlante-1916" },
+      { "season": "1969/70", "club": "atlante-1916" },
+      { "season": "1970/71", "club": "atlante-1916" },
+      { "season": "1971/72", "club": "atlante-1916" },
+      { "season": "1972/73", "club": "atlante-1916" },
+      { "season": "1973/74", "club": "atlante-1916" },
+      { "season": "1974/75", "clubName": "Leones Negros de la Universidad de Guadalajara" },
+      { "season": "1975/76", "clubName": "Leones Negros de la Universidad de Guadalajara" },
+      { "season": "1976/77", "club": "leon-1944", "apps": 30, "goals": 2 },
+      { "season": "1977/78", "clubName": "Leones Negros de la Universidad de Guadalajara", "apps": 34, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1970, "to": 1970 },
+      { "team": "MEX", "from": 1971, "to": 1971 },
+      { "team": "MEX", "from": 1972, "to": 1972 },
+      { "team": "MEX", "from": 1973, "to": 1973 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q504439" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MCV",
+      "id": 6444,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Marcos_Rivas_(cropped).jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 6, "from": 1970, "goals": 3, "rows": 4, "team": "Mexico", "to": 1973 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "atlante-1916", "from": 1968, "to": 1974 },
+          { "clubName": "Leones Negros de la Universidad de Guadalajara", "from": 1974, "to": 1976 },
+          { "apps": 30, "club": "leon-1944", "from": 1976, "goals": 2, "to": 1977 },
+          {
+            "apps": 34,
+            "clubName": "Leones Negros de la Universidad de Guadalajara",
+            "from": 1977,
+            "goals": 4,
+            "to": 1978
+          }
+        ]
+      }
+    }
+  }
+}

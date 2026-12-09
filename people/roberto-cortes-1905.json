@@ -1,0 +1,164 @@
+{
+  "name": { "known": "Roberto Cortés", "given": "Roberto", "family": "Cortés", "full": "Roberto Cortés González" },
+  "born": "1905",
+  "nationality": "CHI",
+  "appearance": {
+    "height": 180,
+    "build": "athletic",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "A stern, focused expression often etched on his face. He moved with a grounded, deliberate posture, typical of a seasoned goalkeeper."
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1931,
+    "mainClub": "club-social-y-deportivo-colo-colo-1925",
+    "categories": {
+      "technical": 61,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 213,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 250,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 194,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 80,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 232,
+        "parrying": 232,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 232,
+        "distribution": 175,
+        "sweeping": 194,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "A commanding presence, Roberto Cortés excelled with exceptional reflexes and shot-stopping. He organized his defense effectively, though his distribution was inconsistent.",
+    "careerSummary": "Roberto Cortés emerged at Colo-Colo before a peak at Real Madrid in the early 1930s. He concluded his European journey with a brief, impactful spell at Torino.",
+    "career": [
+      { "season": "1926", "clubName": "Chilex Chuquicamata" },
+      { "season": "1927", "clubName": "Chilex Chuquicamata" },
+      { "season": "1928", "clubName": "Chilex Chuquicamata" },
+      { "season": "1929", "clubName": "Chilex Chuquicamata" },
+      { "season": "1930", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1931", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1932", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1933", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1934", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1935", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1936", "club": "club-social-y-deportivo-colo-colo-1925" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1930, "to": 1930 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q544266" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ROT",
+      "hairText": "Dark, short, slicked back",
+      "hairTextFields": ["hairColour"],
+      "id": 1155,
+      "lookPhotoDate": "1934",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Viejito_Cort%C3%A9s_-_1934.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "high",
+        "national": [
+          { "from": 1930, "rows": 1, "team": "Chile", "to": 1930 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Chilex Chuquicamata", "from": 1926, "to": 1929 },
+          { "apps": 25, "club": "club-social-y-deportivo-colo-colo-1925", "from": 1930, "goals": 0, "to": 1936 }
+        ]
+      }
+    }
+  }
+}

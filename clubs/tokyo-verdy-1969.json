@@ -1,0 +1,79 @@
+{
+  "name": "Tokyo Verdy",
+  "shortName": "VER",
+  "country": "JPN",
+  "founded": "1969",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0d8049",
+        "pattern": "plain",
+        "trim": "#242424",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green, black trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#f6f6f6",
+        "pattern": "plain",
+        "trim": "#0a673a",
+        "shorts": "#0a673a",
+        "socks": "#ffffff",
+        "description": "white, dark green trim; dark green shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "JSL Cup", "season": "1979" },
+    { "competition": "List of Japanese football champions", "season": "1983" },
+    { "competition": "Emperor's Cup", "season": "1984" },
+    { "competition": "List of Japanese football champions", "season": "1984" },
+    { "competition": "JSL Cup", "season": "1985" },
+    { "competition": "Emperor's Cup", "season": "1986" },
+    { "competition": "AFC Champions League Elite", "season": "1986/87" },
+    { "competition": "List of Japanese football champions", "season": "1986/87" },
+    { "competition": "Emperor's Cup", "season": "1987" },
+    { "competition": "Japan Soccer League", "season": "1990/91" },
+    { "competition": "List of Japanese football champions", "season": "1990/91" },
+    { "competition": "JSL Cup", "season": "1991" },
+    { "competition": "Japan Soccer League", "season": "1991/92" },
+    { "competition": "List of Japanese football champions", "season": "1991/92" },
+    { "competition": "J.League Cup", "season": "1992" },
+    { "competition": "J.League Cup", "season": "1993" },
+    { "competition": "J1 League", "season": "1993" },
+    { "competition": "J.League Cup", "season": "1994" },
+    { "competition": "J1 League", "season": "1994" },
+    { "competition": "Japanese Super Cup", "season": "1994" },
+    { "competition": "Japanese Super Cup", "season": "1995" },
+    { "competition": "Emperor's Cup", "season": "1996" },
+    { "competition": "J.League Cup", "season": "2002" },
+    { "competition": "Emperor's Cup", "season": "2004" },
+    { "competition": "Japanese Super Cup", "season": "2005" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q620499" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tokium Arcanum",
+      "cloneShortName": "RCN",
+      "fictionalId": 53,
+      "foundedSource": "https://www.wikidata.org/wiki/Q620499",
+      "id": 109,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tokyo_Verdy&oldid=1383884108",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tokyo_Verdy&oldid=1383884108",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tokium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

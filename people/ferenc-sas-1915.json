@@ -1,0 +1,158 @@
+{
+  "name": { "known": "Ferenc Sas", "given": "Ferenc", "family": "Sohn", "full": "Ferenc Sohn" },
+  "born": "1915",
+  "nationality": "HUN",
+  "appearance": {
+    "height": 168,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1941,
+    "mainClub": "boca-juniors-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "Central forward in the 1930s known for his agility and goal-scoring ability; a key attacker for Hungary.",
+    "careerSummary": "Emerged at Újpest; peak at Ferencváros (1930s); Hungarian league legend, 7x top scorer.",
+    "career": [
+      { "season": "1934/35", "club": "mtk-budapest-1888" },
+      { "season": "1935/36", "club": "mtk-budapest-1888" },
+      { "season": "1936/37", "club": "mtk-budapest-1888" },
+      { "season": "1937/38", "club": "mtk-budapest-1888" },
+      { "season": "1938", "club": "boca-juniors-1905" },
+      { "season": "1939", "club": "boca-juniors-1905" },
+      { "season": "1940", "club": "boca-juniors-1905" },
+      { "season": "1941", "club": "boca-juniors-1905" },
+      { "season": "1942", "club": "argentinos-juniors-1904" },
+      { "season": "1943", "club": "argentinos-juniors-1904" },
+      { "season": "1944", "club": "argentinos-juniors-1904" },
+      { "season": "1945", "club": "argentinos-juniors-1904" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1936, "to": 1936 },
+      { "team": "HUN", "from": 1937, "to": 1937 },
+      { "team": "HUN", "from": 1938, "to": 1938 }
+    ],
+    "honours": [
+      { "team": "boca-juniors-1905", "competition": "AFA Liga Profesional de Fútbol", "season": "1940" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1060761" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "FCS",
+      "id": 5770,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 17, "from": 1936, "goals": 2, "rows": 3, "team": "Hungary", "to": 1938 }
+        ],
+        "palmares": [
+          { "competition": "Argentine Primera División", "count": 1 }
+        ],
+        "stays": [
+          { "apps": 84, "club": "mtk-budapest-1888", "from": 1934, "goals": 15, "to": 1938 },
+          { "club": "boca-juniors-1905", "from": 1938, "to": 1941 },
+          { "apps": 72, "club": "argentinos-juniors-1904", "from": 1942, "goals": 12, "to": 1945 }
+        ]
+      }
+    }
+  }
+}

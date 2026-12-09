@@ -1,0 +1,34 @@
+{
+  "name": { "known": "Romà Forns", "given": "Romà", "family": "Forns" },
+  "born": "1885",
+  "nationality": "ESP",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "barcelona-1899", "from": 1926, "to": 1929 }
+    ],
+    "honours": [
+      { "team": "barcelona-1899", "competition": "Catalonia Championship", "season": "1928" },
+      { "team": "barcelona-1899", "competition": "Copa del Rey", "season": "1928" },
+      { "team": "barcelona-1899", "competition": "La Liga", "season": "1928/29" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q530513" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Romà_Forns" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 573,
+        "sources": [
+          { "reference": "Q530513", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Romà_Forns", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the first La Liga title and a Copa del Rey with Barcelona, marking a significant but brief top-division coaching career."
+      },
+      "dnaCode": "OMF",
+      "id": 11376
+    }
+  }
+}

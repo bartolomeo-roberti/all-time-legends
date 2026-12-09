@@ -1,0 +1,48 @@
+{
+  "name": { "known": "Alberto Gamero", "given": "Alberto", "family": "Gamero" },
+  "born": "1964",
+  "nationality": "COL",
+  "appearance": { "skinTone": "medium" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Chía", "from": 2003, "to": 2003 },
+      { "teamName": "Bogotá", "from": 2004, "to": 2004 },
+      { "teamName": "Boyacá Chicó", "from": 2006, "to": 2013 },
+      { "team": "gold-eagles-2008", "from": 2013, "to": 2014 },
+      { "team": "deportes-tolima-1954", "from": 2014, "to": 2016 },
+      { "team": "junior-de-barranquilla-1924", "from": 2016, "to": 2017 },
+      { "team": "deportes-tolima-1954", "from": 2017, "to": 2019 },
+      { "team": "millonarios-1946", "from": 2019, "to": 2024 },
+      { "team": "deportivo-cali-1912", "from": 2025, "to": 2026 },
+      { "team": "millonarios-1946", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "deportes-tolima-1954", "competition": "Copa Colombia", "season": "2014" },
+      { "team": "deportes-tolima-1954", "competition": "Liga DIMAYOR", "season": "2018" },
+      { "team": "millonarios-1946", "competition": "Copa Colombia", "season": "2022" },
+      { "team": "millonarios-1946", "competition": "Liga DIMAYOR", "season": "2023" },
+      { "team": "millonarios-1946", "competition": "Superliga Colombiana", "season": "2024" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5663055" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Alberto_Gamero" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 600,
+        "sources": [
+          { "reference": "Q5663055", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Alberto_Gamero", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Colombia with multiple league titles and domestic cups, but no continental or major international success."
+      },
+      "dnaCode": "EEO",
+      "id": 11393,
+      "lookPhotoDate": "2016-12-07",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Bobpati%C3%B1ogameroenSKBO.png"
+    }
+  }
+}

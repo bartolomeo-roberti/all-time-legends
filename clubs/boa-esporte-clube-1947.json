@@ -1,0 +1,49 @@
+{
+  "name": "Boa Esporte Clube",
+  "shortName": "BEC",
+  "country": "BRA",
+  "founded": "1947",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#007d3b",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, green trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f20000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Varginha Vitis",
+      "cloneShortName": "VHA",
+      "fictionalId": 1166,
+      "foundedSource": "https://www.wikidata.org/wiki/Q919695",
+      "id": 2039,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Boa_Esporte_Clube&oldid=1330667789",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Boa_Esporte_Clube&oldid=1330667789",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Varginha",
+      "latinCitySource": "latinized"
+    }
+  }
+}

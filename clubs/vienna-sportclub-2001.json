@@ -1,0 +1,52 @@
+{
+  "name": "Vienna Sportclub",
+  "shortName": "VIE",
+  "country": "AUT",
+  "founded": "2001",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#333333",
+        "pattern": "plain",
+        "trim": "#333333",
+        "shorts": "#1e1e1e",
+        "socks": "#333333",
+        "description": "dark grey; black shorts, dark grey socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q875889" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vindobona Crinita",
+      "cloneShortName": "CTA",
+      "fictionalId": 1849,
+      "foundedSource": "https://www.wikidata.org/wiki/Q875889",
+      "id": 2784,
+      "kits": {
+        "away": {
+          "source": "https://de.wikipedia.org/w/index.php?title=Wiener_Sportklub&oldid=261149172",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://de.wikipedia.org/w/index.php?title=Wiener_Sportklub&oldid=261149172",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vindobona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

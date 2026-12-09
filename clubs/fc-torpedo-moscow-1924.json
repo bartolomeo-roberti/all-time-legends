@@ -1,0 +1,61 @@
+{
+  "name": "FC Torpedo Moscow",
+  "fullName": "Football Club Torpedo Moscow",
+  "shortName": "TRP",
+  "country": "RUS",
+  "founded": "1924",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ededed",
+        "pattern": "plain",
+        "trim": "#f6f6f6",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#2a2a2a",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Soviet Cup", "season": "1960" },
+    { "competition": "Soviet Top League", "season": "1960" },
+    { "competition": "Soviet Top League", "season": "1965" },
+    { "competition": "Soviet Cup", "season": "1968" },
+    { "competition": "Soviet Cup", "season": "1972" },
+    { "competition": "Russian First League", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q324338" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Moscua Potens",
+      "cloneShortName": "PTN",
+      "fictionalId": 600,
+      "foundedSource": "https://www.wikidata.org/wiki/Q324338",
+      "id": 912,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Torpedo_Moscow&oldid=1383915562",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Torpedo_Moscow&oldid=1383915562",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Moscua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

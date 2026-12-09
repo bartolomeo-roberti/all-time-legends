@@ -1,0 +1,50 @@
+{
+  "name": "El-Kanemi Warriors",
+  "fullName": "El-Kanemi Warriors Football Club",
+  "shortName": "EKW",
+  "country": "NGA",
+  "founded": "1986",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#177245",
+        "shorts": "#008000",
+        "socks": "#ffff00",
+        "description": "yellow, dark teal trim; green shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#800000",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "dark red, yellow trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Maidugurium Arenae",
+      "cloneShortName": "MDG",
+      "fictionalId": 1610,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3049675",
+      "id": 2509,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=El-Kanemi_Warriors&oldid=173894815",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=El-Kanemi_Warriors&oldid=173894815",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Maidugurium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

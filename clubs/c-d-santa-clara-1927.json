@@ -1,0 +1,50 @@
+{
+  "name": "C.D. Santa Clara",
+  "fullName": "Clube Desportivo Santa Clara",
+  "shortName": "CDS",
+  "country": "POR",
+  "founded": "1927",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "ancora" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ce0000",
+        "pattern": "plain",
+        "trim": "#ce0000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000055",
+        "socks": "#ffdd00",
+        "description": "white; navy shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pontadelgada Ventosa",
+      "cloneShortName": "PDA",
+      "fictionalId": 662,
+      "foundedSource": "https://www.wikidata.org/wiki/Q740637",
+      "id": 1006,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Santa_Clara&oldid=1383185957",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Santa_Clara&oldid=1383185957",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pontadelgada",
+      "latinCitySource": "latinized"
+    }
+  }
+}

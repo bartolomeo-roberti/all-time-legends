@@ -1,0 +1,55 @@
+{
+  "name": "Hassania Agadir",
+  "shortName": "HSS",
+  "country": "MAR",
+  "founded": "1946",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#00a2e8",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#0099cc",
+        "socks": "#0099cc",
+        "description": "turquoise, red trim; turquoise shorts, turquoise socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Botola Pro", "season": "2018/19" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1588638" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Agadirum Forte",
+      "cloneShortName": "FOR",
+      "fictionalId": 1777,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1588638",
+      "id": 2712,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hassania_Agadir&oldid=1379707560",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hassania_Agadir&oldid=1379707560",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Agadirum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

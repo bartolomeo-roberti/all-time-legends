@@ -1,0 +1,49 @@
+{
+  "name": "Fujieda MYFC",
+  "shortName": "FMY",
+  "country": "JPN",
+  "founded": "2009",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#d070da",
+        "pattern": "plain",
+        "trim": "#950060",
+        "shorts": "#993399",
+        "socks": "#993399",
+        "description": "lilac, claret trim; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#f8f4f5",
+        "pattern": "plain",
+        "trim": "#ff607f",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, pink trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Fuiieda Aurea",
+      "cloneShortName": "FUI",
+      "fictionalId": 1416,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1342155",
+      "id": 2302,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fujieda_MYFC&oldid=1384266406",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fujieda_MYFC&oldid=1384266406",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Fuiieda",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "RC Celta Fortuna",
+  "fullName": "Real Club Celta de Vigo Fortuna",
+  "shortName": "CFO",
+  "country": "ESP",
+  "founded": "1927",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#90ccff",
+        "pattern": "plain",
+        "trim": "#ebe6df",
+        "shorts": "#f6f1ea",
+        "socks": "#90ccff",
+        "description": "light blue, cream trim; white shorts, light blue socks"
+      },
+      "away": {
+        "shirt": "#0a2339",
+        "pattern": "plain",
+        "trim": "#0a2339",
+        "shorts": "#0a2339",
+        "socks": "#0a2339",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vigum Maris",
+      "cloneShortName": "VIG",
+      "fictionalId": 193,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2311865",
+      "id": 338,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RC_Celta_Fortuna&oldid=1384548869",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RC_Celta_Fortuna&oldid=1384548869",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vigum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

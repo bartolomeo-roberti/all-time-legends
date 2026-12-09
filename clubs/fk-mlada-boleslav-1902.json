@@ -1,0 +1,57 @@
+{
+  "name": "FK Mladá Boleslav",
+  "fullName": "Fotbalový Klub Mladá Boleslav",
+  "shortName": "MLA",
+  "country": "CZE",
+  "founded": "1902",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#001e6f",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0042ff",
+        "socks": "#0042ff",
+        "description": "dark blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffdd00",
+        "pattern": "plain",
+        "trim": "#ffdd00",
+        "shorts": "#ffdd00",
+        "socks": "#ffdd00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czech Cup", "season": "2010/11" },
+    { "competition": "Czech Cup", "season": "2015/16" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q328332" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mladaboleslavum Pilorum",
+      "cloneShortName": "PLR",
+      "fictionalId": 680,
+      "foundedSource": "https://www.wikidata.org/wiki/Q328332",
+      "id": 1029,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Mlad%C3%A1_Boleslav&oldid=1384071782",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Mlad%C3%A1_Boleslav&oldid=1384071782",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mladaboleslavum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

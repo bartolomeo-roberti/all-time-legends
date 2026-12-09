@@ -1,0 +1,38 @@
+{
+  "name": { "known": "Robert Firth", "given": "Robert", "family": "Firth" },
+  "born": "1887",
+  "nationality": "ENG",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 118,
+    "spells": [
+      { "team": "racing-de-santander-1913", "from": 1930, "to": 1932 },
+      { "team": "real-madrid-1902", "from": 1932, "to": 1934 }
+    ],
+    "honours": [
+      { "team": "real-madrid-1902", "competition": "Campeonato Regional Centro", "season": "1932/33" },
+      { "team": "real-madrid-1902", "competition": "La Liga", "season": "1932/33" },
+      { "team": "real-madrid-1902", "competition": "Campeonato Regional Centro", "season": "1933/34" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4483159" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Robert_Firth_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 513,
+        "sources": [
+          { "reference": "Q4483159", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Robert_Firth_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "He had a brief but notable top-division career, winning La Liga and two regional titles with Real Madrid, but lacked sustained success or major international honors."
+      },
+      "dnaCode": "OBF",
+      "id": 11336,
+      "lookPhotoDate": "1920-08-10",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Bob_Firth.jpg"
+    }
+  }
+}

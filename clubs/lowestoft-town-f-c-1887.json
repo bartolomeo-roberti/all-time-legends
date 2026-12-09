@@ -1,0 +1,50 @@
+{
+  "name": "Lowestoft Town F.C.",
+  "fullName": "Lowestoft Town Football Club",
+  "shortName": "LOW",
+  "country": "ENG",
+  "founded": "1887",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "blue; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff5500",
+        "pattern": "plain",
+        "trim": "#f95100",
+        "shorts": "#ff5500",
+        "socks": "#ff5500",
+        "description": "orange; orange shorts, orange socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lovestoftum Harenarum",
+      "cloneShortName": "LVS",
+      "fictionalId": 373,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6416849",
+      "id": 590,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lowestoft_Town_F.C.&oldid=1384712525",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lowestoft_Town_F.C.&oldid=1384712525",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lovestoftum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

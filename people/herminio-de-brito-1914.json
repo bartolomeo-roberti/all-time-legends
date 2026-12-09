@@ -1,0 +1,149 @@
+{
+  "name": {
+    "known": "Hermínio de Brito",
+    "given": "Hermínio",
+    "family": "de Brito",
+    "full": "Hermínio Américo de Brito"
+  },
+  "born": "1914",
+  "nationality": "BRA",
+  "appearance": { "height": 171, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1938,
+    "mainClub": "flamengo-1895",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Dynamic midfielder praised for his stamina and passing accuracy in Brazil's early football development.",
+    "careerSummary": "Emerged at Belenenses; peak at Belenenses (1930s); creative midfielder, 1930s Portuguese football icon.",
+    "career": [
+      { "season": "1933", "club": "corinthians-1910" },
+      { "season": "1934", "club": "corinthians-1910" },
+      { "season": "1935", "club": "corinthians-1910" },
+      { "season": "1936", "club": "corinthians-1910" },
+      { "season": "1938", "club": "flamengo-1895" },
+      { "season": "1939", "club": "flamengo-1895" },
+      { "season": "1939", "club": "penarol-1891" },
+      { "season": "1939", "club": "independiente-1905" },
+      { "season": "1940", "club": "vasco-da-gama-1898" },
+      { "season": "1941", "club": "vasco-da-gama-1898" },
+      { "season": "1945", "club": "bangu-1904" },
+      { "season": "1946", "club": "bangu-1904" },
+      { "season": "1947", "club": "bangu-1904" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1935010" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "HBT",
+      "id": 8665,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "rows": 0, "team": "Brazil" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 86, "club": "corinthians-1910", "from": 1933, "goals": 1, "to": 1936 },
+          { "apps": 20, "club": "flamengo-1895", "from": 1938, "goals": 1, "to": 1939 },
+          { "club": "penarol-1891", "from": 1939, "to": 1939 },
+          { "club": "independiente-1905", "from": 1939, "to": 1939 },
+          { "club": "vasco-da-gama-1898", "from": 1940, "to": 1941 },
+          { "apps": 39, "club": "bangu-1904", "from": 1945, "goals": 3, "to": 1947 }
+        ]
+      }
+    }
+  }
+}

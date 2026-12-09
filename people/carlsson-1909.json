@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Carlsson", "given": "Rune", "family": "Carlsson", "full": "Rune Carlsson" },
+  "born": "1909",
+  "nationality": "SWE",
+  "appearance": { "height": 163, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "ifk-eskilstuna-1897",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "CMF known for intelligent positioning and playmaking in Sweden's early 20th century football.",
+    "careerSummary": "Emerged at IFK Göteborg; peak at AIK (1920s); pioneering Swedish midfielder, 18 caps.",
+    "career": [
+      { "season": "1928/29", "club": "ifk-eskilstuna-1897" },
+      { "season": "1929/30", "club": "ifk-eskilstuna-1897" },
+      { "season": "1930/31", "club": "ifk-eskilstuna-1897" },
+      { "season": "1931/32", "club": "ifk-eskilstuna-1897" },
+      { "season": "1932/33", "club": "ifk-eskilstuna-1897" },
+      { "season": "1933/34", "club": "ifk-eskilstuna-1897" },
+      { "season": "1934/35", "club": "ifk-eskilstuna-1897" },
+      { "season": "1935/36", "club": "ifk-eskilstuna-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "B", "from": 1930, "to": 1930 },
+      { "team": "SWE", "from": 1930, "to": 1930 },
+      { "team": "SWE", "from": 1931, "to": 1931 },
+      { "team": "SWE", "from": 1932, "to": 1932 },
+      { "team": "SWE", "from": 1933, "to": 1933 },
+      { "team": "SWE", "from": 1934, "to": 1934 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2006412" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "RUN",
+      "id": 8690,
+      "lookPhotoDate": "1935",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Swefootball_rune_carlsson.jpg",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "from": 1930, "goals": 0, "rows": 1, "team": "Sweden B", "to": 1930 },
+          { "apps": 7, "from": 1930, "goals": 0, "rows": 5, "team": "Sweden", "to": 1934 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "ifk-eskilstuna-1897", "from": 1928, "to": 1936 },
+          { "club": "if-verdandi-1900", "to": 1927 }
+        ]
+      }
+    }
+  }
+}

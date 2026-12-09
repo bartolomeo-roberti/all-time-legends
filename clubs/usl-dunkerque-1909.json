@@ -1,0 +1,50 @@
+{
+  "name": "USL Dunkerque",
+  "fullName": "Union Sportive de Dunkerque",
+  "shortName": "DUN",
+  "country": "FRA",
+  "founded": "1909",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#06277e",
+        "pattern": "plain",
+        "trim": "#beba9d",
+        "shorts": "#ffffff",
+        "socks": "#000066",
+        "description": "dark blue, beige trim; white shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#bf3939",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#990000",
+        "socks": "#990000",
+        "description": "dark red, white trim; dark red shorts, dark red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dunquerca Obsidionalis",
+      "cloneShortName": "BSD",
+      "fictionalId": 1322,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1815297",
+      "id": 2199,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=USL_Dunkerque&oldid=1384726380",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=USL_Dunkerque&oldid=1384726380",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dunquerca",
+      "latinCitySource": "la-label"
+    }
+  }
+}

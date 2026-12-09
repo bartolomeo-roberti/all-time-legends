@@ -1,0 +1,50 @@
+{
+  "name": "Villarreal CF B",
+  "fullName": "Villarreal Club de Fútbol B",
+  "shortName": "VAB",
+  "country": "ESP",
+  "founded": "1999",
+  "colours": { "primary": "#ecc42a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#cbcbcb",
+        "pattern": "plain",
+        "trim": "#1880ff",
+        "shorts": "#cbcbcb",
+        "socks": "#cbcbcb",
+        "description": "light grey, turquoise trim; light grey shorts, light grey socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Villarrealum Lucidum",
+      "cloneShortName": "VAB",
+      "fictionalId": 732,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1094113",
+      "id": 1107,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Villarreal_CF_B&oldid=1372819811",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Villarreal_CF_B&oldid=1372819811",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Villarrealum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

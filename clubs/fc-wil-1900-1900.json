@@ -1,0 +1,50 @@
+{
+  "name": "FC Wil 1900",
+  "fullName": "Football Club Wil 1900",
+  "shortName": "WIL",
+  "country": "SUI",
+  "founded": "1900",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vilum Lacustre",
+      "cloneShortName": "LRE",
+      "fictionalId": 905,
+      "foundedSource": "https://www.wikidata.org/wiki/Q187091",
+      "id": 1701,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Wil&oldid=1377222375",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Wil&oldid=1377222375",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vilum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

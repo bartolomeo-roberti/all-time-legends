@@ -1,0 +1,66 @@
+{
+  "name": "Dukla Prague",
+  "fullName": "FK Dukla Prague",
+  "shortName": "DUP",
+  "country": "CZE",
+  "founded": "1948",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "quarterly", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#67111a",
+        "pattern": "plain",
+        "trim": "#ffe100",
+        "shorts": "#fcc826",
+        "socks": "#67111a",
+        "description": "maroon, yellow trim; amber shorts, maroon socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czechoslovak First League", "season": "1953" },
+    { "competition": "Czechoslovak First League", "season": "1956" },
+    { "competition": "Czechoslovak First League", "season": "1957/58" },
+    { "competition": "Czechoslovak Cup", "season": "1960/61" },
+    { "competition": "Czechoslovak First League", "season": "1960/61" },
+    { "competition": "International Soccer League", "season": "1961" },
+    { "competition": "Czechoslovak First League", "season": "1961/62" },
+    { "competition": "International Soccer League", "season": "1962" },
+    { "competition": "Czechoslovak First League", "season": "1962/63" },
+    { "competition": "International Soccer League", "season": "1963" },
+    { "competition": "Czechoslovak First League", "season": "1963/64" },
+    { "competition": "International Soccer League", "season": "1964" },
+    { "competition": "Czechoslovak Cup", "season": "1964/65" },
+    { "competition": "Czechoslovak Cup", "season": "1965" },
+    { "competition": "Czechoslovak First League", "season": "1965/66" },
+    { "competition": "Czechoslovak Cup", "season": "1966" },
+    { "competition": "Czechoslovak Cup", "season": "1969" },
+    { "competition": "Czechoslovak First League", "season": "1976/77" },
+    { "competition": "Czechoslovak First League", "season": "1978/79" },
+    { "competition": "Czechoslovak Cup", "season": "1980/81" },
+    { "competition": "Czechoslovak First League", "season": "1981/82" },
+    { "competition": "Czechoslovak Cup", "season": "1982/83" },
+    { "competition": "Czechoslovak Cup", "season": "1989/90" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1199965" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Praga Aurea",
+      "cloneShortName": "PGA",
+      "fictionalId": 650,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1199965",
+      "id": 988,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dukla_Prague&oldid=1345292842",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Praga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

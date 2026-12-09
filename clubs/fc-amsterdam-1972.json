@@ -1,0 +1,50 @@
+{
+  "name": "FC Amsterdam",
+  "shortName": "AMS",
+  "country": "NED",
+  "founded": "1972",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "red and black vertical stripes, black trim; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Amstelodamum Piscatorum",
+      "cloneShortName": "AMS",
+      "fictionalId": 25,
+      "foundedSource": "https://www.wikidata.org/wiki/Q386241",
+      "id": 60,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Amsterdam&oldid=1326200217",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Amsterdam&oldid=1326200217",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Amstelodamum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

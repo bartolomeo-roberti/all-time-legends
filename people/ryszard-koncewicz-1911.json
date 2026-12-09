@@ -1,0 +1,38 @@
+{
+  "name": { "known": "Ryszard Koncewicz", "given": "Ryszard", "family": "Koncewicz" },
+  "born": "1911",
+  "nationality": "POL",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Lechia Gdańsk", "from": 1949, "to": 1949 },
+      { "teamName": "Ruch Chorzów", "from": 1950, "to": 1952 },
+      { "teamName": "Polonia Bytom", "from": 1952, "to": 1955 },
+      { "team": "legia-warsaw-1916", "from": 1956, "to": 1958 },
+      { "team": "POL", "from": 1968, "to": 1970 },
+      { "teamName": "Gwardia Warsaw", "from": 1975, "to": 1975 }
+    ],
+    "honours": [
+      { "team": "legia-warsaw-1916", "competition": "Polish Cup", "season": "1955/56" },
+      { "team": "legia-warsaw-1916", "competition": "Ekstraklasa", "season": "1956" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q7385398" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ryszard_Koncewicz" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 687,
+        "sources": [
+          { "reference": "Q7385398", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ryszard_Koncewicz", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Polish league titles and cups with Ruch Chorzów, Polonia Bytom, and Legia Warsaw, marking a solid top-division career in Poland."
+      },
+      "dnaCode": "KCW",
+      "id": 11458
+    }
+  }
+}

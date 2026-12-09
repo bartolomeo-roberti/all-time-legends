@@ -1,0 +1,53 @@
+{
+  "name": "Goyang KB Kookmin Bank FC",
+  "fullName": "Goyang KB Kookmin Bank Football Club",
+  "shortName": "GKB",
+  "country": "KOR",
+  "founded": "2000",
+  "colours": { "primary": "#ecc42a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffd700",
+        "pattern": "plain",
+        "trim": "#ffd700",
+        "shorts": "#808080",
+        "socks": "#ffd700",
+        "description": "yellow; grey shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#808080",
+        "socks": "#ffffff",
+        "description": "white; grey shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "National Semi-professional Football Championship (South Korea)", "season": "1993" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Goiangum Serenatum",
+      "cloneShortName": "GNG",
+      "fictionalId": 1121,
+      "foundedSource": "https://www.wikidata.org/wiki/Q484382",
+      "id": 1991,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Goyang_KB_Kookmin_Bank_FC&oldid=1381171825",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Goyang_KB_Kookmin_Bank_FC&oldid=1381171825",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Goiangum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

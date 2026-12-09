@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Byrne", "given": "Roger", "family": "Byrne", "full": "Roger William Byrne" },
+  "born": "1929",
+  "nationality": "ENG",
+  "appearance": {
+    "height": 175,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1955,
+    "mainClub": "manchester-united-1878",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Hard-tackling defender known for no-nonsense clearances and leadership; 1950s-60s English defensive rock.",
+    "careerSummary": "Emerged at Millwall; captain at West Ham (1950-61), 'Academy of Football' leader; tragically died in 1961 plane crash.",
+    "career": [
+      { "season": "1951/52", "club": "manchester-united-1878", "apps": 24, "goals": 7 },
+      { "season": "1952/53", "club": "manchester-united-1878", "apps": 40, "goals": 2 },
+      { "season": "1953/54", "club": "manchester-united-1878", "apps": 41, "goals": 3 },
+      { "season": "1954/55", "club": "manchester-united-1878", "apps": 39, "goals": 2 },
+      { "season": "1955/56", "club": "manchester-united-1878", "apps": 39, "goals": 3 },
+      { "season": "1956/57", "club": "manchester-united-1878", "apps": 36, "goals": 0 },
+      { "season": "1957/58", "club": "manchester-united-1878", "apps": 26, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1954, "to": 1954, "caps": 9, "goals": 0 },
+      { "team": "ENG", "from": 1955, "to": 1955, "caps": 8, "goals": 0 },
+      { "team": "ENG", "from": 1956, "to": 1956, "caps": 9, "goals": 0 },
+      { "team": "ENG", "from": 1957, "to": 1957, "caps": 7, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "manchester-united-1878", "competition": "Football League First Division", "season": "1951/52" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1952/53" },
+      { "team": "manchester-united-1878", "competition": "Football League First Division", "season": "1955/56" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1956/57" },
+      { "team": "manchester-united-1878", "competition": "Football League First Division", "season": "1956/57" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1957/58" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q344862" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "RYR",
+      "id": 8022,
+      "lookPhotoDate": "2020-09-26",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Roger_Byrne.jpg",
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "apps": 33, "from": 1954, "goals": 0, "rows": 4, "team": "England", "to": 1957 }
+        ],
+        "palmares": [
+          { "competition": "Premier League / English First Division", "count": 3 },
+          { "competition": "Community Shield", "count": 3 }
+        ],
+        "stays": [
+          { "apps": 245, "club": "manchester-united-1878", "from": 1951, "goals": 17, "to": 1958 }
+        ]
+      }
+    }
+  }
+}

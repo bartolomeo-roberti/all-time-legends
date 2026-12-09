@@ -1,0 +1,56 @@
+{
+  "name": "Recreativo de Huelva",
+  "fullName": "Real Club Recreativo de Huelva",
+  "shortName": "HUE",
+  "country": "ESP",
+  "founded": "1889",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#00003d",
+        "shorts": "#000050",
+        "socks": "#000050",
+        "description": "white, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#dfc06f",
+        "pattern": "plain",
+        "trim": "#00005c",
+        "shorts": "#dfc06f",
+        "socks": "#dfc06f",
+        "description": "beige, navy trim; beige shorts, beige socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "2005/06" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q12249" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Huelva Tartessia",
+      "cloneShortName": "TAR",
+      "fictionalId": 1487,
+      "foundedSource": "https://www.wikidata.org/wiki/Q12249",
+      "id": 2379,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Recreativo_de_Huelva&oldid=1384505372",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Recreativo_de_Huelva&oldid=1384505372",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Huelva",
+      "latinCitySource": "latinized"
+    }
+  }
+}

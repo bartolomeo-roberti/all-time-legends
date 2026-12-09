@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Georg Knöpfle", "given": "Georg", "family": "Knöpfle" },
+  "born": "1904",
+  "nationality": "GER",
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "team": "eintracht-braunschweig-1895", "from": 1937, "to": 1948 },
+      { "teamName": "Arminia Hannover", "from": 1948, "to": 1949 },
+      { "team": "hamburger-sv-1887", "from": 1949, "to": 1954 },
+      { "team": "bayern-munich-1900", "from": 1954, "to": 1954 },
+      { "team": "alemannia-aachen-1900", "from": 1955, "to": 1958 },
+      { "team": "werder-bremen-1899", "from": 1958, "to": 1963 },
+      { "team": "koln-1948", "from": 1963, "to": 1966 },
+      { "team": "hamburger-sv-1887", "from": 1969, "to": 1970 }
+    ],
+    "honours": [
+      { "team": "werder-bremen-1899", "competition": "DFB-Pokal", "season": "1960/61" },
+      { "team": "koln-1948", "competition": "Bundesliga", "season": "1963/64" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q96709" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Georg_Knöpfle" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 749,
+        "sources": [
+          { "reference": "Q96709", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Georg_Knöpfle", "type": "wikipedia" }
+        ],
+        "starsReason": "A few top-division seasons without any recorded honours as a head coach."
+      },
+      "dnaCode": "KFE",
+      "id": 11505
+    }
+  }
+}

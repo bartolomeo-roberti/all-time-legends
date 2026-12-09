@@ -1,0 +1,29 @@
+{
+  "name": { "known": "Charles Foweraker", "given": "Charles", "family": "Foweraker" },
+  "born": "1877",
+  "nationality": "WAL",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "bolton-1874", "from": 1919, "to": 1944 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2959086" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Charles_Foweraker" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 398,
+        "sources": [
+          { "reference": "Q2959086", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Charles_Foweraker", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with three FA Cup wins, making him Bolton Wanderers' most successful manager."
+      },
+      "dnaCode": "FWR",
+      "id": 11262
+    }
+  }
+}

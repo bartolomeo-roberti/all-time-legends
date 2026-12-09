@@ -1,0 +1,57 @@
+{
+  "name": "SPAL",
+  "fullName": "SPAL Ferrara",
+  "shortName": "SAV",
+  "country": "ITA",
+  "founded": "1907",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0a94cd",
+        "trim": "#0a94cd",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and turquoise vertical stripes, turquoise trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#212127",
+        "pattern": "plain",
+        "trim": "#00a2e8",
+        "shorts": "#1a1a20",
+        "socks": "#1a1a20",
+        "description": "black, turquoise trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "2016/17" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q13385" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ferraria Artium",
+      "cloneShortName": "FAH",
+      "fictionalId": 1856,
+      "foundedSource": "https://www.wikidata.org/wiki/Q13385",
+      "id": 2791,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ars_et_Labor_Ferrara_Calcio&oldid=1383177177",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ars_et_Labor_Ferrara_Calcio&oldid=1383177177",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ferraria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

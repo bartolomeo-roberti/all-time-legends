@@ -1,0 +1,50 @@
+{
+  "name": "MFK Chrudim",
+  "fullName": "Městský fotbalový klub Chrudim",
+  "shortName": "CHR",
+  "country": "CZE",
+  "founded": "1899",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#f40000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#898987",
+        "pattern": "plain",
+        "trim": "#848482",
+        "shorts": "#999999",
+        "socks": "#999999",
+        "description": "grey; grey shorts, grey socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chrudimum Textorum",
+      "cloneShortName": "CHR",
+      "fictionalId": 1174,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6715597",
+      "id": 2047,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MFK_Chrudim&oldid=1365459795",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MFK_Chrudim&oldid=1365459795",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chrudimum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

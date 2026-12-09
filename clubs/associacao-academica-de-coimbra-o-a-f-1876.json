@@ -1,0 +1,52 @@
+{
+  "name": "Associação Académica de Coimbra – O.A.F.",
+  "shortName": "CDM",
+  "country": "POR",
+  "founded": "1876",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Taça de Portugal", "season": "2011/12" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Conimbriga Fontium",
+      "cloneShortName": "CNM",
+      "fictionalId": 851,
+      "foundedSource": "https://www.wikidata.org/wiki/Q243235",
+      "id": 1594,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Acad%C3%A9mica_de_Coimbra_(football)&oldid=1383761704",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Acad%C3%A9mica_de_Coimbra_(football)&oldid=1383761704",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Conimbriga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

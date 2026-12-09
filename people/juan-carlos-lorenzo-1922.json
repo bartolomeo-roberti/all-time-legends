@@ -1,0 +1,87 @@
+{
+  "name": { "known": "Juan Carlos Lorenzo", "given": "Juan", "family": "Carlos Lorenzo" },
+  "born": "1922",
+  "nationality": "ARG",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 2, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "mallorca-1916", "from": 1958, "to": 1960 },
+      { "teamName": "San Lorenzo", "from": 1961, "to": 1962 },
+      { "team": "ARG", "from": 1962, "to": 1962 },
+      { "team": "lazio-1900", "from": 1962, "to": 1964 },
+      { "team": "roma-1927", "from": 1964, "to": 1965 },
+      { "teamName": "San Lorenzo", "from": 1965, "to": 1965 },
+      { "team": "river-plate-1901", "from": 1966, "to": 1966 },
+      { "team": "ARG", "from": 1966, "to": 1966 },
+      { "team": "river-plate-1901", "from": 1967, "to": 1967 },
+      { "team": "mallorca-1916", "from": 1967, "to": 1967 },
+      { "team": "mallorca-1916", "from": 1968, "to": 1968 },
+      { "team": "lazio-1900", "from": 1968, "to": 1971 },
+      { "teamName": "San Lorenzo", "from": 1972, "to": 1972 },
+      { "team": "atletico-madrid-1903", "from": 1973, "to": 1974 },
+      { "team": "union-de-santa-fe-1907", "from": 1975, "to": 1976 },
+      { "team": "boca-juniors-1905", "from": 1976, "to": 1979 },
+      { "team": "racing-club-1903", "from": 1980, "to": 1980 },
+      { "team": "argentinos-juniors-1904", "from": 1981, "to": 1981 },
+      { "teamName": "San Lorenzo", "from": 1981, "to": 1982 },
+      { "team": "atlante-1916", "from": 1982, "to": 1982 },
+      { "team": "velez-sarsfield-1910", "from": 1982, "to": 1983 },
+      { "team": "club-atletico-atlanta-1904", "from": 1983, "to": 1983 },
+      { "teamName": "Independiente", "from": 1984, "to": 1984 },
+      { "team": "lazio-1900", "from": 1984, "to": 1985 },
+      { "teamName": "San Lorenzo", "from": 1985, "to": 1985 },
+      { "team": "boca-juniors-1905", "from": 1987, "to": 1987 }
+    ],
+    "honours": [
+      { "team": "mallorca-1916", "competition": "Segunda División", "season": "1959/60" },
+      { "team": "roma-1927", "competition": "Coppa Italia", "season": "1963/64" },
+      { "team": "lazio-1900", "competition": "Serie B", "season": "1968/69" },
+      { "team": "boca-juniors-1905", "competition": "AFA Liga Profesional de Fútbol", "season": "1976" },
+      { "team": "boca-juniors-1905", "competition": "Copa Libertadores", "season": "1977" },
+      { "team": "boca-juniors-1905", "competition": "Intercontinental Cup (1960–2004)", "season": "1977" },
+      { "team": "boca-juniors-1905", "competition": "Copa Libertadores", "season": "1978" },
+      { "team": "club-atletico-atlanta-1904", "competition": "Primera B Metropolitana", "season": "1983" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q967859" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Juan_Carlos_Lorenzo" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "He was widely described as a strict, professional planner who built teams from the back and imposed hard training standards, a reputation reflected in his organized Boca sides.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He proved adaptable across leagues and opponents by reaching the 1974 European Cup final with Atlético Madrid and by repeatedly winning knockout and league titles with Boca.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record is built on established senior squads rather than a clear stream of youth breakthroughs, with his Boca and Lazio successes centered on experienced cores.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won major titles with Boca Juniors, including the 1976 Metropolitano, 1977 and 1978 Copa Libertadores, and the 1977 Intercontinental Cup, showing strong ability to lift winning squads.",
+            "source": "editor"
+          }
+        ],
+        "id": 172,
+        "sources": [
+          { "reference": "Q967859", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Juan_Carlos_Lorenzo", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Primera División with San Lorenzo and Boca Juniors, two Copa Libertadores and an Intercontinental Cup with Boca Juniors, and had a long career with various clubs and national teams."
+      },
+      "dnaCode": "JOO",
+      "id": 11111
+    }
+  }
+}

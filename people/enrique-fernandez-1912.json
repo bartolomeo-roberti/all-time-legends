@@ -1,0 +1,78 @@
+{
+  "name": { "known": "Enrique Fernández", "given": "Enrique", "family": "Fernández" },
+  "born": "1912",
+  "nationality": "URU",
+  "appearance": { "hairStyle": "bald", "beardStyle": "none" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "nacional-1899", "from": 1946, "to": 1946 },
+      { "team": "barcelona-1899", "from": 1947, "to": 1950 },
+      { "team": "nacional-1899", "from": 1950, "to": 1952 },
+      { "team": "real-madrid-1902", "from": 1953, "to": 1954 },
+      { "team": "club-social-y-deportivo-colo-colo-1925", "from": 1955, "to": 1956 },
+      { "team": "sporting-cp-1906", "from": 1957, "to": 1959 },
+      { "team": "real-betis-1907", "from": 1959, "to": 1960 },
+      { "team": "URU", "from": 1961, "to": 1962 },
+      { "teamName": "Gimnasia La Plata", "from": 1962, "to": 1962 },
+      { "team": "river-plate-1901", "from": 1964, "to": 1964 },
+      { "team": "c-d-palestino-1920", "from": 1965, "to": 1965 },
+      { "teamName": "Gimnasia La Plata", "from": 1966, "to": 1966 },
+      { "teamName": "Gimnasia La Plata", "from": 1967, "to": 1967 },
+      { "team": "URU", "from": 1967, "to": 1969 }
+    ],
+    "honours": [
+      { "team": "nacional-1899", "competition": "Liga AUF Uruguaya", "season": "1946" },
+      { "team": "barcelona-1899", "competition": "La Liga", "season": "1947/48" },
+      { "team": "barcelona-1899", "competition": "La Liga", "season": "1948/49" },
+      { "team": "barcelona-1899", "competition": "Latin Cup", "season": "1949" },
+      { "team": "nacional-1899", "competition": "Liga AUF Uruguaya", "season": "1950" },
+      { "team": "real-madrid-1902", "competition": "La Liga", "season": "1953/54" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q924075" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Enrique_Fernández_(footballer,_born_1912)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Long, successful spells at Barcelona and Real Madrid suggest he could impose order and maintain standards over time, even though the record does not show exceptional disciplinary evidence.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He won major titles at Barcelona and Real Madrid and later stayed effective across several leagues, which points to sound in-game adjustment, but there is little specific evidence of match-to-match tactical brilliance.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record shows no clear history of promoting young talent, and his honours came mainly from established clubs such as Barcelona, Real Madrid and Nacional rather than from youth-focused team building.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won league titles with Nacional, Barcelona and Real Madrid, showing repeated success in lifting elite squads to championships across multiple countries.",
+            "source": "editor"
+          }
+        ],
+        "id": 167,
+        "sources": [
+          { "reference": "Q924075", "type": "wikidata" },
+          {
+            "reference": "https://en.wikipedia.org/wiki/Enrique_Fernández_(footballer,_born_1912)",
+            "type": "wikipedia"
+          }
+        ],
+        "starsReason": "Won league titles in Uruguay, Spain (with both Barcelona and Real Madrid), and Portugal, along with the Latin Cup with Barcelona."
+      },
+      "dnaCode": "EFN",
+      "id": 11106,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Enrique_Fern%C3%A1ndez_Viola.jpg"
+    }
+  }
+}

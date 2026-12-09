@@ -1,0 +1,54 @@
+{
+  "name": "Gaziantep F.K.",
+  "fullName": "Gaziantep Futbol Kulübü",
+  "shortName": "GAZ",
+  "country": "TUR",
+  "founded": "1988",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e80505",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#e80505",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#e80505",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q824850" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gaziantepum Thermarum",
+      "cloneShortName": "GAZ",
+      "fictionalId": 872,
+      "foundedSource": "https://www.wikidata.org/wiki/Q824850",
+      "id": 1630,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gaziantep_F.K.&oldid=1380815793",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gaziantep_F.K.&oldid=1380815793",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gaziantepum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Club Celaya",
+  "shortName": "CYA",
+  "country": "MEX",
+  "founded": "1954",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fefeff",
+        "pattern": "plain",
+        "trim": "#000060",
+        "shorts": "#3bb9ff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; sky blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000060",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#292759",
+        "description": "navy, black trim; black shorts, navy socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1052781" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Celaia Fertilis",
+      "cloneShortName": "FES",
+      "fictionalId": 194,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1052781",
+      "id": 339,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Celaya_F.C.&oldid=1379311516",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Celaya_F.C.&oldid=1379311516",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Celaia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

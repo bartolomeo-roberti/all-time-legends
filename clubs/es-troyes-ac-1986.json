@@ -1,0 +1,57 @@
+{
+  "name": "ES Troyes AC",
+  "fullName": "Espérance Sportive Troyes AC",
+  "shortName": "TRO",
+  "country": "FRA",
+  "founded": "1986",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#eedbc7",
+        "pattern": "plain",
+        "trim": "#f1e2d4",
+        "shorts": "#fcedde",
+        "socks": "#fcedde",
+        "description": "cream; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "UEFA Intertoto Cup", "season": "2001" },
+    { "competition": "Ligue 2", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q501693" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Trecae Liliatae",
+      "cloneShortName": "LIL",
+      "fictionalId": 385,
+      "foundedSource": "https://www.wikidata.org/wiki/Q501693",
+      "id": 605,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ES_Troyes_AC&oldid=1377254275",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ES_Troyes_AC&oldid=1377254275",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Trecae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

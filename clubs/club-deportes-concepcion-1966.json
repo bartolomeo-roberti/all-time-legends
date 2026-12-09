@@ -1,0 +1,49 @@
+{
+  "name": "Club Deportes Concepción",
+  "shortName": "DEC",
+  "country": "CHI",
+  "founded": "1966",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5c4ab0",
+        "pattern": "plain",
+        "trim": "#5c4ab0",
+        "shorts": "#5c4ab0",
+        "socks": "#5c4ab0",
+        "description": "purple; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Conceptio Luminaris",
+      "cloneShortName": "LAI",
+      "fictionalId": 869,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2317166",
+      "id": 1623,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Concepci%C3%B3n_(Chile)&oldid=1382134471",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Concepci%C3%B3n_(Chile)&oldid=1382134471",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Conceptio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

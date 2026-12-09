@@ -1,0 +1,65 @@
+{
+  "name": { "known": "Manlio Scopigno", "given": "Manlio", "family": "Scopigno" },
+  "born": "1925",
+  "nationality": "ITA",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": -2, "reading": 2, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Rieti", "from": 1953, "to": 1955 },
+      { "teamName": "Todi", "from": 1955, "to": 1957 },
+      { "teamName": "Rieti", "from": 1957, "to": 1958 },
+      { "teamName": "Ortona", "from": 1958, "to": 1959 },
+      { "teamName": "Vicenza", "from": 1961, "to": 1965 },
+      { "team": "bologna-1909", "from": 1965, "to": 1966 },
+      { "team": "cagliari-1920", "from": 1966, "to": 1967 },
+      { "teamName": "Chicago Mustangs", "from": 1967, "to": 1967 },
+      { "team": "cagliari-1920", "from": 1968, "to": 1972 },
+      { "team": "roma-1927", "from": 1973, "to": 1973 },
+      { "teamName": "Vicenza", "from": 1974, "to": 1976 }
+    ],
+    "honours": [
+      { "team": "cagliari-1920", "competition": "Serie A", "season": "1969/70" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1784453" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Manlio_Scopigno" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "The record includes a five-month disqualification after he insulted a linesman, which points to limited touchline discipline despite team success.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Cagliari's title run in 1969-70 and the strong follow-up from runner-up form the previous season suggest he could adjust a winning side well over a campaign.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He is best remembered for building Cagliari around established stars like Gigi Riva, with no clear record in the gathered facts of bringing through major young first-team regulars himself.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Cagliari to the club's only Serie A title in 1969-70, a classic overachievement with a provincial side against stronger northern clubs.",
+            "source": "editor"
+          }
+        ],
+        "id": 275,
+        "sources": [
+          { "reference": "Q1784453", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Manlio_Scopigno", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Serie A title with Cagliari, a major achievement in a top-division career spanning several clubs."
+      },
+      "dnaCode": "OPG",
+      "id": 11179
+    }
+  }
+}

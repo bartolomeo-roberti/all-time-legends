@@ -1,0 +1,62 @@
+{
+  "name": "Huddersfield Town A.F.C.",
+  "shortName": "HUD",
+  "country": "ENG",
+  "founded": "1908",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#037ff8",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ff0000",
+        "shorts": "#f9f9f9",
+        "socks": "#000000",
+        "description": "blue and white vertical stripes, red trim; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ed1f2d",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ed1f2d",
+        "description": "red and black vertical stripes, black trim; black shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FA Cup", "season": "1921/22" },
+    { "competition": "FA Community Shield", "season": "1922" },
+    { "competition": "Football League First Division", "season": "1923/24" },
+    { "competition": "Football League First Division", "season": "1924/25" },
+    { "competition": "EFL League One play-offs", "season": "2012" },
+    { "competition": "EFL Championship play-offs", "season": "2017" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19473" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Huddersfieldum Textorum",
+      "cloneShortName": "TEM",
+      "fictionalId": 598,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19473",
+      "id": 910,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Huddersfield_Town_A.F.C.&oldid=1383024546",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Huddersfield_Town_A.F.C.&oldid=1383024546",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Huddersfieldum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

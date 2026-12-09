@@ -1,0 +1,57 @@
+{
+  "name": "Viborg FF",
+  "fullName": "Viborg Fodsports Forening",
+  "shortName": "VFF",
+  "country": "DEN",
+  "founded": "1896",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#006450",
+        "pattern": "plain",
+        "trim": "#006450",
+        "shorts": "#ffffff",
+        "socks": "#006450",
+        "description": "dark teal; white shorts, dark teal socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#006b62",
+        "trim": "#ffffff",
+        "shorts": "#006450",
+        "socks": "#ffffff",
+        "description": "white and dark teal vertical stripes; dark teal shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Danish 1st Division", "season": "2014/15" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q837956" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Viborgum Veneris",
+      "cloneShortName": "VNR",
+      "fictionalId": 468,
+      "foundedSource": "https://www.wikidata.org/wiki/Q837956",
+      "id": 716,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Viborg_FF&oldid=1382377083",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Viborg_FF&oldid=1382377083",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Viborgum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

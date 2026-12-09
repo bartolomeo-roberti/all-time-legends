@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Yoo Byung-ok", "given": "Byung-ok", "family": "Yoo", "full": "Yoo Byung-ok" },
+  "born": "1964",
+  "nationality": "KOR",
+  "appearance": { "height": 177, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1990,
+    "mainClub": "fc-pohang-steelers-1973",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Central defender known for his robust tackling and organizational skills; a stalwart in South Korea's defense during the 1980s.",
+    "careerSummary": "Emerged at Lucky-Goldstar Hwangso; peak at Busan IPark (1988-92); respected for tactical discipline.",
+    "career": [
+      { "season": "1987", "club": "fc-pohang-steelers-1973" },
+      { "season": "1988", "club": "fc-pohang-steelers-1973" },
+      { "season": "1989", "club": "fc-pohang-steelers-1973" },
+      { "season": "1990", "club": "fc-pohang-steelers-1973" },
+      { "season": "1991", "club": "fc-pohang-steelers-1973" },
+      { "season": "1992", "club": "fc-seoul-1983" },
+      { "season": "1993", "club": "fc-seoul-1983" },
+      { "season": "1994", "club": "fc-seoul-1983" },
+      { "season": "1995", "club": "fc-seoul-1983" }
+    ],
+    "nationalTeam": [
+      { "team": "KOR", "squad": "U20", "from": 1983, "to": 1983 },
+      { "team": "KOR", "from": 1983, "to": 1983, "caps": 3, "goals": 0 },
+      { "team": "KOR", "from": 1984, "to": 1984, "caps": 2, "goals": 0 },
+      { "team": "KOR", "from": 1985, "to": 1985, "caps": 11, "goals": 0 },
+      { "team": "KOR", "from": 1986, "to": 1986, "caps": 3, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q496110" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "YGK",
+      "id": 7491,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "from": 1983, "rows": 1, "team": "South Korea U20", "to": 1983 },
+          { "from": 1984, "rows": 4, "team": "South Korea", "to": 1986 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 101, "club": "fc-pohang-steelers-1973", "from": 1987, "goals": 0, "to": 1991 },
+          { "apps": 82, "club": "fc-seoul-1983", "from": 1992, "goals": 0, "to": 1995 }
+        ]
+      }
+    }
+  }
+}

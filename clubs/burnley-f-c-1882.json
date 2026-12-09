@@ -1,0 +1,63 @@
+{
+  "name": "Burnley F.C.",
+  "fullName": "Burnley Football Club",
+  "shortName": "BEY",
+  "country": "ENG",
+  "founded": "1882",
+  "colours": { "primary": "#3a72c8", "secondary": "#88282e" },
+  "crest": { "partition": "per-bend", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#841e43",
+        "pattern": "plain",
+        "trim": "#a1e7ff",
+        "shorts": "#ffffff",
+        "socks": "#841e43",
+        "description": "claret, light blue trim; white shorts, claret socks"
+      },
+      "away": {
+        "shirt": "#faefd9",
+        "pattern": "hoops",
+        "patternColour": "#bdb0a1",
+        "trim": "#1a2730",
+        "shorts": "#440c25",
+        "socks": "#faefd9",
+        "description": "white and beige hoops, black trim; maroon shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League First Division", "season": "1959/60" },
+    { "competition": "Football League Second Division", "season": "1972/73" },
+    { "competition": "FA Community Shield", "season": "1973/74" },
+    { "competition": "Anglo-Scottish Cup", "season": "1978/79" },
+    { "competition": "EFL Championship play-offs", "season": "2009" },
+    { "competition": "EFL Championship", "season": "2015/16" },
+    { "competition": "EFL Championship", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19458" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Burnleia Ignis",
+      "cloneShortName": "IGS",
+      "fictionalId": 363,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19458",
+      "id": 570,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Burnley_F.C.&oldid=1384528057",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Burnley_F.C.&oldid=1384528057",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Burnleia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

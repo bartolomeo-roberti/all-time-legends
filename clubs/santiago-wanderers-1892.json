@@ -1,0 +1,54 @@
+{
+  "name": "Santiago Wanderers",
+  "fullName": "Club de Deportes Santiago Wanderers",
+  "shortName": "SAW",
+  "country": "CHI",
+  "founded": "1892",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#004011",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0c3433",
+        "socks": "#0c3433",
+        "description": "dark green, white trim; dark green shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#004011",
+        "shorts": "#0c3433",
+        "socks": "#ffffff",
+        "description": "white, dark green trim; dark green shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División Profesional de Chile", "season": "1995" },
+    { "competition": "Liga de Primera", "season": "2001" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vallis Paradisi Ascensoria",
+      "cloneShortName": "ASC",
+      "fictionalId": 323,
+      "foundedSource": "https://www.wikidata.org/wiki/Q719338",
+      "id": 507,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Santiago_Wanderers&oldid=1380299196",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Santiago_Wanderers&oldid=1380299196",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vallis Paradisi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

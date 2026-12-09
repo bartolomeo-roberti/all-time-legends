@@ -1,0 +1,53 @@
+{
+  "name": "Ferroviário de Nampula",
+  "fullName": "Clube Ferroviário de Nampula",
+  "shortName": "NPL",
+  "country": "MOZ",
+  "founded": "1924",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2980344" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nampula Saxorum",
+      "cloneShortName": "SXO",
+      "fictionalId": 324,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2980344",
+      "id": 509,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Clube_Ferrovi%C3%A1rio_de_Nampula&oldid=1358999679",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Clube_Ferrovi%C3%A1rio_de_Nampula&oldid=1358999679",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nampula",
+      "latinCitySource": "la-label"
+    }
+  }
+}

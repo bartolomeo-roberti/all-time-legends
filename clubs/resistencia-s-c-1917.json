@@ -1,0 +1,50 @@
+{
+  "name": "Resistencia S.C.",
+  "fullName": "Resistencia Sport Club",
+  "shortName": "RSS",
+  "country": "PAR",
+  "founded": "1917",
+  "colours": { "primary": "#7fbcdc", "secondary": "#dc3a2c" },
+  "crest": { "partition": "quarterly", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#4ebdf3",
+        "pattern": "plain",
+        "trim": "#f8f8f8",
+        "shorts": "#77bbff",
+        "socks": "#77bbff",
+        "description": "sky blue, white trim; sky blue shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f8f8f8",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Assumptio Laterariae",
+      "cloneShortName": "AAI",
+      "fictionalId": 1556,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7315634",
+      "id": 2454,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Resistencia_S.C.&oldid=1344341292",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Resistencia_S.C.&oldid=1344341292",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Assumptio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

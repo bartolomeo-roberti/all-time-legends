@@ -1,0 +1,49 @@
+{
+  "name": "Washington Whips",
+  "shortName": "WHI",
+  "country": "USA",
+  "founded": "1967",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "red, white trim; red shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#e10000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vasingtonia Potomacensis",
+      "cloneShortName": "PTM",
+      "fictionalId": 1037,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2511604",
+      "id": 1899,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Washington_Whips&oldid=1336416963",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Washington_Whips&oldid=1336416963",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vasingtonia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

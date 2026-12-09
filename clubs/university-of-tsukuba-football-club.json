@@ -1,0 +1,35 @@
+{
+  "name": "University of Tsukuba Football Club",
+  "shortName": "UTF",
+  "country": "JPN",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#49efff",
+        "pattern": "plain",
+        "trim": "#49efff",
+        "shorts": "#49efff",
+        "socks": "#49efff",
+        "description": "sky blue; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tsucuba Scientiae",
+      "cloneShortName": "SCN",
+      "fictionalId": 1375,
+      "id": 2253,
+      "kits": {
+        "home": {
+          "source": "https://ja.wikipedia.org/w/index.php?title=%E7%AD%91%E6%B3%A2%E5%A4%A7%E5%AD%A6%E8%B9%B4%E7%90%83%E9%83%A8&oldid=109533106",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tsucuba",
+      "latinCitySource": "latinized"
+    }
+  }
+}

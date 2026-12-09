@@ -1,0 +1,58 @@
+{
+  "name": "Lyngby Boldklub",
+  "shortName": "LYB",
+  "country": "DEN",
+  "founded": "1921",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000f0",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ee0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "List of Danish football champions", "season": "1983" },
+    { "competition": "Danish Cup", "season": "1984" },
+    { "competition": "Danish Cup", "season": "1984/85" },
+    { "competition": "Danish Cup", "season": "1989/90" },
+    { "competition": "Danish Superliga", "season": "1992" },
+    { "competition": "List of Danish football champions", "season": "1992" },
+    { "competition": "Danish 1st Division", "season": "2025/26" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lingbia Danica",
+      "cloneShortName": "DNC",
+      "fictionalId": 609,
+      "foundedSource": "https://www.wikidata.org/wiki/Q635654",
+      "id": 926,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lyngby_Boldklub&oldid=1379912218",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lyngby_Boldklub&oldid=1379912218",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lingbia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

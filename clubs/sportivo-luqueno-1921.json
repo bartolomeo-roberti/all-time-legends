@@ -1,0 +1,57 @@
+{
+  "name": "Sportivo Luqueño",
+  "fullName": "Club Sportivo Luqueño",
+  "shortName": "LUQ",
+  "country": "PAR",
+  "founded": "1921",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffcc00",
+        "pattern": "stripes",
+        "patternColour": "#00008a",
+        "trim": "#00008a",
+        "shorts": "#00008a",
+        "socks": "#00008a",
+        "description": "yellow and navy vertical stripes, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffcd00",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, yellow trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "APF División de Honor", "season": "2007" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q602515" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Luqua Textorum",
+      "cloneShortName": "LUQ",
+      "fictionalId": 692,
+      "foundedSource": "https://www.wikidata.org/wiki/Q602515",
+      "id": 1047,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sportivo_Luque%C3%B1o&oldid=1382772368",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sportivo_Luque%C3%B1o&oldid=1382772368",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Luqua",
+      "latinCitySource": "latinized"
+    }
+  }
+}

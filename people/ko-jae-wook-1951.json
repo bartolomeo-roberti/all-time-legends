@@ -1,0 +1,38 @@
+{
+  "name": { "known": "Ko Jae-wook", "given": "Ko", "family": "Jae-wook" },
+  "born": "1951",
+  "nationality": "KOR",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Joongdong High School", "from": 1979, "to": 1983 },
+      { "team": "fc-seoul-1983", "from": 1984, "to": 1993 },
+      { "team": "KOR", "from": 1991, "to": 1991 },
+      { "team": "ulsan-hd-fc-1983", "from": 1994, "to": 2000 },
+      { "team": "KOR", "from": 1995, "to": 1995 },
+      { "teamName": "Kwandong University", "from": 2001, "to": 2011 }
+    ],
+    "honours": [
+      { "team": "fc-seoul-1983", "competition": "K League", "season": "1990" },
+      { "team": "ulsan-hd-fc-1983", "competition": "K League", "season": "1996" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6424133" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ko_Jae-wook" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 631,
+        "sources": [
+          { "reference": "Q6424133", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ko_Jae-wook", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career in South Korea's top division with two K-League titles but no major international success."
+      },
+      "dnaCode": "JWK",
+      "id": 11419
+    }
+  }
+}

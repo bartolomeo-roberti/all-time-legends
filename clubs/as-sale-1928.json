@@ -1,0 +1,50 @@
+{
+  "name": "AS Salé",
+  "fullName": "Association Sportive de Salé",
+  "shortName": "SAE",
+  "country": "MAR",
+  "founded": "1928",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white, red trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sala Mercatorum",
+      "cloneShortName": "SLA",
+      "fictionalId": 1363,
+      "foundedSource": "https://www.wikidata.org/wiki/Q298458",
+      "id": 2241,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=AS_Sal%C3%A9&oldid=146542151",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=AS_Sal%C3%A9&oldid=146542151",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sala",
+      "latinCitySource": "latinized"
+    }
+  }
+}

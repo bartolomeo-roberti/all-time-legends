@@ -1,0 +1,56 @@
+{
+  "name": "FC Luzern",
+  "shortName": "LUZ",
+  "country": "SUI",
+  "founded": "1901",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000f3",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#fafafa",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white, blue trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss Cup", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q223262" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lucerna Lacus",
+      "cloneShortName": "LCR",
+      "fictionalId": 499,
+      "foundedSource": "https://www.wikidata.org/wiki/Q223262",
+      "id": 758,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Luzern&oldid=1376586195",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Luzern&oldid=1376586195",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lucerna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

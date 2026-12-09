@@ -1,0 +1,151 @@
+{
+  "name": { "known": "Hugo Larsson", "given": "Hugo", "family": "Larsson", "full": "Hugo Emanuel Larsson" },
+  "born": "2004",
+  "nationality": "SWE",
+  "appearance": {
+    "height": 185,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "blond",
+    "beardStyle": "none",
+    "skinTone": "very-light",
+    "features": "Appears energetic and agile with a youthful face. He has a quick, light-footed movement that suggests good acceleration."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "LDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2025,
+    "mainClub": "eintracht-frankfurt-1899",
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 175,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "playingStyle": "A complete box-to-box midfielder with exceptional passing range and vision, capable of dictating play from deep or driving forward. His high work rate and determination make him a constant threat.",
+    "careerSummary": "Emerged at Malmö FF; peak at Eintracht Frankfurt (ongoing); a dynamic midfielder quickly rising through European football.",
+    "career": [
+      { "season": "2022", "club": "malmo-ff-1910", "apps": 27, "goals": 1 },
+      { "season": "2023", "club": "malmo-ff-1910", "apps": 12, "goals": 2 },
+      { "season": "2023/24", "club": "eintracht-frankfurt-1899", "apps": 29, "goals": 2 },
+      { "season": "2024/25", "club": "eintracht-frankfurt-1899", "apps": 33, "goals": 3 },
+      { "season": "2025/26", "club": "eintracht-frankfurt-1899", "apps": 25, "goals": 2 },
+      { "season": "2026/27", "club": "fulham-1879", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 2023, "to": 2023, "caps": 4, "goals": 0 },
+      { "team": "SWE", "from": 2024, "to": 2024, "caps": 4, "goals": 0 },
+      { "team": "SWE", "from": 2025, "to": 2025, "caps": 4, "goals": 0 },
+      { "team": "SWE", "from": 2026, "to": 2026, "caps": 3, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "malmo-ff-1910", "competition": "Svenska Cupen", "season": "2021/22" },
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "2023" }
+    ],
+    "awards": [
+      { "name": "Allsvenskan Young Player of the Year", "season": "2022" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q111586862" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "LAS",
+      "hairText": "Blond, short, slightly messy",
+      "id": 1991,
+      "lookPhotoDate": "2023-04-08",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Hugo_Larsson_(2023).jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table"],
+        "confidence": "high",
+        "national": [
+          { "rows": 4, "team": "Sweden" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "malmo-ff-1910" },
+          { "clubName": "Ystads IF FF" }
+        ]
+      }
+    }
+  }
+}

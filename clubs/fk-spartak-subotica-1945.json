@@ -1,0 +1,51 @@
+{
+  "name": "FK Spartak Subotica",
+  "fullName": "Fudbalski Klub Spartak Subotica",
+  "shortName": "SUB",
+  "country": "SRB",
+  "founded": "1945",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#87cefa",
+        "trim": "#ffffff",
+        "shorts": "#191970",
+        "socks": "#191970",
+        "description": "white and sky blue vertical stripes; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Subotica Salinarum",
+      "cloneShortName": "SUB",
+      "fictionalId": 760,
+      "foundedSource": "https://www.wikidata.org/wiki/Q94605",
+      "id": 1148,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Spartak_Subotica&oldid=1383293440",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Spartak_Subotica&oldid=1383293440",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Subotica",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "name": {
+    "known": "Astengo",
+    "given": "Eduardo",
+    "family": "Astengo",
+    "full": "Eduardo Virgilio Astengo Campodónico"
+  },
+  "born": "1909",
+  "nationality": "PER",
+  "appearance": {
+    "height": 176,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "A lithe frame that hinted at speed and endurance. Often displayed a thoughtful, observant demeanor."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1931,
+    "mainClub": "universitario-1924",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "A tenacious defensive midfielder whose strengths lie in his tackling and marking. Less gifted technically but a strong presence in front of the backline.",
+    "careerSummary": "Astengo began his career at Universitario, where he developed into a formidable CMF. He then moved to Argentina, playing for Rosario Central, Newell's Old Boys, and finishing his career at Gimnasia y Esgrima La Plata.",
+    "career": [
+      { "season": "1929", "club": "universitario-1924" },
+      { "season": "1930", "club": "universitario-1924" },
+      { "season": "1931", "club": "universitario-1924" }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 1930, "to": 1930 }
+    ],
+    "honours": [
+      { "team": "universitario-1924", "competition": "Liga 1 (Peru)", "season": "1929" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2712398" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "EAG",
+      "hairText": "Brown, short, parted",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 1271,
+      "player": {
+        "careerSources": ["period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 1, "from": 1930, "goals": 0, "rows": 1, "team": "Peru", "to": 1930 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "universitario-1924", "from": 1929, "to": 1931 }
+        ]
+      }
+    }
+  }
+}

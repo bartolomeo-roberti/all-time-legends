@@ -1,0 +1,66 @@
+{
+  "name": "Necaxa",
+  "fullName": "Club Necaxa",
+  "shortName": "NEC",
+  "country": "MEX",
+  "founded": "1923",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and red vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "CONCACAF Cup Winners Cup", "season": "1994" },
+    { "competition": "Copa MX", "season": "1994/95" },
+    { "competition": "Liga MX", "season": "1994/95" },
+    { "competition": "Liga MX", "season": "1995" },
+    { "competition": "Campeón de Campeones", "season": "1995/96" },
+    { "competition": "Liga MX", "season": "1996" },
+    { "competition": "Liga MX", "season": "1998" },
+    { "competition": "CONCACAF Champions Cup", "season": "1999" },
+    { "competition": "Copa MX", "season": "2018" },
+    { "competition": "Supercopa MX", "season": "2018/19" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1280895" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aguascalientescitia Thermarum",
+      "cloneShortName": "AGU",
+      "fictionalId": 18,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1280895",
+      "id": 46,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Necaxa&oldid=1384515839",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Necaxa&oldid=1384515839",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aguascalientescitia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

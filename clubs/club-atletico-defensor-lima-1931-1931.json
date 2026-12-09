@@ -1,0 +1,53 @@
+{
+  "name": "Club Atletico Defensor Lima 1931",
+  "fullName": "Club Atlético Defensor Lima 1931",
+  "shortName": "CAD",
+  "country": "PER",
+  "founded": "1931",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#800000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#800000",
+        "socks": "#800000",
+        "description": "dark red, white trim; dark red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga 1 (Peru)", "season": "1973" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lima Floralis",
+      "cloneShortName": "LAX",
+      "fictionalId": 794,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2979845",
+      "id": 1207,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Defensor_Lima&oldid=1378916944",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Defensor_Lima&oldid=1378916944",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lima",
+      "latinCitySource": "la-label"
+    }
+  }
+}

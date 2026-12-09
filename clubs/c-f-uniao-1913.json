@@ -1,0 +1,57 @@
+{
+  "name": "C.F. União",
+  "fullName": "Clube de Futebol União",
+  "shortName": "UNO",
+  "country": "POR",
+  "founded": "1913",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fecd37",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#1937cd",
+        "socks": "#1937cd",
+        "description": "yellow, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffd700",
+        "description": "white; black shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Kuwait Emir Cup", "season": "2014/15" },
+    { "competition": "Kuwait Super Cup", "season": "2014/15" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1762119" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Funchalum Aethereum",
+      "cloneShortName": "FUN",
+      "fictionalId": 640,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1762119",
+      "id": 973,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.F._Uni%C3%A3o&oldid=1367810930",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.F._Uni%C3%A3o&oldid=1367810930",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Funchalum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "FC Vaslui",
+  "fullName": "Fotbal Club Vaslui",
+  "shortName": "VSL",
+  "country": "ROU",
+  "founded": "2002",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-saltire", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f9db0b",
+        "pattern": "plain",
+        "trim": "#025c50",
+        "shorts": "#f9db0b",
+        "socks": "#f9db0b",
+        "description": "yellow, dark teal trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#025c50",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#025c50",
+        "socks": "#025c50",
+        "description": "dark teal, white trim; dark teal shorts, dark teal socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "UEFA Intertoto Cup", "season": "2008" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vaslui Viatoris",
+      "cloneShortName": "VSL",
+      "fictionalId": 624,
+      "foundedSource": "https://www.wikidata.org/wiki/Q453925",
+      "id": 951,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Vaslui&oldid=1380008405",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Vaslui&oldid=1380008405",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vaslui",
+      "latinCitySource": "la-label"
+    }
+  }
+}

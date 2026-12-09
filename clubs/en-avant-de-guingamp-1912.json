@@ -1,0 +1,58 @@
+{
+  "name": "En Avant de Guingamp",
+  "shortName": "EAG",
+  "country": "FRA",
+  "founded": "1912",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "aper" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "black and red vertical stripes, red trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#080808",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "UEFA Intertoto Cup", "season": "1996" },
+    { "competition": "Coupe de France", "season": "2008/09" },
+    { "competition": "Coupe de France", "season": "2013/14" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q459148" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Guengampum Armoricum",
+      "cloneShortName": "GUE",
+      "fictionalId": 248,
+      "foundedSource": "https://www.wikidata.org/wiki/Q459148",
+      "id": 408,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=En_Avant_Guingamp&oldid=1384515890",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=En_Avant_Guingamp&oldid=1384515890",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Guengampum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "CD Castellón",
+  "shortName": "CST",
+  "country": "ESP",
+  "founded": "1922",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#871a30",
+        "description": "white; white shorts, claret socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q743557" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Castalia Fulminea",
+      "cloneShortName": "CAW",
+      "fictionalId": 1728,
+      "foundedSource": "https://www.wikidata.org/wiki/Q743557",
+      "id": 2663,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Castell%C3%B3n&oldid=1382862780",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Castell%C3%B3n&oldid=1382862780",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Castalia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

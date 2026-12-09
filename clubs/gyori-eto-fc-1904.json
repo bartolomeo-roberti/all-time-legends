@@ -1,0 +1,51 @@
+{
+  "name": "Győri ETO FC",
+  "fullName": "Győri ETO Football Club",
+  "shortName": "GET",
+  "country": "HUN",
+  "founded": "1904",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008828",
+        "pattern": "plain",
+        "trim": "#eff4d8",
+        "shorts": "#fffafa",
+        "socks": "#fffafa",
+        "description": "green, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#005713",
+        "trim": "#eff4d8",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and dark green vertical stripes, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Arrabona Rapax",
+      "cloneShortName": "RAP",
+      "fictionalId": 676,
+      "foundedSource": "https://www.wikidata.org/wiki/Q276346",
+      "id": 1023,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gy%C5%91ri_ETO_FC&oldid=1382235984",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gy%C5%91ri_ETO_FC&oldid=1382235984",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Arrabona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

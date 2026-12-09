@@ -1,0 +1,54 @@
+{
+  "name": "Unión Magdalena",
+  "fullName": "Club Unión Magdalena",
+  "shortName": "MNA",
+  "country": "COL",
+  "founded": "1953",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-saltire", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#2451c4",
+        "pattern": "stripes",
+        "patternColour": "#ec1a1f",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#e10000",
+        "description": "blue and red vertical stripes; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2031920" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Santamarta Tropica",
+      "cloneShortName": "SBA",
+      "fictionalId": 1021,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2031920",
+      "id": 1881,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%B3n_Magdalena&oldid=1379191035",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%B3n_Magdalena&oldid=1379191035",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Santamarta",
+      "latinCitySource": "latinized"
+    }
+  }
+}

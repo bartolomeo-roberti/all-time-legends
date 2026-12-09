@@ -1,0 +1,58 @@
+{
+  "name": "FC St. Pauli",
+  "fullName": "Fußball-Club St. Pauli von 1910 e.V.",
+  "shortName": "PAU",
+  "country": "GER",
+  "founded": "1910",
+  "colours": { "primary": "#8e5a2e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#65423a",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#634038",
+        "shorts": "#65423a",
+        "socks": "#65423a",
+        "description": "brown and white vertical stripes, dark grey trim; brown shorts, brown socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#64534c",
+        "shorts": "#ffffff",
+        "socks": "#65423a",
+        "description": "white, dark grey trim; white shorts, brown socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "2. Bundesliga", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q6463" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gambrivium Hanseaticum",
+      "cloneShortName": "HAN",
+      "fictionalId": 808,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6463",
+      "id": 1229,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_St._Pauli&oldid=1379514197",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_St._Pauli&oldid=1379514197",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gambrivium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "FC Rostov",
+  "shortName": "RST",
+  "country": "RUS",
+  "founded": "1930",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffde00",
+        "pattern": "plain",
+        "trim": "#f9d900",
+        "shorts": "#000060",
+        "socks": "#ffdd00",
+        "description": "yellow; navy shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000060",
+        "pattern": "plain",
+        "trim": "#00004f",
+        "shorts": "#000060",
+        "socks": "#000060",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Soviet Cup", "season": "1981" },
+    { "competition": "Russian Cup (football)", "season": "2013/14" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q182930" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rostovia Pontica",
+      "cloneShortName": "PNI",
+      "fictionalId": 397,
+      "foundedSource": "https://www.wikidata.org/wiki/Q182930",
+      "id": 619,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Rostov&oldid=1382476901",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Rostov&oldid=1382476901",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rostovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

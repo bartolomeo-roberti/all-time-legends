@@ -1,0 +1,50 @@
+{
+  "name": { "known": "Imre Hirschl", "given": "Imre", "family": "Hirschl" },
+  "born": "1900",
+  "nationality": "ARG",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Gimnasia La Plata", "from": 1933, "to": 1933 },
+      { "team": "river-plate-1901", "from": 1933, "to": 1938 },
+      { "teamName": "Rosario Central", "from": 1939, "to": 1939 },
+      { "team": "club-atletico-banfield-1896", "from": 1943, "to": 1943 },
+      { "teamName": "San Lorenzo", "from": 1943, "to": 1943 },
+      { "teamName": "Cruzeiro-RS", "from": 1945, "to": 1946 },
+      { "teamName": "Marte", "from": 1946, "to": 1948 },
+      { "team": "penarol-1891", "from": 1949, "to": 1952 },
+      { "team": "penarol-1891", "from": 1956, "to": 1956 },
+      { "team": "river-plate-1901", "from": 1961, "to": 1961 },
+      { "team": "palmeiras-1914" }
+    ],
+    "honours": [
+      { "team": "river-plate-1901", "competition": "AFA Liga Profesional de Fútbol", "season": "1936" },
+      { "team": "river-plate-1901", "competition": "Copa Aldao", "season": "1936" },
+      { "team": "river-plate-1901", "competition": "AFA Liga Profesional de Fútbol", "season": "1937" },
+      { "team": "river-plate-1901", "competition": "Copa Aldao", "season": "1937" },
+      { "team": "river-plate-1901", "competition": "Copa Ibarguren", "season": "1937" },
+      { "team": "penarol-1891", "competition": "Liga AUF Uruguaya", "season": "1949" },
+      { "team": "penarol-1891", "competition": "Liga AUF Uruguaya", "season": "1951" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1470280" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Imre_Hirschl" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 244,
+        "sources": [
+          { "reference": "Q1470280", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Imre_Hirschl", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Argentine and Uruguayan league titles and domestic cups with River Plate and Peñarol, marking a long top-division career with national honors."
+      },
+      "dnaCode": "IHI",
+      "id": 11160,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Imre_Hirschl.jpg"
+    }
+  }
+}

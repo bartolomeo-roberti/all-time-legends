@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Dolinský", "given": "Milan", "family": "Dolinský", "full": "Milan Dolinský" },
+  "born": "1935",
+  "nationality": "TCH",
+  "appearance": { "height": 178, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1960,
+    "mainClub": "inter-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Elegant center-forward/winger known for technical grace and goal-poaching; star of 1950s Czechoslovak football.",
+    "careerSummary": "Emerged at Sparta Prague; goalscoring peak at FK Hvězda Cheb (1950s); Czechoslovak league stalwart.",
+    "career": [
+      { "season": "1958/59", "clubName": "FK Inter Bratislava" },
+      { "season": "1959/60", "clubName": "FK Inter Bratislava" },
+      { "season": "1960/61", "clubName": "FK Inter Bratislava" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1959, "to": 1959 },
+      { "team": "TCH", "from": 1960, "to": 1960 }
+    ],
+    "awards": [
+      { "name": "Czechoslovak First League", "season": "1958/59" },
+      { "name": "International Football Cup", "season": "1962/63" },
+      { "name": "International Football Cup", "season": "1963/64" },
+      { "name": "Mitropa Cup", "season": "1968/69" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2696152" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "DLK",
+      "id": 9350,
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "TJ Červená Hviezda Bratislava" },
+          { "source": "wikipedia", "team": "TJ Červená Hviezda Bratislava" },
+          { "source": "wikipedia", "team": "TJ Červená Hviezda Bratislava" },
+          { "source": "wikipedia", "team": "TJ Červená Hviezda Bratislava" }
+        ],
+        "careerSources": ["period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 10, "from": 1959, "goals": 5, "rows": 2, "team": "Czechoslovakia", "to": 1960 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "FK Inter Bratislava", "from": 1958, "to": 1961 },
+          { "club": "fk-hvezda-cheb-2001" }
+        ]
+      }
+    }
+  }
+}

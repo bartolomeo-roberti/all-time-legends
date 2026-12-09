@@ -1,0 +1,54 @@
+{
+  "name": "Barakaldo CF",
+  "fullName": "Barakaldo Club de Fútbol",
+  "shortName": "BRK",
+  "country": "ESP",
+  "founded": "1917",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffde00",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and yellow vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q790195" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Baracaldo Fabrorum",
+      "cloneShortName": "FAM",
+      "fictionalId": 1335,
+      "foundedSource": "https://www.wikidata.org/wiki/Q790195",
+      "id": 2212,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Barakaldo_CF&oldid=1383792857",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Barakaldo_CF&oldid=1383792857",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Baracaldo",
+      "latinCitySource": "la-label"
+    }
+  }
+}

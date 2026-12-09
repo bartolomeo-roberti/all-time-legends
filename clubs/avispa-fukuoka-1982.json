@@ -1,0 +1,55 @@
+{
+  "name": "Avispa Fukuoka",
+  "shortName": "FUK",
+  "country": "JPN",
+  "founded": "1982",
+  "colours": { "primary": "#2e3d7a", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00001a",
+        "pattern": "plain",
+        "trim": "#00008c",
+        "shorts": "#00008c",
+        "socks": "#00008c",
+        "description": "black, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#d1d1d1",
+        "pattern": "plain",
+        "trim": "#a5a5a5",
+        "shorts": "#939393",
+        "socks": "#939393",
+        "description": "light grey, grey trim; grey shorts, grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Japan Football League", "season": "1995" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q791164" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Fucuoca Aurea",
+      "cloneShortName": "FCC",
+      "fictionalId": 235,
+      "foundedSource": "https://www.wikidata.org/wiki/Q791164",
+      "id": 392,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Avispa_Fukuoka&oldid=1384677766",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Avispa_Fukuoka&oldid=1384677766",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Fucuoca",
+      "latinCitySource": "la-label"
+    }
+  }
+}

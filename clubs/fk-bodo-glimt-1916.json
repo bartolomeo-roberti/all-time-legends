@@ -1,0 +1,63 @@
+{
+  "name": "FK Bodø/Glimt",
+  "fullName": "Fotballklubben Bodø/Glimt",
+  "shortName": "BOD",
+  "country": "NOR",
+  "founded": "1916",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f6d600",
+        "pattern": "plain",
+        "trim": "#ffdd00",
+        "shorts": "#ffdd00",
+        "socks": "#ffdd00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#f7f2ef",
+        "pattern": "plain",
+        "trim": "#00093b",
+        "shorts": "#ede8d0",
+        "socks": "#ede8d0",
+        "description": "white, navy trim; cream shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Norwegian First Division", "season": "1992" },
+    { "competition": "Norwegian Football Cup", "season": "1993" },
+    { "competition": "Norwegian First Division", "season": "2017" },
+    { "competition": "Eliteserien", "season": "2020" },
+    { "competition": "Eliteserien", "season": "2021" },
+    { "competition": "Eliteserien", "season": "2023" },
+    { "competition": "Eliteserien", "season": "2024" },
+    { "competition": "Norwegian Football Cup", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q478167" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bodum Aurorae",
+      "cloneShortName": "BOD",
+      "fictionalId": 289,
+      "foundedSource": "https://www.wikidata.org/wiki/Q478167",
+      "id": 463,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Bod%C3%B8%2FGlimt&oldid=1384525411",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Bod%C3%B8%2FGlimt&oldid=1384525411",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bodum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

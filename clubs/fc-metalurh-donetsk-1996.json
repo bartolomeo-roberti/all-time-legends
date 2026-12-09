@@ -1,0 +1,50 @@
+{
+  "name": "FC Metalurh Donetsk",
+  "fullName": "Football Club Metalurh Donetsk",
+  "shortName": "DON",
+  "country": "UKR",
+  "founded": "1996",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00003c",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#00003c",
+        "socks": "#00003c",
+        "description": "navy, white trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0f2955",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Donetscum Chalybis",
+      "cloneShortName": "DON",
+      "fictionalId": 566,
+      "foundedSource": "https://www.wikidata.org/wiki/Q388972",
+      "id": 859,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Metalurh_Donetsk&oldid=1384104784",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Metalurh_Donetsk&oldid=1384104784",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Donetscum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

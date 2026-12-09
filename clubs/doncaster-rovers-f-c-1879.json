@@ -1,0 +1,61 @@
+{
+  "name": "Doncaster Rovers F.C.",
+  "fullName": "Doncaster Rovers Football Club",
+  "shortName": "DRF",
+  "country": "ENG",
+  "founded": "1879",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "white and red hoops, red trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#81caea",
+        "pattern": "hoops",
+        "patternColour": "#43697a",
+        "trim": "#000000",
+        "shorts": "#ff0000",
+        "socks": "#000000",
+        "description": "sky blue and dark teal hoops, black trim; red shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "National League Cup (football)", "season": "1999/00" },
+    { "competition": "EFL Trophy", "season": "2006/07" },
+    { "competition": "EFL League One", "season": "2007/08" },
+    { "competition": "EFL League One", "season": "2012/13" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19589" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Denocestria Silvarum",
+      "cloneShortName": "DEN",
+      "fictionalId": 1543,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19589",
+      "id": 2441,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Doncaster_Rovers_F.C.&oldid=1381156133",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Doncaster_Rovers_F.C.&oldid=1381156133",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Denocestria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

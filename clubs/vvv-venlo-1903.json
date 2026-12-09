@@ -1,0 +1,53 @@
+{
+  "name": "VVV-Venlo",
+  "fullName": "Venlose Voetbal Vereniging Venlo",
+  "shortName": "VVV",
+  "country": "NED",
+  "founded": "1903",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ffff00",
+        "description": "yellow, red trim; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#bbbbbb",
+        "shorts": "#00ffff",
+        "socks": "#000000",
+        "description": "black, light grey trim; turquoise shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eerste Divisie", "season": "2008/09" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Venlonum Rhenanum",
+      "cloneShortName": "VNL",
+      "fictionalId": 1435,
+      "foundedSource": "https://www.wikidata.org/wiki/Q24689",
+      "id": 2321,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=VVV-Venlo&oldid=1382276583",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=VVV-Venlo&oldid=1382276583",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Venlonum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

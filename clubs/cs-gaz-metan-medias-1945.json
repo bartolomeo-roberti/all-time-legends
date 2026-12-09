@@ -1,0 +1,49 @@
+{
+  "name": "CS Gaz Metan Mediaș",
+  "shortName": "CSG",
+  "country": "ROU",
+  "founded": "1945",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f9f9f9",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mediasum Carbonis",
+      "cloneShortName": "MDS",
+      "fictionalId": 707,
+      "foundedSource": "https://www.wikidata.org/wiki/Q856790",
+      "id": 1066,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CS_Gaz_Metan_Media%C8%99&oldid=1382659820",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CS_Gaz_Metan_Media%C8%99&oldid=1382659820",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mediasum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

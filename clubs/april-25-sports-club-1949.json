@@ -1,0 +1,52 @@
+{
+  "name": "April 25 Sports Club",
+  "shortName": "APR",
+  "country": "PRK",
+  "founded": "1949",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fa1111",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#f80000",
+        "socks": "#f80000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fa1111",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q217363" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pyeongyang Pacis",
+      "cloneShortName": "PYG",
+      "fictionalId": 1886,
+      "foundedSource": "https://www.wikidata.org/wiki/Q217363",
+      "id": 2835,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=April_25_Sports_Club&oldid=1384478873",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=April_25_Sports_Club&oldid=1384478873",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pyeongyang",
+      "latinCitySource": "la-label"
+    }
+  }
+}

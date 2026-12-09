@@ -1,0 +1,55 @@
+{
+  "name": "KS Lechia Gdańsk",
+  "fullName": "Klub Sportowy Lechia Gdańsk",
+  "shortName": "KSL",
+  "country": "POL",
+  "founded": "1945",
+  "colours": { "primary": "#efe6d4", "secondary": "#50b04a" },
+  "crest": { "partition": "plain", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#008000",
+        "trim": "#d9bf76",
+        "shorts": "#ffffff",
+        "socks": "#e2cc90",
+        "description": "white and green hoops, beige trim; white shorts, beige socks"
+      },
+      "away": {
+        "shirt": "#095267",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#bfa267",
+        "description": "dark teal, black trim; black shorts, gold socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Polish Cup", "season": "2018/19" },
+    { "competition": "Polish Super Cup", "season": "2019/20" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gedanum Instrumentorum",
+      "cloneShortName": "NST",
+      "fictionalId": 525,
+      "foundedSource": "https://www.wikidata.org/wiki/Q734785",
+      "id": 796,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lechia_Gda%C5%84sk&oldid=1384525363",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lechia_Gda%C5%84sk&oldid=1384525363",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gedanum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

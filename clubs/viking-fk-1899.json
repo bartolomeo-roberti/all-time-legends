@@ -1,0 +1,59 @@
+{
+  "name": "Viking FK",
+  "fullName": "Viking Fotballklubb",
+  "shortName": "VFK",
+  "country": "NOR",
+  "founded": "1899",
+  "colours": { "primary": "#3a72c8", "secondary": "#2e3d7a" },
+  "crest": { "partition": "bordure", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0f1c2c",
+        "pattern": "plain",
+        "trim": "#0f1c2c",
+        "shorts": "#ffffff",
+        "socks": "#061528",
+        "description": "black; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#061528",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Norwegian Football Cup", "season": "2001" },
+    { "competition": "Norwegian First Division", "season": "2018" },
+    { "competition": "Norwegian Football Cup", "season": "2019" },
+    { "competition": "Eliteserien", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q211177" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Stafangria Petrae",
+      "cloneShortName": "STF",
+      "fictionalId": 410,
+      "foundedSource": "https://www.wikidata.org/wiki/Q211177",
+      "id": 640,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Viking_FK&oldid=1384525578",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Viking_FK&oldid=1384525578",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Stafangria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

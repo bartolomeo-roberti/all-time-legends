@@ -1,0 +1,55 @@
+{
+  "name": "Al-Tai FC",
+  "shortName": "TAI",
+  "country": "KSA",
+  "founded": "1961",
+  "colours": { "primary": "#a59c8c", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#d2d2d2",
+        "pattern": "plain",
+        "trim": "#d2d2d2",
+        "shorts": "#d2d2d2",
+        "socks": "#d2d2d2",
+        "description": "light grey; light grey shorts, light grey socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Saudi First Division League", "season": "1994/95" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2470164" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hailum Desertorum",
+      "cloneShortName": "HAI",
+      "fictionalId": 1783,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2470164",
+      "id": 2718,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Tai_FC&oldid=1381440062",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Tai_FC&oldid=1381440062",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hailum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Borac Banja Luka",
+  "fullName": "FK Borac Banja Luka",
+  "shortName": "BOB",
+  "country": "BIH",
+  "founded": "1926",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#d8ba92",
+        "shorts": "#0000ff",
+        "socks": "#ff0000",
+        "description": "red and blue vertical stripes, beige trim; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Premier League of Bosnia and Herzegovina", "season": "2020/21" },
+    { "competition": "Premier League of Bosnia and Herzegovina", "season": "2025/26" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Banialuca Fontana",
+      "cloneShortName": "FNA",
+      "fictionalId": 978,
+      "foundedSource": "https://www.wikidata.org/wiki/Q128897",
+      "id": 1823,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Borac_Banja_Luka&oldid=1383847986",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts", "socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Borac_Banja_Luka&oldid=1383847986",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Banialuca",
+      "latinCitySource": "la-label"
+    }
+  }
+}

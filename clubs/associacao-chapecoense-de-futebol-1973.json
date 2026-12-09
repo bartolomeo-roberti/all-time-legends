@@ -1,0 +1,53 @@
+{
+  "name": "Associação Chapecoense de Futebol",
+  "shortName": "CHF",
+  "country": "BRA",
+  "founded": "1973",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007744",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#007744",
+        "shorts": "#007744",
+        "socks": "#007744",
+        "description": "green and white vertical stripes; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#d4b362",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, beige trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Catarinense", "season": "2017" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chapecum Virens",
+      "cloneShortName": "VNS",
+      "fictionalId": 853,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2536715",
+      "id": 1598,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol&oldid=1380105570",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol&oldid=1380105570",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chapecum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

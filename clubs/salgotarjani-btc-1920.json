@@ -1,0 +1,50 @@
+{
+  "name": "Salgótarjáni BTC",
+  "fullName": "Salgótarjáni Bányász Torna Club",
+  "shortName": "SBT",
+  "country": "HUN",
+  "founded": "1920",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Salgotarianum Montium",
+      "cloneShortName": "SLG",
+      "fictionalId": 305,
+      "foundedSource": "https://www.wikidata.org/wiki/Q732885",
+      "id": 485,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Salg%C3%B3tarj%C3%A1ni_BTC&oldid=1384583833",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Salg%C3%B3tarj%C3%A1ni_BTC&oldid=1384583833",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Salgotarianum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

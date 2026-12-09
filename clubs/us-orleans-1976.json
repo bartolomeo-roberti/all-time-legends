@@ -1,0 +1,50 @@
+{
+  "name": "US Orléans",
+  "fullName": "Union Sportive Orléans Loiret Football",
+  "shortName": "ORL",
+  "country": "FRA",
+  "founded": "1976",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-chevron", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fec61e",
+        "pattern": "plain",
+        "trim": "#e50000",
+        "shorts": "#fec61e",
+        "socks": "#ffc600",
+        "description": "amber, red trim; amber shorts, amber socks"
+      },
+      "away": {
+        "shirt": "#e5001d",
+        "pattern": "plain",
+        "trim": "#fec61e",
+        "shorts": "#e5001d",
+        "socks": "#ec1c14",
+        "description": "red, amber trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aurelianum Lutetiae",
+      "cloneShortName": "RLN",
+      "fictionalId": 328,
+      "foundedSource": "https://www.wikidata.org/wiki/Q369349",
+      "id": 530,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Orl%C3%A9ans&oldid=1373462749",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Orl%C3%A9ans&oldid=1373462749",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aurelianum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

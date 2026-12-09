@@ -1,0 +1,52 @@
+{
+  "name": "Hyères FC",
+  "shortName": "HYE",
+  "country": "FRA",
+  "founded": "1912",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000060",
+        "pattern": "plain",
+        "trim": "#000052",
+        "shorts": "#000060",
+        "socks": "#000060",
+        "description": "navy; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000d1",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q605100" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Areae Salinarum",
+      "cloneShortName": "SLN",
+      "fictionalId": 1703,
+      "foundedSource": "https://www.wikidata.org/wiki/Q605100",
+      "id": 2638,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hy%C3%A8res_FC&oldid=1358374718",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hy%C3%A8res_FC&oldid=1358374718",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Areae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

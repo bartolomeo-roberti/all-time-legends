@@ -1,0 +1,57 @@
+{
+  "name": "Rimini FC",
+  "fullName": "Associazione Calcio Rimini 1912",
+  "shortName": "RIM",
+  "country": "ITA",
+  "founded": "1912",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "hasta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "halves",
+        "patternColour": "#ff0000",
+        "trim": "#000000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white and red halves, black trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#1e2336",
+        "pattern": "plain",
+        "trim": "#1e2336",
+        "shorts": "#1e2336",
+        "socks": "#1e2336",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie C2", "season": "1978/79" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q289713" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ariminum Viatorum",
+      "cloneShortName": "AAC",
+      "fictionalId": 1725,
+      "foundedSource": "https://www.wikidata.org/wiki/Q289713",
+      "id": 2660,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rimini_Calcio_S.S.D.&oldid=1380957580",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rimini_Calcio_S.S.D.&oldid=1380957580",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ariminum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

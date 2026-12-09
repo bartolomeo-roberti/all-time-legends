@@ -1,0 +1,53 @@
+{
+  "name": "C.S. Herediano",
+  "fullName": "Club Sport Herediano",
+  "shortName": "CSH",
+  "country": "CRC",
+  "founded": "1918",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-pale", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffd800",
+        "pattern": "plain",
+        "trim": "#e5060f",
+        "shorts": "#181818",
+        "socks": "#181818",
+        "description": "yellow, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#eaeaea",
+        "pattern": "plain",
+        "trim": "#c2a24b",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, gold trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q82429" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Heredia Fertilis",
+      "cloneShortName": "HRD",
+      "fictionalId": 1247,
+      "foundedSource": "https://www.wikidata.org/wiki/Q82429",
+      "id": 2124,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Sport_Herediano&oldid=1380788573",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Sport_Herediano&oldid=1380788573",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Heredia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

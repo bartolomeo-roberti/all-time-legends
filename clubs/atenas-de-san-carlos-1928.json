@@ -1,0 +1,49 @@
+{
+  "name": "Atenas de San Carlos",
+  "shortName": "ATE",
+  "country": "URU",
+  "founded": "1928",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-fess", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000055",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "navy, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sancarlosum Bovariae",
+      "cloneShortName": "BOV",
+      "fictionalId": 1270,
+      "foundedSource": "https://www.wikidata.org/wiki/Q386543",
+      "id": 2147,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atenas_de_San_Carlos&oldid=1371639381",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atenas_de_San_Carlos&oldid=1371639381",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sancarlosum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

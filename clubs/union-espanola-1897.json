@@ -1,0 +1,66 @@
+{
+  "name": "Unión Española",
+  "fullName": "Club Unión Española",
+  "shortName": "ELA",
+  "country": "CHI",
+  "founded": "1897",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-fess", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#eb0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#f5f5f5",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, yellow trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga de Primera", "season": "1943" },
+    { "competition": "Liga de Primera", "season": "1951" },
+    { "competition": "Liga de Primera", "season": "1973" },
+    { "competition": "Liga de Primera", "season": "1975" },
+    { "competition": "Liga de Primera", "season": "1977" },
+    { "competition": "Copa Chile", "season": "1989" },
+    { "competition": "Copa Chile", "season": "1992" },
+    { "competition": "Copa Chile", "season": "1993" },
+    { "competition": "Liga de Primera", "season": "2005" },
+    { "competition": "Liga de Primera", "season": "2013" },
+    { "competition": "Supercopa de Chile", "season": "2013/14" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1129059" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctus Iacobus Montis",
+      "cloneShortName": "SAV",
+      "fictionalId": 320,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1129059",
+      "id": 504,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%B3n_Espa%C3%B1ola&oldid=1374702677",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%B3n_Espa%C3%B1ola&oldid=1374702677",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctus Iacobus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

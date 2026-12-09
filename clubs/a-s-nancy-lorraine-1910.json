@@ -1,0 +1,60 @@
+{
+  "name": "A.S. Nancy-Lorraine",
+  "fullName": "Association Sportive Nancy-Lorraine",
+  "shortName": "ASN",
+  "country": "FRA",
+  "founded": "1910",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 2", "season": "1974/75" },
+    { "competition": "Coupe de France", "season": "1977/78" },
+    { "competition": "Ligue 2", "season": "1997/98" },
+    { "competition": "Coupe de la Ligue", "season": "2005/06" },
+    { "competition": "Ligue 2", "season": "2015/16" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19523" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nanceium Silvarum",
+      "cloneShortName": "NAN",
+      "fictionalId": 531,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19523",
+      "id": 806,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Nancy_Lorraine&oldid=1383880675",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Nancy_Lorraine&oldid=1383880675",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nanceium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

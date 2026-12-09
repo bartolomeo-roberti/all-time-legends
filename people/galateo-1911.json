@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Galateo", "given": "Alberto", "family": "Galateo", "full": "Alberto Luis Galateo" },
+  "born": "1911",
+  "nationality": "ARG",
+  "appearance": {
+    "height": 170,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "huracan-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CFW known for speed and direct dribbling; 1910s Argentine wide forward.",
+    "careerSummary": "Emerged at Pro Vercelli; prolific peak at Pro Vercelli (1910s); 3 Serie A titles pre-WWI.",
+    "career": [
+      { "season": "1934", "club": "union-de-santa-fe-1907" },
+      { "season": "1935", "club": "huracan-1908" },
+      { "season": "1936", "club": "huracan-1908" },
+      { "season": "1937", "club": "huracan-1908" },
+      { "season": "1938", "clubName": "Chacarita Juniors", "apps": 22, "goals": 5 },
+      { "season": "1939", "club": "racing-club-1903", "apps": 1, "goals": 0 },
+      { "season": "1943", "clubName": "Club Atlético Colegiales" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1934, "to": 1934, "caps": 1, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2703782" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "GTO",
+      "id": 8434,
+      "lookPhotoDate": "1934",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Alberto_galateo_figurita.jpg",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "sonar", "sonar", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 1, "from": 1934, "goals": 1, "rows": 1, "team": "Argentina", "to": 1934 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "union-de-santa-fe-1907", "from": 1934, "to": 1934 },
+          { "apps": 32, "club": "huracan-1908", "from": 1935, "goals": 9, "to": 1937 },
+          { "apps": 22, "clubName": "Chacarita Juniors", "from": 1938, "goals": 5, "to": 1938 },
+          { "apps": 1, "club": "racing-club-1903", "from": 1939, "goals": 0, "to": 1939 },
+          { "apps": 12, "clubName": "Club Atlético Colegiales", "from": 1943, "goals": 1, "to": 1943 },
+          { "club": "sud-america-1914" },
+          { "club": "esporte-clube-bahia-1931" }
+        ]
+      }
+    }
+  }
+}

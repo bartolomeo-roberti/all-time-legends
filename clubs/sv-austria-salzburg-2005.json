@@ -1,0 +1,60 @@
+{
+  "name": "SV Austria Salzburg",
+  "shortName": "SVA",
+  "country": "AUT",
+  "founded": "2005",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#60238e",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#762e97",
+        "description": "purple, white trim; white shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#59247d",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, purple trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Austrian Football Bundesliga", "season": "1993/94" },
+    { "competition": "Austrian Football Bundesliga", "season": "1994/95" },
+    { "competition": "Austrian Supercup", "season": "1994/95" },
+    { "competition": "Austrian Supercup", "season": "1995/96" },
+    { "competition": "Austrian Football Bundesliga", "season": "1996/97" },
+    { "competition": "Austrian Supercup", "season": "1997/98" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q22866" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Salisburgum Alpium",
+      "cloneShortName": "SBH",
+      "fictionalId": 1049,
+      "foundedSource": "https://www.wikidata.org/wiki/Q22866",
+      "id": 1914,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Austria_Salzburg&oldid=1376329857",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Austria_Salzburg&oldid=1376329857",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Salisburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "name": { "known": "Benegas", "given": "Domingo", "family": "Benegas", "full": "Domingo Benegas Jiménez" },
+  "born": "1946",
+  "nationality": "PAR",
+  "appearance": { "height": 176, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1972,
+    "mainClub": "atletico-madrid-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Central midfielder known for his vision and passing range; a creative force in Paraguay’s mid-20th century football.",
+    "careerSummary": "Emerged in Paraguay; peak at Club Olimpia (1960s); known as a midfield stalwart in Paraguayan football.",
+    "career": [
+      { "season": "1968", "club": "libertad-2018" },
+      { "season": "1969/70", "club": "atletico-madrid-1903", "apps": 0, "goals": 0 },
+      { "season": "1970/71", "club": "mallorca-1916", "apps": 35, "goals": 3 },
+      { "season": "1971/72", "clubName": "Burgos CF", "apps": 27, "goals": 2 },
+      { "season": "1972/73", "club": "atletico-madrid-1903", "apps": 27, "goals": 1 },
+      { "season": "1973/74", "club": "atletico-madrid-1903", "apps": 24, "goals": 0 },
+      { "season": "1974/75", "club": "atletico-madrid-1903", "apps": 18, "goals": 0 },
+      { "season": "1975/76", "club": "atletico-madrid-1903", "apps": 7, "goals": 0 },
+      { "season": "1976/77", "club": "atletico-madrid-1903", "apps": 17, "goals": 0 },
+      { "season": "1977/78", "club": "atletico-madrid-1903", "apps": 15, "goals": 2 },
+      { "season": "1978/79", "clubName": "Burgos CF", "apps": 8, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "atletico-madrid-1903", "competition": "La Liga", "season": "1972/73" },
+      { "team": "atletico-madrid-1903", "competition": "Intercontinental Cup (1960–2004)", "season": "1974" },
+      { "team": "atletico-madrid-1903", "competition": "Copa del Rey", "season": "1975/76" },
+      { "team": "atletico-madrid-1903", "competition": "La Liga", "season": "1976/77" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3713320" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "DGG",
+      "id": 9734,
+      "player": {
+        "careerSources": [
+          "period",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar"
+        ],
+        "confidence": "low",
+        "palmares": [
+          { "competition": "Intercontinental Cup / Club World Cup", "count": 1 },
+          { "competition": "Copa del Rey", "count": 1 },
+          { "competition": "La Liga", "count": 2 }
+        ],
+        "stays": [
+          { "club": "libertad-2018", "from": 1968, "to": 1968 },
+          { "apps": 0, "club": "atletico-madrid-1903", "from": 1969, "goals": 0, "to": 1970 },
+          { "apps": 35, "club": "mallorca-1916", "from": 1970, "goals": 3, "to": 1971 },
+          { "apps": 27, "clubName": "Burgos CF", "from": 1971, "goals": 2, "to": 1972 },
+          { "apps": 108, "club": "atletico-madrid-1903", "from": 1972, "goals": 1, "to": 1978 },
+          { "apps": 8, "clubName": "Burgos CF", "from": 1978, "goals": 0, "to": 1979 }
+        ]
+      }
+    }
+  }
+}

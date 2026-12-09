@@ -1,0 +1,50 @@
+{
+  "name": "FK Eik Tønsberg",
+  "fullName": "Fotballklubben Eik Tønsberg",
+  "shortName": "FKE",
+  "country": "NOR",
+  "founded": "1928",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f9f9f9",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#f30000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red; white shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tonsberga Navicularia",
+      "cloneShortName": "TON",
+      "fictionalId": 693,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2446725",
+      "id": 1049,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Eik_T%C3%B8nsberg&oldid=1365654858",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Eik_T%C3%B8nsberg&oldid=1365654858",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tonsberga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

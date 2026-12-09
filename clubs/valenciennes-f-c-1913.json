@@ -1,0 +1,50 @@
+{
+  "name": "Valenciennes F.C.",
+  "fullName": "Valenciennes Football Club",
+  "shortName": "VLN",
+  "country": "FRA",
+  "founded": "1913",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ee0334",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#f41e30",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ee0334",
+        "shorts": "#ee0334",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Valencenae Florum",
+      "cloneShortName": "VLN",
+      "fictionalId": 561,
+      "foundedSource": "https://www.wikidata.org/wiki/Q212269",
+      "id": 853,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Valenciennes_FC&oldid=1380851167",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Valenciennes_FC&oldid=1380851167",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Valencenae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

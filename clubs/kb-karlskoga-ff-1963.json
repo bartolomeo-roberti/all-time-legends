@@ -1,0 +1,49 @@
+{
+  "name": "KB Karlskoga FF",
+  "shortName": "KBK",
+  "country": "SWE",
+  "founded": "1963",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Carlscoga Silvana",
+      "cloneShortName": "CGA",
+      "fictionalId": 1427,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1136337",
+      "id": 2313,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KB_Karlskoga_FF&oldid=1350044723",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KB_Karlskoga_FF&oldid=1350044723",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Carlscoga",
+      "latinCitySource": "latinized"
+    }
+  }
+}

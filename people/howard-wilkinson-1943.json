@@ -1,0 +1,52 @@
+{
+  "name": { "known": "Howard Wilkinson", "given": "Howard", "family": "Wilkinson" },
+  "born": "1943",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "teamName": "Boston United", "from": 1975, "to": 1976 },
+      { "teamName": "Mossley", "from": 1976, "to": 1977 },
+      { "teamName": "England C", "from": 1979, "to": 1982 },
+      { "team": "notts-county-f-c-1862", "from": 1982, "to": 1983 },
+      { "team": "sheffield-wednesday-f-c-1867", "from": 1983, "to": 1988 },
+      { "team": "leeds-1919", "from": 1988, "to": 1996 },
+      { "team": "ENG", "from": 1999, "to": 1999, "caretaker": true },
+      { "teamName": "England U21", "from": 1999, "to": 2001 },
+      { "team": "ENG", "from": 2000, "to": 2000, "caretaker": true },
+      { "team": "sunderland-a-f-c-1879", "from": 2002, "to": 2003 },
+      { "teamName": "Shanghai Shenhua", "from": 2004, "to": 2004 }
+    ],
+    "honours": [
+      { "team": "leeds-1919", "competition": "Football League Second Division", "season": "1989/90" },
+      { "team": "leeds-1919", "competition": "Football League First Division", "season": "1991/92" },
+      { "team": "leeds-1919", "competition": "FA Community Shield", "season": "1992/93" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q552905" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Howard_Wilkinson" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "He soon drilled discipline into a lacklustre squad and earned the affectionate nickname \"Sergeant Wilko\", a play on the old TV character Sergeant Bilko.",
+            "source": "https://en.wikipedia.org/wiki/Howard_Wilkinson"
+          }
+        ],
+        "id": 591,
+        "sources": [
+          { "reference": "Q552905", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Howard_Wilkinson", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a league title (Leeds United, 1991/92) and other domestic honours."
+      },
+      "dnaCode": "WII",
+      "id": 11386
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": { "known": "Jorge da Silva", "given": "Jorge", "family": "da Silva" },
+  "born": "1961",
+  "nationality": "URU",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Uruguay (youth)", "from": 2000, "to": 2004 },
+      { "team": "defensor-sporting-club-1913", "from": 2007, "to": 2009 },
+      { "team": "al-nassr-1955", "from": 2009, "to": 2010 },
+      { "teamName": "Godoy Cruz", "from": 2010, "to": 2011 },
+      { "team": "club-atletico-banfield-1896", "from": 2012, "to": 2012 },
+      { "team": "penarol-1891", "from": 2012, "to": 2013 },
+      { "teamName": "Baniyas", "from": 2013, "to": 2014 },
+      { "team": "al-nassr-1955", "from": 2014, "to": 2015 },
+      { "team": "penarol-1891", "from": 2016, "to": 2016 },
+      { "team": "america-de-cali-1927", "from": 2017, "to": 2018 },
+      { "team": "defensor-sporting-club-1913", "from": 2018, "to": 2019 },
+      { "teamName": "Al-Ittihad Kalba", "from": 2019, "to": 2022 },
+      { "teamName": "Muaither", "from": 2023, "to": 2024 },
+      { "team": "america-de-cali-1927", "from": 2024, "to": 2025 }
+    ],
+    "honours": [
+      { "team": "defensor-sporting-club-1913", "competition": "Liga AUF Uruguaya", "season": "2006/07" },
+      { "team": "defensor-sporting-club-1913", "competition": "Liga AUF Uruguaya", "season": "2007/08" },
+      { "team": "defensor-sporting-club-1913", "competition": "Liga AUF Uruguaya", "season": "2008/09" },
+      { "team": "penarol-1891", "competition": "Liga AUF Uruguaya", "season": "2011/12" },
+      { "team": "penarol-1891", "competition": "Liga AUF Uruguaya", "season": "2012/13" },
+      { "team": "al-nassr-1955", "competition": "Saudi Pro League", "season": "2014/15" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q923920" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jorge_da_Silva" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 728,
+        "sources": [
+          { "reference": "Q923920", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jorge_da_Silva", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Uruguayan Primera División titles with Defensor Sporting and Peñarol, and a Saudi Professional League title with Al-Nassr, over a long top-division coaching career."
+      },
+      "dnaCode": "OGV",
+      "id": 11491,
+      "lookPhotoDate": "2012-05-20",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Jorge_da_Silva.jpg"
+    }
+  }
+}

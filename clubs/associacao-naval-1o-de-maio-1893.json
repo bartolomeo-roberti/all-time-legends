@@ -1,0 +1,53 @@
+{
+  "name": "Associação Naval 1º de Maio",
+  "shortName": "NAM",
+  "country": "POR",
+  "founded": "1893",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00a86b",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#00a86b",
+        "description": "green and white hoops, white trim; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#00a86b",
+        "socks": "#ffff00",
+        "description": "yellow; green shorts, yellow socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q846008" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Figueira Arenosa",
+      "cloneShortName": "RNS",
+      "fictionalId": 1747,
+      "foundedSource": "https://www.wikidata.org/wiki/Q846008",
+      "id": 2682,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Associa%C3%A7%C3%A3o_Naval_1%C2%BA_de_Maio&oldid=1335727249",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Associa%C3%A7%C3%A3o_Naval_1%C2%BA_de_Maio&oldid=1335727249",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Figueira",
+      "latinCitySource": "latinized"
+    }
+  }
+}

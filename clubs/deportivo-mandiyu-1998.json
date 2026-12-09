@@ -1,0 +1,53 @@
+{
+  "name": "Deportivo Mandiyú",
+  "fullName": "Club Deportivo Mandiyú",
+  "shortName": "MAN",
+  "country": "ARG",
+  "founded": "1998",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#289728",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#009900",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#009900",
+        "socks": "#009900",
+        "description": "green, white trim; green shorts, green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Primera Nacional", "season": "1987/88" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Corrientesum Transitus",
+      "cloneShortName": "CBX",
+      "fictionalId": 331,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2562601",
+      "id": 533,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Textil_Mandiy%C3%BA&oldid=1281313579",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Textil_Mandiy%C3%BA&oldid=1281313579",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Corrientesum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

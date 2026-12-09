@@ -1,0 +1,51 @@
+{
+  "name": "C.F. União de Lamas",
+  "fullName": "Clube de Futebol União de Lamas",
+  "shortName": "LAM",
+  "country": "POR",
+  "founded": "1932",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "bordure", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "black and red vertical stripes, red trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Santamaria Luminosa",
+      "cloneShortName": "SAO",
+      "fictionalId": 1479,
+      "foundedSource": "https://www.wikidata.org/wiki/Q844323",
+      "id": 2371,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.F._Uni%C3%A3o_de_Lamas&oldid=1365513383",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.F._Uni%C3%A3o_de_Lamas&oldid=1365513383",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Santamaria",
+      "latinCitySource": "latinized"
+    }
+  }
+}

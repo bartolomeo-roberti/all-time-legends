@@ -1,0 +1,58 @@
+{
+  "name": "AFC Bournemouth",
+  "shortName": "BOU",
+  "country": "ENG",
+  "founded": "1899",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff2c2c",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#aba7e0",
+        "pattern": "plain",
+        "trim": "#5c4eb3",
+        "shorts": "#800080",
+        "socks": "#800080",
+        "description": "lilac, purple trim; purple shorts, purple socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL Trophy", "season": "1983/84" },
+    { "competition": "EFL Championship", "season": "2014/15" },
+    { "competition": "EFL Championship", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19568" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bournemouthum Littorale",
+      "cloneShortName": "LLE",
+      "fictionalId": 257,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19568",
+      "id": 419,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AFC_Bournemouth&oldid=1383962261",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AFC_Bournemouth&oldid=1383962261",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bournemouthum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

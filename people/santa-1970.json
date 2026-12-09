@@ -1,0 +1,142 @@
+{
+  "name": { "known": "Santa", "given": "José", "family": "Santa", "full": "José Fernando Santa Robledo" },
+  "born": "1970",
+  "nationality": "COL",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1996,
+    "mainClub": "atletico-nacional-1947",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Central defender remembered for his physicality and leadership in the mid-1990s; a rock for Colombia.",
+    "careerSummary": "Emerged in Colombia; defensive rock at Atlético Nacional (1996); key to their Copa Libertadores campaigns.",
+    "career": [
+      { "season": "1988", "club": "atletico-nacional-1947" },
+      { "season": "1989", "club": "atletico-nacional-1947" },
+      { "season": "1990", "club": "atletico-nacional-1947" },
+      { "season": "1991", "club": "atletico-nacional-1947" },
+      { "season": "1992", "club": "atletico-nacional-1947" },
+      { "season": "1993", "club": "atletico-nacional-1947" },
+      { "season": "1994", "club": "atletico-nacional-1947" },
+      { "season": "1995/96", "club": "atletico-nacional-1947" },
+      { "season": "1996/97", "club": "atletico-nacional-1947" },
+      { "season": "1997", "club": "atletico-nacional-1947" },
+      { "season": "1998", "club": "atletico-nacional-1947" }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 1995, "to": 1995 },
+      { "team": "COL", "from": 1996, "to": 1996 },
+      { "team": "COL", "from": 1997, "to": 1997 },
+      { "team": "COL", "from": 1998, "to": 1998 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q922195" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JAT",
+      "id": 6458,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 25, "from": 1995, "goals": 0, "rows": 4, "team": "Colombia", "to": 1998 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 216, "club": "atletico-nacional-1947", "from": 1988, "goals": 1, "to": 1998 },
+          { "club": "real-cartagena-1971" }
+        ]
+      }
+    }
+  }
+}

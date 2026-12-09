@@ -1,0 +1,64 @@
+{
+  "name": "K.S.K. Beveren",
+  "fullName": "Koninklijke Sportkring Beveren",
+  "shortName": "BEV",
+  "country": "BEL",
+  "founded": "1935",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fcdd09",
+        "pattern": "plain",
+        "trim": "#fcdd09",
+        "shorts": "#0f47af",
+        "socks": "#0f47af",
+        "description": "yellow; royal blue shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#c2f0ec",
+        "pattern": "plain",
+        "trim": "#c2f0ec",
+        "shorts": "#597f6f",
+        "socks": "#ffffff",
+        "description": "light blue; grey shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Belgian Second Division", "season": "1966/67" },
+    { "competition": "Belgian Second Division", "season": "1972/73" },
+    { "competition": "Belgian Cup", "season": "1977/78" },
+    { "competition": "Belgian Pro League", "season": "1978/79" },
+    { "competition": "Belgian Super Cup", "season": "1979/80" },
+    { "competition": "Belgian Cup", "season": "1982/83" },
+    { "competition": "Belgian Pro League", "season": "1983/84" },
+    { "competition": "Belgian Super Cup", "season": "1984/85" },
+    { "competition": "Belgian Second Division", "season": "1990/91" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q849139" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Beverenum Limae",
+      "cloneShortName": "LIE",
+      "fictionalId": 252,
+      "foundedSource": "https://www.wikidata.org/wiki/Q849139",
+      "id": 412,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KSK_Beveren&oldid=1384494222",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KSK_Beveren&oldid=1384494222",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Beverenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

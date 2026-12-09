@@ -1,0 +1,65 @@
+{
+  "name": "1. FC Magdeburg",
+  "fullName": "1. Fußballclub Magdeburg",
+  "shortName": "MGD",
+  "country": "GER",
+  "founded": "1965",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white and blue vertical stripes, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#b04c35",
+        "pattern": "plain",
+        "trim": "#ecd4b1",
+        "shorts": "#b04c35",
+        "socks": "#b04c35",
+        "description": "brown, cream trim; brown shorts, brown socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FDGB-Pokal", "season": "1964/65" },
+    { "competition": "FDGB-Pokal", "season": "1968/69" },
+    { "competition": "DDR-Oberliga", "season": "1971/72" },
+    { "competition": "FDGB-Pokal", "season": "1972/73" },
+    { "competition": "DDR-Oberliga", "season": "1973/74" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1973/74" },
+    { "competition": "DDR-Oberliga", "season": "1974/75" },
+    { "competition": "FDGB-Pokal", "season": "1977/78" },
+    { "competition": "FDGB-Pokal", "season": "1978/79" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q155730" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Magdeburgum Saxonicum",
+      "cloneShortName": "MGD",
+      "fictionalId": 1159,
+      "foundedSource": "https://www.wikidata.org/wiki/Q155730",
+      "id": 2032,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FC_Magdeburg&oldid=1377408850",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FC_Magdeburg&oldid=1377408850",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Magdeburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

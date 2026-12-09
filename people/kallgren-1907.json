@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Källgren", "given": "Olle", "family": "Källgren", "full": "Olle Källgren" },
+  "born": "1907",
+  "nationality": "SWE",
+  "appearance": { "height": 191, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "sandvikens-if-1918",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Central defender known for his tackling and positional sense; a reliable presence in Sweden's early football teams.",
+    "careerSummary": "Emerged at AIK; peak at Helsingborg (1925-30); composed CDF, 3 Swedish titles.",
+    "nationalTeam": [
+      { "team": "SWE", "from": 1933, "to": 1933 },
+      { "team": "SWE", "from": 1934, "to": 1934 },
+      { "team": "SWE", "from": 1935, "to": 1935 },
+      { "team": "SWE", "from": 1936, "to": 1936 },
+      { "team": "SWE", "from": 1937, "to": 1937 },
+      { "team": "SWE", "from": 1938, "to": 1938 },
+      { "team": "SWE", "squad": "B", "from": 1934, "to": 1934 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1370162" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "OAG",
+      "id": 8871,
+      "player": {
+        "confidence": "low",
+        "national": [
+          { "apps": 13, "from": 1933, "goals": 0, "rows": 6, "team": "Sweden", "to": 1938 },
+          { "from": 1934, "goals": 0, "rows": 1, "team": "Sweden B", "to": 1934 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "sandvikens-if-1918" }
+        ]
+      }
+    }
+  }
+}

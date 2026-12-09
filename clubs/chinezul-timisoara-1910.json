@@ -1,0 +1,45 @@
+{
+  "name": "Chinezul Timișoara",
+  "fullName": "Clubul Sportiv Chinezul Timișoara",
+  "shortName": "CHT",
+  "country": "ROU",
+  "founded": "1910",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#660066",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#660066",
+        "socks": "#ffffff",
+        "description": "claret and white vertical stripes, white trim; claret shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga I", "season": "1923/24" },
+    { "competition": "Liga I", "season": "1924/25" },
+    { "competition": "Liga I", "season": "1925/26" },
+    { "competition": "Liga I", "season": "1926/27" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Timisvaria Nemorum",
+      "cloneShortName": "NMR",
+      "fictionalId": 800,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1074348",
+      "id": 1218,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chinezul_Timi%C8%99oara&oldid=1373865985",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Timisvaria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

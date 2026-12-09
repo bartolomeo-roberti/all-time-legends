@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Lamartine", "given": "Robert", "family": "Lamartine", "full": "Robert Lamartine" },
+  "born": "1935",
+  "nationality": "FRA",
+  "appearance": { "height": 176, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1960,
+    "mainClub": "angers-sco-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CMF known for tireless box-to-box runs and long-range shots; 1950s French engine.",
+    "careerSummary": "Emerged at Montpellier; midfield anchor (1950s-60s); later at Nîmes Olympique.",
+    "career": [
+      { "season": "1955/56", "club": "reims-1931" },
+      { "season": "1956/57", "club": "reims-1931" },
+      { "season": "1957/58", "club": "reims-1931" },
+      { "season": "1958/59", "club": "reims-1931" },
+      { "season": "1959/60", "club": "angers-sco-1919" },
+      { "season": "1960/61", "club": "angers-sco-1919" },
+      { "season": "1961/62", "club": "angers-sco-1919" },
+      { "season": "1962/63", "club": "angers-sco-1919" },
+      { "season": "1963/64", "club": "montpellier-1919" },
+      { "season": "1963/64", "club": "stade-rennais-f-c-1901", "apps": 22, "goals": 10 }
+    ],
+    "honours": [
+      { "team": "reims-1931", "competition": "Coupe de France", "season": "1957/58" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q332073" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "LMT",
+      "heightEstimated": true,
+      "id": 9701,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar"
+        ],
+        "confidence": "low",
+        "palmares": [
+          { "competition": "Coupe de France", "count": 1 }
+        ],
+        "stays": [
+          { "apps": 40, "club": "reims-1931", "from": 1955, "goals": 11, "to": 1959 },
+          { "apps": 91, "club": "angers-sco-1919", "from": 1959, "goals": 27, "to": 1963 },
+          { "apps": 7, "club": "montpellier-1919", "from": 1963, "goals": 3, "to": 1963 },
+          { "apps": 22, "club": "stade-rennais-f-c-1901", "from": 1963, "goals": 9, "to": 1964 }
+        ]
+      }
+    }
+  }
+}

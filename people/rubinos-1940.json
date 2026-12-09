@@ -1,0 +1,164 @@
+{
+  "name": { "known": "Rubiños", "given": "Luis", "family": "Rubiños", "full": "Luis Rubiños Cerna" },
+  "born": "1940",
+  "nationality": "PER",
+  "appearance": {
+    "height": 180,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1966,
+    "mainClub": "sporting-cristal-1955",
+    "categories": {
+      "technical": 42,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 137,
+        "sweeping": 99,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "Goalkeeper known for his bravery and consistency, a stalwart in Peru's goal during the 1960s.",
+    "careerSummary": "Emerged at Alianza Lima; peak at Universitario (1960s); Peru's 1970 WC GK, 50+ caps.",
+    "career": [
+      { "season": "1961", "club": "sporting-cristal-1955" },
+      { "season": "1962", "club": "sporting-cristal-1955" },
+      { "season": "1963", "club": "sporting-cristal-1955" },
+      { "season": "1964", "club": "sporting-cristal-1955" },
+      { "season": "1965", "club": "sporting-cristal-1955" },
+      { "season": "1966", "club": "sporting-cristal-1955" },
+      { "season": "1967", "club": "sporting-cristal-1955" },
+      { "season": "1968", "club": "sporting-cristal-1955" },
+      { "season": "1969", "club": "sporting-cristal-1955" },
+      { "season": "1970", "club": "sporting-cristal-1955" },
+      { "season": "1971", "club": "sporting-cristal-1955" },
+      { "season": "1972", "club": "sporting-cristal-1955" }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 1963, "to": 1963 },
+      { "team": "PER", "from": 1964, "to": 1964 },
+      { "team": "PER", "from": 1965, "to": 1965 },
+      { "team": "PER", "from": 1966, "to": 1966 },
+      { "team": "PER", "from": 1967, "to": 1967 },
+      { "team": "PER", "from": 1968, "to": 1968 },
+      { "team": "PER", "from": 1969, "to": 1969 },
+      { "team": "PER", "from": 1970, "to": 1970 },
+      { "team": "PER", "from": 1971, "to": 1971 },
+      { "team": "PER", "from": 1972, "to": 1972 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2476651" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "LBI",
+      "id": 6372,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 38, "from": 1963, "goals": 0, "rows": 10, "team": "Peru", "to": 1972 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "sporting-cristal-1955", "from": 1961, "to": 1972 },
+          { "club": "universitario-1924" }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Zawisza Bydgoszcz",
+  "shortName": "ZAW",
+  "country": "POL",
+  "founded": "1946",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "ancora" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#191919",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and blue vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bydgostia Navigatorum",
+      "cloneShortName": "BYD",
+      "fictionalId": 1513,
+      "foundedSource": "https://www.wikidata.org/wiki/Q167781",
+      "id": 2410,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Zawisza_Bydgoszcz&oldid=1379230253",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Zawisza_Bydgoszcz&oldid=1379230253",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bydgostia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

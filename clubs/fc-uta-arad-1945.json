@@ -1,0 +1,57 @@
+{
+  "name": "FC UTA Arad",
+  "fullName": "Fotbal Club UTA Arad",
+  "shortName": "UTA",
+  "country": "ROU",
+  "founded": "1945",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white and red vertical stripes, red trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#b0b0b0",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#b0b0b0",
+        "socks": "#b0b0b0",
+        "description": "light grey, white trim; light grey shorts, light grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga I", "season": "1947" },
+    { "competition": "Liga I", "season": "1968/69" },
+    { "competition": "Liga I", "season": "1969/70" },
+    { "competition": "Liga II", "season": "1980/81" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aradinum Fluviale",
+      "cloneShortName": "RDN",
+      "fictionalId": 461,
+      "foundedSource": "https://www.wikidata.org/wiki/Q680770",
+      "id": 708,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_UTA_Arad&oldid=1381761678",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_UTA_Arad&oldid=1381761678",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aradinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

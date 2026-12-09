@@ -1,0 +1,59 @@
+{
+  "name": "Brighton",
+  "fullName": "Brighton & Hove Albion Football Club",
+  "shortName": "BHA",
+  "country": "ENG",
+  "founded": "1901",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1144dd",
+        "pattern": "stripes",
+        "patternColour": "#587ce7",
+        "trim": "#f3f3f3",
+        "shorts": "#1144dd",
+        "socks": "#1144dd",
+        "description": "blue and sky blue vertical stripes, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#c8d3f7",
+        "trim": "#1041d4",
+        "shorts": "#ffffff",
+        "socks": "#1144dd",
+        "description": "white and light blue vertical stripes, blue trim; white shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Second Division", "season": "2001/02" },
+    { "competition": "EFL League One", "season": "2010/11" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19453" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Brightonum Luminosum",
+      "cloneShortName": "LUI",
+      "fictionalId": 50,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19453",
+      "id": 105,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Brighton_%26_Hove_Albion_F.C.&oldid=1383881003",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Brighton_%26_Hove_Albion_F.C.&oldid=1383881003",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Brightonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "C.C.D. Arturo Fernández Vial",
+  "fullName": "Club de Deportes Arturo Fernández Vial",
+  "shortName": "ART",
+  "country": "CHI",
+  "founded": "1903",
+  "colours": { "primary": "#1b1712", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fff000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#fff000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#fff000",
+        "socks": "#fff000",
+        "description": "white and black vertical stripes; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Conceptio Fluvialis",
+      "cloneShortName": "CNC",
+      "fictionalId": 988,
+      "foundedSource": "https://www.wikidata.org/wiki/Q431679",
+      "id": 1840,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Arturo_Fern%C3%A1ndez_Vial&oldid=1379795914",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.D._Arturo_Fern%C3%A1ndez_Vial&oldid=1379795914",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Conceptio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

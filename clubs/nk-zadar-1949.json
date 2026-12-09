@@ -1,0 +1,51 @@
+{
+  "name": "NK Zadar",
+  "fullName": "Nogometni Klub Zadar",
+  "shortName": "ZAD",
+  "country": "CRO",
+  "founded": "1949",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1c39bb",
+        "pattern": "plain",
+        "trim": "#1c39bb",
+        "shorts": "#1c39bb",
+        "socks": "#1c39bb",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iadera Liburnica",
+      "cloneShortName": "LCA",
+      "fictionalId": 1673,
+      "foundedSource": "https://www.wikidata.org/wiki/Q738427",
+      "id": 2573,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Zadar&oldid=1299694183",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Zadar&oldid=1299694183",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iadera",
+      "latinCitySource": "la-label"
+    }
+  }
+}

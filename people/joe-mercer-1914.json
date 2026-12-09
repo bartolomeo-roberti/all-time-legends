@@ -1,0 +1,44 @@
+{
+  "name": { "known": "Joe Mercer", "given": "Joe", "family": "Mercer" },
+  "born": "1914",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "sheffield-united-f-c-1889", "from": 1955, "to": 1958 },
+      { "team": "aston-villa-1874", "from": 1958, "to": 1964 },
+      { "team": "manchester-city-1894", "from": 1965, "to": 1971 },
+      { "team": "coventry-city-f-c-1883", "from": 1972, "to": 1974 },
+      { "team": "ENG", "from": 1974, "to": 1974, "caretaker": true }
+    ],
+    "honours": [
+      { "team": "aston-villa-1874", "competition": "Football League Second Division", "season": "1959/60" },
+      { "team": "aston-villa-1874", "competition": "EFL Cup", "season": "1960/61" },
+      { "team": "manchester-city-1894", "competition": "Football League Second Division", "season": "1965/66" },
+      { "team": "manchester-city-1894", "competition": "Football League First Division", "season": "1967/68" },
+      { "team": "manchester-city-1894", "competition": "FA Community Shield", "season": "1968/69" },
+      { "team": "manchester-city-1894", "competition": "FA Cup", "season": "1968/69" },
+      { "team": "manchester-city-1894", "competition": "EFL Cup", "season": "1969/70" },
+      { "team": "manchester-city-1894", "competition": "UEFA Cup Winners' Cup", "season": "1969/70" },
+      { "team": "ENG", "competition": "British Home Championship", "season": "1973/74" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q359668" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Joe_Mercer" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 471,
+        "sources": [
+          { "reference": "Q359668", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Joe_Mercer", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a First Division title, FA Cup, League Cup, and European Cup Winners' Cup with Manchester City, along with a Second Division title and League Cup with Aston Villa."
+      },
+      "dnaCode": "ORC",
+      "id": 11306
+    }
+  }
+}

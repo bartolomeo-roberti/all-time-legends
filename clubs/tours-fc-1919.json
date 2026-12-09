@@ -1,0 +1,53 @@
+{
+  "name": "Tours FC.",
+  "fullName": "Tours Football Club",
+  "shortName": "TRS",
+  "country": "FRA",
+  "founded": "1919",
+  "colours": { "primary": "#7fbcdc", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#66b0cc",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "sky blue, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#1a1a1a",
+        "pattern": "plain",
+        "trim": "#72684a",
+        "shorts": "#1a1a1a",
+        "socks": "#1a1a1a",
+        "description": "black, brown trim; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q822021" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Turones Lutetiae",
+      "cloneShortName": "TES",
+      "fictionalId": 1656,
+      "foundedSource": "https://www.wikidata.org/wiki/Q822021",
+      "id": 2556,
+      "kits": {
+        "away": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Tours_Football_Club&oldid=239977894",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Tours_Football_Club&oldid=239977894",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Turones",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Africa Sports d'Abidjan",
+  "fullName": "Africa Sports National",
+  "shortName": "AFA",
+  "country": "CIV",
+  "founded": "1947",
+  "colours": { "primary": "#dc3a2c", "secondary": "#50b04a" },
+  "crest": { "partition": "plain", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008633",
+        "pattern": "plain",
+        "trim": "#009900",
+        "shorts": "#ff0000",
+        "socks": "#008633",
+        "description": "green; red shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#00aaff",
+        "socks": "#000000",
+        "description": "white; turquoise shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coupe Houphouët-Boigny", "season": "1986" },
+    { "competition": "Coupe de Côte d'Ivoire", "season": "1986" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "1986" },
+    { "competition": "West African Club Championship", "season": "1986" },
+    { "competition": "Coupe Houphouët-Boigny", "season": "1987" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "1987" },
+    { "competition": "Coupe Houphouët-Boigny", "season": "1988" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "1988" },
+    { "competition": "Coupe Houphouët-Boigny", "season": "1989" },
+    { "competition": "Coupe de Côte d'Ivoire", "season": "1989" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "1989" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "1999" },
+    { "competition": "Coupe de Côte d'Ivoire", "season": "2002" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "2008" },
+    { "competition": "Coupe de Côte d'Ivoire", "season": "2009" },
+    { "competition": "Coupe de Côte d'Ivoire", "season": "2010" },
+    { "competition": "Ligue 1 (Ivory Coast)", "season": "2010/11" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q383943" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Abidianum Ebureum",
+      "cloneShortName": "EBR",
+      "fictionalId": 1000,
+      "foundedSource": "https://www.wikidata.org/wiki/Q383943",
+      "id": 1853,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Africa_Sports_d'Abidjan&oldid=1368057535",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Africa_Sports_d'Abidjan&oldid=1368057535",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Abidianum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

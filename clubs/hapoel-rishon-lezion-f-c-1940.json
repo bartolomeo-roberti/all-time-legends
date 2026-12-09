@@ -1,0 +1,50 @@
+{
+  "name": "Hapoel Rishon LeZion F.C.",
+  "fullName": "Hapoel Rishon LeZion Football Club",
+  "shortName": "HRL",
+  "country": "ISR",
+  "founded": "1940",
+  "colours": { "primary": "#ec7820", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f1771d",
+        "pattern": "plain",
+        "trim": "#f1771d",
+        "shorts": "#f1771d",
+        "socks": "#f1771d",
+        "description": "orange; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rishonlezionum Novum",
+      "cloneShortName": "RSH",
+      "fictionalId": 1299,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1584246",
+      "id": 2176,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hapoel_Rishon_LeZion_F.C.&oldid=1381385063",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hapoel_Rishon_LeZion_F.C.&oldid=1381385063",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rishonlezionum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

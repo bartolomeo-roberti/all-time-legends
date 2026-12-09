@@ -1,0 +1,40 @@
+{
+  "name": { "known": "György Marik", "given": "György", "family": "Marik" },
+  "born": "1924",
+  "nationality": "HUN",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Atlas", "from": 1957, "to": 1960 },
+      { "team": "atlante-1916", "from": 1960, "to": 1962 },
+      { "team": "cruz-azul-1927", "from": 1962, "to": 1966 },
+      { "team": "cf-pachuca-1901", "from": 1968, "to": 1970 },
+      { "teamName": "Laguna", "from": 1970, "to": 1971 },
+      { "team": "cruz-azul-1927", "from": 1976, "to": 1976 },
+      { "team": "pumas-unam-1954", "from": 1976, "to": 1977 },
+      { "team": "toluca-fc-1917", "from": 1977, "to": 1982 }
+    ],
+    "honours": [
+      { "team": "cruz-azul-1927", "competition": "Liga Premier de México", "season": "1963/64" },
+      { "team": "pumas-unam-1954", "competition": "Liga MX", "season": "1976/77" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q751337" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/György_Marik" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 693,
+        "sources": [
+          { "reference": "Q751337", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/György_Marik", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career in Mexico's top division with one league title (Pumas UNAM 1976/77) and a Segunda División title (Cruz Azul 1963/64)."
+      },
+      "dnaCode": "YOY",
+      "id": 11462
+    }
+  }
+}

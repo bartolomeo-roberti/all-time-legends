@@ -1,0 +1,60 @@
+{
+  "name": "Progresul București",
+  "fullName": "FC Progresul București",
+  "shortName": "PRG",
+  "country": "ROU",
+  "founded": "1944",
+  "colours": { "primary": "#3a72c8", "secondary": "#7fbcdc" },
+  "crest": { "partition": "chief", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#a4dded",
+        "pattern": "plain",
+        "trim": "#a4dded",
+        "shorts": "#0070ff",
+        "socks": "#a4dded",
+        "description": "light blue; blue shorts, light blue socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "yellow; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1969/70" },
+    { "competition": "Liga II", "season": "1975/76" },
+    { "competition": "Liga II", "season": "1979/80" },
+    { "competition": "Liga III", "season": "1989/90" },
+    { "competition": "Liga II", "season": "1991/92" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1195647" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bucaresta Regalis",
+      "cloneShortName": "RES",
+      "fictionalId": 1013,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1195647",
+      "id": 1869,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Progresul_Bucure%C8%99ti&oldid=1379190989",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Progresul_Bucure%C8%99ti&oldid=1379190989",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bucaresta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

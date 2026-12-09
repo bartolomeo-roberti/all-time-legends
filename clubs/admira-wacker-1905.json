@@ -1,0 +1,56 @@
+{
+  "name": "Admira Wacker",
+  "fullName": "Fußball-Club Admira Wacker Mödling",
+  "shortName": "ADW",
+  "country": "AUT",
+  "founded": "1905",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#f90000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "2. Liga (Austria)", "season": "2010/11" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q698702" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vindobona Saltatricis",
+      "cloneShortName": "VND",
+      "fictionalId": 99,
+      "foundedSource": "https://www.wikidata.org/wiki/Q698702",
+      "id": 196,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Admira_Wacker&oldid=1384091815",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Admira_Wacker&oldid=1384091815",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vindobona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

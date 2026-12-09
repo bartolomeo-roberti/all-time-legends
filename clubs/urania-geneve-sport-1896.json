@@ -1,0 +1,49 @@
+{
+  "name": "Urania Genève Sport",
+  "shortName": "URG",
+  "country": "SUI",
+  "founded": "1896",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#513ca3",
+        "pattern": "plain",
+        "trim": "#513ca3",
+        "shorts": "#ffffff",
+        "socks": "#513ca3",
+        "description": "purple; white shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#75aadb",
+        "pattern": "plain",
+        "trim": "#75aadb",
+        "shorts": "#75aadb",
+        "socks": "#75aadb",
+        "description": "sky blue; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Genava Lacus",
+      "cloneShortName": "GEA",
+      "fictionalId": 875,
+      "foundedSource": "https://www.wikidata.org/wiki/Q690082",
+      "id": 1644,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Urania_Gen%C3%A8ve_Sport&oldid=1336005905",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Urania_Gen%C3%A8ve_Sport&oldid=1336005905",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Genava",
+      "latinCitySource": "la-label"
+    }
+  }
+}

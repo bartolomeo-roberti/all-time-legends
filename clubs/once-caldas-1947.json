@@ -1,0 +1,57 @@
+{
+  "name": "Once Caldas",
+  "shortName": "CAL",
+  "country": "COL",
+  "founded": "1947",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#e72626",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#151515",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#151515",
+        "socks": "#151515",
+        "description": "black and white vertical stripes, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga DIMAYOR", "season": "2003" },
+    { "competition": "Copa Libertadores", "season": "2004" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q47533" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Manizalesum Igniferum",
+      "cloneShortName": "GNF",
+      "fictionalId": 631,
+      "foundedSource": "https://www.wikidata.org/wiki/Q47533",
+      "id": 962,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Once_Caldas&oldid=1384383536",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Once_Caldas&oldid=1384383536",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Manizalesum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

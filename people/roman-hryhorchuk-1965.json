@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Roman Hryhorchuk", "given": "Roman", "family": "Hryhorchuk" },
+  "born": "1965",
+  "nationality": "UKR",
+  "appearance": { "hairStyle": "shaved", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Dinaburg", "from": 2000, "to": 2005 },
+      { "teamName": "Ventspils", "from": 2005, "to": 2009 },
+      { "teamName": "Metalurh Zaporizhzhia", "from": 2009, "to": 2010 },
+      { "team": "fc-chornomorets-odesa-1936", "from": 2010, "to": 2014 },
+      { "teamName": "Gabala", "from": 2014, "to": 2018 },
+      { "teamName": "Astana", "from": 2018, "to": 2020 },
+      { "teamName": "Shakhtyor Soligorsk", "from": 2020, "to": 2021 },
+      { "team": "fc-chornomorets-odesa-1936", "from": 2021, "to": 2024 },
+      { "team": "neftchi-baku-pfc-1937", "from": 2024, "to": 2024 },
+      { "teamName": "LNZ Cherkasy", "from": 2024, "to": 2025 },
+      { "team": "fc-chornomorets-odesa-1936", "from": 2026 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2604017" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Roman_Hryhorchuk" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 370,
+        "sources": [
+          { "reference": "Q2604017", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Roman_Hryhorchuk", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles in Latvia, Kazakhstan, and Belarus, but no major continental or international success."
+      },
+      "dnaCode": "HYC",
+      "id": 11243,
+      "lookPhotoDate": "2008-10-19",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Romans_Grigorcuks.jpg"
+    }
+  }
+}

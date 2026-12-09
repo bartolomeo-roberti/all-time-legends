@@ -1,0 +1,59 @@
+{
+  "name": "SBV Vitesse",
+  "fullName": "Stichting Betaald Voetbal Vitesse",
+  "shortName": "SBV",
+  "country": "NED",
+  "founded": "1892",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdd00",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#a8a8a8",
+        "trim": "#f2f2f2",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and lilac vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eerste Divisie", "season": "1988/89" },
+    { "competition": "KNVB Cup", "season": "2016/17" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q219233" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Arecanum Rhenanum",
+      "cloneShortName": "RHM",
+      "fictionalId": 415,
+      "foundedSource": "https://www.wikidata.org/wiki/Q219233",
+      "id": 649,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SBV_Vitesse&oldid=1379405295",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SBV_Vitesse&oldid=1379405295",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Arecanum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

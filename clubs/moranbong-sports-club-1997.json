@@ -1,0 +1,52 @@
+{
+  "name": "Moranbong Sports Club",
+  "shortName": "MRN",
+  "country": "PRK",
+  "founded": "1997",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q6909223" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pyeongyang Serenitatis",
+      "cloneShortName": "PYN",
+      "fictionalId": 1890,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6909223",
+      "id": 2839,
+      "kits": {
+        "away": {
+          "source": "https://ko.wikipedia.org/w/index.php?title=%EB%AA%A8%EB%9E%80%EB%B4%89%EC%B2%B4%EC%9C%A1%EB%8B%A8&oldid=41805670",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ko.wikipedia.org/w/index.php?title=%EB%AA%A8%EB%9E%80%EB%B4%89%EC%B2%B4%EC%9C%A1%EB%8B%A8&oldid=41805670",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pyeongyang",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Alianza Lima",
+  "fullName": "Club Alianza Lima",
+  "shortName": "ALI",
+  "country": "PER",
+  "founded": "1921",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#071241",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#fafafa",
+        "shorts": "#071241",
+        "socks": "#071241",
+        "description": "navy and white vertical stripes, white trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#071241",
+        "trim": "#071241",
+        "shorts": "#ffffff",
+        "socks": "#071241",
+        "description": "white and navy vertical stripes, navy trim; white shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga 1 (Peru)", "season": "1927" },
+    { "competition": "Liga 1 (Peru)", "season": "1928" },
+    { "competition": "Liga 1 (Peru)", "season": "1931" },
+    { "competition": "Liga 1 (Peru)", "season": "1932" },
+    { "competition": "Liga 1 (Peru)", "season": "1933" },
+    { "competition": "Ligas Provinciales de Lima y Callao (1926–1975)", "season": "1939" },
+    { "competition": "Liga 1 (Peru)", "season": "1954" },
+    { "competition": "Liga 1 (Peru)", "season": "1955" },
+    { "competition": "Liga 1 (Peru)", "season": "1963" },
+    { "competition": "Liga 1 (Peru)", "season": "1967" },
+    { "competition": "Liga 1 (Peru)", "season": "1975" },
+    { "competition": "Liga 1 (Peru)", "season": "1977" },
+    { "competition": "Liga 1 (Peru)", "season": "1978" },
+    { "competition": "Metropolitan Championship", "season": "1978" },
+    { "competition": "Liga 1 (Peru)", "season": "1992" },
+    { "competition": "Liga 1 (Peru)", "season": "2001" },
+    { "competition": "Liga 1 (Peru)", "season": "2003" },
+    { "competition": "Liga 1 (Peru)", "season": "2004" },
+    { "competition": "Torneo del Inca", "season": "2014" },
+    { "competition": "Liga 1 (Peru)", "season": "2017" },
+    { "competition": "Liga 1 (Peru)", "season": "2021" },
+    { "competition": "Liga 1 (Peru)", "season": "2022" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q572957" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lima Roris",
+      "cloneShortName": "ROR",
+      "fictionalId": 103,
+      "foundedSource": "https://www.wikidata.org/wiki/Q572957",
+      "id": 202,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alianza_Lima&oldid=1383992242",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alianza_Lima&oldid=1383992242",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lima",
+      "latinCitySource": "la-label"
+    }
+  }
+}

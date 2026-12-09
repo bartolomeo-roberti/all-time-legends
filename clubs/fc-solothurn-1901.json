@@ -1,0 +1,50 @@
+{
+  "name": "FC Solothurn",
+  "fullName": "Fussball Club Solothurn",
+  "shortName": "SOL",
+  "country": "SUI",
+  "founded": "1901",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Solodurum Montis",
+      "cloneShortName": "SLD",
+      "fictionalId": 1200,
+      "foundedSource": "https://www.wikidata.org/wiki/Q690884",
+      "id": 2076,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Solothurn&oldid=1345746948",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Solothurn&oldid=1345746948",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Solodurum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

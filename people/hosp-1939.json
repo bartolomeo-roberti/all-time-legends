@@ -1,0 +1,157 @@
+{
+  "name": { "known": "Hosp", "given": "Robert", "family": "Hosp", "full": "Robert Hosp" },
+  "born": "1939",
+  "nationality": "SUI",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1965,
+    "mainClub": "lausanne-sport-2003",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 213,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Center forward known for his speed and goal-scoring instinct; a standout attacker for Switzerland in the mid-1960s.",
+    "careerSummary": "Emerged at Grasshoppers; peak at Lausanne (1960s); clinical forward, 1965 Swiss Cup winner.",
+    "career": [
+      { "season": "1957/58", "club": "fc-concordia-basel-1907" },
+      { "season": "1958/59", "club": "fc-concordia-basel-1907" },
+      { "season": "1959/60", "club": "lausanne-sport-2003" },
+      { "season": "1960/61", "club": "lausanne-sport-2003" },
+      { "season": "1961/62", "club": "lausanne-sport-2003" },
+      { "season": "1962/63", "club": "lausanne-sport-2003" },
+      { "season": "1963/64", "club": "lausanne-sport-2003" },
+      { "season": "1964/65", "club": "lausanne-sport-2003" },
+      { "season": "1965/66", "club": "lausanne-sport-2003" },
+      { "season": "1966/67", "club": "lausanne-sport-2003" },
+      { "season": "1967/68", "club": "lausanne-sport-2003" },
+      { "season": "1968/69", "club": "lausanne-sport-2003" },
+      { "season": "1969/70", "club": "lausanne-sport-2003" },
+      { "season": "1970/71", "club": "lausanne-sport-2003" },
+      { "season": "1971/72", "clubName": "CS Chênois" },
+      { "season": "1972/73", "clubName": "CS Chênois" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1960, "to": 1960 },
+      { "team": "SUI", "from": 1961, "to": 1961 },
+      { "team": "SUI", "from": 1962, "to": 1962 },
+      { "team": "SUI", "from": 1963, "to": 1963 },
+      { "team": "SUI", "from": 1964, "to": 1964 },
+      { "team": "SUI", "from": 1965, "to": 1965 },
+      { "team": "SUI", "from": 1966, "to": 1966 },
+      { "team": "SUI", "from": 1967, "to": 1967 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3938316" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "HSP",
+      "id": 6838,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 16, "from": 1960, "goals": 2, "rows": 8, "team": "Switzerland", "to": 1967 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "fc-concordia-basel-1907", "from": 1957, "to": 1959 },
+          { "club": "lausanne-sport-2003", "from": 1959, "to": 1971 },
+          { "clubName": "CS Chênois", "from": 1971, "to": 1973 }
+        ]
+      }
+    }
+  }
+}

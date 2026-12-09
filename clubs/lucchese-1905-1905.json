@@ -1,0 +1,57 @@
+{
+  "name": "Lucchese 1905",
+  "fullName": "Associazione Sportiva Lucchese-Libertas",
+  "shortName": "LUC",
+  "country": "ITA",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "porta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1935/36" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q298333" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Luca Murata",
+      "cloneShortName": "MTA",
+      "fictionalId": 1851,
+      "foundedSource": "https://www.wikidata.org/wiki/Q298333",
+      "id": 2786,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lucchese_Calcio&oldid=1373652344",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lucchese_Calcio&oldid=1373652344",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Luca",
+      "latinCitySource": "la-label"
+    }
+  }
+}

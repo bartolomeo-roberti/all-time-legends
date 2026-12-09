@@ -1,0 +1,65 @@
+{
+  "name": "Fulham",
+  "fullName": "Fulham Football Club",
+  "shortName": "FUL",
+  "country": "ENG",
+  "founded": "1879",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f90000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, red trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "black, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "National Football League (South Africa)", "season": "1970/71" },
+    { "competition": "Football League Second Division", "season": "1998/99" },
+    { "competition": "EFL Championship", "season": "2000/01" },
+    { "competition": "Football League First Division", "season": "2000/01" },
+    { "competition": "UEFA Intertoto Cup", "season": "2002" },
+    { "competition": "EFL Championship", "season": "2017/18" },
+    { "competition": "EFL Championship play-offs", "season": "2018" },
+    { "competition": "EFL Championship", "season": "2019/20" },
+    { "competition": "EFL Championship play-offs", "season": "2020" },
+    { "competition": "EFL Championship", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18708" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Lanificum",
+      "cloneShortName": "LNU",
+      "fictionalId": 59,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18708",
+      "id": 121,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fulham_F.C.&oldid=1384165057",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fulham_F.C.&oldid=1384165057",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "name": { "known": "Čtyřoký", "given": "Josef", "family": "Čtyřoký", "full": "Josef Čtyřoký" },
+  "born": "1906",
+  "nationality": "TCH",
+  "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1932,
+    "mainClub": "ac-sparta-prague-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 80,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 80,
+        "anticipation": 118,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "CDF (1920s-30s) known for Czechoslovak tenacity; aggressive sweeper with exceptional anticipation.",
+    "careerSummary": "Emerged at Slavia Prague; peak at Sparta (1925-35); Czech football pioneer, 3 league titles.",
+    "career": [
+      { "season": "1925/26", "club": "sk-slavia-prague-1892" },
+      { "season": "1926/27", "club": "sk-slavia-prague-1892" },
+      { "season": "1927/28", "club": "sk-slavia-prague-1892" },
+      { "season": "1928/29", "clubName": "SK Kladno" },
+      { "season": "1929/30", "clubName": "SK Kladno" },
+      { "season": "1930/31", "club": "ac-sparta-prague-1893" },
+      { "season": "1931/32", "club": "ac-sparta-prague-1893" },
+      { "season": "1932/33", "club": "ac-sparta-prague-1893" },
+      { "season": "1933/34", "club": "ac-sparta-prague-1893" },
+      { "season": "1934/35", "club": "ac-sparta-prague-1893" },
+      { "season": "1935/36", "club": "ac-sparta-prague-1893" },
+      { "season": "1936/37", "club": "ac-sparta-prague-1893" },
+      { "season": "1937/38", "club": "ac-sparta-prague-1893" },
+      { "season": "1938/39", "club": "ac-sparta-prague-1893" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1931, "to": 1931 },
+      { "team": "TCH", "from": 1932, "to": 1932 },
+      { "team": "TCH", "from": 1933, "to": 1933 },
+      { "team": "TCH", "from": 1934, "to": 1934 },
+      { "team": "TCH", "from": 1935, "to": 1935 },
+      { "team": "TCH", "from": 1936, "to": 1936 },
+      { "team": "TCH", "from": 1937, "to": 1937 },
+      { "team": "TCH", "from": 1938, "to": 1938 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q615318" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "CKY",
+      "id": 8572,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 42, "from": 1931, "goals": 0, "rows": 8, "team": "Czechoslovakia", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "sk-slavia-prague-1892", "from": 1925, "to": 1928 },
+          { "clubName": "SK Kladno", "from": 1928, "to": 1930 },
+          { "club": "ac-sparta-prague-1893", "from": 1930, "to": 1939 }
+        ]
+      }
+    }
+  }
+}

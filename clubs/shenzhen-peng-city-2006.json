@@ -1,0 +1,50 @@
+{
+  "name": "Shenzhen Peng City",
+  "fullName": "Shenzhen Peng City FC",
+  "shortName": "PEN",
+  "country": "CHN",
+  "founded": "2006",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#77bbff",
+        "pattern": "plain",
+        "trim": "#66b3ff",
+        "shorts": "#77bbff",
+        "socks": "#77bbff",
+        "description": "sky blue; sky blue shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#fff200",
+        "shorts": "#000000",
+        "socks": "#ffff00",
+        "description": "yellow; black shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chengdum Sinarum",
+      "cloneShortName": "CBT",
+      "fictionalId": 951,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7507434",
+      "id": 1775,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Shenzhen_Peng_City_F.C.&oldid=1383633937",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Shenzhen_Peng_City_F.C.&oldid=1383633937",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chengdum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

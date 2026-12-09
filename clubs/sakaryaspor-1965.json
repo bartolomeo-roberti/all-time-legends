@@ -1,0 +1,54 @@
+{
+  "name": "Sakaryaspor",
+  "fullName": "Sakaryaspor Kulübü",
+  "shortName": "SAK",
+  "country": "TUR",
+  "founded": "1965",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#009150",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "green and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#009150",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Turkish Cup", "season": "1987/88" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sangarius Riparum",
+      "cloneShortName": "RIP",
+      "fictionalId": 1660,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1369461",
+      "id": 2560,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sakaryaspor&oldid=1378074293",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sakaryaspor&oldid=1378074293",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sangarius",
+      "latinCitySource": "la-label"
+    }
+  }
+}

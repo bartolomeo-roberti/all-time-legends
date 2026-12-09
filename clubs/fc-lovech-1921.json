@@ -1,0 +1,65 @@
+{
+  "name": "FC Lovech",
+  "fullName": "Football Club Lovech",
+  "shortName": "LOV",
+  "country": "BUL",
+  "founded": "1921",
+  "colours": { "primary": "#ec7820", "secondary": "#50b04a" },
+  "crest": { "partition": "per-saltire", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#111111",
+        "pattern": "plain",
+        "trim": "#111111",
+        "shorts": "#111111",
+        "socks": "#111111",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Second Professional Football League (Bulgaria)", "season": "1996/97" },
+    { "competition": "First Professional Football League (Bulgaria)", "season": "1997/98" },
+    { "competition": "First Professional Football League (Bulgaria)", "season": "1998/99" },
+    { "competition": "Bulgarian Cup", "season": "2000/01" },
+    { "competition": "Bulgarian Cup", "season": "2003/04" },
+    { "competition": "Bulgarian Cup", "season": "2007/08" },
+    { "competition": "Bulgarian Cup", "season": "2008/09" },
+    { "competition": "First Professional Football League (Bulgaria)", "season": "2009/10" },
+    { "competition": "Bulgarian Supercup", "season": "2010/11" },
+    { "competition": "First Professional Football League (Bulgaria)", "season": "2010/11" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q270420" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Melta Thermarum",
+      "cloneShortName": "MEL",
+      "fictionalId": 694,
+      "foundedSource": "https://www.wikidata.org/wiki/Q270420",
+      "id": 1050,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lovech&oldid=1384315474",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lovech&oldid=1384315474",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Melta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

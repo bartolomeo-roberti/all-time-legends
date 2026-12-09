@@ -1,0 +1,50 @@
+{
+  "name": "IFK Värnamo",
+  "fullName": "Idrottsföreningen Kamraterna Värnamo",
+  "shortName": "VAR",
+  "country": "SWE",
+  "founded": "1912",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ededed",
+        "pattern": "plain",
+        "trim": "#f6f6f6",
+        "shorts": "#0044ff",
+        "socks": "#0044ff",
+        "description": "white; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#e80000",
+        "pattern": "plain",
+        "trim": "#f50000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Varnamum Silvarum",
+      "cloneShortName": "VRN",
+      "fictionalId": 758,
+      "foundedSource": "https://www.wikidata.org/wiki/Q538793",
+      "id": 1143,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IFK_V%C3%A4rnamo&oldid=1374179056",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IFK_V%C3%A4rnamo&oldid=1374179056",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Varnamum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

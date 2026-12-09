@@ -1,0 +1,154 @@
+{
+  "name": { "known": "Orzan", "given": "Alberto", "family": "Orzan", "full": "Alberto Orzan" },
+  "born": "1931",
+  "nationality": "ITA",
+  "appearance": {
+    "height": 175,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1955,
+    "mainClub": "acf-fiorentina-1926",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Elegant midfielder known for his vision and technical skill; a pivotal player in Italian football during the 1950s.",
+    "careerSummary": "Emerged in Italy; creative midfielder at Fiorentina (1950s); technical elegance.",
+    "career": [
+      { "season": "1953/54", "club": "udinese-1896", "apps": 13, "goals": 0 },
+      { "season": "1954/55", "club": "acf-fiorentina-1926" },
+      { "season": "1955/56", "club": "acf-fiorentina-1926" },
+      { "season": "1956/57", "club": "acf-fiorentina-1926" },
+      { "season": "1957/58", "club": "acf-fiorentina-1926" },
+      { "season": "1958/59", "club": "acf-fiorentina-1926" },
+      { "season": "1959/60", "club": "acf-fiorentina-1926" },
+      { "season": "1960/61", "club": "acf-fiorentina-1926" },
+      { "season": "1961/62", "club": "acf-fiorentina-1926" },
+      { "season": "1962/63", "club": "acf-fiorentina-1926" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1956, "to": 1956, "caps": 2, "goals": 0 },
+      { "team": "ITA", "from": 1957, "to": 1957, "caps": 2, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "acf-fiorentina-1926", "competition": "Serie A", "season": "1955/56" },
+      { "team": "acf-fiorentina-1926", "competition": "Coppa Italia", "season": "1960/61" },
+      { "team": "acf-fiorentina-1926", "competition": "UEFA Cup Winners' Cup", "season": "1960/61" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3608492" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "OZN",
+      "heightEstimated": true,
+      "id": 9686,
+      "player": {
+        "careerSources": [
+          "sonar",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 4, "from": 1956, "goals": 0, "rows": 2, "team": "Italy", "to": 1957 }
+        ],
+        "palmares": [
+          { "competition": "UEFA Cup Winners' Cup", "count": 1 },
+          { "competition": "Serie A", "count": 1 },
+          { "competition": "Coppa Italia", "count": 1 }
+        ],
+        "stays": [
+          { "apps": 13, "club": "udinese-1896", "from": 1953, "goals": 0, "to": 1954 },
+          { "apps": 192, "club": "acf-fiorentina-1926", "from": 1954, "goals": 3, "to": 1963 }
+        ]
+      }
+    }
+  }
+}

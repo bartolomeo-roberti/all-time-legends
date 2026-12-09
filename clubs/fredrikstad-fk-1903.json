@@ -1,0 +1,56 @@
+{
+  "name": "Fredrikstad FK",
+  "fullName": "Fredrikstad Fotballklubb",
+  "shortName": "FRK",
+  "country": "NOR",
+  "founded": "1903",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "bordure", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Norwegian Football Cup", "season": "2006" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q216131" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Fridericopolis Fortis",
+      "cloneShortName": "FRI",
+      "fictionalId": 436,
+      "foundedSource": "https://www.wikidata.org/wiki/Q216131",
+      "id": 674,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fredrikstad_FK&oldid=1384383631",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fredrikstad_FK&oldid=1384383631",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Fridericopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

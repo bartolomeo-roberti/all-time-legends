@@ -1,0 +1,41 @@
+{
+  "name": { "known": "Mario Sperone", "given": "Mario", "family": "Sperone" },
+  "born": "1905",
+  "nationality": "ITA",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "torino-2005", "from": 1938, "to": 1938 },
+      { "team": "us-alessandria-calcio-1912-1912", "from": 1945, "to": 1946 },
+      { "teamName": "Biellese", "from": 1946, "to": 1947 },
+      { "team": "torino-2005", "from": 1947, "to": 1948 },
+      { "team": "lazio-1900", "from": 1948, "to": 1951 },
+      { "team": "milan-1899", "from": 1951, "to": 1952 },
+      { "team": "torino-2005", "from": 1951, "to": 1952 },
+      { "team": "lazio-1900", "from": 1953, "to": 1954 },
+      { "team": "palermo-1900", "from": 1955, "to": 1955 },
+      { "team": "us-alessandria-calcio-1912-1912", "from": 1956, "to": 1956 }
+    ],
+    "honours": [
+      { "team": "torino-2005", "competition": "Serie A", "season": "1947/48" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3849127" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Mario_Sperone" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 489,
+        "sources": [
+          { "reference": "Q3849127", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Mario_Sperone", "type": "wikipedia" }
+        ],
+        "starsReason": "Won Serie A with Torino in 1947/48 and had a long top-division career with multiple clubs."
+      },
+      "dnaCode": "RIP",
+      "id": 11318
+    }
+  }
+}

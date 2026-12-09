@@ -1,0 +1,55 @@
+{
+  "name": { "known": "Ivan Vutov", "given": "Ivan", "family": "Vutov" },
+  "born": "1944",
+  "nationality": "BUL",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "pfc-beroe-stara-zagora-1916", "from": 1981, "to": 1982 },
+      { "teamName": "Naftex Burgas", "from": 1986, "to": 1987 },
+      { "teamName": "Olympique Béja", "from": 1987, "to": 1989 },
+      { "teamName": "Chernomorets Burgas", "from": 1989, "to": 1990 },
+      { "teamName": "Olympique Béja", "from": 1990, "to": 1990 },
+      { "teamName": "Naftex Burgas", "from": 1990, "to": 1991 },
+      { "team": "levski-sofia-1914", "from": 1992, "to": 1993 },
+      { "team": "pfc-beroe-stara-zagora-1916", "from": 1995, "to": 1996 },
+      { "team": "BFA", "from": 1996, "to": 1997 },
+      { "teamName": "Chernomorets Burgas", "from": 1997, "to": 1998 },
+      { "team": "pfc-beroe-stara-zagora-1916", "from": 2001, "to": 2002 },
+      { "team": "pfc-beroe-stara-zagora-1916", "from": 2004, "to": 2005 },
+      { "teamName": "Minyor Radnevo", "from": 2005, "to": 2006 },
+      { "teamName": "Sur", "from": 2008, "to": 2008 },
+      { "team": "lokomotiv-plovdiv-1926", "from": 2008, "to": 2009 },
+      { "teamName": "Santos Ouagadougou", "from": 2013, "to": 2014 },
+      { "teamName": "Botev Galabovo", "from": 2016, "to": 2017 },
+      { "teamName": "Etar", "from": 2017, "to": 2018 },
+      { "teamName": "Vereya", "from": 2019, "to": 2020 }
+    ],
+    "honours": [
+      { "team": "levski-sofia-1914", "competition": "Bulgarian Cup", "season": "1991/92" },
+      {
+        "team": "levski-sofia-1914",
+        "competition": "First Professional Football League (Bulgaria)",
+        "season": "1992/93"
+      }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q12280799" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ivan_Vutov" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 202,
+        "sources": [
+          { "reference": "Q12280799", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ivan_Vutov", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Bulgarian League title and Bulgarian Cup with Levski Sofia."
+      },
+      "dnaCode": "IVT",
+      "id": 11135
+    }
+  }
+}

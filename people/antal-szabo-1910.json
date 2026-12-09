@@ -1,0 +1,158 @@
+{
+  "name": { "known": "Antal Szabó", "given": "Antal", "family": "Szabó", "full": "Antal Szabó" },
+  "born": "1910",
+  "nationality": "HUN",
+  "appearance": {
+    "height": 174,
+    "build": "athletic",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Remembered for his sardonic composure after the 1938 World Cup final loss to Italy, quipping relief at Mussolini's pre-match threats; 174 cm build, compact yet commanding for the era."
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1938,
+    "mainClub": "mtk-budapest-1888",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 213,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 175,
+        "leadership": 213,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 137,
+        "offTheBall": 99,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 156,
+        "sweeping": 156,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 61,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "playingStyle": "Commanding Hungarian goalkeeper known for ice-cold composure and exceptional reflexes. A strong presence in goal, he excels under pressure.",
+    "careerSummary": "Hungarian goalkeeper who reached the pinnacle of pre-war football, appearing in the 1938 FIFA World Cup final for Hungary. A fine Central European keeper of his generation, active through the 1930s with Ferencváros.",
+    "career": [
+      { "season": "1930/31", "club": "mtk-budapest-1888" },
+      { "season": "1931/32", "club": "mtk-budapest-1888" },
+      { "season": "1932/33", "club": "mtk-budapest-1888" },
+      { "season": "1933/34", "club": "mtk-budapest-1888" },
+      { "season": "1934/35", "club": "mtk-budapest-1888" },
+      { "season": "1935/36", "club": "mtk-budapest-1888" },
+      { "season": "1936/37", "club": "mtk-budapest-1888" },
+      { "season": "1937/38", "club": "mtk-budapest-1888" },
+      { "season": "1938/39", "club": "mtk-budapest-1888" },
+      { "season": "1939/40", "club": "mtk-budapest-1888" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1932, "to": 1932 },
+      { "team": "HUN", "from": 1933, "to": 1933 },
+      { "team": "HUN", "from": 1934, "to": 1934 },
+      { "team": "HUN", "from": 1935, "to": 1935 },
+      { "team": "HUN", "from": 1936, "to": 1936 },
+      { "team": "HUN", "from": 1937, "to": 1937 },
+      { "team": "HUN", "from": 1938, "to": 1938 },
+      { "team": "HUN", "from": 1939, "to": 1939 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q570804" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "SZB",
+      "hairText": "Dark hair, short and parted, in the neat style of Hungarian footballers of the 1",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 280,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "medium",
+        "national": [
+          { "apps": 42, "from": 1932, "goals": 93, "rows": 8, "team": "Hungary", "to": 1939 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "mtk-budapest-1888", "from": 1930, "to": 1940 },
+          { "club": "csepel-sc-1912" },
+          { "clubName": "Szentlőrinci AC" }
+        ]
+      }
+    }
+  }
+}

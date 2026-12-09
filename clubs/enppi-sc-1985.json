@@ -1,0 +1,57 @@
+{
+  "name": "ENPPI SC",
+  "fullName": "ENPPI Sporting Club",
+  "shortName": "ENP",
+  "country": "EGY",
+  "founded": "1985",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#031c54",
+        "pattern": "plain",
+        "trim": "#031c54",
+        "shorts": "#031c54",
+        "socks": "#031c54",
+        "description": "navy; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Egypt Cup", "season": "2005" },
+    { "competition": "Egypt Cup", "season": "2010/11" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1877396" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cairus Pharica",
+      "cloneShortName": "PHC",
+      "fictionalId": 621,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1877396",
+      "id": 945,
+      "kits": {
+        "away": {
+          "source": "https://ar.wikipedia.org/w/index.php?title=%D9%86%D8%A7%D8%AF%D9%8A_%D8%A5%D9%86%D8%A8%D9%8A&oldid=77190161",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ar.wikipedia.org/w/index.php?title=%D9%86%D8%A7%D8%AF%D9%8A_%D8%A5%D9%86%D8%A8%D9%8A&oldid=77190161",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cairus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

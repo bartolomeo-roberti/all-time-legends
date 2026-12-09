@@ -1,0 +1,42 @@
+{
+  "name": "Brooklyn Wanderers",
+  "shortName": "BRW",
+  "country": "USA",
+  "founded": "1894",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "stella" },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1868003" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novum Eboracum Urbis",
+      "cloneShortName": "URS",
+      "fictionalId": 1276,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1868003",
+      "id": 2153,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Brooklyn_Wanderers&oldid=1382311605",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Novum Eboracum",
+      "latinCitySource": "la-label",
+      "leftOut": [
+        {
+          "field": "/kits/0/away",
+          "reason": "an away kit with no home kit",
+          "value": {
+            "description": "yellow, dark blue trim; navy shorts, navy socks",
+            "pattern": "plain",
+            "shirt": "#ffcc00",
+            "shorts": "#000066",
+            "socks": "#000066",
+            "trim": "#1f3281"
+          }
+        }
+      ]
+    }
+  }
+}

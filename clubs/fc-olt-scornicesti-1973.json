@@ -1,0 +1,53 @@
+{
+  "name": "FC Olt Scornicești",
+  "fullName": "Fotbal Club Olt Scornicești",
+  "shortName": "OLT",
+  "country": "ROU",
+  "founded": "1973",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#268f57",
+        "pattern": "plain",
+        "trim": "#fff200",
+        "shorts": "#268f57",
+        "socks": "#268f57",
+        "description": "green, yellow trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#0086bf",
+        "pattern": "plain",
+        "trim": "#0086bf",
+        "shorts": "#0086bf",
+        "socks": "#0086bf",
+        "description": "teal; teal shorts, teal socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q659924" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Scornicestium Ruris",
+      "cloneShortName": "RUR",
+      "fictionalId": 1003,
+      "foundedSource": "https://www.wikidata.org/wiki/Q659924",
+      "id": 1858,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Olt_Scornice%C8%99ti&oldid=1382359139",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Olt_Scornice%C8%99ti&oldid=1382359139",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Scornicestium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

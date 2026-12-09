@@ -1,0 +1,105 @@
+{
+  "name": "Independiente",
+  "fullName": "Club Atlético Independiente",
+  "shortName": "IND",
+  "country": "ARG",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#ffffff",
+        "socks": "#000040",
+        "description": "white, navy trim; white shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1922" },
+    { "competition": "Copa de Competencia (Asociación Amateurs)", "season": "1924" },
+    { "competition": "Copa de Competencia (Asociación Amateurs)", "season": "1925" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1926" },
+    { "competition": "Copa de Competencia (Asociación Amateurs)", "season": "1926" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1960" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1963" },
+    { "competition": "Copa Libertadores", "season": "1964" },
+    { "competition": "Copa Libertadores", "season": "1965" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1967" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1968" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1970" },
+    { "competition": "Copa Simón Bolívar (Venezuela)", "season": "1970" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1971" },
+    { "competition": "Liga DIMAYOR", "season": "1971" },
+    { "competition": "Copa Interamericana", "season": "1972" },
+    { "competition": "Copa Libertadores", "season": "1972" },
+    { "competition": "Copa Interamericana", "season": "1973" },
+    { "competition": "Copa Libertadores", "season": "1973" },
+    { "competition": "Intercontinental Cup (1960–2004)", "season": "1973" },
+    { "competition": "Copa Interamericana", "season": "1974" },
+    { "competition": "Copa Libertadores", "season": "1974" },
+    { "competition": "Copa Interamericana", "season": "1975" },
+    { "competition": "Copa Libertadores", "season": "1975" },
+    { "competition": "Liga DIMAYOR", "season": "1975" },
+    { "competition": "Copa Interamericana", "season": "1976" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1977" },
+    { "competition": "Nacional championship", "season": "1977" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1978" },
+    { "competition": "Nacional championship", "season": "1978" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1983" },
+    { "competition": "Metropolitano championship", "season": "1983" },
+    { "competition": "Copa Libertadores", "season": "1984" },
+    { "competition": "Intercontinental Cup (1960–2004)", "season": "1984" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1988/89" },
+    { "competition": "Copa Colombia", "season": "1989" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1994" },
+    { "competition": "Supercopa Libertadores", "season": "1994" },
+    { "competition": "Recopa Sudamericana", "season": "1995" },
+    { "competition": "Supercopa Libertadores", "season": "1995" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2002" },
+    { "competition": "Copa Colombia", "season": "2009" },
+    { "competition": "Copa Sudamericana", "season": "2010" },
+    { "competition": "Liga DIMAYOR", "season": "2012" },
+    { "competition": "Liga DIMAYOR", "season": "2014" },
+    { "competition": "Copa Sudamericana", "season": "2015" },
+    { "competition": "Superliga Colombiana", "season": "2015" },
+    { "competition": "Copa Sudamericana", "season": "2017" },
+    { "competition": "J.League Cup / Copa Sudamericana Championship", "season": "2018" },
+    { "competition": "U-20 Copa Libertadores", "season": "2020" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q214978" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Avellaneda Laboriosa",
+      "cloneShortName": "AVL",
+      "fictionalId": 146,
+      "foundedSource": "https://www.wikidata.org/wiki/Q214978",
+      "id": 280,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Independiente&oldid=1383318520",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Independiente&oldid=1383318520",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Avellaneda",
+      "latinCitySource": "latinized"
+    }
+  }
+}

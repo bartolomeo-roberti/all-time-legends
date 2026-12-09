@@ -1,0 +1,50 @@
+{
+  "name": "GIF Sundsvall",
+  "fullName": "Gefle Idrottsförening Sundsvall",
+  "shortName": "GIF",
+  "country": "SWE",
+  "founded": "1903",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-saltire", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffee00",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, yellow trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sundsvallum Frigidum",
+      "cloneShortName": "FRG",
+      "fictionalId": 425,
+      "foundedSource": "https://www.wikidata.org/wiki/Q725332",
+      "id": 661,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=GIF_Sundsvall&oldid=1365456847",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=GIF_Sundsvall&oldid=1365456847",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sundsvallum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

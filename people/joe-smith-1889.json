@@ -1,0 +1,35 @@
+{
+  "name": { "known": "Joe Smith", "given": "Joe", "family": "Smith" },
+  "born": "1889",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Darwen (player-manager)", "from": 1929, "to": 1931 },
+      { "team": "reading-f-c-1871", "from": 1931, "to": 1935 },
+      { "team": "blackpool-1887", "from": 1935, "to": 1958 }
+    ],
+    "honours": [
+      { "team": "blackpool-1887", "competition": "Football League Second Division", "season": "1936/37" },
+      { "team": "blackpool-1887", "competition": "FA Cup", "season": "1952/53" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1051631" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Joe_Smith_(football_forward,_born_1889)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 183,
+        "sources": [
+          { "reference": "Q1051631", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Joe_Smith_(football_forward,_born_1889)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with an FA Cup win and a Second Division promotion at Blackpool, spanning 23 years."
+      },
+      "dnaCode": "OEI",
+      "id": 11120
+    }
+  }
+}

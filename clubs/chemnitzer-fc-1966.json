@@ -1,0 +1,51 @@
+{
+  "name": "Chemnitzer FC",
+  "fullName": "Chemnitzer Fußball Club",
+  "shortName": "CAF",
+  "country": "GER",
+  "founded": "1966",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#54b7f2",
+        "trim": "#5bb8f8",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and sky blue vertical stripes, sky blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#110066",
+        "pattern": "plain",
+        "trim": "#0500d2",
+        "shorts": "#110066",
+        "socks": "#110066",
+        "description": "navy, blue trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chemnicium Carbonis",
+      "cloneShortName": "CHE",
+      "fictionalId": 1055,
+      "foundedSource": "https://www.wikidata.org/wiki/Q161554",
+      "id": 1920,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chemnitzer_FC&oldid=1377283439",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chemnitzer_FC&oldid=1377283439",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chemnicium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

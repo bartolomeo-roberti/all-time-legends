@@ -1,0 +1,49 @@
+{
+  "name": "SC Wiener Neustadt",
+  "shortName": "SCW",
+  "country": "AUT",
+  "founded": "2008",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novostadium Novum",
+      "cloneShortName": "NOV",
+      "fictionalId": 1619,
+      "foundedSource": "https://www.wikidata.org/wiki/Q134073",
+      "id": 2518,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._Wiener_Neust%C3%A4dter_SC&oldid=1348631940",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._Wiener_Neust%C3%A4dter_SC&oldid=1348631940",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Novostadium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

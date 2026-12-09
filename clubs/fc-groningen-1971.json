@@ -1,0 +1,45 @@
+{
+  "name": "FC Groningen",
+  "fullName": "Football Club Groningen",
+  "shortName": "GRO",
+  "country": "NED",
+  "founded": "1971",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#008022",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and green vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "KNVB Cup", "season": "2014/15" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q24711" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Groninga Pratorum",
+      "cloneShortName": "PAO",
+      "fictionalId": 330,
+      "foundedSource": "https://www.wikidata.org/wiki/Q24711",
+      "id": 532,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Groningen&oldid=1384187314",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Groninga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

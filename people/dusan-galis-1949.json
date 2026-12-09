@@ -1,0 +1,45 @@
+{
+  "name": { "known": "Dušan Galis", "given": "Dušan", "family": "Galis" },
+  "born": "1949",
+  "nationality": "TCH",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "sk-slovan-bratislava-1919", "from": 1990, "to": 1995 },
+      { "team": "sk-slovan-bratislava-1919", "from": 1996, "to": 1997 },
+      { "team": "fc-spartak-trnava-1923", "from": 1997, "to": 1999 },
+      { "teamName": "Omonia", "from": 1999, "to": 1999 },
+      { "teamName": "Petržalka", "from": 2000, "to": 2002 },
+      { "team": "SVK", "from": 2003, "to": 2006 },
+      { "team": "sk-slovan-bratislava-1919", "from": 2013, "to": 2014 }
+    ],
+    "honours": [
+      { "team": "sk-slovan-bratislava-1919", "competition": "Czechoslovak First League", "season": "1991/92" },
+      { "team": "sk-slovan-bratislava-1919", "competition": "Slovak Cup", "season": "1993/94" },
+      { "team": "sk-slovan-bratislava-1919", "competition": "Slovak First Football League", "season": "1993/94" },
+      { "team": "sk-slovan-bratislava-1919", "competition": "Slovak Super Cup", "season": "1994" },
+      { "team": "sk-slovan-bratislava-1919", "competition": "Slovak First Football League", "season": "1994/95" },
+      { "team": "sk-slovan-bratislava-1919", "competition": "Slovak First Football League", "season": "1995/96" },
+      { "team": "fc-spartak-trnava-1923", "competition": "Slovak Cup", "season": "1997/98" },
+      { "team": "fc-spartak-trnava-1923", "competition": "Slovak Super Cup", "season": "1998" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1268168" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Dušan_Galis" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 210,
+        "sources": [
+          { "reference": "Q1268168", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Dušan_Galis", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles and cups in Slovakia, including the Czechoslovak First League and Slovak Super Liga, but no major international success."
+      },
+      "dnaCode": "DNA",
+      "id": 11139
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Puntarenas F.C.",
+  "fullName": "Puntarenas Fútbol Club",
+  "shortName": "PNT",
+  "country": "CRC",
+  "founded": "2004",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff6000",
+        "pattern": "plain",
+        "trim": "#ff6000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "orange; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Puntarenasum Piscatorum",
+      "cloneShortName": "PUN",
+      "fictionalId": 1241,
+      "foundedSource": "https://www.wikidata.org/wiki/Q958577",
+      "id": 2118,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Puntarenas_F.C.&oldid=1376388331",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Puntarenas_F.C.&oldid=1376388331",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Puntarenasum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

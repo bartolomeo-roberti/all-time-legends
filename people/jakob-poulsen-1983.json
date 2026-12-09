@@ -1,0 +1,33 @@
+{
+  "name": { "known": "Jakob Poulsen", "given": "Jakob", "family": "Poulsen" },
+  "born": "1983",
+  "nationality": "DEN",
+  "appearance": { "hairStyle": "crop", "hairColour": "blond", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "team": "viborg-ff-1896", "from": 2023, "to": 2025 },
+      { "team": "aarhus-gymnastikforening-1880", "from": 2025 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q310703" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jakob_Poulsen" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 417,
+        "sources": [
+          { "reference": "Q310703", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jakob_Poulsen", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Danish Superliga once with AGF but has no other top-division experience or major honours."
+      },
+      "dnaCode": "JPN",
+      "id": 11273,
+      "lookPhotoDate": "2013-10-31",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Jacob_Poulsen_00573.png"
+    }
+  }
+}

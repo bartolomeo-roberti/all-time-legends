@@ -1,0 +1,45 @@
+{
+  "name": { "known": "Alberto Guerra", "given": "Alberto", "family": "Guerra" },
+  "born": "1944",
+  "nationality": "MEX",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Atlético Potosí", "from": 1979, "to": 1980 },
+      { "team": "c-d-guadalajara-1906", "from": 1981, "to": 1987 },
+      { "team": "MEX", "from": 1988, "to": 1988 },
+      { "teamName": "Leones Negros de la U. de G.", "from": 1989, "to": 1992 },
+      { "teamName": "Tecos UAG", "from": 1992, "to": 1993 },
+      { "team": "c-d-guadalajara-1906", "from": 1993, "to": 1995 },
+      { "teamName": "Toros Neza", "from": 1995, "to": 1996 },
+      { "team": "tigres-uanl-1960", "from": 1996, "to": 1997 },
+      { "team": "leon-1944", "from": 1998, "to": 1998 },
+      { "teamName": "Toros Neza", "from": 1999, "to": 1999 },
+      { "teamName": "C.F. La Piedad", "from": 2001, "to": 2001 },
+      { "teamName": "Tecos UAG", "from": 2003, "to": 2003 }
+    ],
+    "honours": [
+      { "team": "c-d-guadalajara-1906", "competition": "Liga MX", "season": "1986/87" },
+      { "team": "tigres-uanl-1960", "competition": "Honduran Liga Nacional de Ascenso", "season": "1996" },
+      { "team": "tigres-uanl-1960", "competition": "Honduran Liga Nacional de Ascenso", "season": "1997" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2602799" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Alberto_Guerra_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 369,
+        "sources": [
+          { "reference": "Q2602799", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Alberto_Guerra_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Mexico with a league title (1986/87 with Guadalajara) and a domestic cup (1990 with Leones Negros)."
+      },
+      "dnaCode": "UER",
+      "id": 11242
+    }
+  }
+}

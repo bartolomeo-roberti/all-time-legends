@@ -1,0 +1,57 @@
+{
+  "name": "Madura United F.C.",
+  "fullName": "Madura United Football Club",
+  "shortName": "MAU",
+  "country": "IDN",
+  "founded": "1986",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#de002d",
+        "description": "red and white hoops, black trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Galatama", "season": "1993/94" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1630850" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Soreangum Montis",
+      "cloneShortName": "MOT",
+      "fictionalId": 1842,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1630850",
+      "id": 2777,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Madura_United_F.C.&oldid=1384449246",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Madura_United_F.C.&oldid=1384449246",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Soreangum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

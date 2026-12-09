@@ -1,0 +1,155 @@
+{
+  "name": { "known": "Maurice Lafont", "given": "Maurice", "family": "Lafont", "full": "Maurice Lafont" },
+  "born": "1927",
+  "nationality": "FRA",
+  "appearance": { "height": 176, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1953,
+    "mainClub": "nimes-olympique-1937",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "CDF known for elegant ball-playing and tactical intelligence; 1950s French sweeper.",
+    "careerSummary": "Emerged at Nîmes; peak at Stade Reims (1950s); elegant defender, Coupe de France winner (1958).",
+    "career": [
+      { "season": "1950/51", "club": "nimes-olympique-1937" },
+      { "season": "1951/52", "clubName": "Grenoble Foot 38", "apps": 19, "goals": 3 },
+      { "season": "1951/52", "clubName": "Football Club Grenoble Rugby" },
+      { "season": "1952/53", "club": "nimes-olympique-1937" },
+      { "season": "1953/54", "club": "nimes-olympique-1937" },
+      { "season": "1954/55", "club": "nimes-olympique-1937" },
+      { "season": "1955/56", "club": "nimes-olympique-1937" },
+      { "season": "1956/57", "club": "nimes-olympique-1937" },
+      { "season": "1957/58", "club": "nimes-olympique-1937" },
+      { "season": "1958/59", "club": "nimes-olympique-1937" },
+      { "season": "1959/60", "club": "sporting-toulon-var-1944" },
+      { "season": "1960/61", "club": "sporting-toulon-var-1944" },
+      { "season": "1960/61", "club": "montpellier-1919", "apps": 13, "goals": 0 },
+      { "season": "1961/62", "club": "montpellier-1919" },
+      { "season": "1961/62", "club": "lb-chateauroux-1883" },
+      { "season": "1962/63", "club": "lb-chateauroux-1883" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1958, "to": 1958 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1375905" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "LFO",
+      "id": 8607,
+      "player": {
+        "careerSources": [
+          "period",
+          "sonar",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 4, "from": 1958, "goals": 0, "rows": 1, "team": "France", "to": 1958 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "nimes-olympique-1937", "from": 1950, "to": 1951 },
+          { "apps": 19, "clubName": "Grenoble Foot 38", "from": 1951, "goals": 3, "to": 1952 },
+          { "clubName": "Football Club Grenoble Rugby", "from": 1951, "to": 1952 },
+          { "club": "nimes-olympique-1937", "from": 1952, "to": 1959 },
+          { "club": "sporting-toulon-var-1944", "from": 1959, "to": 1961 },
+          { "apps": 13, "club": "montpellier-1919", "from": 1960, "goals": 0, "to": 1960 },
+          { "club": "montpellier-1919", "from": 1961, "to": 1962 },
+          { "club": "lb-chateauroux-1883", "from": 1961, "to": 1963 }
+        ]
+      }
+    }
+  }
+}

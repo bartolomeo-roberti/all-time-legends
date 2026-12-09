@@ -1,0 +1,162 @@
+{
+  "name": { "known": "Taillandier", "given": "Jean", "family": "Taillandier", "full": "Jean Taillandier" },
+  "born": "1938",
+  "nationality": "FRA",
+  "appearance": {
+    "height": 183,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1962,
+    "mainClub": "racing-club-1903",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 175,
+      "tactical": 137,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 118,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 118,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Goalkeeper known for reflexes and commanding presence; 1960s French shot-stopper.",
+    "careerSummary": "Emerged at Lens; reliable goalkeeper for Lens (1960s); short spell at Red Star Paris before retirement.",
+    "career": [
+      { "season": "1955/56", "clubName": "Racing Club de France" },
+      { "season": "1956/57", "clubName": "Racing Club de France" },
+      { "season": "1957/58", "clubName": "Racing Club de France" },
+      { "season": "1958/59", "clubName": "Racing Club de France" },
+      { "season": "1959/60", "clubName": "Racing Club de France" },
+      { "season": "1960/61", "clubName": "Racing Club de France" },
+      { "season": "1961/62", "clubName": "Racing Club de France" },
+      { "season": "1962/63", "clubName": "Racing Club de France" },
+      { "season": "1963/64", "clubName": "Racing Club de France" },
+      { "season": "1964/65", "club": "lens-1906" },
+      { "season": "1965/66", "club": "lens-1906" },
+      { "season": "1966/67", "club": "lens-1906" },
+      { "season": "1967/68", "club": "lens-1906" },
+      { "season": "1968/69", "club": "lens-1906" },
+      { "season": "1968/69", "club": "as-cannes-1902", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1960, "to": 1960 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q686596" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TLR",
+      "id": 9321,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 3, "from": 1960, "goals": 0, "rows": 1, "team": "France", "to": 1960 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 154, "clubName": "Racing Club de France", "from": 1955, "goals": 0, "to": 1964 },
+          { "club": "lens-1906", "from": 1964, "to": 1969 },
+          { "apps": 9, "club": "as-cannes-1902", "from": 1968, "goals": 0, "to": 1969 }
+        ]
+      }
+    }
+  }
+}

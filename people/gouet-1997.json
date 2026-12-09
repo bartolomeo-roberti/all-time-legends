@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Gouet", "given": "Samuel", "family": "Oum Gwet", "full": "Samuel Yves Oum Gwet" },
+  "born": "1997",
+  "nationality": "CMR",
+  "appearance": { "height": 185, "hairStyle": "curls", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "kv-mechelen-1904",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "2020s midfielder known for work rate; lacks creative flair.",
+    "careerSummary": "A Cameroonian midfielder who built his career in Austria at Rheindorf Altach before a move into Belgian football with KV Mechelen, then continued through Switzerland, Romania and Lithuania.",
+    "career": [
+      { "season": "2017/18", "club": "sc-rheindorf-altach-1929", "apps": 14, "goals": 1 },
+      { "season": "2018/19", "club": "sc-rheindorf-altach-1929", "apps": 25, "goals": 2 },
+      { "season": "2019/20", "club": "sc-rheindorf-altach-1929", "apps": 29, "goals": 2 },
+      { "season": "2020/21", "club": "sc-rheindorf-altach-1929", "apps": 30, "goals": 1 },
+      { "season": "2021/22", "club": "kv-mechelen-1904", "apps": 31, "goals": 0 },
+      { "season": "2022/23", "club": "kv-mechelen-1904", "apps": 9, "goals": 0 },
+      { "season": "2023/24", "clubName": "Yverdon-Sport FC", "apps": 9, "goals": 0 },
+      { "season": "2024/25", "clubName": "FC Politehnica Iași" }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 2016, "to": 2016, "caps": 5, "goals": 0 },
+      { "team": "CMR", "from": 2020, "to": 2020, "caps": 2, "goals": 0 },
+      { "team": "CMR", "from": 2021, "to": 2021, "caps": 5, "goals": 0 },
+      { "team": "CMR", "from": 2022, "to": 2022, "caps": 11, "goals": 0 },
+      { "team": "CMR", "from": 2023, "to": 2023, "caps": 1, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q38199356" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "OUT",
+      "id": 5192,
+      "lookPhotoDate": "2022",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Gouet_Equipe_du_Cameroun_(cropped).jpg",
+      "player": {
+        "careerSources": ["sonar", "sonar", "sonar", "sonar", "sonar", "sonar", "sonar", "period"],
+        "confidence": "low",
+        "national": [
+          { "rows": 5, "team": "Cameroon" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 99, "club": "sc-rheindorf-altach-1929", "from": 2017, "goals": 5, "to": 2021 },
+          { "apps": 40, "club": "kv-mechelen-1904", "from": 2021, "goals": 0, "to": 2023 },
+          { "apps": 9, "clubName": "Yverdon-Sport FC", "from": 2023, "goals": 0, "to": 2024 },
+          { "apps": 3, "clubName": "FC Politehnica Iași", "from": 2024, "goals": 0 }
+        ]
+      }
+    }
+  }
+}

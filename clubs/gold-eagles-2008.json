@@ -1,0 +1,53 @@
+{
+  "name": "Gold Eagles",
+  "fullName": "Golden Eagles Football Club",
+  "shortName": "GEA",
+  "country": "COL",
+  "founded": "2008",
+  "colours": { "primary": "#ecc42a", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f2cd60",
+        "pattern": "plain",
+        "trim": "#151515",
+        "shorts": "#181818",
+        "socks": "#181818",
+        "description": "beige, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q332833" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sinceleium Solis",
+      "cloneShortName": "SBG",
+      "fictionalId": 1552,
+      "foundedSource": "https://www.wikidata.org/wiki/Q332833",
+      "id": 2450,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%81guilas_Doradas&oldid=1382506377",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%81guilas_Doradas&oldid=1382506377",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sinceleium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

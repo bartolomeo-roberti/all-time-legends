@@ -1,0 +1,59 @@
+{
+  "name": "MSV Duisburg",
+  "fullName": "Meidericher Spielverein Duisburg",
+  "shortName": "MSV",
+  "country": "GER",
+  "founded": "1902",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue and white hoops, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "hoops",
+        "patternColour": "#0000ff",
+        "trim": "#0000f3",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and blue hoops, blue trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "3. Liga", "season": "2016/17" },
+    { "competition": "Lower Rhine Cup", "season": "2016/17" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q154293" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Thuiscoburgum Confluens",
+      "cloneShortName": "THU",
+      "fictionalId": 910,
+      "foundedSource": "https://www.wikidata.org/wiki/Q154293",
+      "id": 1713,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MSV_Duisburg&oldid=1377525048",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MSV_Duisburg&oldid=1377525048",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Thuiscoburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "FC SKA-Energiya Khabarovsk",
+  "shortName": "KHA",
+  "country": "RUS",
+  "founded": "1946",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f00000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "red, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f4f4f4",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Fortunia Silvarum",
+      "cloneShortName": "FIA",
+      "fictionalId": 1641,
+      "foundedSource": "https://www.wikidata.org/wiki/Q927084",
+      "id": 2540,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_SKA-Khabarovsk&oldid=1378615973",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_SKA-Khabarovsk&oldid=1378615973",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Fortunia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

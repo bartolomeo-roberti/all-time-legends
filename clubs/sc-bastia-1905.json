@@ -1,0 +1,62 @@
+{
+  "name": "SC Bastia",
+  "fullName": "Sporting Club Bastia",
+  "shortName": "BST",
+  "country": "FRA",
+  "founded": "1905",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0212f2",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#0000ff",
+        "trim": "#0212f2",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "white and blue hoops, blue trim; white shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 2", "season": "1967/68" },
+    { "competition": "Trophée des Champions", "season": "1972/73" },
+    { "competition": "Coupe de France", "season": "1980/81" },
+    { "competition": "UEFA Intertoto Cup", "season": "1997" },
+    { "competition": "Ligue 3", "season": "2010/11" },
+    { "competition": "Ligue 2", "season": "2011/12" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q208399" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mantinum Castrorum",
+      "cloneShortName": "MAM",
+      "fictionalId": 358,
+      "foundedSource": "https://www.wikidata.org/wiki/Q208399",
+      "id": 565,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Bastia&oldid=1383744956",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Bastia&oldid=1383744956",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mantinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

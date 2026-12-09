@@ -1,0 +1,45 @@
+{
+  "name": { "known": "Pedro Martins", "given": "Pedro", "family": "Martins" },
+  "born": "1970",
+  "nationality": "POR",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "União Lamas", "from": 2006, "to": 2007 },
+      { "teamName": "Lusitânia", "from": 2007, "to": 2009 },
+      { "teamName": "Espinho", "from": 2009, "to": 2010 },
+      { "teamName": "Marítimo B", "from": 2010, "to": 2010 },
+      { "team": "c-s-maritimo-1910", "from": 2010, "to": 2014 },
+      { "team": "rio-ave-f-c-1939", "from": 2014, "to": 2016 },
+      { "team": "vitoria-s-c-1922", "from": 2016, "to": 2018 },
+      { "team": "olympiacos-f-c-1925", "from": 2018, "to": 2022 },
+      { "team": "al-gharafa-sc-1979", "from": 2022 }
+    ],
+    "honours": [
+      { "team": "olympiacos-f-c-1925", "competition": "Greek Football Cup", "season": "2019/20" },
+      { "team": "olympiacos-f-c-1925", "competition": "Super League Greece", "season": "2019/20" },
+      { "team": "olympiacos-f-c-1925", "competition": "Super League Greece", "season": "2020/21" },
+      { "team": "olympiacos-f-c-1925", "competition": "Super League Greece", "season": "2021/22" },
+      { "team": "al-gharafa-sc-1979", "competition": "Amir of Qatar Cup", "season": "2025" },
+      { "team": "al-gharafa-sc-1979", "competition": "Amir of Qatar Cup", "season": "2026" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q7159755" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Pedro_Martins_(Portuguese_footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 671,
+        "sources": [
+          { "reference": "Q7159755", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Pedro_Martins_(Portuguese_footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three Greek Super League titles and a Greek Cup with Olympiacos, along with two Amir of Qatar Cups, marking a solid top-division career with national titles."
+      },
+      "dnaCode": "ENP",
+      "id": 11448
+    }
+  }
+}

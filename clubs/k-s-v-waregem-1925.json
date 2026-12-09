@@ -1,0 +1,59 @@
+{
+  "name": "K.S.V. Waregem",
+  "fullName": "Koninklijke Sportvereniging Waregem",
+  "shortName": "KSV",
+  "country": "BEL",
+  "founded": "1925",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Belgian Super Cup", "season": "1982/83" },
+    { "competition": "Tournoi de Paris", "season": "1985" },
+    { "competition": "Belgian Second Division", "season": "1993/94" },
+    { "competition": "Belgian Second Division", "season": "1994/95" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q961309" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Varegemum Textorum",
+      "cloneShortName": "VRG",
+      "fictionalId": 1271,
+      "foundedSource": "https://www.wikidata.org/wiki/Q961309",
+      "id": 2148,
+      "kits": {
+        "away": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=KSV_Waregem&oldid=228880420",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=KSV_Waregem&oldid=228880420",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Varegemum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

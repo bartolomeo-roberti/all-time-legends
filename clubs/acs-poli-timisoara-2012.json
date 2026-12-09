@@ -1,0 +1,54 @@
+{
+  "name": "ACS Poli Timișoara",
+  "fullName": "Asociația Club Sportiv Poli Timișoara",
+  "shortName": "ACS",
+  "country": "ROU",
+  "founded": "2012",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#441b6a",
+        "pattern": "hoops",
+        "patternColour": "#7d51a0",
+        "trim": "#7d51a0",
+        "shorts": "#ffffff",
+        "socks": "#441b6a",
+        "description": "navy and purple hoops, purple trim; white shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#efefef",
+        "pattern": "plain",
+        "trim": "#efefef",
+        "shorts": "#441b6a",
+        "socks": "#ffffff",
+        "description": "white; navy shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "2014/15" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Timisvaria Thermarum",
+      "cloneShortName": "TMS",
+      "fictionalId": 1102,
+      "foundedSource": "https://www.wikidata.org/wiki/Q9213751",
+      "id": 1970,
+      "kits": {
+        "away": {
+          "source": "https://ro.wikipedia.org/w/index.php?title=ACS_Poli_Timi%C8%99oara&oldid=18019775",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ro.wikipedia.org/w/index.php?title=ACS_Poli_Timi%C8%99oara&oldid=18019775",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Timisvaria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

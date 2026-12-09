@@ -1,0 +1,50 @@
+{
+  "name": "NK Lokomotiva",
+  "shortName": "NKL",
+  "country": "CRO",
+  "founded": "1914",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000cd",
+        "trim": "#0000cd",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff91af",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ff91af",
+        "socks": "#000000",
+        "description": "pink, black trim; pink shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Zagrabia Ducum",
+      "cloneShortName": "DUC",
+      "fictionalId": 502,
+      "foundedSource": "https://www.wikidata.org/wiki/Q959086",
+      "id": 761,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Lokomotiva_Zagreb&oldid=1384111707",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Lokomotiva_Zagreb&oldid=1384111707",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Zagrabia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

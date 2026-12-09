@@ -1,0 +1,49 @@
+{
+  "name": "Deportes Melipilla",
+  "shortName": "DEM",
+  "country": "CHI",
+  "founded": "1992",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#030257",
+        "pattern": "plain",
+        "trim": "#030257",
+        "shorts": "#030257",
+        "socks": "#030257",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Melipilla Aurea",
+      "cloneShortName": "AEA",
+      "fictionalId": 1643,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1858893",
+      "id": 2542,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Melipilla&oldid=1342952753",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Melipilla&oldid=1342952753",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Melipilla",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "F.C. Maia",
+  "shortName": "MIA",
+  "country": "POR",
+  "founded": "1954",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-fess", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#dd0000",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000bb",
+        "shorts": "#0000bb",
+        "socks": "#0000bb",
+        "description": "red and blue vertical stripes, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffdd00",
+        "pattern": "plain",
+        "trim": "#ffdd00",
+        "shorts": "#ffdd00",
+        "socks": "#ffdd00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1387336" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Maia Lucida",
+      "cloneShortName": "MAI",
+      "fictionalId": 1857,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1387336",
+      "id": 2792,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Maia&oldid=1318003100",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Maia&oldid=1318003100",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Maia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

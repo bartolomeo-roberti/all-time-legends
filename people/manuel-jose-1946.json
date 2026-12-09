@@ -1,0 +1,76 @@
+{
+  "name": { "known": "Manuel José", "given": "Manuel", "family": "José" },
+  "born": "1946",
+  "nationality": "POR",
+  "coach": {
+    "stature": 175,
+    "formation": "3-5-2",
+    "characteristics": { "discipline": 1, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Sporting Espinho", "from": 1978, "to": 1982 },
+      { "team": "vitoria-s-c-1922", "from": 1982, "to": 1983 },
+      { "team": "portimonense-s-c-1914", "from": 1983, "to": 1985 },
+      { "team": "sporting-cp-1906", "from": 1985, "to": 1986 },
+      { "team": "s-c-braga-1921", "from": 1987, "to": 1989 },
+      { "team": "sporting-cp-1906", "from": 1990, "to": 1990 },
+      { "teamName": "Sporting Espinho", "from": 1990, "to": 1991 },
+      { "team": "boavista-f-c-1903", "from": 1991, "to": 1996 },
+      { "team": "c-s-maritimo-1910", "from": 1996, "to": 1996 },
+      { "team": "s-l-benfica-1904", "from": 1997, "to": 1997 },
+      { "team": "u-d-leiria-1966", "from": 1999, "to": 2001 },
+      { "teamName": "Al Ahly", "from": 2001, "to": 2002 },
+      { "team": "belenenses-1919", "from": 2002, "to": 2003 },
+      { "teamName": "Al Ahly", "from": 2003, "to": 2009 },
+      { "team": "ANG", "from": 2009, "to": 2010 },
+      { "team": "al-ittihad-fc-1927", "from": 2010, "to": 2010 },
+      { "teamName": "Al Ahly", "from": 2011, "to": 2012 },
+      { "team": "persepolis-f-c-1963", "from": 2012, "to": 2012 }
+    ],
+    "honours": [
+      { "team": "boavista-f-c-1903", "competition": "Taça de Portugal", "season": "1991/92" },
+      { "team": "boavista-f-c-1903", "competition": "Supertaça Cândido de Oliveira", "season": "1992/93" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2594595" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Manuel_José" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Teams under him were typically organized enough to win repeatedly over many seasons, especially Al Ahly across 2004–2009, which suggests strong control and structure even if the record does not specifically highlight a uniquely stern style.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "His repeated success in two spells at Al Ahly, including four straight African Champions League final runs from 2005 to 2008, points to strong in-game and opponent-specific adjustments rather than all-time elite match reading.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record shows long spells at senior clubs like Sporting CP, Benfica and Al Ahly, but there is no clear evidence in the available record of him bringing through a notable stream of young first-team regulars or stars.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won six Egyptian league titles and four CAF Champions League titles with Al Ahly, including the 2005-06 African treble, showing elite ability to lift a squad and sustain winning over long reigns.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "Le squadre di Manuel José erano solitamente disposte con un 3-5-2.",
+        "formationSource": "https://it.wikipedia.org/wiki/Manuel_José",
+        "id": 114,
+        "sources": [
+          { "reference": "Q2594595", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Manuel_José", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Egyptian Premier League titles and CAF Champions League trophies with Al Ahly, establishing dominance in African club football."
+      },
+      "dnaCode": "AEE",
+      "id": 11080
+    }
+  }
+}

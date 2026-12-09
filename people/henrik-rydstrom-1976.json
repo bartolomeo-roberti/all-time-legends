@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Henrik Rydström", "given": "Henrik", "family": "Rydström" },
+  "born": "1976",
+  "nationality": "SWE",
+  "appearance": { "hairStyle": "bald", "hairColour": "blond", "beardStyle": "none", "skinTone": "very-light" },
+  "coach": {
+    "stature": 118,
+    "spells": [
+      { "teamName": "Kalmar FF", "from": 2018, "to": 2018, "caretaker": true },
+      { "teamName": "IK Sirius", "from": 2019, "to": 2020 },
+      { "teamName": "Kalmar FF", "from": 2021, "to": 2022 },
+      { "team": "malmo-ff-1910", "from": 2023, "to": 2025 },
+      { "team": "columbus-crew-1994", "from": 2026, "to": 2026 },
+      { "team": "hammarby-fotboll-1915", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "2023" },
+      { "team": "malmo-ff-1910", "competition": "Svenska Cupen", "season": "2023/24" },
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "2024" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1606318" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Henrik_Rydström" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 252,
+        "sources": [
+          { "reference": "Q1606318", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Henrik_Rydström", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Allsvenskan titles and a Svenska Cupen with Malmö FF, establishing himself as a successful coach in Sweden's top division."
+      },
+      "dnaCode": "HYT",
+      "id": 11162,
+      "lookPhotoDate": "2007-08-13",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Rydstr%C3%B6m.jpg"
+    }
+  }
+}

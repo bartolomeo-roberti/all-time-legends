@@ -1,0 +1,36 @@
+{
+  "name": { "known": "Tommy Burns", "given": "Tommy", "family": "Burns" },
+  "born": "1956",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Kilmarnock", "from": 1992, "to": 1994 },
+      { "team": "celtic-1887", "from": 1994, "to": 1997 },
+      { "teamName": "Scotland B", "from": 1995, "to": 1998 },
+      { "team": "reading-f-c-1871", "from": 1998, "to": 1999 },
+      { "team": "SCO", "from": 2004, "to": 2004, "caretaker": true }
+    ],
+    "honours": [
+      { "team": "celtic-1887", "competition": "Scottish Cup", "season": "1994/95" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q603273" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Tommy_Burns_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 613,
+        "sources": [
+          { "reference": "Q603273", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Tommy_Burns_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with Celtic, including a Scottish Cup and multiple league titles, but no major international or continental success."
+      },
+      "dnaCode": "URS",
+      "id": 11401
+    }
+  }
+}

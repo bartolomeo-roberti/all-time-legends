@@ -1,0 +1,51 @@
+{
+  "name": "Kartal S.K.",
+  "fullName": "Kartal Spor Kulübü",
+  "shortName": "KAB",
+  "country": "TUR",
+  "founded": "1949",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#c03137",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#191919",
+        "socks": "#191919",
+        "description": "dark red and white vertical stripes, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#df0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Constantinopolis Hebdomi",
+      "cloneShortName": "HBD",
+      "fictionalId": 1225,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1170018",
+      "id": 2102,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kartal_S.K.&oldid=1356060989",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kartal_S.K.&oldid=1356060989",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Constantinopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

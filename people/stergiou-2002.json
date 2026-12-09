@@ -1,0 +1,155 @@
+{
+  "name": { "known": "Stergiou", "given": "Leonidas", "family": "Stergiou", "full": "Leonidas Stergiou" },
+  "born": "2002",
+  "nationality": "SUI",
+  "appearance": {
+    "height": 185,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Has a tall, slender build and a watchful gaze. Moves with a long, economical stride."
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2025,
+    "mainClub": "fc-st-gallen-1879",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "A physically imposing and tenacious centre-back who excels in aerial duels and strong tackling. His defensive positioning and aggression make him a formidable opponent.",
+    "careerSummary": "Breaks through at FC St. Gallen before earning a move to Bundesliga side VfB Stuttgart in 2024, establishing himself as a composed young centre-back for club and the Switzerland national team.",
+    "career": [
+      { "season": "2018/19", "club": "fc-st-gallen-1879", "apps": 5, "goals": 0 },
+      { "season": "2019/20", "club": "fc-st-gallen-1879", "apps": 34, "goals": 1 },
+      { "season": "2020/21", "club": "fc-st-gallen-1879", "apps": 32, "goals": 0 },
+      { "season": "2021/22", "club": "fc-st-gallen-1879", "apps": 27, "goals": 0 },
+      { "season": "2022/23", "club": "fc-st-gallen-1879", "apps": 35, "goals": 0 },
+      { "season": "2023/24", "club": "vfb-stuttgart-1893", "apps": 15, "goals": 1 },
+      { "season": "2024/25", "club": "vfb-stuttgart-1893", "apps": 12, "goals": 1 },
+      { "season": "2024/25", "club": "vfb-stuttgart-ii-1893", "apps": 1, "goals": 0 },
+      { "season": "2025/26", "club": "vfb-stuttgart-1893", "apps": 1, "goals": 0 },
+      { "season": "2025/26", "club": "vfb-stuttgart-ii-1893", "apps": 4, "goals": 0 },
+      { "season": "2025/26", "club": "1-fc-heidenheim-1846-2007", "apps": 5, "goals": 0 },
+      { "season": "2026/27", "club": "vfb-stuttgart-1893", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 2022, "to": 2022, "caps": 1, "goals": 0 },
+      { "team": "SUI", "from": 2024, "to": 2024, "caps": 5, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q64009619" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "SEG",
+      "hairText": "Blond, short, tousled",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 1979,
+      "player": {
+        "careerSources": [
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table"
+        ],
+        "confidence": "medium",
+        "national": [
+          { "rows": 2, "team": "Switzerland" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 32, "club": "fc-st-gallen-1879", "from": 2019, "goals": 0 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Gyeongseong FC",
+  "shortName": "GYE",
+  "country": "KOR",
+  "founded": "1933",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#cc0000",
+        "pattern": "plain",
+        "trim": "#cc0000",
+        "shorts": "#ffffff",
+        "socks": "#cc0000",
+        "description": "red; white shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Seulum Serenitatis",
+      "cloneShortName": "SEE",
+      "fictionalId": 226,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1753890",
+      "id": 380,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kyungsung_FC&oldid=1352004137",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Seulum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

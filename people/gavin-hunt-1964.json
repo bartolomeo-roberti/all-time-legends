@@ -1,0 +1,44 @@
+{
+  "name": { "known": "Gavin Hunt", "given": "Gavin", "family": "Hunt" },
+  "born": "1964",
+  "nationality": "RSA",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Seven Stars", "from": 1995, "to": 1998 },
+      { "team": "hellenic-f-c-1958", "from": 1998, "to": 2001 },
+      { "teamName": "Black Leopards", "from": 2001, "to": 2002 },
+      { "teamName": "Moroka Swallows", "from": 2002, "to": 2007 },
+      { "teamName": "SuperSport United", "from": 2007, "to": 2013 },
+      { "team": "bidvest-wits-f-c-1921", "from": 2013, "to": 2020 },
+      { "teamName": "Kaizer Chiefs", "from": 2020, "to": 2021 },
+      { "teamName": "Chippa United", "from": 2021, "to": 2021 },
+      { "teamName": "SuperSport United", "from": 2022, "to": 2025 },
+      { "teamName": "Durban City", "from": 2025, "to": 2025 },
+      { "teamName": "Stellenbosch FC", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "bidvest-wits-f-c-1921", "competition": "MTN 8", "season": "2016" },
+      { "team": "bidvest-wits-f-c-1921", "competition": "South African Premiership", "season": "2016/17" },
+      { "team": "bidvest-wits-f-c-1921", "competition": "Carling Knockout Cup", "season": "2017" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5528180" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Gavin_Hunt" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 590,
+        "sources": [
+          { "reference": "Q5528180", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Gavin_Hunt", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in South Africa with multiple league titles and domestic cups, including three consecutive Premiership titles with SuperSport United."
+      },
+      "dnaCode": "IUN",
+      "id": 11385
+    }
+  }
+}

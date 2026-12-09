@@ -1,0 +1,60 @@
+{
+  "name": { "known": "Jack Reynolds", "given": "Jack", "family": "Reynolds" },
+  "born": "1881",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "characteristics": { "width": 5, "passingStyle": 1 },
+    "spells": [
+      { "team": "fc-st-gallen-1879", "from": 1912, "to": 1914 },
+      { "team": "afc-ajax-1900", "from": 1915, "to": 1925 },
+      { "team": "NED", "from": 1919, "to": 1919 },
+      { "team": "mvv-maastricht-1902", "from": 1920, "to": 1920 },
+      { "teamName": "Blauw Wit", "from": 1925, "to": 1928 },
+      { "teamName": "AFC Amsterdam", "from": 1927, "to": 1928 },
+      { "team": "afc-ajax-1900", "from": 1928, "to": 1940 },
+      { "team": "afc-ajax-1900", "from": 1945, "to": 1947 }
+    ],
+    "honours": [
+      { "team": "afc-ajax-1900", "competition": "KNVB Cup", "season": "1916/17" },
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "1917/18" },
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "1918/19" },
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "1930/31" },
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "1931/32" },
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "1933/34" },
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "1936/37" },
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "1938/39" },
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "1946/47" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1313404" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jack_Reynolds_(footballer,_born_1881)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "width",
+            "quote": "Le sue formazioni offensive, facendo un ottimo uso delle ali e sfruttando la sua filosofia e le sue convinzioni, hanno portato l'Ajax a vincere diversi titoli.",
+            "source": "https://it.wikipedia.org/wiki/Jack_Reynolds_(1881-1962)"
+          },
+          {
+            "kind": "passingStyle",
+            "quote": "Nei trent'anni alla guida dell'Ajax, Reynolds decide di votare la squadra al gioco offensivo sulla base del fatto che l'attacco è la miglior difesa, ponendo la sua attenzione tattica soprattutto al controllo di palla, alla tecnica individuale e ai passaggi rasoterra: fa in modo che anche tutte le giovanili dei Lancieri giochino allo stesso modo.",
+            "source": "https://it.wikipedia.org/wiki/Jack_Reynolds_(1881-1962)"
+          }
+        ],
+        "id": 92,
+        "sources": [
+          { "reference": "Q1313404", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jack_Reynolds_(footballer,_born_1881)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles and a cup at Ajax, pioneering a style that influenced future generations."
+      },
+      "dnaCode": "EYO",
+      "id": 11067
+    }
+  }
+}

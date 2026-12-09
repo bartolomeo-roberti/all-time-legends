@@ -1,0 +1,50 @@
+{
+  "name": "Calcio Lecco 1912",
+  "shortName": "LCC",
+  "country": "ITA",
+  "founded": "1912",
+  "colours": { "primary": "#3a72c8", "secondary": "#7fbcdc" },
+  "crest": { "partition": "bordure", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00acff",
+        "pattern": "stripes",
+        "patternColour": "#000084",
+        "trim": "#000080",
+        "shorts": "#000080",
+        "socks": "#000080",
+        "description": "turquoise and navy vertical stripes, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000a8",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Leucum Montium",
+      "cloneShortName": "LEU",
+      "fictionalId": 1325,
+      "foundedSource": "https://www.wikidata.org/wiki/Q944876",
+      "id": 2202,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Calcio_Lecco_1912&oldid=1383893428",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Calcio_Lecco_1912&oldid=1383893428",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Leucum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

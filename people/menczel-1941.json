@@ -1,0 +1,161 @@
+{
+  "name": { "known": "Menczel", "given": "Iván", "family": "Menczel", "full": "Iván Menczel" },
+  "born": "1941",
+  "nationality": "HUN",
+  "appearance": {
+    "height": 175,
+    "build": "slight",
+    "hairStyle": "crop",
+    "hairColour": "brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "A smaller stature but a tenacious player, he was always buzzing around the midfield. His quick footwork and low center of gravity made him difficult to dispossess."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 4 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1967,
+    "mainClub": "tatabanyai-sc-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "Deep-lying midfielder dictating play with precise passing and intelligent decisions. Vision and ball distribution are hallmarks, controlling the game's tempo.",
+    "careerSummary": "Tatabányai SC playmaker; Hungary international in 1960s; technically gifted but trophy-light career.",
+    "career": [
+      { "season": "1959/60", "club": "salgotarjani-btc-1920" },
+      { "season": "1960/61", "club": "salgotarjani-btc-1920" },
+      { "season": "1961/62", "club": "salgotarjani-btc-1920" },
+      { "season": "1962/63", "club": "salgotarjani-btc-1920" },
+      { "season": "1963", "club": "salgotarjani-btc-1920" },
+      { "season": "1963", "club": "tatabanyai-sc-1910" },
+      { "season": "1964", "club": "tatabanyai-sc-1910" },
+      { "season": "1965", "club": "tatabanyai-sc-1910" },
+      { "season": "1966", "club": "tatabanyai-sc-1910" },
+      { "season": "1967", "club": "tatabanyai-sc-1910" },
+      { "season": "1968", "club": "tatabanyai-sc-1910" },
+      { "season": "1968", "club": "vasas-fc-1911" },
+      { "season": "1969", "club": "vasas-fc-1911" },
+      { "season": "1970/71", "club": "vasas-fc-1911" },
+      { "season": "1971/72", "club": "vasas-fc-1911" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q289544" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MEC",
+      "hairText": "Blond, receding hairline",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 1509,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "rows": 0, "team": "Hungary" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "salgotarjani-btc-1920", "from": 1959, "to": 1963 },
+          { "club": "tatabanyai-sc-1910", "from": 1963, "to": 1968 },
+          { "club": "vasas-fc-1911", "from": 1968, "to": 1972 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": { "known": "José María Morr", "given": "José", "family": "María Morr" },
+  "born": "1981",
+  "nationality": "VEN",
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "teamName": "Deportivo Lara", "from": 2010, "to": 2015 },
+      { "teamName": "Estudiantes de Caracas", "from": 2018, "to": 2018 },
+      { "teamName": "Metropolitanos", "from": 2019, "to": 2024 },
+      { "team": "zamora-f-c-2002", "from": 2025, "to": 2025 },
+      { "teamName": "Deportivo Lara", "from": 2026 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5413631" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/José_María_Morr" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 582,
+        "sources": [
+          { "reference": "Q5413631", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/José_María_Morr", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Venezuelan Primera División with Metropolitanos in 2022 but has limited top-division experience as a head coach."
+      },
+      "dnaCode": "OEO",
+      "id": 11380
+    }
+  }
+}

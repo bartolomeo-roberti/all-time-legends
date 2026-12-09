@@ -1,0 +1,92 @@
+{
+  "name": { "known": "Walter Smith", "given": "Walter", "family": "Smith" },
+  "born": "1948",
+  "nationality": "SCO",
+  "appearance": { "skinTone": "very-light" },
+  "coach": {
+    "stature": 156,
+    "otherFormations": ["4-1-4-1"],
+    "characteristics": { "discipline": 2, "reading": -1, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "teamName": "Scotland U18", "from": 1978, "to": 1982 },
+      { "teamName": "Scotland U21", "from": 1982, "to": 1986 },
+      { "team": "rangers-f-c-1872", "from": 1991, "to": 1998 },
+      { "team": "everton-1878", "from": 1998, "to": 2002 },
+      { "team": "SCO", "from": 2004, "to": 2007 },
+      { "team": "rangers-f-c-1872", "from": 2007, "to": 2011 }
+    ],
+    "honours": [
+      { "team": "rangers-f-c-1872", "competition": "Scottish Football League Premier Division", "season": "1990/91" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Cup", "season": "1991/92" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Football League Premier Division", "season": "1991/92" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Cup", "season": "1992/93" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Football League Premier Division", "season": "1992/93" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish League Cup", "season": "1992/93" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Football League Premier Division", "season": "1993/94" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish League Cup", "season": "1993/94" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Football League Premier Division", "season": "1994/95" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Cup", "season": "1995/96" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Football League Premier Division", "season": "1995/96" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Football League Premier Division", "season": "1996/97" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish League Cup", "season": "1996/97" },
+      { "team": "SCO", "competition": "Kirin Cup Soccer", "season": "2006" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Cup", "season": "2007/08" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish League Cup", "season": "2007/08" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Cup", "season": "2008/09" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Premier League", "season": "2008/09" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish League Cup", "season": "2009/10" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Premier League", "season": "2009/10" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish League Cup", "season": "2010/11" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Premier League", "season": "2010/11" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q359387" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Walter_Smith" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "While working with McLean, a notoriously hard-bitten manager, Smith developed a reputation for being a strict disciplinarian.",
+            "source": "https://en.wikipedia.org/wiki/Walter_Smith"
+          },
+          {
+            "kind": "reading",
+            "quote": "Smith was effective enough in-game to steer Rangers to the 2008 UEFA Cup final and repeatedly adapt his side across different eras, but his record is less associated with elite mid-match tactical innovation than the very best managers.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "Smith helped develop young Scottish talent in national youth roles and was widely credited for bringing through players at Dundee United, but his senior club record is driven more by elite squads and established stars than by youth breakthroughs.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He delivered 10 league titles at Rangers across two spells and kept a winning culture through long periods of dominance, including the 1992-93 domestic treble and three more league titles after returning in 2007.",
+            "source": "editor"
+          }
+        ],
+        "id": 139,
+        "otherFormations": [
+          {
+            "formation": "4-1-4-1",
+            "quote": "Smith was wise to be cautious, yet again, with a tweaked 4-2-3-1 version of his usual 4-1-4-1 European formation.",
+            "source": "https://www.independent.co.uk/sport/football/european/rangers-0-zenit-st-petersburg-2-arshavin-silences-rangers-hordes-828352.html"
+          }
+        ],
+        "sources": [
+          { "reference": "Q359387", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Walter_Smith", "type": "wikipedia" }
+        ],
+        "starsReason": "Won 10 Scottish league titles and multiple domestic cups with Rangers, establishing a long and successful top-division career in Scotland."
+      },
+      "dnaCode": "WMH",
+      "id": 11094,
+      "lookPhotoDate": "2010",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Walter_Smith_(cropped).jpg"
+    }
+  }
+}

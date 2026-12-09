@@ -1,0 +1,114 @@
+{
+  "name": "Arsenal",
+  "fullName": "Arsenal Football Club",
+  "shortName": "ARS",
+  "country": "ENG",
+  "founded": "1886",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#f00000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#003370",
+        "pattern": "plain",
+        "trim": "#f30000",
+        "shorts": "#0d1b5c",
+        "socks": "#0d1b5c",
+        "description": "dark blue, red trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FA Cup", "season": "1929/30" },
+    { "competition": "FA Community Shield", "season": "1930" },
+    { "competition": "Football League First Division", "season": "1930/31" },
+    { "competition": "FA Community Shield", "season": "1931" },
+    { "competition": "Football League First Division", "season": "1932/33" },
+    { "competition": "FA Community Shield", "season": "1933" },
+    { "competition": "FA Community Shield", "season": "1934" },
+    { "competition": "Football League First Division", "season": "1935" },
+    { "competition": "FA Cup", "season": "1936" },
+    { "competition": "FA Community Shield", "season": "1938" },
+    { "competition": "Football League First Division", "season": "1938" },
+    { "competition": "Football League First Division", "season": "1947/48" },
+    { "competition": "FA Community Shield", "season": "1948" },
+    { "competition": "FA Cup", "season": "1949/50" },
+    { "competition": "Football League First Division", "season": "1952/53" },
+    { "competition": "FA Community Shield", "season": "1953" },
+    { "competition": "FA Youth Cup", "season": "1965/66" },
+    { "competition": "Inter-Cities Fairs Cup", "season": "1969/70" },
+    { "competition": "FA Cup", "season": "1970/71" },
+    { "competition": "Football League First Division", "season": "1970/71" },
+    { "competition": "FA Cup", "season": "1978/79" },
+    { "competition": "EFL Cup", "season": "1986/87" },
+    { "competition": "FA Youth Cup", "season": "1987/88" },
+    { "competition": "Football League Centenary Trophy", "season": "1988" },
+    { "competition": "Football League First Division", "season": "1988/89" },
+    { "competition": "Football League First Division", "season": "1990/91" },
+    { "competition": "FA Community Shield", "season": "1991/92" },
+    { "competition": "EFL Cup", "season": "1992/93" },
+    { "competition": "FA Cup", "season": "1992/93" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1993/94" },
+    { "competition": "FA Cup", "season": "1997/98" },
+    { "competition": "Premier League", "season": "1997/98" },
+    { "competition": "FA Community Shield", "season": "1998/99" },
+    { "competition": "FA Community Shield", "season": "1999/00" },
+    { "competition": "FA Youth Cup", "season": "1999/00" },
+    { "competition": "FA Youth Cup", "season": "2000/01" },
+    { "competition": "FA Cup", "season": "2001/02" },
+    { "competition": "Premier League", "season": "2001/02" },
+    { "competition": "FA Community Shield", "season": "2002/03" },
+    { "competition": "FA Cup", "season": "2002/03" },
+    { "competition": "Premier League", "season": "2003/04" },
+    { "competition": "FA Community Shield", "season": "2004/05" },
+    { "competition": "FA Cup", "season": "2004/05" },
+    { "competition": "Copa Sudamericana", "season": "2007" },
+    { "competition": "J.League Cup / Copa Sudamericana Championship", "season": "2008" },
+    { "competition": "FA Youth Cup", "season": "2008/09" },
+    { "competition": "Premier Academy League", "season": "2008/09" },
+    { "competition": "Premier Academy League", "season": "2009/10" },
+    { "competition": "FA Cup", "season": "2013/14" },
+    { "competition": "FA Community Shield", "season": "2014/15" },
+    { "competition": "FA Cup", "season": "2014/15" },
+    { "competition": "FA Community Shield", "season": "2015/16" },
+    { "competition": "FA Cup", "season": "2016/17" },
+    { "competition": "FA Community Shield", "season": "2017/18" },
+    { "competition": "FA Cup", "season": "2019/20" },
+    { "competition": "FA Community Shield", "season": "2020/21" },
+    { "competition": "FA Community Shield", "season": "2023/24" },
+    { "competition": "Premier League", "season": "2025/26" },
+    { "competition": "FA Community Shield", "season": "2026/27" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q9617" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Britannicum",
+      "cloneShortName": "BUM",
+      "fictionalId": 175,
+      "foundedSource": "https://www.wikidata.org/wiki/Q9617",
+      "id": 316,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Arsenal_F.C.&oldid=1384741916",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Arsenal_F.C.&oldid=1384741916",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

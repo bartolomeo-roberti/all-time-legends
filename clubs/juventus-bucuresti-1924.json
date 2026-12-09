@@ -1,0 +1,58 @@
+{
+  "name": "Juventus București",
+  "shortName": "BUC",
+  "country": "ROU",
+  "founded": "1924",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "bordure", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga I", "season": "1929/30" },
+    { "competition": "Romanian Hockey League", "season": "1941" },
+    { "competition": "Romanian Hockey League", "season": "1942" },
+    { "competition": "Romanian Hockey League", "season": "1945" },
+    { "competition": "Romanian Hockey League", "season": "1946" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bucaresta Draconis",
+      "cloneShortName": "BCR",
+      "fictionalId": 19,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1714702",
+      "id": 47,
+      "kits": {
+        "away": {
+          "source": "https://de.wikipedia.org/w/index.php?title=Juventus_Bukarest&oldid=227068887",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shirt", "trim", "shorts", "socks"]
+        },
+        "home": {
+          "source": "https://de.wikipedia.org/w/index.php?title=Juventus_Bukarest&oldid=227068887",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shirt", "trim", "shorts", "socks"]
+        }
+      },
+      "latinCity": "Bucaresta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

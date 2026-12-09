@@ -1,0 +1,55 @@
+{
+  "name": "Central Coast Mariners FC",
+  "fullName": "Central Coast Mariners Football Club",
+  "shortName": "CCM",
+  "country": "AUS",
+  "founded": "2004",
+  "colours": { "primary": "#ecc42a", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-bend", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffca35",
+        "pattern": "plain",
+        "trim": "#1e2640",
+        "shorts": "#000040",
+        "socks": "#fedf00",
+        "description": "amber, navy trim; navy shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#1c243d",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "navy, white trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "A-League Men", "season": "2007/08" },
+    { "competition": "List of A-League Men honours", "season": "2011/12" },
+    { "competition": "List of A-League Men honours", "season": "2012/13" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gosfordum Aestivum",
+      "cloneShortName": "STV",
+      "fictionalId": 1317,
+      "foundedSource": "https://www.wikidata.org/wiki/Q762294",
+      "id": 2194,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Central_Coast_Mariners_FC&oldid=1384036420",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Central_Coast_Mariners_FC&oldid=1384036420",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gosfordum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

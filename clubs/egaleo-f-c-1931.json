@@ -1,0 +1,53 @@
+{
+  "name": "Egaleo F.C.",
+  "shortName": "EGA",
+  "country": "GRE",
+  "founded": "1931",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "corvus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1296697" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aegaleum Vigilum",
+      "cloneShortName": "GLM",
+      "fictionalId": 1699,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1296697",
+      "id": 2634,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Egaleo_F.C.&oldid=1380696237",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts", "socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Egaleo_F.C.&oldid=1380696237",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aegaleum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

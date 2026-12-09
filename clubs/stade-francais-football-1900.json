@@ -1,0 +1,40 @@
+{
+  "name": "Stade Français Football",
+  "shortName": "FIS",
+  "country": "FRA",
+  "founded": "1900",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000099",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#000099",
+        "description": "dark blue, red trim; red shorts, dark blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1474354" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lutetia Philosophica",
+      "cloneShortName": "LAQ",
+      "fictionalId": 1709,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1474354",
+      "id": 2644,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stade_Fran%C3%A7ais_(association_football)&oldid=1370043671",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lutetia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

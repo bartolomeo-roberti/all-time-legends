@@ -1,0 +1,50 @@
+{
+  "name": "C.S. Visé",
+  "fullName": "Club Sportif Visé",
+  "shortName": "CSV",
+  "country": "BEL",
+  "founded": "1924",
+  "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Visetum Fontium",
+      "cloneShortName": "VAI",
+      "fictionalId": 762,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2124104",
+      "id": 1150,
+      "kits": {
+        "away": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Royal_Cercle_sportif_Vis%C3%A9&oldid=240570954",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Royal_Cercle_sportif_Vis%C3%A9&oldid=240570954",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Visetum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

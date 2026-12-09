@@ -1,0 +1,50 @@
+{
+  "name": "FC Slutsk-2024",
+  "fullName": "Football Club Slutsk-2024",
+  "shortName": "SLU",
+  "country": "BLR",
+  "founded": "1998",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sluca Serena",
+      "cloneShortName": "SLU",
+      "fictionalId": 1181,
+      "foundedSource": "https://www.wikidata.org/wiki/Q281878",
+      "id": 2056,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Slutsk&oldid=1384592240",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Slutsk&oldid=1384592240",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sluca",
+      "latinCitySource": "la-label"
+    }
+  }
+}

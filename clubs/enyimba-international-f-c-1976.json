@@ -1,0 +1,60 @@
+{
+  "name": "Enyimba International F.C.",
+  "fullName": "Enyimba International Football Club",
+  "shortName": "EIF",
+  "country": "NGA",
+  "founded": "1976",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#175eab",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#175eab",
+        "socks": "#175eab",
+        "description": "royal blue, white trim; royal blue shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#3c1053",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Nigeria Premier Football League", "season": "2001" },
+    { "competition": "Nigeria Premier Football League", "season": "2002" },
+    { "competition": "CAF Champions League", "season": "2003" },
+    { "competition": "Nigeria Premier Football League", "season": "2003" },
+    { "competition": "CAF Champions League", "season": "2004" },
+    { "competition": "Nigeria Federation Cup", "season": "2005" },
+    { "competition": "Nigeria Premier Football League", "season": "2005" },
+    { "competition": "Nigeria Premier Football League", "season": "2007" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aba Fertilis",
+      "cloneShortName": "ABA",
+      "fictionalId": 450,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1051147",
+      "id": 694,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Enyimba_F.C.&oldid=1372027451",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Enyimba_F.C.&oldid=1372027451",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aba",
+      "latinCitySource": "latinized"
+    }
+  }
+}

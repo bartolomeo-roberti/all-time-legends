@@ -1,0 +1,59 @@
+{
+  "name": "Avaí Futebol Clube",
+  "shortName": "AVA",
+  "country": "BRA",
+  "founded": "1923",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#002fea",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and white vertical stripes, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#002fea",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Catarinense", "season": "1988" },
+    { "competition": "Campeonato Catarinense", "season": "2010" },
+    { "competition": "Campeonato Goiano", "season": "2024" },
+    { "competition": "Campeonato Catarinense", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q374069" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Florianopolis Insularis",
+      "cloneShortName": "FAA",
+      "fictionalId": 1733,
+      "foundedSource": "https://www.wikidata.org/wiki/Q374069",
+      "id": 2668,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ava%C3%AD_FC&oldid=1376371141",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ava%C3%AD_FC&oldid=1376371141",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Florianopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

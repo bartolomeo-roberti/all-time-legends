@@ -1,0 +1,57 @@
+{
+  "name": "KFC Uerdingen 05",
+  "shortName": "UER",
+  "country": "GER",
+  "founded": "1905",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and red vertical stripes, red trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "DFB-Pokal", "season": "1984/85" },
+    { "competition": "2. Bundesliga", "season": "1991/92" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q157464" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Crefeldia Lintea",
+      "cloneShortName": "CRF",
+      "fictionalId": 896,
+      "foundedSource": "https://www.wikidata.org/wiki/Q157464",
+      "id": 1685,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KFC_Uerdingen_05&oldid=1378629140",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KFC_Uerdingen_05&oldid=1378629140",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Crefeldia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

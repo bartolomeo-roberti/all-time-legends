@@ -1,0 +1,71 @@
+{
+  "name": "Junior de Barranquilla",
+  "fullName": "Club Junior de Barranquilla",
+  "shortName": "JUN",
+  "country": "COL",
+  "founded": "1924",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#f00000",
+        "trim": "#000047",
+        "shorts": "#000066",
+        "socks": "#ffffff",
+        "description": "white and red vertical stripes, navy trim; navy shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000040",
+        "pattern": "stripes",
+        "patternColour": "#c00020",
+        "trim": "#5e627d",
+        "shorts": "#ffffff",
+        "socks": "#000040",
+        "description": "navy and dark red vertical stripes, grey trim; white shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga DIMAYOR", "season": "1977" },
+    { "competition": "Liga DIMAYOR", "season": "1993" },
+    { "competition": "Liga DIMAYOR", "season": "1995" },
+    { "competition": "Liga DIMAYOR", "season": "2004" },
+    { "competition": "Liga DIMAYOR", "season": "2010" },
+    { "competition": "Liga DIMAYOR", "season": "2011" },
+    { "competition": "Copa Colombia", "season": "2015" },
+    { "competition": "Copa Colombia", "season": "2017" },
+    { "competition": "Liga DIMAYOR", "season": "2018" },
+    { "competition": "Liga DIMAYOR", "season": "2019" },
+    { "competition": "Superliga Colombiana", "season": "2019" },
+    { "competition": "Superliga Colombiana", "season": "2020" },
+    { "competition": "Liga DIMAYOR", "season": "2023" },
+    { "competition": "Liga DIMAYOR", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q332524" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barranquilla Fluvialis",
+      "cloneShortName": "FIS",
+      "fictionalId": 390,
+      "foundedSource": "https://www.wikidata.org/wiki/Q332524",
+      "id": 611,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Junior&oldid=1383763099",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Junior&oldid=1383763099",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barranquilla",
+      "latinCitySource": "latinized"
+    }
+  }
+}

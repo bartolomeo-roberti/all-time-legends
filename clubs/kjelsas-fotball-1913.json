@@ -1,0 +1,49 @@
+{
+  "name": "Kjelsås Fotball",
+  "shortName": "KJE",
+  "country": "NOR",
+  "founded": "1913",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000f4",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fbfbfb",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Asloa Navium",
+      "cloneShortName": "ASL",
+      "fictionalId": 1025,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2760461",
+      "id": 1885,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kjels%C3%A5s_Fotball&oldid=1373424400",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kjels%C3%A5s_Fotball&oldid=1373424400",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Asloa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

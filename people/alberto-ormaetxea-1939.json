@@ -1,0 +1,35 @@
+{
+  "name": { "known": "Alberto Ormaetxea", "given": "Alberto", "family": "Ormaetxea" },
+  "born": "1939",
+  "nationality": "ESP",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "real-sociedad-1909", "from": 1978, "to": 1985 },
+      { "team": "hercules-cf-1922", "from": 1986, "to": 1986 }
+    ],
+    "honours": [
+      { "team": "real-sociedad-1909", "competition": "La Liga", "season": "1980/81" },
+      { "team": "real-sociedad-1909", "competition": "La Liga", "season": "1981/82" },
+      { "team": "real-sociedad-1909", "competition": "Supercopa de España", "season": "1982/83" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q708768" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Alberto_Ormaetxea" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 663,
+        "sources": [
+          { "reference": "Q708768", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Alberto_Ormaetxea", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two La Liga titles and a Supercopa de España with Real Sociedad, marking a successful but relatively brief top-division coaching career."
+      },
+      "dnaCode": "ORX",
+      "id": 11441
+    }
+  }
+}

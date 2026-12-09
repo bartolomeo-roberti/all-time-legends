@@ -1,0 +1,53 @@
+{
+  "name": "Montevideo Wanderers Fútbol Club",
+  "shortName": "MWF",
+  "country": "URU",
+  "founded": "1902",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#6ab5ff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "sky blue, black trim; black shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q872702" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mons Videi Viatorum",
+      "cloneShortName": "VIA",
+      "fictionalId": 282,
+      "foundedSource": "https://www.wikidata.org/wiki/Q872702",
+      "id": 456,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Montevideo_Wanderers_F.C.&oldid=1376541970",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Montevideo_Wanderers_F.C.&oldid=1376541970",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mons Videi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

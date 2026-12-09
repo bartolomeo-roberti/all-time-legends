@@ -1,0 +1,50 @@
+{
+  "name": "Club Atlético Sarmiento (Resistencia)",
+  "shortName": "CAS",
+  "country": "ARG",
+  "founded": "1910",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "chief", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffff00",
+        "trim": "#ffff00",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red and yellow vertical stripes, yellow trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Resistencia Fidelis",
+      "cloneShortName": "RSS",
+      "fictionalId": 1264,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3492843",
+      "id": 2141,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sarmiento_de_Resistencia&oldid=1370043717",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sarmiento_de_Resistencia&oldid=1370043717",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Resistencia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "name": { "known": "Bader", "given": "René", "family": "Bader", "full": "René Bader" },
+  "born": "1922",
+  "nationality": "SUI",
+  "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1948,
+    "mainClub": "fc-basel-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Interwar-era forward known for speed and direct dribbling; prolific scorer in 1940s Central Europe.",
+    "careerSummary": "Emerged at Rapid Wien; peak at Austria Wien (1940s); Austrian league legend.",
+    "career": [
+      { "season": "1946/47", "club": "fc-basel-1893" },
+      { "season": "1947/48", "club": "fc-basel-1893" },
+      { "season": "1948/49", "club": "fc-basel-1893" },
+      { "season": "1949/50", "club": "fc-basel-1893" },
+      { "season": "1950/51", "club": "fc-basel-1893" },
+      { "season": "1951/52", "club": "fc-basel-1893" },
+      { "season": "1952/53", "club": "fc-basel-1893" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1946, "to": 1946 },
+      { "team": "SUI", "from": 1947, "to": 1947 },
+      { "team": "SUI", "from": 1948, "to": 1948 },
+      { "team": "SUI", "from": 1949, "to": 1949 },
+      { "team": "SUI", "from": 1950, "to": 1950 },
+      { "team": "SUI", "from": 1951, "to": 1951 },
+      { "team": "SUI", "from": 1952, "to": 1952 },
+      { "team": "SUI", "from": 1953, "to": 1953 }
+    ],
+    "honours": [
+      { "team": "fc-basel-1893", "competition": "Swiss Cup", "season": "1947" }
+    ]
+  },
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "team": "fc-basel-1893", "from": 1952, "to": 1955 },
+      { "team": "fc-basel-1893", "from": 1958, "to": 1959 }
+    ],
+    "honours": [
+      { "team": "fc-basel-1893", "competition": "Swiss Super League", "season": "1952/53" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2002021" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/René_Bader" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 297,
+        "sources": [
+          { "reference": "Q2002021", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/René_Bader", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Swiss Super League once with Basel but had a very limited top-division coaching career."
+      },
+      "dnaCode": "RNB",
+      "id": 6039,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 22, "from": 1946, "goals": 1, "rows": 8, "team": "Switzerland", "to": 1953 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "fc-basel-1893", "from": 1946, "to": 1953 }
+        ]
+      }
+    }
+  }
+}

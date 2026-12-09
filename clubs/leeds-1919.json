@@ -1,0 +1,71 @@
+{
+  "name": "Leeds",
+  "fullName": "Leeds United Football Club",
+  "shortName": "LEE",
+  "country": "ENG",
+  "founded": "1919",
+  "colours": { "primary": "#efe6d4", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-fess", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#fff489",
+        "trim": "#0000f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and cream hoops, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#fffc00",
+        "pattern": "plain",
+        "trim": "#000030",
+        "shorts": "#000033",
+        "socks": "#ffff00",
+        "description": "yellow, black trim; black shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Second Division", "season": "1963/64" },
+    { "competition": "EFL Cup", "season": "1967/68" },
+    { "competition": "Inter-Cities Fairs Cup", "season": "1967/68" },
+    { "competition": "Football League First Division", "season": "1968/69" },
+    { "competition": "FA Community Shield", "season": "1969/70" },
+    { "competition": "Inter-Cities Fairs Cup", "season": "1970/71" },
+    { "competition": "FA Cup", "season": "1971/72" },
+    { "competition": "Football League First Division", "season": "1973/74" },
+    { "competition": "Football League Second Division", "season": "1989/90" },
+    { "competition": "Football League First Division", "season": "1991/92" },
+    { "competition": "FA Community Shield", "season": "1992/93" },
+    { "competition": "FA Youth Cup", "season": "1992/93" },
+    { "competition": "FA Youth Cup", "season": "1996/97" },
+    { "competition": "EFL Championship", "season": "2019/20" },
+    { "competition": "EFL Championship", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1128631" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ledesia Lanarum",
+      "cloneShortName": "LED",
+      "fictionalId": 135,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1128631",
+      "id": 263,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Leeds_United_F.C.&oldid=1384577374",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Leeds_United_F.C.&oldid=1384577374",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ledesia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

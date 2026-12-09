@@ -1,0 +1,53 @@
+{
+  "name": "Eyüpspor",
+  "shortName": "EYU",
+  "country": "TUR",
+  "founded": "1919",
+  "colours": { "primary": "#8054c0", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-saltire", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fcf366",
+        "pattern": "plain",
+        "trim": "#fcf366",
+        "shorts": "#fcf366",
+        "socks": "#fcf366",
+        "description": "cream; cream shorts, cream socks"
+      },
+      "away": {
+        "shirt": "#922fff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#4a009d",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "purple and white vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "TFF 1. Lig", "season": "2023/24" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Constantinopolis Aurea",
+      "cloneShortName": "CNS",
+      "fictionalId": 964,
+      "foundedSource": "https://www.wikidata.org/wiki/Q118919",
+      "id": 1797,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ey%C3%BCpspor&oldid=1380732488",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ey%C3%BCpspor&oldid=1380732488",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Constantinopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

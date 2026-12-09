@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Siffling", "given": "Otto", "family": "Siffling", "full": "Otto Siffling" },
+  "born": "1912",
+  "nationality": "GER",
+  "appearance": {
+    "height": 176,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1936,
+    "mainClub": "sv-waldhof-mannheim-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "CFW known for lethal left foot and set-piece mastery; German goalscorer of the 1930s.",
+    "careerSummary": "Emerged at Waldhof Mannheim; peak at Germany national team (1930s); legacy as a technically gifted forward.",
+    "career": [
+      { "season": "1930/31", "club": "sv-waldhof-mannheim-1907" },
+      { "season": "1931/32", "club": "sv-waldhof-mannheim-1907" },
+      { "season": "1932/33", "club": "sv-waldhof-mannheim-1907" },
+      { "season": "1933/34", "club": "sv-waldhof-mannheim-1907" },
+      { "season": "1934/35", "club": "sv-waldhof-mannheim-1907" },
+      { "season": "1935/36", "club": "sv-waldhof-mannheim-1907" },
+      { "season": "1936/37", "club": "sv-waldhof-mannheim-1907" },
+      { "season": "1937/38", "club": "sv-waldhof-mannheim-1907" },
+      { "season": "1938/39", "club": "sv-waldhof-mannheim-1907" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1934, "to": 1934 },
+      { "team": "GER", "from": 1935, "to": 1935 },
+      { "team": "GER", "from": 1936, "to": 1936 },
+      { "team": "GER", "from": 1937, "to": 1937 },
+      { "team": "GER", "from": 1938, "to": 1938 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q701770" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "OFL",
+      "id": 8381,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 31, "from": 1934, "goals": 17, "rows": 5, "team": "Germany", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "sv-waldhof-mannheim-1907", "from": 1930, "to": 1939 }
+        ]
+      }
+    }
+  }
+}

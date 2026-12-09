@@ -1,0 +1,54 @@
+{
+  "name": "ŁKS Łódź",
+  "fullName": "Łódzki Klub Sportowy",
+  "shortName": "LKS",
+  "country": "POL",
+  "founded": "1908",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-saltire", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white; red shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ekstraklasa", "season": "1997/98" },
+    { "competition": "I liga", "season": "2010/11" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lodzia Textorum",
+      "cloneShortName": "TEX",
+      "fictionalId": 98,
+      "foundedSource": "https://www.wikidata.org/wiki/Q345142",
+      "id": 191,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C5%81KS_%C5%81%C3%B3d%C5%BA&oldid=1375089496",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C5%81KS_%C5%81%C3%B3d%C5%BA&oldid=1375089496",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lodzia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

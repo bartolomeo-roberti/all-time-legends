@@ -1,0 +1,51 @@
+{
+  "name": "FCM Târgoviște",
+  "fullName": "Fotbal Club Municipal Târgoviște",
+  "shortName": "FCM",
+  "country": "ROU",
+  "founded": "1950",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000dd",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#0000dd",
+        "socks": "#0000dd",
+        "description": "blue and red vertical stripes, red trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#0000dd",
+        "pattern": "plain",
+        "trim": "#0000dd",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "blue; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Targovista Ferox",
+      "cloneShortName": "FOX",
+      "fictionalId": 1444,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1386794",
+      "id": 2330,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FCM_T%C3%A2rgovi%C8%99te&oldid=1380232790",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FCM_T%C3%A2rgovi%C8%99te&oldid=1380232790",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Targovista",
+      "latinCitySource": "latinized"
+    }
+  }
+}

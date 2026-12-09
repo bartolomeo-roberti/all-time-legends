@@ -1,0 +1,50 @@
+{
+  "name": "Club Deportivo Huachipato",
+  "shortName": "CDH",
+  "country": "CHI",
+  "founded": "1947",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "hasta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "blue, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#43b2f4",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes, sky blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Talcaquanus Portus Aeneatorum",
+      "cloneShortName": "TAP",
+      "fictionalId": 716,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1023191",
+      "id": 1082,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Huachipato_FC&oldid=1382136203",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Huachipato_FC&oldid=1382136203",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Talcaquanus Portus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

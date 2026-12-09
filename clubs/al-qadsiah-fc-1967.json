@@ -1,0 +1,52 @@
+{
+  "name": "Al-Qadsiah FC",
+  "shortName": "QAD",
+  "country": "KSA",
+  "founded": "1967",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "plain",
+        "trim": "#e00000",
+        "shorts": "#fc1c14",
+        "socks": "#fc1c14",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ef0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Saudi First Division League", "season": "2023/24" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chobarum Arenae",
+      "cloneShortName": "ARN",
+      "fictionalId": 955,
+      "foundedSource": "https://www.wikidata.org/wiki/Q286191",
+      "id": 1780,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Qadsiah_FC&oldid=1382863371",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Qadsiah_FC&oldid=1382863371",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chobarum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

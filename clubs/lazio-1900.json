@@ -1,0 +1,73 @@
+{
+  "name": "Lazio",
+  "fullName": "Società Sportiva Lazio",
+  "shortName": "LAZ",
+  "country": "ITA",
+  "founded": "1900",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#8dbeff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "sky blue, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ededed",
+        "shorts": "#242d4e",
+        "socks": "#ffffff",
+        "description": "white; navy shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coppa Italia", "season": "1957/58" },
+    { "competition": "Serie B", "season": "1968/69" },
+    { "competition": "Cup of the Alps", "season": "1971" },
+    { "competition": "Serie A", "season": "1973/74" },
+    { "competition": "Coppa Italia", "season": "1997/98" },
+    { "competition": "Supercoppa Italiana", "season": "1998/99" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1998/99" },
+    { "competition": "Coppa Italia", "season": "1999/00" },
+    { "competition": "Serie A", "season": "1999/00" },
+    { "competition": "UEFA Super Cup", "season": "1999/00" },
+    { "competition": "Supercoppa Italiana", "season": "2000/01" },
+    { "competition": "Coppa Italia", "season": "2003/04" },
+    { "competition": "Coppa Italia", "season": "2008/09" },
+    { "competition": "Supercoppa Italiana", "season": "2009/10" },
+    { "competition": "Coppa Italia", "season": "2012/13" },
+    { "competition": "Supercoppa Italiana", "season": "2017/18" },
+    { "competition": "Coppa Italia", "season": "2018/19" },
+    { "competition": "Supercoppa Italiana", "season": "2019/20" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2609" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Roma Tiberina",
+      "cloneShortName": "TIB",
+      "fictionalId": 174,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2609",
+      "id": 315,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SS_Lazio&oldid=1384484827",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SS_Lazio&oldid=1384484827",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Roma",
+      "latinCitySource": "la-label"
+    }
+  }
+}

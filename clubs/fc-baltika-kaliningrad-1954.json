@@ -1,0 +1,52 @@
+{
+  "name": "FC Baltika Kaliningrad",
+  "shortName": "BLT",
+  "country": "RUS",
+  "founded": "1954",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000fe",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000fe",
+        "description": "blue, white trim; white shorts, blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q795978" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Calininopolis Succina",
+      "cloneShortName": "SUC",
+      "fictionalId": 1790,
+      "foundedSource": "https://www.wikidata.org/wiki/Q795978",
+      "id": 2725,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Baltika_Kaliningrad&oldid=1384551068",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Baltika_Kaliningrad&oldid=1384551068",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Calininopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

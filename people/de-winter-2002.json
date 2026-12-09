@@ -1,0 +1,142 @@
+{
+  "name": { "known": "De Winter", "given": "Koni", "family": "De Winter", "full": "Koni De Winter" },
+  "born": "2002",
+  "nationality": "BEL",
+  "appearance": {
+    "height": 185,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "He has a quick, almost darting gait. His facial features are sharp, giving him an alert appearance."
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "LDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2025,
+    "mainClub": "milan-1899",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 80,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "A defensively oriented centre-back with strong tackling and heading, but limited technical skills. He is a tough defender who prioritizes preventing goals.",
+    "careerSummary": "Emerged at FC Eindhoven; peak at Feyenoord in his early 20s; later chapter at Milan, a journey of European progression.",
+    "career": [
+      { "season": "2021/22", "club": "juventus-1897", "apps": 22, "goals": 2 },
+      { "season": "2022/23", "club": "empoli-fc-1920", "apps": 14, "goals": 0 },
+      { "season": "2023/24", "club": "genoa-cfc-1893", "apps": 29, "goals": 0 },
+      { "season": "2024/25", "club": "genoa-cfc-1893", "apps": 25, "goals": 3 },
+      { "season": "2025/26", "club": "milan-1899", "apps": 26, "goals": 1 },
+      { "season": "2026/27", "club": "milan-1899", "apps": 10, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 2024, "to": 2024, "caps": 1, "goals": 0 },
+      { "team": "BEL", "from": 2025, "to": 2025, "caps": 4, "goals": 0 },
+      { "team": "BEL", "from": 2026, "to": 2026, "caps": 3, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q108200391" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "WIN",
+      "hairText": "Light brown, short, neatly styled",
+      "id": 1976,
+      "lookPhotoDate": "2026-03-28",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Koni_De_Winter_USMNT_v_Belgium_Mar_28_2026-36_(cropped).jpg",
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "apps": 8, "from": 2024, "goals": 0, "rows": 3, "team": "Belgium", "to": 2024 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "juventus-1897", "from": 2021, "to": 2024 },
+          { "apps": 14, "club": "empoli-fc-1920", "from": 2022, "goals": 0, "to": 2023 },
+          { "apps": 29, "club": "genoa-cfc-1893", "from": 2023, "goals": 0, "to": 2024 },
+          { "apps": 25, "club": "genoa-cfc-1893", "from": 2024, "goals": 3, "to": 2025 },
+          { "club": "milan-1899", "from": 2025 }
+        ]
+      }
+    }
+  }
+}

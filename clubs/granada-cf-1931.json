@@ -1,0 +1,59 @@
+{
+  "name": "Granada CF",
+  "fullName": "Granada Club de Fútbol",
+  "shortName": "GDA",
+  "country": "ESP",
+  "founded": "1931",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#eb0000",
+        "trim": "#0000ff",
+        "shorts": "#0000dd",
+        "socks": "#ffffff",
+        "description": "white and red hoops, blue trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000055",
+        "pattern": "plain",
+        "trim": "#f36100",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "navy, orange trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División B", "season": "2009/10" },
+    { "competition": "La Liga play-offs", "season": "2011" },
+    { "competition": "Segunda División", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8812" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Granata Rubra",
+      "cloneShortName": "RBR",
+      "fictionalId": 441,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8812",
+      "id": 682,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Granada_CF&oldid=1378501242",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Granada_CF&oldid=1378501242",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Granata",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "name": { "known": "Vicente Feola", "given": "Vicente", "family": "Feola" },
+  "born": "1909",
+  "nationality": "BRA",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 213,
+    "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "sao-paulo-1930", "from": 1937, "to": 1938 },
+      { "team": "sao-paulo-1930", "from": 1939, "to": 1939 },
+      { "team": "sao-paulo-1930", "from": 1941, "to": 1942 },
+      { "team": "sao-paulo-1930", "from": 1947, "to": 1950 },
+      { "team": "sao-paulo-1930", "from": 1955, "to": 1956 },
+      { "team": "sao-paulo-1930", "from": 1958, "to": 1958 },
+      { "team": "BRA", "from": 1958, "to": 1960 },
+      { "team": "sao-paulo-1930", "from": 1959, "to": 1959 },
+      { "team": "boca-juniors-1905", "from": 1961, "to": 1961 },
+      { "teamName": "Brazil", "from": 1966, "to": 1966 }
+    ],
+    "honours": [
+      { "team": "sao-paulo-1930", "competition": "Campeonato Paulista", "season": "1948" },
+      { "team": "sao-paulo-1930", "competition": "Campeonato Paulista", "season": "1949" },
+      { "team": "BRA", "competition": "FIFA World Cup", "season": "1958" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q455593" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Vicente_Feola" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His long, repeated appointments at São Paulo and two Brazil spells suggest trust and control, but the available record does not show the kind of hard-edged disciplinary reputation associated with the very greatest managers.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Feola is credited with Brazil’s 1958 World Cup triumph and is described as an innovator, which points to effective tactical adjustment at the highest level.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "Feola’s record is known for shaping Brazil’s senior teams rather than for developing a stream of young club graduates, with his best-documented achievements coming from the 1958 World Cup and São Paulo title runs.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Brazil to its first World Cup in 1958 and coached São Paulo to Paulista titles in 1948 and 1949, showing strong ability to lift elite squads to major trophies.",
+            "source": "editor"
+          }
+        ],
+        "id": 73,
+        "sources": [
+          { "reference": "Q455593", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Vicente_Feola", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the 1958 FIFA World Cup with Brazil, marking the country's first title, and secured two Campeonato Paulista titles with São Paulo."
+      },
+      "dnaCode": "VFO",
+      "id": 11056,
+      "lookPhotoDate": "1958",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Vicente_feola_julesrimet.jpg"
+    }
+  }
+}

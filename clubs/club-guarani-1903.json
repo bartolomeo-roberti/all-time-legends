@@ -1,0 +1,57 @@
+{
+  "name": "Club Guaraní",
+  "shortName": "GUI",
+  "country": "PAR",
+  "founded": "1903",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffde00",
+        "trim": "#ffdd00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and yellow vertical stripes, yellow trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#f0f0f0",
+        "pattern": "plain",
+        "trim": "#fafafa",
+        "shorts": "#ffffff",
+        "socks": "#f0f0f0",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "APF División de Honor", "season": "1964" },
+    { "competition": "APF División de Honor", "season": "1984" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q605044" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Assumptio Serena",
+      "cloneShortName": "ASO",
+      "fictionalId": 451,
+      "foundedSource": "https://www.wikidata.org/wiki/Q605044",
+      "id": 695,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Guaran%C3%AD&oldid=1382771064",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Guaran%C3%AD&oldid=1382771064",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Assumptio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

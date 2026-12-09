@@ -1,0 +1,50 @@
+{
+  "name": "Balmazújvárosi FC",
+  "fullName": "Balmazújvárosi Football Club",
+  "shortName": "BLM",
+  "country": "HUN",
+  "founded": "2011",
+  "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff4a00",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ff3f00",
+        "socks": "#ff3f00",
+        "description": "orange, black trim; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ff660b",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, orange trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Balmazuivarosum Fertile",
+      "cloneShortName": "BLM",
+      "fictionalId": 1679,
+      "foundedSource": "https://www.wikidata.org/wiki/Q4852355",
+      "id": 2579,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Balmaz%C3%BAjv%C3%A1rosi_FC&oldid=1384433987",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Balmaz%C3%BAjv%C3%A1rosi_FC&oldid=1384433987",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Balmazuivarosum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

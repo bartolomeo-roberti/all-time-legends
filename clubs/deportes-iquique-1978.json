@@ -1,0 +1,56 @@
+{
+  "name": "Deportes Iquique",
+  "fullName": "Club Deportes Iquique",
+  "shortName": "IQU",
+  "country": "CHI",
+  "founded": "1978",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5edbff",
+        "pattern": "plain",
+        "trim": "#5edbff",
+        "shorts": "#5edbff",
+        "socks": "#5edbff",
+        "description": "sky blue; sky blue shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa Chile", "season": "2014" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q642824" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iquiqua Salinarum",
+      "cloneShortName": "IQU",
+      "fictionalId": 1111,
+      "foundedSource": "https://www.wikidata.org/wiki/Q642824",
+      "id": 1979,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Iquique&oldid=1380299209",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportes_Iquique&oldid=1380299209",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iquiqua",
+      "latinCitySource": "latinized"
+    }
+  }
+}

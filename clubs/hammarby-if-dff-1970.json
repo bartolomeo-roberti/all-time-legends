@@ -1,0 +1,53 @@
+{
+  "name": "Hammarby IF DFF",
+  "fullName": "Hammarby Idrottsförening Damfotbollsförening",
+  "shortName": "HAD",
+  "country": "SWE",
+  "founded": "1970",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#16a452",
+        "shorts": "#008000",
+        "socks": "#ffffff",
+        "description": "white, green trim; green shorts, white socks"
+      },
+      "away": {
+        "shirt": "#36584a",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "dark teal, white trim; green shorts, green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Svenska Cupen", "season": "2020/21" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Holmia Insularum",
+      "cloneShortName": "HOA",
+      "fictionalId": 1523,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2643852",
+      "id": 2421,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hammarby_Fotboll_(women)&oldid=1381739429",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hammarby_Fotboll_(women)&oldid=1381739429",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Holmia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Vos", "given": "Harry", "family": "Vos", "full": "Henry Antonie Vos" },
+  "born": "1946",
+  "nationality": "NED",
+  "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1975,
+    "mainClub": "feyenoord-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "CDF known for aggressive man-marking and aerial dominance; pillar of Netherlands' 1975 Total Football defense.",
+    "careerSummary": "Broke through at Feyenoord; prime in 1975 as a commanding defender; anchored their domestic and European successes.",
+    "career": [
+      { "season": "1965/66", "club": "ado-den-haag-1905" },
+      { "season": "1966/67", "club": "ado-den-haag-1905" },
+      { "season": "1967/68", "club": "ado-den-haag-1905" },
+      { "season": "1968/69", "club": "ado-den-haag-1905" },
+      { "season": "1969/70", "club": "ado-den-haag-1905" },
+      { "season": "1970/71", "club": "psv-eindhoven-1913" },
+      { "season": "1971/72", "club": "feyenoord-1908" },
+      { "season": "1972/73", "club": "feyenoord-1908" },
+      { "season": "1973/74", "club": "feyenoord-1908" },
+      { "season": "1974/75", "club": "feyenoord-1908" },
+      { "season": "1975/76", "club": "feyenoord-1908" },
+      { "season": "1976/77", "club": "feyenoord-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q785866" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "HVO",
+      "id": 10803,
+      "lookPhotoDate": "1974-05-31",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Selectie_Nederlands_elftal_voor_WK_voetbal_1974_bijeen_in_Zeist_nr_3a,_Harry_V,_Bestanddeelnr_927-2274.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "noHonours": true,
+        "stays": [
+          { "apps": 139, "club": "ado-den-haag-1905", "from": 1965, "goals": 3, "to": 1970 },
+          { "apps": 34, "club": "psv-eindhoven-1913", "from": 1970, "goals": 0, "to": 1971 },
+          { "apps": 127, "club": "feyenoord-1908", "from": 1971, "goals": 1, "to": 1977 }
+        ]
+      }
+    }
+  }
+}

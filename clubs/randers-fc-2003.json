@@ -1,0 +1,54 @@
+{
+  "name": "Randers FC",
+  "fullName": "Randers Football Club",
+  "shortName": "RND",
+  "country": "DEN",
+  "founded": "2003",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#80bfff",
+        "pattern": "plain",
+        "trim": "#000060",
+        "shorts": "#80bfff",
+        "socks": "#80bfff",
+        "description": "sky blue, navy trim; sky blue shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#000060",
+        "pattern": "plain",
+        "trim": "#f0ecd9",
+        "shorts": "#000060",
+        "socks": "#000060",
+        "description": "navy, cream trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Danish Cup", "season": "2005/06" },
+    { "competition": "Danish Cup", "season": "2020/21" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Randersum Salinarum",
+      "cloneShortName": "RAN",
+      "fictionalId": 786,
+      "foundedSource": "https://www.wikidata.org/wiki/Q729560",
+      "id": 1189,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Randers_FC&oldid=1373774678",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Randers_FC&oldid=1373774678",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Randersum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

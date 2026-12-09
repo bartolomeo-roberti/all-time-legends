@@ -1,0 +1,37 @@
+{
+  "name": { "known": "Josep Samitier", "given": "Josep", "family": "Samitier" },
+  "born": "1902",
+  "nationality": "ESP",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "atletico-madrid-1903", "from": 1936, "to": 1936 },
+      { "team": "nice-1904", "from": 1942, "to": 1942 },
+      { "team": "barcelona-1899", "from": 1944, "to": 1947 }
+    ],
+    "honours": [
+      { "team": "barcelona-1899", "competition": "La Liga", "season": "1944/45" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q342435" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Josep_Samitier" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 452,
+        "sources": [
+          { "reference": "Q342435", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Josep_Samitier", "type": "wikipedia" }
+        ],
+        "starsReason": "He had a brief but notable top-division career, winning La Liga and the Copa de Oro Argentina with Barcelona in the mid-1940s."
+      },
+      "dnaCode": "IIE",
+      "id": 11295,
+      "lookPhotoDate": "1929",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Josep_Samitier.jpg"
+    }
+  }
+}

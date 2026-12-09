@@ -1,0 +1,53 @@
+{
+  "name": "Smouha SC",
+  "fullName": "Smouha Sporting Club",
+  "shortName": "SMH",
+  "country": "EGY",
+  "founded": "1949",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#011ad3",
+        "pattern": "plain",
+        "trim": "#011ad3",
+        "shorts": "#0f2f70",
+        "socks": "#011ad3",
+        "description": "blue; dark blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q3048741" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alexandria Musaea",
+      "cloneShortName": "LXN",
+      "fictionalId": 725,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3048741",
+      "id": 1095,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Smouha_SC&oldid=1380768120",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Smouha_SC&oldid=1380768120",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alexandria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

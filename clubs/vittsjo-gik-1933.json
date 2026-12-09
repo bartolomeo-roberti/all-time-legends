@@ -1,0 +1,38 @@
+{
+  "name": "Vittsjö GIK",
+  "fullName": "Vittsjö Gymnastik och Idrottsklubb",
+  "shortName": "VGI",
+  "country": "SWE",
+  "founded": "1933",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#0000ff",
+        "socks": "#ff0000",
+        "description": "red; blue shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vittsium Nemorum",
+      "cloneShortName": "VTT",
+      "fictionalId": 1515,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7937348",
+      "id": 2412,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vittsj%C3%B6_GIK&oldid=1322634292",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vittsium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

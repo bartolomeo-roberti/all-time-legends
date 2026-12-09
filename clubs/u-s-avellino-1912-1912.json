@@ -1,0 +1,57 @@
+{
+  "name": "U.S. Avellino 1912",
+  "fullName": "Unione Sportiva Avellino 1912",
+  "shortName": "AVE",
+  "country": "ITA",
+  "founded": "1912",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008503",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#3d8776",
+        "socks": "#008000",
+        "description": "green, white trim; teal shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#008503",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie C1", "season": "2012/13" },
+    { "competition": "Serie C", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q298217" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Abellinum Montis",
+      "cloneShortName": "ABE",
+      "fictionalId": 795,
+      "foundedSource": "https://www.wikidata.org/wiki/Q298217",
+      "id": 1208,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Avellino_1912&oldid=1380964057",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Avellino_1912&oldid=1380964057",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Abellinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

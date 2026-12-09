@@ -1,0 +1,73 @@
+{
+  "name": "Djurgårdens IF Fotboll",
+  "shortName": "DJU",
+  "country": "SWE",
+  "founded": "1899",
+  "colours": { "primary": "#7fbcdc", "secondary": "#2e3d7a" },
+  "crest": { "partition": "bordure", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#65a7e2",
+        "pattern": "stripes",
+        "patternColour": "#001340",
+        "trim": "#001138",
+        "shorts": "#001340",
+        "socks": "#65a7e2",
+        "description": "sky blue and navy vertical stripes, navy trim; navy shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#001340",
+        "pattern": "stripes",
+        "patternColour": "#771122",
+        "trim": "#771122",
+        "shorts": "#771122",
+        "socks": "#771122",
+        "description": "navy and maroon vertical stripes, maroon trim; maroon shorts, maroon socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Division 2 (Swedish football)", "season": "1948/49" },
+    { "competition": "Allsvenskan", "season": "1954/55" },
+    { "competition": "Allsvenskan", "season": "1959" },
+    { "competition": "Division 2 (Swedish football)", "season": "1985" },
+    { "competition": "Ettan Fotboll", "season": "1987" },
+    { "competition": "Ettan Fotboll", "season": "1998" },
+    { "competition": "Superettan", "season": "2000" },
+    { "competition": "Allsvenskan", "season": "2002" },
+    { "competition": "List of Swedish football champions", "season": "2002" },
+    { "competition": "Svenska Cupen", "season": "2002" },
+    { "competition": "Allsvenskan", "season": "2003" },
+    { "competition": "List of Swedish football champions", "season": "2003" },
+    { "competition": "Svenska Cupen", "season": "2004" },
+    { "competition": "Allsvenskan", "season": "2005" },
+    { "competition": "Svenska Cupen", "season": "2005" },
+    { "competition": "Svenska Cupen", "season": "2017/18" },
+    { "competition": "Allsvenskan", "season": "2019" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q622430" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Holmia Insularis",
+      "cloneShortName": "NSL",
+      "fictionalId": 377,
+      "foundedSource": "https://www.wikidata.org/wiki/Q622430",
+      "id": 595,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Djurg%C3%A5rdens_IF_Fotboll&oldid=1384589497",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Djurg%C3%A5rdens_IF_Fotboll&oldid=1384589497",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Holmia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

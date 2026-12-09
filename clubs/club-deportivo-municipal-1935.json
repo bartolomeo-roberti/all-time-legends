@@ -1,0 +1,55 @@
+{
+  "name": "Club Deportivo Municipal",
+  "shortName": "MNC",
+  "country": "PER",
+  "founded": "1935",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "chief", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ea0006",
+        "shorts": "#00102b",
+        "socks": "#ffffff",
+        "description": "white, red trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ea0006",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, red trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga 2 (Peru)", "season": "1968" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1191683" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lima Serena",
+      "cloneShortName": "SEA",
+      "fictionalId": 318,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1191683",
+      "id": 502,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_Municipal&oldid=1383086050",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_Municipal&oldid=1383086050",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lima",
+      "latinCitySource": "la-label"
+    }
+  }
+}

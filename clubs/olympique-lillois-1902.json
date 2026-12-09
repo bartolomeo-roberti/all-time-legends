@@ -1,0 +1,52 @@
+{
+  "name": "Olympique Lillois",
+  "shortName": "OL1",
+  "country": "FRA",
+  "founded": "1902",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#e91d29",
+        "shorts": "#ffffff",
+        "socks": "#e91d29",
+        "description": "white, red trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#e91d29",
+        "pattern": "plain",
+        "trim": "#e91d29",
+        "shorts": "#e91d29",
+        "socks": "#e91d29",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2338486" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Insula Luminosa",
+      "cloneShortName": "ILA",
+      "fictionalId": 1873,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2338486",
+      "id": 2809,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympique_Lillois&oldid=1370043692",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympique_Lillois&oldid=1370043692",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Insula",
+      "latinCitySource": "la-label"
+    }
+  }
+}

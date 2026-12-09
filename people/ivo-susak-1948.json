@@ -1,0 +1,48 @@
+{
+  "name": { "known": "Ivo Šušak", "given": "Ivo", "family": "Šušak" },
+  "born": "1948",
+  "nationality": "CRO",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Dinamo Vinkovci", "from": 1988, "to": 1989 },
+      { "team": "n-k-zagreb-1903", "from": 1989, "to": 1992 },
+      { "teamName": "Belvedur Izola", "from": 1992, "to": 1993 },
+      { "team": "nk-osijek-1947", "from": 1993, "to": 1995 },
+      { "teamName": "Hrvatski Dragovoljac", "from": 1995, "to": 1997 },
+      { "teamName": "Croatia U21", "from": 1997, "to": 2000 },
+      { "teamName": "Maribor", "from": 2000, "to": 2001 },
+      { "team": "fc-dinamo-tbilisi-1925", "from": 2002, "to": 2004 },
+      { "team": "GEO", "from": 2003, "to": 2003 },
+      { "team": "nk-osijek-1947", "from": 2005, "to": 2006 },
+      { "teamName": "Mika", "from": 2008, "to": 2009 },
+      { "team": "n-k-zagreb-1903", "from": 2010, "to": 2010 },
+      { "teamName": "Croatia U21", "from": 2011, "to": 2013 },
+      { "team": "nk-osijek-1947", "from": 2015, "to": 2015 }
+    ],
+    "honours": [
+      { "team": "n-k-zagreb-1903", "competition": "Yugoslav Second League", "season": "1990/91" },
+      { "team": "fc-dinamo-tbilisi-1925", "competition": "Erovnuli Liga", "season": "2002/03" },
+      { "team": "fc-dinamo-tbilisi-1925", "competition": "Georgian Cup", "season": "2003/04" },
+      { "team": "fc-dinamo-tbilisi-1925", "competition": "Commonwealth of Independent States Cup", "season": "2004" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q10460270" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ivo_Šušak" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 180,
+        "sources": [
+          { "reference": "Q10460270", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ivo_Šušak", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career with multiple clubs and youth national teams, including league titles in Slovenia and Georgia, but no major top-division titles or significant international achievements."
+      },
+      "dnaCode": "IUA",
+      "id": 11117
+    }
+  }
+}

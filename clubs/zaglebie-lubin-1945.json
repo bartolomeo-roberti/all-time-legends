@@ -1,0 +1,55 @@
+{
+  "name": "Zagłębie Lubin",
+  "shortName": "ZAG",
+  "country": "POL",
+  "founded": "1945",
+  "colours": { "primary": "#efe6d4", "secondary": "#50b04a" },
+  "crest": { "partition": "per-pale", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff6600",
+        "pattern": "plain",
+        "trim": "#f36100",
+        "shorts": "#ff6600",
+        "socks": "#ff6600",
+        "description": "orange; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#b0b0b0",
+        "pattern": "plain",
+        "trim": "#a8a8a8",
+        "shorts": "#b0b0b0",
+        "socks": "#b0b0b0",
+        "description": "light grey, lilac trim; light grey shorts, light grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ekstraklasa", "season": "2006/07" },
+    { "competition": "Polish Super Cup", "season": "2007/08" },
+    { "competition": "I liga", "season": "2014/15" },
+    { "competition": "IV liga", "season": "2016/17" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lubena Cuprina",
+      "cloneShortName": "CUP",
+      "fictionalId": 61,
+      "foundedSource": "https://www.wikidata.org/wiki/Q140497",
+      "id": 123,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Zag%C5%82%C4%99bie_Lubin&oldid=1373689840",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Zag%C5%82%C4%99bie_Lubin&oldid=1373689840",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lubena",
+      "latinCitySource": "la-label"
+    }
+  }
+}

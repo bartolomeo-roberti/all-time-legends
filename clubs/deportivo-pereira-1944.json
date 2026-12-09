@@ -1,0 +1,54 @@
+{
+  "name": "Deportivo Pereira",
+  "fullName": "Deportivo Pereira S.A.",
+  "shortName": "PER",
+  "country": "COL",
+  "founded": "1944",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "quarterly", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff1111",
+        "pattern": "stripes",
+        "patternColour": "#fffa00",
+        "trim": "#a09c22",
+        "shorts": "#f91010",
+        "socks": "#f91010",
+        "description": "red and yellow vertical stripes, gold trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ff94ab",
+        "pattern": "plain",
+        "trim": "#ff94ab",
+        "shorts": "#ff94ab",
+        "socks": "#ffc3d0",
+        "description": "pink; pink shorts, cream socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q515178" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pereira Floralis",
+      "cloneShortName": "PRR",
+      "fictionalId": 1542,
+      "foundedSource": "https://www.wikidata.org/wiki/Q515178",
+      "id": 2440,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_Pereira&oldid=1379187683",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_Pereira&oldid=1379187683",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pereira",
+      "latinCitySource": "latinized"
+    }
+  }
+}

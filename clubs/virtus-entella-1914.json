@@ -1,0 +1,50 @@
+{
+  "name": "Virtus Entella",
+  "shortName": "VIR",
+  "country": "ITA",
+  "founded": "1914",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#87d3f7",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "sky blue and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Clavarum Liguriae",
+      "cloneShortName": "CAF",
+      "fictionalId": 1491,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2276413",
+      "id": 2383,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Virtus_Entella&oldid=1383884874",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Virtus_Entella&oldid=1383884874",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Clavarum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

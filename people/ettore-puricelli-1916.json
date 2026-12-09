@@ -1,0 +1,46 @@
+{
+  "name": { "known": "Ettore Puricelli", "given": "Ettore", "family": "Puricelli" },
+  "born": "1916",
+  "nationality": "URU",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "milan-1899", "from": 1954, "to": 1956 },
+      { "team": "palermo-1900", "from": 1956, "to": 1957 },
+      { "team": "porto-1893", "from": 1959, "to": 1960 },
+      { "team": "u-s-salernitana-1919-1919", "from": 1960, "to": 1961 },
+      { "team": "atalanta-1907", "from": 1965, "to": 1966 },
+      { "team": "us-alessandria-calcio-1912-1912", "from": 1966, "to": 1966 },
+      { "team": "cagliari-1920", "from": 1967, "to": 1968 },
+      { "teamName": "Vicenza", "from": 1969, "to": 1971 },
+      { "teamName": "Vicenza", "from": 1973, "to": 1975 },
+      { "team": "genoa-cfc-1893", "from": 1978, "to": 1979 },
+      { "team": "calcio-foggia-1920-1920", "from": 1980, "to": 1981 }
+    ],
+    "honours": [
+      { "team": "milan-1899", "competition": "Serie A", "season": "1954/55" },
+      { "team": "milan-1899", "competition": "Latin Cup", "season": "1956" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q969232" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ettore_Puricelli" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 752,
+        "sources": [
+          { "reference": "Q969232", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ettore_Puricelli", "type": "wikipedia" }
+        ],
+        "starsReason": "Won Serie A and the Latin Cup with AC Milan, and had a long top-division coaching career across several clubs."
+      },
+      "dnaCode": "PII",
+      "id": 11508,
+      "lookPhotoDate": "1941",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Puricelli_1941.jpg"
+    }
+  }
+}

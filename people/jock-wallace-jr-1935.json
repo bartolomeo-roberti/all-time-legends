@@ -1,0 +1,56 @@
+{
+  "name": { "known": "Jock Wallace Jr.", "given": "Jock", "family": "Wallace Jr." },
+  "born": "1935",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "team": "rangers-f-c-1872", "from": 1966, "to": 1969 },
+      { "team": "rangers-f-c-1872", "from": 1972, "to": 1978 },
+      { "team": "leicester-1884", "from": 1978, "to": 1982 },
+      { "teamName": "Motherwell", "from": 1982, "to": 1983 },
+      { "team": "rangers-f-c-1872", "from": 1983, "to": 1986 },
+      { "team": "sevilla-1890", "from": 1986, "to": 1987 },
+      { "teamName": "Colchester United", "from": 1989, "to": 1989 }
+    ],
+    "honours": [
+      { "team": "rangers-f-c-1872", "competition": "Scottish Cup", "season": "1972/73" },
+      { "team": "rangers-f-c-1872", "competition": "List of Scottish football champions", "season": "1974/75" },
+      { "team": "rangers-f-c-1872", "competition": "List of Scottish football champions", "season": "1975/76" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Cup", "season": "1975/76" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish League Cup", "season": "1975/76" },
+      { "team": "rangers-f-c-1872", "competition": "List of Scottish football champions", "season": "1977/78" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Cup", "season": "1977/78" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish League Cup", "season": "1977/78" },
+      { "team": "leicester-1884", "competition": "Football League Second Division", "season": "1979/80" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish League Cup", "season": "1983/84" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish League Cup", "season": "1984/85" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1747661" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jock_Wallace_Jr." }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Gary Lineker, who played under Wallace at Leicester City, is quoted as saying \"[he] pinned me against the dressing room wall at half-time and called me a lazy English this and that.",
+            "source": "https://en.wikipedia.org/wiki/Jock_Wallace_Jr."
+          }
+        ],
+        "id": 271,
+        "sources": [
+          { "reference": "Q1747661", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jock_Wallace_Jr.", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Scottish league titles and cups with Rangers, and secured promotion with Leicester City, marking a long top-division career with national honors."
+      },
+      "dnaCode": "WAA",
+      "id": 11176
+    }
+  }
+}

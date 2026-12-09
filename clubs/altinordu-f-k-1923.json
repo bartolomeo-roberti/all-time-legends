@@ -1,0 +1,50 @@
+{
+  "name": "Altınordu F.K.",
+  "fullName": "Altınordu Futbol Kulübü",
+  "shortName": "AFK",
+  "country": "TUR",
+  "founded": "1923",
+  "colours": { "primary": "#dc3a2c", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-saltire", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0b0f3e",
+        "pattern": "plain",
+        "trim": "#e80000",
+        "shorts": "#0b0f3e",
+        "socks": "#0b0f3e",
+        "description": "navy, red trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#e4050b",
+        "pattern": "plain",
+        "trim": "#dd0000",
+        "shorts": "#dd0000",
+        "socks": "#dd0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Smyrna Ephesia",
+      "cloneShortName": "EPA",
+      "fictionalId": 1485,
+      "foundedSource": "https://www.wikidata.org/wiki/Q447191",
+      "id": 2377,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alt%C4%B1nordu_F.K.&oldid=1373200698",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alt%C4%B1nordu_F.K.&oldid=1373200698",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Smyrna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

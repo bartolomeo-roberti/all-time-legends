@@ -1,0 +1,50 @@
+{
+  "name": "CF Fuenlabrada",
+  "fullName": "Club de Fútbol Fuenlabrada",
+  "shortName": "CFF",
+  "country": "ESP",
+  "founded": "1975",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0033ff",
+        "pattern": "plain",
+        "trim": "#0033ff",
+        "shorts": "#0033ff",
+        "socks": "#0033ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ff7000",
+        "pattern": "plain",
+        "trim": "#ff7000",
+        "shorts": "#ff7000",
+        "socks": "#ff7000",
+        "description": "orange; orange shorts, orange socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Fons Laborata Fervidus",
+      "cloneShortName": "FEV",
+      "fictionalId": 620,
+      "foundedSource": "https://www.wikidata.org/wiki/Q108708",
+      "id": 944,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CF_Fuenlabrada&oldid=1383575606",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CF_Fuenlabrada&oldid=1383575606",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Fons Laborata",
+      "latinCitySource": "la-label"
+    }
+  }
+}

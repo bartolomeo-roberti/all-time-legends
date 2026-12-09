@@ -1,0 +1,49 @@
+{
+  "name": "Sevilla Atlético",
+  "shortName": "SVL",
+  "country": "ESP",
+  "founded": "1958",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fefefe",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#fe0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hispalis Betica",
+      "cloneShortName": "BET",
+      "fictionalId": 357,
+      "foundedSource": "https://www.wikidata.org/wiki/Q950835",
+      "id": 563,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sevilla_Atl%C3%A9tico&oldid=1381855747",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sevilla_Atl%C3%A9tico&oldid=1381855747",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hispalis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

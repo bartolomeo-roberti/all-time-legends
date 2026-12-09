@@ -1,0 +1,51 @@
+{
+  "name": "Miramar Misiones",
+  "shortName": "MIR",
+  "country": "URU",
+  "founded": "1980",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "porta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red and black vertical stripes, white trim; white shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mons Videi Collium",
+      "cloneShortName": "COL",
+      "fictionalId": 661,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1024474",
+      "id": 1005,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Miramar_Misiones&oldid=1332925300",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Miramar_Misiones&oldid=1332925300",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mons Videi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

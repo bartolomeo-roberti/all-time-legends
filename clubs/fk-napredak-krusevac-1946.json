@@ -1,0 +1,53 @@
+{
+  "name": "FK Napredak Kruševac",
+  "fullName": "Fudbalski Klub Napredak Kruševac",
+  "shortName": "NPR",
+  "country": "SRB",
+  "founded": "1946",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff1010",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#2ea8f1",
+        "pattern": "plain",
+        "trim": "#000044",
+        "shorts": "#000000",
+        "socks": "#1e90ff",
+        "description": "turquoise, navy trim; black shorts, turquoise socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serbian First League", "season": "2015/16" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Crusevacum Ferri",
+      "cloneShortName": "CUE",
+      "fictionalId": 1114,
+      "foundedSource": "https://www.wikidata.org/wiki/Q843210",
+      "id": 1983,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Napredak_Kru%C5%A1evac&oldid=1373211365",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Napredak_Kru%C5%A1evac&oldid=1373211365",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Crusevacum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Takabayashi", "given": "Takashi", "family": "Takabayashi", "full": "Takashi Takabayashi" },
+  "born": "1931",
+  "nationality": "JPN",
+  "appearance": {
+    "height": 175,
+    "build": "athletic",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Takabayashi had a compact, well-conditioned physique, typical of a box-to-box midfielder. He moved with a purposeful stride, always appearing ready to contribute at both ends of the pitch."
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CAM", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1957,
+    "mainClub": "tanabe-mitsubishi-pharma-sc-1927",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 250,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "A versatile box-to-box midfielder with a tireless work ethic and tactical intelligence. He contributes defensively with grit and offensively with good passing range, consistently delivering strong performances.",
+    "careerSummary": "Emerged as a promising midfielder for Tanabe Mitsubishi Pharma SC, contributing with defensive grit and creative passing. He became a vital component in their midfield, consistently delivering strong performances throughout his peak years.",
+    "career": [
+      { "season": "1954", "club": "tanabe-mitsubishi-pharma-sc-1927" }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 1954, "to": 1954, "caps": 3, "goals": 2 },
+      { "team": "JPN", "from": 1955, "to": 1955, "caps": 5, "goals": 0 },
+      { "team": "JPN", "from": 1956, "to": 1956, "caps": 0, "goals": 0 },
+      { "team": "JPN", "from": 1957, "to": 1957, "caps": 0, "goals": 0 },
+      { "team": "JPN", "from": 1958, "to": 1958, "caps": 1, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2522294" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TBY",
+      "hairText": "Dark, short, neatly cut",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 2456,
+      "player": {
+        "careerSources": ["period"],
+        "confidence": "high",
+        "national": [
+          { "apps": 9, "from": 1954, "goals": 2, "rows": 5, "team": "Japan", "to": 1958 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "tanabe-mitsubishi-pharma-sc-1927", "from": 1954 }
+        ]
+      }
+    }
+  }
+}

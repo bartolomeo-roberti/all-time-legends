@@ -1,0 +1,50 @@
+{
+  "name": "Leyton Orient F.C.",
+  "fullName": "Leyton Orient Football Club",
+  "shortName": "LOF",
+  "country": "ENG",
+  "founded": "1881",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Viatorum",
+      "cloneShortName": "VIU",
+      "fictionalId": 790,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19595",
+      "id": 1197,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Leyton_Orient_F.C.&oldid=1384266033",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Leyton_Orient_F.C.&oldid=1384266033",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

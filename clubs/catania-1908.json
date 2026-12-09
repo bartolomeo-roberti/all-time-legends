@@ -1,0 +1,58 @@
+{
+  "name": "Catania",
+  "fullName": "Calcio Catania",
+  "shortName": "CAT",
+  "country": "ITA",
+  "founded": "1908",
+  "colours": { "primary": "#dc3a2c", "secondary": "#7fbcdc" },
+  "crest": { "partition": "quarterly", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#0059ff",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and blue vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#2238ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1953/54" },
+    { "competition": "Serie C1", "season": "2009" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2018" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Catana Nitida",
+      "cloneShortName": "CAT",
+      "fictionalId": 182,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2018",
+      "id": 326,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Catania_FC&oldid=1383926847",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Catania_FC&oldid=1383926847",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Catana",
+      "latinCitySource": "la-label"
+    }
+  }
+}

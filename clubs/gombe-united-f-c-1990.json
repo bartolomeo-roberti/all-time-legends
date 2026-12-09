@@ -1,0 +1,50 @@
+{
+  "name": "Gombe United F.C.",
+  "fullName": "Gombe United Football Club",
+  "shortName": "GUF",
+  "country": "NGA",
+  "founded": "1990",
+  "colours": { "primary": "#ecc42a", "secondary": "#8054c0" },
+  "crest": { "partition": "plain", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#fff000",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gomba Fertilis",
+      "cloneShortName": "GOM",
+      "fictionalId": 706,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2426352",
+      "id": 1065,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gombe_United_F.C.&oldid=1369222387",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gombe_United_F.C.&oldid=1369222387",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gomba",
+      "latinCitySource": "latinized"
+    }
+  }
+}

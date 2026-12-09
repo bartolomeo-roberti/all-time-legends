@@ -1,0 +1,153 @@
+{
+  "name": { "known": "Kalocsay", "given": "Géza", "family": "Kalocsay", "full": "Géza Kalocsay" },
+  "born": "1913",
+  "nationality": "HUN",
+  "appearance": { "height": 177, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1939,
+    "mainClub": "olympique-lillois-1902",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CFW known for his clever movement and opportunistic goalscoring; a 1930s poacher.",
+    "careerSummary": "Emerged at Újpest; peak as Hungary's star forward (1930s); faded post-WWII after political turmoil disrupted his career.",
+    "career": [
+      { "season": "1932/33", "club": "ac-sparta-prague-1893" },
+      { "season": "1933/34", "club": "ac-sparta-prague-1893" },
+      { "season": "1934/35", "club": "ac-sparta-prague-1893" },
+      { "season": "1935/36", "club": "ac-sparta-prague-1893" },
+      { "season": "1936/37", "club": "ac-sparta-prague-1893" },
+      { "season": "1937/38", "club": "olympique-lillois-1902" },
+      { "season": "1938/39", "club": "olympique-lillois-1902" },
+      { "season": "1939/40", "club": "honved-1909" },
+      { "season": "1940/41", "club": "ferencvarosi-tc-1899", "apps": 17, "goals": 8 },
+      { "season": "1941/42", "club": "ujpest-1885" },
+      { "season": "1942/43", "club": "ujpest-1885" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1933, "to": 1933 },
+      { "team": "TCH", "from": 1934, "to": 1934 },
+      { "team": "TCH", "from": 1935, "to": 1935 },
+      { "team": "HUN", "from": 1940, "to": 1940 }
+    ],
+    "honours": [
+      { "team": "ferencvarosi-tc-1899", "competition": "Nemzeti Bajnokság I", "season": "1941" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1059277" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "KOY",
+      "id": 5325,
+      "lookPhotoDate": "1940",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:G%C3%A9za_Kalocsay.webp",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 3, "from": 1933, "goals": 0, "rows": 3, "team": "Czechoslovakia", "to": 1935 },
+          { "apps": 2, "from": 1940, "goals": 0, "rows": 1, "team": "Hungary", "to": 1940 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "ac-sparta-prague-1893", "from": 1932, "to": 1937 },
+          { "club": "olympique-lillois-1902", "from": 1937, "to": 1939 },
+          { "club": "honved-1909", "from": 1939, "to": 1940 },
+          { "apps": 17, "club": "ferencvarosi-tc-1899", "from": 1940, "goals": 9, "to": 1941 },
+          { "club": "ujpest-1885", "from": 1941, "to": 1943 },
+          { "club": "lille-osc-1944" },
+          { "club": "fc-hoverla-uzhhorod-1946" }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "LA Galaxy",
+  "fullName": "Los Angeles Galaxy",
+  "shortName": "LAG",
+  "country": "USA",
+  "founded": "1995",
+  "colours": { "primary": "#efe6d4", "secondary": "#2e3d7a" },
+  "crest": { "partition": "plain", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#00003f",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#2b2b4e",
+        "pattern": "plain",
+        "trim": "#4e4b91",
+        "shorts": "#2a2a4e",
+        "socks": "#2a2a4e",
+        "description": "navy, purple trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Western Conference (MLS)", "season": "1996" },
+    { "competition": "Supporters' Shield", "season": "1998" },
+    { "competition": "Western Conference (MLS)", "season": "1998" },
+    { "competition": "Western Conference (MLS)", "season": "1999" },
+    { "competition": "CONCACAF Champions Cup", "season": "2000" },
+    { "competition": "U.S. Open Cup", "season": "2001" },
+    { "competition": "Western Conference (MLS)", "season": "2001" },
+    { "competition": "MLS Cup", "season": "2002" },
+    { "competition": "Supporters' Shield", "season": "2002" },
+    { "competition": "Western Conference (MLS)", "season": "2002" },
+    { "competition": "MLS Cup", "season": "2005" },
+    { "competition": "U.S. Open Cup", "season": "2005" },
+    { "competition": "Western Conference (MLS)", "season": "2005" },
+    { "competition": "Western Conference (MLS)", "season": "2009" },
+    { "competition": "Supporters' Shield", "season": "2010" },
+    { "competition": "Western Conference (MLS)", "season": "2010" },
+    { "competition": "MLS Cup", "season": "2011" },
+    { "competition": "Supporters' Shield", "season": "2011" },
+    { "competition": "Western Conference (MLS)", "season": "2011" },
+    { "competition": "MLS Cup", "season": "2012" },
+    { "competition": "Western Conference (MLS)", "season": "2012" },
+    { "competition": "GFF Gulf Club Champions League", "season": "2012/13" },
+    { "competition": "MLS Cup", "season": "2014" },
+    { "competition": "Western Conference (MLS)", "season": "2014" },
+    { "competition": "MLS Cup", "season": "2024" },
+    { "competition": "Western Conference (MLS)", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q204357" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Angelopolis Luminosa",
+      "cloneShortName": "ANG",
+      "fictionalId": 288,
+      "foundedSource": "https://www.wikidata.org/wiki/Q204357",
+      "id": 462,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=LA_Galaxy&oldid=1384436828",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=LA_Galaxy&oldid=1384436828",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Angelopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

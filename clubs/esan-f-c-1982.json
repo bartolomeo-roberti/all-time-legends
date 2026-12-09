@@ -1,0 +1,49 @@
+{
+  "name": "Esan F.C.",
+  "shortName": "ESA",
+  "country": "NGA",
+  "founded": "1982",
+  "colours": { "primary": "#8054c0", "secondary": "#ec7820" },
+  "crest": { "partition": "plain", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fff000",
+        "pattern": "plain",
+        "trim": "#fff000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Uromium Felix",
+      "cloneShortName": "URO",
+      "fictionalId": 1545,
+      "foundedSource": "https://www.wikidata.org/wiki/Q291088",
+      "id": 2443,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Esan_FC&oldid=161448825",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Esan_FC&oldid=161448825",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Uromium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

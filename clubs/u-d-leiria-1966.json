@@ -1,0 +1,53 @@
+{
+  "name": "U.D. Leiria",
+  "fullName": "União Desportiva de Leiria",
+  "shortName": "LEA",
+  "country": "POR",
+  "founded": "1966",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#890000",
+        "pattern": "plain",
+        "trim": "#890000",
+        "shorts": "#890000",
+        "socks": "#890000",
+        "description": "dark red; dark red shorts, dark red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q211401" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Leiria Lapidea",
+      "cloneShortName": "LEI",
+      "fictionalId": 704,
+      "foundedSource": "https://www.wikidata.org/wiki/Q211401",
+      "id": 1063,
+      "kits": {
+        "away": {
+          "source": "https://pt.wikipedia.org/w/index.php?title=Uni%C3%A3o_Desportiva_de_Leiria&oldid=73173947",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://pt.wikipedia.org/w/index.php?title=Uni%C3%A3o_Desportiva_de_Leiria&oldid=73173947",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Leiria",
+      "latinCitySource": "latinized"
+    }
+  }
+}

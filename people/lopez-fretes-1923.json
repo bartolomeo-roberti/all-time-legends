@@ -1,0 +1,155 @@
+{
+  "name": { "known": "López Fretes", "given": "César", "family": "López Fretes", "full": "César López Fretes" },
+  "born": "1923",
+  "nationality": "PAR",
+  "appearance": {
+    "height": 171,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1950,
+    "mainClub": "olimpia-1902",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "CFW known for his aerial ability and poaching instincts; a reliable goal scorer in Paraguay's mid-20th-century football.",
+    "careerSummary": "Emerged at Sol de América; peak at Olimpia (1940s); Copa América 1947 winner.",
+    "career": [
+      { "season": "1941", "clubName": "Atlántida" },
+      { "season": "1942", "clubName": "Atlántida" },
+      { "season": "1943", "clubName": "Atlántida" },
+      { "season": "1944", "clubName": "Atlántida" },
+      { "season": "1945", "clubName": "Atlántida" },
+      { "season": "1945", "club": "olimpia-1902" },
+      { "season": "1946", "club": "olimpia-1902" },
+      { "season": "1947", "club": "olimpia-1902" },
+      { "season": "1948", "club": "olimpia-1902" },
+      { "season": "1949", "club": "olimpia-1902" },
+      { "season": "1950", "club": "deportivo-pereira-1944" },
+      { "season": "1951", "club": "deportivo-pereira-1944" },
+      { "season": "1952", "club": "deportivo-pereira-1944" },
+      { "season": "1953", "club": "olimpia-1902" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1947, "to": 1947 },
+      { "team": "PAR", "from": 1948, "to": 1948 },
+      { "team": "PAR", "from": 1949, "to": 1949 },
+      { "team": "PAR", "from": 1950, "to": 1950 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2481219" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "CEF",
+      "id": 6658,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 18, "from": 1947, "goals": 4, "rows": 4, "team": "Paraguay", "to": 1950 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 14, "club": "deportivo-pereira-1944", "from": 1951, "goals": 4, "to": 1951 },
+          { "club": "olimpia-1902" },
+          { "clubName": "Atlántida Sport Club" }
+        ]
+      }
+    }
+  }
+}

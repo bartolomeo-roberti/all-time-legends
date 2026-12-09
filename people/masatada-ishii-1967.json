@@ -1,0 +1,57 @@
+{
+  "name": { "known": "Masatada Ishii", "given": "Masatada", "family": "Ishii" },
+  "born": "1967",
+  "nationality": "JPN",
+  "coach": {
+    "stature": 118,
+    "characteristics": { "width": 1, "pressing": 5 },
+    "spells": [
+      { "team": "kashima-antlers-1947", "from": 2002, "to": 2012 },
+      { "team": "kashima-antlers-1947", "from": 2015, "to": 2017 },
+      { "team": "rb-omiya-ardija-1969", "from": 2017, "to": 2019 },
+      { "teamName": "Samut Prakan City", "from": 2019, "to": 2021 },
+      { "teamName": "Buriram United", "from": 2021, "to": 2023 },
+      { "teamName": "Thailand (technical director)", "from": 2023, "to": 2023 },
+      { "teamName": "Thailand U23 (advisor)", "from": 2023, "to": 2025 },
+      { "team": "THA", "from": 2023, "to": 2025 },
+      { "teamName": "BG Pathum United", "from": 2025, "to": 2026 }
+    ],
+    "honours": [
+      { "team": "kashima-antlers-1947", "competition": "J.League Cup", "season": "2015" },
+      { "team": "kashima-antlers-1947", "competition": "Emperor's Cup", "season": "2016" },
+      { "team": "kashima-antlers-1947", "competition": "J1 League", "season": "2016" },
+      { "team": "kashima-antlers-1947", "competition": "Japanese Super Cup", "season": "2017" },
+      { "team": "THA", "competition": "King's Cup (Thailand)", "season": "2024" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q248286" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Masatada_Ishii" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "width",
+            "quote": "Based on 4-4-2 formation, it is characterized by aggressive tactics that use high press and short counter to break through the center.",
+            "source": "https://en.wikipedia.org/wiki/Masatada_Ishii"
+          },
+          {
+            "kind": "pressing",
+            "quote": "Based on 4-4-2 formation, it is characterized by aggressive tactics that use high press and short counter to break through the center.",
+            "source": "https://en.wikipedia.org/wiki/Masatada_Ishii"
+          }
+        ],
+        "id": 351,
+        "sources": [
+          { "reference": "Q248286", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Masatada_Ishii", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple domestic titles in Japan and Thailand, including the J1 League and Thai League 1, but lacks sustained success at the highest continental or international level."
+      },
+      "dnaCode": "III",
+      "id": 11229
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "GKS 1962 Jastrzębie",
+  "fullName": "Górniczy Klub Sportowy 1962 Jastrzębie",
+  "shortName": "JAS",
+  "country": "POL",
+  "founded": "1961",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#007800",
+        "shorts": "#000000",
+        "socks": "#ffff00",
+        "description": "green, dark green trim; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iastrzebiezdroium Salinarum",
+      "cloneShortName": "IAS",
+      "fictionalId": 1502,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2490918",
+      "id": 2394,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=GKS_Jastrz%C4%99bie&oldid=1362705062",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=GKS_Jastrz%C4%99bie&oldid=1362705062",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iastrzebiezdroium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

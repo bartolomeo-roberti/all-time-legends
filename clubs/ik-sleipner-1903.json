@@ -1,0 +1,54 @@
+{
+  "name": "IK Sleipner",
+  "fullName": "Idrottsklubben Sleipner",
+  "shortName": "SLE",
+  "country": "SWE",
+  "founded": "1903",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#003399",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#003399",
+        "shorts": "#003399",
+        "socks": "#003399",
+        "description": "royal blue and white vertical stripes; royal blue shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Allsvenskan", "season": "1937/38" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Norcopia Textorum",
+      "cloneShortName": "NOR",
+      "fictionalId": 652,
+      "foundedSource": "https://www.wikidata.org/wiki/Q772310",
+      "id": 991,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IK_Sleipner&oldid=1384325926",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IK_Sleipner&oldid=1384325926",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Norcopia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

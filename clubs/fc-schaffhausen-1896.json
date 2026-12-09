@@ -1,0 +1,50 @@
+{
+  "name": "FC Schaffhausen",
+  "fullName": "Football Club Schaffhausen",
+  "shortName": "SCN",
+  "country": "SUI",
+  "founded": "1896",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#fff800",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f6f6f6",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Scafusa Rupestris",
+      "cloneShortName": "RUS",
+      "fictionalId": 1496,
+      "foundedSource": "https://www.wikidata.org/wiki/Q172247",
+      "id": 2388,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Schaffhausen&oldid=1381154260",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Schaffhausen&oldid=1381154260",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Scafusa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

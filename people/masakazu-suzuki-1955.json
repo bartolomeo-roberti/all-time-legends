@@ -1,0 +1,33 @@
+{
+  "name": { "known": "Masakazu Suzuki", "given": "Masakazu", "family": "Suzuki" },
+  "born": "1955",
+  "nationality": "JPN",
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "teamName": "Júbilo Iwata", "from": 2000, "to": 2002 },
+      { "teamName": "Júbilo Iwata", "from": 2004, "to": 2004 },
+      { "teamName": "Japan U-20", "from": 2013, "to": 2014 },
+      { "team": "albirex-niigata-1955", "from": 2018, "to": 2018 },
+      { "teamName": "Júbilo Iwata", "from": 2020, "to": 2021 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3303129" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Masakazu_Suzuki" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 443,
+        "sources": [
+          { "reference": "Q3303129", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Masakazu_Suzuki", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the J1 League in 2002 with Júbilo Iwata but had a limited top-division career as a head coach."
+      },
+      "dnaCode": "UZK",
+      "id": 11287
+    }
+  }
+}

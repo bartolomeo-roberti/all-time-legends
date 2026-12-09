@@ -1,0 +1,50 @@
+{
+  "name": "Centro Iqueño",
+  "fullName": "Club Centro Deportivo Iqueño",
+  "shortName": "CEI",
+  "country": "PER",
+  "founded": "1935",
+  "colours": { "primary": "#ecc42a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black; white shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lima Nebulosa",
+      "cloneShortName": "NBL",
+      "fictionalId": 304,
+      "foundedSource": "https://www.wikidata.org/wiki/Q957166",
+      "id": 484,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Centro_Ique%C3%B1o&oldid=1357877103",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Centro_Ique%C3%B1o&oldid=1357877103",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lima",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Eduard Kainberger", "given": "Eduard", "family": "Kainberger", "full": "Eduard Kainberger" },
+  "born": "1911",
+  "nationality": "AUT",
+  "appearance": {
+    "height": 182,
+    "build": "strong",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Known as a commanding captain who led from the back; organised his defence vocally and was a dominant presence in his penalty area."
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1936,
+    "mainClub": "salzburger-ak-1914-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 7,
+        "heading": 99,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 194,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 137,
+        "offTheBall": 61,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 232,
+        "parrying": 213,
+        "aerialCommand": 232,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 118,
+        "sweeping": 118,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 61,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 118,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "playingStyle": "Commanding Austrian goalkeeper and captain who directed his defence with vocal authority. Named skipper of the Austrian Olympic side at the 1936 Berlin Games, he played all four matches with assured handling, strong aerial presence and the calm of a seasoned leader.",
+    "careerSummary": "Eduard 'Edi' Kainberger was a respected Austrian goalkeeper who reached the pinnacle of his career as captain and first-choice goalkeeper of the Austrian Olympic team at the 1936 Berlin Olympics. He guided Austria to the silver medal, playing all four matches of the tournament wi",
+    "career": [
+      { "season": "1935/36", "club": "salzburger-ak-1914-1914" },
+      { "season": "1936/37", "club": "salzburger-ak-1914-1914" }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 1936, "to": 1936, "caps": 4, "goals": 0, "conceded": 8 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q26306" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "KNB",
+      "hairText": "dark, short, neatly combed",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 319,
+      "player": {
+        "careerSources": ["period", "period"],
+        "confidence": "medium",
+        "national": [
+          { "apps": 4, "from": 1936, "goals": 8, "rows": 1, "team": "Austria", "to": 1936 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "salzburger-ak-1914-1914", "from": 1935, "to": 1937 }
+        ]
+      }
+    }
+  }
+}

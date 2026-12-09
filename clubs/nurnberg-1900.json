@@ -1,0 +1,61 @@
+{
+  "name": "Nürnberg",
+  "fullName": "1. Fußball-Club Nürnberg",
+  "shortName": "NUR",
+  "country": "GER",
+  "founded": "1900",
+  "colours": { "primary": "#88282e", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#bf0000",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#000000",
+        "socks": "#c70205",
+        "description": "red, white trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#191919",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Bundesliga", "season": "1967/68" },
+    { "competition": "2. Bundesliga", "season": "1979/80" },
+    { "competition": "2. Bundesliga", "season": "2000/01" },
+    { "competition": "2. Bundesliga", "season": "2003/04" },
+    { "competition": "DFB-Pokal", "season": "2006/07" },
+    { "competition": "Oberliga Westfalen", "season": "2016" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q15786" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Norimberga Castrensis",
+      "cloneShortName": "NRM",
+      "fictionalId": 44,
+      "foundedSource": "https://www.wikidata.org/wiki/Q15786",
+      "id": 91,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FC_N%C3%BCrnberg&oldid=1383890003",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FC_N%C3%BCrnberg&oldid=1383890003",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Norimberga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

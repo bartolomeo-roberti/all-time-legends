@@ -1,0 +1,58 @@
+{
+  "name": "Haras El-Hodood SC",
+  "fullName": "Haras El-Hodood Sporting Club",
+  "shortName": "HEH",
+  "country": "EGY",
+  "founded": "1932",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#d2021d",
+        "pattern": "plain",
+        "trim": "#5b5b5b",
+        "shorts": "#d2021d",
+        "socks": "#d2021d",
+        "description": "red, dark grey trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#666666",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, dark grey trim; black shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Egypt Cup", "season": "2009" },
+    { "competition": "Egypt Cup", "season": "2010" },
+    { "competition": "Egyptian Super Cup", "season": "2010/11" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2274220" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alexandria Pharica",
+      "cloneShortName": "PHR",
+      "fictionalId": 690,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2274220",
+      "id": 1045,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Haras_El_Hodoud_SC&oldid=1366244320",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Haras_El_Hodoud_SC&oldid=1366244320",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alexandria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "FC Winterthur",
+  "shortName": "WIN",
+  "country": "SUI",
+  "founded": "1896",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red and white hoops, white trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#464753",
+        "pattern": "hoops",
+        "patternColour": "#000000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark grey and black hoops, red trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vitudurum Silvarum",
+      "cloneShortName": "VTD",
+      "fictionalId": 1047,
+      "foundedSource": "https://www.wikidata.org/wiki/Q201969",
+      "id": 1912,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Winterthur&oldid=1377242123",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Winterthur&oldid=1377242123",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vitudurum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

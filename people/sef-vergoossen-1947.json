@@ -1,0 +1,44 @@
+{
+  "name": { "known": "Sef Vergoossen", "given": "Sef", "family": "Vergoossen" },
+  "born": "1947",
+  "nationality": "NED",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "VVV-Venlo", "from": 1978, "to": 1989 },
+      { "team": "mvv-maastricht-1902", "from": 1989, "to": 1998 },
+      { "team": "roda-jc-kerkrade-1962", "from": 1998, "to": 2001 },
+      { "team": "k-r-c-genk-1923", "from": 2001, "to": 2004 },
+      { "team": "al-jazira-club-1974", "from": 2004, "to": 2005 },
+      { "teamName": "Nagoya Grampus Eight", "from": 2006, "to": 2007 },
+      { "team": "psv-eindhoven-1913", "from": 2008, "to": 2008 }
+    ],
+    "honours": [
+      { "team": "roda-jc-kerkrade-1962", "competition": "KNVB Cup", "season": "1999/00" },
+      { "team": "k-r-c-genk-1923", "competition": "Belgian Pro League", "season": "2001/02" },
+      { "team": "k-r-c-genk-1923", "competition": "Jules Pappaert Cup", "season": "2002" },
+      { "team": "psv-eindhoven-1913", "competition": "Eredivisie", "season": "2007/08" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q165914" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Sef_Vergoossen" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 260,
+        "sources": [
+          { "reference": "Q165914", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Sef_Vergoossen", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a national title (Eredivisie with PSV Eindhoven) and other honours (KNVB Cup with Roda JC, Belgian First Division and Jules Pappaert Cup with Genk)."
+      },
+      "dnaCode": "VOO",
+      "id": 11167,
+      "lookPhotoDate": "2008-04-20",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Sef_Vergoossen.jpg"
+    }
+  }
+}

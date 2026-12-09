@@ -1,0 +1,61 @@
+{
+  "name": "Ascoli Calcio 1898 FC",
+  "fullName": "Ascoli Calcio 1898 Football Club",
+  "shortName": "ASC",
+  "country": "ITA",
+  "founded": "1898",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie C", "season": "1971/72" },
+    { "competition": "Serie B", "season": "1985/86" },
+    { "competition": "Mitropa Cup", "season": "1986/87" },
+    { "competition": "Serie C1", "season": "2001/02" },
+    { "competition": "Supercoppa di Serie C", "season": "2001/02" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q6630" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Asculum Picenum Fulminis",
+      "cloneShortName": "FMN",
+      "fictionalId": 763,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6630",
+      "id": 1151,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ascoli_Calcio_1898_FC&oldid=1380609213",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ascoli_Calcio_1898_FC&oldid=1380609213",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Asculum Picenum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

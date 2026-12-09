@@ -1,0 +1,58 @@
+{
+  "name": "Notts County F.C.",
+  "fullName": "Notts County Football Club",
+  "shortName": "NOT",
+  "country": "ENG",
+  "founded": "1862",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and white vertical stripes, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#00924f",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#007540",
+        "socks": "#ffffff",
+        "description": "green, white trim; green shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL Championship play-offs", "season": "1991" },
+    { "competition": "EFL League Two", "season": "2009/10" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19598" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nottinghamia Venatica",
+      "cloneShortName": "NOT",
+      "fictionalId": 1687,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19598",
+      "id": 2589,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Notts_County_F.C.&oldid=1382370265",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Notts_County_F.C.&oldid=1382370265",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nottinghamia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

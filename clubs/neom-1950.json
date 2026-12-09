@@ -1,0 +1,55 @@
+{
+  "name": "Neom",
+  "shortName": "NEO",
+  "country": "KSA",
+  "founded": "1950",
+  "colours": { "primary": "#ecc42a", "secondary": "#2e3d7a" },
+  "crest": { "partition": "plain", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Saudi First Division League", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q12247491" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Neomum Solis",
+      "cloneShortName": "NMM",
+      "fictionalId": 927,
+      "foundedSource": "https://www.wikidata.org/wiki/Q12247491",
+      "id": 1744,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Neom_SC&oldid=1382312478",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Neom_SC&oldid=1382312478",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Neomum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

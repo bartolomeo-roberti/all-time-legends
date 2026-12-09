@@ -1,0 +1,49 @@
+{
+  "name": "AS 23 Sofia",
+  "shortName": "SOA",
+  "country": "BUL",
+  "founded": "1923",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black; white shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Serdica Aquarum",
+      "cloneShortName": "AQM",
+      "fictionalId": 1167,
+      "foundedSource": "https://www.wikidata.org/wiki/Q4654441",
+      "id": 2040,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OSK_AS-23&oldid=1376472506",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OSK_AS-23&oldid=1376472506",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Serdica",
+      "latinCitySource": "la-label"
+    }
+  }
+}

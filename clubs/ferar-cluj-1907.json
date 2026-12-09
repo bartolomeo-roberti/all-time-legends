@@ -1,0 +1,39 @@
+{
+  "name": "Ferar Cluj",
+  "fullName": "Fotbal Club Ferar Cluj",
+  "shortName": "FEC",
+  "country": "ROU",
+  "founded": "1907",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and white vertical stripes, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Claudiopolis Dardanorum",
+      "cloneShortName": "DRD",
+      "fictionalId": 1597,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1404988",
+      "id": 2495,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ferar_Cluj&oldid=1371229664",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Claudiopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

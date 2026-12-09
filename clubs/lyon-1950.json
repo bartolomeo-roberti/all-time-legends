@@ -1,0 +1,76 @@
+{
+  "name": "Lyon",
+  "fullName": "Olympique Lyonnais",
+  "shortName": "LYO",
+  "country": "FRA",
+  "founded": "1950",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000f3",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#f45764",
+        "pattern": "plain",
+        "trim": "#8c2848",
+        "shorts": "#8c2b4c",
+        "socks": "#f35764",
+        "description": "magenta, claret trim; claret shorts, magenta socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coupe de France", "season": "1972/73" },
+    { "competition": "Trophée des Champions", "season": "1973/74" },
+    { "competition": "UEFA Intertoto Cup", "season": "1997" },
+    { "competition": "Coupe de la Ligue", "season": "2000/01" },
+    { "competition": "Ligue 1", "season": "2001/02" },
+    { "competition": "Ligue 1", "season": "2002/03" },
+    { "competition": "Trophée des Champions", "season": "2002/03" },
+    { "competition": "Ligue 1", "season": "2003/04" },
+    { "competition": "Trophée des Champions", "season": "2003/04" },
+    { "competition": "Ligue 1", "season": "2004/05" },
+    { "competition": "Trophée des Champions", "season": "2004/05" },
+    { "competition": "Ligue 1", "season": "2005/06" },
+    { "competition": "Trophée des Champions", "season": "2005/06" },
+    { "competition": "Ligue 1", "season": "2006/07" },
+    { "competition": "Trophée des Champions", "season": "2006/07" },
+    { "competition": "Coupe de France", "season": "2007/08" },
+    { "competition": "Ligue 1", "season": "2007/08" },
+    { "competition": "Trophée des Champions", "season": "2007/08" },
+    { "competition": "Coupe de France", "season": "2011/12" },
+    { "competition": "Trophée des Champions", "season": "2012/13" },
+    { "competition": "Coupe Gambardella", "season": "2022" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q704" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lugdunum Confluentis",
+      "cloneShortName": "COS",
+      "fictionalId": 168,
+      "foundedSource": "https://www.wikidata.org/wiki/Q704",
+      "id": 306,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympique_Lyonnais&oldid=1384701124",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympique_Lyonnais&oldid=1384701124",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lugdunum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

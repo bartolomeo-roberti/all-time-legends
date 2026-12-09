@@ -1,0 +1,54 @@
+{
+  "name": "Lommel SK",
+  "fullName": "Lommel Sportkring",
+  "shortName": "LOM",
+  "country": "BEL",
+  "founded": "2003",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "aper" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#009150",
+        "pattern": "stripes",
+        "patternColour": "#7ac6a4",
+        "trim": "#008047",
+        "shorts": "#ffffff",
+        "socks": "#009150",
+        "description": "green and sky blue vertical stripes; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#009150",
+        "shorts": "#009150",
+        "socks": "#ffffff",
+        "description": "white, green trim; green shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1668203" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lommelum Arenosum",
+      "cloneShortName": "LMM",
+      "fictionalId": 1503,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1668203",
+      "id": 2395,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lommel_SK&oldid=1378018911",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lommel_SK&oldid=1378018911",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lommelum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

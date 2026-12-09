@@ -1,0 +1,54 @@
+{
+  "name": { "known": "Jim McLean", "given": "Jim", "family": "McLean" },
+  "born": "1937",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 137,
+    "characteristics": { "pressing": 4 },
+    "spells": [
+      { "team": "dundee-united-f-c-1909", "from": 1971, "to": 1993 }
+    ],
+    "honours": [
+      { "team": "dundee-united-f-c-1909", "competition": "Forfarshire Cup", "season": "1971/72" },
+      { "team": "dundee-united-f-c-1909", "competition": "Forfarshire Cup", "season": "1974/75" },
+      { "team": "dundee-united-f-c-1909", "competition": "Forfarshire Cup", "season": "1975/76" },
+      { "team": "dundee-united-f-c-1909", "competition": "Forfarshire Cup", "season": "1976/77" },
+      { "team": "dundee-united-f-c-1909", "competition": "Forfarshire Cup", "season": "1979/80" },
+      { "team": "dundee-united-f-c-1909", "competition": "Scottish League Cup", "season": "1979/80" },
+      { "team": "dundee-united-f-c-1909", "competition": "Scottish League Cup", "season": "1980/81" },
+      {
+        "team": "dundee-united-f-c-1909",
+        "competition": "Scottish Football League Premier Division",
+        "season": "1982/83"
+      },
+      { "team": "dundee-united-f-c-1909", "competition": "Forfarshire Cup", "season": "1984/85" },
+      { "team": "dundee-united-f-c-1909", "competition": "Forfarshire Cup", "season": "1986/87" },
+      { "team": "dundee-united-f-c-1909", "competition": "Forfarshire Cup", "season": "1987/88" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3310998" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jim_McLean" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "pressing",
+            "quote": "McLean's counter-attacking tactics paired with a pressuring style brought some memorable results in that year's European campaign.",
+            "source": "https://en.wikipedia.org/wiki/Jim_McLean"
+          }
+        ],
+        "id": 444,
+        "sources": [
+          { "reference": "Q3310998", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jim_McLean", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with Dundee United, winning the Scottish Premier Division and two Scottish League Cups, establishing himself as the club's most successful manager."
+      },
+      "dnaCode": "IML",
+      "id": 11288
+    }
+  }
+}

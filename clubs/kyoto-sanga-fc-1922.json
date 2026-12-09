@@ -1,0 +1,54 @@
+{
+  "name": "Kyoto Sanga FC",
+  "fullName": "Kyoto Sanga Football Club",
+  "shortName": "KSF",
+  "country": "JPN",
+  "founded": "1922",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#71076c",
+        "pattern": "plain",
+        "trim": "#71076c",
+        "shorts": "#211613",
+        "socks": "#433467",
+        "description": "claret; black shorts, dark grey socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "J2 League", "season": "2001" },
+    { "competition": "Emperor's Cup", "season": "2002" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Kyotum Serenum",
+      "cloneShortName": "SEM",
+      "fictionalId": 206,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1047535",
+      "id": 357,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kyoto_Sanga_FC&oldid=1383585627",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kyoto_Sanga_FC&oldid=1383585627",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Kyotum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

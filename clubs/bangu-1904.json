@@ -1,0 +1,57 @@
+{
+  "name": "Bangu",
+  "fullName": "Bangu Atlético Clube",
+  "shortName": "BAN",
+  "country": "BRA",
+  "founded": "1904",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "aper" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#f8f8f8",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and red vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f20000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white, red trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "International Soccer League", "season": "1960" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q788363" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Flumen Ianuarii Carnis",
+      "cloneShortName": "CRN",
+      "fictionalId": 29,
+      "foundedSource": "https://www.wikidata.org/wiki/Q788363",
+      "id": 69,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bangu_Atl%C3%A9tico_Clube&oldid=1358605045",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bangu_Atl%C3%A9tico_Clube&oldid=1358605045",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Flumen Ianuarii",
+      "latinCitySource": "la-label"
+    }
+  }
+}

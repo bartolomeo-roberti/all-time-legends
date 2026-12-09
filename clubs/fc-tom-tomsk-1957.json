@@ -1,0 +1,53 @@
+{
+  "name": "FC Tom Tomsk",
+  "fullName": "Football Club Tom Tomsk",
+  "shortName": "TOM",
+  "country": "RUS",
+  "founded": "1957",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008022",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green, white trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f9f9f9",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q329510" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tomium Nemorum",
+      "cloneShortName": "TMM",
+      "fictionalId": 543,
+      "foundedSource": "https://www.wikidata.org/wiki/Q329510",
+      "id": 822,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Tom_Tomsk&oldid=1364121967",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Tom_Tomsk&oldid=1364121967",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tomium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

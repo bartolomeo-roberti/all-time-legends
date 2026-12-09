@@ -1,0 +1,52 @@
+{
+  "name": "S.C. Salgueiros",
+  "shortName": "SLG",
+  "country": "POR",
+  "founded": "1911",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e20e0e",
+        "pattern": "plain",
+        "trim": "#e20e0e",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white; red shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1754163" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Portus Cale Lapidum",
+      "cloneShortName": "LPI",
+      "fictionalId": 1720,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1754163",
+      "id": 2655,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.C._Salgueiros&oldid=1375735768",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.C._Salgueiros&oldid=1375735768",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Portus Cale",
+      "latinCitySource": "la-label"
+    }
+  }
+}

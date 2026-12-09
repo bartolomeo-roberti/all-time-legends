@@ -1,0 +1,61 @@
+{
+  "name": "Charlton Athletic F.C.",
+  "fullName": "Charlton Athletic Football Club",
+  "shortName": "CHN",
+  "country": "ENG",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#1a1a60",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League First Division", "season": "1997/98" },
+    { "competition": "EFL Championship play-offs", "season": "1998" },
+    { "competition": "Football League First Division", "season": "1999/00" },
+    { "competition": "National League (division)", "season": "2005/06" },
+    { "competition": "EFL League One play-offs", "season": "2019" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19462" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Rerum",
+      "cloneShortName": "RER",
+      "fictionalId": 430,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19462",
+      "id": 667,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Charlton_Athletic_F.C.&oldid=1384640567",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts", "socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Charlton_Athletic_F.C.&oldid=1384640567",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

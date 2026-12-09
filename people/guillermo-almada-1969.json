@@ -1,0 +1,52 @@
+{
+  "name": { "known": "Guillermo Almada", "given": "Guillermo", "family": "Almada" },
+  "born": "1969",
+  "nationality": "URU",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "developing": 1 },
+    "spells": [
+      { "teamName": "Progreso", "from": 2008, "to": 2008 },
+      { "teamName": "Tacuarembó", "from": 2009, "to": 2010 },
+      { "teamName": "River Plate Montevideo", "from": 2011, "to": 2015 },
+      { "teamName": "Barcelona SC", "from": 2015, "to": 2019 },
+      { "team": "santos-laguna-1982", "from": 2019, "to": 2021 },
+      { "team": "cf-pachuca-1901", "from": 2021 },
+      { "team": "real-valladolid-1928", "from": 2025, "to": 2025 },
+      { "team": "real-oviedo-1926", "from": 2025, "to": 2026 },
+      { "team": "club-america-1916", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "cf-pachuca-1901", "competition": "Liga MX", "season": "2022" },
+      { "team": "cf-pachuca-1901", "competition": "CONCACAF Champions Cup", "season": "2024" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5888276" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Guillermo_Almada" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "developing",
+            "quote": "During his tenure, he developed a young, dynamic team with a distinct playing style that won the Apertura 2022 championship, followed by the CONCACAF Champions League.",
+            "source": "https://en.wikipedia.org/wiki/Guillermo_Almada"
+          }
+        ],
+        "id": 609,
+        "sources": [
+          { "reference": "Q5888276", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Guillermo_Almada", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a national title in Ecuador and a CONCACAF Champions Cup with Pachuca."
+      },
+      "dnaCode": "GOD",
+      "id": 11398,
+      "lookPhotoDate": "2015-06-12",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:GUILLERMO_ALMADA_(18745574775).jpg"
+    }
+  }
+}

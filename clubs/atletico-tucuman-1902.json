@@ -1,0 +1,55 @@
+{
+  "name": "Atlético Tucumán",
+  "fullName": "Club Atlético Tucumán",
+  "shortName": "ATU",
+  "country": "ARG",
+  "founded": "1902",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#7dbeff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and sky blue vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#2d3058",
+        "pattern": "stripes",
+        "patternColour": "#7bbafa",
+        "trim": "#2d3058",
+        "shorts": "#2d3058",
+        "socks": "#2d3058",
+        "description": "dark blue and sky blue vertical stripes; dark blue shorts, dark blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Torneo Argentino A", "season": "2007/08" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctus Michael Tucumanensis Siccus",
+      "cloneShortName": "SCC",
+      "fictionalId": 1579,
+      "foundedSource": "https://www.wikidata.org/wiki/Q757470",
+      "id": 2477,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Tucum%C3%A1n&oldid=1383818230",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Tucum%C3%A1n&oldid=1383818230",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctus Michael Tucumanensis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

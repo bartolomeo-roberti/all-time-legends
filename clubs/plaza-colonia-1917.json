@@ -1,0 +1,49 @@
+{
+  "name": "Plaza Colonia",
+  "shortName": "PLA",
+  "country": "URU",
+  "founded": "1917",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fafafa",
+        "pattern": "plain",
+        "trim": "#006835",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark green trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#050505",
+        "pattern": "plain",
+        "trim": "#6e6e6e",
+        "shorts": "#005221",
+        "socks": "#000000",
+        "description": "black, grey trim; dark green shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Colonia Veterana",
+      "cloneShortName": "VNA",
+      "fictionalId": 1519,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1103101",
+      "id": 2417,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Plaza_Colonia_de_Deportes&oldid=1367872198",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Plaza_Colonia_de_Deportes&oldid=1367872198",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Colonia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Racing Club",
+  "fullName": "Racing Club de Avellaneda",
+  "shortName": "RAC",
+  "country": "ARG",
+  "founded": "1903",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#44a3fc",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#000040",
+        "shorts": "#ffffff",
+        "socks": "#44a3fc",
+        "description": "sky blue and white vertical stripes, navy trim; white shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#13309b",
+        "pattern": "plain",
+        "trim": "#44a3fc",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "royal blue, sky blue trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa Beccar Varela", "season": "1932" },
+    { "competition": "Copa de Competencia (Liga Argentina)", "season": "1933" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1949" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1950" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1951" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1958" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1961" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1966" },
+    { "competition": "Copa Libertadores", "season": "1967" },
+    { "competition": "Intercontinental Cup (1960–2004)", "season": "1967" },
+    { "competition": "Supercopa Libertadores", "season": "1988" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2001" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2014" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2018/19" },
+    { "competition": "Superliga Argentina (association)", "season": "2018/19" },
+    { "competition": "Trofeo de Campeones de la Superliga Argentina", "season": "2019/20" },
+    { "competition": "Supercopa Internacional", "season": "2022" },
+    { "competition": "Trofeo de Campeones de la Liga Profesional", "season": "2022" },
+    { "competition": "Copa Sudamericana", "season": "2024" },
+    { "competition": "Recopa Sudamericana", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q276533" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Avellaneda Curruum",
+      "cloneShortName": "CRR",
+      "fictionalId": 159,
+      "foundedSource": "https://www.wikidata.org/wiki/Q276533",
+      "id": 297,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Racing_Club_de_Avellaneda&oldid=1381362390",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Racing_Club_de_Avellaneda&oldid=1381362390",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Avellaneda",
+      "latinCitySource": "latinized"
+    }
+  }
+}

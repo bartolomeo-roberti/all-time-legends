@@ -1,0 +1,53 @@
+{
+  "name": "ASO Chlef",
+  "shortName": "CHL",
+  "country": "ALG",
+  "founded": "1947",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fd1a11",
+        "pattern": "plain",
+        "trim": "#ce0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#d3d3d3",
+        "trim": "#d3d3d3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and light grey hoops, light grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Algerian Ligue Professionnelle 1", "season": "2010/11" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Castellum Tingitanum Fortissimum",
+      "cloneShortName": "FOM",
+      "fictionalId": 1370,
+      "foundedSource": "https://www.wikidata.org/wiki/Q297929",
+      "id": 2248,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ASO_Chlef&oldid=1381059137",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ASO_Chlef&oldid=1381059137",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Castellum Tingitanum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

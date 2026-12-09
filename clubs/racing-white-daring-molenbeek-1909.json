@@ -1,0 +1,52 @@
+{
+  "name": "Racing White Daring Molenbeek",
+  "shortName": "DAR",
+  "country": "BEL",
+  "founded": "1909",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#fefefe",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "white, red trim; black shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2312558" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bruxellae Principum",
+      "cloneShortName": "BBF",
+      "fictionalId": 306,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2312558",
+      "id": 486,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RWD_Molenbeek_(1909)&oldid=1354526699",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RWD_Molenbeek_(1909)&oldid=1354526699",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bruxellae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

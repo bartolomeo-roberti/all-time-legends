@@ -1,0 +1,58 @@
+{
+  "name": "New York City FC",
+  "shortName": "NYC",
+  "country": "USA",
+  "founded": "2013",
+  "colours": { "primary": "#7fbcdc", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-saltire", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#abcae9",
+        "pattern": "plain",
+        "trim": "#c9dcf0",
+        "shorts": "#abcae9",
+        "socks": "#abcae9",
+        "description": "light blue; light blue shorts, light blue socks"
+      },
+      "away": {
+        "shirt": "#2a3246",
+        "pattern": "plain",
+        "trim": "#385187",
+        "shorts": "#ffffff",
+        "socks": "#fe5f39",
+        "description": "dark grey, royal blue trim; white shorts, orange socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "USL Championship", "season": "2018" },
+    { "competition": "MLS Cup", "season": "2021" },
+    { "competition": "Campeones Cup", "season": "2022" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q13361030" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novum Eboracum Aetherium",
+      "cloneShortName": "ATH",
+      "fictionalId": 925,
+      "foundedSource": "https://www.wikidata.org/wiki/Q13361030",
+      "id": 1740,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=New_York_City_FC&oldid=1384763218",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=New_York_City_FC&oldid=1384763218",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts"]
+        }
+      },
+      "latinCity": "Novum Eboracum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

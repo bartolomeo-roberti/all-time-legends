@@ -1,0 +1,53 @@
+{
+  "name": "Xerez C.D.",
+  "fullName": "Xerez Club Deportivo",
+  "shortName": "XCD",
+  "country": "ESP",
+  "founded": "1947",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "2008/09" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Xeresium Viniferum",
+      "cloneShortName": "XER",
+      "fictionalId": 538,
+      "foundedSource": "https://www.wikidata.org/wiki/Q12308",
+      "id": 815,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Xerez_CD&oldid=1384514374",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Xerez_CD&oldid=1384514374",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Xeresium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

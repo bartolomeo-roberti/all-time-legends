@@ -1,0 +1,34 @@
+{
+  "name": { "known": "Alberto Jorge", "given": "Alberto", "family": "Jorge" },
+  "born": "1950",
+  "nationality": "ARG",
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "team": "racing-club-1903", "from": 2000, "to": 2000 },
+      { "team": "toluca-fc-1917", "from": 2002, "to": 2003 },
+      { "teamName": "Xelajú", "from": 2009, "to": 2010 }
+    ],
+    "honours": [
+      { "team": "toluca-fc-1917", "competition": "Liga MX", "season": "2002" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1403513" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Alberto_Jorge" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 239,
+        "sources": [
+          { "reference": "Q1403513", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Alberto_Jorge", "type": "wikipedia" }
+        ],
+        "starsReason": "Won one top-division league title (Toluca, 2002) but had a very brief and unremarkable coaching career overall."
+      },
+      "dnaCode": "AAJ",
+      "id": 11156
+    }
+  }
+}

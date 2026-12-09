@@ -1,0 +1,56 @@
+{
+  "name": "Debreceni VSC",
+  "fullName": "Debreceni Vasutas Sport Club",
+  "shortName": "DVS",
+  "country": "HUN",
+  "founded": "1902",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#ee0000",
+        "socks": "#ee0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#de0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligakupa", "season": "2009/10" },
+    { "competition": "Magyar Kupa", "season": "2009/10" },
+    { "competition": "Nemzeti Bajnokság I", "season": "2009/10" },
+    { "competition": "Szuperkupa", "season": "2010/11" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Debrecinum Magnum",
+      "cloneShortName": "MAG",
+      "fictionalId": 435,
+      "foundedSource": "https://www.wikidata.org/wiki/Q205732",
+      "id": 673,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Debreceni_VSC&oldid=1383732221",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Debreceni_VSC&oldid=1383732221",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Debrecinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

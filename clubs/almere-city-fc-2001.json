@@ -1,0 +1,50 @@
+{
+  "name": "Almere City FC",
+  "fullName": "Almere City Football Club",
+  "shortName": "ALM",
+  "country": "NED",
+  "founded": "2001",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#9df9f7",
+        "pattern": "plain",
+        "trim": "#9df9f7",
+        "shorts": "#9df9f7",
+        "socks": "#9df9f7",
+        "description": "light blue; light blue shorts, light blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Almeria Paludis",
+      "cloneShortName": "PLD",
+      "fictionalId": 1505,
+      "foundedSource": "https://www.wikidata.org/wiki/Q653119",
+      "id": 2397,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Almere_City_FC&oldid=1384729140",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Almere_City_FC&oldid=1384729140",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Almeria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "NAC Breda",
+  "shortName": "BRE",
+  "country": "NED",
+  "founded": "1912",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Breda Lacustris",
+      "cloneShortName": "LIS",
+      "fictionalId": 475,
+      "foundedSource": "https://www.wikidata.org/wiki/Q332642",
+      "id": 724,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NAC_Breda&oldid=1378903315",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NAC_Breda&oldid=1378903315",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        }
+      },
+      "latinCity": "Breda",
+      "latinCitySource": "la-label"
+    }
+  }
+}

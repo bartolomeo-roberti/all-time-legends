@@ -1,0 +1,52 @@
+{
+  "name": "Hayes F.C.",
+  "fullName": "Hayes Football Club",
+  "shortName": "HAY",
+  "country": "ENG",
+  "founded": "1909",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "white and red vertical stripes, red trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#000000",
+        "description": "blue and black vertical stripes; blue shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Thamesis",
+      "cloneShortName": "THS",
+      "fictionalId": 407,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1140139",
+      "id": 637,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hayes_F.C.&oldid=1352035861",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hayes_F.C.&oldid=1352035861",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

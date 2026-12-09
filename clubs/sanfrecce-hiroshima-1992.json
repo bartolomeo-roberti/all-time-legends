@@ -1,0 +1,62 @@
+{
+  "name": "Sanfrecce Hiroshima",
+  "shortName": "SFH",
+  "country": "JPN",
+  "founded": "1992",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#201b81",
+        "pattern": "plain",
+        "trim": "#0d122d",
+        "shorts": "#533c82",
+        "socks": "#44237c",
+        "description": "dark blue, black trim; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#e20018",
+        "socks": "#ffffff",
+        "description": "white; red shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "J2 League", "season": "2008" },
+    { "competition": "Japanese Super Cup", "season": "2008" },
+    { "competition": "J1 League", "season": "2012" },
+    { "competition": "J1 League", "season": "2013" },
+    { "competition": "Japanese Super Cup", "season": "2013" },
+    { "competition": "Japanese Super Cup", "season": "2014" },
+    { "competition": "J1 League", "season": "2015" },
+    { "competition": "Japanese Super Cup", "season": "2016" },
+    { "competition": "J.League Cup", "season": "2022" },
+    { "competition": "J.League Cup", "season": "2025" },
+    { "competition": "Japanese Super Cup", "season": "2025" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hirosima Phoenicia",
+      "cloneShortName": "HIR",
+      "fictionalId": 41,
+      "foundedSource": "https://www.wikidata.org/wiki/Q630279",
+      "id": 87,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sanfrecce_Hiroshima&oldid=1380720234",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sanfrecce_Hiroshima&oldid=1380720234",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hirosima",
+      "latinCitySource": "la-label"
+    }
+  }
+}

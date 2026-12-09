@@ -1,0 +1,63 @@
+{
+  "name": "Kawasaki Frontale",
+  "shortName": "FRO",
+  "country": "JPN",
+  "founded": "1997",
+  "colours": { "primary": "#7fbcdc", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#60afff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black and sky blue vertical stripes, white trim; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "J2 League", "season": "2004" },
+    { "competition": "J1 League", "season": "2017" },
+    { "competition": "J1 League", "season": "2018" },
+    { "competition": "J.League Cup", "season": "2019" },
+    { "competition": "Japanese Super Cup", "season": "2019" },
+    { "competition": "Emperor's Cup", "season": "2020" },
+    { "competition": "J1 League", "season": "2020" },
+    { "competition": "J1 League", "season": "2021" },
+    { "competition": "Japanese Super Cup", "season": "2021" },
+    { "competition": "Emperor's Cup", "season": "2023" },
+    { "competition": "Japanese Super Cup", "season": "2024" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cavasacium Solis",
+      "cloneShortName": "CAV",
+      "fictionalId": 196,
+      "foundedSource": "https://www.wikidata.org/wiki/Q874016",
+      "id": 342,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kawasaki_Frontale&oldid=1381759656",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kawasaki_Frontale&oldid=1381759656",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cavasacium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

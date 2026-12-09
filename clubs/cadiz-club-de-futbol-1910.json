@@ -1,0 +1,57 @@
+{
+  "name": "Cádiz Club de Fútbol",
+  "shortName": "CDZ",
+  "country": "ESP",
+  "founded": "1910",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#0000ff",
+        "socks": "#ffee00",
+        "description": "yellow; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ff9000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ff4000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "orange and black vertical stripes; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "2004/05" },
+    { "competition": "Segunda División B", "season": "2007/08" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q460448" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gades Gaditanae",
+      "cloneShortName": "GAD",
+      "fictionalId": 901,
+      "foundedSource": "https://www.wikidata.org/wiki/Q460448",
+      "id": 1692,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C%C3%A1diz_CF&oldid=1384515897",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C%C3%A1diz_CF&oldid=1384515897",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gades",
+      "latinCitySource": "la-label"
+    }
+  }
+}

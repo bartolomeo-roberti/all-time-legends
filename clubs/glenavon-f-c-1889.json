@@ -1,0 +1,53 @@
+{
+  "name": "Glenavon F.C.",
+  "fullName": "Glenavon Football Club",
+  "shortName": "GLE",
+  "country": "NIR",
+  "founded": "1889",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000dd",
+        "pattern": "plain",
+        "trim": "#fafafa",
+        "shorts": "#ffffff",
+        "socks": "#0000dd",
+        "description": "blue, white trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000dd",
+        "shorts": "#0000dd",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1130432" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lurganum Lacus",
+      "cloneShortName": "LCS",
+      "fictionalId": 1764,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1130432",
+      "id": 2699,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Glenavon_F.C.&oldid=1382235300",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Glenavon_F.C.&oldid=1382235300",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lurganum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

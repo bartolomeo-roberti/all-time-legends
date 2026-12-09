@@ -1,0 +1,49 @@
+{
+  "name": "FK Ørn-Horten",
+  "shortName": "HOR",
+  "country": "NOR",
+  "founded": "1904",
+  "colours": { "primary": "#8e5a2e", "secondary": "#ecc42a" },
+  "crest": { "partition": "chief", "charge": "noctua" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#833c12",
+        "pattern": "plain",
+        "trim": "#833c12",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "brown; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hortenum Aquilonis",
+      "cloneShortName": "HAG",
+      "fictionalId": 1096,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2704294",
+      "id": 1964,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_%C3%98rn_Horten&oldid=1381785363",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_%C3%98rn_Horten&oldid=1381785363",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hortenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

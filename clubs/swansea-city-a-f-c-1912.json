@@ -1,0 +1,53 @@
+{
+  "name": "Swansea City A.F.C.",
+  "fullName": "Swansea City Association Football Club",
+  "shortName": "SWA",
+  "country": "WAL",
+  "founded": "1912",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#828282",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Welsh Cup", "season": "1980/81" },
+    { "competition": "Welsh Cup", "season": "1981/82" },
+    { "competition": "Welsh Cup", "season": "1982" },
+    { "competition": "Welsh Cup", "season": "1982/83" },
+    { "competition": "Welsh Cup", "season": "1988/89" },
+    { "competition": "Welsh Cup", "season": "1990/91" },
+    { "competition": "EFL League One", "season": "2007/08" },
+    { "competition": "EFL Championship play-offs", "season": "2011" },
+    { "competition": "EFL Cup", "season": "2012/13" },
+    { "competition": "Premier League Cup (football)", "season": "2016/17" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18659" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Abretaum Aureum",
+      "cloneShortName": "ABR",
+      "fictionalId": 342,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18659",
+      "id": 546,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Swansea_City_A.F.C.&oldid=1383807213",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Abretaum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

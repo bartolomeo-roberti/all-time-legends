@@ -1,0 +1,62 @@
+{
+  "name": "FC Sochaux-Montbéliard",
+  "fullName": "Football Club Sochaux-Montbéliard",
+  "shortName": "SOC",
+  "country": "FRA",
+  "founded": "1928",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f9e816",
+        "pattern": "plain",
+        "trim": "#1c2651",
+        "shorts": "#0b1031",
+        "socks": "#ffe900",
+        "description": "yellow, navy trim; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#2c3668",
+        "pattern": "plain",
+        "trim": "#054bc9",
+        "shorts": "#1c2651",
+        "socks": "#002351",
+        "description": "dark blue, blue trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 1", "season": "1934/35" },
+    { "competition": "Ligue 1", "season": "1937/38" },
+    { "competition": "Coupe Gambardella", "season": "1983" },
+    { "competition": "Ligue 2", "season": "1987/88" },
+    { "competition": "Ligue 2", "season": "2000/01" },
+    { "competition": "Coupe de la Ligue", "season": "2003/04" },
+    { "competition": "Coupe de France", "season": "2006/07" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19512" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mons Belicardus Ferox",
+      "cloneShortName": "MOB",
+      "fictionalId": 384,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19512",
+      "id": 604,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Sochaux-Montb%C3%A9liard&oldid=1373886988",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Sochaux-Montb%C3%A9liard&oldid=1373886988",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mons Belicardus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

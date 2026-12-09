@@ -1,0 +1,55 @@
+{
+  "name": "San Lorenzo de Almagro",
+  "fullName": "Club Atlético San Lorenzo de Almagro",
+  "shortName": "LOR",
+  "country": "ARG",
+  "founded": "1908",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#800000",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and red vertical stripes, dark red trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000099",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1972" },
+    { "competition": "Supercopa Argentina", "season": "2015/16" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bonaeropolis Bovaria",
+      "cloneShortName": "BBM",
+      "fictionalId": 240,
+      "foundedSource": "https://www.wikidata.org/wiki/Q218282",
+      "id": 399,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=San_Lorenzo_de_Almagro&oldid=1382434129",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=San_Lorenzo_de_Almagro&oldid=1382434129",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bonaeropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

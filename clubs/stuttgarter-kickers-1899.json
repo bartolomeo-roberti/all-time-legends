@@ -1,0 +1,53 @@
+{
+  "name": "Stuttgarter Kickers",
+  "shortName": "STK",
+  "country": "GER",
+  "founded": "1899",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#01a2f1",
+        "trim": "#01a2f1",
+        "shorts": "#01a2f1",
+        "socks": "#01a2f1",
+        "description": "white and turquoise vertical stripes, turquoise trim; turquoise shorts, turquoise socks"
+      },
+      "away": {
+        "shirt": "#ffe53f",
+        "pattern": "plain",
+        "trim": "#ffe53f",
+        "shorts": "#ffe53f",
+        "socks": "#ffe53f",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q170105" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Stutgardia Silvana",
+      "cloneShortName": "STU",
+      "fictionalId": 785,
+      "foundedSource": "https://www.wikidata.org/wiki/Q170105",
+      "id": 1188,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stuttgarter_Kickers&oldid=1376515415",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stuttgarter_Kickers&oldid=1376515415",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Stutgardia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

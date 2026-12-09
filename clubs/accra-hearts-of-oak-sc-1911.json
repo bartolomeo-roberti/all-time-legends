@@ -1,0 +1,64 @@
+{
+  "name": "Accra Hearts of Oak SC",
+  "fullName": "Accra Hearts of Oak Sporting Club",
+  "shortName": "AHO",
+  "country": "GHA",
+  "founded": "1911",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffee00",
+        "pattern": "plain",
+        "trim": "#0000cc",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "yellow, blue trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ghana FA Cup", "season": "1993/94" },
+    { "competition": "Ghana FA Cup", "season": "1996" },
+    { "competition": "Ghana Premier League", "season": "1996/97" },
+    { "competition": "CAF Champions League", "season": "2000" },
+    { "competition": "Ghana Premier League", "season": "2003/04" },
+    { "competition": "CAF Confederation Cup", "season": "2004" },
+    { "competition": "Ghana Premier League", "season": "2006/07" },
+    { "competition": "Ghana Premier League", "season": "2020/21" },
+    { "competition": "Ghana FA Cup", "season": "2021" },
+    { "competition": "Ghana Super Cup", "season": "2021/22" },
+    { "competition": "Ghana FA Cup", "season": "2022" },
+    { "competition": "President's Cup (Ghana)", "season": "2022" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Accara Magna Potens",
+      "cloneShortName": "POT",
+      "fictionalId": 587,
+      "foundedSource": "https://www.wikidata.org/wiki/Q339560",
+      "id": 891,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Accra_Hearts_of_Oak_S.C.&oldid=1382818423",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Accra_Hearts_of_Oak_S.C.&oldid=1382818423",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Accara Magna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

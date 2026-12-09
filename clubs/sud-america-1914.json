@@ -1,0 +1,51 @@
+{
+  "name": "Sud América",
+  "fullName": "Club Atlético Sud América",
+  "shortName": "SUD",
+  "country": "URU",
+  "founded": "1914",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff6000",
+        "pattern": "plain",
+        "trim": "#1a0900",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "orange, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#0f0f0f",
+        "pattern": "stripes",
+        "patternColour": "#622b09",
+        "trim": "#ffffff",
+        "shorts": "#ff6000",
+        "socks": "#ff6000",
+        "description": "black and maroon vertical stripes, white trim; orange shorts, orange socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mons Videi Spectabilis",
+      "cloneShortName": "SPE",
+      "fictionalId": 863,
+      "foundedSource": "https://www.wikidata.org/wiki/Q392091",
+      "id": 1614,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sud_Am%C3%A9rica&oldid=1377463610",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sud_Am%C3%A9rica&oldid=1377463610",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mons Videi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

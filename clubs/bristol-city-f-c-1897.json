@@ -1,0 +1,55 @@
+{
+  "name": "Bristol City F.C.",
+  "fullName": "Bristol City Football Club",
+  "shortName": "BRL",
+  "country": "ENG",
+  "founded": "1897",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#fff1c0",
+        "pattern": "plain",
+        "trim": "#800000",
+        "shorts": "#800000",
+        "socks": "#fff1c0",
+        "description": "cream, dark red trim; dark red shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Anglo-Scottish Cup", "season": "1977/78" },
+    { "competition": "EFL League One", "season": "2014/15" },
+    { "competition": "EFL Trophy", "season": "2014/15" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bristolium Vitreum",
+      "cloneShortName": "BAH",
+      "fictionalId": 588,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19456",
+      "id": 892,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Bristol_City_Football_Club&oldid=176180822",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Bristol_City_Football_Club&oldid=176180822",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bristolium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

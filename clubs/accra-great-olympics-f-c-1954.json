@@ -1,0 +1,54 @@
+{
+  "name": "Accra Great Olympics F.C.",
+  "fullName": "Accra Great Olympics Football Club",
+  "shortName": "AGO",
+  "country": "GHA",
+  "founded": "1954",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#294a9c",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white and royal blue vertical stripes, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white, blue trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ghana Premier League", "season": "1974" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Accara Magna Aurea",
+      "cloneShortName": "ACC",
+      "fictionalId": 1124,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1988767",
+      "id": 1994,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Accra_Great_Olympics_F.C.&oldid=1371518401",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Accra_Great_Olympics_F.C.&oldid=1371518401",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Accara Magna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

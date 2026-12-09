@@ -1,0 +1,58 @@
+{
+  "name": "Beijing Guoan",
+  "fullName": "Beijing Guoan FC",
+  "shortName": "GUO",
+  "country": "CHN",
+  "founded": "1992",
+  "colours": { "primary": "#50b04a", "secondary": "#ecc42a" },
+  "crest": { "partition": "quarterly", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008100",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green, white trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f4f4f4",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Chinese FA Cup", "season": "2003" },
+    { "competition": "Chinese FA Cup", "season": "2018" },
+    { "competition": "Chinese FA Cup", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q814738" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pechinum Draconis",
+      "cloneShortName": "PEC",
+      "fictionalId": 954,
+      "foundedSource": "https://www.wikidata.org/wiki/Q814738",
+      "id": 1779,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Beijing_Guoan_F.C.&oldid=1383718925",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Beijing_Guoan_F.C.&oldid=1383718925",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pechinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

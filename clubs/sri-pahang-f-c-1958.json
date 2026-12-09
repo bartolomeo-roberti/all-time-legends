@@ -1,0 +1,50 @@
+{
+  "name": "Sri Pahang F.C.",
+  "fullName": "Sri Pahang Football Club",
+  "shortName": "PAH",
+  "country": "MAS",
+  "founded": "1958",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fff200",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ffff00",
+        "description": "yellow, blue trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cuantanum Pinnatum",
+      "cloneShortName": "PIN",
+      "fictionalId": 1132,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2046312",
+      "id": 2002,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sri_Pahang_FC&oldid=1382799836",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sri_Pahang_FC&oldid=1382799836",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cuantanum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

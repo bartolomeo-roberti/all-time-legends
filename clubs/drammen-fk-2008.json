@@ -1,0 +1,50 @@
+{
+  "name": "Drammen FK",
+  "fullName": "Drammen Fotballklubb",
+  "shortName": "DFK",
+  "country": "NOR",
+  "founded": "2008",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "ursus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Drafnia Nivium",
+      "cloneShortName": "NIM",
+      "fictionalId": 623,
+      "foundedSource": "https://www.wikidata.org/wiki/Q4567423",
+      "id": 949,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Drammen_FK&oldid=1319649797",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Drammen_FK&oldid=1319649797",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Drafnia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "FK Varnsdorf",
+  "fullName": "Fotbalový Klub Varnsdorf",
+  "shortName": "VRF",
+  "country": "CZE",
+  "founded": "1938",
+  "colours": { "primary": "#ecc42a", "secondary": "#7fbcdc" },
+  "crest": { "partition": "plain", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000f2",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow and blue vertical stripes, blue trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#171717",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Varnsdorfum Textoris",
+      "cloneShortName": "VAE",
+      "fictionalId": 1109,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1142727",
+      "id": 1977,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Varnsdorf&oldid=1371859207",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Varnsdorf&oldid=1371859207",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Varnsdorfum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

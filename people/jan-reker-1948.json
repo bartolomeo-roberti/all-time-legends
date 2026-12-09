@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Jan Reker", "given": "Jan", "family": "Reker" },
+  "born": "1948",
+  "nationality": "NED",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "psv-eindhoven-1913", "from": 1980, "to": 1980, "caretaker": true },
+      { "team": "psv-eindhoven-1913", "from": 1983, "to": 1986 },
+      { "teamName": "VVV-Venlo", "from": 1986, "to": 1988 },
+      { "team": "roda-jc-kerkrade-1962", "from": 1988, "to": 1991 },
+      { "team": "willem-ii-1896", "from": 1991, "to": 1995 },
+      { "team": "mvv-maastricht-1902", "from": 1995, "to": 1995 }
+    ],
+    "honours": [
+      { "team": "psv-eindhoven-1913", "competition": "Eredivisie", "season": "1985/86" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q684142" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jan_Reker" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 649,
+        "sources": [
+          { "reference": "Q684142", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jan_Reker", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Eredivisie with PSV Eindhoven and had a long top-division career in the Netherlands."
+      },
+      "dnaCode": "RKJ",
+      "id": 11432,
+      "lookPhotoDate": "1980-01-27",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Feijenoord_tegen_PSV_0-3_nieuwe_PSV_trainer_Reker,_in_de_dug_out,_Bestanddeelnr_930-6419.jpg"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "RTS Widzew Łódź",
+  "shortName": "WID",
+  "country": "POL",
+  "founded": "1910",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ekstraklasa", "season": "1980/81" },
+    { "competition": "Ekstraklasa", "season": "1981/82" },
+    { "competition": "UEFA Intertoto Cup", "season": "1982" },
+    { "competition": "Polish Cup", "season": "1984/85" },
+    { "competition": "Polish Cup", "season": "1985/86" },
+    { "competition": "Ekstraklasa", "season": "1995/96" },
+    { "competition": "Ekstraklasa", "season": "1996/97" },
+    { "competition": "Polish Super Cup", "season": "1996/97" },
+    { "competition": "I liga", "season": "2005/06" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q244981" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lodzia Mellifera",
+      "cloneShortName": "MLL",
+      "fictionalId": 887,
+      "foundedSource": "https://www.wikidata.org/wiki/Q244981",
+      "id": 1665,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Widzew_%C5%81%C3%B3d%C5%BA&oldid=1383744460",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Widzew_%C5%81%C3%B3d%C5%BA&oldid=1383744460",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lodzia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

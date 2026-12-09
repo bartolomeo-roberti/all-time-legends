@@ -1,0 +1,50 @@
+{
+  "name": "Örebro SK",
+  "fullName": "Örebro Sportklubb",
+  "shortName": "ORE",
+  "country": "SWE",
+  "founded": "1908",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f4f4f4",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black, white trim; white shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Orebrogia Fontis",
+      "cloneShortName": "ORB",
+      "fictionalId": 1011,
+      "foundedSource": "https://www.wikidata.org/wiki/Q260559",
+      "id": 1867,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%96rebro_SK&oldid=1372723947",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%96rebro_SK&oldid=1372723947",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Orebrogia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

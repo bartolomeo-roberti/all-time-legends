@@ -1,0 +1,76 @@
+{
+  "name": { "known": "Pedro Dellacha", "given": "Pedro", "family": "Dellacha" },
+  "born": "1926",
+  "nationality": "ARG",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 156,
+    "characteristics": { "discipline": 2, "reading": 1, "developing": -2, "motivating": 2 },
+    "spells": [
+      { "team": "club-atletico-lanus-1915", "from": 1960, "to": 1960 },
+      { "team": "ferro-carril-oeste-1904", "from": 1965, "to": 1965 },
+      { "teamName": "Platense", "from": 1968, "to": 1969 },
+      { "teamName": "San Lorenzo", "from": 1969, "to": 1970 },
+      { "team": "independiente-1905", "from": 1970, "to": 1972 },
+      { "team": "rc-celta-de-vigo-1923", "from": 1972, "to": 1973 },
+      { "team": "independiente-1905", "from": 1975, "to": 1975 },
+      { "team": "racing-club-1903", "from": 1976, "to": 1976 },
+      { "team": "nacional-1899", "from": 1977, "to": 1977 },
+      { "team": "millonarios-1946", "from": 1978, "to": 1978 },
+      { "team": "monterrey-1945", "from": 1980, "to": 1981 },
+      { "team": "huracan-1908", "from": 1986, "to": 1986 },
+      { "team": "alianza-lima-1921", "from": 1992, "to": 1992 },
+      { "team": "santos-laguna-1982", "from": 1992, "to": 1993 }
+    ],
+    "honours": [
+      { "team": "independiente-1905", "competition": "AFA Liga Profesional de Fútbol", "season": "1971" },
+      { "team": "independiente-1905", "competition": "Copa Libertadores", "season": "1972" },
+      { "team": "independiente-1905", "competition": "Copa Libertadores", "season": "1975" },
+      { "team": "nacional-1899", "competition": "Liga AUF Uruguaya", "season": "1977" },
+      { "team": "millonarios-1946", "competition": "Liga DIMAYOR", "season": "1978" },
+      { "team": "alianza-lima-1921", "competition": "Liga 1 (Peru)", "season": "1992" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q973151" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Pedro_Dellacha" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Dellacha’s teams were repeatedly successful across different countries and his Independiente side maintained enough control and structure to win continental titles, suggesting solid but not legendary dressing-room discipline.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "At Independiente he guided the 1972 Libertadores campaign to the title, showing effective in-match and opponent-specific management, though the record does not show enough famous comeback or tactical-masterclass examples to rate him among the very best.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record shows a major breakthrough for Independiente, where he gave first-team trust to Ricardo Bochini in 1972, but the available evidence points more to managing established squads than a sustained youth-development profile.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won the Argentine league with Independiente in 1971 and led the club to Copa Libertadores titles in 1972 and 1975, which marks him as a strong winner who lifted elite squads to major trophies.",
+            "source": "editor"
+          }
+        ],
+        "id": 173,
+        "sources": [
+          { "reference": "Q973151", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Pedro_Dellacha", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Copa Libertadores twice and league titles in four countries, including Argentina, Uruguay, Colombia, and Peru, but lacked sustained success at the very top level over a long period."
+      },
+      "dnaCode": "DAA",
+      "id": 11112,
+      "lookPhotoDate": "1952-11",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Dellacha2.jpg"
+    }
+  }
+}

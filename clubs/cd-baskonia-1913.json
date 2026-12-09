@@ -1,0 +1,51 @@
+{
+  "name": "CD Baskonia",
+  "shortName": "CDB",
+  "country": "ESP",
+  "founded": "1913",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffff00",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and yellow vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000099",
+        "pattern": "halves",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "dark blue and white halves, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Basauri Textorum",
+      "cloneShortName": "BAS",
+      "fictionalId": 1429,
+      "foundedSource": "https://www.wikidata.org/wiki/Q727093",
+      "id": 2315,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Basconia&oldid=1384141725",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Basconia&oldid=1384141725",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Basauri",
+      "latinCitySource": "la-label"
+    }
+  }
+}

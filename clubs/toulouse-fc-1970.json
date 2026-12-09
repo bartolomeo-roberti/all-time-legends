@@ -1,0 +1,60 @@
+{
+  "name": "Toulouse FC",
+  "fullName": "Toulouse Football Club",
+  "shortName": "TOU",
+  "country": "FRA",
+  "founded": "1970",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#3c0082",
+        "pattern": "stripes",
+        "patternColour": "#8445d9",
+        "trim": "#f3f3f3",
+        "shorts": "#3c0082",
+        "socks": "#3c0082",
+        "description": "navy and purple vertical stripes, white trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#552968",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, purple trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 2", "season": "1981/82" },
+    { "competition": "Ligue 2", "season": "2002/03" },
+    { "competition": "Ligue 2", "season": "2021/22" },
+    { "competition": "Coupe de France", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19518" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tolosa Occitana",
+      "cloneShortName": "CCT",
+      "fictionalId": 367,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19518",
+      "id": 577,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Toulouse_FC&oldid=1384012119",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Toulouse_FC&oldid=1384012119",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tolosa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

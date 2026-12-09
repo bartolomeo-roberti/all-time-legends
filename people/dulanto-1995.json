@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Dulanto", "given": "Gustavo", "family": "Dulanto", "full": "Gustavo Alfonso Dulanto Sanguinetti" },
+  "born": "1995",
+  "nationality": "PER",
+  "appearance": {
+    "height": 194,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2020,
+    "mainClub": "universitario-1924",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Modern CDF (2010s) valued for composure and ball-playing ability; fits Peru’s shift toward build-up defenders.",
+    "careerSummary": "Emerged at Sporting Cristal; peak at Universitario (2010s); composed defender in Peru and MLS.",
+    "career": [
+      { "season": "2015", "club": "universitario-1924", "apps": 14, "goals": 1 },
+      { "season": "2016", "club": "universitario-1924", "apps": 3, "goals": 0 },
+      {
+        "season": "2017",
+        "club": "cultural-and-sports-club-technical-university-of-cajamarca-1964",
+        "apps": 41,
+        "goals": 7
+      },
+      { "season": "2018", "clubName": "Cusco FC", "apps": 34, "goals": 3 },
+      { "season": "2019", "clubName": "Cusco FC", "apps": 4, "goals": 0 },
+      { "season": "2019/20", "club": "boavista-f-c-1903", "apps": 10, "goals": 2 },
+      { "season": "2020/21", "club": "boavista-f-c-1903", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "fc-sheriff-tiraspol-1997", "apps": 11, "goals": 2 },
+      { "season": "2021/22", "club": "fc-sheriff-tiraspol-1997", "apps": 22, "goals": 0 },
+      { "season": "2022", "clubName": "Riga FC" }
+    ],
+    "honours": [
+      { "team": "universitario-1924", "competition": "Liga 1 (Peru)", "season": "2016" },
+      { "team": "fc-sheriff-tiraspol-1997", "competition": "Moldovan Liga", "season": "2020/21" },
+      { "team": "fc-sheriff-tiraspol-1997", "competition": "Moldovan Cup", "season": "2021/22" },
+      { "team": "fc-sheriff-tiraspol-1997", "competition": "Moldovan Liga", "season": "2021/22" },
+      { "team": "universitario-1924", "competition": "Liga 1 (Peru)", "season": "2024" },
+      { "team": "universitario-1924", "competition": "Liga 1 (Peru)", "season": "2025" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q19900559" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "GVU",
+      "id": 7603,
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table", "period"],
+        "confidence": "low",
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Riga FC", "from": 2022 },
+          { "club": "universitario-1924" }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "SK Sigma Olomouc",
+  "fullName": "Sportovní Klub Sigma Olomouc",
+  "shortName": "OLO",
+  "country": "CZE",
+  "founded": "1919",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000066",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#000066",
+        "socks": "#000066",
+        "description": "navy, white trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#00005e",
+        "shorts": "#000066",
+        "socks": "#ffffff",
+        "description": "white, navy trim; navy shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czech National Football League", "season": "2012/13" },
+    { "competition": "Czech Supercup", "season": "2012/13" },
+    { "competition": "Czech Cup", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q385518" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Olomucium Fontis",
+      "cloneShortName": "OLO",
+      "fictionalId": 466,
+      "foundedSource": "https://www.wikidata.org/wiki/Q385518",
+      "id": 714,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SK_Sigma_Olomouc&oldid=1384350637",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SK_Sigma_Olomouc&oldid=1384350637",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Olomucium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": { "known": "Claude Puel", "given": "Claude", "family": "Puel" },
+  "born": "1961",
+  "nationality": "FRA",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 118,
+    "spells": [
+      { "team": "monaco-1924", "from": 1999, "to": 2001 },
+      { "team": "lille-osc-1944", "from": 2002, "to": 2008 },
+      { "team": "lyon-1950", "from": 2008, "to": 2011 },
+      { "team": "nice-1904", "from": 2012, "to": 2016 },
+      { "team": "southampton-f-c-1885", "from": 2016, "to": 2017 },
+      { "team": "leicester-1884", "from": 2017, "to": 2019 },
+      { "team": "saint-etienne-1919", "from": 2019, "to": 2021 },
+      { "team": "nice-1904", "from": 2025, "to": 2026 }
+    ],
+    "honours": [
+      { "team": "monaco-1924", "competition": "Ligue 1", "season": "1999/00" },
+      { "team": "monaco-1924", "competition": "Trophée des Champions", "season": "2000/01" },
+      { "team": "lille-osc-1944", "competition": "UEFA Intertoto Cup", "season": "2004" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q128898" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Claude_Puel" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 214,
+        "sources": [
+          { "reference": "Q128898", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Claude_Puel", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Ligue 1 title and other minor honours, but no sustained success at the highest level."
+      },
+      "dnaCode": "CUU",
+      "id": 11142,
+      "lookPhotoDate": "2006-08-05",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Claude_Puel_(cropped).jpg"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "VfB Stuttgart II",
+  "fullName": "Verein für Bewegungsspiele Stuttgart II",
+  "shortName": "STU",
+  "country": "GER",
+  "founded": "1893",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-fess", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#e30000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Stutgardia Equina",
+      "cloneShortName": "EQU",
+      "fictionalId": 192,
+      "foundedSource": "https://www.wikidata.org/wiki/Q107421",
+      "id": 337,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=VfB_Stuttgart_II&oldid=1384102894",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=VfB_Stuttgart_II&oldid=1384102894",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Stutgardia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

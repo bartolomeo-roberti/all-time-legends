@@ -1,0 +1,58 @@
+{
+  "name": "RB Leipzig",
+  "fullName": "RasenBallsport Leipzig",
+  "shortName": "RBL",
+  "country": "GER",
+  "founded": "2009",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white, red trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ff3f3f",
+        "pattern": "plain",
+        "trim": "#000061",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "orange, navy trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "DFB-Pokal", "season": "2021/22" },
+    { "competition": "DFB-Pokal", "season": "2022/23" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q702455" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lipsia Musica",
+      "cloneShortName": "MUS",
+      "fictionalId": 20,
+      "foundedSource": "https://www.wikidata.org/wiki/Q702455",
+      "id": 49,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RB_Leipzig&oldid=1383715987",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RB_Leipzig&oldid=1383715987",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lipsia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

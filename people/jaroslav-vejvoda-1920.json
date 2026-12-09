@@ -1,0 +1,67 @@
+{
+  "name": { "known": "Jaroslav Vejvoda", "given": "Jaroslav", "family": "Vejvoda" },
+  "born": "1920",
+  "nationality": "CZE",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 2, "reading": -1, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "teamName": "FC Vítkovice", "from": 1954, "to": 1958 },
+      { "team": "fc-banik-ostrava-1922", "from": 1958, "to": 1960 },
+      { "team": "dukla-prague-1948", "from": 1960, "to": 1965 },
+      { "team": "legia-warsaw-1916", "from": 1966, "to": 1969 },
+      { "team": "dukla-prague-1948", "from": 1969, "to": 1973 },
+      { "team": "legia-warsaw-1916", "from": 1973, "to": 1975 },
+      { "team": "dukla-prague-1948", "from": 1975, "to": 1980 }
+    ],
+    "honours": [
+      { "team": "dukla-prague-1948", "competition": "Czechoslovak First League", "season": "1960/61" },
+      { "team": "dukla-prague-1948", "competition": "Czechoslovak First League", "season": "1961/62" },
+      { "team": "dukla-prague-1948", "competition": "Czechoslovak First League", "season": "1962/63" },
+      { "team": "dukla-prague-1948", "competition": "Czechoslovak First League", "season": "1963/64" },
+      { "team": "legia-warsaw-1916", "competition": "Ekstraklasa", "season": "1968/69" },
+      { "team": "dukla-prague-1948", "competition": "Czechoslovak First League", "season": "1976/77" },
+      { "team": "dukla-prague-1948", "competition": "Czechoslovak First League", "season": "1978/79" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q329024" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jaroslav_Vejvoda" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "È stato descritto come un tecnico intelligente, modesto e inflessibilmente rigido, definito anche come un «dittatore» nell'organico del Dukla Praga.",
+            "source": "https://it.wikipedia.org/wiki/Jaroslav_Vejvoda"
+          },
+          {
+            "kind": "reading",
+            "quote": "His European record with Legia was mixed, including two winless Cup Winners’ Cup matches in 1966-69 and only modest results in later continental campaigns.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He helped develop Kazimierz Deyna at Legia, where Deyna grew into one of the finest young talents in Polish football under Vejvoda.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won six Czech league titles with Dukla Prague and also took Legia to the 1968-69 Ekstraklasa title, showing he could drive winning teams over long reigns.",
+            "source": "editor"
+          }
+        ],
+        "id": 440,
+        "sources": [
+          { "reference": "Q329024", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jaroslav_Vejvoda", "type": "wikipedia" }
+        ],
+        "starsReason": "Won seven top-division league titles (six with Dukla Prague in Czechoslovakia and one with Legia Warsaw in Poland) over a long and successful managerial career."
+      },
+      "dnaCode": "EJO",
+      "id": 11284
+    }
+  }
+}

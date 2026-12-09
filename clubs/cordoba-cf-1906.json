@@ -1,0 +1,58 @@
+{
+  "name": "Córdoba CF",
+  "fullName": "Córdoba Club de Fútbol",
+  "shortName": "CRD",
+  "country": "ESP",
+  "founded": "1906",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#007d48",
+        "trim": "#007d48",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and green vertical stripes, green trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#b1cceb",
+        "pattern": "plain",
+        "trim": "#1e3350",
+        "shorts": "#1e3350",
+        "socks": "#1e3350",
+        "description": "light blue, dark blue trim; dark blue shorts, dark blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Categoría Primera B", "season": "2014" },
+    { "competition": "Tercera División", "season": "2019/20" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q10499" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Corduba Romana",
+      "cloneShortName": "RMN",
+      "fictionalId": 519,
+      "foundedSource": "https://www.wikidata.org/wiki/Q10499",
+      "id": 790,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C%C3%B3rdoba_CF&oldid=1378502827",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C%C3%B3rdoba_CF&oldid=1378502827",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Corduba",
+      "latinCitySource": "la-label"
+    }
+  }
+}

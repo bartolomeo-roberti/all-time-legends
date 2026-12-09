@@ -1,0 +1,50 @@
+{
+  "name": "Ängelholms FF",
+  "fullName": "Ängelholms Fotbollförening",
+  "shortName": "NGL",
+  "country": "SWE",
+  "founded": "1976",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "falco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#3a50a0",
+        "pattern": "plain",
+        "trim": "#3a50a0",
+        "shorts": "#3a50a0",
+        "socks": "#3a50a0",
+        "description": "royal blue; royal blue shorts, royal blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Angelholmum Ventosum",
+      "cloneShortName": "ANM",
+      "fictionalId": 1569,
+      "foundedSource": "https://www.wikidata.org/wiki/Q255225",
+      "id": 2467,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%84ngelholms_FF&oldid=1332388040",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%84ngelholms_FF&oldid=1332388040",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Angelholmum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

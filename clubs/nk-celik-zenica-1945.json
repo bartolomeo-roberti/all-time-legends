@@ -1,0 +1,58 @@
+{
+  "name": "NK Čelik Zenica",
+  "fullName": "Nogometni Klub Čelik Zenica",
+  "shortName": "CEZ",
+  "country": "BIH",
+  "founded": "1945",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#6f0000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red and black vertical stripes, maroon trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#1e1e1e",
+        "pattern": "plain",
+        "trim": "#101010",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Bosnia and Herzegovina Football Cup", "season": "1994/95" },
+    { "competition": "Bosnia and Herzegovina Football Cup", "season": "1995/96" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q39290" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bistua Nova Ferri",
+      "cloneShortName": "BIN",
+      "fictionalId": 1320,
+      "foundedSource": "https://www.wikidata.org/wiki/Q39290",
+      "id": 2197,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_%C4%8Celik_Zenica&oldid=1383171970",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_%C4%8Celik_Zenica&oldid=1383171970",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bistua Nova",
+      "latinCitySource": "la-label"
+    }
+  }
+}

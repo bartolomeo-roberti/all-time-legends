@@ -1,0 +1,155 @@
+{
+  "name": { "known": "Mitkov", "given": "Vasil", "family": "Mitkov", "full": "Vasil Stoyanov Mitkov" },
+  "born": "1943",
+  "nationality": "BUL",
+  "appearance": { "height": 173, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1968,
+    "mainClub": "spartak-sofia-1947",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "CMF known for visionary long-range distribution; 1960s-70s Bulgaria midfield general.",
+    "careerSummary": "Emerged at Levski Sofia; peak at CSKA Sofia (1960s); Bulgarian football legend; retired at Slavia Sofia.",
+    "career": [
+      { "season": "1962/63", "club": "spartak-sofia-1947" },
+      { "season": "1963/64", "club": "spartak-sofia-1947" },
+      { "season": "1964/65", "club": "spartak-sofia-1947" },
+      { "season": "1965/66", "club": "spartak-sofia-1947" },
+      { "season": "1966/67", "club": "spartak-sofia-1947" },
+      { "season": "1967/68", "club": "spartak-sofia-1947" },
+      { "season": "1968/69", "club": "levski-sofia-1914" },
+      { "season": "1969/70", "club": "levski-sofia-1914" },
+      { "season": "1970/71", "club": "levski-sofia-1914" },
+      { "season": "1971/72", "club": "levski-sofia-1914" },
+      { "season": "1972/73", "club": "levski-sofia-1914" },
+      { "season": "1973/74", "club": "levski-sofia-1914" },
+      { "season": "1974/75", "club": "levski-sofia-1914" }
+    ],
+    "honours": [
+      { "team": "spartak-sofia-1947", "competition": "Bulgarian Cup", "season": "1967/68" },
+      { "team": "levski-sofia-1914", "competition": "Bulgarian Cup", "season": "1969/70" },
+      {
+        "team": "levski-sofia-1914",
+        "competition": "First Professional Football League (Bulgaria)",
+        "season": "1969/70"
+      },
+      { "team": "levski-sofia-1914", "competition": "Bulgarian Cup", "season": "1971" },
+      {
+        "team": "levski-sofia-1914",
+        "competition": "First Professional Football League (Bulgaria)",
+        "season": "1973/74"
+      }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4008893" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "VMV",
+      "id": 7294,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "rows": 0, "team": "Bulgaria" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "spartak-sofia-1947", "from": 1962, "to": 1968 },
+          { "apps": 142, "club": "levski-sofia-1914", "from": 1968, "goals": 55, "to": 1975 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Real Burgos CF",
+  "fullName": "Real Burgos Club de Fútbol",
+  "shortName": "RBC",
+  "country": "ESP",
+  "founded": "1983",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#a50000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, dark red trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#8b4513",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white, brown trim; red shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "1975/76" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Burgi Gothorum",
+      "cloneShortName": "BUI",
+      "fictionalId": 1565,
+      "foundedSource": "https://www.wikidata.org/wiki/Q543446",
+      "id": 2463,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Burgos_CF&oldid=1345094571",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Burgos_CF&oldid=1345094571",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Burgi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

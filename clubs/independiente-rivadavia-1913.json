@@ -1,0 +1,54 @@
+{
+  "name": "Independiente Rivadavia",
+  "fullName": "Club Atlético Independiente Rivadavia",
+  "shortName": "INR",
+  "country": "ARG",
+  "founded": "1913",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000040",
+        "pattern": "plain",
+        "trim": "#000045",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "navy; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Primera Nacional", "season": "2023" },
+    { "competition": "Copa Argentina", "season": "2025" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mendoza Montium",
+      "cloneShortName": "MND",
+      "fictionalId": 1472,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2454482",
+      "id": 2364,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Independiente_Rivadavia&oldid=1378878977",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Independiente_Rivadavia&oldid=1378878977",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mendoza",
+      "latinCitySource": "la-label"
+    }
+  }
+}

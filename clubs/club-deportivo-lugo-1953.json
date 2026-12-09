@@ -1,0 +1,54 @@
+{
+  "name": "Club Deportivo Lugo",
+  "shortName": "LUG",
+  "country": "ESP",
+  "founded": "1953",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#80bfff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white and red vertical stripes, sky blue trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#00aeed",
+        "shorts": "#80bfff",
+        "socks": "#80bfff",
+        "description": "white, turquoise trim; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q11984" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lucus Augusti Lucidus",
+      "cloneShortName": "LAF",
+      "fictionalId": 1180,
+      "foundedSource": "https://www.wikidata.org/wiki/Q11984",
+      "id": 2053,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Lugo&oldid=1383689233",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Lugo&oldid=1383689233",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lucus Augusti",
+      "latinCitySource": "la-label"
+    }
+  }
+}

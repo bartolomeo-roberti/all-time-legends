@@ -1,0 +1,73 @@
+{
+  "name": "FC Lokomotiv Moscow",
+  "fullName": "Football Club Lokomotiv Moscow",
+  "shortName": "LKM",
+  "country": "RUS",
+  "founded": "1923",
+  "colours": { "primary": "#dc3a2c", "secondary": "#50b04a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#094422",
+        "pattern": "plain",
+        "trim": "#094422",
+        "shorts": "#094422",
+        "socks": "#ff0000",
+        "description": "dark green; dark green shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#094422",
+        "description": "red, white trim; white shorts, dark green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Soviet Cup", "season": "1957" },
+    { "competition": "Russian Cup (football)", "season": "1996" },
+    { "competition": "Russian Cup (football)", "season": "1997" },
+    { "competition": "Russian Cup (football)", "season": "1998/99" },
+    { "competition": "Russian Cup (football)", "season": "1999/00" },
+    { "competition": "Russian Cup (football)", "season": "2000/01" },
+    { "competition": "Russian Premier League", "season": "2002" },
+    { "competition": "Russian Super Cup", "season": "2003" },
+    { "competition": "Russian Premier League", "season": "2004" },
+    { "competition": "Commonwealth of Independent States Cup", "season": "2005" },
+    { "competition": "Russian Super Cup", "season": "2005" },
+    { "competition": "Russian Cup (football)", "season": "2006/07" },
+    { "competition": "Russian Cup (football)", "season": "2014/15" },
+    { "competition": "Russian Cup (football)", "season": "2016/17" },
+    { "competition": "Russian Premier League", "season": "2017/18" },
+    { "competition": "Russian Cup (football)", "season": "2018/19" },
+    { "competition": "Russian Super Cup", "season": "2019/20" },
+    { "competition": "Russian Cup (football)", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q29115" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Moscua Borea",
+      "cloneShortName": "BOA",
+      "fictionalId": 338,
+      "foundedSource": "https://www.wikidata.org/wiki/Q29115",
+      "id": 542,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lokomotiv_Moscow&oldid=1384234062",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lokomotiv_Moscow&oldid=1384234062",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Moscua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

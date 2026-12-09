@@ -1,0 +1,45 @@
+{
+  "name": { "known": "Nanne Bergstrand", "given": "Nanne", "family": "Bergstrand" },
+  "born": "1956",
+  "nationality": "SWE",
+  "appearance": { "skinTone": "very-light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Traryds IF", "from": 1984, "to": 1984 },
+      { "teamName": "Markaryds IF", "from": 1985, "to": 1991 },
+      { "teamName": "Växjö Norra IF", "from": 1992, "to": 1993 },
+      { "teamName": "Östers IF", "from": 1994, "to": 1996 },
+      { "teamName": "IK Oddevold", "from": 1997, "to": 1997 },
+      { "teamName": "Kalmar FF", "from": 1998, "to": 1999 },
+      { "teamName": "Helsingborgs IF", "from": 2000, "to": 2001 },
+      { "teamName": "Kalmar FF", "from": 2002, "to": 2013 },
+      { "team": "hammarby-fotboll-1915", "from": 2014, "to": 2016 },
+      { "teamName": "Kalmar FF", "from": 2017, "to": 2018 },
+      { "teamName": "Kalmar FF", "from": 2020, "to": 2020 }
+    ],
+    "honours": [
+      { "team": "hammarby-fotboll-1915", "competition": "Superettan", "season": "2014" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q932062" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Nanne_Bergstrand" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 736,
+        "sources": [
+          { "reference": "Q932062", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Nanne_Bergstrand", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Sweden with a Svenska Cupen and Allsvenskan title, but no major international success."
+      },
+      "dnaCode": "STD",
+      "id": 11496,
+      "lookPhotoDate": "2013-09-15",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:NanneBergstrand.jpg"
+    }
+  }
+}

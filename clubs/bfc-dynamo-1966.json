@@ -1,0 +1,68 @@
+{
+  "name": "BFC Dynamo",
+  "fullName": "BFC Dynamo Berlin",
+  "shortName": "BFC",
+  "country": "GER",
+  "founded": "1966",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#471e24",
+        "trim": "#471e24",
+        "shorts": "#471e24",
+        "socks": "#471e24",
+        "description": "white and maroon vertical stripes, maroon trim; maroon shorts, maroon socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "DDR-Oberliga", "season": "1980/81" },
+    { "competition": "DDR-Oberliga", "season": "1981/82" },
+    { "competition": "DDR-Oberliga", "season": "1982/83" },
+    { "competition": "DDR-Oberliga", "season": "1983/84" },
+    { "competition": "DDR-Oberliga", "season": "1984/85" },
+    { "competition": "DDR-Oberliga", "season": "1985/86" },
+    { "competition": "DDR-Oberliga", "season": "1986/87" },
+    { "competition": "DDR-Oberliga", "season": "1987/88" },
+    { "competition": "FDGB-Pokal", "season": "1987/88" },
+    { "competition": "FDGB-Pokal", "season": "1988/89" },
+    { "competition": "DFV-Supercup", "season": "1989/90" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q159930" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Berolinum Saxonicum",
+      "cloneShortName": "BEM",
+      "fictionalId": 1758,
+      "foundedSource": "https://www.wikidata.org/wiki/Q159930",
+      "id": 2693,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Berliner_FC_Dynamo&oldid=1384107821",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Berliner_FC_Dynamo&oldid=1384107821",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Berolinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

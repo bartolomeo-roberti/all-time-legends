@@ -1,0 +1,49 @@
+{
+  "name": "Åsane Fotball",
+  "shortName": "ASF",
+  "country": "NOR",
+  "founded": "1997",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff4000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "orange, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#bababa",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Berga Nivalis",
+      "cloneShortName": "BEA",
+      "fictionalId": 281,
+      "foundedSource": "https://www.wikidata.org/wiki/Q217607",
+      "id": 455,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%85sane_Fotball&oldid=1384502354",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%85sane_Fotball&oldid=1384502354",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Berga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

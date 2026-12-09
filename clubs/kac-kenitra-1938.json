@@ -1,0 +1,50 @@
+{
+  "name": "KAC Kénitra",
+  "fullName": "Kénitra Athletic Club",
+  "shortName": "KAC",
+  "country": "MAR",
+  "founded": "1938",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green, white trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cenitra Floralis",
+      "cloneShortName": "CEA",
+      "fictionalId": 1300,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1503364",
+      "id": 2177,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=K%C3%A9nitra_AC&oldid=1365321713",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=K%C3%A9nitra_AC&oldid=1365321713",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cenitra",
+      "latinCitySource": "latinized"
+    }
+  }
+}

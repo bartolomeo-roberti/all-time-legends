@@ -1,0 +1,58 @@
+{
+  "name": "Reading F.C.",
+  "fullName": "Reading Football Club",
+  "shortName": "REA",
+  "country": "ENG",
+  "founded": "1871",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#8383ff",
+        "trim": "#0000f3",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white and lilac hoops, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#883b1f",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "brown, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL Championship", "season": "2005/06" },
+    { "competition": "EFL Championship", "season": "2011/12" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18729" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Radinga Libri",
+      "cloneShortName": "LII",
+      "fictionalId": 443,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18729",
+      "id": 686,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Reading_F.C.&oldid=1384142806",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Reading_F.C.&oldid=1384142806",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Radinga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

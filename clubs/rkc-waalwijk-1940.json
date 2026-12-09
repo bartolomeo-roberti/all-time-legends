@@ -1,0 +1,53 @@
+{
+  "name": "RKC Waalwijk",
+  "shortName": "RKC",
+  "country": "NED",
+  "founded": "1940",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "stripes",
+        "patternColour": "#0050ff",
+        "trim": "#ffff00",
+        "shorts": "#0000aa",
+        "socks": "#ffffff",
+        "description": "yellow and blue vertical stripes; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q24699" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vaalviicum Lacus",
+      "cloneShortName": "VLV",
+      "fictionalId": 1430,
+      "foundedSource": "https://www.wikidata.org/wiki/Q24699",
+      "id": 2316,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RKC_Waalwijk&oldid=1379034957",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RKC_Waalwijk&oldid=1379034957",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vaalviicum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

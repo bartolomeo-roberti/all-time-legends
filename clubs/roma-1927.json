@@ -1,0 +1,78 @@
+{
+  "name": "Roma",
+  "fullName": "Associazione Sportiva Roma",
+  "shortName": "ROM",
+  "country": "ITA",
+  "founded": "1927",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#c8102e",
+        "pattern": "plain",
+        "trim": "#f2b705",
+        "shorts": "#c8102e",
+        "socks": "#c8102e",
+        "description": "red, yellow trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ede6d6",
+        "pattern": "plain",
+        "trim": "#c8102e",
+        "shorts": "#ede6d6",
+        "socks": "#ede6d6",
+        "description": "ecru with a red and yellow chest band; ecru shorts and socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1951/52" },
+    { "competition": "Inter-Cities Fairs Cup", "season": "1960/61" },
+    { "competition": "Coppa Italia", "season": "1963/64" },
+    { "competition": "Coppa Italia", "season": "1968/69" },
+    { "competition": "Anglo-Italian Cup", "season": "1971/72" },
+    { "competition": "Anglo-Italian Cup", "season": "1972" },
+    { "competition": "Coppa Italia", "season": "1979/80" },
+    { "competition": "Coppa Italia", "season": "1980/81" },
+    { "competition": "Serie A", "season": "1982/83" },
+    { "competition": "Coppa Italia", "season": "1983/84" },
+    { "competition": "Coppa Italia", "season": "1985/86" },
+    { "competition": "Coppa Italia", "season": "1990/91" },
+    { "competition": "Serie A", "season": "2000/01" },
+    { "competition": "Supercoppa Italiana", "season": "2001/02" },
+    { "competition": "Campionato Primavera 1", "season": "2004/05" },
+    { "competition": "Coppa Italia", "season": "2006/07" },
+    { "competition": "Coppa Italia", "season": "2007/08" },
+    { "competition": "Supercoppa Italiana", "season": "2007/08" },
+    { "competition": "Campionato Nazionale Primavera", "season": "2015/16" },
+    { "competition": "Campionato Nazionale Primavera", "season": "2016/17" },
+    { "competition": "Supercoppa Primavera", "season": "2017/18" },
+    { "competition": "UEFA Conference League", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2739" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Roma Aeterna",
+      "cloneShortName": "AET",
+      "fictionalId": 188,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2739",
+      "id": 333,
+      "kits": {
+        "away": {
+          "source": "https://www.asroma.com/en/news/75737/as-roma-and-adidas-unveil-the-new-away-kit-for-the-202627-season",
+          "sourceRead": "2026-11-07",
+          "tradition": ["trim", "shorts", "socks"]
+        },
+        "home": {
+          "source": "https://www.asroma.com/en/news/75630/as-roma-and-adidas-unveil-the-new-home-kit-for-the-202627-season",
+          "sourceRead": "2026-11-07"
+        }
+      },
+      "latinCity": "Roma",
+      "latinCitySource": "la-label"
+    }
+  }
+}

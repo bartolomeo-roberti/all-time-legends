@@ -1,0 +1,50 @@
+{
+  "name": "XerxesDZB",
+  "shortName": "XDZ",
+  "country": "NED",
+  "founded": "1904",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white and blue hoops, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#006600",
+        "pattern": "plain",
+        "trim": "#006600",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "dark green; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Roterodamum Rotundum",
+      "cloneShortName": "RTN",
+      "fictionalId": 355,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2219963",
+      "id": 561,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=XerxesDZB&oldid=1372377015",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=XerxesDZB&oldid=1372377015",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Roterodamum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

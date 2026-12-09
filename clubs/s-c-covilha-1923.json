@@ -1,0 +1,53 @@
+{
+  "name": "S.C. Covilhã",
+  "shortName": "CVL",
+  "country": "POR",
+  "founded": "1923",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#85c285",
+        "trim": "#007500",
+        "shorts": "#000000",
+        "socks": "#008000",
+        "description": "white and grey hoops, dark green trim; black shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1891367" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Covilha Textorum",
+      "cloneShortName": "COV",
+      "fictionalId": 1701,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1891367",
+      "id": 2636,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.C._Covilh%C3%A3&oldid=1382694726",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.C._Covilh%C3%A3&oldid=1382694726",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Covilha",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "HŠK Građanski Zagreb",
+  "fullName": "Hrvatski športski klub Građanski Zagreb",
+  "shortName": "HKG",
+  "country": "CRO",
+  "founded": "1911",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#4169e1",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#4169e1",
+        "description": "blue, white trim; white shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Zagrabia Fluvialis",
+      "cloneShortName": "ZAG",
+      "fictionalId": 1364,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1255013",
+      "id": 2242,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=H%C5%A0K_Gra%C4%91anski_Zagreb&oldid=1348367759",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Zagrabia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Tranmere Rovers F.C.",
+  "fullName": "Tranmere Rovers Football Club",
+  "shortName": "TRF",
+  "country": "ENG",
+  "founded": "1884",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#800020",
+        "pattern": "plain",
+        "trim": "#ff5f00",
+        "shorts": "#ff7900",
+        "socks": "#ff7900",
+        "description": "dark red, orange trim; orange shorts, orange socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "American Soccer League (1933–1983)", "season": "1975/76" },
+    { "competition": "EFL Trophy", "season": "1989/90" },
+    { "competition": "EFL League Two play-offs", "season": "2019" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19637" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bircenheadum Lignorum",
+      "cloneShortName": "LGN",
+      "fictionalId": 419,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19637",
+      "id": 654,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tranmere_Rovers_F.C.&oldid=1379344215",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tranmere_Rovers_F.C.&oldid=1379344215",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bircenheadum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

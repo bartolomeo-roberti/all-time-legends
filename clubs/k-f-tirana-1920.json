@@ -1,0 +1,51 @@
+{
+  "name": "K.F. Tirana",
+  "fullName": "Klubi Futbollit Tirana",
+  "shortName": "KFT",
+  "country": "ALB",
+  "founded": "1920",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#245eff",
+        "trim": "#0042ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tyrana Montium",
+      "cloneShortName": "TYA",
+      "fictionalId": 1152,
+      "foundedSource": "https://www.wikidata.org/wiki/Q210170",
+      "id": 2024,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KF_Tirana&oldid=1383597853",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KF_Tirana&oldid=1383597853",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tyrana",
+      "latinCitySource": "la-label"
+    }
+  }
+}

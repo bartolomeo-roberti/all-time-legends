@@ -1,0 +1,54 @@
+{
+  "name": "Sheffield United F.C.",
+  "fullName": "Sheffield United Football Club",
+  "shortName": "SHU",
+  "country": "ENG",
+  "founded": "1889",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "hasta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#191919",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red and white vertical stripes, black trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#171717",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "white, black trim; white shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19607" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sefelda Chalybis",
+      "cloneShortName": "CHA",
+      "fictionalId": 249,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19607",
+      "id": 409,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sheffield_United_F.C.&oldid=1383883610",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sheffield_United_F.C.&oldid=1383883610",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sefelda",
+      "latinCitySource": "la-label"
+    }
+  }
+}

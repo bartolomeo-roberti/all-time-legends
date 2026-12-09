@@ -1,0 +1,69 @@
+{
+  "name": "FK Žalgiris",
+  "fullName": "Futbolo klubas Žalgiris",
+  "shortName": "ZLG",
+  "country": "LTU",
+  "founded": "1947",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#3da63c",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and green vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Lithuanian Football Cup", "season": "1997" },
+    { "competition": "Lithuanian Football Cup", "season": "2015" },
+    { "competition": "Toplyga", "season": "2015" },
+    { "competition": "Lithuanian Football Cup", "season": "2016" },
+    { "competition": "Lithuanian Supercup", "season": "2016" },
+    { "competition": "Toplyga", "season": "2016" },
+    { "competition": "Lithuanian Supercup", "season": "2017" },
+    { "competition": "Lithuanian Football Cup", "season": "2018" },
+    { "competition": "Lithuanian Supercup", "season": "2020" },
+    { "competition": "Toplyga", "season": "2020" },
+    { "competition": "Lithuanian Football Cup", "season": "2021" },
+    { "competition": "Toplyga", "season": "2021" },
+    { "competition": "Toplyga", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q500988" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vilna Luporum",
+      "cloneShortName": "LPR",
+      "fictionalId": 1178,
+      "foundedSource": "https://www.wikidata.org/wiki/Q500988",
+      "id": 2051,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_%C5%BDalgiris&oldid=1384685691",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_%C5%BDalgiris&oldid=1384685691",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vilna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "FC Lugano",
+  "fullName": "Football Club Lugano",
+  "shortName": "LUO",
+  "country": "SUI",
+  "founded": "1908",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss Super League", "season": "1940/41" },
+    { "competition": "Swiss Cup", "season": "1968" },
+    { "competition": "Swiss Cup", "season": "1992/93" },
+    { "competition": "Swiss Cup", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q633521" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Luganum Lacustre",
+      "cloneShortName": "LUG",
+      "fictionalId": 986,
+      "foundedSource": "https://www.wikidata.org/wiki/Q633521",
+      "id": 1836,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lugano&oldid=1384515884",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lugano&oldid=1384515884",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Luganum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

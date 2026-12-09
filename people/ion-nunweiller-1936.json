@@ -1,0 +1,46 @@
+{
+  "name": { "known": "Ion Nunweiller", "given": "Ion", "family": "Nunweiller" },
+  "born": "1936",
+  "nationality": "ROU",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "fc-dinamo-bucharest-1948", "from": 1972, "to": 1979 },
+      { "teamName": "Romania U21", "from": 1979, "to": 1981 },
+      { "teamName": "Gloria Bistrița", "from": 1981, "to": 1983 },
+      { "team": "fc-corvinul-hunedoara-1921", "from": 1984, "to": 1985 },
+      { "teamName": "Victoria București", "from": 1985, "to": 1986 },
+      { "teamName": "Flacăra Moreni", "from": 1986, "to": 1989 },
+      { "team": "fc-arges-1953", "from": 1990, "to": 1990 },
+      { "team": "bursaspor-1963", "from": 1990, "to": 1992 },
+      { "team": "fc-arges-1953", "from": 1991, "to": 1992 },
+      { "teamName": "Ceahlăul Piatra Neamț", "from": 1992, "to": 1993 },
+      { "teamName": "Romania (women)", "from": 1996, "to": 1998 },
+      { "teamName": "FC Baia Mare", "from": 1998, "to": 1999 }
+    ],
+    "honours": [
+      { "team": "fc-dinamo-bucharest-1948", "competition": "Liga I", "season": "1972/73" },
+      { "team": "fc-dinamo-bucharest-1948", "competition": "Liga I", "season": "1974/75" },
+      { "team": "fc-dinamo-bucharest-1948", "competition": "Liga I", "season": "1976/77" },
+      { "team": "fc-arges-1953", "competition": "Liga II", "season": "1992/93" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q472757" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ion_Nunweiller" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 536,
+        "sources": [
+          { "reference": "Q472757", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ion_Nunweiller", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three Divizia A titles with Dinamo București and had a long top-division career in Romania."
+      },
+      "dnaCode": "NUW",
+      "id": 11352
+    }
+  }
+}

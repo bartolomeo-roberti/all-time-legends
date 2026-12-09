@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Yasutaro Matsuki", "given": "Yasutaro", "family": "Matsuki" },
+  "born": "1957",
+  "nationality": "JPN",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "tokyo-verdy-1969", "from": 1993, "to": 1994 },
+      { "team": "cerezo-osaka-1957", "from": 1998, "to": 1998 },
+      { "team": "tokyo-verdy-1969", "from": 2001, "to": 2001 }
+    ],
+    "honours": [
+      { "team": "tokyo-verdy-1969", "competition": "J.League Cup", "season": "1993" },
+      { "team": "tokyo-verdy-1969", "competition": "J1 League", "season": "1993" },
+      { "team": "tokyo-verdy-1969", "competition": "J.League Cup", "season": "1994" },
+      { "team": "tokyo-verdy-1969", "competition": "J1 League", "season": "1994" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2522258" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Yasutaro_Matsuki" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 359,
+        "sources": [
+          { "reference": "Q2522258", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Yasutaro_Matsuki", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two J.League Division 1 titles and two J.League Cups with Tokyo Verdy in the early 1990s, but had a short and inconsistent top-division coaching career."
+      },
+      "dnaCode": "YMU",
+      "id": 11236,
+      "lookPhotoDate": "2020-01-30",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Yasutaro_Matsuki.jpg"
+    }
+  }
+}

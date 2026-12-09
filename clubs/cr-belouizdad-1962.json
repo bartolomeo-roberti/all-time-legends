@@ -1,0 +1,52 @@
+{
+  "name": "CR Belouizdad",
+  "shortName": "CRB",
+  "country": "ALG",
+  "founded": "1962",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#cb0000",
+        "pattern": "plain",
+        "trim": "#fffefe",
+        "shorts": "#ff0000",
+        "socks": "#cb0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#e60106",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Alagoano", "season": "1987" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Belouizdadum Aridorum",
+      "cloneShortName": "ARI",
+      "fictionalId": 1376,
+      "foundedSource": "https://www.wikidata.org/wiki/Q679638",
+      "id": 2254,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CR_Belouizdad&oldid=1379245261",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CR_Belouizdad&oldid=1379245261",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Belouizdadum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

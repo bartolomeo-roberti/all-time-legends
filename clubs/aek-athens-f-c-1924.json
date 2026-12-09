@@ -1,0 +1,90 @@
+{
+  "name": "AEK Athens F.C.",
+  "fullName": "Athlitiki Enosis Konstantinoupoleos Athens Football Club",
+  "shortName": "AEK",
+  "country": "GRE",
+  "founded": "1924",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "noctua" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffe200",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#f9dd00",
+        "shorts": "#000000",
+        "socks": "#ffe200",
+        "description": "yellow and black vertical stripes; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffe200",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, yellow trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "World Military Cup", "season": "1962" },
+    { "competition": "Super League Greece", "season": "1962/63" },
+    { "competition": "World Military Cup", "season": "1963" },
+    { "competition": "Greek Football Cup", "season": "1963/64" },
+    { "competition": "Greek Football Cup", "season": "1965/66" },
+    { "competition": "Super League Greece", "season": "1967/68" },
+    { "competition": "Super League Greece", "season": "1970/71" },
+    { "competition": "Greek Football Cup", "season": "1977/78" },
+    { "competition": "Super League Greece", "season": "1977/78" },
+    { "competition": "Super League Greece", "season": "1978/79" },
+    { "competition": "Greek Football Cup", "season": "1982/83" },
+    { "competition": "Super League Greece", "season": "1988/89" },
+    { "competition": "Greek Super Cup", "season": "1989/90" },
+    { "competition": "Greek League Cup", "season": "1990" },
+    { "competition": "Super League Greece", "season": "1991/92" },
+    { "competition": "Super League Greece", "season": "1992/93" },
+    { "competition": "Super League Greece", "season": "1993/94" },
+    { "competition": "Greek Football Cup", "season": "1995/96" },
+    { "competition": "Greek Football Cup", "season": "1996/97" },
+    { "competition": "Greek Super Cup", "season": "1996/97" },
+    { "competition": "World Military Cup", "season": "1997" },
+    { "competition": "Greek Football Cup", "season": "1999/00" },
+    { "competition": "Greek Football Cup", "season": "2001/02" },
+    { "competition": "Greek Football Cup", "season": "2010/11" },
+    { "competition": "Gamma Ethniki", "season": "2014" },
+    { "competition": "Football League (Greece)", "season": "2014/15" },
+    { "competition": "Super League Greece 2", "season": "2014/15" },
+    { "competition": "Greek Football Cup", "season": "2015/16" },
+    { "competition": "Cypriot Cup", "season": "2017/18" },
+    { "competition": "Super League Greece", "season": "2017/18" },
+    { "competition": "Greek Football Cup", "season": "2022/23" },
+    { "competition": "Super League Greece", "season": "2022/23" },
+    { "competition": "Cypriot Cup", "season": "2024/25" },
+    { "competition": "Super League Greece", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q201584" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Athenae Palladis",
+      "cloneShortName": "PLL",
+      "fictionalId": 244,
+      "foundedSource": "https://www.wikidata.org/wiki/Q201584",
+      "id": 404,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AEK_Athens_F.C.&oldid=1384135859",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AEK_Athens_F.C.&oldid=1384135859",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Athenae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "name": { "known": "Óscar Tabárez", "given": "Óscar", "family": "Tabárez" },
+  "born": "1947",
+  "nationality": "URU",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 175,
+    "formation": "4-3-3",
+    "characteristics": { "discipline": 0, "reading": -1, "developing": 2, "motivating": 0 },
+    "spells": [
+      { "team": "c-a-bella-vista-1920", "from": 1980, "to": 1983 },
+      { "teamName": "Uruguay U20", "from": 1983, "to": 1983 },
+      { "team": "danubio-f-c-1932", "from": 1984, "to": 1984 },
+      { "team": "montevideo-wanderers-futbol-club-1902", "from": 1985, "to": 1986 },
+      { "teamName": "Uruguay U20", "from": 1987, "to": 1987 },
+      { "team": "penarol-1891", "from": 1987, "to": 1987 },
+      { "team": "deportivo-cali-1912", "from": 1988, "to": 1988 },
+      { "team": "URU", "from": 1988, "to": 1990 },
+      { "team": "boca-juniors-1905", "from": 1991, "to": 1993 },
+      { "team": "cagliari-1920", "from": 1994, "to": 1996 },
+      { "team": "milan-1899", "from": 1996, "to": 1996 },
+      { "team": "real-oviedo-1926", "from": 1997, "to": 1998 },
+      { "team": "cagliari-1920", "from": 1998, "to": 1999 },
+      { "team": "velez-sarsfield-1910", "from": 2001, "to": 2001 },
+      { "team": "boca-juniors-1905", "from": 2002, "to": 2002 },
+      { "team": "URU", "from": 2006, "to": 2021 },
+      { "teamName": "Uruguay U23", "from": 2012, "to": 2012 }
+    ],
+    "honours": [
+      { "team": "penarol-1891", "competition": "Copa Libertadores", "season": "1987" },
+      { "team": "boca-juniors-1905", "competition": "AFA Liga Profesional de Fútbol", "season": "1992" },
+      { "team": "boca-juniors-1905", "competition": "Copa Master de Supercopa", "season": "1992" },
+      { "team": "URU", "competition": "Copa América", "season": "2011" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q15149" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Óscar_Tabárez" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His long Uruguay reign was built on structure and control, with repeated emphasis on fair play and team cohesion rather than recklessness or indiscipline.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He showed strong tournament management in 2010 and 2011, but his career record is defined more by long-term planning and culture-building than by constant in-game tactical reshaping.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He built Uruguay’s national-team pipeline around the youth sides, and the 2010 World Cup squad featured under-20 graduates like Luis Suárez, Edinson Cavani, Diego Godín and Fernando Muslera.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He took Uruguay to fourth place at the 2010 World Cup and won the 2011 Copa América, a major lift for a squad not regarded as among the tournament favorites.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "Also on the same day he presented the \"Proceso de Institucionalización de Selecciones y la Formación de sus Futbolistas\" (Process of National Teams' Institutionalization and Players' Growth), which established a \"proper way\" of work with the national teams (under-15, -18 and -20 and the senior team), reintroducing the 4–3–3 formation and setting time for players in which they can study.",
+        "formationSource": "https://en.wikipedia.org/wiki/Óscar_Tabárez",
+        "id": 98,
+        "sources": [
+          { "reference": "Q15149", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Óscar_Tabárez", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Copa América with Uruguay and the Copa Libertadores with Peñarol, with a long career including multiple international tournaments."
+      },
+      "dnaCode": "OTB",
+      "id": 11073,
+      "lookPhotoDate": "2017-11-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_Oscar_Tab%C3%A1rez_4562_(cropped).jpg"
+    }
+  }
+}

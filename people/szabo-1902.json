@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Szabó", "given": "Gábor", "family": "Szabó", "full": "Gábor Péter Szabó" },
+  "born": "1902",
+  "nationality": "HUN",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1928,
+    "mainClub": "ujpest-1885",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "Central midfielder known for his tactical intelligence and playmaking; a key figure in Hungary's early 20th-century football.",
+    "careerSummary": "Emerged at Ferencváros; peak at MTK Budapest (1920s); pioneering Hungarian playmaker, 3 league titles.",
+    "career": [
+      { "season": "1926/27", "club": "ujpest-1885" },
+      { "season": "1927/28", "club": "ujpest-1885" },
+      { "season": "1928/29", "club": "ujpest-1885" },
+      { "season": "1929/30", "club": "ujpest-1885" },
+      { "season": "1930/31", "club": "ujpest-1885" },
+      { "season": "1931/32", "club": "ujpest-1885" },
+      { "season": "1932/33", "club": "ujpest-1885" },
+      { "season": "1933/34", "club": "ujpest-1885" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1926, "to": 1926, "caps": 1, "goals": 0 },
+      { "team": "HUN", "from": 1927, "to": 1927, "caps": 2, "goals": 1 },
+      { "team": "HUN", "from": 1928, "to": 1928, "caps": 1, "goals": 0 },
+      { "team": "HUN", "from": 1930, "to": 1930, "caps": 1, "goals": 0 },
+      { "team": "HUN", "from": 1931, "to": 1931, "caps": 3, "goals": 2 },
+      { "team": "HUN", "from": 1934, "to": 1934, "caps": 3, "goals": 3 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q745026" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "SBO",
+      "id": 8880,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "rows": 6, "team": "Hungary" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 160, "club": "ujpest-1885", "from": 1926, "goals": 96, "to": 1934 }
+        ]
+      }
+    }
+  }
+}

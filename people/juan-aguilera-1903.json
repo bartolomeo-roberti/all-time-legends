@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Juan Aguilera", "given": "Juan", "family": "Aguilera", "full": "Juan Aguilera Araneda" },
+  "born": "1903",
+  "nationality": "CHI",
+  "appearance": {
+    "height": 164,
+    "hairStyle": "curls",
+    "hairColour": "brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1930,
+    "mainClub": "audax-italiano-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Early 1900s forward celebrated for his pioneering contributions to the game's offensive tactics.",
+    "careerSummary": "Emerged at Badminton FC; early 20th-century Chilean forward; minimal documented legacy.",
+    "career": [
+      { "season": "1930", "club": "audax-italiano-1910" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1930, "to": 1930 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1109617" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JAG",
+      "id": 6205,
+      "lookPhotoDate": "1930-06-20",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Juan_Aguilera,_Los_Sports,_1930-06-20_(378).jpg",
+      "player": {
+        "careerSources": ["period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 1, "from": 1930, "goals": 0, "rows": 1, "team": "Chile", "to": 1930 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "audax-italiano-1910", "from": 1930, "to": 1930 }
+        ]
+      }
+    }
+  }
+}

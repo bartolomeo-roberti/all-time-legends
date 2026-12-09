@@ -1,0 +1,53 @@
+{
+  "name": "OL Lyonnes",
+  "fullName": "Olympique Lyonnais Féminin",
+  "shortName": "OLL",
+  "country": "FRA",
+  "founded": "2004",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "chief", "charge": "gallus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000f3",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#f45764",
+        "pattern": "plain",
+        "trim": "#8c2848",
+        "shorts": "#8c2b4c",
+        "socks": "#f35764",
+        "description": "magenta, claret trim; claret shorts, magenta socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1276685" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lugdunum Gallorum",
+      "cloneShortName": "GLL",
+      "fictionalId": 1527,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1276685",
+      "id": 2425,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OL_Lyonnes&oldid=1382564955",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OL_Lyonnes&oldid=1382564955",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lugdunum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

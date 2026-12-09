@@ -1,0 +1,68 @@
+{
+  "name": "Sporting Kansas City",
+  "shortName": "SKC",
+  "country": "USA",
+  "founded": "1995",
+  "colours": { "primary": "#2e3d7a", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-bend-sinister", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#a0d0ff",
+        "pattern": "plain",
+        "trim": "#a0d0ff",
+        "shorts": "#a0d0ff",
+        "socks": "#a0d0ff",
+        "description": "light blue; light blue shorts, light blue socks"
+      },
+      "away": {
+        "shirt": "#162f50",
+        "pattern": "plain",
+        "trim": "#142d4d",
+        "shorts": "#163051",
+        "socks": "#163051",
+        "description": "navy; dark blue shorts, dark blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "MLS Cup", "season": "2000" },
+    { "competition": "Supporters' Shield", "season": "2000" },
+    { "competition": "Western Conference (MLS)", "season": "2000" },
+    { "competition": "U.S. Open Cup", "season": "2004" },
+    { "competition": "Western Conference (MLS)", "season": "2004" },
+    { "competition": "Eastern Conference (MLS)", "season": "2011" },
+    { "competition": "Eastern Conference (MLS)", "season": "2012" },
+    { "competition": "U.S. Open Cup", "season": "2012" },
+    { "competition": "Eastern Conference (MLS)", "season": "2013" },
+    { "competition": "MLS Cup", "season": "2013" },
+    { "competition": "U.S. Open Cup", "season": "2015" },
+    { "competition": "U.S. Open Cup", "season": "2017" },
+    { "competition": "Western Conference (MLS)", "season": "2018" },
+    { "competition": "Western Conference (MLS)", "season": "2020" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q329812" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Kansanopolis Campestris",
+      "cloneShortName": "KAN",
+      "fictionalId": 1076,
+      "foundedSource": "https://www.wikidata.org/wiki/Q329812",
+      "id": 1943,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sporting_Kansas_City&oldid=1384763531",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sporting_Kansas_City&oldid=1384763531",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Kansanopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

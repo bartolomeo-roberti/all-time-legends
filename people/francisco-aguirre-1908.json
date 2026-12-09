@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Francisco Aguirre", "given": "Francisco", "family": "Aguirre", "full": "Francisco Aguirre" },
+  "born": "1908",
+  "nationality": "PAR",
+  "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1935,
+    "mainClub": "olimpia-1902",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CMF known for precise passing and tactical intelligence; early 20th century Paraguayan metronome.",
+    "careerSummary": "Emerged at Olimpia; peak at Nacional (1930s); key midfielder in Paraguay's early football history.",
+    "career": [
+      { "season": "1929", "club": "olimpia-1902" },
+      { "season": "1930", "club": "olimpia-1902" },
+      { "season": "1931", "club": "olimpia-1902" },
+      { "season": "1932", "club": "olimpia-1902" },
+      { "season": "1933", "club": "olimpia-1902" },
+      { "season": "1934", "club": "olimpia-1902" },
+      { "season": "1935", "club": "olimpia-1902" },
+      { "season": "1936", "club": "olimpia-1902" },
+      { "season": "1937", "club": "olimpia-1902" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1929, "to": 1929 },
+      { "team": "PAR", "from": 1930, "to": 1930 },
+      { "team": "PAR", "from": 1931, "to": 1931 },
+      { "team": "PAR", "from": 1932, "to": 1932 },
+      { "team": "PAR", "from": 1933, "to": 1933 },
+      { "team": "PAR", "from": 1934, "to": 1934 },
+      { "team": "PAR", "from": 1935, "to": 1935 },
+      { "team": "PAR", "from": 1936, "to": 1936 },
+      { "team": "PAR", "from": 1937, "to": 1937 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2525511" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "FAS",
+      "id": 6942,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 4, "from": 1929, "goals": 0, "rows": 9, "team": "Paraguay", "to": 1937 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "olimpia-1902" }
+        ]
+      }
+    }
+  }
+}

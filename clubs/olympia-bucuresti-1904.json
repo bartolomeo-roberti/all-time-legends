@@ -1,0 +1,51 @@
+{
+  "name": "Olympia București",
+  "fullName": "Clubul Sportiv Olympia București",
+  "shortName": "OLB",
+  "country": "ROU",
+  "founded": "1904",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "blue and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fbfbfb",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bucaresta Reginae",
+      "cloneShortName": "RGN",
+      "fictionalId": 847,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2021431",
+      "id": 1291,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympia_Bucure%C8%99ti&oldid=1373155160",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympia_Bucure%C8%99ti&oldid=1373155160",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bucaresta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

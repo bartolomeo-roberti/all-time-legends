@@ -1,0 +1,61 @@
+{
+  "name": "Bayer Leverkusen",
+  "fullName": "Bayer 04 Leverkusen Fußball",
+  "shortName": "BLV",
+  "country": "GER",
+  "founded": "1904",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#d8e6e6",
+        "pattern": "plain",
+        "trim": "#546c7e",
+        "shorts": "#587185",
+        "socks": "#587185",
+        "description": "cream, grey trim; grey shorts, grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "UEFA Europa League", "season": "1987/88" },
+    { "competition": "DFB-Pokal", "season": "1992/93" },
+    { "competition": "DFB-Hallenpokal", "season": "1994" },
+    { "competition": "Bundesliga", "season": "2023/24" },
+    { "competition": "DFB-Pokal", "season": "2023/24" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q104761" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Leverkusum Textorum",
+      "cloneShortName": "LEV",
+      "fictionalId": 64,
+      "foundedSource": "https://www.wikidata.org/wiki/Q104761",
+      "id": 128,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bayer_04_Leverkusen&oldid=1383917323",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bayer_04_Leverkusen&oldid=1383917323",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Leverkusum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

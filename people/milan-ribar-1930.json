@@ -1,0 +1,41 @@
+{
+  "name": { "known": "Milan Ribar", "given": "Milan", "family": "Ribar" },
+  "born": "1930",
+  "nationality": "BIH",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "fk-zeljeznicar-sarajevo-1921", "from": 1967, "to": 1976 },
+      { "teamName": "Yugoslavia (co-manager)", "from": 1973, "to": 1974 },
+      { "team": "g-s-iraklis-thessalonikis-mens-association-football-1908", "from": 1976, "to": 1977 },
+      { "teamName": "AEL", "from": 1978, "to": 1979 },
+      { "team": "nk-celik-zenica-1945", "from": 1981, "to": 1984 },
+      { "teamName": "Spartak Subotica", "from": 1984, "to": 1985 },
+      { "teamName": "Šibenik", "from": 1987, "to": 1988 },
+      { "teamName": "Sarıyer", "from": 1988, "to": 1989 },
+      { "teamName": "Zeytinburnuspor", "from": 1989, "to": 1989 },
+      { "team": "fk-zeljeznicar-sarajevo-1921", "from": 1991, "to": 1992 }
+    ],
+    "honours": [
+      { "team": "fk-zeljeznicar-sarajevo-1921", "competition": "Yugoslav First League", "season": "1971/72" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16198021" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Milan_Ribar" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 256,
+        "sources": [
+          { "reference": "Q16198021", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Milan_Ribar", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Yugoslav First League with Željezničar and had a long top-division career as a head coach."
+      },
+      "dnaCode": "IAI",
+      "id": 11166
+    }
+  }
+}

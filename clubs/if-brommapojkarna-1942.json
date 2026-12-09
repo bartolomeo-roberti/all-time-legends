@@ -1,0 +1,54 @@
+{
+  "name": "IF Brommapojkarna",
+  "fullName": "Idrottsföreningen Brommapojkarna",
+  "shortName": "IFB",
+  "country": "SWE",
+  "founded": "1942",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ec0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f2f2f2",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Superettan", "season": "2017" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Holmia Regnorum",
+      "cloneShortName": "HAC",
+      "fictionalId": 527,
+      "foundedSource": "https://www.wikidata.org/wiki/Q754339",
+      "id": 800,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IF_Brommapojkarna&oldid=1380760363",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IF_Brommapojkarna&oldid=1380760363",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Holmia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

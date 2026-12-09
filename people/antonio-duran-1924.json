@@ -1,0 +1,41 @@
+{
+  "name": { "known": "Antonio Durán", "given": "Antonio", "family": "Durán" },
+  "born": "1924",
+  "nationality": "ESP",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Wifsta/Östrand", "from": 1955, "to": 1955 },
+      { "teamName": "Sandvikens IF", "from": 1958, "to": 1960 },
+      { "teamName": "Åtvidabergs FF", "from": 1960, "to": 1963 },
+      { "team": "malmo-ff-1910", "from": 1964, "to": 1971 },
+      { "team": "djurgardens-if-fotboll-1899", "from": 1972, "to": 1974 },
+      { "teamName": "Åtvidabergs FF", "from": 1975, "to": 1975 }
+    ],
+    "honours": [
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "1965" },
+      { "team": "malmo-ff-1910", "competition": "Svenska Cupen", "season": "1966/67" },
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "1967" },
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "1970" },
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "1971" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q448429" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Antonio_Durán" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 515,
+        "sources": [
+          { "reference": "Q448429", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Antonio_Durán", "type": "wikipedia" }
+        ],
+        "starsReason": "Won four Allsvenskan titles and a Svenska Cupen with Malmö FF over a 14-year top-division coaching career."
+      },
+      "dnaCode": "NUN",
+      "id": 11338
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "name": { "known": "Dürr", "given": "Richard", "family": "Dürr", "full": "Richard Dürr" },
+  "born": "1938",
+  "nationality": "SUI",
+  "appearance": { "height": 177, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1960,
+    "mainClub": "young-boys-1898",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "1950s Swiss forward known for versatility and work rate; played as a winger or second striker.",
+    "careerSummary": "Emerged at Grasshoppers; peak at Lausanne-Sport (1950s); Swiss league forward, 12 caps, later managed Grasshoppers.",
+    "career": [
+      { "season": "1959/60", "club": "young-boys-1898" },
+      { "season": "1960/61", "club": "young-boys-1898" },
+      { "season": "1961/62", "club": "lausanne-sport-2003" },
+      { "season": "1962/63", "club": "lausanne-sport-2003" },
+      { "season": "1963/64", "club": "lausanne-sport-2003" },
+      { "season": "1964/65", "club": "lausanne-sport-2003" },
+      { "season": "1965/66", "club": "lausanne-sport-2003" },
+      { "season": "1966/67", "club": "lausanne-sport-2003" },
+      { "season": "1967/68", "club": "lausanne-sport-2003" },
+      { "season": "1968/69", "club": "lausanne-sport-2003" },
+      { "season": "1969/70", "club": "lausanne-sport-2003" },
+      { "season": "1970/71", "club": "lausanne-sport-2003" },
+      { "season": "1971/72", "club": "neuchatel-xamax-fcs-1912" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1962, "to": 1962 },
+      { "team": "SUI", "from": 1963, "to": 1963 },
+      { "team": "SUI", "from": 1964, "to": 1964 },
+      { "team": "SUI", "from": 1965, "to": 1965 },
+      { "team": "SUI", "from": 1966, "to": 1966 },
+      { "team": "SUI", "from": 1967, "to": 1967 },
+      { "team": "SUI", "from": 1968, "to": 1968 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2002681" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "RRD",
+      "id": 6553,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 29, "from": 1962, "goals": 1, "rows": 7, "team": "Switzerland", "to": 1968 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "young-boys-1898", "from": 1959, "to": 1961 },
+          { "club": "lausanne-sport-2003", "from": 1961, "to": 1971 },
+          { "club": "neuchatel-xamax-fcs-1912", "from": 1971, "to": 1972 },
+          { "club": "sc-bruhl-1901" }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": { "known": "Henryk Apostel", "given": "Henryk", "family": "Apostel" },
+  "born": "1941",
+  "nationality": "POL",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Pogoń Siedlce", "from": 1974, "to": 1977 },
+      { "teamName": "Poland U18", "from": 1977, "to": 1981 },
+      { "teamName": "Poland U21", "from": 1983, "to": 1984 },
+      { "team": "slask-wroclaw-1947", "from": 1984, "to": 1988 },
+      { "team": "lech-poznan-1922", "from": 1988, "to": 1988 },
+      { "teamName": "Chicago Eagles", "from": 1988, "to": 1991 },
+      { "team": "lech-poznan-1922", "from": 1991, "to": 1993 },
+      { "team": "gornik-zabrze-1948", "from": 1993, "to": 1993 },
+      { "team": "POL", "from": 1994, "to": 1995 },
+      { "team": "wisla-krakow-1906", "from": 1996, "to": 1997 },
+      { "team": "gornik-zabrze-1948", "from": 1997, "to": 1997 },
+      { "teamName": "Sur SC", "from": 1998, "to": 1998 },
+      { "teamName": "KSZO Ostrowiec Świętokrzyski", "from": 1998, "to": 1999 }
+    ],
+    "honours": [
+      { "team": "slask-wroclaw-1947", "competition": "Polish Cup", "season": "1986/87" },
+      { "team": "slask-wroclaw-1947", "competition": "Polish Super Cup", "season": "1987" },
+      { "team": "lech-poznan-1922", "competition": "Ekstraklasa", "season": "1991/92" },
+      { "team": "lech-poznan-1922", "competition": "Ekstraklasa", "season": "1992/93" },
+      { "team": "lech-poznan-1922", "competition": "Polish Super Cup", "season": "1992/93" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4354118" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Henryk_Apostel" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 503,
+        "sources": [
+          { "reference": "Q4354118", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Henryk_Apostel", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Poland with multiple Ekstraklasa titles and domestic cups, but no major continental or international success."
+      },
+      "dnaCode": "HAP",
+      "id": 11329
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Akademisk Boldklub",
+  "shortName": "AKA",
+  "country": "DEN",
+  "founded": "1889",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#228b22",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#228b22",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "green and white vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Danish Cup", "season": "1808" },
+    { "competition": "Danish Cup", "season": "1997/98" },
+    { "competition": "Danish Cup", "season": "1998/99" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q287851" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gladsaxa Lactea",
+      "cloneShortName": "LAA",
+      "fictionalId": 413,
+      "foundedSource": "https://www.wikidata.org/wiki/Q287851",
+      "id": 643,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Akademisk_Boldklub&oldid=1382287970",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Akademisk_Boldklub&oldid=1382287970",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gladsaxa",
+      "latinCitySource": "latinized"
+    }
+  }
+}

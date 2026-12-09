@@ -1,0 +1,50 @@
+{
+  "name": "FC Anzhi Makhachkala",
+  "fullName": "Football Club Anzhi Makhachkala",
+  "shortName": "ANZ",
+  "country": "RUS",
+  "founded": "1991",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-saltire", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007500",
+        "pattern": "plain",
+        "trim": "#007f00",
+        "shorts": "#008800",
+        "socks": "#008800",
+        "description": "dark green, green trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffe200",
+        "pattern": "plain",
+        "trim": "#fff100",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Machaczkala Caucasia",
+      "cloneShortName": "CAU",
+      "fictionalId": 1493,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19353",
+      "id": 2385,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Anzhi_Makhachkala&oldid=1384476621",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Anzhi_Makhachkala&oldid=1384476621",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Machaczkala",
+      "latinCitySource": "la-label"
+    }
+  }
+}

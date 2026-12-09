@@ -1,0 +1,57 @@
+{
+  "name": "Grimsby Town F.C.",
+  "fullName": "Grimsby Town Football Club",
+  "shortName": "GRI",
+  "country": "ENG",
+  "founded": "1878",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes, black trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#176cec",
+        "pattern": "plain",
+        "trim": "#0000bb",
+        "shorts": "#0633e6",
+        "socks": "#0633e6",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Lincolnshire Senior Cup", "season": "1989/90" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18515" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Grimesbia Piscatoria",
+      "cloneShortName": "GRI",
+      "fictionalId": 1763,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18515",
+      "id": 2698,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Grimsby_Town_F.C.&oldid=1384437510",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Grimsby_Town_F.C.&oldid=1384437510",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Grimesbia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

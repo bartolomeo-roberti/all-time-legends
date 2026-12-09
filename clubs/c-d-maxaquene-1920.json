@@ -1,0 +1,51 @@
+{
+  "name": "C.D. Maxaquene",
+  "fullName": "Clube de Desportos Maxaquene",
+  "shortName": "MAX",
+  "country": "MOZ",
+  "founded": "1920",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend-sinister", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#ff0000",
+        "shorts": "#0000ff",
+        "socks": "#ff0000",
+        "description": "red and blue vertical stripes; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Maputum Mercatorum",
+      "cloneShortName": "MER",
+      "fictionalId": 1246,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1023202",
+      "id": 2123,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Maxaquene&oldid=1383106499",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Maxaquene&oldid=1383106499",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Maputum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

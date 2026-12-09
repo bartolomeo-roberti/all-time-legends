@@ -1,0 +1,65 @@
+{
+  "name": "Grazer AK",
+  "fullName": "Grazer Athletik Klub",
+  "shortName": "GAK",
+  "country": "AUT",
+  "founded": "1902",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#fafafa",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red and white vertical stripes, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff8585",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, pink trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Austrian Cup", "season": "1980/81" },
+    { "competition": "2. Liga (Austria)", "season": "1992/93" },
+    { "competition": "Austrian Cup", "season": "1999/00" },
+    { "competition": "Austrian Supercup", "season": "2000/01" },
+    { "competition": "Austrian Cup", "season": "2001/02" },
+    { "competition": "Austrian Supercup", "season": "2001/02" },
+    { "competition": "Austrian Supercup", "season": "2002/03" },
+    { "competition": "Austrian Cup", "season": "2003/04" },
+    { "competition": "Austrian Football Bundesliga", "season": "2003/04" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q659780" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Graecia Styriaca",
+      "cloneShortName": "STY",
+      "fictionalId": 411,
+      "foundedSource": "https://www.wikidata.org/wiki/Q659780",
+      "id": 641,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Grazer_AK&oldid=1376868716",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Grazer_AK&oldid=1376868716",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Graecia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

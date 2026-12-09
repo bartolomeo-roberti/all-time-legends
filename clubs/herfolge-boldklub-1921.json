@@ -1,0 +1,52 @@
+{
+  "name": "Herfølge Boldklub",
+  "shortName": "HLB",
+  "country": "DEN",
+  "founded": "1921",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "yellow, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q289720" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Coagium Piscosum",
+      "cloneShortName": "CBJ",
+      "fictionalId": 858,
+      "foundedSource": "https://www.wikidata.org/wiki/Q289720",
+      "id": 1607,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Herf%C3%B8lge_Boldklub&oldid=1332558186",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Herf%C3%B8lge_Boldklub&oldid=1332558186",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Coagium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

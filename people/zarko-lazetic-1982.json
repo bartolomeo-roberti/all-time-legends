@@ -1,0 +1,36 @@
+{
+  "name": { "known": "Žarko Lazetić", "given": "Žarko", "family": "Lazetić" },
+  "born": "1982",
+  "nationality": "SRB",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Srem Jakovo", "from": 2014, "to": 2014 },
+      { "teamName": "Partizan (youth)", "from": 2016, "to": 2018 },
+      { "team": "fk-partizan-1945", "from": 2019, "to": 2019, "caretaker": true },
+      { "teamName": "Teleoptik", "from": 2019, "to": 2019 },
+      { "teamName": "Metalac Gornji Milanovac", "from": 2020, "to": 2021 },
+      { "teamName": "TSC", "from": 2021, "to": 2024 },
+      { "teamName": "Maccabi Tel Aviv", "from": 2024, "to": 2026 },
+      { "teamName": "Al Taawoun", "from": 2026, "to": 2026 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q8083612" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Žarko_Lazetić" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 710,
+        "sources": [
+          { "reference": "Q8083612", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Žarko_Lazetić", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career without a major title, including winning the Israeli Premier League and domestic cups with Maccabi Tel Aviv."
+      },
+      "dnaCode": "ZZE",
+      "id": 11477
+    }
+  }
+}

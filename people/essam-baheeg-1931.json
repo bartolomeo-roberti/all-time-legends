@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Essam Baheeg", "given": "Essam", "family": "Baheeg" },
+  "born": "1931",
+  "nationality": "EGY",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "zamalek-1911", "from": 1987, "to": 1988 },
+      { "teamName": "Qanah", "from": 1999, "to": 2000 },
+      { "teamName": "Sharqiya", "from": 2000, "to": 2001 },
+      { "teamName": "Sohag" }
+    ],
+    "honours": [
+      { "team": "zamalek-1911", "competition": "Afro-Asian Club Championship", "season": "1987" },
+      { "team": "zamalek-1911", "competition": "Egypt Cup", "season": "1987/88" },
+      { "team": "zamalek-1911", "competition": "Egyptian Premier League", "season": "1987/88" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q12227261" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Essam_Baheeg" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 201,
+        "sources": [
+          { "reference": "Q12227261", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Essam_Baheeg", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Egyptian Premier League, Egypt Cup, and Afro-Asian Club Championship with Zamalek in a single season, but had a limited top-division coaching career."
+      },
+      "dnaCode": "EAE",
+      "id": 11134,
+      "lookPhotoDate": "1964",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Essam_Baheeg.jpg"
+    }
+  }
+}

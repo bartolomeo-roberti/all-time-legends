@@ -1,0 +1,50 @@
+{
+  "name": "FC Concordia Basel",
+  "fullName": "Football Club Concordia Basel",
+  "shortName": "CON",
+  "country": "SUI",
+  "founded": "1907",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0101df",
+        "pattern": "plain",
+        "trim": "#0101df",
+        "shorts": "#0101df",
+        "socks": "#0101df",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ff8c00",
+        "pattern": "plain",
+        "trim": "#ff8c00",
+        "shorts": "#ffffff",
+        "socks": "#ff8c00",
+        "description": "orange; white shorts, orange socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Basilia Rheni",
+      "cloneShortName": "RHN",
+      "fictionalId": 452,
+      "foundedSource": "https://www.wikidata.org/wiki/Q666289",
+      "id": 697,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Concordia_Basel&oldid=1296613852",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Concordia_Basel&oldid=1296613852",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Basilia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

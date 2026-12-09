@@ -1,0 +1,64 @@
+{
+  "name": "Defensor Sporting Club",
+  "shortName": "DEF",
+  "country": "URU",
+  "founded": "1913",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#6000bf",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#6000bf",
+        "socks": "#6000bf",
+        "description": "purple, white trim; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#50009f",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, purple trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga AUF Uruguaya", "season": "1976" },
+    { "competition": "Liga AUF Uruguaya", "season": "1987" },
+    { "competition": "Liga AUF Uruguaya", "season": "2006/07" },
+    { "competition": "Liga AUF Uruguaya", "season": "2007/08" },
+    { "competition": "Liga AUF Uruguaya", "season": "2008/09" },
+    { "competition": "Liga AUF Uruguaya", "season": "2009/10" },
+    { "competition": "Liga AUF Uruguaya", "season": "2012/13" },
+    { "competition": "Liga AUF Uruguaya", "season": "2017" },
+    { "competition": "Copa Uruguay", "season": "2023" },
+    { "competition": "Copa Uruguay", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q844238" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mons Videi Arenosus",
+      "cloneShortName": "MAZ",
+      "fictionalId": 438,
+      "foundedSource": "https://www.wikidata.org/wiki/Q844238",
+      "id": 676,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Defensor_Sporting&oldid=1372460183",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Defensor_Sporting&oldid=1372460183",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mons Videi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

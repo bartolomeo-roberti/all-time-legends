@@ -1,0 +1,36 @@
+{
+  "name": { "known": "Karel Krejčí", "given": "Karel", "family": "Krejčí" },
+  "born": "1968",
+  "nationality": "CZE",
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "team": "viktoria-plzen-1911", "from": 2008, "to": 2008 },
+      { "team": "viktoria-plzen-1911", "from": 2015, "to": 2016 },
+      { "teamName": "Czech Republic U20", "from": 2016, "to": 2018 },
+      { "teamName": "Czech Republic U21", "from": 2018, "to": 2021 },
+      { "teamName": "Příbram", "from": 2023, "to": 2024 }
+    ],
+    "honours": [
+      { "team": "viktoria-plzen-1911", "competition": "Czech First League", "season": "2015/16" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1729165" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Karel_Krejčí" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 268,
+        "sources": [
+          { "reference": "Q1729165", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Karel_Krejčí", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Czech First League with Viktoria Plzeň but had a very brief and limited top-division coaching career."
+      },
+      "dnaCode": "RJI",
+      "id": 11173
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "C.F. Estrela da Amadora",
+  "fullName": "Clube de Futebol Estrela da Amadora",
+  "shortName": "CFE",
+  "country": "POR",
+  "founded": "1932",
+  "colours": { "primary": "#dc3a2c", "secondary": "#50b04a" },
+  "crest": { "partition": "quarterly", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#006633",
+        "pattern": "stripes",
+        "patternColour": "#600020",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "dark green and maroon vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#5b001e",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, maroon trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Taça de Portugal", "season": "1989/90" },
+    { "competition": "Liga Portugal 2", "season": "1992/93" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q838134" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Amadora Silvestris",
+      "cloneShortName": "AMA",
+      "fictionalId": 689,
+      "foundedSource": "https://www.wikidata.org/wiki/Q838134",
+      "id": 1044,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.F._Estrela_da_Amadora&oldid=1382248519",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.F._Estrela_da_Amadora&oldid=1382248519",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Amadora",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Amath Ndiaye", "given": "Amath", "family": "Ndiaye Diedhiou", "full": "Amath Ndiaye Diedhiou" },
+  "born": "1996",
+  "nationality": "SEN",
+  "appearance": {
+    "height": 173,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "very-dark"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "getafe-cf-1983",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "CFW known for his agility and dribbling in tight spaces; a modern Senegalese forward with flair and pace.",
+    "careerSummary": "Emerged at Mallorca B; peaked at Getafe (2020-22); now a journeyman in La Liga and Ligue 1.",
+    "career": [
+      { "season": "2014/15", "clubName": "Atlético Madrid C" },
+      { "season": "2015/16", "clubName": "Atlético Madrid C", "apps": 32, "goals": 10 },
+      { "season": "2016/17", "club": "c-d-tenerife-1922", "apps": 35, "goals": 12 },
+      { "season": "2017/18", "club": "getafe-cf-1983", "apps": 37, "goals": 3 },
+      { "season": "2018/19", "club": "getafe-cf-1983", "apps": 15, "goals": 1 },
+      { "season": "2019/20", "club": "getafe-cf-1983", "apps": 7, "goals": 0 },
+      { "season": "2020/21", "club": "mallorca-1916", "apps": 31, "goals": 9 },
+      { "season": "2021/22", "club": "mallorca-1916", "apps": 2, "goals": 0 },
+      { "season": "2025/26", "club": "real-valladolid-1928", "apps": 1, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "from": 2018, "to": 2018, "caps": 4, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q26714892" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "NDH",
+      "id": 6994,
+      "player": {
+        "careerSources": ["period", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "apps": 4, "from": 2018, "goals": 0, "rows": 1, "team": "Senegal", "to": 2018 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Atlético Madrid C", "from": 2014, "to": 2015 },
+          { "clubName": "Atlético Madrid B", "from": 2015, "to": 2016 },
+          { "club": "atletico-madrid-1903", "from": 2016, "to": 2017 },
+          { "apps": 41, "club": "c-d-tenerife-1922", "from": 2016, "goals": 13, "to": 2017 },
+          { "apps": 61, "club": "getafe-cf-1983", "from": 2017, "goals": 4, "to": 2021 },
+          { "apps": 31, "club": "mallorca-1916", "from": 2020, "goals": 9, "to": 2021 },
+          { "apps": 29, "club": "mallorca-1916", "from": 2021, "goals": 1 },
+          { "clubName": "Real Valladolid B", "to": 2014 }
+        ]
+      }
+    }
+  }
+}

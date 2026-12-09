@@ -1,0 +1,53 @@
+{
+  "name": "SD Erandio Club",
+  "shortName": "SDE",
+  "country": "ESP",
+  "founded": "1915",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000aa",
+        "shorts": "#0000aa",
+        "socks": "#0000aa",
+        "description": "white and blue vertical stripes, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q910711" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Erandium Mercatorum",
+      "cloneShortName": "ERA",
+      "fictionalId": 1727,
+      "foundedSource": "https://www.wikidata.org/wiki/Q910711",
+      "id": 2662,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SD_Erandio_Club&oldid=1379423557",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SD_Erandio_Club&oldid=1379423557",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Erandium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

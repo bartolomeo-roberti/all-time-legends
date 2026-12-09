@@ -1,0 +1,50 @@
+{
+  "name": "FC Podillya Khmelnytskyi",
+  "fullName": "Football Club Podillya Khmelnytskyi",
+  "shortName": "KHM",
+  "country": "UKR",
+  "founded": "1926",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#b9b9ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#000066",
+        "shorts": "#000066",
+        "socks": "#0000ff",
+        "description": "blue, navy trim; navy shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chmielnicius Fortis",
+      "cloneShortName": "CHM",
+      "fictionalId": 1303,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2494187",
+      "id": 2180,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Podillya_Khmelnytskyi&oldid=1384716595",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Podillya_Khmelnytskyi&oldid=1384716595",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chmielnicius",
+      "latinCitySource": "la-label"
+    }
+  }
+}

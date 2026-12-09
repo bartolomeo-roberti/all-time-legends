@@ -1,0 +1,72 @@
+{
+  "name": "Torino",
+  "fullName": "Torino Football Club",
+  "shortName": "TOR",
+  "country": "ITA",
+  "founded": "2005",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#691b25",
+        "pattern": "plain",
+        "trim": "#641923",
+        "shorts": "#ffffff",
+        "socks": "#65001b",
+        "description": "maroon; white shorts, maroon socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#641923",
+        "shorts": "#65001b",
+        "socks": "#691b25",
+        "description": "white, maroon trim; maroon shorts, maroon socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coppa Italia", "season": "1935/36" },
+    { "competition": "Coppa Italia", "season": "1942/43" },
+    { "competition": "Serie A", "season": "1942/43" },
+    { "competition": "Serie A", "season": "1945/46" },
+    { "competition": "Serie A", "season": "1946/47" },
+    { "competition": "Serie A", "season": "1947/48" },
+    { "competition": "Serie A", "season": "1948/49" },
+    { "competition": "Serie B", "season": "1959/60" },
+    { "competition": "Coppa Italia", "season": "1967/68" },
+    { "competition": "Coppa Italia", "season": "1970/71" },
+    { "competition": "Serie A", "season": "1975/76" },
+    { "competition": "Serie B", "season": "1989/90" },
+    { "competition": "Serie B", "season": "1990/91" },
+    { "competition": "Mitropa Cup", "season": "1991" },
+    { "competition": "Coppa Italia", "season": "1992/93" },
+    { "competition": "Serie B", "season": "2000/01" },
+    { "competition": "Iraq FA Cup", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2768" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Taurinum Ferreum",
+      "cloneShortName": "FER",
+      "fictionalId": 189,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2768",
+      "id": 334,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Torino_FC&oldid=1381399926",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Torino_FC&oldid=1381399926",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Taurinum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

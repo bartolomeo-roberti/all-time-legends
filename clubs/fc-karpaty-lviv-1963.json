@@ -1,0 +1,54 @@
+{
+  "name": "FC Karpaty Lviv",
+  "fullName": "Football Club Karpaty Lviv",
+  "shortName": "KRP",
+  "country": "UKR",
+  "founded": "1963",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "green and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#007a00",
+        "shorts": "#008100",
+        "socks": "#008100",
+        "description": "green, dark green trim; green shorts, green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Soviet First League", "season": "1979" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Leopolis Ruthena",
+      "cloneShortName": "RUT",
+      "fictionalId": 902,
+      "foundedSource": "https://www.wikidata.org/wiki/Q223360",
+      "id": 1697,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Karpaty_Lviv&oldid=1383323066",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Karpaty_Lviv&oldid=1383323066",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Leopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

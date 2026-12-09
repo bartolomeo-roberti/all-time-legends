@@ -1,0 +1,51 @@
+{
+  "name": "SV Sodingen",
+  "fullName": "Sportverein Sodingen",
+  "shortName": "SOD",
+  "country": "GER",
+  "founded": "1912",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007700",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "dark green and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#1a4030",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#1a4030",
+        "socks": "#ffffff",
+        "description": "dark green, white trim; dark green shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Herna Fossarum",
+      "cloneShortName": "FSS",
+      "fictionalId": 1309,
+      "foundedSource": "https://www.wikidata.org/wiki/Q113331",
+      "id": 2186,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=SV_Sodingen&oldid=170152269",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=SV_Sodingen&oldid=170152269",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Herna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

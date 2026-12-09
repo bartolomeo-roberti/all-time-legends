@@ -1,0 +1,39 @@
+{
+  "name": "Újpesti Törekvés SE",
+  "fullName": "Újpesti Törekvés Sport Egyesület",
+  "shortName": "TSE",
+  "country": "HUN",
+  "founded": "1908",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#7700dd",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#7700dd",
+        "shorts": "#7700dd",
+        "socks": "#7700dd",
+        "description": "purple and white vertical stripes; purple shorts, purple socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Budapestinum Militare",
+      "cloneShortName": "MII",
+      "fictionalId": 1051,
+      "foundedSource": "https://www.wikidata.org/wiki/Q20740273",
+      "id": 1916,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%9Ajpesti_T%C3%B6rekv%C3%A9s_SE&oldid=1328286842",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Budapestinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

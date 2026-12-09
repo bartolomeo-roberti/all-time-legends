@@ -1,0 +1,50 @@
+{
+  "name": "IK Brage",
+  "fullName": "Idrottsklubben Brage",
+  "shortName": "IKB",
+  "country": "SWE",
+  "founded": "1925",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#009030",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "green, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f4f4f4",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Borlanga Robusta",
+      "cloneShortName": "BGA",
+      "fictionalId": 1538,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1140076",
+      "id": 2436,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IK_Brage&oldid=1365431735",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IK_Brage&oldid=1365431735",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Borlanga",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "PFC Spartak Varna",
+  "fullName": "Professional Football Club Spartak Varna",
+  "shortName": "SPV",
+  "country": "BUL",
+  "founded": "1918",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0315f1",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0315f1",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1635778" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Odessus Thracica",
+      "cloneShortName": "DSS",
+      "fictionalId": 1084,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1635778",
+      "id": 1952,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Spartak_Varna&oldid=1383580613",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Spartak_Varna&oldid=1383580613",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Odessus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

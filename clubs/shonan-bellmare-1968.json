@@ -1,0 +1,59 @@
+{
+  "name": "Shonan Bellmare",
+  "shortName": "SHO",
+  "country": "JPN",
+  "founded": "1968",
+  "colours": { "primary": "#50b04a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#8be841",
+        "pattern": "plain",
+        "trim": "#0000d0",
+        "shorts": "#38e64e",
+        "socks": "#08e524",
+        "description": "lime, blue trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Emperor's Cup", "season": "1994" },
+    { "competition": "Asian Cup Winners' Cup", "season": "1995" },
+    { "competition": "J2 League", "season": "2014" },
+    { "competition": "J2 League", "season": "2017" },
+    { "competition": "J.League Cup", "season": "2018" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q692856" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hiratsuca Litorea",
+      "cloneShortName": "LTR",
+      "fictionalId": 5,
+      "foundedSource": "https://www.wikidata.org/wiki/Q692856",
+      "id": 9,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Shonan_Bellmare&oldid=1384062026",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Shonan_Bellmare&oldid=1384062026",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hiratsuca",
+      "latinCitySource": "latinized"
+    }
+  }
+}

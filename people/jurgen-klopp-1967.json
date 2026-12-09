@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Jürgen Klopp", "given": "Jürgen", "family": "Klopp" },
+  "born": "1967",
+  "nationality": "GER",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 213,
+    "formation": "4-3-3",
+    "otherFormations": ["4-2-3-1"],
+    "characteristics": {
+      "tempo": 5,
+      "pressing": 5,
+      "lineHeight": 5,
+      "discipline": -2,
+      "reading": 1,
+      "developing": 1,
+      "motivating": 2
+    },
+    "spells": [
+      { "team": "1-fsv-mainz-05-1905", "from": 2001, "to": 2008 },
+      { "team": "borussia-dortmund-1909", "from": 2008, "to": 2015 },
+      { "team": "liverpool-1892", "from": 2015, "to": 2024 },
+      { "team": "GER", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "borussia-dortmund-1909", "competition": "Bundesliga", "season": "2010/11" },
+      { "team": "borussia-dortmund-1909", "competition": "Bundesliga", "season": "2011/12" },
+      { "team": "borussia-dortmund-1909", "competition": "DFB-Pokal", "season": "2011/12" },
+      { "team": "borussia-dortmund-1909", "competition": "Franz Beckenbauer Supercup", "season": "2013/14" },
+      { "team": "borussia-dortmund-1909", "competition": "Franz Beckenbauer Supercup", "season": "2014/15" },
+      { "team": "liverpool-1892", "competition": "UEFA Champions League", "season": "2018/19" },
+      { "team": "liverpool-1892", "competition": "FIFA Club World Cup", "season": "2019" },
+      { "team": "liverpool-1892", "competition": "Premier League", "season": "2019/20" },
+      { "team": "liverpool-1892", "competition": "UEFA Super Cup", "season": "2019/20" },
+      { "team": "liverpool-1892", "competition": "EFL Cup", "season": "2021/22" },
+      { "team": "liverpool-1892", "competition": "FA Cup", "season": "2021/22" },
+      { "team": "liverpool-1892", "competition": "FA Community Shield", "season": "2022/23" },
+      { "team": "liverpool-1892", "competition": "EFL Cup", "season": "2023/24" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q83106" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jürgen_Klopp" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "tempo",
+            "quote": "He has described his sides as playing \"heavy metal\" football, in reference to their pressing and high attacking output.",
+            "source": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp"
+          },
+          {
+            "kind": "pressing",
+            "quote": "Klopp is a notable proponent of Gegenpressing, a tactic in which the team immediately attempts to win back possession after losing the ball, rather than falling back to regroup.",
+            "source": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp"
+          },
+          {
+            "kind": "lineHeight",
+            "quote": "It also requires high levels of discipline: The team must be compact to close down spaces for the opponent to thread passes through, and must learn when to stop pressing to avoid exhaustion and protect from long balls passed into the space behind the pressing defence.",
+            "source": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp"
+          },
+          {
+            "kind": "discipline",
+            "quote": "His sides were usually well-drilled and intense, but Klopp’s high-energy teams also played on emotional edge rather than with the strict control associated with the most disciplinarian managers.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Klopp is often credited with pioneering the resurgence of Gegenpressing in modern football, and is regarded by fellow professional managers and players as one of the best managers in the world.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He repeatedly trusted very young players, including Harvey Elliott at Liverpool and Mario Götze at Dortmund, and turned them into regular first-team contributors.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "As well as receiving plaudits for his tactics, Klopp is also highly regarded as a motivator, with Liverpool forward Roberto Firmino saying: \"He motivates us in a different way every day\", and being praised by Guardiola as a \"huge motivator\".",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "However, for the remainder of the season, the 4–3–3 formation, as with the previous two seasons, became Klopp's preferred setup as his side finished as runners-up in the Premier League and reached a second consecutive Champions League final, where Klopp won his first Champions League title as a manager.",
+        "formationSource": "https://en.wikipedia.org/wiki/Jürgen_Klopp",
+        "id": 28,
+        "otherFormations": [
+          {
+            "formation": "4-2-3-1",
+            "quote": "In the early part of the 2018–19 season Klopp, at times, used the 4–2–3–1 formation, which he had previously used at Dortmund.",
+            "source": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp"
+          }
+        ],
+        "sources": [
+          { "reference": "Q83106", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jürgen_Klopp", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Bundesliga titles with Borussia Dortmund, the Premier League with Liverpool, and the UEFA Champions League, establishing himself as a top coach over two decades."
+      },
+      "dnaCode": "JJP",
+      "id": 11034,
+      "lookPhotoDate": "2019-08-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Halmstads BK",
+  "shortName": "HAL",
+  "country": "SWE",
+  "founded": "1914",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0044ff",
+        "pattern": "plain",
+        "trim": "#00279d",
+        "shorts": "#000000",
+        "socks": "#0044ff",
+        "description": "blue, royal blue trim; black shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#d3d3d3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Allsvenskan", "season": "1976" },
+    { "competition": "Allsvenskan", "season": "1979" },
+    { "competition": "Svenska Cupen", "season": "1994/95" },
+    { "competition": "Allsvenskan", "season": "1997" },
+    { "competition": "Allsvenskan", "season": "2000" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q584858" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Halmostadium Litorale",
+      "cloneShortName": "HAB",
+      "fictionalId": 599,
+      "foundedSource": "https://www.wikidata.org/wiki/Q584858",
+      "id": 911,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Halmstads_BK&oldid=1384637439",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Halmstads_BK&oldid=1384637439",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Halmostadium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

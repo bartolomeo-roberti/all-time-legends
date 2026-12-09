@@ -1,0 +1,156 @@
+{
+  "name": { "known": "Atkinson", "given": "Ron", "family": "Atkinson", "full": "Ronald Frederick Atkinson" },
+  "born": "1939",
+  "nationality": "ENG",
+  "appearance": {
+    "height": 175,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "grey",
+    "beardStyle": "none",
+    "skinTone": "very-light",
+    "features": "Atkinson possessed a lithe physique that allowed for explosive bursts of speed. His nimble footwork and agile movements were characteristic of his tricky playing style."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "RAM", "level": 1 },
+      { "position": "LAM", "level": 1 },
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1965,
+    "mainClub": "oxford-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 232,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 213,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 232,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "Atkinson, a 1939 Center Forward, was a powerful striker known for his physicality and direct approach.",
+    "careerSummary": "Emerged at Aston Villa; peak at Manchester United (1960s); dynamic forward known for his pace and trickery.",
+    "career": [
+      { "season": "1956/57", "club": "aston-villa-1874" },
+      { "season": "1957/58", "club": "aston-villa-1874" },
+      { "season": "1958/59", "club": "aston-villa-1874" },
+      { "season": "1959/60", "club": "oxford-1893" },
+      { "season": "1960/61", "club": "oxford-1893" },
+      { "season": "1961/62", "club": "oxford-1893" },
+      { "season": "1962/63", "club": "oxford-1893" },
+      { "season": "1963/64", "club": "oxford-1893" },
+      { "season": "1964/65", "club": "oxford-1893" },
+      { "season": "1965/66", "club": "oxford-1893" },
+      { "season": "1966/67", "club": "oxford-1893" },
+      { "season": "1967/68", "club": "oxford-1893" },
+      { "season": "1968/69", "club": "oxford-1893" },
+      { "season": "1969/70", "club": "oxford-1893" },
+      { "season": "1970/71", "club": "oxford-1893" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q344875" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ATK",
+      "hairText": "Black, short, wavy",
+      "id": 3265,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:RonAtkinson.JPG",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "noHonours": true,
+        "stays": [
+          { "apps": 0, "club": "aston-villa-1874", "from": 1956, "goals": 0, "to": 1959 },
+          { "apps": 384, "club": "oxford-1893", "from": 1959, "goals": 14, "to": 1971 }
+        ]
+      }
+    }
+  }
+}

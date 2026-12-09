@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Amara Diouf", "given": "Amara", "family": "Diouf", "full": "Amara Hady Diouf" },
+  "born": "2008",
+  "nationality": "SEN",
+  "appearance": { "height": 174, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "fenerbahce-istanbul-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 156,
+        "leadership": 80,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "CFW known for explosive acceleration and clinical finishing; mid-2020s Senegalese teenage prodigy.",
+    "careerSummary": "Emerged at Génération Foot; prolific peak at Metz (2022-23); youngest Senegalese Ligue 1 scorer.",
+    "career": [
+      { "season": "2022/23", "club": "generation-foot-2000", "apps": 0, "goals": 0 },
+      { "season": "2023/24", "club": "generation-foot-2000", "apps": 1, "goals": 0 },
+      { "season": "2024/25", "club": "generation-foot-2000" },
+      { "season": "2025/26", "club": "generation-foot-2000", "apps": 0, "goals": 0 },
+      { "season": "2026/27", "club": "fenerbahce-istanbul-1907", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "from": 2023, "to": 2023, "caps": 1, "goals": 0 },
+      { "team": "SEN", "from": 2024, "to": 2024, "caps": 1, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "generation-foot-2000", "competition": "Ligue 1 (Senegal)", "season": "2022/23" },
+      { "team": "SEN", "competition": "U-17 Africa Cup of Nations", "season": "2023" }
+    ],
+    "awards": [
+      { "name": "U-17 Africa Cup of Nations Golden Boot", "season": "2023" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q118436045" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "DOF",
+      "id": 7601,
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "period", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 2, "team": "Senegal" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "generation-foot-2000", "from": 2023, "to": 2025 },
+          { "club": "fenerbahce-istanbul-1907", "from": 2026 }
+        ]
+      }
+    }
+  }
+}

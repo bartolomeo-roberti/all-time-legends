@@ -1,0 +1,57 @@
+{
+  "name": "Atlas F.C.",
+  "fullName": "Club Atlas Fútbol Club",
+  "shortName": "TLS",
+  "country": "MEX",
+  "founded": "1916",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#9d1a1a",
+        "pattern": "halves",
+        "patternColour": "#010101",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#1b1b1b",
+        "description": "dark red and black halves, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#1c1c1c",
+        "trim": "#9d1a1a",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes, dark red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga MX", "season": "2021" },
+    { "competition": "Liga MX", "season": "2022" },
+    { "competition": "Campeón de Campeones", "season": "2022/23" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Guadalaxara Montium",
+      "cloneShortName": "GUA",
+      "fictionalId": 539,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1023532",
+      "id": 816,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atlas_F.C.&oldid=1383231434",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atlas_F.C.&oldid=1383231434",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Guadalaxara",
+      "latinCitySource": "la-label"
+    }
+  }
+}

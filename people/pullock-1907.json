@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Püllöck", "given": "Adalbert", "family": "Püllöck", "full": "Adalbert Püllöck" },
+  "born": "1907",
+  "nationality": "ROU",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1932,
+    "mainClub": "ca-oradea-1910",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 61,
+        "sweeping": 42,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Püllöck (1907, GK, Romania): Rugged shot-stopper; known for commanding presence in early 20th-century football.",
+    "careerSummary": "Emerged at MTK Budapest; legendary peak at Ferencváros (1920s); Hungary's first world-class goalkeeper.",
+    "career": [
+      { "season": "1931/32", "club": "ca-oradea-1910" },
+      { "season": "1932/33", "club": "ca-oradea-1910" },
+      { "season": "1933/34", "club": "ca-oradea-1910" },
+      { "season": "1934/35", "club": "ca-oradea-1910" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1932, "to": 1932 },
+      { "team": "ROU", "from": 1933, "to": 1933 },
+      { "team": "ROU", "from": 1934, "to": 1934 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q924888" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ABP",
+      "id": 6863,
+      "player": {
+        "careerSources": ["period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 4, "from": 1932, "goals": 0, "rows": 3, "team": "Romania", "to": 1934 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "ca-oradea-1910", "from": 1931, "to": 1935 },
+          { "clubName": "Crișana Oradea" }
+        ]
+      }
+    }
+  }
+}

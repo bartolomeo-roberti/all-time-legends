@@ -1,0 +1,57 @@
+{
+  "name": "F.A.S. Naoussa",
+  "fullName": "Football Athletic Society Naoussa",
+  "shortName": "FAS",
+  "country": "GRE",
+  "founded": "1962",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#0000ff",
+        "shorts": "#000000",
+        "socks": "#0000ff",
+        "description": "blue and black vertical stripes; black shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000cc",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white, blue trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League (Greece)", "season": "1992/93" },
+    { "competition": "Primera División de El Salvador", "season": "1994/95" },
+    { "competition": "Primera División de El Salvador", "season": "1995/96" },
+    { "competition": "Primera División de El Salvador", "season": "2021" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Naoussa Vinifera",
+      "cloneShortName": "VNF",
+      "fictionalId": 648,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3032016",
+      "id": 984,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Naoussa_F.C.&oldid=1382220833",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Naoussa_F.C.&oldid=1382220833",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Naoussa",
+      "latinCitySource": "latinized"
+    }
+  }
+}

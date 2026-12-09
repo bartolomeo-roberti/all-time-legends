@@ -1,0 +1,52 @@
+{
+  "name": "Dunfermline Athletic F.C.",
+  "fullName": "Dunfermline Athletic Football Club",
+  "shortName": "DAF",
+  "country": "SCO",
+  "founded": "1885",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#060606",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#212121",
+        "pattern": "stripes",
+        "patternColour": "#7c6f21",
+        "trim": "#212121",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and brown vertical stripes; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dunfermlina Regalis",
+      "cloneShortName": "DUN",
+      "fictionalId": 1382,
+      "foundedSource": "https://www.wikidata.org/wiki/Q390256",
+      "id": 2260,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dunfermline_Athletic_F.C.&oldid=1380277183",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dunfermline_Athletic_F.C.&oldid=1380277183",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dunfermlina",
+      "latinCitySource": "latinized"
+    }
+  }
+}

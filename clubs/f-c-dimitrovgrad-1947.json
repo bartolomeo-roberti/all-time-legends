@@ -1,0 +1,50 @@
+{
+  "name": "F.C. Dimitrovgrad",
+  "fullName": "Football Club Dimitrovgrad",
+  "shortName": "DGR",
+  "country": "BUL",
+  "founded": "1947",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "bordure", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#0000ff",
+        "socks": "#ffff00",
+        "description": "yellow; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffff00",
+        "socks": "#0000ff",
+        "description": "blue; yellow shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dimitrovgradum Textorum",
+      "cloneShortName": "DIM",
+      "fictionalId": 1136,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5423687",
+      "id": 2006,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dimitrovgrad&oldid=1344341068",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dimitrovgrad&oldid=1344341068",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dimitrovgradum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "FC St. Gallen",
+  "fullName": "Football Club St. Gallen",
+  "shortName": "STG",
+  "country": "SUI",
+  "founded": "1879",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#087b57",
+        "pattern": "plain",
+        "trim": "#f2f2f2",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "green, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#087b57",
+        "trim": "#f37a00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and green vertical stripes, orange trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss Super League", "season": "1999/00" },
+    { "competition": "Swiss Challenge League", "season": "2011/12" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q659212" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctogallum Velleris",
+      "cloneShortName": "SBY",
+      "fictionalId": 334,
+      "foundedSource": "https://www.wikidata.org/wiki/Q659212",
+      "id": 538,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_St._Gallen&oldid=1376670707",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_St._Gallen&oldid=1376670707",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctogallum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

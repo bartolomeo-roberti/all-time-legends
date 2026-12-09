@@ -1,0 +1,69 @@
+{
+  "name": { "known": "Bill Nicholson", "given": "Bill", "family": "Nicholson" },
+  "born": "1919",
+  "nationality": "ENG",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 0, "reading": -1, "developing": 1, "motivating": 2 },
+    "spells": [
+      { "team": "tottenham-1882", "from": 1958, "to": 1974 }
+    ],
+    "honours": [
+      { "team": "tottenham-1882", "competition": "FA Cup", "season": "1960/61" },
+      { "team": "tottenham-1882", "competition": "Football League First Division", "season": "1960/61" },
+      { "team": "tottenham-1882", "competition": "FA Community Shield", "season": "1961/62" },
+      { "team": "tottenham-1882", "competition": "FA Cup", "season": "1961/62" },
+      { "team": "tottenham-1882", "competition": "FA Community Shield", "season": "1962/63" },
+      { "team": "tottenham-1882", "competition": "UEFA Cup Winners' Cup", "season": "1962/63" },
+      { "team": "tottenham-1882", "competition": "FA Cup", "season": "1966/67" },
+      { "team": "tottenham-1882", "competition": "FA Community Shield", "season": "1967/68" },
+      { "team": "tottenham-1882", "competition": "EFL Cup", "season": "1970/71" },
+      { "team": "tottenham-1882", "competition": "Anglo-Italian League Cup", "season": "1971" },
+      { "team": "tottenham-1882", "competition": "UEFA Europa League", "season": "1971/72" },
+      { "team": "tottenham-1882", "competition": "EFL Cup", "season": "1972/73" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q712767" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Bill_Nicholson_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His Tottenham sides were known for strong organisation and control, and his emphasis on a more structured, short-passing style underpinned the club’s sustained success.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Nicholson’s Spurs could adapt in big games, including the 1963 Cup Winners’ Cup final win, but his greatest reputation was as a builder rather than a live-match tactician.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He helped integrate and back youth such as Steve Perryman, who became a long-serving first-team regular under him at Tottenham.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "His war experiences taught him the man-management skills which were to have such a great effect later in his career.",
+            "source": "editor"
+          }
+        ],
+        "id": 82,
+        "sources": [
+          { "reference": "Q712767", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Bill_Nicholson_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Football League First Division, three FA Cups, two League Cups, and two European trophies with Tottenham Hotspur over a 16-year tenure."
+      },
+      "dnaCode": "BII",
+      "id": 11060,
+      "lookPhotoDate": "1961-10-31",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Bill_Nicholson_(1961).jpg"
+    }
+  }
+}

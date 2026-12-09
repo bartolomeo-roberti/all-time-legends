@@ -1,0 +1,55 @@
+{
+  "name": "FCM Bacău",
+  "shortName": "FCB",
+  "country": "ROU",
+  "founded": "1950",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e9ff36",
+        "pattern": "plain",
+        "trim": "#154fbb",
+        "shorts": "#154fbb",
+        "socks": "#e9ff36",
+        "description": "yellow, royal blue trim; royal blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#0059c6",
+        "pattern": "plain",
+        "trim": "#0059c6",
+        "shorts": "#0059c6",
+        "socks": "#0059c6",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1966/67" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q639091" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bacovia Ignifera",
+      "cloneShortName": "IRA",
+      "fictionalId": 1813,
+      "foundedSource": "https://www.wikidata.org/wiki/Q639091",
+      "id": 2748,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FCM_Bac%C4%83u&oldid=1374921573",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FCM_Bac%C4%83u&oldid=1374921573",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bacovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

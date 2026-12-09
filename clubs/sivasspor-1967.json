@@ -1,0 +1,57 @@
+{
+  "name": "Sivasspor",
+  "shortName": "SIV",
+  "country": "TUR",
+  "founded": "1967",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e00000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#e00000",
+        "shorts": "#e00000",
+        "socks": "#e00000",
+        "description": "red and white vertical stripes; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#efefef",
+        "pattern": "plain",
+        "trim": "#efefef",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "TFF 1. Lig", "season": "2016/17" },
+    { "competition": "Turkish Cup", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q372599" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sebastea Fortis",
+      "cloneShortName": "SEB",
+      "fictionalId": 741,
+      "foundedSource": "https://www.wikidata.org/wiki/Q372599",
+      "id": 1122,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sivasspor&oldid=1376230663",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sivasspor&oldid=1376230663",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sebastea",
+      "latinCitySource": "la-label"
+    }
+  }
+}

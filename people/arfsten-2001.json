@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Arfsten", "given": "Max", "family": "Arfsten", "full": "Maximilian Michael Arfsten" },
+  "born": "2001",
+  "nationality": "USA",
+  "appearance": { "height": 185, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "columbus-crew-1994",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Versatile CFW known for work rate and adaptability; a rising figure in U.S. soccer's evolving attacking play.",
+    "careerSummary": "Emerged at FC Midtjylland academy; peak at Viborg FF (2021-23); rising Danish forward.",
+    "career": [
+      { "season": "2022", "clubName": "San Jose Earthquakes II", "apps": 24, "goals": 9 },
+      { "season": "2023", "club": "columbus-crew-1994", "apps": 12, "goals": 2 },
+      { "season": "2024", "club": "columbus-crew-1994", "apps": 31, "goals": 4 },
+      { "season": "2025", "club": "columbus-crew-1994", "apps": 29, "goals": 4 },
+      { "season": "2026", "club": "columbus-crew-1994", "apps": 17, "goals": 4 },
+      { "season": "2026/27", "club": "middlesbrough-1876", "apps": 11, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "USA", "from": 2025, "to": 2025, "caps": 16, "goals": 1 },
+      { "team": "USA", "from": 2026, "to": 2026, "caps": 5, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "columbus-crew-1994", "competition": "MLS Cup", "season": "2023" },
+      { "team": "columbus-crew-1994", "competition": "Leagues Cup", "season": "2024" }
+    ],
+    "awards": [
+      { "name": "MLS All-Star", "season": "2025" },
+      { "name": "MLS All-Star", "season": "2026" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q117309867" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MFT",
+      "id": 8367,
+      "lookPhotoDate": "2026-05-10",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Max_Arfsten_NYCFC_v_Columbus_10_May_2026-63.jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "apps": 21, "from": 2025, "goals": 1, "rows": 2, "team": "United States", "to": 2025 }
+        ],
+        "palmares": [
+          { "competition": "Major League Soccer", "count": 1 }
+        ],
+        "stays": [
+          { "apps": 24, "clubName": "San Jose Earthquakes II", "from": 2022, "goals": 9, "to": 2022 },
+          { "apps": 89, "club": "columbus-crew-1994", "from": 2022, "goals": 14, "to": 2026 },
+          { "apps": 11, "club": "middlesbrough-1876", "from": 2026, "goals": 1 }
+        ]
+      }
+    }
+  }
+}

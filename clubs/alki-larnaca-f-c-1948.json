@@ -1,0 +1,50 @@
+{
+  "name": "Alki Larnaca F.C.",
+  "fullName": "Alki Larnaca Football Club",
+  "shortName": "ALK",
+  "country": "CYP",
+  "founded": "1948",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000080",
+        "pattern": "plain",
+        "trim": "#000080",
+        "shorts": "#000080",
+        "socks": "#000080",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Larnaca Maris",
+      "cloneShortName": "LRN",
+      "fictionalId": 1671,
+      "foundedSource": "https://www.wikidata.org/wiki/Q658131",
+      "id": 2571,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alki_Larnaca_FC&oldid=1369674310",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Alki_Larnaca_FC&oldid=1369674310",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Larnaca",
+      "latinCitySource": "latinized"
+    }
+  }
+}

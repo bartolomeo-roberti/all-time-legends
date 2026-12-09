@@ -1,0 +1,56 @@
+{
+  "name": { "known": "Park Jong-hwan", "given": "Park", "family": "Jong-hwan" },
+  "born": "1938",
+  "nationality": "KOR",
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "teamName": "Seoul City", "from": 1976, "to": 1988 },
+      { "teamName": "South Korea U20", "from": 1980, "to": 1983 },
+      { "teamName": "South Korea B", "from": 1983, "to": 1983 },
+      { "team": "KOR", "from": 1983, "to": 1984 },
+      { "teamName": "South Korea B", "from": 1984, "to": 1986 },
+      { "team": "KOR", "from": 1986, "to": 1988 },
+      { "team": "seongnam-fc-1989", "from": 1988, "to": 1996 },
+      { "team": "KOR", "from": 1990, "to": 1990 },
+      { "team": "KOR", "from": 1995, "to": 1995 },
+      { "team": "KOR", "from": 1996, "to": 1996 },
+      { "teamName": "Wuhan Hongjinlong", "from": 1998, "to": 1998 },
+      { "teamName": "Daegu FC", "from": 2002, "to": 2006 },
+      { "team": "seongnam-fc-1989", "from": 2014, "to": 2014 }
+    ],
+    "honours": [
+      { "team": "seongnam-fc-1989", "competition": "Korean League Cup", "season": "1992" },
+      { "team": "seongnam-fc-1989", "competition": "K League 1", "season": "1993" },
+      { "team": "seongnam-fc-1989", "competition": "K League 1", "season": "1994" },
+      { "team": "seongnam-fc-1989", "competition": "AFC Champions League Elite", "season": "1994/95" },
+      { "team": "seongnam-fc-1989", "competition": "K League 1", "season": "1995" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q7137835" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Park_Jong-hwan_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "However, he was also criticised for his oppressive style and violence against players, which earned him the nickname \"Bat Park\".",
+            "source": "https://en.wikipedia.org/wiki/Park_Jong-hwan_(footballer)"
+          }
+        ],
+        "id": 668,
+        "sources": [
+          { "reference": "Q7137835", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Park_Jong-hwan_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple national titles and cups, including three K League 1 titles and an Asian Club Championship with Ilhwa Chunma."
+      },
+      "dnaCode": "JNW",
+      "id": 11445
+    }
+  }
+}

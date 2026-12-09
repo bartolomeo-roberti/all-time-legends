@@ -1,0 +1,72 @@
+{
+  "name": { "known": "Václav Ježek", "given": "Václav", "family": "Ježek" },
+  "born": "1923",
+  "nationality": "TCH",
+  "coach": {
+    "stature": 194,
+    "characteristics": { "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "ac-sparta-prague-1893", "from": 1963, "to": 1969 },
+      { "teamName": "ADO Den Haag", "from": 1969, "to": 1972 },
+      { "team": "TCH", "from": 1972, "to": 1978 },
+      { "team": "feyenoord-1908", "from": 1978, "to": 1982 },
+      { "team": "ac-sparta-prague-1893", "from": 1982, "to": 1984 },
+      { "team": "zurich-1896", "from": 1984, "to": 1986 },
+      { "team": "ac-sparta-prague-1893", "from": 1986, "to": 1988 },
+      { "team": "ac-sparta-prague-1893", "from": 1990, "to": 1991 },
+      { "teamName": "Representation of Czechs and Slovaks (RCS)", "from": 1993, "to": 1993 }
+    ],
+    "honours": [
+      { "team": "ac-sparta-prague-1893", "competition": "Czechoslovak First League", "season": "1964/65" },
+      { "team": "ac-sparta-prague-1893", "competition": "Czechoslovak First League", "season": "1966/67" },
+      { "team": "TCH", "competition": "UEFA European Championship", "season": "1976" },
+      { "team": "feyenoord-1908", "competition": "KNVB Cup", "season": "1979/80" },
+      { "team": "ac-sparta-prague-1893", "competition": "Czechoslovak Cup", "season": "1983/84" },
+      { "team": "ac-sparta-prague-1893", "competition": "Czechoslovak First League", "season": "1983/84" },
+      { "team": "ac-sparta-prague-1893", "competition": "Czechoslovak First League", "season": "1986/87" },
+      { "team": "ac-sparta-prague-1893", "competition": "Czechoslovak Cup", "season": "1987/88" },
+      { "team": "ac-sparta-prague-1893", "competition": "Czechoslovak First League", "season": "1987/88" },
+      { "team": "ac-sparta-prague-1893", "competition": "Czechoslovak First League", "season": "1990/91" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2205632" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Václav_Ježek" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Ježek kept Sparta Prague and Czechoslovakia successful over long spells, suggesting strong control and organization, though his record does not show the sort of hard-edged disciplinary reputation of the very strictest managers.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "His 1976 European Championship triumph, including the final comeback win over West Germany, shows strong in-match adjustment and game management at the highest level.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He did work with youth at the 1989 FIFA World Youth Championship, where players like Jiří Novotný and Daniel Šmejkal were in his squad, but his record is defined more by managing established teams than by producing a stream of first-team graduates.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won the 1976 UEFA European Championship with Czechoslovakia and multiple domestic titles with Sparta Prague, which marks him as an elite builder of winning squads.",
+            "source": "editor"
+          }
+        ],
+        "id": 111,
+        "sources": [
+          { "reference": "Q2205632", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Václav_Ježek", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the UEFA European Championship with Czechoslovakia and multiple Czechoslovak First League titles with Sparta Prague."
+      },
+      "dnaCode": "VJE",
+      "id": 11077
+    }
+  }
+}

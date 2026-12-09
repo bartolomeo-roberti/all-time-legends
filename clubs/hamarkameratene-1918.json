@@ -1,0 +1,50 @@
+{
+  "name": "Hamarkameratene",
+  "shortName": "HMR",
+  "country": "NOR",
+  "founded": "1918",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#eeeeee",
+        "shorts": "#00924f",
+        "socks": "#ffffff",
+        "description": "white; green shorts, white socks"
+      },
+      "away": {
+        "shirt": "#00924f",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#009150",
+        "description": "green and white vertical stripes, white trim; white shorts, green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hammaria Lacustris",
+      "cloneShortName": "HMM",
+      "fictionalId": 1095,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1130961",
+      "id": 1963,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hamarkameratene&oldid=1383253522",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hamarkameratene&oldid=1383253522",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hammaria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

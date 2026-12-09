@@ -1,0 +1,53 @@
+{
+  "name": "SC Wacker Wien",
+  "shortName": "WEN",
+  "country": "AUT",
+  "founded": "1908",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q684205" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vindobona Solis",
+      "cloneShortName": "VAK",
+      "fictionalId": 868,
+      "foundedSource": "https://www.wikidata.org/wiki/Q684205",
+      "id": 1622,
+      "kits": {
+        "away": {
+          "source": "https://it.wikipedia.org/w/index.php?title=Sportclub_Wacker&oldid=151462559",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://it.wikipedia.org/w/index.php?title=Sportclub_Wacker&oldid=151462559",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vindobona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

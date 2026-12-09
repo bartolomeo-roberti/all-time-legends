@@ -1,0 +1,50 @@
+{
+  "name": "K. Berchem Sport",
+  "fullName": "Koninklijke Berchem Sport",
+  "shortName": "KBS",
+  "country": "BEL",
+  "founded": "1906",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Antverpia Navigata",
+      "cloneShortName": "NTA",
+      "fictionalId": 660,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3174211",
+      "id": 1004,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Berchem_Sport&oldid=1358388249",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Berchem_Sport&oldid=1358388249",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Antverpia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

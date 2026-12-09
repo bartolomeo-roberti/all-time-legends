@@ -1,0 +1,38 @@
+{
+  "name": { "known": "Tony Barton", "given": "Tony", "family": "Barton" },
+  "born": "1937",
+  "nationality": "ENG",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "aston-villa-1874", "from": 1982, "to": 1984 },
+      { "teamName": "Northampton Town", "from": 1984, "to": 1985 },
+      { "team": "portsmouth-f-c-1898", "from": 1991, "to": 1991, "caretaker": true }
+    ],
+    "honours": [
+      { "team": "aston-villa-1874", "competition": "UEFA Champions League", "season": "1981/82" },
+      { "team": "aston-villa-1874", "competition": "UEFA Super Cup", "season": "1982/83" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q552455" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Tony_Barton_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 589,
+        "sources": [
+          { "reference": "Q552455", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Tony_Barton_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the European Cup and European Super Cup with Aston Villa but had a very brief top-division career as a head coach."
+      },
+      "dnaCode": "OYB",
+      "id": 11384,
+      "lookPhotoDate": "2009-01-24",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Tony_Barton.jpg"
+    }
+  }
+}

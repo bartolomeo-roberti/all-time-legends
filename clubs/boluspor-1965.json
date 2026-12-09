@@ -1,0 +1,51 @@
+{
+  "name": "Boluspor",
+  "shortName": "BLS",
+  "country": "TUR",
+  "founded": "1965",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#f4f4f4",
+        "trim": "#f20000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red and white vertical stripes; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#e00c0c",
+        "pattern": "halves",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#e00c0c",
+        "socks": "#e00c0c",
+        "description": "red and white halves, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bolum Abietum",
+      "cloneShortName": "ABI",
+      "fictionalId": 627,
+      "foundedSource": "https://www.wikidata.org/wiki/Q891679",
+      "id": 955,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Boluspor&oldid=1381579021",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Boluspor&oldid=1381579021",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bolum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

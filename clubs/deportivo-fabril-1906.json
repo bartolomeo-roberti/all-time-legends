@@ -1,0 +1,50 @@
+{
+  "name": "Deportivo Fabril",
+  "shortName": "FAB",
+  "country": "ESP",
+  "founded": "1906",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#c0c0c0",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and white vertical stripes, light grey trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, blue trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Acoruna Luminosa",
+      "cloneShortName": "ACO",
+      "fictionalId": 1112,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1705764",
+      "id": 1980,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_Fabril&oldid=1373808196",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_Fabril&oldid=1373808196",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Acoruna",
+      "latinCitySource": "latinized"
+    }
+  }
+}

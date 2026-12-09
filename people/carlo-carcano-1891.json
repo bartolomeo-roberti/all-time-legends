@@ -1,0 +1,66 @@
+{
+  "name": { "known": "Carlo Carcano", "given": "Carlo", "family": "Carcano" },
+  "born": "1891",
+  "nationality": "ITA",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 2, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "ssc-napoli-1926", "from": 1925, "to": 1926 },
+      { "team": "us-alessandria-calcio-1912-1912", "from": 1926, "to": 1930 },
+      { "team": "ITA", "from": 1928, "to": 1929 },
+      { "team": "juventus-1897", "from": 1930, "to": 1934 },
+      { "team": "inter-1908", "from": 1945, "to": 1946 },
+      { "team": "inter-1908", "from": 1948, "to": 1948 },
+      { "team": "atalanta-1907", "from": 1949, "to": 1949 }
+    ],
+    "honours": [
+      { "team": "juventus-1897", "competition": "Serie A", "season": "1930/31" },
+      { "team": "juventus-1897", "competition": "Serie A", "season": "1931/32" },
+      { "team": "juventus-1897", "competition": "Serie A", "season": "1932/33" },
+      { "team": "juventus-1897", "competition": "Serie A", "season": "1933/34" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q917336" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Carlo_Carcano" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Attingeva al vivaio (oltre a Ferrari lanciò Elvio Banchero, Luigi Bertolini, Felice Borel), studiava assiduamente la disposizione tattica degli avversari da affrontare e dava grande importanza all'allenamento – esemplare il suo lavoro, assieme al preparatore atletico Guido Angeli, per riportare in forma Monti –, attuando anche un rigido regime di sorveglianza dei giocatori.",
+            "source": "https://it.wikipedia.org/wiki/Carlo_Carcano"
+          },
+          {
+            "kind": "reading",
+            "quote": "He was associated with the Metodo system and Juventus’s long run of dominance, which suggests strong tactical management, though the record does not give a famous in-game comeback or adjustment example.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record at Juventus was built around established stars like Orsi, Caligaris, Monti, Cesarini, and Borel II, and the available career record does not show a clear pattern of bringing through young players into the first team.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Juventus to four consecutive league titles from 1930 to 1934, matching one of the most sustained winning runs in Italian football history.",
+            "source": "editor"
+          }
+        ],
+        "id": 86,
+        "sources": [
+          { "reference": "Q917336", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Carlo_Carcano", "type": "wikipedia" }
+        ],
+        "starsReason": "Won four consecutive Serie A titles with Juventus in the early 1930s, establishing a dominant run in Italian football."
+      },
+      "dnaCode": "CCC",
+      "id": 11063,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Carlo_Carcano_1920.png"
+    }
+  }
+}

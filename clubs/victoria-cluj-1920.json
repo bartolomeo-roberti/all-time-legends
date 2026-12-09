@@ -1,0 +1,49 @@
+{
+  "name": "Victoria Cluj",
+  "shortName": "VCT",
+  "country": "ROU",
+  "founded": "1920",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Claudiopolis Arcana",
+      "cloneShortName": "CBC",
+      "fictionalId": 1032,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1511539",
+      "id": 1894,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Victoria_Cluj&oldid=1373147810",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Victoria_Cluj&oldid=1373147810",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Claudiopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

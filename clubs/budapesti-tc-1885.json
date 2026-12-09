@@ -1,0 +1,39 @@
+{
+  "name": "Budapesti TC",
+  "fullName": "Budapesti Torna Club",
+  "shortName": "BTC",
+  "country": "HUN",
+  "founded": "1885",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0800",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ff0800",
+        "shorts": "#ff0800",
+        "socks": "#ff0800",
+        "description": "red and white vertical stripes; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Budapestinum Thermale",
+      "cloneShortName": "THE",
+      "fictionalId": 509,
+      "foundedSource": "https://www.wikidata.org/wiki/Q369955",
+      "id": 771,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Budapesti_TC&oldid=1383526011",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Budapestinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

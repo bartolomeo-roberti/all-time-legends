@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Shimizu", "given": "Ryuzo", "family": "Shimizu", "full": "Ryuzo Shimizu" },
+  "born": "1902",
+  "nationality": "JPN",
+  "appearance": {
+    "height": 170,
+    "build": "slight",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "He had a slender build and a slightly hunched posture, as if perpetually focused on the ball. His movements were economical and precise, reflecting a tactical mind."
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RFW", "level": 3 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1928,
+    "mainClub": "tokyo-shukyu-dan-1917",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "A classic centre-forward, intelligent positioning and aerial presence define his game. He's a reliable goalscorer, always in the right place.",
+    "careerSummary": "A prominent goalscorer in early 20th-century Japan, Shimizu was a consistent performer for top clubs. His prime years were with Tokyo Shukyu-Dan, though his era lacked global attention.",
+    "nationalTeam": [
+      { "team": "JPN", "from": 1923, "to": 1923, "caps": 2, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q603478" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "RZU",
+      "hairText": "Dark, thinning, slicked back",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 2436,
+      "player": {
+        "confidence": "medium",
+        "national": [
+          { "apps": 2, "from": 1923, "goals": 1, "rows": 1, "team": "Japan", "to": 1923 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "tokyo-shukyu-dan-1917" }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "FC Dinamo București II",
+  "fullName": "Fotbal Club Dinamo București II",
+  "shortName": "DB2",
+  "country": "ROU",
+  "founded": "2003",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ec0610",
+        "pattern": "plain",
+        "trim": "#ec0610",
+        "shorts": "#ec0610",
+        "socks": "#ec0610",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ec0610",
+        "shorts": "#ec0610",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga III", "season": "2006/07" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bucaresta Luminosa",
+      "cloneShortName": "BTA",
+      "fictionalId": 670,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3441620",
+      "id": 1017,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dinamo_Bucure%C8%99ti_II&oldid=1381471625",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dinamo_Bucure%C8%99ti_II&oldid=1381471625",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bucaresta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

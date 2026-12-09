@@ -1,0 +1,50 @@
+{
+  "name": "US Avranches",
+  "fullName": "Union Sportive Avranches",
+  "shortName": "AVR",
+  "country": "FRA",
+  "founded": "1897",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0026ff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "white, blue trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#e50000",
+        "pattern": "plain",
+        "trim": "#e50000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Avrincae Montium",
+      "cloneShortName": "AVR",
+      "fictionalId": 1228,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3550489",
+      "id": 2105,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Avranches&oldid=1383712694",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Avranches&oldid=1383712694",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Avrincae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

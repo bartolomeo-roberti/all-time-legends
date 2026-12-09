@@ -1,0 +1,51 @@
+{
+  "name": "R.F.C. de Liège",
+  "fullName": "Royal Football Club de Liège",
+  "shortName": "LGE",
+  "country": "BEL",
+  "founded": "1892",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#294a9c",
+        "trim": "#294a9c",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red and royal blue vertical stripes, royal blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Leodium Carbonis",
+      "cloneShortName": "COI",
+      "fictionalId": 870,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1347229",
+      "id": 1627,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RFC_Li%C3%A8ge&oldid=1378545816",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RFC_Li%C3%A8ge&oldid=1378545816",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Leodium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

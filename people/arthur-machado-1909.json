@@ -1,0 +1,154 @@
+{
+  "name": { "known": "Arthur Machado", "given": "Arthur", "family": "Machado", "full": "Arthur Machado" },
+  "born": "1909",
+  "nationality": "BRA",
+  "appearance": { "height": 174, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "fluminense-1902",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "Center-back known for composure and tactical intelligence; a foundational figure in early Brazilian football.",
+    "careerSummary": "Emerged in São Paulo; defensive peak at Arthur Machado (1909-12); journeyman career across Brazil.",
+    "career": [
+      { "season": "1927", "club": "portuguesa-1920" },
+      { "season": "1928", "club": "portuguesa-1920" },
+      { "season": "1929", "club": "portuguesa-1920" },
+      { "season": "1930", "club": "portuguesa-1920" },
+      { "season": "1931", "club": "portuguesa-1920" },
+      { "season": "1932", "club": "portuguesa-1920" },
+      { "season": "1933", "club": "portuguesa-1920" },
+      { "season": "1934", "club": "portuguesa-1920" },
+      { "season": "1935", "club": "fluminense-1902" },
+      { "season": "1936", "club": "fluminense-1902" },
+      { "season": "1937", "club": "fluminense-1902" },
+      { "season": "1938", "club": "fluminense-1902" },
+      { "season": "1939", "club": "fluminense-1902" },
+      { "season": "1940", "club": "fluminense-1902" },
+      { "season": "1941", "club": "fluminense-1902" },
+      { "season": "1942", "club": "fluminense-1902" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1938, "to": 1938 },
+      { "team": "BRA", "from": 1939, "to": 1939 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2714394" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "AUH",
+      "id": 8696,
+      "lookPhotoDate": "1939",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Arthur_Machado_-_1939.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 6, "from": 1938, "goals": 0, "rows": 2, "team": "Brazil", "to": 1939 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "portuguesa-1920", "from": 1927, "to": 1934 },
+          { "club": "fluminense-1902", "from": 1935, "to": 1942 },
+          { "clubName": "Comercial Futebol Clube" },
+          { "club": "palmeiras-1914" }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Feriköy SK",
+  "shortName": "FER",
+  "country": "TUR",
+  "founded": "1927",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red and white vertical stripes; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1406334" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Constantinopolis Marmorea",
+      "cloneShortName": "CBV",
+      "fictionalId": 1809,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1406334",
+      "id": 2744,
+      "kits": {
+        "away": {
+          "source": "https://tr.wikipedia.org/w/index.php?title=Ferik%C3%B6y_SK&oldid=38064290",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://tr.wikipedia.org/w/index.php?title=Ferik%C3%B6y_SK&oldid=38064290",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Constantinopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

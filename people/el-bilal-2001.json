@@ -1,0 +1,146 @@
+{
+  "name": { "known": "El Bilal", "given": "El Bilal", "family": "Touré", "full": "El Bilal Touré" },
+  "born": "2001",
+  "nationality": "MLI",
+  "appearance": {
+    "height": 185,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "very-dark"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "reims-1931",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Modern CFW known for raw power and hold-up play; rising Mali star in 2020s.",
+    "careerSummary": "Emerged at Reims; rapid rise as Malian striker (2020s); potential still unfolding.",
+    "career": [
+      { "season": "2019/20", "club": "reims-1931", "apps": 2, "goals": 2 },
+      { "season": "2020/21", "club": "reims-1931", "apps": 33, "goals": 4 },
+      { "season": "2021/22", "club": "reims-1931", "apps": 21, "goals": 2 },
+      { "season": "2022/23", "club": "reims-1931", "apps": 3, "goals": 0 },
+      { "season": "2022/23", "club": "union-deportiva-almeria-1989", "apps": 21, "goals": 7 },
+      { "season": "2023/24", "club": "atalanta-1907", "apps": 11, "goals": 2 },
+      { "season": "2024/25", "club": "vfb-stuttgart-1893", "apps": 12, "goals": 2 },
+      { "season": "2025/26", "club": "besiktas-j-k-football-1903", "apps": 22, "goals": 5 },
+      { "season": "2026/27", "club": "parma-1913", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "MLI", "from": 2020, "to": 2020, "caps": 3, "goals": 2 },
+      { "team": "MLI", "from": 2021, "to": 2021, "caps": 6, "goals": 0 },
+      { "team": "MLI", "from": 2022, "to": 2022, "caps": 6, "goals": 3 },
+      { "team": "MLI", "from": 2024, "to": 2024, "caps": 8, "goals": 4 },
+      { "team": "MLI", "from": 2025, "to": 2025, "caps": 5, "goals": 0 },
+      { "team": "MLI", "from": 2026, "to": 2026, "caps": 2, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "MLI", "competition": "U-20 Africa Cup of Nations", "season": "2019" },
+      { "team": "atalanta-1907", "competition": "UEFA Europa League", "season": "2023/24" },
+      { "team": "vfb-stuttgart-1893", "competition": "DFB-Pokal", "season": "2024/25" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q84522640" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "EBL",
+      "id": 9209,
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 6, "team": "Mali" }
+        ],
+        "palmares": [
+          { "competition": "UEFA Europa League / UEFA Cup", "count": 1 },
+          { "competition": "DFB-Pokal", "count": 1 }
+        ],
+        "stays": [
+          { "club": "reims-1931", "from": 2020 }
+        ]
+      }
+    }
+  }
+}

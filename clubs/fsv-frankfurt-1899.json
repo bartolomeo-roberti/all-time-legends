@@ -1,0 +1,50 @@
+{
+  "name": "FSV Frankfurt",
+  "shortName": "FRA",
+  "country": "GER",
+  "founded": "1899",
+  "colours": { "primary": "#1b1712", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and blue vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Francofurtum Rheni",
+      "cloneShortName": "FRO",
+      "fictionalId": 497,
+      "foundedSource": "https://www.wikidata.org/wiki/Q157352",
+      "id": 756,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FSV_Frankfurt&oldid=1377728509",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FSV_Frankfurt&oldid=1377728509",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Francofurtum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

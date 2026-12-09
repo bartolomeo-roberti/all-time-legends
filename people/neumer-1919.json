@@ -1,0 +1,156 @@
+{
+  "name": { "known": "Neumer", "given": "Leopold", "family": "Neumer", "full": "Leopold Neumer" },
+  "born": "1919",
+  "nationality": "AUT",
+  "appearance": { "height": 176, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1945,
+    "mainClub": "austria-wien-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Creative forward known for dribbling flair and playmaking in attack; interwar Austria.",
+    "careerSummary": "Emerged at Hertha Berlin; peak at Eintracht Frankfurt (1940s); prolific scorer, WWII interrupted career.",
+    "career": [
+      { "season": "1933/34", "clubName": "1. Simmeringer SC" },
+      { "season": "1934/35", "clubName": "1. Simmeringer SC" },
+      { "season": "1935/36", "club": "austria-wien-1911" },
+      { "season": "1936/37", "club": "austria-wien-1911" },
+      { "season": "1937/38", "club": "austria-wien-1911" },
+      { "season": "1938/39", "club": "austria-wien-1911" },
+      { "season": "1939/40", "club": "austria-wien-1911" },
+      { "season": "1940/41", "club": "austria-wien-1911" },
+      { "season": "1941/42", "club": "austria-wien-1911" },
+      { "season": "1942/43", "club": "austria-wien-1911" },
+      { "season": "1943/44", "club": "austria-wien-1911" },
+      { "season": "1944/45", "club": "austria-wien-1911" },
+      { "season": "1945/46", "club": "austria-wien-1911" },
+      { "season": "1946/47", "club": "austria-wien-1911" }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 1937, "to": 1937 },
+      { "team": "AUT", "from": 1938, "to": 1938 },
+      { "team": "AUT", "from": 1939, "to": 1939 },
+      { "team": "AUT", "from": 1940, "to": 1940 },
+      { "team": "AUT", "from": 1941, "to": 1941 },
+      { "team": "AUT", "from": 1942, "to": 1942 },
+      { "team": "AUT", "from": 1943, "to": 1943 },
+      { "team": "AUT", "from": 1944, "to": 1944 },
+      { "team": "AUT", "from": 1945, "to": 1945 },
+      { "team": "AUT", "from": 1946, "to": 1946 },
+      { "team": "GER", "from": 1938, "to": 1938 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q519028" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "LEP",
+      "id": 6530,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 4, "from": 1937, "goals": 2, "rows": 10, "team": "Austria", "to": 1946 },
+          { "apps": 1, "from": 1938, "goals": 0, "rows": 1, "team": "Germany", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "1. Simmeringer SC", "from": 1933, "to": 1935 },
+          { "club": "austria-wien-1911", "from": 1935, "to": 1947 }
+        ]
+      }
+    }
+  }
+}

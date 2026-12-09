@@ -1,0 +1,61 @@
+{
+  "name": "Portuguesa",
+  "fullName": "Associação Portuguesa de Desportos",
+  "shortName": "POR",
+  "country": "BRA",
+  "founded": "1920",
+  "colours": { "primary": "#dc3a2c", "secondary": "#50b04a" },
+  "crest": { "partition": "chief", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "hoops",
+        "patternColour": "#007b35",
+        "trim": "#e60000",
+        "shorts": "#007b35",
+        "socks": "#ff0000",
+        "description": "red and green hoops; green shorts, red socks"
+      },
+      "away": {
+        "shirt": "#f7f7f7",
+        "pattern": "plain",
+        "trim": "#cacaca",
+        "shorts": "#f7f7f7",
+        "socks": "#f7f7f7",
+        "description": "white, light grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Torneio Rio–São Paulo", "season": "1952" },
+    { "competition": "Torneio Rio–São Paulo", "season": "1955" },
+    { "competition": "Copa Venezuela", "season": "1977" },
+    { "competition": "Liga FUTVE", "season": "1977" },
+    { "competition": "Campeonato Brasileiro Série B", "season": "2011" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q204675" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Paulopolis Silvestris",
+      "cloneShortName": "SIR",
+      "fictionalId": 81,
+      "foundedSource": "https://www.wikidata.org/wiki/Q204675",
+      "id": 162,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Associa%C3%A7%C3%A3o_Portuguesa_de_Desportos&oldid=1383965336",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Associa%C3%A7%C3%A3o_Portuguesa_de_Desportos&oldid=1383965336",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Paulopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

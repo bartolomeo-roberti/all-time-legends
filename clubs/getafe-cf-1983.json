@@ -1,0 +1,56 @@
+{
+  "name": "Getafe CF",
+  "fullName": "Getafe Club de Fútbol",
+  "shortName": "GTF",
+  "country": "ESP",
+  "founded": "1983",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0808ff",
+        "pattern": "plain",
+        "trim": "#0808ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#7c081c",
+        "pattern": "plain",
+        "trim": "#7c081c",
+        "shorts": "#7b0018",
+        "socks": "#7b0018",
+        "description": "dark red; dark red shorts, dark red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "La Liga play-offs", "season": "2017" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8806" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tituacia Castrensis",
+      "cloneShortName": "TTC",
+      "fictionalId": 400,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8806",
+      "id": 622,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Getafe_CF&oldid=1382879757",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Getafe_CF&oldid=1382879757",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tituacia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

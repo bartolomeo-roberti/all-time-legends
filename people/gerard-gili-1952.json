@@ -1,0 +1,49 @@
+{
+  "name": { "known": "Gérard Gili", "given": "Gérard", "family": "Gili" },
+  "born": "1952",
+  "nationality": "FRA",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "marseille-1899", "from": 1988, "to": 1990 },
+      { "team": "bordeaux-1881", "from": 1990, "to": 1991 },
+      { "team": "montpellier-1919", "from": 1992, "to": 1994 },
+      { "team": "marseille-1899", "from": 1994, "to": 1994 },
+      { "team": "marseille-1899", "from": 1995, "to": 1997 },
+      { "team": "EGY", "from": 1999, "to": 2000 },
+      { "team": "sc-bastia-1905", "from": 2002, "to": 2004 },
+      { "teamName": "Ivory Coast (youth team)", "from": 2006, "to": 2008 },
+      { "team": "CIV", "from": 2008, "to": 2008 },
+      { "teamName": "Umm Salal", "from": 2008, "to": 2010 },
+      { "teamName": "Umm Salal", "from": 2011, "to": 2012 },
+      { "teamName": "Umm Salal", "from": 2013, "to": 2013 }
+    ],
+    "honours": [
+      { "team": "marseille-1899", "competition": "Coupe de France", "season": "1988/89" },
+      { "team": "marseille-1899", "competition": "Ligue 1", "season": "1988/89" },
+      { "team": "marseille-1899", "competition": "Ligue 1", "season": "1989/90" },
+      { "team": "montpellier-1919", "competition": "Coupe de la Ligue", "season": "1991/92" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q636337" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Gérard_Gili" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 628,
+        "sources": [
+          { "reference": "Q636337", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Gérard_Gili", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Ligue 1 titles and a Coupe de France with Marseille, and had a long top-division career with multiple clubs and national teams."
+      },
+      "dnaCode": "EII",
+      "id": 11416,
+      "lookPhotoDate": "2012-01-02",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:G%C3%A9rard_Gili_(cropped).jpg"
+    }
+  }
+}

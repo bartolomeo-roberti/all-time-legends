@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Moratalla", "given": "Josep", "family": "Moratalla", "full": "Josep Moratalla Claramunt" },
+  "born": "1958",
+  "nationality": "ESP",
+  "appearance": {
+    "height": 183,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1983,
+    "mainClub": "barcelona-1899",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CDF known for rugged defending and long-range clearances; 1980s Spanish stopper.",
+    "careerSummary": "Barcelona squad player (late 1970s); limited La Liga appearances; later at Hércules.",
+    "career": [
+      { "season": "1979/80", "club": "deportivo-la-coruna-1906", "apps": 13, "goals": 0 },
+      { "season": "1980/81", "club": "fc-barcelona-atletic-1970" },
+      { "season": "1981/82", "club": "barcelona-1899" },
+      { "season": "1982/83", "club": "barcelona-1899" },
+      { "season": "1983/84", "club": "barcelona-1899" },
+      { "season": "1984/85", "club": "barcelona-1899" },
+      { "season": "1985/86", "club": "barcelona-1899" },
+      { "season": "1986/87", "club": "barcelona-1899" },
+      { "season": "1987/88", "club": "barcelona-1899" }
+    ],
+    "honours": [
+      { "team": "barcelona-1899", "competition": "UEFA Cup Winners' Cup", "season": "1981/82" },
+      { "team": "barcelona-1899", "competition": "Copa del Rey", "season": "1982/83" },
+      { "team": "barcelona-1899", "competition": "La Liga", "season": "1984/85" },
+      { "team": "barcelona-1899", "competition": "Copa de la Liga", "season": "1986" },
+      { "team": "barcelona-1899", "competition": "Copa del Rey", "season": "1987/88" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2062464" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JTA",
+      "id": 9736,
+      "player": {
+        "careerSources": ["sonar", "period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "palmares": [
+          { "competition": "UEFA Cup Winners' Cup", "count": 1 },
+          { "competition": "La Liga", "count": 1 },
+          { "competition": "Copa del Rey", "count": 2 }
+        ],
+        "stays": [
+          { "apps": 13, "club": "deportivo-la-coruna-1906", "from": 1979, "goals": 0, "to": 1980 },
+          { "club": "fc-barcelona-atletic-1970", "from": 1980, "to": 1981 },
+          { "apps": 104, "club": "barcelona-1899", "from": 1981, "goals": 1, "to": 1988 },
+          { "clubName": "UE Figueres" }
+        ]
+      }
+    }
+  }
+}

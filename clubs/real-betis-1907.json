@@ -1,0 +1,65 @@
+{
+  "name": "Real Betis",
+  "fullName": "Real Betis Balompié",
+  "shortName": "BET",
+  "country": "ESP",
+  "founded": "1907",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#349b5c",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#359b5c",
+        "description": "green and white vertical stripes, white trim; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#005c29",
+        "pattern": "halves",
+        "patternColour": "#3f9169",
+        "trim": "#005727",
+        "shorts": "#005c29",
+        "socks": "#005c29",
+        "description": "dark green and green halves; dark green shorts, dark green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "1931/32" },
+    { "competition": "La Liga", "season": "1934/35" },
+    { "competition": "Segunda División", "season": "1957/58" },
+    { "competition": "Copa del Rey", "season": "1976/77" },
+    { "competition": "Copa del Rey", "season": "2004/05" },
+    { "competition": "Segunda División", "season": "2010/11" },
+    { "competition": "Segunda División", "season": "2014/15" },
+    { "competition": "Copa del Rey", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8723" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hispalis Baetica",
+      "cloneShortName": "BAE",
+      "fictionalId": 138,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8723",
+      "id": 271,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Betis&oldid=1382439418",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Betis&oldid=1382439418",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hispalis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

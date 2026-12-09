@@ -1,0 +1,56 @@
+{
+  "name": "SpVgg Greuther Fürth",
+  "fullName": "Spielvereinigung Greuther Fürth",
+  "shortName": "FUR",
+  "country": "GER",
+  "founded": "1903",
+  "colours": { "primary": "#efe6d4", "secondary": "#50b04a" },
+  "crest": { "partition": "per-pale", "charge": "corvus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffefdd",
+        "pattern": "plain",
+        "trim": "#f9ead8",
+        "shorts": "#01744d",
+        "socks": "#ffefdd",
+        "description": "white, cream trim; green shorts, white socks"
+      },
+      "away": {
+        "shirt": "#015b3c",
+        "pattern": "plain",
+        "trim": "#f3e4d3",
+        "shorts": "#ffefdd",
+        "socks": "#01744d",
+        "description": "dark green, cream trim; white shorts, green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "2. Bundesliga", "season": "2011/12" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q153539" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Furthum Silenti",
+      "cloneShortName": "FUR",
+      "fictionalId": 360,
+      "foundedSource": "https://www.wikidata.org/wiki/Q153539",
+      "id": 567,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SpVgg_Greuther_F%C3%BCrth&oldid=1384576006",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SpVgg_Greuther_F%C3%BCrth&oldid=1384576006",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Furthum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

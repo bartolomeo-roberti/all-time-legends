@@ -1,0 +1,50 @@
+{
+  "name": "PFC Rodopa Smolyan",
+  "fullName": "Professional Football Club Rodopa Smolyan",
+  "shortName": "ROD",
+  "country": "BUL",
+  "founded": "1927",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#25a122",
+        "pattern": "plain",
+        "trim": "#25a122",
+        "shorts": "#fcfcfc",
+        "socks": "#25a122",
+        "description": "green; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#fcfcfc",
+        "pattern": "plain",
+        "trim": "#fcfcfc",
+        "shorts": "#25a122",
+        "socks": "#fcfcfc",
+        "description": "white; green shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Smolianum Pinorum",
+      "cloneShortName": "PNR",
+      "fictionalId": 1135,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1973205",
+      "id": 2005,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Rodopa_Smolyan&oldid=1358487389",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Rodopa_Smolyan&oldid=1358487389",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Smolianum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Bury F.C.",
+  "fullName": "Bury Football Club",
+  "shortName": "BUY",
+  "country": "ENG",
+  "founded": "1885",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#093bde",
+        "socks": "#093bde",
+        "description": "white; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#f2fa0f",
+        "pattern": "plain",
+        "trim": "#0c30e8",
+        "shorts": "#f2fa0f",
+        "socks": "#f2fa0f",
+        "description": "yellow, blue trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Buria Lancastriae",
+      "cloneShortName": "LNE",
+      "fictionalId": 697,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19573",
+      "id": 1055,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bury_F.C.&oldid=1384727315",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bury_F.C.&oldid=1384727315",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Buria",
+      "latinCitySource": "latinized"
+    }
+  }
+}

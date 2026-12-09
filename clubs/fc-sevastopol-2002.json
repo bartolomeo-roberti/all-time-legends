@@ -1,0 +1,53 @@
+{
+  "name": "FC Sevastopol",
+  "fullName": "Football Club Sevastopol",
+  "shortName": "SVS",
+  "country": "UKR",
+  "founded": "2002",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#0000c9",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, blue trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, red trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ukrainian First League", "season": "2012/13" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sebastopolis Fortissima",
+      "cloneShortName": "FMA",
+      "fictionalId": 1590,
+      "foundedSource": "https://www.wikidata.org/wiki/Q177373",
+      "id": 2488,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Sevastopol&oldid=1338897711",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Sevastopol&oldid=1338897711",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sebastopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Western Sydney Wanderers",
+  "fullName": "Western Sydney Wanderers FC",
+  "shortName": "WSW",
+  "country": "AUS",
+  "founded": "2012",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "hoops",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "red and black hoops, black trim; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#ef0000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and red hoops; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "List of A-League Men honours", "season": "2012/13" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sydneium Antipodum",
+      "cloneShortName": "NTP",
+      "fictionalId": 981,
+      "foundedSource": "https://www.wikidata.org/wiki/Q999035",
+      "id": 1830,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Western_Sydney_Wanderers_FC&oldid=1381969199",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Western_Sydney_Wanderers_FC&oldid=1381969199",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sydneium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

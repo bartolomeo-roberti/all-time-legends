@@ -1,0 +1,58 @@
+{
+  "name": "FK Radnički Beograd",
+  "fullName": "Fudbalski Klub Radnički Beograd",
+  "shortName": "BGD",
+  "country": "SRB",
+  "founded": "1920",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-chevron", "charge": "falco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ffff00",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "yellow and red vertical stripes; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#0000aa",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#0000aa",
+        "shorts": "#0000aa",
+        "socks": "#0000aa",
+        "description": "blue and red vertical stripes; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Yugoslav Second League", "season": "1951" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2628838" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Belgradum Alitum",
+      "cloneShortName": "BBO",
+      "fictionalId": 1269,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2628838",
+      "id": 2146,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Radni%C4%8Dki_Beograd&oldid=1376542934",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Radni%C4%8Dki_Beograd&oldid=1376542934",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Belgradum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

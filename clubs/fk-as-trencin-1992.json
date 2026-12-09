@@ -1,0 +1,55 @@
+{
+  "name": "FK AS Trenčín",
+  "shortName": "FKA",
+  "country": "SVK",
+  "founded": "1992",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-fess", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f90000",
+        "pattern": "plain",
+        "trim": "#ffe1e1",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, cream trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#f9f9f9",
+        "pattern": "plain",
+        "trim": "#949596",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Slovak Cup", "season": "2014/15" },
+    { "competition": "Slovak First Football League", "season": "2014/15" },
+    { "competition": "Slovak Cup", "season": "2015/16" },
+    { "competition": "Slovak First Football League", "season": "2015/16" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Laugaricio Thermarum",
+      "cloneShortName": "LGR",
+      "fictionalId": 665,
+      "foundedSource": "https://www.wikidata.org/wiki/Q223264",
+      "id": 1010,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Tren%C4%8D%C3%ADn&oldid=1381080721",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Tren%C4%8D%C3%ADn&oldid=1381080721",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Laugaricio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

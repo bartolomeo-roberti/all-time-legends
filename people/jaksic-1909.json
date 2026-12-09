@@ -1,0 +1,157 @@
+{
+  "name": { "known": "Jakšić", "given": "Milovan", "family": "Jakšić", "full": "Milovan Jakšić" },
+  "born": "1909",
+  "nationality": "YUG",
+  "appearance": {
+    "height": 176,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "fk-bask-1903",
+    "categories": {
+      "technical": 7,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 156,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 61,
+        "sweeping": 42,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Goalkeeper known for his reflexes and shot-stopping; a pioneer in Yugoslavian football during the early 20th century.",
+    "careerSummary": "Emerged at BSK Belgrade; peak at Yugoslavia national team (1930s); pioneering Balkan goalkeeper.",
+    "career": [
+      { "season": "1930/31", "club": "fk-bask-1903" },
+      { "season": "1931/32", "club": "fk-bask-1903" },
+      { "season": "1932/33", "club": "fk-bask-1903" },
+      { "season": "1933/34", "club": "fk-bask-1903" },
+      { "season": "1934/35", "club": "fk-bask-1903" },
+      { "season": "1934/35", "club": "sk-slavia-prague-1892" },
+      { "season": "1935/36", "club": "fk-bask-1903" },
+      { "season": "1936/37", "club": "fk-bask-1903" },
+      { "season": "1937/38", "club": "fk-bask-1903" },
+      { "season": "1938/39", "club": "fk-bask-1903" }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "from": 1930, "to": 1930 },
+      { "team": "YUG", "from": 1931, "to": 1931 },
+      { "team": "YUG", "from": 1932, "to": 1932 },
+      { "team": "YUG", "from": 1933, "to": 1933 },
+      { "team": "YUG", "from": 1934, "to": 1934 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q932997" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MVJ",
+      "id": 8632,
+      "lookPhotoDate": "1930-07-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Jaksic_Mihajlovic_Theophilo_(Milovan).jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 9, "from": 1930, "goals": 0, "rows": 5, "team": "Yugoslavia", "to": 1934 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 500, "club": "fk-bask-1903", "from": 1930, "goals": 0, "to": 1939 },
+          { "club": "sk-slavia-prague-1892", "from": 1934, "to": 1935 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "RB Omiya Ardija",
+  "shortName": "RBO",
+  "country": "JPN",
+  "founded": "1969",
+  "colours": { "primary": "#ec7820", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-chevron", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000c34",
+        "pattern": "plain",
+        "trim": "#000f32",
+        "shorts": "#000f32",
+        "socks": "#000f32",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#d3d3d3",
+        "pattern": "plain",
+        "trim": "#bdbdbd",
+        "shorts": "#d3d3d3",
+        "socks": "#d3d3d3",
+        "description": "light grey; light grey shorts, light grey socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q385496" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Omiia Serena",
+      "cloneShortName": "OMI",
+      "fictionalId": 1848,
+      "foundedSource": "https://www.wikidata.org/wiki/Q385496",
+      "id": 2783,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RB_Omiya_Ardija&oldid=1383883316",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RB_Omiya_Ardija&oldid=1383883316",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Omiia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "name": { "known": "Bob Paisley", "given": "Bob", "family": "Paisley" },
+  "born": "1919",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 250,
+    "formation": "4-4-2",
+    "otherFormations": ["4-3-3"],
+    "characteristics": { "discipline": 0, "reading": 2, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "team": "liverpool-1892", "from": 1974, "to": 1983 }
+    ],
+    "honours": [
+      { "team": "liverpool-1892", "competition": "FA Community Shield", "season": "1974/75" },
+      { "team": "liverpool-1892", "competition": "Football League First Division", "season": "1975/76" },
+      { "team": "liverpool-1892", "competition": "UEFA Europa League", "season": "1975/76" },
+      { "team": "liverpool-1892", "competition": "FA Community Shield", "season": "1976/77" },
+      { "team": "liverpool-1892", "competition": "Football League First Division", "season": "1976/77" },
+      { "team": "liverpool-1892", "competition": "UEFA Champions League", "season": "1976/77" },
+      { "team": "liverpool-1892", "competition": "FA Community Shield", "season": "1977/78" },
+      { "team": "liverpool-1892", "competition": "UEFA Champions League", "season": "1977/78" },
+      { "team": "liverpool-1892", "competition": "UEFA Super Cup", "season": "1977/78" },
+      { "team": "liverpool-1892", "competition": "Football League First Division", "season": "1978/79" },
+      { "team": "liverpool-1892", "competition": "FA Community Shield", "season": "1979/80" },
+      { "team": "liverpool-1892", "competition": "Football League First Division", "season": "1979/80" },
+      { "team": "liverpool-1892", "competition": "EFL Cup", "season": "1980/81" },
+      { "team": "liverpool-1892", "competition": "FA Community Shield", "season": "1980/81" },
+      { "team": "liverpool-1892", "competition": "UEFA Champions League", "season": "1980/81" },
+      { "team": "liverpool-1892", "competition": "EFL Cup", "season": "1981/82" },
+      { "team": "liverpool-1892", "competition": "Football League First Division", "season": "1981/82" },
+      { "team": "liverpool-1892", "competition": "EFL Cup", "season": "1982/83" },
+      { "team": "liverpool-1892", "competition": "FA Community Shield", "season": "1982/83" },
+      { "team": "liverpool-1892", "competition": "Football League First Division", "season": "1982/83" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q314436" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Bob_Paisley" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Liverpool under Paisley were famously well-drilled and controlled, reflected in the side going 63 league games unbeaten at Anfield between 1978 and 1981.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Paisley was an unassuming character and \"happy to play second fiddle\", but Kelly recognises his influence because although Shankly was \"the great motivating force behind Liverpool, it was Paisley who was the tactician\".",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "In April 1980, Paisley signed Welsh striker Ian Rush from Chester City for £300,000, with Rush subsequently becoming Liverpool's all-time leading goalscorer.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "Across nine seasons from 1974 to 1983 he delivered six league titles, three European Cups and 20 trophies in total, showing an exceptional ability to keep a winning squad hungry over a long reign.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "Having bought Kenny Dalglish to replace Kevin Keegan, he explained how that changed: “Because of the difference between them, there was a change in Liverpool’s style when we signed Kenny. With his subtlety, a 4-4-2 formation with the accent on passing was clearly our most effective line-up, whereas in the past we had often employed 4-3-3 as well.”",
+        "formationSource": "https://www.lfchistory.net/articles/2837/page/2",
+        "id": 6,
+        "otherFormations": [
+          {
+            "formation": "4-3-3",
+            "quote": "Having bought Kenny Dalglish to replace Kevin Keegan, he explained how that changed: “Because of the difference between them, there was a change in Liverpool’s style when we signed Kenny. With his subtlety, a 4-4-2 formation with the accent on passing was clearly our most effective line-up, whereas in the past we had often employed 4-3-3 as well.”",
+            "source": "https://www.lfchistory.net/articles/2837/page/2"
+          }
+        ],
+        "sources": [
+          { "reference": "Q314436", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Bob_Paisley", "type": "wikipedia" }
+        ],
+        "starsReason": "Won six First Division titles and three European Cups with Liverpool in just nine years, making him one of the most successful managers in English and European football history."
+      },
+      "dnaCode": "BPL",
+      "id": 11025
+    }
+  }
+}

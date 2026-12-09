@@ -1,0 +1,51 @@
+{
+  "name": "F.C. Verbroedering Dender Eendracht Hekelgem",
+  "fullName": "Football Club Verbroedering Dender Eendracht Hekelgem",
+  "shortName": "DEN",
+  "country": "BEL",
+  "founded": "1935",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "blue and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Denderleeuvum Fluviale",
+      "cloneShortName": "DND",
+      "fictionalId": 1570,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1065328",
+      "id": 2468,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FCV_Dender_EH&oldid=1379355959",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FCV_Dender_EH&oldid=1379355959",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Denderleeuvum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

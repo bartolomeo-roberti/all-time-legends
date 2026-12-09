@@ -1,0 +1,38 @@
+{
+  "name": "A.D. Sagrada Familia",
+  "fullName": "Asociación Deportiva Sagrada Familia",
+  "shortName": "SAG",
+  "country": "CRC",
+  "founded": "1967",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iosephopolis Fructifera",
+      "cloneShortName": "FRC",
+      "fictionalId": 1286,
+      "foundedSource": "https://www.wikidata.org/wiki/Q16489024",
+      "id": 2163,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=A.D._Sagrada_Familia&oldid=1279470051",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iosephopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

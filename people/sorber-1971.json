@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Sorber", "given": "Mike", "family": "Sorber", "full": "Michael Steven Sorber" },
+  "born": "1971",
+  "nationality": "USA",
+  "appearance": { "height": 178, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1996,
+    "mainClub": "pumas-unam-1954",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CMF known for relentless work rate and tactical discipline; box-to-box midfielder in 1990s U.S. soccer.",
+    "careerSummary": "Emerged at Saint Louis University; steady peak at Kansas City Wizards (1996-2000); transitioned to coaching post-retirement.",
+    "career": [
+      { "season": "1994/95", "club": "pumas-unam-1954" },
+      { "season": "1995/96", "club": "pumas-unam-1954" },
+      { "season": "1996", "club": "sporting-kansas-city-1995", "apps": 23, "goals": 4 },
+      { "season": "1997", "club": "new-york-red-bulls-1995", "apps": 22, "goals": 4 },
+      { "season": "1998", "club": "new-york-red-bulls-1995", "apps": 28, "goals": 0 },
+      { "season": "1999", "club": "new-york-red-bulls-1995", "apps": 24, "goals": 0 },
+      { "season": "2000", "club": "chicago-fire-fc-1997" }
+    ],
+    "nationalTeam": [
+      { "team": "USA", "from": 1992, "to": 1992 },
+      { "team": "USA", "from": 1993, "to": 1993 },
+      { "team": "USA", "from": 1994, "to": 1994 },
+      { "team": "USA", "from": 1995, "to": 1995 },
+      { "team": "USA", "from": 1996, "to": 1996 },
+      { "team": "USA", "from": 1997, "to": 1997 },
+      { "team": "USA", "from": 1998, "to": 1998 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2400332" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "SRB",
+      "id": 8770,
+      "player": {
+        "careerSources": ["period", "period", "sonar", "sonar", "sonar", "sonar", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 67, "from": 1992, "goals": 2, "rows": 7, "team": "United States", "to": 1998 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 51, "club": "pumas-unam-1954", "from": 1994, "goals": 1, "to": 1996 },
+          { "apps": 22, "club": "sporting-kansas-city-1995", "from": 1996, "goals": 4, "to": 1996 },
+          { "apps": 74, "club": "new-york-red-bulls-1995", "from": 1997, "goals": 4, "to": 1999 },
+          { "apps": 24, "club": "chicago-fire-fc-1997", "from": 2000, "goals": 1, "to": 2000 }
+        ]
+      }
+    }
+  }
+}

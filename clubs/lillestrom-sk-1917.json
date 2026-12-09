@@ -1,0 +1,63 @@
+{
+  "name": "Lillestrøm SK",
+  "fullName": "Lillestrøm Sportsklubb",
+  "shortName": "LLL",
+  "country": "NOR",
+  "founded": "1917",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdd00",
+        "pattern": "stripes",
+        "patternColour": "#a89200",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffdd00",
+        "description": "yellow and gold vertical stripes, black trim; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#f20000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Norwegian Football Cup", "season": "1985" },
+    { "competition": "Eliteserien", "season": "1986" },
+    { "competition": "Eliteserien", "season": "1989" },
+    { "competition": "Norwegian Football Cup", "season": "2007" },
+    { "competition": "Norwegian Football Cup", "season": "2017" },
+    { "competition": "Norwegian Football Cup", "season": "2024/25" },
+    { "competition": "Norwegian First Division", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q214374" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lillestromum Lunae",
+      "cloneShortName": "LUE",
+      "fictionalId": 476,
+      "foundedSource": "https://www.wikidata.org/wiki/Q214374",
+      "id": 728,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lillestr%C3%B8m_SK&oldid=1384182744",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lillestr%C3%B8m_SK&oldid=1384182744",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lillestromum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

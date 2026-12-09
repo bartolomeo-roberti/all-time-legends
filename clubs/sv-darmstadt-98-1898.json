@@ -1,0 +1,52 @@
+{
+  "name": "SV Darmstadt 98",
+  "shortName": "DRM",
+  "country": "GER",
+  "founded": "1898",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ededed",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q479351" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Darmstadium Scholarum",
+      "cloneShortName": "DAB",
+      "fictionalId": 1832,
+      "foundedSource": "https://www.wikidata.org/wiki/Q479351",
+      "id": 2767,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Darmstadt_98&oldid=1375011581",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Darmstadt_98&oldid=1375011581",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Darmstadium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

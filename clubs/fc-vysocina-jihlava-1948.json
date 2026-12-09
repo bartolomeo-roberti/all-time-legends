@@ -1,0 +1,49 @@
+{
+  "name": "FC Vysočina Jihlava",
+  "shortName": "VYS",
+  "country": "CZE",
+  "founded": "1948",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-chevron", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffee00",
+        "pattern": "plain",
+        "trim": "#ffee00",
+        "shorts": "#ffee00",
+        "socks": "#ffee00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iglavia Gemmifera",
+      "cloneShortName": "IGL",
+      "fictionalId": 699,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1199255",
+      "id": 1057,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Vyso%C4%8Dina_Jihlava&oldid=1379018659",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Vyso%C4%8Dina_Jihlava&oldid=1379018659",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iglavia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Evian Thonon Gaillard F.C.",
+  "fullName": "Evian Thonon Gaillard Football Club",
+  "shortName": "ETG",
+  "country": "FRA",
+  "founded": "2007",
+  "colours": { "primary": "#ec729c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000055",
+        "pattern": "plain",
+        "trim": "#000033",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "navy, black trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 2", "season": "2010/11" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q333838" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Annecium Lacus",
+      "cloneShortName": "LUS",
+      "fictionalId": 359,
+      "foundedSource": "https://www.wikidata.org/wiki/Q333838",
+      "id": 566,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Thonon_Evian_Grand_Gen%C3%A8ve_FC&oldid=1384588697",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Thonon_Evian_Grand_Gen%C3%A8ve_FC&oldid=1384588697",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Annecium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

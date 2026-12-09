@@ -1,0 +1,161 @@
+{
+  "name": { "known": "Reimann", "given": "Willi", "family": "Reimann", "full": "Willi Reimann" },
+  "born": "1949",
+  "nationality": "GER",
+  "appearance": { "height": 185, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1974,
+    "mainClub": "hamburger-sv-1887",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Forward known for his clinical finishing and versatility; a key attacker in Germany's 1970s football.",
+    "careerSummary": "Emerged at Holstein Kiel; prolific peak at Hamburger SV (1972-78); Bundesliga cult striker with 100+ goals.",
+    "career": [
+      { "season": "1967/68", "clubName": "VfB Rheine" },
+      { "season": "1968/69", "clubName": "OSC Bremerhaven" },
+      { "season": "1968/69", "clubName": "Bremerhaven 93" },
+      { "season": "1969/70", "clubName": "OSC Bremerhaven" },
+      { "season": "1969/70", "clubName": "Bremerhaven 93" },
+      { "season": "1970/71", "club": "hannover-96-1896", "apps": 22, "goals": 7 },
+      { "season": "1971/72", "club": "hannover-96-1896", "apps": 29, "goals": 8 },
+      { "season": "1972/73", "club": "hannover-96-1896", "apps": 31, "goals": 14 },
+      { "season": "1973/74", "club": "hannover-96-1896", "apps": 30, "goals": 15 },
+      { "season": "1974/75", "club": "hamburger-sv-1887" },
+      { "season": "1975/76", "club": "hamburger-sv-1887" },
+      { "season": "1976/77", "club": "hamburger-sv-1887" },
+      { "season": "1977/78", "club": "hamburger-sv-1887" },
+      { "season": "1978/79", "club": "hamburger-sv-1887" },
+      { "season": "1979/80", "club": "hamburger-sv-1887" },
+      { "season": "1980/81", "club": "hamburger-sv-1887" },
+      { "season": "1981", "clubName": "Memphis Rogues" },
+      { "season": "1981", "clubName": "Calgary Boomers" }
+    ],
+    "honours": [
+      { "team": "hamburger-sv-1887", "competition": "DFB-Pokal", "season": "1975/76" },
+      { "team": "hamburger-sv-1887", "competition": "UEFA Cup Winners' Cup", "season": "1976/77" },
+      { "team": "hamburger-sv-1887", "competition": "Bundesliga", "season": "1978/79" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q385304" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "WNN",
+      "id": 9652,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "palmares": [
+          { "competition": "Bundesliga", "count": 1 },
+          { "competition": "UEFA Cup Winners' Cup", "count": 1 },
+          { "competition": "DFB-Pokal", "count": 1 }
+        ],
+        "stays": [
+          { "clubName": "VfB Rheine", "from": 1967, "to": 1968 },
+          { "clubName": "OSC Bremerhaven", "from": 1968, "review": true, "to": 1970 },
+          { "clubName": "Bremerhaven 93", "from": 1968, "review": true, "to": 1970 },
+          { "apps": 112, "club": "hannover-96-1896", "from": 1970, "goals": 44, "to": 1974 },
+          { "apps": 175, "club": "hamburger-sv-1887", "from": 1974, "goals": 49, "to": 1981 },
+          { "clubName": "Memphis Rogues", "from": 1981, "review": true, "to": 1981 },
+          { "clubName": "Calgary Boomers", "from": 1981, "review": true, "to": 1981 }
+        ]
+      }
+    }
+  }
+}

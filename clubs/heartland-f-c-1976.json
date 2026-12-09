@@ -1,0 +1,50 @@
+{
+  "name": "Heartland F.C.",
+  "fullName": "Heartland Football Club",
+  "shortName": "HEA",
+  "country": "NGA",
+  "founded": "1976",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#8f160d",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, dark red trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0101",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Overrium Tigridis",
+      "cloneShortName": "VRR",
+      "fictionalId": 667,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1463828",
+      "id": 1013,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Heartland_F.C.&oldid=1371662938",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Heartland_F.C.&oldid=1371662938",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Overrium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

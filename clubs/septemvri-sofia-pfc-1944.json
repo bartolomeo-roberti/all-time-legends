@@ -1,0 +1,53 @@
+{
+  "name": "Septemvri Sofia PFC",
+  "fullName": "Professional Football Club Septemvri Sofia",
+  "shortName": "SSP",
+  "country": "BUL",
+  "founded": "1944",
+  "colours": { "primary": "#88282e", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#870c12",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#9b111e",
+        "description": "dark red, white trim; white shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Bulgarian Cup", "season": "1960" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Serdica Antiqua",
+      "cloneShortName": "SAY",
+      "fictionalId": 844,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1859826",
+      "id": 1285,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Septemvri_Sofia&oldid=1383628357",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Septemvri_Sofia&oldid=1383628357",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Serdica",
+      "latinCitySource": "la-label"
+    }
+  }
+}

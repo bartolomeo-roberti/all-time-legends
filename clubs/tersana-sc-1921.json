@@ -1,0 +1,56 @@
+{
+  "name": "Tersana SC",
+  "fullName": "Tersana Sporting Club",
+  "shortName": "TER",
+  "country": "EGY",
+  "founded": "1921",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0032c2",
+        "pattern": "plain",
+        "trim": "#0032c2",
+        "shorts": "#ffffff",
+        "socks": "#0032c2",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0032c2",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Sultan Hussein Cup", "season": "1930" },
+    { "competition": "Egyptian Premier League", "season": "1962/63" },
+    { "competition": "Egypt Cup", "season": "1964/65" },
+    { "competition": "Egypt Cup", "season": "1966/67" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cairus Solaris",
+      "cloneShortName": "SLR",
+      "fictionalId": 546,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3049474",
+      "id": 826,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tersana_SC&oldid=1345254906",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tersana_SC&oldid=1345254906",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cairus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

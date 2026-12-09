@@ -1,0 +1,58 @@
+{
+  "name": "RC Celta de Vigo",
+  "fullName": "Real Club Celta de Vigo",
+  "shortName": "CEV",
+  "country": "ESP",
+  "founded": "1923",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#90ccff",
+        "pattern": "plain",
+        "trim": "#ebe6df",
+        "shorts": "#f6f1ea",
+        "socks": "#90ccff",
+        "description": "light blue, cream trim; white shorts, light blue socks"
+      },
+      "away": {
+        "shirt": "#0a2339",
+        "pattern": "plain",
+        "trim": "#0a2339",
+        "shorts": "#0a2339",
+        "socks": "#0a2339",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "1981/82" },
+    { "competition": "Segunda División", "season": "1991/92" },
+    { "competition": "UEFA Intertoto Cup", "season": "2000" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8749" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vigum Piscatoris",
+      "cloneShortName": "VGM",
+      "fictionalId": 250,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8749",
+      "id": 410,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RC_Celta_de_Vigo&oldid=1384536025",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RC_Celta_de_Vigo&oldid=1384536025",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vigum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

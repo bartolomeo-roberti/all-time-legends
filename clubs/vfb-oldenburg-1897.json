@@ -1,0 +1,55 @@
+{
+  "name": "VfB Oldenburg",
+  "shortName": "OLD",
+  "country": "GER",
+  "founded": "1897",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000055",
+        "pattern": "plain",
+        "trim": "#000055",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "navy; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Regionalliga Nord", "season": "1995/96" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q826212" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Oldenburgum Veterum",
+      "cloneShortName": "LDN",
+      "fictionalId": 1864,
+      "foundedSource": "https://www.wikidata.org/wiki/Q826212",
+      "id": 2799,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=VfB_Oldenburg&oldid=1376174955",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=VfB_Oldenburg&oldid=1376174955",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Oldenburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

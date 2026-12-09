@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Deșu", "given": "Adalbert", "family": "Deșu" },
+  "born": "1909",
+  "nationality": "ROU",
+  "appearance": { "height": 176, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1933,
+    "mainClub": "banatul-timisoara-1923",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Pre-WWII CFW known for creative wing play; dribbling flair and early crossing emphasis.",
+    "careerSummary": "Emerged at Venus București; peak in 1930s; early Romanian football pioneer, prolific scorer.",
+    "career": [
+      { "season": "1928/29", "club": "csm-resita-1926" },
+      { "season": "1928/29", "clubName": "UDR Reşiţa" },
+      { "season": "1929/30", "club": "csm-resita-1926" },
+      { "season": "1929/30", "clubName": "UDR Reşiţa" },
+      { "season": "1930/31", "club": "banatul-timisoara-1923" },
+      { "season": "1931/32", "club": "banatul-timisoara-1923" },
+      { "season": "1932/33", "club": "banatul-timisoara-1923" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1929, "to": 1929 },
+      { "team": "ROU", "from": 1930, "to": 1930 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q904755" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "DEU",
+      "id": 5022,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 6, "from": 1929, "goals": 3, "rows": 2, "team": "Romania", "to": 1930 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "csm-resita-1926", "from": 1928, "to": 1930 }
+        ]
+      }
+    }
+  }
+}

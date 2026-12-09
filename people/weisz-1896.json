@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Weisz", "given": "Árpád", "family": "Weisz", "full": "Árpád Weisz" },
+  "born": "1896",
+  "nationality": "HUN",
+  "appearance": {
+    "height": 168,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1922,
+    "mainClub": "torekves-se-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Late 19th-century center forward noted for his speed and pioneering role in early football; a trailblazer of the sport.",
+    "careerSummary": "Emerged at MTK Budapest; peak in the 1910s; legacy as a trailblazing forward in early Hungarian football.",
+    "career": [
+      { "season": "1922/23", "club": "torekves-se-1900" },
+      { "season": "1923/24", "clubName": "Maccabi Brno" },
+      { "season": "1924/25", "club": "us-alessandria-calcio-1912-1912", "apps": 6, "goals": 1 },
+      { "season": "1925/26", "club": "inter-1908", "apps": 10, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1922, "to": 1922, "caps": 3, "goals": 0 },
+      { "team": "HUN", "from": 1923, "to": 1923, "caps": 3, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q252443" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "WIZ",
+      "id": 5517,
+      "lookPhotoDate": "1920",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Weisz_%C3%81rp%C3%A1d.jpg",
+      "player": {
+        "careerSources": ["period", "period", "sonar", "sonar"],
+        "confidence": "low",
+        "national": [
+          { "apps": 7, "from": 1922, "goals": 0, "rows": 2, "team": "Hungary", "to": 1923 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "torekves-se-1900", "from": 1922, "to": 1923 },
+          { "clubName": "Maccabi Brno", "from": 1923, "to": 1924 },
+          { "apps": 6, "club": "us-alessandria-calcio-1912-1912", "from": 1924, "goals": 1, "to": 1925 },
+          { "apps": 11, "club": "inter-1908", "from": 1925, "goals": 3, "to": 1926 },
+          { "club": "calcio-padova-1910" }
+        ]
+      }
+    }
+  }
+}

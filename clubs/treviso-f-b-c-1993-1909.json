@@ -1,0 +1,57 @@
+{
+  "name": "Treviso F.B.C. 1993",
+  "shortName": "TRE",
+  "country": "ITA",
+  "founded": "1909",
+  "colours": { "primary": "#efe6d4", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-chevron", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#87cefa",
+        "trim": "#87cefa",
+        "shorts": "#87cefa",
+        "socks": "#ffffff",
+        "description": "white and sky blue vertical stripes, sky blue trim; sky blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#1c1a1b",
+        "pattern": "plain",
+        "trim": "#1f1d1e",
+        "shorts": "#000000",
+        "socks": "#2f2f2f",
+        "description": "black; black shorts, dark grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Supercoppa di Serie C", "season": "2002/03" },
+    { "competition": "Coppa Titano", "season": "2018/19" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q611222" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tarvisium Textorum",
+      "cloneShortName": "TRV",
+      "fictionalId": 1852,
+      "foundedSource": "https://www.wikidata.org/wiki/Q611222",
+      "id": 2787,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Treviso_FBC&oldid=1383893241",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Treviso_FBC&oldid=1383893241",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tarvisium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

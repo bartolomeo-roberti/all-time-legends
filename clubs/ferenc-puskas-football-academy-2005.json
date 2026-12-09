@@ -1,0 +1,52 @@
+{
+  "name": "Ferenc Puskás Football Academy",
+  "shortName": "FPF",
+  "country": "HUN",
+  "founded": "2005",
+  "colours": { "primary": "#2e3d7a", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1a2948",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#1a2948",
+        "socks": "#1a2948",
+        "description": "navy, white trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Nemzeti Bajnokság II", "season": "2012/13" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Felcsutum Viatorum",
+      "cloneShortName": "FAK",
+      "fictionalId": 1501,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1241654",
+      "id": 2393,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pusk%C3%A1s_Akad%C3%A9mia_FC&oldid=1384623465",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pusk%C3%A1s_Akad%C3%A9mia_FC&oldid=1384623465",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Felcsutum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "FK Třinec",
+  "fullName": "Fotbalový klub Třinec",
+  "shortName": "TRC",
+  "country": "CZE",
+  "founded": "1921",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ee0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f40000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Trinecum Carbonis",
+      "cloneShortName": "TRN",
+      "fictionalId": 1175,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1439505",
+      "id": 2048,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_T%C5%99inec&oldid=1379496603",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_T%C5%99inec&oldid=1379496603",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Trinecum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Norrby IF",
+  "fullName": "Norrby Idrottsförening",
+  "shortName": "NRR",
+  "country": "SWE",
+  "founded": "1927",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#205090",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue, royal blue trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ec0000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red; white shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Borasum Lanarum",
+      "cloneShortName": "LAN",
+      "fictionalId": 914,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1558294",
+      "id": 1723,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Norrby_IF&oldid=1365360434",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Norrby_IF&oldid=1365360434",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Borasum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

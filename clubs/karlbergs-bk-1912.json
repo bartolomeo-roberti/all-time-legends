@@ -1,0 +1,50 @@
+{
+  "name": "Karlbergs BK",
+  "fullName": "Karlbergs Bollklubb",
+  "shortName": "KBB",
+  "country": "SWE",
+  "founded": "1912",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Holmia Luminosa",
+      "cloneShortName": "HOL",
+      "fictionalId": 1273,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1733761",
+      "id": 2150,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Karlbergs_BK&oldid=1356706953",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Karlbergs_BK&oldid=1356706953",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Holmia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

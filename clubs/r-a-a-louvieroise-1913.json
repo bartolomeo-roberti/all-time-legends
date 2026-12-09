@@ -1,0 +1,51 @@
+{
+  "name": "R.A.A. Louviéroise",
+  "fullName": "Royal Association Athlétique Louviéroise",
+  "shortName": "RAA",
+  "country": "BEL",
+  "founded": "1913",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#2f847c",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#2f847c",
+        "shorts": "#2f847c",
+        "socks": "#2f847c",
+        "description": "teal and white vertical stripes; teal shorts, teal socks"
+      },
+      "away": {
+        "shirt": "#007fff",
+        "pattern": "plain",
+        "trim": "#007fff",
+        "shorts": "#007fff",
+        "socks": "#007fff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Luparia Lupina",
+      "cloneShortName": "LAO",
+      "fictionalId": 1419,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1753193",
+      "id": 2305,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RAA_Louvi%C3%A9roise&oldid=1354523900",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RAA_Louvi%C3%A9roise&oldid=1354523900",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Luparia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": { "known": "Reinaldo Rueda", "given": "Reinaldo", "family": "Rueda" },
+  "born": "1957",
+  "nationality": "COL",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Cortuluá", "from": 1994, "to": 1997 },
+      { "team": "deportivo-cali-1912", "from": 1997, "to": 1998 },
+      { "team": "deportivo-independiente-medellin-1913", "from": 2002, "to": 2002 },
+      { "teamName": "Colombia U-20", "from": 2002, "to": 2004 },
+      { "team": "COL", "from": 2004, "to": 2006 },
+      { "teamName": "Honduras", "from": 2007, "to": 2010 },
+      { "team": "ECU", "from": 2010, "to": 2014 },
+      { "team": "atletico-nacional-1947", "from": 2015, "to": 2017 },
+      { "team": "flamengo-1895", "from": 2017, "to": 2018 },
+      { "team": "CHI", "from": 2018, "to": 2021 },
+      { "team": "COL", "from": 2021, "to": 2022 },
+      { "teamName": "Honduras", "from": 2023, "to": 2025 }
+    ],
+    "honours": [
+      { "team": "atletico-nacional-1947", "competition": "Liga DIMAYOR", "season": "2015" },
+      { "team": "atletico-nacional-1947", "competition": "Copa Colombia", "season": "2016" },
+      { "team": "atletico-nacional-1947", "competition": "Copa Libertadores", "season": "2016" },
+      { "team": "atletico-nacional-1947", "competition": "Superliga Colombiana", "season": "2016" },
+      { "team": "atletico-nacional-1947", "competition": "Liga DIMAYOR", "season": "2017" },
+      { "team": "atletico-nacional-1947", "competition": "Recopa Sudamericana", "season": "2017" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q663127" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Reinaldo_Rueda" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 638,
+        "sources": [
+          { "reference": "Q663127", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Reinaldo_Rueda", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple national titles and continental honors, including two Categoría Primera A titles and a Copa Libertadores with Atlético Nacional, plus consistent performances with national teams in major tournaments."
+      },
+      "dnaCode": "UEA",
+      "id": 11425,
+      "lookPhotoDate": "2022-02-01",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Argentina_-_Colombia_2022_(79).jpg"
+    }
+  }
+}

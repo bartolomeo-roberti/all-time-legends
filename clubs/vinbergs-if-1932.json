@@ -1,0 +1,50 @@
+{
+  "name": "Vinbergs IF",
+  "fullName": "Vinbergs Idrottsförening",
+  "shortName": "VIN",
+  "country": "SWE",
+  "founded": "1932",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#77dd77",
+        "pattern": "plain",
+        "trim": "#77dd77",
+        "shorts": "#ffffff",
+        "socks": "#77dd77",
+        "description": "turquoise; white shorts, turquoise socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vinbergum Montium",
+      "cloneShortName": "VNB",
+      "fictionalId": 1612,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7931424",
+      "id": 2511,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vinbergs_IF&oldid=1319380525",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vinbergs_IF&oldid=1319380525",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vinbergum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "A.S. Olympiakos Volou (football)",
+  "fullName": "Athletic Sports Club Olympiakos Volou",
+  "shortName": "OLV",
+  "country": "GRE",
+  "founded": "1937",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ef0000",
+        "trim": "#f5f5f5",
+        "shorts": "#ef0000",
+        "socks": "#ef0000",
+        "description": "white and red vertical stripes; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f8f8f8",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bolus Pelagicus",
+      "cloneShortName": "PLG",
+      "fictionalId": 1154,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1417164",
+      "id": 2026,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympiacos_Volos_F.C.&oldid=1383577747",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympiacos_Volos_F.C.&oldid=1383577747",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bolus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

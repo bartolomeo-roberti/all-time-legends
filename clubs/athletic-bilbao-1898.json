@@ -1,0 +1,96 @@
+{
+  "name": "Athletic Bilbao",
+  "fullName": "Athletic Club",
+  "shortName": "ATH",
+  "country": "ESP",
+  "founded": "1898",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "aper" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0b0b",
+        "trim": "#ff0b0b",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and red vertical stripes, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ff0b0b",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "black, red trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa del Rey", "season": "1923" },
+    { "competition": "Biscay Championship", "season": "1926/27" },
+    { "competition": "Biscay Championship", "season": "1927/28" },
+    { "competition": "Biscay Championship", "season": "1928/29" },
+    { "competition": "La Liga", "season": "1929/30" },
+    { "competition": "Copa del Rey", "season": "1930" },
+    { "competition": "Biscay Championship", "season": "1930/31" },
+    { "competition": "La Liga", "season": "1930/31" },
+    { "competition": "Copa del Rey", "season": "1931" },
+    { "competition": "Biscay Championship", "season": "1931/32" },
+    { "competition": "Copa del Rey", "season": "1932" },
+    { "competition": "Biscay Championship", "season": "1932/33" },
+    { "competition": "Copa del Rey", "season": "1933" },
+    { "competition": "Biscay Championship", "season": "1933/34" },
+    { "competition": "La Liga", "season": "1933/34" },
+    { "competition": "Biscay Championship", "season": "1934/35" },
+    { "competition": "La Liga", "season": "1935/36" },
+    { "competition": "Biscay Championship", "season": "1938/39" },
+    { "competition": "Biscay Championship", "season": "1939/40" },
+    { "competition": "La Liga", "season": "1942/43" },
+    { "competition": "Copa del Rey", "season": "1943" },
+    { "competition": "Copa del Rey", "season": "1944" },
+    { "competition": "Copa del Rey", "season": "1945" },
+    { "competition": "Copa del Rey", "season": "1950" },
+    { "competition": "Copa Eva Duarte", "season": "1950/51" },
+    { "competition": "Copa del Rey", "season": "1955" },
+    { "competition": "La Liga", "season": "1955/56" },
+    { "competition": "Copa del Rey", "season": "1956" },
+    { "competition": "Copa del Rey", "season": "1957/58" },
+    { "competition": "Copa del Rey", "season": "1968/69" },
+    { "competition": "Copa del Rey", "season": "1972/73" },
+    { "competition": "La Liga", "season": "1982/83" },
+    { "competition": "Copa del Rey", "season": "1983/84" },
+    { "competition": "La Liga", "season": "1983/84" },
+    { "competition": "Supercopa de España", "season": "1984/85" },
+    { "competition": "League of Ireland Premier Division", "season": "1989/90" },
+    { "competition": "Tercera División", "season": "1997/98" },
+    { "competition": "Supercopa de España", "season": "2015/16" },
+    { "competition": "Supercopa de España", "season": "2020/21" },
+    { "competition": "Copa del Rey", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8687" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bilbaum Rupium",
+      "cloneShortName": "BIM",
+      "fictionalId": 36,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8687",
+      "id": 78,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Athletic_Bilbao&oldid=1383865515",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Athletic_Bilbao&oldid=1383865515",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bilbaum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

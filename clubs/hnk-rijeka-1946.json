@@ -1,0 +1,73 @@
+{
+  "name": "HNK Rijeka",
+  "fullName": "Hrvatski Nogometni Klub Rijeka",
+  "shortName": "RIJ",
+  "country": "CRO",
+  "founded": "1946",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#b7ddff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#a7c9e8",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, light blue trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Yugoslav Second League", "season": "1957/58" },
+    { "competition": "Yugoslav Cup", "season": "1977/78" },
+    { "competition": "Balkans Cup", "season": "1978" },
+    { "competition": "Yugoslav Cup", "season": "1978/79" },
+    { "competition": "Yugoslav Youth Football Cup", "season": "1982" },
+    { "competition": "Croatian Football Cup", "season": "2004/05" },
+    { "competition": "Croatian Football Cup", "season": "2005/06" },
+    { "competition": "Croatian Football Cup", "season": "2013/14" },
+    { "competition": "Croatian Football Super Cup", "season": "2014/15" },
+    { "competition": "Croatian Football Cup", "season": "2016/17" },
+    { "competition": "Croatian Football League", "season": "2016/17" },
+    { "competition": "First Football League (Croatia)", "season": "2016/17" },
+    { "competition": "The Atlantic Cup (football)", "season": "2017" },
+    { "competition": "Croatian Football Cup", "season": "2018/19" },
+    { "competition": "Croatian Football Cup", "season": "2019/20" },
+    { "competition": "Croatian Football Cup", "season": "2024/25" },
+    { "competition": "Croatian Football League", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q318969" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tarsatica Riparum",
+      "cloneShortName": "TAV",
+      "fictionalId": 339,
+      "foundedSource": "https://www.wikidata.org/wiki/Q318969",
+      "id": 543,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=HNK_Rijeka&oldid=1383825906",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=HNK_Rijeka&oldid=1383825906",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        }
+      },
+      "latinCity": "Tarsatica",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "PFC Nyva Vinnytsia",
+  "fullName": "Professional Football Club Nyva Vinnytsia",
+  "shortName": "NYV",
+  "country": "UKR",
+  "founded": "1958",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "green, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#555555",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, dark grey trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vinnicia Florea",
+      "cloneShortName": "FEA",
+      "fictionalId": 1336,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2275503",
+      "id": 2213,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Nyva_Vinnytsia&oldid=1374207415",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Nyva_Vinnytsia&oldid=1374207415",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vinnicia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

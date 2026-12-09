@@ -1,0 +1,53 @@
+{
+  "name": "Elche",
+  "fullName": "Elche Club de Fútbol",
+  "shortName": "ELC",
+  "country": "ESP",
+  "founded": "1923",
+  "colours": { "primary": "#efe6d4", "secondary": "#50b04a" },
+  "crest": { "partition": "quarterly", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#008127",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#5f04b4",
+        "pattern": "plain",
+        "trim": "#bc6fc8",
+        "shorts": "#5f04b4",
+        "socks": "#5f04b4",
+        "description": "purple, lilac trim; purple shorts, purple socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q10512" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Illici Phoenicis",
+      "cloneShortName": "ILL",
+      "fictionalId": 54,
+      "foundedSource": "https://www.wikidata.org/wiki/Q10512",
+      "id": 111,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Elche_CF&oldid=1378902217",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Elche_CF&oldid=1378902217",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Illici",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Club Atlético Tigre",
+  "shortName": "TIG",
+  "country": "ARG",
+  "founded": "1902",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "chief", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#fa0000",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, red trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q80886" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanfernandum Silvarum",
+      "cloneShortName": "SNF",
+      "fictionalId": 1745,
+      "foundedSource": "https://www.wikidata.org/wiki/Q80886",
+      "id": 2680,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Tigre&oldid=1384782041",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Tigre&oldid=1384782041",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanfernandum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

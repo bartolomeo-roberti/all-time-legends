@@ -1,0 +1,50 @@
+{
+  "name": "Petrojet FC",
+  "fullName": "Petrojet Football Club",
+  "shortName": "PET",
+  "country": "EGY",
+  "founded": "1980",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#c21126",
+        "pattern": "plain",
+        "trim": "#041a49",
+        "shorts": "#041a49",
+        "socks": "#041a49",
+        "description": "dark red, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#abf800",
+        "pattern": "plain",
+        "trim": "#abf800",
+        "shorts": "#abf800",
+        "socks": "#abf800",
+        "description": "lime; lime shorts, lime socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Suesia Canalis",
+      "cloneShortName": "CAN",
+      "fictionalId": 515,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2274233",
+      "id": 786,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Petrojet_SC&oldid=1384374755",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Petrojet_SC&oldid=1384374755",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Suesia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

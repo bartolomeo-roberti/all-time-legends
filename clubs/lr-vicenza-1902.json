@@ -1,0 +1,60 @@
+{
+  "name": "LR Vicenza",
+  "fullName": "L.R. Vicenza Virtus",
+  "shortName": "LRV",
+  "country": "ITA",
+  "founded": "1902",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and red vertical stripes, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0d0d0d",
+        "pattern": "plain",
+        "trim": "#0d0d0d",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1976/77" },
+    { "competition": "Coppa Italia Serie C", "season": "1981/82" },
+    { "competition": "Coppa Italia", "season": "1996/97" },
+    { "competition": "Serie B", "season": "1999/00" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8643" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vicetia Fidelis",
+      "cloneShortName": "FDL",
+      "fictionalId": 327,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8643",
+      "id": 527,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=LR_Vicenza&oldid=1383002920",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=LR_Vicenza&oldid=1383002920",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vicetia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

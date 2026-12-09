@@ -1,0 +1,49 @@
+{
+  "name": "AFC Dacia Unirea Brăila",
+  "shortName": "DAU",
+  "country": "ROU",
+  "founded": "1922",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0152d8",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0152d8",
+        "socks": "#0152d8",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#2c4269",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark teal trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Proilabum Nautarum",
+      "cloneShortName": "PRL",
+      "fictionalId": 625,
+      "foundedSource": "https://www.wikidata.org/wiki/Q639046",
+      "id": 952,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AFC_Dacia_Unirea_Br%C4%83ila&oldid=1380259441",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AFC_Dacia_Unirea_Br%C4%83ila&oldid=1380259441",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Proilabum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

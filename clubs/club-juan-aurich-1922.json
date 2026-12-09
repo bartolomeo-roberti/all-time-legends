@@ -1,0 +1,52 @@
+{
+  "name": "Club Juan Aurich",
+  "shortName": "CJA",
+  "country": "PER",
+  "founded": "1922",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ea0017",
+        "pattern": "plain",
+        "trim": "#edbe52",
+        "shorts": "#ea0017",
+        "socks": "#ea0017",
+        "description": "red, gold trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#edbe52",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, gold trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga 1 (Peru)", "season": "2011" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chiclaium Luporum",
+      "cloneShortName": "CHI",
+      "fictionalId": 532,
+      "foundedSource": "https://www.wikidata.org/wiki/Q603017",
+      "id": 807,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Juan_Aurich&oldid=1363242181",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Juan_Aurich&oldid=1363242181",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chiclaium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Bjarte Lunde Aarsheim", "given": "Bjarte", "family": "Lunde Aarsheim" },
+  "born": "1975",
+  "nationality": "NOR",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "teamName": "Randaberg", "from": 2009, "to": 2010 },
+      { "teamName": "Hundvåg", "from": 2012, "to": 2013 },
+      { "teamName": "Sandnes Ulf", "from": 2014, "to": 2014, "caretaker": true },
+      { "teamName": "Brodd", "from": 2015, "to": 2015 },
+      { "team": "viking-fk-1899", "from": 2017, "to": 2017, "caretaker": true },
+      { "team": "viking-fk-1899", "from": 2021 }
+    ],
+    "honours": [
+      { "team": "viking-fk-1899", "competition": "Eliteserien", "season": "2025" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1772601" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Bjarte_Lunde_Aarsheim" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 273,
+        "sources": [
+          { "reference": "Q1772601", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Bjarte_Lunde_Aarsheim", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Eliteserien in 2025 with Viking but has limited top-division experience and no other major honours."
+      },
+      "dnaCode": "BAS",
+      "id": 11177,
+      "lookPhotoDate": "2025-08-13",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Bjarte_Lunde_Aarsheim_Viking_FK_UECL_20250813.jpg"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "C.A. Cerro",
+  "fullName": "Club Atlético Cerro",
+  "shortName": "CRR",
+  "country": "URU",
+  "founded": "1922",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0194c8",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#0194c8",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "teal and white vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mons Videi Altus",
+      "cloneShortName": "ALT",
+      "fictionalId": 686,
+      "foundedSource": "https://www.wikidata.org/wiki/Q719344",
+      "id": 1040,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.A._Cerro&oldid=1382825937",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.A._Cerro&oldid=1382825937",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mons Videi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

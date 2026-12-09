@@ -1,0 +1,50 @@
+{
+  "name": "Eskişehirspor",
+  "shortName": "SKS",
+  "country": "TUR",
+  "founded": "1965",
+  "colours": { "primary": "#1b1712", "secondary": "#dc3a2c" },
+  "crest": { "partition": "chief", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#000060",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow, navy trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dorylaeum Thermarum",
+      "cloneShortName": "DRY",
+      "fictionalId": 216,
+      "foundedSource": "https://www.wikidata.org/wiki/Q748445",
+      "id": 368,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Eski%C5%9Fehirspor&oldid=1369852922",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Eski%C5%9Fehirspor&oldid=1369852922",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dorylaeum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

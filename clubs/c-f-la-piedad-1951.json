@@ -1,0 +1,54 @@
+{
+  "name": "C.F. La Piedad",
+  "shortName": "CFL",
+  "country": "MEX",
+  "founded": "1951",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "bordure", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#101c3a",
+        "pattern": "hoops",
+        "patternColour": "#fee515",
+        "trim": "#101c3a",
+        "shorts": "#101c3a",
+        "socks": "#101c3a",
+        "description": "navy and yellow hoops; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#ffcc00",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and yellow hoops, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ascenso MX", "season": "2001" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Piedadum Pietatis",
+      "cloneShortName": "PTT",
+      "fictionalId": 1669,
+      "foundedSource": "https://www.wikidata.org/wiki/Q678169",
+      "id": 2569,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.F._La_Piedad&oldid=1376388825",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.F._La_Piedad&oldid=1376388825",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Piedadum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

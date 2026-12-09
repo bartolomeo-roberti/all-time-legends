@@ -1,0 +1,71 @@
+{
+  "name": { "known": "Lajos Czeizler", "given": "Lajos", "family": "Czeizler" },
+  "born": "1893",
+  "nationality": "HUN",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 1, "reading": 0, "developing": 0, "motivating": 2 },
+    "spells": [
+      { "teamName": "ŁKS", "from": 1923, "to": 1926 },
+      { "team": "udinese-1896", "from": 1927, "to": 1928 },
+      { "teamName": "Faenza", "from": 1928, "to": 1930 },
+      { "team": "lazio-1900", "from": 1930, "to": 1931 },
+      { "teamName": "ŁKS", "from": 1935, "to": 1936 },
+      { "teamName": "Västerås", "from": 1940, "to": 1940 },
+      { "teamName": "IFK Norrköping", "from": 1942, "to": 1948 },
+      { "team": "milan-1899", "from": 1949, "to": 1952 },
+      { "team": "calcio-padova-1910", "from": 1953, "to": 1953 },
+      { "team": "ITA", "from": 1953, "to": 1954 },
+      { "team": "u-c-sampdoria-1946", "from": 1954, "to": 1957 },
+      { "team": "acf-fiorentina-1926", "from": 1958, "to": 1959 },
+      { "team": "acf-fiorentina-1926", "from": 1960, "to": 1961 },
+      { "team": "s-l-benfica-1904", "from": 1963, "to": 1964 }
+    ],
+    "honours": [
+      { "team": "milan-1899", "competition": "Serie A", "season": "1950/51" },
+      { "team": "milan-1899", "competition": "Latin Cup", "season": "1951" },
+      { "team": "s-l-benfica-1904", "competition": "Primeira Liga", "season": "1963/64" },
+      { "team": "s-l-benfica-1904", "competition": "Taça de Portugal", "season": "1963/64" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1376936" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Lajos_Czeizler" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "He sustained long, successful reigns at IFK Norrköping, Milan and Benfica, which suggests strong control and structure, but the available record does not show exceptional strictness or disciplinary notoriety.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "His best-case tactical record includes title-winning teams in Sweden, Italy and Portugal, but the sources do not provide clear evidence of standout in-game adjustments or match-changing substitutions.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His long spell at IFK Norrköping is associated with five league titles, but the record does not clearly show him as a major youth developer of stars like Nordahl or Liedholm.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He repeatedly turned strong but not always dominant sides into champions, winning five Swedish titles with IFK Norrköping and a first Serie A title for Milan since 1907.",
+            "source": "editor"
+          }
+        ],
+        "id": 94,
+        "sources": [
+          { "reference": "Q1376936", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Lajos_Czeizler", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple league titles in Sweden (Allsvenskan) and Italy (Serie A), as well as the Latin Cup with Milan, and the Primeira Liga with Benfica."
+      },
+      "dnaCode": "CEE",
+      "id": 11069
+    }
+  }
+}

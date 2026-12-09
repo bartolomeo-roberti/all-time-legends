@@ -1,0 +1,50 @@
+{
+  "name": "Real Cartagena",
+  "shortName": "CNA",
+  "country": "COL",
+  "founded": "1971",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-chevron", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fbf401",
+        "pattern": "stripes",
+        "patternColour": "#0d781c",
+        "trim": "#0d781c",
+        "shorts": "#1f30cb",
+        "socks": "#fff200",
+        "description": "yellow and green vertical stripes, green trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0d781c",
+        "shorts": "#2e4729",
+        "socks": "#ffffff",
+        "description": "white, green trim; dark green shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Carthago Indiarum Maris",
+      "cloneShortName": "MIS",
+      "fictionalId": 1667,
+      "foundedSource": "https://www.wikidata.org/wiki/Q392284",
+      "id": 2567,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Cartagena&oldid=1379959801",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Cartagena&oldid=1379959801",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Carthago Indiarum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

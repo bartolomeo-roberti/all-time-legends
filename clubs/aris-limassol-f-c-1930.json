@@ -1,0 +1,54 @@
+{
+  "name": "Aris Limassol F.C.",
+  "fullName": "Aris Limassol Football Club",
+  "shortName": "ARI",
+  "country": "CYP",
+  "founded": "1930",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007711",
+        "pattern": "plain",
+        "trim": "#007210",
+        "shorts": "#007711",
+        "socks": "#007711",
+        "description": "dark green; dark green shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#5500aa",
+        "pattern": "plain",
+        "trim": "#009826",
+        "shorts": "#5500aa",
+        "socks": "#5500aa",
+        "description": "purple, green trim; purple shorts, purple socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Cypriot First Division", "season": "2022/23" },
+    { "competition": "Cypriot Super Cup", "season": "2023/24" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lemesus Cereris",
+      "cloneShortName": "LAW",
+      "fictionalId": 1138,
+      "foundedSource": "https://www.wikidata.org/wiki/Q367788",
+      "id": 2008,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Aris_Limassol_FC&oldid=1377027512",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Aris_Limassol_FC&oldid=1377027512",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lemesus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

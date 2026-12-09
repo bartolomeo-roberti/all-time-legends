@@ -1,0 +1,43 @@
+{
+  "name": { "known": "Hans Croon", "given": "Hans", "family": "Croon" },
+  "born": "1936",
+  "nationality": "NED",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "DWS", "from": 1957, "to": 1959 },
+      { "teamName": "SVV", "from": 1959, "to": 1964 },
+      { "teamName": "HVC", "from": 1964, "to": 1969 },
+      { "team": "fc-volendam-1977", "from": 1969, "to": 1972 },
+      { "team": "k-s-v-waregem-1925", "from": 1972, "to": 1974 },
+      { "team": "lierse-s-k-1906", "from": 1974, "to": 1975 },
+      { "team": "r-s-c-anderlecht-1908", "from": 1975, "to": 1976 },
+      { "team": "n-e-c-1900", "from": 1976, "to": 1978 },
+      { "teamName": "FC VVV", "from": 1978, "to": 1978 },
+      { "team": "k-s-v-waregem-1925", "from": 1979, "to": 1981 },
+      { "teamName": "Beringen", "from": 1981, "to": 1982 },
+      { "team": "lierse-s-k-1906", "from": 1982, "to": 1983 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1925269" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Hans_Croon" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 287,
+        "sources": [
+          { "reference": "Q1925269", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Hans_Croon", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Belgian Cup twice and the European Cup Winners' Cup with Anderlecht, with a long top-division career across multiple clubs."
+      },
+      "dnaCode": "HOO",
+      "id": 11188,
+      "lookPhotoDate": "1969-04-27",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Volendam_tegen_Twenthe_2-1_trainer_Croon,_Bestanddeelnr_922-3476.jpg"
+    }
+  }
+}

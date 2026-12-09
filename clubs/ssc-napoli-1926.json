@@ -1,0 +1,74 @@
+{
+  "name": "SSC Napoli",
+  "fullName": "Società Sportiva Calcio Napoli",
+  "shortName": "SSN",
+  "country": "ITA",
+  "founded": "1926",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5f8ee6",
+        "pattern": "plain",
+        "trim": "#5f8ee6",
+        "shorts": "#ffffff",
+        "socks": "#5f8ee6",
+        "description": "sky blue; white shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0297de",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, turquoise trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coppa Italia", "season": "1961/62" },
+    { "competition": "Cup of the Alps", "season": "1966" },
+    { "competition": "Coppa Italia", "season": "1975/76" },
+    { "competition": "Anglo-Italian Cup", "season": "1976" },
+    { "competition": "Anglo-Italian League Cup", "season": "1976" },
+    { "competition": "Coppa Italia", "season": "1986/87" },
+    { "competition": "Serie A", "season": "1986/87" },
+    { "competition": "UEFA Europa League", "season": "1988/89" },
+    { "competition": "Serie A", "season": "1989/90" },
+    { "competition": "Supercoppa Italiana", "season": "1990/91" },
+    { "competition": "Serie C1", "season": "2005/06" },
+    { "competition": "Serie B", "season": "2006/07" },
+    { "competition": "Coppa Italia", "season": "2011/12" },
+    { "competition": "Coppa Italia", "season": "2013/14" },
+    { "competition": "Supercoppa Italiana", "season": "2014/15" },
+    { "competition": "Coppa Italia", "season": "2019/20" },
+    { "competition": "Serie A", "season": "2022/23" },
+    { "competition": "Serie A", "season": "2024/25" },
+    { "competition": "Supercoppa Italiana", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2641" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Neapolis Caerulea",
+      "cloneShortName": "CAE",
+      "fictionalId": 326,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2641",
+      "id": 526,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SSC_Napoli&oldid=1383843463",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SSC_Napoli&oldid=1383843463",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Neapolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

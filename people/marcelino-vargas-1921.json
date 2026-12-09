@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Marcelino Vargas", "given": "Marcelino", "family": "Vargas", "full": "Marcelino Vargas" },
+  "born": "1921",
+  "nationality": "PAR",
+  "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1946,
+    "mainClub": "libertad-2018",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 175,
+        "distribution": 99,
+        "sweeping": 61,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "1920s goalkeeper known for his reflexes and shot-stopping ability; a reliable last line of defense in Paraguay's early football history.",
+    "careerSummary": "Emerged at Club Nacional; peak at Olimpia (1920s); remembered as a standout goalkeeper in Paraguayan football.",
+    "career": [
+      { "season": "1946", "club": "libertad-2018" },
+      { "season": "1947", "club": "libertad-2018" },
+      { "season": "1948", "club": "libertad-2018" },
+      { "season": "1949", "club": "libertad-2018" },
+      { "season": "1950", "club": "libertad-2018" },
+      { "season": "1951", "club": "deportivo-pereira-1944" },
+      { "season": "1952", "club": "deportivo-pereira-1944" },
+      { "season": "1956", "club": "libertad-2018" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1950, "to": 1950 },
+      { "team": "PAR", "from": 1951, "to": 1951 },
+      { "team": "PAR", "from": 1952, "to": 1952 },
+      { "team": "PAR", "from": 1953, "to": 1953 },
+      { "team": "PAR", "from": 1954, "to": 1954 },
+      { "team": "PAR", "from": 1955, "to": 1955 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2058700" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "VRS",
+      "id": 7309,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 11, "from": 1950, "goals": 33, "rows": 6, "team": "Paraguay", "to": 1955 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 43, "club": "deportivo-pereira-1944", "from": 1951, "goals": 0, "to": 1952 },
+          { "club": "libertad-2018" }
+        ]
+      }
+    }
+  }
+}

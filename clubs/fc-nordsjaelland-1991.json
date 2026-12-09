@@ -1,0 +1,58 @@
+{
+  "name": "FC Nordsjælland",
+  "fullName": "Football Club Nordsjælland",
+  "shortName": "NOL",
+  "country": "DEN",
+  "founded": "1991",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ec0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000055",
+        "pattern": "plain",
+        "trim": "#00004a",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Danish Cup", "season": "2009/10" },
+    { "competition": "Danish Cup", "season": "2010/11" },
+    { "competition": "Danish Superliga", "season": "2011/12" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q210025" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Farum Fari",
+      "cloneShortName": "FAR",
+      "fictionalId": 333,
+      "foundedSource": "https://www.wikidata.org/wiki/Q210025",
+      "id": 536,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Nordsj%C3%A6lland&oldid=1373738651",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Nordsj%C3%A6lland&oldid=1373738651",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Farum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

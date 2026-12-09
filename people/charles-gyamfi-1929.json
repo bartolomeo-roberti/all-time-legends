@@ -1,0 +1,58 @@
+{
+  "name": { "known": "Charles Gyamfi", "given": "Charles", "family": "Gyamfi" },
+  "born": "1929",
+  "nationality": "GHA",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 2, "reading": 0, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "GHA", "from": 1963, "to": 1965 },
+      { "teamName": "Africa XI", "from": 1972, "to": 1972 },
+      { "team": "GHA", "from": 1982, "to": 1982 },
+      { "teamName": "Municipal Club", "from": 1983, "to": 1984 },
+      { "teamName": "Somalia U21", "from": 1984, "to": 1984 },
+      { "teamName": "AFC Leopards", "from": 1988, "to": 1991 },
+      { "team": "ashanti-gold-sc-1978", "from": 1992, "to": 1993 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2959538" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Charles_Gyamfi" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His long appointments across Ghana, AFC Leopards, and Ashanti Gold suggest trusted control of squads, but the available record does not show enough evidence of elite strictness or disciplinary reputation.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "The clearest match-management evidence is his success in tournament football, especially Ghana’s 1982 AFCON win, but there is little detailed record of in-game tactical adjustments or substitutions.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record shows no widely documented breakthrough of young players into stars, and his best-known teams were built around established Ghana internationals rather than a youth-production legacy.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Ghana to Africa Cup of Nations titles in 1963, 1965, and 1982, a rare achievement that points to exceptional squad lift and winning mentality.",
+            "source": "editor"
+          }
+        ],
+        "id": 119,
+        "sources": [
+          { "reference": "Q2959538", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Charles_Gyamfi", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three Africa Cup of Nations titles with Ghana, establishing him as one of the most successful African national team coaches."
+      },
+      "dnaCode": "GAF",
+      "id": 11084
+    }
+  }
+}

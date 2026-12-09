@@ -1,0 +1,41 @@
+{
+  "name": { "known": "José Manuel de la Torre", "given": "José", "family": "Manuel de la Torre" },
+  "born": "1965",
+  "nationality": "MEX",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "c-d-guadalajara-1906", "from": 2005, "to": 2007 },
+      { "team": "toluca-fc-1917", "from": 2008, "to": 2010 },
+      { "team": "MEX", "from": 2010, "to": 2013 },
+      { "team": "c-d-guadalajara-1906", "from": 2014, "to": 2015 },
+      { "team": "santos-laguna-1982", "from": 2016, "to": 2017 },
+      { "team": "toluca-fc-1917", "from": 2020, "to": 2020 },
+      { "team": "puebla-f-c-1944", "from": 2024, "to": 2024 }
+    ],
+    "honours": [
+      { "team": "c-d-guadalajara-1906", "competition": "Liga MX", "season": "2006" },
+      { "team": "toluca-fc-1917", "competition": "Liga MX", "season": "2008" },
+      { "team": "toluca-fc-1917", "competition": "Liga MX", "season": "2010" },
+      { "team": "MEX", "competition": "CONCACAF Gold Cup", "season": "2011" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q973303" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/José_Manuel_de_la_Torre" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 754,
+        "sources": [
+          { "reference": "Q973303", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/José_Manuel_de_la_Torre", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Mexican Primera División titles and a CONCACAF Gold Cup, with a long career in Mexico's top division."
+      },
+      "dnaCode": "OUE",
+      "id": 11510
+    }
+  }
+}

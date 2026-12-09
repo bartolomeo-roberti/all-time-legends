@@ -1,0 +1,53 @@
+{
+  "name": "Kickers Offenbach",
+  "fullName": "Offenbacher Fußball-Club Kickers 1901",
+  "shortName": "OFF",
+  "country": "GER",
+  "founded": "1901",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white; red shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "DFB-Pokal", "season": "1969/70" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Offenbachium Lapidum",
+      "cloneShortName": "LPU",
+      "fictionalId": 916,
+      "foundedSource": "https://www.wikidata.org/wiki/Q159936",
+      "id": 1725,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kickers_Offenbach&oldid=1376502825",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kickers_Offenbach&oldid=1376502825",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Offenbachium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": { "known": "Jean Snella", "given": "Jean", "family": "Snella" },
+  "born": "1914",
+  "nationality": "FRA",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "f-c-lorient-1926", "from": 1946, "to": 1948 },
+      { "team": "saint-etienne-1919", "from": 1948, "to": 1959 },
+      { "team": "servette-1890", "from": 1959, "to": 1963 },
+      { "team": "saint-etienne-1919", "from": 1963, "to": 1967 },
+      { "team": "FRA", "from": 1966, "to": 1966 },
+      { "team": "servette-1890", "from": 1967, "to": 1971 },
+      { "team": "nice-1904", "from": 1971, "to": 1974 },
+      { "teamName": "NA Hussein Dey", "from": 1975, "to": 1977 },
+      { "team": "fc-metz-1932", "from": 1979, "to": 1979 }
+    ],
+    "honours": [
+      { "team": "saint-etienne-1919", "competition": "Ligue 1", "season": "1956/57" },
+      { "team": "servette-1890", "competition": "Swiss Super League", "season": "1961" },
+      { "team": "servette-1890", "competition": "Swiss Super League", "season": "1962" },
+      { "team": "saint-etienne-1919", "competition": "Ligue 1", "season": "1963/64" },
+      { "team": "saint-etienne-1919", "competition": "Ligue 1", "season": "1966/67" },
+      { "team": "servette-1890", "competition": "Swiss Cup", "season": "1971" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q571750" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jean_Snella" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 602,
+        "sources": [
+          { "reference": "Q571750", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jean_Snella", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles in France and Switzerland, including three Division 1 titles with Saint-Étienne and two Axpo Super League titles with Servette."
+      },
+      "dnaCode": "EJA",
+      "id": 11394,
+      "lookPhotoDate": "1938-11-22",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Jean_Snella_en_novembre_1938.jpg"
+    }
+  }
+}

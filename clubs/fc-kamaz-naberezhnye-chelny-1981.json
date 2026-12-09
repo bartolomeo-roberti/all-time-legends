@@ -1,0 +1,50 @@
+{
+  "name": "FC KAMAZ Naberezhnye Chelny",
+  "fullName": "Football Club KAMAZ Naberezhnye Chelny",
+  "shortName": "KAM",
+  "country": "RUS",
+  "founded": "1981",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ededed",
+        "pattern": "plain",
+        "trim": "#ededed",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#00006a",
+        "pattern": "plain",
+        "trim": "#000075",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lintres Ripariae Lignorum",
+      "cloneShortName": "LIO",
+      "fictionalId": 1476,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1140106",
+      "id": 2368,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_KAMAZ_Naberezhnye_Chelny&oldid=1379227234",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_KAMAZ_Naberezhnye_Chelny&oldid=1379227234",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lintres Ripariae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

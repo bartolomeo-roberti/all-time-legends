@@ -1,0 +1,53 @@
+{
+  "name": "Akademik Sofia",
+  "fullName": "PFC Akademik Sofia",
+  "shortName": "AKD",
+  "country": "BUL",
+  "founded": "1947",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#77bbff",
+        "pattern": "plain",
+        "trim": "#77bbff",
+        "shorts": "#1a2d69",
+        "socks": "#77bbff",
+        "description": "sky blue; dark blue shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#ffd800",
+        "pattern": "plain",
+        "trim": "#ffd800",
+        "shorts": "#1a2d69",
+        "socks": "#ffd800",
+        "description": "yellow; dark blue shorts, yellow socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q414625" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Serdica Thraciae",
+      "cloneShortName": "TAE",
+      "fictionalId": 1798,
+      "foundedSource": "https://www.wikidata.org/wiki/Q414625",
+      "id": 2733,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Akademik_Sofia&oldid=1374267879",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Akademik_Sofia&oldid=1374267879",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Serdica",
+      "latinCitySource": "la-label"
+    }
+  }
+}

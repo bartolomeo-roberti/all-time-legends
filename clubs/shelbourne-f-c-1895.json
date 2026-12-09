@@ -1,0 +1,57 @@
+{
+  "name": "Shelbourne F.C.",
+  "fullName": "Shelbourne Football Club",
+  "shortName": "SHE",
+  "country": "IRL",
+  "founded": "1895",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#9ec3e7",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#aad2f8",
+        "description": "light blue, white trim; black shorts, light blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "League of Ireland Premier Division", "season": "2002" },
+    { "competition": "League of Ireland Premier Division", "season": "2003" },
+    { "competition": "League of Ireland", "season": "2004" },
+    { "competition": "League of Ireland Premier Division", "season": "2004" },
+    { "competition": "League of Ireland", "season": "2006" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Eblana Silvarum",
+      "cloneShortName": "EBL",
+      "fictionalId": 1633,
+      "foundedSource": "https://www.wikidata.org/wiki/Q394474",
+      "id": 2532,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Shelbourne_F.C.&oldid=1383076691",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Shelbourne_F.C.&oldid=1383076691",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Eblana",
+      "latinCitySource": "la-label"
+    }
+  }
+}

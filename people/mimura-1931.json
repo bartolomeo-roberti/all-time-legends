@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Mimura", "given": "Kakuichi", "family": "Mimura", "full": "Kakuichi Mimura" },
+  "born": "1931",
+  "nationality": "JPN",
+  "appearance": {
+    "height": 170,
+    "build": "slight",
+    "hairStyle": "crop",
+    "hairColour": "brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "He had a more slender frame, often appearing to glide across the pitch. His posture was upright and composed, exuding an air of quiet authority."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1957,
+    "mainClub": "toho-titanium-sc-1955",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "A deep-lying playmaker, Mimura controlled possession with precise short passing and excellent vision. His tactical intelligence and ability to break lines made him invaluable.",
+    "careerSummary": "Mimura was a cornerstone of Toho Titanium SC's midfield in the 1950s and 1960s, known for consistent performances and a sophisticated passing game. He quietly controlled matches, enabling flamboyant teammates to shine.",
+    "nationalTeam": [
+      { "team": "JPN", "from": 1955, "to": 1955, "caps": 4, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2405877" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MMR",
+      "hairText": "Graying black, short, parted",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 2453,
+      "player": {
+        "confidence": "medium",
+        "national": [
+          { "apps": 4, "from": 1955, "goals": 0, "rows": 1, "team": "Japan", "to": 1955 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "toho-titanium-sc-1955" }
+        ]
+      }
+    }
+  }
+}

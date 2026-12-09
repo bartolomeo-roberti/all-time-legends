@@ -1,0 +1,51 @@
+{
+  "name": "Diamant Yaoundé",
+  "fullName": "Diamant Yaoundé Football Club",
+  "shortName": "DIY",
+  "country": "CMR",
+  "founded": "1953",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#0000ff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "blue and white vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Yaunde Gentium",
+      "cloneShortName": "YND",
+      "fictionalId": 1163,
+      "foundedSource": "https://es.wikipedia.org/w/index.php?title=Diamant_Yaound%C3%A9&oldid=175051568",
+      "id": 2036,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Diamant_Yaound%C3%A9&oldid=175051568",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Diamant_Yaound%C3%A9&oldid=175051568",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Yaunde",
+      "latinCitySource": "la-label"
+    }
+  }
+}

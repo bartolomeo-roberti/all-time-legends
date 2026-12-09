@@ -1,0 +1,156 @@
+{
+  "name": { "known": "Alexoudis", "given": "Alexis", "family": "Alexoudis", "full": "Alexandros Alexoudis" },
+  "born": "1972",
+  "nationality": "GRE",
+  "appearance": {
+    "height": 185,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1998,
+    "mainClub": "panathinaikos-f-c-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CFW known for pace and opportunistic goal-poaching; 1990s-2000s Greece.",
+    "careerSummary": "Emerged at Panionios; peak at Olympiacos (1990s); prolific striker with a knack for goals.",
+    "career": [
+      { "season": "1989/90", "clubName": "Panelefsiniakos F.C." },
+      { "season": "1990/91", "club": "ofi-crete-f-c-1925" },
+      { "season": "1991/92", "club": "ofi-crete-f-c-1925" },
+      { "season": "1992/93", "club": "ofi-crete-f-c-1925" },
+      { "season": "1993/94", "club": "ofi-crete-f-c-1925" },
+      { "season": "1994/95", "club": "panathinaikos-f-c-1908" },
+      { "season": "1995/96", "club": "panathinaikos-f-c-1908" },
+      { "season": "1996/97", "club": "panathinaikos-f-c-1908" },
+      { "season": "1997/98", "club": "panathinaikos-f-c-1908" },
+      { "season": "1998/99", "club": "panathinaikos-f-c-1908" },
+      { "season": "1999/00", "club": "panathinaikos-f-c-1908" },
+      { "season": "2000/01", "club": "a-o-ethnikos-asteras-kaisarianis-1927" },
+      { "season": "2001/02", "club": "ofi-crete-f-c-1925" }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 1994, "to": 1994 }
+    ],
+    "honours": [
+      { "team": "panathinaikos-f-c-1908", "competition": "Super League Greece", "season": "1994/95" },
+      { "team": "panathinaikos-f-c-1908", "competition": "Super League Greece", "season": "1995/96" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2626620" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "AXX",
+      "id": 7516,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 4, "from": 1994, "goals": 1, "rows": 1, "team": "Greece", "to": 1994 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Panelefsiniakos F.C.", "from": 1989, "to": 1990 },
+          { "apps": 74, "club": "ofi-crete-f-c-1925", "from": 1990, "goals": 18, "to": 1994 },
+          { "apps": 77, "club": "panathinaikos-f-c-1908", "from": 1994, "goals": 17, "to": 2000 },
+          { "apps": 1, "club": "a-o-ethnikos-asteras-kaisarianis-1927", "from": 2000, "goals": 1, "to": 2000 },
+          { "apps": 13, "club": "ofi-crete-f-c-1925", "from": 2001, "goals": 0, "to": 2001 }
+        ]
+      }
+    }
+  }
+}

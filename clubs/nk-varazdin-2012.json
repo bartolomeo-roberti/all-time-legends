@@ -1,0 +1,52 @@
+{
+  "name": "NK Varaždin",
+  "shortName": "VRZ",
+  "country": "CRO",
+  "founded": "2012",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#004194",
+        "pattern": "plain",
+        "trim": "#004194",
+        "shorts": "#004194",
+        "socks": "#004194",
+        "description": "royal blue; royal blue shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#fe7506",
+        "pattern": "plain",
+        "trim": "#fe7506",
+        "shorts": "#2088d3",
+        "socks": "#fe7506",
+        "description": "orange; turquoise shorts, orange socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Second Football League (Croatia)", "season": "2018/19" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Varasdinum Draconis",
+      "cloneShortName": "DRS",
+      "fictionalId": 934,
+      "foundedSource": "https://www.wikidata.org/wiki/Q16958147",
+      "id": 1753,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Vara%C5%BEdin_(2012)&oldid=1379885632",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Vara%C5%BEdin_(2012)&oldid=1379885632",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Varasdinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

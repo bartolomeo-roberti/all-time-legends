@@ -1,0 +1,53 @@
+{
+  "name": "Clermont Foot 63",
+  "shortName": "CLF",
+  "country": "FRA",
+  "founded": "1984",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#032258",
+        "pattern": "stripes",
+        "patternColour": "#c5013d",
+        "trim": "#c5013d",
+        "shorts": "#c5013d",
+        "socks": "#c5013d",
+        "description": "navy and dark red vertical stripes, dark red trim; dark red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#fef8ec",
+        "pattern": "plain",
+        "trim": "#9b0f1c",
+        "shorts": "#fef8ec",
+        "socks": "#fef8ec",
+        "description": "white, dark red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q870182" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Augustonemetum Vulcanale",
+      "cloneShortName": "VUL",
+      "fictionalId": 864,
+      "foundedSource": "https://www.wikidata.org/wiki/Q870182",
+      "id": 1615,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Clermont_Foot_63&oldid=1384515881",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Clermont_Foot_63&oldid=1384515881",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Augustonemetum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

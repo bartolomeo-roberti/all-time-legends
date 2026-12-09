@@ -1,0 +1,49 @@
+{
+  "name": "Batuque FC",
+  "shortName": "BTQ",
+  "country": "CPV",
+  "founded": "1981",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff8c00",
+        "pattern": "plain",
+        "trim": "#ff8c00",
+        "shorts": "#ff8c00",
+        "socks": "#000000",
+        "description": "orange; orange shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mindelum Insulae",
+      "cloneShortName": "INS",
+      "fictionalId": 1380,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3063074",
+      "id": 2258,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Batuque_FC&oldid=1363224497",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Batuque_FC&oldid=1363224497",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mindelum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Godoy Cruz Antonio Tomba",
+  "fullName": "Club Deportivo Godoy Cruz Antonio Tomba",
+  "shortName": "GCA",
+  "country": "ARG",
+  "founded": "1921",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and white vertical stripes, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#5f99ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, sky blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Primera Nacional", "season": "2006" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mendoza Vinaria",
+      "cloneShortName": "VIN",
+      "fictionalId": 297,
+      "foundedSource": "https://www.wikidata.org/wiki/Q80882",
+      "id": 475,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Godoy_Cruz_Antonio_Tomba&oldid=1357565902",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Godoy_Cruz_Antonio_Tomba&oldid=1357565902",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mendoza",
+      "latinCitySource": "la-label"
+    }
+  }
+}

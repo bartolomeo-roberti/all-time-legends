@@ -1,0 +1,49 @@
+{
+  "name": "SC Brühl",
+  "shortName": "BRH",
+  "country": "SUI",
+  "founded": "1901",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00aa00",
+        "pattern": "plain",
+        "trim": "#00aa00",
+        "shorts": "#ffffff",
+        "socks": "#00aa00",
+        "description": "green; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctogallum Textorum",
+      "cloneShortName": "SAJ",
+      "fictionalId": 1040,
+      "foundedSource": "https://www.wikidata.org/wiki/Q593836",
+      "id": 1904,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Br%C3%BChl&oldid=1377669290",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Br%C3%BChl&oldid=1377669290",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctogallum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

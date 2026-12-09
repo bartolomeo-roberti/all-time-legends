@@ -1,0 +1,49 @@
+{
+  "name": "FK Clausen",
+  "shortName": "CLS",
+  "country": "GER",
+  "founded": "1919",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fbe770",
+        "pattern": "plain",
+        "trim": "#fbe770",
+        "shorts": "#000000",
+        "socks": "#fbe770",
+        "description": "cream; black shorts, cream socks"
+      },
+      "away": {
+        "shirt": "#ffffcc",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffcc",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Clausenum Montis",
+      "cloneShortName": "CBG",
+      "fictionalId": 1547,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1388836",
+      "id": 2445,
+      "kits": {
+        "away": {
+          "source": "https://de.wikipedia.org/w/index.php?title=FK_Clausen&oldid=263222793",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://de.wikipedia.org/w/index.php?title=FK_Clausen&oldid=263222793",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Clausenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

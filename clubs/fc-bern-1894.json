@@ -1,0 +1,51 @@
+{
+  "name": "FC Bern",
+  "fullName": "Football Club Bern",
+  "shortName": "BER",
+  "country": "SUI",
+  "founded": "1894",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "ursus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red and black vertical stripes; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Berna Arctica",
+      "cloneShortName": "RCT",
+      "fictionalId": 1387,
+      "foundedSource": "https://www.wikidata.org/wiki/Q690410",
+      "id": 2265,
+      "kits": {
+        "away": {
+          "source": "https://de.wikipedia.org/w/index.php?title=FC_Bern&oldid=260425692",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://de.wikipedia.org/w/index.php?title=FC_Bern&oldid=260425692",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Berna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

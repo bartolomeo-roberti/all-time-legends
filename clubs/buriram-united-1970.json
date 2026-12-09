@@ -1,0 +1,61 @@
+{
+  "name": "Buriram United",
+  "fullName": "Buriram United Football Club",
+  "shortName": "BUU",
+  "country": "THA",
+  "founded": "1970",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#072a69",
+        "pattern": "plain",
+        "trim": "#072a69",
+        "shorts": "#072a69",
+        "socks": "#072a69",
+        "description": "dark blue; dark blue shorts, dark blue socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Thai FA Cup", "season": "2022/23" },
+    { "competition": "Thai League 1", "season": "2022/23" },
+    { "competition": "Thai League Cup", "season": "2022/23" },
+    { "competition": "Thai League 1", "season": "2023/24" },
+    { "competition": "ASEAN Club Championship", "season": "2024/25" },
+    { "competition": "Thai FA Cup", "season": "2024/25" },
+    { "competition": "Thai League Cup", "season": "2024/25" },
+    { "competition": "ASEAN Club Championship", "season": "2025/26" },
+    { "competition": "Thai League 1", "season": "2025/26" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Buriramum Elephantum",
+      "cloneShortName": "ELE",
+      "fictionalId": 935,
+      "foundedSource": "https://www.wikidata.org/wiki/Q252065",
+      "id": 1754,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Buriram_United_F.C.&oldid=1384476311",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Buriram_United_F.C.&oldid=1384476311",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Buriramum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

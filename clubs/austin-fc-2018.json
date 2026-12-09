@@ -1,0 +1,54 @@
+{
+  "name": "Austin FC",
+  "fullName": "Austin Football Club",
+  "shortName": "AUN",
+  "country": "USA",
+  "founded": "2018",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#3adb69",
+        "pattern": "plain",
+        "trim": "#3adb69",
+        "shorts": "#000000",
+        "socks": "#3adb69",
+        "description": "turquoise; black shorts, turquoise socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#c6d8d2",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q60643348" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Austinopolis Sonorum",
+      "cloneShortName": "SON",
+      "fictionalId": 1776,
+      "foundedSource": "https://www.wikidata.org/wiki/Q60643348",
+      "id": 2711,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Austin_FC&oldid=1384437055",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Austin_FC&oldid=1384437055",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Austinopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

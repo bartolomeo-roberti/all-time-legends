@@ -1,0 +1,50 @@
+{
+  "name": "FK Hajduk Kula",
+  "fullName": "Fudbalski Klub Hajduk Kula",
+  "shortName": "HAK",
+  "country": "SRB",
+  "founded": "1912",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0038a8",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0038a8",
+        "socks": "#0038a8",
+        "description": "royal blue, white trim; royal blue shorts, royal blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cula Cereris",
+      "cloneShortName": "CES",
+      "fictionalId": 1006,
+      "foundedSource": "https://www.wikidata.org/wiki/Q239018",
+      "id": 1861,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Hajduk_Kula&oldid=1347251724",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Hajduk_Kula&oldid=1347251724",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cula",
+      "latinCitySource": "latinized"
+    }
+  }
+}

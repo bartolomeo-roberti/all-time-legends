@@ -1,0 +1,55 @@
+{
+  "name": "Albirex Niigata",
+  "shortName": "NII",
+  "country": "JPN",
+  "founded": "1955",
+  "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff712d",
+        "pattern": "plain",
+        "trim": "#f04e00",
+        "shorts": "#0000b5",
+        "socks": "#ff5500",
+        "description": "orange; blue shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "J2 League", "season": "2003" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q383358" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Niigata Lacustris",
+      "cloneShortName": "LAS",
+      "fictionalId": 223,
+      "foundedSource": "https://www.wikidata.org/wiki/Q383358",
+      "id": 377,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Albirex_Niigata&oldid=1383905909",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Albirex_Niigata&oldid=1383905909",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Niigata",
+      "latinCitySource": "latinized"
+    }
+  }
+}

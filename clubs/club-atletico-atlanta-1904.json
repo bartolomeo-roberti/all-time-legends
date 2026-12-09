@@ -1,0 +1,56 @@
+{
+  "name": "Club Atlético Atlanta",
+  "shortName": "AAA",
+  "country": "ARG",
+  "founded": "1904",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffdf00",
+        "trim": "#ffdf00",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and yellow vertical stripes, yellow trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#ffdd00",
+        "socks": "#ffdd00",
+        "description": "white, navy trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Primera B Metropolitana", "season": "1983" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1022904" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bonaeropolis Luminis",
+      "cloneShortName": "BAU",
+      "fictionalId": 1863,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1022904",
+      "id": 2798,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Atlanta&oldid=1346147566",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Atlanta&oldid=1346147566",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bonaeropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

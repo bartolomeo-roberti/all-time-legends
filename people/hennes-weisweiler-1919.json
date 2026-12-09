@@ -1,0 +1,70 @@
+{
+  "name": { "known": "Hennes Weisweiler", "given": "Hennes", "family": "Weisweiler" },
+  "born": "1919",
+  "nationality": "GER",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": -1, "reading": 0, "developing": 2, "motivating": 1 },
+    "spells": [
+      { "team": "koln-1948", "from": 1949, "to": 1952 },
+      { "teamName": "Rheydter SpV", "from": 1952, "to": 1954 },
+      { "team": "koln-1948", "from": 1955, "to": 1964 },
+      { "team": "borussia-monchengladbach-1900", "from": 1964, "to": 1975 },
+      { "team": "barcelona-1899", "from": 1975, "to": 1976 },
+      { "team": "koln-1948", "from": 1976, "to": 1980 },
+      { "teamName": "New York Cosmos", "from": 1980, "to": 1982 },
+      { "team": "grasshopper-1886", "from": 1982, "to": 1983 }
+    ],
+    "honours": [
+      { "team": "borussia-monchengladbach-1900", "competition": "Bundesliga", "season": "1969/70" },
+      { "team": "borussia-monchengladbach-1900", "competition": "Bundesliga", "season": "1970/71" },
+      { "team": "borussia-monchengladbach-1900", "competition": "DFB-Pokal", "season": "1972/73" },
+      { "team": "borussia-monchengladbach-1900", "competition": "Bundesliga", "season": "1974/75" },
+      { "team": "koln-1948", "competition": "DFB-Pokal", "season": "1976/77" },
+      { "team": "koln-1948", "competition": "Bundesliga", "season": "1977/78" },
+      { "team": "koln-1948", "competition": "DFB-Pokal", "season": "1977/78" },
+      { "team": "grasshopper-1886", "competition": "Swiss Cup", "season": "1982/83" },
+      { "team": "grasshopper-1886", "competition": "Swiss Super League", "season": "1982/83" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q151105" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Hennes_Weisweiler" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His long spell in charge of Mönchengladbach and the 1982–83 Grasshoppers double suggest strong control, but his short, troubled Barcelona stint keeps him below the very strictest elites.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He consistently adapted successful sides in different leagues, including guiding Grasshoppers to a domestic double and keeping Köln and Mönchengladbach competitive across long periods.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "At Borussia Mönchengladbach he built young talents into stars such as Jupp Heynckes, Berti Vogts and Günter Netzer while turning the club into a title winner.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Mönchengladbach to three Bundesliga titles and a UEFA Cup, then won the 1982–83 Swiss double with Grasshoppers, showing repeated ability to drive squads to overachieve.",
+            "source": "editor"
+          }
+        ],
+        "id": 31,
+        "sources": [
+          { "reference": "Q151105", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Hennes_Weisweiler", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Bundesliga titles and DFB-Pokals with Borussia Mönchengladbach and 1. FC Köln, along with a North American Soccer League title and Swiss domestic double with Grasshopper."
+      },
+      "dnaCode": "WSW",
+      "id": 11037
+    }
+  }
+}

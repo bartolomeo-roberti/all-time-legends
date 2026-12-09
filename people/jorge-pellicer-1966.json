@@ -1,0 +1,38 @@
+{
+  "name": { "known": "Jorge Pellicer", "given": "Jorge", "family": "Pellicer" },
+  "born": "1966",
+  "nationality": "CHI",
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "team": "universidad-catolica-1937", "from": 2004, "to": 2006 },
+      { "teamName": "UA Maracaibo", "from": 2007, "to": 2008 },
+      { "teamName": "Universidad de Concepción", "from": 2008, "to": 2009 },
+      { "team": "deportes-iquique-1978", "from": 2011, "to": 2012 },
+      { "teamName": "Huachipato", "from": 2012, "to": 2013 },
+      { "team": "audax-italiano-1910", "from": 2014, "to": 2016 },
+      { "team": "union-espanola-1897", "from": 2021, "to": 2021 }
+    ],
+    "honours": [
+      { "team": "universidad-catolica-1937", "competition": "Liga de Primera", "season": "2005" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6278465" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jorge_Pellicer" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 624,
+        "sources": [
+          { "reference": "Q6278465", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jorge_Pellicer", "type": "wikipedia" }
+        ],
+        "starsReason": "A few top-division seasons with no major titles recorded, including spells in Chile and Venezuela."
+      },
+      "dnaCode": "OEP",
+      "id": 11412
+    }
+  }
+}

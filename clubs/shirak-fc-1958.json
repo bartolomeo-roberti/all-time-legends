@@ -1,0 +1,58 @@
+{
+  "name": "Shirak FC",
+  "shortName": "SHI",
+  "country": "ARM",
+  "founded": "1958",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "ursus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff7700",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and orange vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff7700",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#f07200",
+        "shorts": "#ff7700",
+        "socks": "#ff7700",
+        "description": "orange and black vertical stripes; orange shorts, orange socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Armenian Cup", "season": "2011/12" },
+    { "competition": "Armenian Premier League", "season": "2012/13" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q666827" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alexandropolis Borealis",
+      "cloneShortName": "ALE",
+      "fictionalId": 1786,
+      "foundedSource": "https://www.wikidata.org/wiki/Q666827",
+      "id": 2721,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Shirak_SC&oldid=1349478178",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Shirak_SC&oldid=1349478178",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alexandropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

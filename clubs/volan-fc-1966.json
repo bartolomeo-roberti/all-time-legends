@@ -1,0 +1,38 @@
+{
+  "name": "Volán FC",
+  "fullName": "Volán Football Club",
+  "shortName": "VOL",
+  "country": "HUN",
+  "founded": "1966",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fca94b",
+        "pattern": "plain",
+        "trim": "#fca94b",
+        "shorts": "#000000",
+        "socks": "#fca94b",
+        "description": "gold; black shorts, gold socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Budapestinum Viatorum",
+      "cloneShortName": "VIO",
+      "fictionalId": 1586,
+      "foundedSource": "https://www.wikidata.org/wiki/Q820993",
+      "id": 2484,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vol%C3%A1n_FC&oldid=1383579776",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Budapestinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

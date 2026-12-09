@@ -1,0 +1,50 @@
+{
+  "name": "Atlético Minero",
+  "fullName": "Club Atlético Minero",
+  "shortName": "MNR",
+  "country": "PER",
+  "founded": "1997",
+  "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f76809",
+        "pattern": "plain",
+        "trim": "#6f2e04",
+        "shorts": "#ffffff",
+        "socks": "#f76809",
+        "description": "orange, brown trim; white shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#046f1d",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Matucana Fodinae",
+      "cloneShortName": "FOD",
+      "fictionalId": 641,
+      "foundedSource": "https://www.wikidata.org/wiki/Q426898",
+      "id": 977,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Minero&oldid=1312429774",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Minero&oldid=1312429774",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Matucana",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "RC Roubaix",
+  "fullName": "Racing Club de Roubaix",
+  "shortName": "RCR",
+  "country": "FRA",
+  "founded": "1895",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#87ceeb",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#87ceeb",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "sky blue and black vertical stripes; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rosbacum Textorum",
+      "cloneShortName": "RSB",
+      "fictionalId": 817,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1271664",
+      "id": 1240,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RC_Roubaix&oldid=1350720155",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rosbacum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

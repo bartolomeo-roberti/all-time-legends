@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Ivar Eriksson", "given": "Ivar", "family": "Eriksson", "full": "Ivar Eriksson" },
+  "born": "1909",
+  "nationality": "SWE",
+  "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "sandvikens-if-1918",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Central defender known for his strength and defensive discipline; a key player in Sweden's early football history.",
+    "careerSummary": "Emerged at Örgryte; peak at IFK Göteborg (1925-30); commanding CDF, 2 Swedish titles.",
+    "career": [
+      { "season": "1933/34", "club": "sandvikens-if-1918" },
+      { "season": "1934/35", "club": "sandvikens-if-1918" },
+      { "season": "1935/36", "club": "sandvikens-if-1918" },
+      { "season": "1936/37", "club": "sandvikens-if-1918" },
+      { "season": "1937/38", "club": "sandvikens-if-1918" },
+      { "season": "1938/39", "club": "sandvikens-if-1918" },
+      { "season": "1939/40", "club": "sandvikens-if-1918" },
+      { "season": "1940/41", "club": "sandvikens-if-1918" },
+      { "season": "1941/42", "club": "sandvikens-if-1918" },
+      { "season": "1942/43", "club": "sandvikens-if-1918" },
+      { "season": "1943/44", "club": "sandvikens-if-1918" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1937, "to": 1937 },
+      { "team": "SWE", "from": 1938, "to": 1938 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1675677" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "IKS",
+      "id": 8873,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 4, "from": 1937, "goals": 0, "rows": 2, "team": "Sweden", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 181, "club": "sandvikens-if-1918", "from": 1933, "goals": 0, "to": 1944 }
+        ]
+      }
+    }
+  }
+}

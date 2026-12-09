@@ -1,0 +1,38 @@
+{
+  "name": "Frigg Oslo FK",
+  "fullName": "Frigg Oslo Fotballklubb",
+  "shortName": "FOF",
+  "country": "NOR",
+  "founded": "1904",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#2f3b71",
+        "pattern": "plain",
+        "trim": "#2994da",
+        "shorts": "#2f3b71",
+        "socks": "#2f3b71",
+        "description": "dark blue, turquoise trim; dark blue shorts, dark blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Asloa Fulminea",
+      "cloneShortName": "AAD",
+      "fictionalId": 1027,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1464858",
+      "id": 1888,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Frigg_Oslo_FK&oldid=1370486035",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Asloa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

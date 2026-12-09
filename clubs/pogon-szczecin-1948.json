@@ -1,0 +1,52 @@
+{
+  "name": "Pogoń Szczecin",
+  "shortName": "POG",
+  "country": "POL",
+  "founded": "1948",
+  "colours": { "primary": "#2e3d7a", "secondary": "#88282e" },
+  "crest": { "partition": "per-saltire", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000a3d",
+        "pattern": "plain",
+        "trim": "#88001b",
+        "shorts": "#88001b",
+        "socks": "#88001b",
+        "description": "navy, dark red trim; dark red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q836991" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Stettinum Gryphorum",
+      "cloneShortName": "GRY",
+      "fictionalId": 537,
+      "foundedSource": "https://www.wikidata.org/wiki/Q836991",
+      "id": 814,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pogo%C5%84_Szczecin&oldid=1383414760",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pogo%C5%84_Szczecin&oldid=1383414760",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Stettinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Neqrouz", "given": "Rachid", "family": "Neqrouz", "full": "Rachid Neqrouz" },
+  "born": "1972",
+  "nationality": "MAR",
+  "appearance": {
+    "height": 188,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1999,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Central defender known for his resilience and strong tackling in the late 1990s Moroccan football.",
+    "careerSummary": "Emerged in Morocco; disciplined peak at Bari (1998-2000); no-nonsense defender in Serie A's relegation battles.",
+    "career": [
+      { "season": "1993/94", "club": "mc-oujda-1946" },
+      { "season": "1994/95", "club": "young-boys-1898", "apps": 26, "goals": 2 },
+      { "season": "1995/96", "club": "young-boys-1898", "apps": 31, "goals": 3 },
+      { "season": "1996/97", "club": "young-boys-1898", "apps": 34, "goals": 2 },
+      { "season": "1997/98", "club": "ssc-bari-1908", "apps": 30, "goals": 0 },
+      { "season": "1998/99", "club": "ssc-bari-1908", "apps": 27, "goals": 1 },
+      { "season": "1999/00", "club": "ssc-bari-1908", "apps": 20, "goals": 3 },
+      { "season": "2000/01", "club": "ssc-bari-1908", "apps": 28, "goals": 1 },
+      { "season": "2001/02", "club": "ssc-bari-1908", "apps": 29, "goals": 0 },
+      { "season": "2002/03", "club": "ssc-bari-1908", "apps": 26, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "MAR", "from": 1994, "to": 1994, "caps": 4, "goals": 0 },
+      { "team": "MAR", "from": 1995, "to": 1995 },
+      { "team": "MAR", "from": 1996, "to": 1996, "caps": 1, "goals": 0 },
+      { "team": "MAR", "from": 1997, "to": 1997, "caps": 1, "goals": 0 },
+      { "team": "MAR", "from": 1998, "to": 1998, "caps": 4, "goals": 0 },
+      { "team": "MAR", "from": 1999, "to": 1999, "caps": 3, "goals": 0 },
+      { "team": "MAR", "from": 2000, "to": 2000, "caps": 5, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2536032" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "NQR",
+      "id": 10140,
+      "player": {
+        "careerSources": ["period", "sonar", "sonar", "sonar", "sonar", "sonar", "sonar", "sonar", "sonar", "sonar"],
+        "confidence": "low",
+        "national": [
+          { "apps": 52, "from": 1994, "goals": 3, "rows": 7, "team": "Morocco", "to": 2000 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "mc-oujda-1946", "from": 1993, "to": 1994 },
+          { "apps": 100, "club": "young-boys-1898", "from": 1994, "goals": 7, "to": 1997 },
+          { "apps": 159, "club": "ssc-bari-1908", "from": 1997, "goals": 6, "to": 2003 }
+        ]
+      }
+    }
+  }
+}

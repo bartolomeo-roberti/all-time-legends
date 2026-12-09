@@ -1,0 +1,142 @@
+{
+  "name": { "known": "Denis", "given": "Modesto", "family": "Denis", "full": "Modesto Denis" },
+  "born": "1898",
+  "nationality": "PAR",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1925,
+    "mainClub": "nacional-1899",
+    "categories": {
+      "technical": 7,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 61,
+        "sweeping": 42,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 42,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "GK known for his reflexes and commanding presence; a foundational figure in Paraguay's early football history.",
+    "careerSummary": "Emerged at Nacional; peak at Olimpia (1920s); Paraguay's first great goalkeeper.",
+    "career": [
+      { "season": "1922", "clubName": "Club Nacional" },
+      { "season": "1923", "clubName": "Club Nacional" },
+      { "season": "1924", "clubName": "Club Nacional" },
+      { "season": "1925", "clubName": "Club Nacional" },
+      { "season": "1926", "clubName": "Club Nacional" },
+      { "season": "1927", "clubName": "Club Nacional" },
+      { "season": "1928", "clubName": "Club Nacional" },
+      { "season": "1929", "clubName": "Club Nacional" },
+      { "season": "1930", "clubName": "Club Nacional" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1922, "to": 1922 },
+      { "team": "PAR", "from": 1923, "to": 1923 },
+      { "team": "PAR", "from": 1924, "to": 1924 },
+      { "team": "PAR", "from": 1925, "to": 1925 },
+      { "team": "PAR", "from": 1926, "to": 1926 },
+      { "team": "PAR", "from": 1927, "to": 1927 },
+      { "team": "PAR", "from": 1928, "to": 1928 },
+      { "team": "PAR", "from": 1929, "to": 1929 },
+      { "team": "PAR", "from": 1930, "to": 1930 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2479930" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "DTS",
+      "id": 6657,
+      "lookPhotoDate": "1924-11-07",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Modesto_Denis,_Los_Sports,_1924-11-07_(87).jpg",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 30, "from": 1922, "goals": 0, "rows": 9, "team": "Paraguay", "to": 1930 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Club Nacional", "from": 1930, "to": 1930 }
+        ]
+      }
+    }
+  }
+}

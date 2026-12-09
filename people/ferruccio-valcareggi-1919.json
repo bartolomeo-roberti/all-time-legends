@@ -1,0 +1,72 @@
+{
+  "name": { "known": "Ferruccio Valcareggi", "given": "Ferruccio", "family": "Valcareggi" },
+  "born": "1919",
+  "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "lineHeight": 1, "discipline": 2, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Piombino", "from": 1952, "to": 1954 },
+      { "teamName": "Prato", "from": 1954, "to": 1959 },
+      { "team": "atalanta-1907", "from": 1959, "to": 1962 },
+      { "team": "acf-fiorentina-1926", "from": 1962, "to": 1964 },
+      { "team": "atalanta-1907", "from": 1964, "to": 1965 },
+      { "team": "ITA", "from": 1966, "to": 1974 },
+      { "team": "hellas-verona-1903", "from": 1975, "to": 1978 },
+      { "team": "roma-1927", "from": 1979, "to": 1980 },
+      { "teamName": "Italy B", "from": 1979, "to": 1984 },
+      { "team": "acf-fiorentina-1926", "from": 1985, "to": 1985 }
+    ],
+    "honours": [
+      { "team": "ITA", "competition": "UEFA European Championship", "season": "1968" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1408093" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ferruccio_Valcareggi" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "lineHeight",
+            "quote": "With the Italy national team, Valcareggi's rigid tactics were largely inspired by the Italian catenaccio system that had been popularised by Inter manager Herrera during the 1960s, as demonstrated by his use of a sweeper behind two man–marking central defenders and a full-back, and his use of a strategy based on heavy defending and stability.",
+            "source": "https://en.wikipedia.org/wiki/Ferruccio_Valcareggi"
+          },
+          {
+            "kind": "discipline",
+            "quote": "His Italy side was built around a stable, defensive catenaccio structure, and his controversial staffetta policy in the 1970 World Cup shows a coach with firm control over roles and hierarchy.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "At the 1970 World Cup he used the staffetta between Gianni Rivera and Sandro Mazzola, including in the semifinal and final run, but his approach was more rigid than revolutionary in-game.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record shows club work at Piombino, Prato, Atalanta, Fiorentina and later Italy B, but there is no clear evidence of him bringing through major young stars from first-team debut to established status.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Italy to the 1968 European Championship and the 1970 World Cup final, a major overachievement that shows strong squad management and winning mentality.",
+            "source": "editor"
+          }
+        ],
+        "id": 95,
+        "sources": [
+          { "reference": "Q1408093", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ferruccio_Valcareggi", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the UEFA European Championship 1968 with Italy and reached the World Cup 1970 final, alongside a long top-division career."
+      },
+      "dnaCode": "VAA",
+      "id": 11070,
+      "lookPhotoDate": "1973",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Ferruccio_Valcareggi_-_1973_-_Italy_Team.jpg"
+    }
+  }
+}

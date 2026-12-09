@@ -1,0 +1,50 @@
+{
+  "name": "RAEC Mons",
+  "fullName": "Royal Albert Elisabeth Club Mons",
+  "shortName": "RAE",
+  "country": "BEL",
+  "founded": "2002",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#d4001f",
+        "pattern": "plain",
+        "trim": "#d4001f",
+        "shorts": "#ffffff",
+        "socks": "#d4001f",
+        "description": "red; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#11161a",
+        "pattern": "plain",
+        "trim": "#11161a",
+        "shorts": "#11161a",
+        "socks": "#11161a",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Montes Fortium",
+      "cloneShortName": "MES",
+      "fictionalId": 1406,
+      "foundedSource": "https://www.wikidata.org/wiki/Q490586",
+      "id": 2289,
+      "kits": {
+        "away": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Renaissance_Albert_Elisabeth_Club_de_Mons&oldid=241139118",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Renaissance_Albert_Elisabeth_Club_de_Mons&oldid=241139118",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Montes",
+      "latinCitySource": "la-label"
+    }
+  }
+}

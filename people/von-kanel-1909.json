@@ -1,0 +1,128 @@
+{
+  "name": { "known": "von Känel", "given": "Willy", "family": "von Känel", "full": "Willy von Känel" },
+  "born": "1909",
+  "nationality": "SUI",
+  "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "fc-biel-bienne-1896",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 175,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 175,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 80,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 80,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Early 20th-century Swiss center-forward known for technical dribbling and clinical finishing.",
+    "careerSummary": "Emerged at local Swiss clubs; peak at FC Basel (1920s); remembered as a prolific early Swiss striker.",
+    "career": [
+      { "season": "1929/30", "club": "fc-biel-bienne-1896" },
+      { "season": "1930/31", "club": "fc-biel-bienne-1896" },
+      { "season": "1931/32", "club": "fc-biel-bienne-1896" },
+      { "season": "1932/33", "club": "fc-biel-bienne-1896" },
+      { "season": "1933/34", "club": "fc-biel-bienne-1896" },
+      { "season": "1934/35", "club": "fc-biel-bienne-1896" },
+      { "season": "1939/40", "club": "servette-1890" },
+      { "season": "1940/41", "club": "servette-1890" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1930, "to": 1930 },
+      { "team": "SUI", "from": 1931, "to": 1931 },
+      { "team": "SUI", "from": 1932, "to": 1932 },
+      { "team": "SUI", "from": 1933, "to": 1933 },
+      { "team": "SUI", "from": 1934, "to": 1934 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2635455" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "WKA",
+      "id": 8900,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 19, "from": 1930, "goals": 3, "rows": 5, "team": "Switzerland", "to": 1934 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "fc-biel-bienne-1896", "from": 1929, "to": 1935 },
+          { "club": "servette-1890", "from": 1939, "to": 1941 }
+        ]
+      }
+    }
+  }
+}

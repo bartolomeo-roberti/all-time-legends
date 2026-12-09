@@ -1,0 +1,84 @@
+{
+  "name": "Brøndby IF",
+  "shortName": "BIF",
+  "country": "DEN",
+  "founded": "1964",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-chevron", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffd200",
+        "pattern": "plain",
+        "trim": "#003da5",
+        "shorts": "#003da5",
+        "socks": "#003da5",
+        "description": "yellow, royal blue trim; royal blue shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#43473d",
+        "pattern": "plain",
+        "trim": "#383c33",
+        "shorts": "#43473d",
+        "socks": "#43473d",
+        "description": "dark grey; dark grey shorts, dark grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Danish Superliga", "season": "1985" },
+    { "competition": "Danish Superliga", "season": "1987" },
+    { "competition": "List of Danish football champions", "season": "1987" },
+    { "competition": "Danish Superliga", "season": "1988" },
+    { "competition": "List of Danish football champions", "season": "1988" },
+    { "competition": "Danish Cup", "season": "1988/89" },
+    { "competition": "Danish 1st Division", "season": "1990" },
+    { "competition": "Danish Superliga", "season": "1990" },
+    { "competition": "List of Danish football champions", "season": "1990" },
+    { "competition": "Danish 1st Division", "season": "1991" },
+    { "competition": "Danish Superliga", "season": "1991" },
+    { "competition": "List of Danish football champions", "season": "1991" },
+    { "competition": "Danish Cup", "season": "1993/94" },
+    { "competition": "Danish Superliga", "season": "1995/96" },
+    { "competition": "List of Danish football champions", "season": "1995/96" },
+    { "competition": "Danish Superliga", "season": "1996/97" },
+    { "competition": "List of Danish football champions", "season": "1996/97" },
+    { "competition": "Danish Cup", "season": "1997/98" },
+    { "competition": "Danish Superliga", "season": "1997/98" },
+    { "competition": "List of Danish football champions", "season": "1997/98" },
+    { "competition": "Danish Superliga", "season": "2001/02" },
+    { "competition": "Danish Cup", "season": "2002/03" },
+    { "competition": "Danish Super Cup", "season": "2002/03" },
+    { "competition": "Danish Cup", "season": "2004/05" },
+    { "competition": "Danish Superliga", "season": "2004/05" },
+    { "competition": "Danish League Cup", "season": "2005" },
+    { "competition": "Royal League", "season": "2006/07" },
+    { "competition": "Danish Cup", "season": "2007/08" },
+    { "competition": "Danish Cup", "season": "2017/18" },
+    { "competition": "Danish Superliga", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q211906" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Brondbia Hortorum",
+      "cloneShortName": "HRT",
+      "fictionalId": 389,
+      "foundedSource": "https://www.wikidata.org/wiki/Q211906",
+      "id": 610,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Br%C3%B8ndby_IF&oldid=1381248312",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Br%C3%B8ndby_IF&oldid=1381248312",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Brondbia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

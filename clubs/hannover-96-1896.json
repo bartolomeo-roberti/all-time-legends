@@ -1,0 +1,57 @@
+{
+  "name": "Hannover 96",
+  "fullName": "Hannoverscher Sport-Verein von 1896",
+  "shortName": "HNN",
+  "country": "GER",
+  "founded": "1896",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0c0b",
+        "pattern": "plain",
+        "trim": "#ff0c0b",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "red; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#1e6a3c",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black, dark green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "DFB-Pokal", "season": "1991/92" },
+    { "competition": "2. Bundesliga", "season": "2001/02" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q33748" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hannovera Hercynia",
+      "cloneShortName": "HER",
+      "fictionalId": 372,
+      "foundedSource": "https://www.wikidata.org/wiki/Q33748",
+      "id": 589,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hannover_96&oldid=1383333344",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hannover_96&oldid=1383333344",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hannovera",
+      "latinCitySource": "la-label"
+    }
+  }
+}

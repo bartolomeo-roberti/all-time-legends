@@ -1,0 +1,146 @@
+{
+  "name": { "known": "Shunichiro Okano", "given": "Shunichiro", "family": "Okano", "full": "Shunichiro Okano" },
+  "born": "1931",
+  "nationality": "JPN",
+  "appearance": {
+    "height": 182,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "He had a lanky build that gave him a good reach. His stance was typically balanced, ready to receive a pass or make a run."
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1957,
+    "mainClub": "fc-tokyo-1935",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "A powerful CFW with excellent pace and strength, Okano was a strong aerial presence and a reliable finisher in the box, though his technical play was less refined.",
+    "careerSummary": "Okano emerged as a promising striker in Japan before moving to Europe, enjoying spells in various leagues. He consistently scored goals but never reached the absolute top tier of club football.",
+    "career": [
+      { "season": "1950", "clubName": "Universität Tokio" },
+      { "season": "1951", "clubName": "Universität Tokio" },
+      { "season": "1952", "clubName": "Universität Tokio" },
+      { "season": "1953", "clubName": "Universität Tokio" },
+      { "season": "1954", "clubName": "Universität Tokio" },
+      { "season": "1955", "clubName": "Universität Tokio" },
+      { "season": "1956", "clubName": "Universität Tokio" },
+      { "season": "1957", "clubName": "Universität Tokio" }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 1955, "to": 1955, "caps": 2, "goals": 0 }
+    ],
+    "awards": [
+      { "name": "Person of Cultural Merit", "season": "2012" },
+      { "name": "Silver Olympic Order", "season": "2012" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2360093" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "OKN",
+      "hairText": "Dark brown, short, often styled",
+      "hairTextFields": ["hairColour"],
+      "id": 2452,
+      "lookPhotoDate": "1953",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Shunichiro_Okano_1953.jpg",
+      "player": {
+        "awards": [
+          { "source": "wikidata" },
+          { "source": "wikidata" }
+        ],
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "medium",
+        "national": [
+          { "apps": 2, "from": 1955, "goals": 0, "rows": 1, "team": "Japan", "to": 1955 }
+        ],
+        "noHonours": true
+      }
+    }
+  }
+}

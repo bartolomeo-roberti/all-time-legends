@@ -1,0 +1,54 @@
+{
+  "name": "Unione Sportiva Catanzaro",
+  "shortName": "UNE",
+  "country": "ITA",
+  "founded": "1927",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "plain", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#da0000",
+        "pattern": "stripes",
+        "patternColour": "#fff000",
+        "trim": "#ffff00",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red and yellow vertical stripes, yellow trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#da5a5a",
+        "trim": "#f7c95a",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white and magenta hoops, beige trim; red shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q501372" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Catacium Montium",
+      "cloneShortName": "CTM",
+      "fictionalId": 1853,
+      "foundedSource": "https://www.wikidata.org/wiki/Q501372",
+      "id": 2788,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Catanzaro_1929&oldid=1383892054",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Catanzaro_1929&oldid=1383892054",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Catacium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

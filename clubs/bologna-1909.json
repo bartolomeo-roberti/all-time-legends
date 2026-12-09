@@ -1,0 +1,70 @@
+{
+  "name": "Bologna",
+  "fullName": "Bologna Football Club 1909",
+  "shortName": "BOL",
+  "country": "ITA",
+  "founded": "1909",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "chief", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#04043d",
+        "pattern": "stripes",
+        "patternColour": "#ce0000",
+        "trim": "#04043d",
+        "shorts": "#ffffff",
+        "socks": "#00003c",
+        "description": "navy and red vertical stripes; white shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#00003c",
+        "socks": "#ffffff",
+        "description": "white; navy shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie A", "season": "1924/25" },
+    { "competition": "Serie A", "season": "1928/29" },
+    { "competition": "Mitropa Cup", "season": "1932" },
+    { "competition": "Mitropa Cup", "season": "1934" },
+    { "competition": "Serie A", "season": "1935/36" },
+    { "competition": "Serie A", "season": "1936/37" },
+    { "competition": "Serie A", "season": "1938/39" },
+    { "competition": "Serie A", "season": "1940/41" },
+    { "competition": "Serie A", "season": "1963/64" },
+    { "competition": "Serie B", "season": "1987/88" },
+    { "competition": "Serie C1", "season": "1994/95" },
+    { "competition": "Serie B", "season": "1995/96" },
+    { "competition": "UEFA Intertoto Cup", "season": "1998" },
+    { "competition": "Coppa Italia", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1893" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bononia Docta",
+      "cloneShortName": "DOC",
+      "fictionalId": 151,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1893",
+      "id": 288,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bologna_FC_1909&oldid=1380845587",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bologna_FC_1909&oldid=1380845587",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bononia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

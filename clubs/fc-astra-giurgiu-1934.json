@@ -1,0 +1,55 @@
+{
+  "name": "FC Astra Giurgiu",
+  "shortName": "AGR",
+  "country": "ROU",
+  "founded": "1934",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Cupa României", "season": "2013/14" },
+    { "competition": "Supercupa României", "season": "2014/15" },
+    { "competition": "Liga I", "season": "2015/16" },
+    { "competition": "Supercupa României", "season": "2016/17" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Giurgium Clavis",
+      "cloneShortName": "CLV",
+      "fictionalId": 626,
+      "foundedSource": "https://www.wikidata.org/wiki/Q750322",
+      "id": 954,
+      "kits": {
+        "away": {
+          "source": "https://ro.wikipedia.org/w/index.php?title=AFC_Astra_Giurgiu&oldid=17927553",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ro.wikipedia.org/w/index.php?title=AFC_Astra_Giurgiu&oldid=17927553",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Giurgium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

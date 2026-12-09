@@ -1,0 +1,51 @@
+{
+  "name": "Criciúma EC",
+  "fullName": "Criciúma Esporte Clube",
+  "shortName": "CRC",
+  "country": "BRA",
+  "founded": "1947",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "aper" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#000000",
+        "trim": "#fbc500",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black hoops, amber trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Criciuma Nigra",
+      "cloneShortName": "NRA",
+      "fictionalId": 942,
+      "foundedSource": "https://www.wikidata.org/wiki/Q598834",
+      "id": 1761,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Crici%C3%BAma_Esporte_Clube&oldid=1382878564",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Crici%C3%BAma_Esporte_Clube&oldid=1382878564",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Criciuma",
+      "latinCitySource": "latinized"
+    }
+  }
+}

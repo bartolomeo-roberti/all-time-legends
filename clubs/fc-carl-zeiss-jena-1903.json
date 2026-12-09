@@ -1,0 +1,58 @@
+{
+  "name": "FC Carl Zeiss Jena",
+  "shortName": "JEN",
+  "country": "GER",
+  "founded": "1903",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "quarterly", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ef",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FDGB-Pokal", "season": "1971/72" },
+    { "competition": "FDGB-Pokal", "season": "1973/74" },
+    { "competition": "FDGB-Pokal", "season": "1979/80" },
+    { "competition": "Verbandspokal", "season": "2015/16" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q155186" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iena Opulenta",
+      "cloneShortName": "OPU",
+      "fictionalId": 416,
+      "foundedSource": "https://www.wikidata.org/wiki/Q155186",
+      "id": 651,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Carl_Zeiss_Jena&oldid=1376332385",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Carl_Zeiss_Jena&oldid=1376332385",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iena",
+      "latinCitySource": "la-label"
+    }
+  }
+}

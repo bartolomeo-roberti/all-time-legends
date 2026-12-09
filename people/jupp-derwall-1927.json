@@ -1,0 +1,65 @@
+{
+  "name": { "known": "Jupp Derwall", "given": "Jupp", "family": "Derwall" },
+  "born": "1927",
+  "nationality": "GER",
+  "appearance": { "hairStyle": "crop", "hairColour": "white", "beardStyle": "none", "skinTone": "very-light" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 1, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Biel-Bienne", "from": 1959, "to": 1961 },
+      { "teamName": "Schaffhausen", "from": 1961, "to": 1962 },
+      { "team": "fortuna-dusseldorf-1895", "from": 1962, "to": 1963 },
+      { "teamName": "1. FC Saarbrücken", "from": 1965, "to": 1965 },
+      { "team": "FRG", "from": 1978, "to": 1984 },
+      { "team": "galatasaray-s-k-1905", "from": 1984, "to": 1987 }
+    ],
+    "honours": [
+      { "team": "FRG", "competition": "UEFA European Championship", "season": "1980" },
+      { "team": "galatasaray-s-k-1905", "competition": "Turkish Cup", "season": "1984/85" },
+      { "team": "galatasaray-s-k-1905", "competition": "Süper Lig", "season": "1986/87" },
+      { "team": "galatasaray-s-k-1905", "competition": "Turkish Super Cup", "season": "1987/88" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q523392" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jupp_Derwall" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "West Germany went unbeaten for 23 matches under him, a sign of strong control and structure, but his later years were marked by controversy and friction around his methods.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He took West Germany through a pragmatic Euro 1980 title run and to the 1982 World Cup final, showing strong game management at the highest level.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He did not build his reputation as a youth developer, and the record available here highlights his success with established international squads rather than a stream of first-team breakthroughs.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led West Germany to the 1980 European Championship and the 1982 World Cup final, and later won the Turkish league with Galatasaray while revitalising the club.",
+            "source": "editor"
+          }
+        ],
+        "id": 158,
+        "sources": [
+          { "reference": "Q523392", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jupp_Derwall", "type": "wikipedia" }
+        ],
+        "starsReason": "Won UEFA Euro 1980 with West Germany and reached the 1982 World Cup final, plus domestic success in Turkey with Galatasaray."
+      },
+      "dnaCode": "DEW",
+      "id": 11101,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Derwall1.jpg"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "FK Budućnost Podgorica",
+  "fullName": "Fudbalski Klub Budućnost Podgorica",
+  "shortName": "BUD",
+  "country": "MNE",
+  "founded": "1925",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#babaff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and white vertical stripes, light blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#c3c3c3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Yugoslav Second League", "season": "1961/62" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q219264" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Birziminium Scopulorum",
+      "cloneShortName": "SCO",
+      "fictionalId": 554,
+      "foundedSource": "https://www.wikidata.org/wiki/Q219264",
+      "id": 839,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Budu%C4%87nost_Podgorica&oldid=1381746877",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Budu%C4%87nost_Podgorica&oldid=1381746877",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Birziminium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

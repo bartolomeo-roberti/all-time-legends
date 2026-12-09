@@ -1,0 +1,56 @@
+{
+  "name": "Silkeborg IF",
+  "fullName": "Silkeborg Idrætsforening",
+  "shortName": "SLK",
+  "country": "DEN",
+  "founded": "1917",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ef0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000dd",
+        "shorts": "#0000dd",
+        "socks": "#87ceeb",
+        "description": "white, blue trim; blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Danish Superliga", "season": "1993/94" },
+    { "competition": "UEFA Intertoto Cup", "season": "1996" },
+    { "competition": "Danish Cup", "season": "2000/01" },
+    { "competition": "Danish 1st Division", "season": "2013/14" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Silceborgum Lacus",
+      "cloneShortName": "LCU",
+      "fictionalId": 1464,
+      "foundedSource": "https://www.wikidata.org/wiki/Q723489",
+      "id": 2356,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Silkeborg_IF&oldid=1381555294",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Silkeborg_IF&oldid=1381555294",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Silceborgum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

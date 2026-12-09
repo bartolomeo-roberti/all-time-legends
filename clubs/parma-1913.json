@@ -1,0 +1,71 @@
+{
+  "name": "Parma",
+  "fullName": "Parma Calcio 1913",
+  "shortName": "PAR",
+  "country": "ITA",
+  "founded": "1913",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#0063b0",
+        "pattern": "hoops",
+        "patternColour": "#ffd900",
+        "trim": "#ffcf00",
+        "shorts": "#ffcf00",
+        "socks": "#ffcf00",
+        "description": "teal and yellow hoops, yellow trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie D", "season": "1969/70" },
+    { "competition": "Serie C", "season": "1983/84" },
+    { "competition": "Serie C1", "season": "1983/84" },
+    { "competition": "Serie C1", "season": "1985/86" },
+    { "competition": "Coppa Italia", "season": "1991/92" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1992/93" },
+    { "competition": "Serie C2", "season": "1993/94" },
+    { "competition": "UEFA Super Cup", "season": "1993/94" },
+    { "competition": "UEFA Europa League", "season": "1994/95" },
+    { "competition": "Coppa Italia", "season": "1998/99" },
+    { "competition": "UEFA Europa League", "season": "1998/99" },
+    { "competition": "Supercoppa Italiana", "season": "1999/00" },
+    { "competition": "Coppa Italia", "season": "2001/02" },
+    { "competition": "Serie D", "season": "2015/16" },
+    { "competition": "Serie B", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2693" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Parma Aurea",
+      "cloneShortName": "AUR",
+      "fictionalId": 131,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2693",
+      "id": 255,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Parma_Calcio_1913&oldid=1384166713",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Parma_Calcio_1913&oldid=1384166713",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Parma",
+      "latinCitySource": "la-label"
+    }
+  }
+}

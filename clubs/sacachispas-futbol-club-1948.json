@@ -1,0 +1,50 @@
+{
+  "name": "Sacachispas Fútbol Club",
+  "shortName": "SAA",
+  "country": "ARG",
+  "founded": "1948",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ac8ce8",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "lilac and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#6000bf",
+        "pattern": "plain",
+        "trim": "#ae8eeb",
+        "shorts": "#6000bf",
+        "socks": "#6000bf",
+        "description": "purple, lilac trim; purple shorts, purple socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bonaeropolis Ventosa",
+      "cloneShortName": "VEA",
+      "fictionalId": 529,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7396557",
+      "id": 804,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sacachispas_F%C3%BAtbol_Club&oldid=1342136236",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sacachispas_F%C3%BAtbol_Club&oldid=1342136236",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bonaeropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

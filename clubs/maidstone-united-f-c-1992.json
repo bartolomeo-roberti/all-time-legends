@@ -1,0 +1,51 @@
+{
+  "name": "Maidstone United F.C.",
+  "fullName": "Maidstone United Football Club",
+  "shortName": "MUF",
+  "country": "ENG",
+  "founded": "1992",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffce00",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#87cefa",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "sky blue and white vertical stripes, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Maidstona Fontana",
+      "cloneShortName": "FOA",
+      "fictionalId": 268,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1764590",
+      "id": 433,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Maidstone_United_F.C.&oldid=1384322325",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Maidstone_United_F.C.&oldid=1384322325",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Maidstona",
+      "latinCitySource": "latinized"
+    }
+  }
+}

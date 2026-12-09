@@ -1,0 +1,50 @@
+{
+  "name": { "known": "Hermann Felsner", "given": "Hermann", "family": "Felsner" },
+  "born": "1889",
+  "nationality": "AUT",
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "team": "bologna-1909", "from": 1920, "to": 1931 },
+      { "team": "acf-fiorentina-1926", "from": 1930, "to": 1933 },
+      { "teamName": "Sampierdarenese", "from": 1933, "to": 1936 },
+      { "team": "genoa-cfc-1893", "from": 1936, "to": 1937 },
+      { "team": "milan-1899", "from": 1937, "to": 1938 },
+      { "team": "bologna-1909", "from": 1938, "to": 1942 },
+      { "team": "bologna-1909", "from": 1947, "to": 1948 },
+      { "team": "us-livorno-1915-1915", "from": 1948, "to": 1950 }
+    ],
+    "honours": [
+      { "team": "bologna-1909", "competition": "Serie A", "season": "1924/25" },
+      { "team": "bologna-1909", "competition": "Serie A", "season": "1928/29" },
+      { "team": "bologna-1909", "competition": "Serie A", "season": "1938/39" },
+      { "team": "bologna-1909", "competition": "Serie A", "season": "1940/41" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q681381" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Hermann_Felsner" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "L'allenatore austriaco si rivelò una svolta storica per la squadra rossoblù: gli allenamenti cominciarono ad essere molto duri, la cura dei fondamentali e della tattica applicati in maniera maniacale.",
+            "source": "https://it.wikipedia.org/wiki/Hermann_Felsner"
+          }
+        ],
+        "id": 647,
+        "sources": [
+          { "reference": "Q681381", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Hermann_Felsner", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Serie A titles and a Coppa Italia with Bologna, along with a long top-division career spanning nearly two decades."
+      },
+      "dnaCode": "HEF",
+      "id": 11431
+    }
+  }
+}

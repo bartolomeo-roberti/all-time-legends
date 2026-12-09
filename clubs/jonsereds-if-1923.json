@@ -1,0 +1,50 @@
+{
+  "name": "Jonsereds IF",
+  "shortName": "JIF",
+  "country": "SWE",
+  "founded": "1923",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#0000ff",
+        "socks": "#ffff00",
+        "description": "yellow and black vertical stripes, black trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#f9f9f4",
+        "pattern": "plain",
+        "trim": "#f9f9f4",
+        "shorts": "#f9f9f4",
+        "socks": "#f9f9f4",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ionseredum Linteorum",
+      "cloneShortName": "NSR",
+      "fictionalId": 1588,
+      "foundedSource": "https://www.wikidata.org/wiki/Q917708",
+      "id": 2486,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Jonsereds_IF&oldid=1293075479",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Jonsereds_IF&oldid=1293075479",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ionseredum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

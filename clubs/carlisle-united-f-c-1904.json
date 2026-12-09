@@ -1,0 +1,59 @@
+{
+  "name": "Carlisle United F.C.",
+  "fullName": "Carlisle United Football Club",
+  "shortName": "CAR",
+  "country": "ENG",
+  "founded": "1904",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and red vertical stripes; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#008060",
+        "pattern": "plain",
+        "trim": "#004030",
+        "shorts": "#272528",
+        "socks": "#272528",
+        "description": "teal, dark green trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL Trophy", "season": "1996/97" },
+    { "competition": "EFL League Two", "season": "2005/06" },
+    { "competition": "EFL Trophy", "season": "2010/11" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19575" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Carliolum Montium",
+      "cloneShortName": "CRL",
+      "fictionalId": 392,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19575",
+      "id": 614,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Carlisle_United_F.C.&oldid=1383817201",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Carlisle_United_F.C.&oldid=1383817201",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Carliolum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

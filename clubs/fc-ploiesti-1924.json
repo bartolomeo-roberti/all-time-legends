@@ -1,0 +1,53 @@
+{
+  "name": "FC Ploiești",
+  "fullName": "Fotbal Club Ploiești",
+  "shortName": "PLS",
+  "country": "ROU",
+  "founded": "1924",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000f2",
+        "shorts": "#0000ff",
+        "socks": "#ffff00",
+        "description": "yellow and blue vertical stripes, blue trim; blue shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1937/38" },
+    { "competition": "Liga II", "season": "1939/40" },
+    { "competition": "Liga II", "season": "1946/47" },
+    { "competition": "Liga II", "season": "1954" },
+    { "competition": "Liga I", "season": "1957/58" },
+    { "competition": "Liga I", "season": "1958/59" },
+    { "competition": "Cupa României", "season": "1962/63" },
+    { "competition": "Liga I", "season": "1965/66" },
+    { "competition": "Cupa României", "season": "2012/13" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1322550" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ploiestium Nitidum",
+      "cloneShortName": "PBE",
+      "fictionalId": 677,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1322550",
+      "id": 1024,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Petrolul_Ploie%C8%99ti&oldid=1382354391",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ploiestium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

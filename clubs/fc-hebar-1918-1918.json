@@ -1,0 +1,49 @@
+{
+  "name": "FC Hebar 1918",
+  "shortName": "HEB",
+  "country": "BUL",
+  "founded": "1918",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#22b14c",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#007722",
+        "socks": "#007722",
+        "description": "green, white trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pazardzhicum Agricolae",
+      "cloneShortName": "AGE",
+      "fictionalId": 1031,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5765870",
+      "id": 1892,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Hebar_Pazardzhik&oldid=1384553587",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Hebar_Pazardzhik&oldid=1384553587",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pazardzhicum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

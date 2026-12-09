@@ -1,0 +1,60 @@
+{
+  "name": "PEC Zwolle",
+  "shortName": "PEC",
+  "country": "NED",
+  "founded": "1910",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#0000dd",
+        "trim": "#0000c7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue hoops, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#023b28",
+        "pattern": "plain",
+        "trim": "#023b28",
+        "shorts": "#ffffff",
+        "socks": "#104040",
+        "description": "dark green; white shorts, dark green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Dutch East Indies Championship", "season": "1930" },
+    { "competition": "Eerste Divisie", "season": "2001/02" },
+    { "competition": "Eerste Divisie", "season": "2011/12" },
+    { "competition": "KNVB Cup", "season": "2013/14" },
+    { "competition": "Eerste Divisie", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q269151" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Svolla Limosa",
+      "cloneShortName": "LMS",
+      "fictionalId": 573,
+      "foundedSource": "https://www.wikidata.org/wiki/Q269151",
+      "id": 869,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PEC_Zwolle&oldid=1384282237",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PEC_Zwolle&oldid=1384282237",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Svolla",
+      "latinCitySource": "la-label"
+    }
+  }
+}

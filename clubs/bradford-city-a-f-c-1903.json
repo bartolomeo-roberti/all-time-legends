@@ -1,0 +1,54 @@
+{
+  "name": "Bradford City A.F.C.",
+  "fullName": "Bradford City Association Football Club",
+  "shortName": "BCA",
+  "country": "ENG",
+  "founded": "1903",
+  "colours": { "primary": "#88282e", "secondary": "#ec7820" },
+  "crest": { "partition": "per-pale", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffd700",
+        "pattern": "stripes",
+        "patternColour": "#800000",
+        "trim": "#ffd700",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow and dark red vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffcc00",
+        "shorts": "#8b0000",
+        "socks": "#ffffff",
+        "description": "white, yellow trim; dark red shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q48879" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bradfordum Carbonum",
+      "cloneShortName": "BRD",
+      "fictionalId": 1077,
+      "foundedSource": "https://www.wikidata.org/wiki/Q48879",
+      "id": 1944,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bradford_City_A.F.C.&oldid=1383396714",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bradford_City_A.F.C.&oldid=1383396714",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bradfordum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "PFC Shumen 2010",
+  "shortName": "SHM",
+  "country": "BUL",
+  "founded": "1929",
+  "colours": { "primary": "#7fbcdc", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-pale", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fae652",
+        "pattern": "plain",
+        "trim": "#fae652",
+        "shorts": "#2970ba",
+        "socks": "#2970ba",
+        "description": "yellow; teal shorts, teal socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#2970ba",
+        "socks": "#2970ba",
+        "description": "white; teal shorts, teal socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Shumenum Castrense",
+      "cloneShortName": "SHU",
+      "fictionalId": 1168,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2684577",
+      "id": 2041,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Volov_Shumen&oldid=1355749330",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Volov_Shumen&oldid=1355749330",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Shumenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

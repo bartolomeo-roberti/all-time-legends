@@ -1,0 +1,55 @@
+{
+  "name": "Royal Charleroi S.C.",
+  "fullName": "Royal Charleroi Sporting Club",
+  "shortName": "ROY",
+  "country": "BEL",
+  "founded": "1904",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#2a2a2a",
+        "trim": "#575757",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and black vertical stripes, dark grey trim; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19585" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caroloregium Carbonis",
+      "cloneShortName": "CAY",
+      "fictionalId": 264,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19585",
+      "id": 429,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Royal_Charleroi_SC&oldid=1376222271",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Royal_Charleroi_SC&oldid=1376222271",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caroloregium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

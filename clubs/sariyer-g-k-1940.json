@@ -1,0 +1,51 @@
+{
+  "name": "Sarıyer G.K.",
+  "fullName": "Sarıyer Gençlik Kulübü",
+  "shortName": "SGK",
+  "country": "TUR",
+  "founded": "1940",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#f9f9f9",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#fefefe",
+        "pattern": "plain",
+        "trim": "#f8f8f8",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Constantinopolis Bosporana",
+      "cloneShortName": "BSP",
+      "fictionalId": 751,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1933473",
+      "id": 1133,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sar%C4%B1yer_S.K.&oldid=1382828230",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sar%C4%B1yer_S.K.&oldid=1382828230",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Constantinopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "FC Biel-Bienne",
+  "fullName": "Football Club Biel-Bienne",
+  "shortName": "BIE",
+  "country": "SUI",
+  "founded": "1896",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Belna Lacustris",
+      "cloneShortName": "BLN",
+      "fictionalId": 1383,
+      "foundedSource": "https://www.wikidata.org/wiki/Q674799",
+      "id": 2261,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Biel-Bienne&oldid=1383451597",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Biel-Bienne&oldid=1383451597",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Belna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

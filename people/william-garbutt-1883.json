@@ -1,0 +1,53 @@
+{
+  "name": { "known": "William Garbutt", "given": "William", "family": "Garbutt" },
+  "born": "1883",
+  "nationality": "ENG",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "team": "genoa-cfc-1893", "from": 1912, "to": 1927 },
+      { "team": "ITA", "from": 1913, "to": 1914 },
+      { "team": "roma-1927", "from": 1927, "to": 1929 },
+      { "team": "ssc-napoli-1926", "from": 1929, "to": 1935 },
+      { "team": "athletic-bilbao-1898", "from": 1935, "to": 1937 },
+      { "team": "milan-1899", "from": 1937, "to": 1937 },
+      { "team": "genoa-cfc-1893", "from": 1937, "to": 1940 },
+      { "team": "genoa-cfc-1893", "from": 1946, "to": 1948 }
+    ],
+    "honours": [
+      { "team": "genoa-cfc-1893", "competition": "Serie A", "season": "1915" },
+      { "team": "genoa-cfc-1893", "competition": "Serie A", "season": "1922/23" },
+      { "team": "genoa-cfc-1893", "competition": "Serie A", "season": "1923/24" },
+      { "team": "athletic-bilbao-1898", "competition": "La Liga", "season": "1935/36" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1890969" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/William_Garbutt" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Cambiò i metodi d'allenamento, facendo esercitare i giocatori nel dribbling, a colpire la palla di testa ad altezze sempre maggiori e forzando chi usava solo un piede ad usare l'altro, obbligandolo ad indossare una sola scarpa durante gli allenamenti; instaurò quindi una disciplina ferrea, lasciando poco tempo libero ai suoi calciatori.",
+            "source": "https://it.wikipedia.org/wiki/William_Garbutt"
+          }
+        ],
+        "id": 106,
+        "sources": [
+          { "reference": "Q1890969", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/William_Garbutt", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Italian Football Championships with Genoa and La Liga with Athletic Bilbao, establishing a long top-division career with national titles."
+      },
+      "dnaCode": "WGU",
+      "id": 11076,
+      "lookPhotoDate": "1915",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Garbutt.JPG"
+    }
+  }
+}

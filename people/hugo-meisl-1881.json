@@ -1,0 +1,68 @@
+{
+  "name": { "known": "Hugo Meisl", "given": "Hugo", "family": "Meisl" },
+  "born": "1881",
+  "nationality": "AUT",
+  "appearance": { "beardStyle": "none" },
+  "coach": {
+    "stature": 175,
+    "formation": "2-3-5",
+    "characteristics": { "passingStyle": 1, "discipline": -1, "reading": 2, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "teamName": "Wiener Amateure", "from": 1912, "to": 1913 },
+      { "teamName": "Austria-Hungary", "from": 1912, "to": 1914 },
+      { "team": "AUT", "from": 1919, "to": 1937 },
+      { "team": "austria-wien-1911" }
+    ]
+  },
+  "referee": {},
+  "sources": [
+    { "type": "wikidata", "reference": "Q93697" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Hugo_Meisl" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "passingStyle",
+            "quote": "Da allenatore Hugo Meisl operò una sintesi tra questi due schemi, dando vita ad un ibrido fondato sul dinamismo dei ruoli e sul possesso di palla, giocata costantemente raso terra con una fitta rete di passaggi.",
+            "source": "https://it.wikipedia.org/wiki/Hugo_Meisl"
+          },
+          {
+            "kind": "discipline",
+            "quote": "His long, continuous control of Austria from 1919 to 1937 points to strong dressing-room authority and structure, but the record is more famous for flair and attacking play than rigid discipline.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Jimmy Hogan helped Meisl develop a technique for dispensing with aerial passing and placing emphasis on groundwork; his Austrian Wunderteam went 14 matches unbeaten in 1931–32.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He helped shape Austria’s generation around the Wunderteam era, with the team’s rise and 14-match unbeaten run under his national-team leadership showing strong talent cultivation around players like Matthias Sindelar.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He turned Austria into one of the world’s outstanding sides in the early 1930s, leading a 14-match unbeaten run and a fourth-place finish at the 1934 World Cup despite not having the deepest squad.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "Sur le papier, l'équipe d'Hugo Meisl évolue en un 2-3-5 assez classique pour l'époque, même si le WM (ou 3-2-5) est de plus en plus populaire.",
+        "formationSource": "https://www.footuniversal.com/post/tableau-noir-le-wunderteam-des-ann%C3%A9es-30",
+        "id": 168,
+        "sources": [
+          { "reference": "Q93697", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Hugo_Meisl", "type": "wikipedia" }
+        ],
+        "starsReason": "Led Austria's 'Wunderteam' to the 1934 World Cup semifinals and revolutionized football tactics, though without winning major trophies."
+      },
+      "dnaCode": "UGM",
+      "id": 11107,
+      "lookPhotoDate": "1930",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Hugo_Meisl.jpg",
+      "referee": { "id": 8, "pages": 26 }
+    }
+  }
+}

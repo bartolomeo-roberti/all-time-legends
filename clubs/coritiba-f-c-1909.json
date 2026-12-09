@@ -1,0 +1,72 @@
+{
+  "name": "Coritiba F.C.",
+  "fullName": "Coritiba Foot Ball Club",
+  "shortName": "CRT",
+  "country": "BRA",
+  "founded": "1909",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f8f8f8",
+        "pattern": "hoops",
+        "patternColour": "#014631",
+        "trim": "#004e3a",
+        "shorts": "#000000",
+        "socks": "#dddddd",
+        "description": "white and dark green hoops, dark green trim; black shorts, cream socks"
+      },
+      "away": {
+        "shirt": "#002217",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#002217",
+        "description": "black and white vertical stripes, white trim; white shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Paranaense", "season": "1971" },
+    { "competition": "Campeonato Paranaense", "season": "1972" },
+    { "competition": "Campeonato Brasileiro Série A", "season": "1985" },
+    { "competition": "Campeonato Paranaense", "season": "1989" },
+    { "competition": "Campeonato Paranaense", "season": "1999" },
+    { "competition": "Campeonato Paranaense", "season": "2003" },
+    { "competition": "Campeonato Paranaense", "season": "2004" },
+    { "competition": "Campeonato Brasileiro Série B", "season": "2007" },
+    { "competition": "Campeonato Paranaense", "season": "2008" },
+    { "competition": "Campeonato Brasileiro Série B", "season": "2010" },
+    { "competition": "Campeonato Paranaense", "season": "2011" },
+    { "competition": "Campeonato Paranaense", "season": "2012" },
+    { "competition": "Campeonato Paranaense", "season": "2013" },
+    { "competition": "Campeonato Paranaense", "season": "2022" },
+    { "competition": "Campeonato Brasileiro Série B", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q478317" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Curitiba Aurea",
+      "cloneShortName": "CUR",
+      "fictionalId": 383,
+      "foundedSource": "https://www.wikidata.org/wiki/Q478317",
+      "id": 603,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Coritiba_Foot_Ball_Club&oldid=1382175394",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Coritiba_Foot_Ball_Club&oldid=1382175394",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Curitiba",
+      "latinCitySource": "la-label"
+    }
+  }
+}

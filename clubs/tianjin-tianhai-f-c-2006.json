@@ -1,0 +1,49 @@
+{
+  "name": "Tianjin Tianhai F.C.",
+  "shortName": "TIH",
+  "country": "CHN",
+  "founded": "2006",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-fess", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#77bbff",
+        "pattern": "plain",
+        "trim": "#77bbff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "sky blue; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#a40000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "dark red, red trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tiencinum Salinarum",
+      "cloneShortName": "TIE",
+      "fictionalId": 860,
+      "foundedSource": "https://www.wikidata.org/wiki/Q552880",
+      "id": 1609,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tianjin_Tianhai_F.C.&oldid=1371508088",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tianjin_Tianhai_F.C.&oldid=1371508088",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tiencinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

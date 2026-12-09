@@ -1,0 +1,95 @@
+{
+  "name": { "known": "Jorge Sampaoli", "given": "Jorge", "family": "Sampaoli" },
+  "born": "1960",
+  "nationality": "ARG",
+  "appearance": { "skinTone": "medium" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "pressing": 5, "discipline": -2, "reading": 1, "developing": 1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Alumni de Casilda", "from": 1991, "to": 1991, "caretaker": true },
+      { "teamName": "Alumni de Casilda (youth)", "from": 1992, "to": 1994 },
+      { "teamName": "Alumni de Casilda", "from": 1994, "to": 1996 },
+      { "teamName": "Belgrano de Arequito", "from": 1996, "to": 1996 },
+      { "teamName": "Argentino de Rosario", "from": 1996, "to": 1997 },
+      { "teamName": "Alumni de Casilda", "from": 1997, "to": 1997 },
+      { "teamName": "Belgrano de Arequito", "from": 1998, "to": 1998 },
+      { "teamName": "Aprendices Casildenses", "from": 1999, "to": 2000 },
+      { "teamName": "Argentino de Rosario", "from": 2000, "to": 2000 },
+      { "teamName": "Alumni de Casilda", "from": 2001, "to": 2001 },
+      { "teamName": "Juan Aurich", "from": 2002, "to": 2002 },
+      { "team": "sport-boys-1927", "from": 2002, "to": 2003 },
+      { "teamName": "Coronel Bolognesi", "from": 2004, "to": 2005 },
+      { "teamName": "Coronel Bolognesi", "from": 2006, "to": 2006 },
+      { "team": "sporting-cristal-1955", "from": 2007, "to": 2007 },
+      { "teamName": "O'Higgins", "from": 2008, "to": 2009 },
+      { "teamName": "Emelec", "from": 2009, "to": 2010 },
+      { "team": "universidad-de-chile-1927", "from": 2010, "to": 2012 },
+      { "team": "CHI", "from": 2012, "to": 2016 },
+      { "team": "sevilla-1890", "from": 2016, "to": 2017 },
+      { "team": "ARG", "from": 2017, "to": 2018 },
+      { "team": "santos-1912", "from": 2018, "to": 2019 },
+      { "team": "atletico-mineiro-1908", "from": 2020, "to": 2021 },
+      { "team": "marseille-1899", "from": 2021, "to": 2022 },
+      { "team": "sevilla-1890", "from": 2022, "to": 2023 },
+      { "team": "flamengo-1895", "from": 2023, "to": 2023 },
+      { "team": "stade-rennais-f-c-1901", "from": 2024, "to": 2025 },
+      { "team": "atletico-mineiro-1908", "from": 2025, "to": 2026 },
+      { "team": "talleres-de-cordoba-1913", "from": 2026, "to": 2026 }
+    ],
+    "honours": [
+      { "team": "universidad-de-chile-1927", "competition": "Copa Sudamericana", "season": "2011" },
+      { "team": "universidad-de-chile-1927", "competition": "Liga de Primera", "season": "2011" },
+      { "team": "universidad-de-chile-1927", "competition": "Liga de Primera", "season": "2012" },
+      { "team": "CHI", "competition": "Copa América", "season": "2015" },
+      { "team": "atletico-mineiro-1908", "competition": "Campeonato Mineiro", "season": "2020" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1089864" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jorge_Sampaoli" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "pressing",
+            "quote": "Under Sampaoli, Chile returned to the energetic, high-pressing game of Marcelo Bielsa, the Argentinian coach who inspired Sampaoli's coaching philosophy.",
+            "source": "https://en.wikipedia.org/wiki/Jorge_Sampaoli"
+          },
+          {
+            "kind": "discipline",
+            "quote": "His teams were admired for aggression and freedom rather than control, and his Argentina side was criticized for constant tactical changes and poor discipline at the 2018 World Cup.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He repeatedly changed formations and structures, from three-man and four-man lines with Chile to adaptable shapes at Sevilla, showing strong in-game and opponent-specific adjustment.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He turned Universidad de Chile into a pipeline for emerging talent, winning three league titles and the 2011 Copa Sudamericana while regularly promoting young players into a dominant side.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "His Chile team and Sevilla sides were repeatedly described as high-energy, intense, and highly committed, and he won the 2015 Copa América with a squad not considered the strongest in the tournament.",
+            "source": "editor"
+          }
+        ],
+        "id": 187,
+        "sources": [
+          { "reference": "Q1089864", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jorge_Sampaoli", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Copa América with Chile and had success with Universidad de Chile, including a Copa Sudamericana, but lacks sustained top-division league titles."
+      },
+      "dnaCode": "OGP",
+      "id": 11123,
+      "lookPhotoDate": "2018-06-26",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Jorge_Sampaoli_2018.jpg"
+    }
+  }
+}

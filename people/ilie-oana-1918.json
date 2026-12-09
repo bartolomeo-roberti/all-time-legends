@@ -1,0 +1,47 @@
+{
+  "name": { "known": "Ilie Oană", "given": "Ilie", "family": "Oană" },
+  "born": "1918",
+  "nationality": "ROU",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "fc-ploiesti-1924", "from": 1952, "to": 1964 },
+      { "team": "ROU", "from": 1965, "to": 1967 },
+      { "team": "fc-ploiesti-1924", "from": 1968, "to": 1969 },
+      { "team": "panserraikos-f-c-1964", "from": 1969, "to": 1971 },
+      { "team": "fc-ploiesti-1924", "from": 1971, "to": 1973 },
+      { "teamName": "Politehnica Iași", "from": 1973, "to": 1977 },
+      { "team": "cs-universitatea-craiova-2013", "from": 1978, "to": 1978 },
+      { "teamName": "Farul Constanța", "from": 1979, "to": 1980 },
+      { "teamName": "Gloria Buzău", "from": 1980, "to": 1980 }
+    ],
+    "honours": [
+      { "team": "fc-ploiesti-1924", "competition": "Liga II", "season": "1954" },
+      { "team": "fc-ploiesti-1924", "competition": "Liga I", "season": "1957/58" },
+      { "team": "fc-ploiesti-1924", "competition": "Liga I", "season": "1958/59" },
+      { "team": "fc-ploiesti-1924", "competition": "Cupa României", "season": "1962/63" },
+      { "team": "cs-universitatea-craiova-2013", "competition": "Cupa României", "season": "1977/78" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4415130" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ilie_Oană" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 509,
+        "sources": [
+          { "reference": "Q4415130", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ilie_Oană", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with two league titles and three domestic cups in Romania, including successful spells at Petrolul Ploiești and Universitatea Craiova."
+      },
+      "dnaCode": "IOA",
+      "id": 11333,
+      "lookPhotoDate": "1966",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Ilie_Oan%C4%83_1966.jpg"
+    }
+  }
+}

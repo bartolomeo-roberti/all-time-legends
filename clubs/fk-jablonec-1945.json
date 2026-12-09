@@ -1,0 +1,59 @@
+{
+  "name": "FK Jablonec",
+  "shortName": "JAB",
+  "country": "CZE",
+  "founded": "1945",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#107827",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "green, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#4e4e4e",
+        "pattern": "plain",
+        "trim": "#333333",
+        "shorts": "#333333",
+        "socks": "#333333",
+        "description": "dark grey; dark grey shorts, dark grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czech National Football League", "season": "1993/94" },
+    { "competition": "Czech First League", "season": "1995/96" },
+    { "competition": "Czech First League", "season": "1996/97" },
+    { "competition": "Czech Cup", "season": "2012/13" },
+    { "competition": "Czech Supercup", "season": "2013/14" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q425599" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iablonecum Vitreum",
+      "cloneShortName": "IAB",
+      "fictionalId": 653,
+      "foundedSource": "https://www.wikidata.org/wiki/Q425599",
+      "id": 992,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Jablonec&oldid=1383061146",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Jablonec&oldid=1383061146",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iablonecum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

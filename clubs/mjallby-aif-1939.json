@@ -1,0 +1,49 @@
+{
+  "name": "Mjällby AIF",
+  "shortName": "MAI",
+  "country": "SWE",
+  "founded": "1939",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffee00",
+        "pattern": "plain",
+        "trim": "#0a0a0a",
+        "shorts": "#000000",
+        "socks": "#ffee00",
+        "description": "yellow, black trim; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#eeeeee",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Solvesborgum Maris",
+      "cloneShortName": "SOM",
+      "fictionalId": 1640,
+      "foundedSource": "https://www.wikidata.org/wiki/Q749138",
+      "id": 2539,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Mj%C3%A4llby_AIF&oldid=1384294702",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Mj%C3%A4llby_AIF&oldid=1384294702",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Solvesborgum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

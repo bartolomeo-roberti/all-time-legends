@@ -1,0 +1,58 @@
+{
+  "name": "F.C. Lorient",
+  "fullName": "Football Club Lorient",
+  "shortName": "LRN",
+  "country": "FRA",
+  "founded": "1926",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff6000",
+        "pattern": "plain",
+        "trim": "#ff6000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "orange; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#fffae4",
+        "pattern": "plain",
+        "trim": "#303030",
+        "shorts": "#fffae4",
+        "socks": "#fffae4",
+        "description": "white, dark grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 3", "season": "2005/06" },
+    { "competition": "Ligue 2", "season": "2019/20" },
+    { "competition": "Ligue 2", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q48911" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Oriens Navigalis",
+      "cloneShortName": "NAS",
+      "fictionalId": 201,
+      "foundedSource": "https://www.wikidata.org/wiki/Q48911",
+      "id": 351,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lorient&oldid=1382369539",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lorient&oldid=1382369539",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Oriens",
+      "latinCitySource": "la-label"
+    }
+  }
+}

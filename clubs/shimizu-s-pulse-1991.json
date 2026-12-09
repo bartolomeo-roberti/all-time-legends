@@ -1,0 +1,60 @@
+{
+  "name": "Shimizu S-Pulse",
+  "shortName": "SPU",
+  "country": "JPN",
+  "founded": "1991",
+  "colours": { "primary": "#ec7820", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#dd3e0f",
+        "pattern": "plain",
+        "trim": "#ff8800",
+        "shorts": "#ff8800",
+        "socks": "#ff6000",
+        "description": "red, orange trim; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ebebeb",
+        "pattern": "plain",
+        "trim": "#ebebeb",
+        "shorts": "#e3e3e3",
+        "socks": "#ffffff",
+        "description": "white; cream shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "J.League Cup", "season": "1996" },
+    { "competition": "Asian Cup Winners' Cup", "season": "1999/00" },
+    { "competition": "Emperor's Cup", "season": "2001" },
+    { "competition": "Japanese Super Cup", "season": "2001" },
+    { "competition": "Japanese Super Cup", "season": "2002" },
+    { "competition": "J2 League", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q823384" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Shizuoca Montium",
+      "cloneShortName": "SHI",
+      "fictionalId": 148,
+      "foundedSource": "https://www.wikidata.org/wiki/Q823384",
+      "id": 283,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Shimizu_S-Pulse&oldid=1380575525",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Shimizu_S-Pulse&oldid=1380575525",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Shizuoca",
+      "latinCitySource": "latinized"
+    }
+  }
+}

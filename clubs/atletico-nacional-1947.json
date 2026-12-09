@@ -1,0 +1,86 @@
+{
+  "name": "Atlético Nacional",
+  "fullName": "Atlético Nacional S.A.",
+  "shortName": "NCN",
+  "country": "COL",
+  "founded": "1947",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#289741",
+        "pattern": "stripes",
+        "patternColour": "#91a796",
+        "trim": "#ededed",
+        "shorts": "#289741",
+        "socks": "#289741",
+        "description": "green and grey vertical stripes, white trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0a0a0a",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa Interamericana", "season": "1989" },
+    { "competition": "Copa Libertadores", "season": "1989" },
+    { "competition": "Copa Interamericana", "season": "1990" },
+    { "competition": "Liga DIMAYOR", "season": "1991" },
+    { "competition": "Liga DIMAYOR", "season": "1994" },
+    { "competition": "Copa Interamericana", "season": "1995" },
+    { "competition": "Copa Interamericana", "season": "1997" },
+    { "competition": "Liga DIMAYOR", "season": "1999" },
+    { "competition": "Copa Merconorte", "season": "2000" },
+    { "competition": "Liga DIMAYOR", "season": "2005" },
+    { "competition": "Liga DIMAYOR", "season": "2007" },
+    { "competition": "Liga DIMAYOR", "season": "2011" },
+    { "competition": "Copa Colombia", "season": "2012" },
+    { "competition": "Superliga Colombiana", "season": "2012" },
+    { "competition": "Copa Colombia", "season": "2013" },
+    { "competition": "Liga DIMAYOR", "season": "2013" },
+    { "competition": "Liga DIMAYOR", "season": "2014" },
+    { "competition": "Liga DIMAYOR", "season": "2015" },
+    { "competition": "Copa Colombia", "season": "2016" },
+    { "competition": "Copa Libertadores", "season": "2016" },
+    { "competition": "Superliga Colombiana", "season": "2016" },
+    { "competition": "Liga DIMAYOR", "season": "2017" },
+    { "competition": "Recopa Sudamericana", "season": "2017" },
+    { "competition": "Copa Colombia", "season": "2018" },
+    { "competition": "Liga DIMAYOR", "season": "2022" },
+    { "competition": "Superliga Colombiana", "season": "2023" },
+    { "competition": "Copa Colombia", "season": "2024" },
+    { "competition": "Liga DIMAYOR", "season": "2024" },
+    { "competition": "Copa Colombia", "season": "2025" },
+    { "competition": "Superliga Colombiana", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q332605" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Medellium Florum",
+      "cloneShortName": "MED",
+      "fictionalId": 343,
+      "foundedSource": "https://www.wikidata.org/wiki/Q332605",
+      "id": 547,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Nacional&oldid=1379999233",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Nacional&oldid=1379999233",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Medellium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

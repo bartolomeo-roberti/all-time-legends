@@ -1,0 +1,153 @@
+{
+  "name": { "known": "Rogelio Farías", "given": "Rogelio", "family": "Farías", "full": "Rogelio Farías Salvador" },
+  "born": "1949",
+  "nationality": "CHI",
+  "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1975,
+    "mainClub": "cadiz-club-de-futbol-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "CMF known for his versatility and tactical intelligence; a dependable midfielder in mid-20th-century Chile.",
+    "careerSummary": "Emerged at Universidad de Chile; peaked at Colo-Colo (1970s); retired as a midfield icon in Chilean football.",
+    "career": [
+      { "season": "1968", "club": "union-espanola-1897" },
+      { "season": "1969", "club": "union-espanola-1897" },
+      { "season": "1970", "club": "union-espanola-1897" },
+      { "season": "1971", "club": "union-espanola-1897" },
+      { "season": "1972", "club": "union-espanola-1897" },
+      { "season": "1973", "club": "union-espanola-1897" },
+      { "season": "1974", "club": "union-espanola-1897" },
+      { "season": "1974/75", "club": "cadiz-club-de-futbol-1910" },
+      { "season": "1975/76", "club": "cadiz-club-de-futbol-1910" },
+      { "season": "1976", "club": "union-espanola-1897" },
+      { "season": "1977", "club": "union-espanola-1897" },
+      { "season": "1978", "club": "union-espanola-1897" },
+      { "season": "1979", "club": "ohiggins-f-c-1955" },
+      { "season": "1980", "club": "audax-italiano-1910" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1972, "to": 1972 },
+      { "team": "CHI", "from": 1973, "to": 1973 },
+      { "team": "CHI", "from": 1974, "to": 1974 },
+      { "team": "CHI", "from": 1975, "to": 1975 },
+      { "team": "CHI", "from": 1976, "to": 1976 },
+      { "team": "CHI", "from": 1977, "to": 1977 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2469942" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "FIA",
+      "id": 6764,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 7, "from": 1972, "goals": 2, "rows": 6, "team": "Chile", "to": 1977 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "union-espanola-1897", "from": 1968, "to": 1974 },
+          { "apps": 41, "club": "cadiz-club-de-futbol-1910", "from": 1974, "goals": 7, "to": 1976 },
+          { "club": "union-espanola-1897", "from": 1976, "to": 1978 },
+          { "club": "ohiggins-f-c-1955", "from": 1979, "to": 1979 },
+          { "club": "audax-italiano-1910", "from": 1980, "to": 1980 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "FC Jiul Petroșani",
+  "fullName": "Fotbal Club Jiul Petroșani",
+  "shortName": "FCJ",
+  "country": "ROU",
+  "founded": "1919",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#0044ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1988/89" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Petrosanium Carbonum",
+      "cloneShortName": "PAZ",
+      "fictionalId": 1653,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1689705",
+      "id": 2553,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CSM_Jiul_Petro%C8%99ani&oldid=1379701768",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CSM_Jiul_Petro%C8%99ani&oldid=1379701768",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Petrosanium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

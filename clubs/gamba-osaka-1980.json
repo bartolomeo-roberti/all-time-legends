@@ -1,0 +1,68 @@
+{
+  "name": "Gamba Osaka",
+  "shortName": "GAM",
+  "country": "JPN",
+  "founded": "1980",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0d0d0d",
+        "pattern": "plain",
+        "trim": "#000055",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, navy trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#dedede",
+        "shorts": "#ffffff",
+        "socks": "#dcdcdc",
+        "description": "white, cream trim; white shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "J1 League", "season": "2005" },
+    { "competition": "J.League Cup", "season": "2007" },
+    { "competition": "Japanese Super Cup", "season": "2007" },
+    { "competition": "AFC Champions League Elite", "season": "2008" },
+    { "competition": "Emperor's Cup", "season": "2008" },
+    { "competition": "Pan-Pacific Championship", "season": "2008" },
+    { "competition": "Emperor's Cup", "season": "2009" },
+    { "competition": "J2 League", "season": "2013" },
+    { "competition": "Emperor's Cup", "season": "2014" },
+    { "competition": "J.League Cup", "season": "2014" },
+    { "competition": "J1 League", "season": "2014" },
+    { "competition": "Emperor's Cup", "season": "2015" },
+    { "competition": "Japanese Super Cup", "season": "2015" },
+    { "competition": "AFC Champions League Two", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q738423" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Osaca Mercatorum",
+      "cloneShortName": "OSA",
+      "fictionalId": 198,
+      "foundedSource": "https://www.wikidata.org/wiki/Q738423",
+      "id": 347,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gamba_Osaka&oldid=1382426781",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gamba_Osaka&oldid=1382426781",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Osaca",
+      "latinCitySource": "la-label"
+    }
+  }
+}

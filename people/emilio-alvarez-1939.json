@@ -1,0 +1,150 @@
+{
+  "name": { "known": "Emilio Álvarez", "given": "Emilio", "family": "Álvarez", "full": "Emilio Wálter Álvarez Silva" },
+  "born": "1939",
+  "nationality": "URU",
+  "appearance": { "height": 182, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1965,
+    "mainClub": "nacional-1899",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CDF known for rugged tackling; anchored Uruguay's defense in the 1965 era.",
+    "careerSummary": "Emerged in Uruguay; solid peak at Peñarol (1965); remembered for defensive consistency in the 1960s.",
+    "career": [
+      { "season": "1959", "club": "nacional-1899" },
+      { "season": "1960", "club": "nacional-1899" },
+      { "season": "1961", "club": "nacional-1899" },
+      { "season": "1962", "club": "nacional-1899" },
+      { "season": "1963", "club": "nacional-1899" },
+      { "season": "1964", "club": "nacional-1899" },
+      { "season": "1965", "club": "nacional-1899" },
+      { "season": "1966", "club": "nacional-1899" },
+      { "season": "1967", "club": "nacional-1899" },
+      { "season": "1968", "club": "nacional-1899" },
+      { "season": "1969", "club": "nacional-1899" },
+      { "season": "1970", "club": "nacional-1899" },
+      { "season": "1971", "club": "sud-america-1914" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1960, "to": 1960 },
+      { "team": "URU", "from": 1961, "to": 1961 },
+      { "team": "URU", "from": 1962, "to": 1962 },
+      { "team": "URU", "from": 1963, "to": 1963 },
+      { "team": "URU", "from": 1964, "to": 1964 },
+      { "team": "URU", "from": 1965, "to": 1965 },
+      { "team": "URU", "from": 1966, "to": 1966 },
+      { "team": "URU", "from": 1967, "to": 1967 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1337571" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "EVZ",
+      "id": 10897,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 18, "from": 1960, "goals": 1, "rows": 8, "team": "Uruguay", "to": 1967 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 511, "club": "nacional-1899", "from": 1959, "goals": 0, "to": 1970 },
+          { "club": "sud-america-1914", "from": 1971, "to": 1971 }
+        ]
+      }
+    }
+  }
+}

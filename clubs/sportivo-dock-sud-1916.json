@@ -1,0 +1,51 @@
+{
+  "name": "Sportivo Dock Sud",
+  "fullName": "Club Sportivo Dock Sud",
+  "shortName": "SDS",
+  "country": "ARG",
+  "founded": "1916",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000042",
+        "pattern": "stripes",
+        "patternColour": "#ffdf00",
+        "trim": "#ffffff",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "navy and yellow vertical stripes, white trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffdf00",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, yellow trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Avellaneda Laboris",
+      "cloneShortName": "AVE",
+      "fictionalId": 1461,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2469413",
+      "id": 2353,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sportivo_Dock_Sud&oldid=1342134325",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sportivo_Dock_Sud&oldid=1342134325",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Avellaneda",
+      "latinCitySource": "latinized"
+    }
+  }
+}

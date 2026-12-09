@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Cho Min-kook", "given": "Min-kook", "family": "Cho", "full": "Cho Min-kook" },
+  "born": "1963",
+  "nationality": "KOR",
+  "appearance": { "height": 182, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1990,
+    "mainClub": "fc-seoul-1983",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "CDF known for overlapping runs; 1980s South Korean attacking fullback.",
+    "careerSummary": "Developed at Korea University; composed defender for Lucky-Goldstar Hwangso (1986-93); 1990 Asian Games bronze medalist.",
+    "career": [
+      { "season": "1986", "club": "fc-seoul-1983", "apps": 10, "goals": 5 },
+      { "season": "1987", "club": "fc-seoul-1983", "apps": 19, "goals": 0 },
+      { "season": "1988", "club": "fc-seoul-1983", "apps": 10, "goals": 0 },
+      { "season": "1989", "club": "fc-seoul-1983", "apps": 9, "goals": 1 },
+      { "season": "1990", "club": "fc-seoul-1983", "apps": 23, "goals": 1 },
+      { "season": "1991", "club": "fc-seoul-1983", "apps": 32, "goals": 6 },
+      { "season": "1992", "club": "fc-seoul-1983", "apps": 26, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "KOR", "from": 1983, "to": 1983, "caps": 5, "goals": 0 },
+      { "team": "KOR", "from": 1984, "to": 1984, "caps": 1, "goals": 0 },
+      { "team": "KOR", "from": 1985, "to": 1985, "caps": 8, "goals": 1 },
+      { "team": "KOR", "from": 1986, "to": 1986, "caps": 10, "goals": 2 },
+      { "team": "KOR", "from": 1987, "to": 1987 },
+      { "team": "KOR", "from": 1988, "to": 1988, "caps": 7, "goals": 0 },
+      { "team": "KOR", "from": 1989, "to": 1989, "caps": 7, "goals": 2 },
+      { "team": "KOR", "from": 1990, "to": 1990, "caps": 1, "goals": 0 },
+      { "team": "KOR", "from": 1991, "to": 1991, "caps": 5, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "fc-seoul-1983", "competition": "Korean National Football Championship", "season": "1988" },
+      { "team": "fc-seoul-1983", "competition": "K League", "season": "1990" }
+    ],
+    "awards": [
+      { "name": "K-League Best XI", "season": "1986" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q486817" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "CKO",
+      "id": 7366,
+      "player": {
+        "awards": [
+          { "source": "wikipedia" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "apps": 46, "from": 1983, "goals": 5, "rows": 9, "team": "South Korea", "to": 1991 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 129, "club": "fc-seoul-1983", "from": 1986, "goals": 14, "to": 1992 }
+        ]
+      }
+    }
+  }
+}

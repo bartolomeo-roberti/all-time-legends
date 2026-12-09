@@ -1,0 +1,49 @@
+{
+  "name": "Hetman Zamość",
+  "shortName": "HET",
+  "country": "POL",
+  "founded": "1934",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#006600",
+        "pattern": "plain",
+        "trim": "#006600",
+        "shorts": "#ffffff",
+        "socks": "#dd0000",
+        "description": "dark green; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#dd0000",
+        "description": "white; white shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Zamoscia Castrensis",
+      "cloneShortName": "ZAM",
+      "fictionalId": 1587,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2232936",
+      "id": 2485,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hetman_Zamo%C5%9B%C4%87&oldid=1360427736",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hetman_Zamo%C5%9B%C4%87&oldid=1360427736",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Zamoscia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

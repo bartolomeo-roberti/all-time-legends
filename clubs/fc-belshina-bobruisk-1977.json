@@ -1,0 +1,51 @@
+{
+  "name": "FC Belshina Bobruisk",
+  "fullName": "Football Club Belshina Bobruisk",
+  "shortName": "BBO",
+  "country": "BLR",
+  "founded": "1977",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "white, black trim; white shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bobruisca Textorum",
+      "cloneShortName": "BOB",
+      "fictionalId": 1220,
+      "foundedSource": "https://www.wikidata.org/wiki/Q756110",
+      "id": 2097,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Belshina_Bobruisk&oldid=1377450184",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Belshina_Bobruisk&oldid=1377450184",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bobruisca",
+      "latinCitySource": "la-label"
+    }
+  }
+}

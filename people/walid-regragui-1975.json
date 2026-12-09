@@ -1,0 +1,50 @@
+{
+  "name": { "known": "Walid Regragui", "given": "Walid", "family": "Regragui" },
+  "born": "1975",
+  "nationality": "MAR",
+  "appearance": { "hairStyle": "bald", "hairColour": "black", "beardStyle": "stubble", "skinTone": "medium" },
+  "coach": {
+    "stature": 137,
+    "formation": "4-3-3",
+    "otherFormations": ["4-1-4-1"],
+    "spells": [
+      { "teamName": "FUS", "from": 2014, "to": 2020 },
+      { "team": "al-duhail-sc-2009", "from": 2020, "to": 2020 },
+      { "teamName": "Wydad AC", "from": 2021, "to": 2022 },
+      { "team": "MAR", "from": 2022, "to": 2026 }
+    ],
+    "honours": [
+      { "team": "al-duhail-sc-2009", "competition": "Qatar Stars League", "season": "2019/20" },
+      { "team": "MAR", "competition": "Africa Cup of Nations", "season": "2025" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3052128" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Walid_Regragui" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "formationQuote": "Walid Regragui usually arranges Morocco in a tight 4-3-3 or 4-1-4-1 formation, which is one of the key tactical variations of the popular 4-2-3-1 formation.",
+        "formationSource": "https://www.sportsdunia.com/football-analysis/walid-regragui-tactics-manager",
+        "id": 123,
+        "otherFormations": [
+          {
+            "formation": "4-1-4-1",
+            "quote": "Walid Regragui usually arranges Morocco in a tight 4-3-3 or 4-1-4-1 formation, which is one of the key tactical variations of the popular 4-2-3-1 formation.",
+            "source": "https://www.sportsdunia.com/football-analysis/walid-regragui-tactics-manager"
+          }
+        ],
+        "sources": [
+          { "reference": "Q3052128", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Walid_Regragui", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a national title (Africa Cup of Nations 2025) and domestic league titles in Morocco and Qatar, plus a historic World Cup semifinal with Morocco."
+      },
+      "dnaCode": "WRE",
+      "id": 11086,
+      "lookPhotoDate": "2014-09-27",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Walid_Regragui.jpg"
+    }
+  }
+}

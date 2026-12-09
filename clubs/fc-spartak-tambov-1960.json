@@ -1,0 +1,50 @@
+{
+  "name": "FC Spartak Tambov",
+  "fullName": "Football Club Spartak Tambov",
+  "shortName": "TAM",
+  "country": "RUS",
+  "founded": "1960",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "white; white shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tambovia Silvestris",
+      "cloneShortName": "TMB",
+      "fictionalId": 290,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1957763",
+      "id": 465,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Spartak_Tambov&oldid=1383088357",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Spartak_Tambov&oldid=1383088357",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tambovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

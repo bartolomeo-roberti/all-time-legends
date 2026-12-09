@@ -1,0 +1,58 @@
+{
+  "name": "MVV Maastricht",
+  "shortName": "MVV",
+  "country": "NED",
+  "founded": "1902",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#2c2c2c",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark grey and black vertical stripes, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Hong Kong First Division League", "season": "1981/82" },
+    { "competition": "Eerste Divisie", "season": "1983/84" },
+    { "competition": "Eerste Divisie", "season": "1996/97" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q876568" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Traiectum Mosae Pontis",
+      "cloneShortName": "TRM",
+      "fictionalId": 747,
+      "foundedSource": "https://www.wikidata.org/wiki/Q876568",
+      "id": 1128,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MVV_Maastricht&oldid=1378856182",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MVV_Maastricht&oldid=1378856182",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Traiectum Mosae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

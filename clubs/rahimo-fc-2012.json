@@ -1,0 +1,54 @@
+{
+  "name": "Rahimo FC",
+  "fullName": "Rahimo Football Club",
+  "shortName": "RAH",
+  "country": "BFA",
+  "founded": "2012",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f4d900",
+        "pattern": "stripes",
+        "patternColour": "#ca040e",
+        "trim": "#f4d900",
+        "shorts": "#ca040e",
+        "socks": "#880000",
+        "description": "yellow and red vertical stripes; red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ca040e",
+        "pattern": "plain",
+        "trim": "#f4d900",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red, yellow trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Burkinabé Premier League", "season": "2018/19" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bobodioulassum Luminis",
+      "cloneShortName": "BBD",
+      "fictionalId": 1674,
+      "foundedSource": "https://www.wikidata.org/wiki/Q60745264",
+      "id": 2574,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Rahimo_FC&oldid=175932711",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Rahimo_FC&oldid=175932711",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bobodioulassum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

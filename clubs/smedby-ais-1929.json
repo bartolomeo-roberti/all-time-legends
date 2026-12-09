@@ -1,0 +1,49 @@
+{
+  "name": "Smedby AIS",
+  "shortName": "SAI",
+  "country": "SWE",
+  "founded": "1929",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Norcopia Litterarum",
+      "cloneShortName": "NRC",
+      "fictionalId": 1287,
+      "foundedSource": "https://www.wikidata.org/wiki/Q338361",
+      "id": 2164,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Smedby_AIS&oldid=1332203889",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Smedby_AIS&oldid=1332203889",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Norcopia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

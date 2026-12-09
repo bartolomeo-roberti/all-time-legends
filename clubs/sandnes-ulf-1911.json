@@ -1,0 +1,50 @@
+{
+  "name": "Sandnes Ulf",
+  "shortName": "ULF",
+  "country": "NOR",
+  "founded": "1911",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#33aaff",
+        "trim": "#33aaff",
+        "shorts": "#ffffff",
+        "socks": "#33aaff",
+        "description": "white and turquoise vertical stripes, turquoise trim; white shorts, turquoise socks"
+      },
+      "away": {
+        "shirt": "#800000",
+        "pattern": "plain",
+        "trim": "#800000",
+        "shorts": "#800000",
+        "socks": "#800000",
+        "description": "dark red; dark red shorts, dark red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sandnesum Sabuli",
+      "cloneShortName": "SBB",
+      "fictionalId": 1081,
+      "foundedSource": "https://www.wikidata.org/wiki/Q645229",
+      "id": 1949,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sandnes_Ulf&oldid=1384501745",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sandnes_Ulf&oldid=1384501745",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sandnesum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

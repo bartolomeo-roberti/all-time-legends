@@ -1,0 +1,153 @@
+{
+  "name": { "known": "Marcelo Flores", "given": "Marcelo", "family": "Flores", "full": "Marcelo Flores Dorrell" },
+  "born": "2003",
+  "nationality": "CAN",
+  "appearance": {
+    "height": 164,
+    "hairStyle": "ponytail",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2026,
+    "mainClub": "tigres-uanl-1960",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 232,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 156,
+        "ambition": 194,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Creative 2020s midfielder known for quick dribbling and progressive passes in tight spaces.",
+    "careerSummary": "Emerged at Arsenal youth (2019); promising at Real Oviedo (2022-23); developing career.",
+    "career": [
+      { "season": "2019/20", "clubName": "Arsenal F.C. Under-21s and Academy" },
+      { "season": "2020/21", "club": "arsenal-1886" },
+      { "season": "2021/22", "clubName": "Arsenal F.C. Under-21s and Academy" },
+      { "season": "2022/23", "club": "real-oviedo-1926", "apps": 13, "goals": 0 },
+      { "season": "2023/24", "clubName": "Arsenal F.C. Under-21s and Academy" },
+      { "season": "2023/24", "club": "tigres-uanl-1960", "apps": 25, "goals": 6 },
+      { "season": "2024/25", "club": "tigres-uanl-1960", "apps": 27, "goals": 2 },
+      { "season": "2025/26", "club": "tigres-uanl-1960", "apps": 19, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 2021, "to": 2021, "caps": 1, "goals": 0 },
+      { "team": "MEX", "from": 2022, "to": 2022, "caps": 2, "goals": 0 },
+      { "team": "CAN", "from": 2026, "to": 2026, "caps": 2, "goals": 0 },
+      { "teamName": "Canadian", "from": 2026, "to": 2026, "caps": 2, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "MEX", "competition": "Revelations Cup", "season": "2021" },
+      { "team": "tigres-uanl-1960", "competition": "Campeones Cup", "season": "2023" }
+    ],
+    "awards": [
+      { "name": "Revelations Cup Best Player", "season": "2021" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q100243106" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MCF",
+      "id": 6192,
+      "lookPhotoDate": "2025-08-20",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Inter_Miami_CF_2-1_UANL_(20_August_2025)_26_(cropped).jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["period", "period", "period", "table", "period", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 2, "team": "Mexico" },
+          { "rows": 1, "team": "Canada" },
+          { "rows": 1, "team": "Canadian" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Arsenal F.C. Under-21s and Academy", "from": 2019, "to": 2020 },
+          { "club": "arsenal-1886", "from": 2020 },
+          { "club": "real-oviedo-1926", "from": 2022, "to": 2023 },
+          { "club": "tigres-uanl-1960", "from": 2023 },
+          { "club": "ipswich-1878" }
+        ]
+      }
+    }
+  }
+}

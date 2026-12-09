@@ -1,0 +1,74 @@
+{
+  "name": "Esporte Clube Bahia",
+  "shortName": "ECB",
+  "country": "BRA",
+  "founded": "1931",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f2f2f2",
+        "shorts": "#0000bf",
+        "socks": "#ff0000",
+        "description": "white; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ccccff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "light blue and blue vertical stripes, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Baiano", "season": "1954" },
+    { "competition": "Campeonato Baiano", "season": "1956" },
+    { "competition": "Campeonato Baiano", "season": "1970" },
+    { "competition": "Campeonato Baiano", "season": "1971" },
+    { "competition": "Campeonato Baiano", "season": "1978" },
+    { "competition": "Campeonato Baiano", "season": "1979" },
+    { "competition": "Campeonato Baiano", "season": "1986" },
+    { "competition": "Campeonato Baiano", "season": "1987" },
+    { "competition": "Campeonato Baiano", "season": "1988" },
+    { "competition": "Campeonato Baiano", "season": "1991" },
+    { "competition": "Campeonato Baiano", "season": "1993" },
+    { "competition": "Campeonato Baiano", "season": "1994" },
+    { "competition": "Copa do Nordeste", "season": "2002" },
+    { "competition": "Copa do Nordeste", "season": "2017" },
+    { "competition": "Campeonato Baiano", "season": "2018" },
+    { "competition": "Campeonato Baiano", "season": "2023" },
+    { "competition": "Campeonato Baiano", "season": "2025" },
+    { "competition": "Copa do Nordeste", "season": "2025" },
+    { "competition": "Campeonato Baiano", "season": "2026" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q198032" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Soteropolis Salutaris",
+      "cloneShortName": "SUT",
+      "fictionalId": 1323,
+      "foundedSource": "https://www.wikidata.org/wiki/Q198032",
+      "id": 2200,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Esporte_Clube_Bahia&oldid=1380914087",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Esporte_Clube_Bahia&oldid=1380914087",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Soteropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

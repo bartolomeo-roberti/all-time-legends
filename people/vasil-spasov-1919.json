@@ -1,0 +1,58 @@
+{
+  "name": { "known": "Vasil Spasov", "given": "Vasil", "family": "Spasov" },
+  "born": "1919",
+  "nationality": "BUL",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "levski-sofia-1914", "from": 1953, "to": 1955 },
+      { "team": "akademik-sofia-1947", "from": 1957, "to": 1959 },
+      { "teamName": "Maccabi Jaffa", "from": 1959, "to": 1962 },
+      { "team": "maccabi-haifa-1913", "from": 1963, "to": 1965 },
+      { "team": "botev-plovdiv-1912", "from": 1966, "to": 1967 },
+      { "team": "spartak-sofia-1947", "from": 1967, "to": 1968 },
+      { "team": "levski-sofia-1914", "from": 1969, "to": 1969 },
+      { "team": "BUL", "from": 1970, "to": 1972 },
+      { "teamName": "Omonia", "from": 1972, "to": 1974 },
+      { "team": "levski-sofia-1914", "from": 1976, "to": 1977 },
+      { "teamName": "Omonia", "from": 1980, "to": 1982 },
+      { "team": "CYP", "from": 1982, "to": 1984 },
+      { "teamName": "Maccabi Jaffa", "from": 1989, "to": 1989 }
+    ],
+    "honours": [
+      {
+        "team": "botev-plovdiv-1912",
+        "competition": "First Professional Football League (Bulgaria)",
+        "season": "1966/67"
+      },
+      { "team": "spartak-sofia-1947", "competition": "Bulgarian Cup", "season": "1967/68" },
+      {
+        "team": "levski-sofia-1914",
+        "competition": "First Professional Football League (Bulgaria)",
+        "season": "1976/77"
+      },
+      { "team": "levski-sofia-1914", "competition": "Bulgarian Cup", "season": "1977" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q604382" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Vasil_Spasov_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 615,
+        "sources": [
+          { "reference": "Q604382", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Vasil_Spasov_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles and cups in Bulgaria and Cyprus, including domestic doubles with Levski Sofia and Omonia."
+      },
+      "dnaCode": "VSP",
+      "id": 11403,
+      "lookPhotoDate": "1943-07-02",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Vasil_Spasov.png"
+    }
+  }
+}

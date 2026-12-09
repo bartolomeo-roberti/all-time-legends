@@ -1,0 +1,52 @@
+{
+  "name": "Unión Comercio",
+  "shortName": "CMR",
+  "country": "PER",
+  "founded": "1994",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0013",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0013",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa Perú", "season": "2010" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Moiobamba Floralis",
+      "cloneShortName": "MBM",
+      "fictionalId": 592,
+      "foundedSource": "https://www.wikidata.org/wiki/Q602800",
+      "id": 898,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%B3n_Comercio&oldid=1341647126",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Uni%C3%B3n_Comercio&oldid=1341647126",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Moiobamba",
+      "latinCitySource": "la-label"
+    }
+  }
+}

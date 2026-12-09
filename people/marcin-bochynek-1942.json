@@ -1,0 +1,43 @@
+{
+  "name": { "known": "Marcin Bochynek", "given": "Marcin", "family": "Bochynek" },
+  "born": "1942",
+  "nationality": "POL",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "gornik-zabrze-1948", "from": 1987, "to": 1989 },
+      { "teamName": "AEL", "from": 1989, "to": 1990 },
+      { "teamName": "Górnik Knurów", "from": 1994, "to": 1995 },
+      { "teamName": "Odra Wodzisław", "from": 1995, "to": 1998 },
+      { "teamName": "Dyskobolia Grodzisk Wielkopolski", "from": 1998, "to": 1999 },
+      { "team": "gornik-zabrze-1948", "from": 1999, "to": 1999 },
+      { "teamName": "Odra Opole", "from": 2001, "to": 2001 },
+      { "teamName": "Piast Gliwice", "from": 2001, "to": 2001 },
+      { "teamName": "Górnik Knurów", "from": 2003, "to": 2004 },
+      { "teamName": "Odra Wodzisław", "from": 2006, "to": 2006 },
+      { "team": "gornik-zabrze-1948", "from": 2008, "to": 2008 }
+    ],
+    "honours": [
+      { "team": "gornik-zabrze-1948", "competition": "Ekstraklasa", "season": "1987/88" },
+      { "team": "gornik-zabrze-1948", "competition": "Polish Super Cup", "season": "1988/89" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q11767492" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Marcin_Bochynek" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 197,
+        "sources": [
+          { "reference": "Q11767492", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Marcin_Bochynek", "type": "wikipedia" }
+        ],
+        "starsReason": "He had a long career in Polish football, including a Polish league title and Super Cup with Górnik Zabrze, but most of his spells were in lower divisions or unrecorded."
+      },
+      "dnaCode": "OCY",
+      "id": 11131
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sunshine Stars F.C.",
+  "shortName": "SUS",
+  "country": "NGA",
+  "founded": "1995",
+  "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff5f00",
+        "pattern": "plain",
+        "trim": "#ff5f00",
+        "shorts": "#ff5f00",
+        "socks": "#ff5f00",
+        "description": "orange; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2575756" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Acura Luminifera",
+      "cloneShortName": "LRA",
+      "fictionalId": 1811,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2575756",
+      "id": 2746,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sunshine_Stars_F.C.&oldid=1371663143",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sunshine_Stars_F.C.&oldid=1371663143",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Acura",
+      "latinCitySource": "latinized"
+    }
+  }
+}

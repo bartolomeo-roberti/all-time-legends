@@ -1,0 +1,49 @@
+{
+  "name": "Deportivo Azogues",
+  "shortName": "AZO",
+  "country": "ECU",
+  "founded": "2005",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Azoguesum Montium",
+      "cloneShortName": "MOM",
+      "fictionalId": 1329,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2419782",
+      "id": 2206,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_Azogues&oldid=1219303265",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_Azogues&oldid=1219303265",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Azoguesum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

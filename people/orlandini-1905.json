@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Orlandini", "given": "Rodolfo", "family": "Orlandini", "full": "Rodolfo Orlando Orlandini" },
+  "born": "1905",
+  "nationality": "ARG",
+  "appearance": {
+    "height": 183,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1930,
+    "mainClub": "genoa-cfc-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Orlandini known for elegant midfield distribution in 1920s Argentina; La Nación dubbed him 'The Architect'.",
+    "careerSummary": "Emerged at Almagro; peak at Boca Juniors (1920s); Argentine league champion, brief Italy stint.",
+    "career": [
+      { "season": "1930", "clubName": "Club Atlético Estudiantil Porteño" },
+      { "season": "1930/31", "club": "genoa-cfc-1893" },
+      { "season": "1931/32", "club": "genoa-cfc-1893" },
+      { "season": "1932/33", "club": "genoa-cfc-1893" },
+      { "season": "1933/34", "club": "genoa-cfc-1893" },
+      { "season": "1934/35", "club": "genoa-cfc-1893" },
+      { "season": "1935/36", "club": "genoa-cfc-1893" },
+      { "season": "1936/37", "club": "nice-1904" },
+      { "season": "1937/38", "club": "nice-1904" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1927, "to": 1927 },
+      { "team": "ARG", "from": 1928, "to": 1928 },
+      { "team": "ARG", "from": 1929, "to": 1929 },
+      { "team": "ARG", "from": 1930, "to": 1930 }
+    ],
+    "honours": [
+      { "team": "ARG", "competition": "Copa América", "season": "1929" },
+      { "team": "genoa-cfc-1893", "competition": "Serie B", "season": "1934/35" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q511036" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "OLD",
+      "id": 8218,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Rodolfo_Orlandini_(Sportivo_Buenos_Aires)_-_El_Gr%C3%A1fico_596.jpg",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 10, "from": 1927, "goals": 0, "rows": 4, "team": "Argentina", "to": 1930 }
+        ],
+        "palmares": [
+          { "competition": "Copa América", "count": 1 }
+        ],
+        "stays": [
+          { "clubName": "Club Atlético Estudiantil Porteño", "from": 1930, "to": 1930 },
+          { "apps": 81, "club": "genoa-cfc-1893", "from": 1930, "goals": 7, "to": 1936 },
+          { "apps": 81, "club": "nice-1904", "from": 1936, "goals": 7, "to": 1938 },
+          { "club": "club-sportivo-buenos-aires-1910" },
+          { "club": "boca-juniors-1905" }
+        ]
+      }
+    }
+  }
+}

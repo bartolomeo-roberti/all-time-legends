@@ -1,0 +1,41 @@
+{
+  "name": "Ifö/Bromölla IF",
+  "shortName": "IFO",
+  "country": "SWE",
+  "founded": "1927",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "black and white vertical stripes, white trim; black shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1165148" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bromolla Lacunarum",
+      "cloneShortName": "LAM",
+      "fictionalId": 1714,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1165148",
+      "id": 2649,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=If%C3%B6_Brom%C3%B6lla_IF&oldid=1319381300",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bromolla",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": { "known": "Robert De Veen", "given": "Robert", "family": "De Veen" },
+  "born": "1886",
+  "nationality": "BEL",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "lille-osc-1944", "from": 1932, "to": 1934 },
+      { "team": "lens-1906", "from": 1934, "to": 1935 },
+      { "team": "club-brugge-k-v-1891", "from": 1938, "to": 1939 },
+      { "teamName": "Racing de Tournai" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2167543" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Robert_De_Veen" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 322,
+        "sources": [
+          { "reference": "Q2167543", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Robert_De_Veen", "type": "wikipedia" }
+        ],
+        "starsReason": "Won Ligue 1 with Olympique Lillois in 1932/33 but had a very limited top-division coaching career overall."
+      },
+      "dnaCode": "OEE",
+      "id": 11211
+    }
+  }
+}

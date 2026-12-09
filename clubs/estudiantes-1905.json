@@ -1,0 +1,76 @@
+{
+  "name": "Estudiantes",
+  "fullName": "Club Estudiantes de La Plata",
+  "shortName": "EST",
+  "country": "ARG",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and white vertical stripes, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white; red shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1967" },
+    { "competition": "Copa Interamericana", "season": "1968" },
+    { "competition": "Copa Libertadores", "season": "1968" },
+    { "competition": "Intercontinental Cup (1960–2004)", "season": "1968" },
+    { "competition": "Copa Interamericana", "season": "1969" },
+    { "competition": "Copa Libertadores", "season": "1969" },
+    { "competition": "Copa Libertadores", "season": "1970" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1982" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1983" },
+    { "competition": "Primera Nacional", "season": "1994/95" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2006" },
+    { "competition": "Primera Nacional", "season": "2006" },
+    { "competition": "Primera Nacional", "season": "2007" },
+    { "competition": "Copa Libertadores", "season": "2009" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2010" },
+    { "competition": "Copa Argentina", "season": "2023" },
+    { "competition": "Copa de la Liga Profesional", "season": "2024" },
+    { "competition": "Trofeo de Campeones de la Liga Profesional", "season": "2024" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2025" },
+    { "competition": "Trofeo de Campeones de la Liga Profesional", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q214940" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Plata Docta",
+      "cloneShortName": "DOT",
+      "fictionalId": 66,
+      "foundedSource": "https://www.wikidata.org/wiki/Q214940",
+      "id": 131,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Estudiantes_de_La_Plata&oldid=1383396025",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Estudiantes_de_La_Plata&oldid=1383396025",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Plata",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Everton",
+  "fullName": "Everton Football Club",
+  "shortName": "EVE",
+  "country": "ENG",
+  "founded": "1878",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0030b0",
+        "pattern": "plain",
+        "trim": "#ffd419",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue, yellow trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000055",
+        "shorts": "#090040",
+        "socks": "#ffffff",
+        "description": "white, navy trim; navy shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League First Division", "season": "1927/28" },
+    { "competition": "FA Community Shield", "season": "1928" },
+    { "competition": "FA Community Shield", "season": "1928/29" },
+    { "competition": "Football League Second Division", "season": "1930/31" },
+    { "competition": "Football League First Division", "season": "1931/32" },
+    { "competition": "FA Community Shield", "season": "1932" },
+    { "competition": "FA Community Shield", "season": "1932/33" },
+    { "competition": "FA Cup", "season": "1932/33" },
+    { "competition": "Football League First Division", "season": "1962/63" },
+    { "competition": "FA Community Shield", "season": "1963/64" },
+    { "competition": "FA Cup", "season": "1965/66" },
+    { "competition": "Football League First Division", "season": "1969/70" },
+    { "competition": "FA Community Shield", "season": "1970/71" },
+    { "competition": "Liga de Primera", "season": "1976" },
+    { "competition": "FA Cup", "season": "1983/84" },
+    { "competition": "FA Community Shield", "season": "1984/85" },
+    { "competition": "Football League First Division", "season": "1984/85" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1984/85" },
+    { "competition": "FA Community Shield", "season": "1985/86" },
+    { "competition": "FA Community Shield", "season": "1986/87" },
+    { "competition": "Football League First Division", "season": "1986/87" },
+    { "competition": "FA Community Shield", "season": "1987/88" },
+    { "competition": "FA Cup", "season": "1994/95" },
+    { "competition": "FA Community Shield", "season": "1995/96" },
+    { "competition": "FA Youth Cup", "season": "1997/98" },
+    { "competition": "Campeonato Nacional Primera B", "season": "2003" },
+    { "competition": "Liga de Primera", "season": "2008" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q5794" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Liverpolium Mercatorum",
+      "cloneShortName": "LIV",
+      "fictionalId": 169,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5794",
+      "id": 307,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Everton_F.C.&oldid=1381725608",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Everton_F.C.&oldid=1381725608",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Liverpolium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

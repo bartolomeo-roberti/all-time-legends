@@ -1,0 +1,51 @@
+{
+  "name": "CF Extremadura",
+  "fullName": "Club de Fútbol Extremadura",
+  "shortName": "EXT",
+  "country": "ESP",
+  "founded": "1924",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-fess", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#aa0000",
+        "pattern": "stripes",
+        "patternColour": "#26559b",
+        "trim": "#26559b",
+        "shorts": "#aa0000",
+        "socks": "#aa0000",
+        "description": "dark red and royal blue vertical stripes, royal blue trim; dark red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Almendraleium Cereris",
+      "cloneShortName": "CER",
+      "fictionalId": 900,
+      "foundedSource": "https://www.wikidata.org/wiki/Q732742",
+      "id": 1691,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CF_Extremadura&oldid=1374408736",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CF_Extremadura&oldid=1374408736",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Almendraleium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

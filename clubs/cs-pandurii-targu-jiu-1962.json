@@ -1,0 +1,57 @@
+{
+  "name": "CS Pandurii Târgu Jiu",
+  "fullName": "Club Sportiv Pandurii Târgu Jiu",
+  "shortName": "CSP",
+  "country": "ROU",
+  "founded": "1962",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#023ff9",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#023ff9",
+        "socks": "#023ff9",
+        "description": "blue, black trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga III", "season": "1976/77" },
+    { "competition": "Liga III", "season": "1978/79" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q585958" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Targuiium Artis",
+      "cloneShortName": "RTS",
+      "fictionalId": 1595,
+      "foundedSource": "https://www.wikidata.org/wiki/Q585958",
+      "id": 2493,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CS_Pandurii_T%C3%A2rgu_Jiu&oldid=1382659648",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CS_Pandurii_T%C3%A2rgu_Jiu&oldid=1382659648",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Targuiium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

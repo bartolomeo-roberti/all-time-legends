@@ -1,0 +1,70 @@
+{
+  "name": "Esbjerg fB",
+  "fullName": "Esbjerg forenede Boldklubber",
+  "shortName": "SBJ",
+  "country": "DEN",
+  "founded": "1924",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes, blue trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Danish Superliga", "season": "1961" },
+    { "competition": "List of Danish football champions", "season": "1961" },
+    { "competition": "Danish Superliga", "season": "1962" },
+    { "competition": "List of Danish football champions", "season": "1962" },
+    { "competition": "List of Danish football champions", "season": "1963" },
+    { "competition": "Danish Cup", "season": "1963/64" },
+    { "competition": "Danish Superliga", "season": "1965" },
+    { "competition": "List of Danish football champions", "season": "1965" },
+    { "competition": "Danish Cup", "season": "1976" },
+    { "competition": "Danish 1st Division", "season": "1979" },
+    { "competition": "Danish Superliga", "season": "1979" },
+    { "competition": "List of Danish football champions", "season": "1979" },
+    { "competition": "Danish 1st Division", "season": "2011/12" },
+    { "competition": "Danish Cup", "season": "2012/13" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q389879" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Esbiergum Maris",
+      "cloneShortName": "ESB",
+      "fictionalId": 550,
+      "foundedSource": "https://www.wikidata.org/wiki/Q389879",
+      "id": 832,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Esbjerg_fB&oldid=1377330402",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Esbjerg_fB&oldid=1377330402",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Esbiergum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

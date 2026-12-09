@@ -1,0 +1,58 @@
+{
+  "name": "C.D. Palestino",
+  "fullName": "Club Deportivo Palestino",
+  "shortName": "PNO",
+  "country": "CHI",
+  "founded": "1920",
+  "colours": { "primary": "#efe6d4", "secondary": "#50b04a" },
+  "crest": { "partition": "per-saltire", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa Chile", "season": "1977" },
+    { "competition": "Liga de Primera", "season": "1978" },
+    { "competition": "Copa Chile", "season": "2018" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q719719" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctus Iacobus Peregrinatorum",
+      "cloneShortName": "PEM",
+      "fictionalId": 759,
+      "foundedSource": "https://www.wikidata.org/wiki/Q719719",
+      "id": 1147,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Deportivo_Palestino&oldid=1378212230",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Deportivo_Palestino&oldid=1378212230",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctus Iacobus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

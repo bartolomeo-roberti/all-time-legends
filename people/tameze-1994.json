@@ -1,0 +1,156 @@
+{
+  "name": { "known": "Tameze", "given": "Adrien", "family": "Tameze", "full": "Adrien Fidèle Tameze Aoutsa" },
+  "born": "1994",
+  "nationality": "CMR",
+  "appearance": {
+    "height": 180,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "stubble",
+    "skinTone": "dark"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "hellas-verona-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CMF known for aggressive interceptions in 2010s; ball-winning midfielder.",
+    "careerSummary": "Emerged at Valenciennes; peak at Atalanta (2019-22); reliable Cameroonian-Italian defensive midfielder.",
+    "career": [
+      { "season": "2012/13", "club": "a-s-nancy-lorraine-1910", "apps": 0, "goals": 0 },
+      { "season": "2015/16", "club": "valenciennes-f-c-1913", "apps": 21, "goals": 1 },
+      { "season": "2016/17", "club": "valenciennes-f-c-1913", "apps": 35, "goals": 0 },
+      { "season": "2017/18", "club": "nice-1904", "apps": 26, "goals": 0 },
+      { "season": "2018/19", "club": "nice-1904", "apps": 37, "goals": 0 },
+      { "season": "2019/20", "club": "nice-1904", "apps": 8, "goals": 1 },
+      { "season": "2019/20", "club": "atalanta-1907", "apps": 7, "goals": 0 },
+      { "season": "2020/21", "club": "hellas-verona-1903", "apps": 33, "goals": 1 },
+      { "season": "2021/22", "club": "hellas-verona-1903", "apps": 38, "goals": 4 },
+      { "season": "2022/23", "club": "hellas-verona-1903", "apps": 37, "goals": 0 },
+      { "season": "2023/24", "club": "torino-2005", "apps": 29, "goals": 0 },
+      { "season": "2024/25", "club": "torino-2005", "apps": 20, "goals": 0 },
+      { "season": "2025/26", "club": "torino-2005", "apps": 24, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20896002" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TZE",
+      "id": 7165,
+      "lookPhotoDate": "2016-02-15",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Adrien_Tameze_(Valenciennes_vs_Lens,_2016).jpg",
+      "player": {
+        "careerSources": [
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table"
+        ],
+        "confidence": "low",
+        "national": [
+          { "rows": 0, "team": "Cameroon" },
+          { "rows": 0, "team": "France U16" },
+          { "rows": 0, "team": "France U18" },
+          { "rows": 0, "team": "France U17" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "valenciennes-f-c-1913", "from": 2015, "to": 2017 },
+          { "club": "nice-1904", "from": 2017, "to": 2020 },
+          { "apps": 0, "club": "atalanta-1907", "from": 2020, "goals": 0, "to": 2020 },
+          { "club": "hellas-verona-1903", "from": 2020 }
+        ]
+      }
+    }
+  }
+}

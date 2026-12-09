@@ -1,0 +1,85 @@
+{
+  "name": { "known": "Vittorio Pozzo", "given": "Vittorio", "family": "Pozzo" },
+  "born": "1886",
+  "nationality": "ITA",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 232,
+    "formation": "2-3-2-3",
+    "characteristics": {
+      "tempo": 1,
+      "passingStyle": 1,
+      "discipline": 1,
+      "reading": 2,
+      "developing": -1,
+      "motivating": 2
+    },
+    "spells": [
+      { "team": "ITA", "from": 1912, "to": 1912 },
+      { "team": "torino-2005", "from": 1912, "to": 1922 },
+      { "team": "ITA", "from": 1921, "to": 1921 },
+      { "team": "ITA", "from": 1924, "to": 1924 },
+      { "team": "milan-1899", "from": 1924, "to": 1926 },
+      { "team": "ITA", "from": 1929, "to": 1948 }
+    ],
+    "honours": [
+      { "team": "ITA", "competition": "FIFA World Cup", "season": "1934" },
+      { "team": "ITA", "competition": "Gold medal", "season": "1936" },
+      { "team": "ITA", "competition": "FIFA World Cup", "season": "1938" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q318041" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Vittorio_Pozzo" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "tempo",
+            "quote": "The metodo system was well–suited to highly technical teams whose strategies were predominantly based on a slower game made up of possession and much short passing on the ground, in contrast to the English sistema, which favoured faster, more aggressive, and athletic gameplay.",
+            "source": "https://en.wikipedia.org/wiki/Vittorio_Pozzo"
+          },
+          {
+            "kind": "passingStyle",
+            "quote": "The metodo system was well–suited to highly technical teams whose strategies were predominantly based on a slower game made up of possession and much short passing on the ground, in contrast to the English sistema, which favoured faster, more aggressive, and athletic gameplay.",
+            "source": "https://en.wikipedia.org/wiki/Vittorio_Pozzo"
+          },
+          {
+            "kind": "discipline",
+            "quote": "His teams were famous for tactical order and defensive solidity, especially in the 2-3-2-3 Metodo that underpinned the 1934 and 1938 title wins.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "The creator of the Metodo tactical formation, Pozzo is regarded as one of the greatest managers of all time, and is the only manager to guide a national team to two FIFA World Cup titles as coach",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "Pozzo is last on this specific measure because the evidence for him as a consistent promoter of young first-team regulars is much thinner than for the others.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won the 1934 and 1938 World Cups and led Italy to a record 30-match unbeaten run, showing elite squad management over a long successful spell.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "Infine, l'arretramento verso la mediana dei due inside forward, gli \"attaccanti interni\" della piramide (detti anche \"mezze ali\"), dava origine ad una formazione del tipo 2-3-2-3, o \"WW\", poiché ripeteva sul campo la forma di queste lettere.",
+        "formationSource": "https://it.wikipedia.org/wiki/Vittorio_Pozzo",
+        "id": 7,
+        "sources": [
+          { "reference": "Q318041", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Vittorio_Pozzo", "type": "wikipedia" }
+        ],
+        "starsReason": "Won back-to-back FIFA World Cups with Italy in 1934 and 1938, and an Olympic Gold Medal in 1936, establishing him as one of the most successful national team coaches in history."
+      },
+      "dnaCode": "POO",
+      "id": 11026,
+      "lookPhotoDate": "1920",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Vittorio_Pozzo_1920_year.jpg"
+    }
+  }
+}

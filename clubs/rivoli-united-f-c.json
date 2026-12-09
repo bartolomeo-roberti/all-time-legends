@@ -1,0 +1,51 @@
+{
+  "name": "Rivoli United F.C.",
+  "shortName": "RIU",
+  "country": "JAM",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red and black vertical stripes; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#000000",
+        "description": "white; red shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2238128" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Regiopolis Turrita",
+      "cloneShortName": "TUR",
+      "fictionalId": 1818,
+      "id": 2753,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rivoli_United_F.C.&oldid=1358242684",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rivoli_United_F.C.&oldid=1358242684",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Regiopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

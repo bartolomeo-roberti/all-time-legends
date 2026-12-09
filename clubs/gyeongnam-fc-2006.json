@@ -1,0 +1,50 @@
+{
+  "name": "Gyeongnam FC",
+  "fullName": "Gyeongnam Football Club",
+  "shortName": "GYN",
+  "country": "KOR",
+  "founded": "2006",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#5d0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red, maroon trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Changvonum Textorum",
+      "cloneShortName": "CHN",
+      "fictionalId": 1156,
+      "foundedSource": "https://www.wikidata.org/wiki/Q425690",
+      "id": 2028,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gyeongnam_FC&oldid=1379172475",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gyeongnam_FC&oldid=1379172475",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Changvonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

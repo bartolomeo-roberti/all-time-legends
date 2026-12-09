@@ -1,0 +1,66 @@
+{
+  "name": "Ipswich",
+  "fullName": "Ipswich Town Football Club",
+  "shortName": "IPS",
+  "country": "ENG",
+  "founded": "1878",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#2741a3",
+        "pattern": "plain",
+        "trim": "#00216d",
+        "shorts": "#ffffff",
+        "socks": "#0333a0",
+        "description": "royal blue, dark blue trim; white shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#f7ebc8",
+        "pattern": "hoops",
+        "patternColour": "#312f28",
+        "trim": "#f7ebc8",
+        "shorts": "#000000",
+        "socks": "#f7ebc8",
+        "description": "cream and dark grey hoops; black shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Second Division", "season": "1960/61" },
+    { "competition": "Football League First Division", "season": "1961/62" },
+    { "competition": "Football League Second Division", "season": "1967/68" },
+    { "competition": "Texaco Cup", "season": "1972/73" },
+    { "competition": "FA Cup", "season": "1977/78" },
+    { "competition": "UEFA Europa League", "season": "1980/81" },
+    { "competition": "Football League Second Division", "season": "1991/92" },
+    { "competition": "EFL Championship play-offs", "season": "2000" },
+    { "competition": "English Football League play-offs", "season": "2000" },
+    { "competition": "Kuwait Premier League", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q9653" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gippevicum Salinarum",
+      "cloneShortName": "GIP",
+      "fictionalId": 143,
+      "foundedSource": "https://www.wikidata.org/wiki/Q9653",
+      "id": 277,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ipswich_Town_F.C.&oldid=1383623886",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ipswich_Town_F.C.&oldid=1383623886",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gippevicum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

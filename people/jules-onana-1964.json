@@ -1,0 +1,155 @@
+{
+  "name": { "known": "Jules Onana", "given": "Jules", "family": "Onana", "full": "Jules Denis Onana" },
+  "born": "1964",
+  "nationality": "CMR",
+  "appearance": {
+    "height": 180,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1995,
+    "mainClub": "canon-yaounde-1930",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "CDF known for sweeping clearances; 1980s Cameroonian libero.",
+    "careerSummary": "Canon Yaoundé defensive pillar (1980s); briefly tested in Belgium; retired after knee injury.",
+    "career": [
+      { "season": "1988/89", "club": "canon-yaounde-1930" },
+      { "season": "1989/90", "club": "canon-yaounde-1930" },
+      { "season": "1990/91", "club": "canon-yaounde-1930" },
+      { "season": "1991/92", "club": "canon-yaounde-1930" },
+      { "season": "1992/93", "club": "canon-yaounde-1930" },
+      { "season": "1993/94", "club": "canon-yaounde-1930" },
+      { "season": "1995/96", "clubName": "Aigle Nkongsamba" },
+      { "season": "1996/97", "clubName": "Blagnac FC" },
+      { "season": "1997/98", "clubName": "Persma Manado" },
+      { "season": "1998/99", "clubName": "Persma Manado" },
+      { "season": "1999/00", "clubName": "Persma Manado" },
+      { "season": "2001/02", "clubName": "Persis Solo" },
+      { "season": "2002/03", "club": "madura-united-f-c-1986" }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 1988, "to": 1988 },
+      { "team": "CMR", "from": 1989, "to": 1989 },
+      { "team": "CMR", "from": 1990, "to": 1990 },
+      { "team": "CMR", "from": 1991, "to": 1991 },
+      { "team": "CMR", "from": 1992, "to": 1992 },
+      { "team": "CMR", "from": 1993, "to": 1993 },
+      { "team": "CMR", "from": 1994, "to": 1994 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2626778" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "OAN",
+      "id": 7324,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 26, "from": 1988, "goals": 0, "rows": 7, "team": "Cameroon", "to": 1994 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "canon-yaounde-1930", "from": 1988, "to": 1994 },
+          { "apps": 19, "club": "madura-united-f-c-1986", "from": 2002, "goals": 3, "to": 2002 }
+        ]
+      }
+    }
+  }
+}

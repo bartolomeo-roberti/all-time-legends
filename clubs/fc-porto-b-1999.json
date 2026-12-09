@@ -1,0 +1,56 @@
+{
+  "name": "FC Porto B",
+  "shortName": "PTB",
+  "country": "POR",
+  "founded": "1999",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0022ea",
+        "trim": "#0122eb",
+        "shorts": "#0122eb",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes, blue trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#350016",
+        "pattern": "plain",
+        "trim": "#41001d",
+        "shorts": "#41001d",
+        "socks": "#41001d",
+        "description": "black, maroon trim; maroon shorts, maroon socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga Portugal 2", "season": "2015/16" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q5423714" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Portus Cale Vinarii",
+      "cloneShortName": "PBB",
+      "fictionalId": 1563,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5423714",
+      "id": 2461,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Porto_B&oldid=1374875129",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Porto_B&oldid=1374875129",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Portus Cale",
+      "latinCitySource": "la-label"
+    }
+  }
+}

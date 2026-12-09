@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Patrick O'Connell", "given": "Patrick", "family": "O'Connell" },
+  "born": "1887",
+  "nationality": "IRL",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Ashington", "from": 1921, "to": 1922 },
+      { "team": "racing-de-santander-1913", "from": 1922, "to": 1929 },
+      { "team": "real-oviedo-1926", "from": 1929, "to": 1931 },
+      { "team": "real-betis-1907", "from": 1932, "to": 1935 },
+      { "team": "barcelona-1899", "from": 1935, "to": 1940 },
+      { "team": "real-betis-1907", "from": 1940, "to": 1942 },
+      { "team": "sevilla-1890", "from": 1942, "to": 1945 },
+      { "team": "racing-de-santander-1913", "from": 1947, "to": 1949 }
+    ],
+    "honours": [
+      { "team": "real-betis-1907", "competition": "Segunda División", "season": "1931/32" },
+      { "team": "real-betis-1907", "competition": "La Liga", "season": "1934/35" },
+      { "team": "barcelona-1899", "competition": "Catalonia Championship", "season": "1936" },
+      { "team": "barcelona-1899", "competition": "Catalonia Championship", "season": "1937/38" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1789802" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Patrick_O'Connell_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 276,
+        "sources": [
+          { "reference": "Q1789802", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Patrick_O'Connell_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a La Liga title and multiple regional titles in Spain."
+      },
+      "dnaCode": "OCL",
+      "id": 11180
+    }
+  }
+}

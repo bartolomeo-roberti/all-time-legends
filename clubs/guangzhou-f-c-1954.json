@@ -1,0 +1,72 @@
+{
+  "name": "Guangzhou F.C.",
+  "fullName": "Guangzhou Football Club",
+  "shortName": "GNG",
+  "country": "CHN",
+  "founded": "1954",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#df0000",
+        "pattern": "plain",
+        "trim": "#990033",
+        "shorts": "#000000",
+        "socks": "#df0000",
+        "description": "red, dark red trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#de1010",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "China League One", "season": "2010" },
+    { "competition": "Chinese Super League", "season": "2011" },
+    { "competition": "Chinese FA Cup", "season": "2012" },
+    { "competition": "Chinese FA Super Cup", "season": "2012" },
+    { "competition": "Chinese Super League", "season": "2012" },
+    { "competition": "AFC Champions League Elite", "season": "2013" },
+    { "competition": "Chinese Super League", "season": "2013" },
+    { "competition": "Chinese Super League", "season": "2014" },
+    { "competition": "AFC Champions League Elite", "season": "2015" },
+    { "competition": "Chinese Super League", "season": "2015" },
+    { "competition": "Chinese FA Cup", "season": "2016" },
+    { "competition": "Chinese FA Super Cup", "season": "2016" },
+    { "competition": "Chinese Super League", "season": "2016" },
+    { "competition": "Chinese FA Super Cup", "season": "2017" },
+    { "competition": "Chinese Super League", "season": "2017" },
+    { "competition": "Chinese FA Super Cup", "season": "2018" },
+    { "competition": "Chinese Super League", "season": "2019" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q130521" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Quancheum Florens",
+      "cloneShortName": "FNS",
+      "fictionalId": 439,
+      "foundedSource": "https://www.wikidata.org/wiki/Q130521",
+      "id": 679,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Guangzhou_F.C.&oldid=1384594914",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Guangzhou_F.C.&oldid=1384594914",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Quancheum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

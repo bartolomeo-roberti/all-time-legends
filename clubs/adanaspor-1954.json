@@ -1,0 +1,49 @@
+{
+  "name": "Adanaspor",
+  "shortName": "ADA",
+  "country": "TUR",
+  "founded": "1954",
+  "colours": { "primary": "#ec7820", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff7700",
+        "pattern": "plain",
+        "trim": "#ff7700",
+        "shorts": "#ff7700",
+        "socks": "#ff7700",
+        "description": "orange; orange shorts, orange socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Adana Calida",
+      "cloneShortName": "CLD",
+      "fictionalId": 1030,
+      "foundedSource": "https://www.wikidata.org/wiki/Q352270",
+      "id": 1891,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Adanaspor&oldid=1383576983",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Adanaspor&oldid=1383576983",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Adana",
+      "latinCitySource": "la-label"
+    }
+  }
+}

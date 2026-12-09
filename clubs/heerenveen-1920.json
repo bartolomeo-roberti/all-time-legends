@@ -1,0 +1,57 @@
+{
+  "name": "Heerenveen",
+  "fullName": "Sportclub Heerenveen",
+  "shortName": "HEE",
+  "country": "NED",
+  "founded": "1920",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0044ff",
+        "trim": "#0044ff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "white and blue vertical stripes, blue trim; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#8b1527",
+        "pattern": "plain",
+        "trim": "#8b1527",
+        "shorts": "#fae8c6",
+        "socks": "#fae8c6",
+        "description": "dark red; cream shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "KNVB Cup", "season": "2008/09" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q200321" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Heerenveenum Florum",
+      "cloneShortName": "HEE",
+      "fictionalId": 23,
+      "foundedSource": "https://www.wikidata.org/wiki/Q200321",
+      "id": 57,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Heerenveen&oldid=1380101066",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Heerenveen&oldid=1380101066",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Heerenveenum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

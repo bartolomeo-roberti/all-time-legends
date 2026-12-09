@@ -1,0 +1,57 @@
+{
+  "name": "Belenenses",
+  "fullName": "Clube de Futebol Os Belenenses",
+  "shortName": "BEL",
+  "country": "POR",
+  "founded": "1919",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0022ff",
+        "pattern": "plain",
+        "trim": "#0022ff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0022ff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Taça de Portugal", "season": "1988/89" },
+    { "competition": "Taça de Portugal", "season": "2004/05" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q216510" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Olisipo Occidentalis",
+      "cloneShortName": "OCC",
+      "fictionalId": 69,
+      "foundedSource": "https://www.wikidata.org/wiki/Q216510",
+      "id": 139,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.F._Os_Belenenses&oldid=1382611370",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.F._Os_Belenenses&oldid=1382611370",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Olisipo",
+      "latinCitySource": "la-label"
+    }
+  }
+}

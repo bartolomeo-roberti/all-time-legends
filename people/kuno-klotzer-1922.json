@@ -1,0 +1,47 @@
+{
+  "name": { "known": "Kuno Klötzer", "given": "Kuno", "family": "Klötzer" },
+  "born": "1922",
+  "nationality": "GER",
+  "coach": {
+    "stature": 118,
+    "spells": [
+      { "team": "fortuna-dusseldorf-1895", "from": 1953, "to": 1957 },
+      { "team": "hannover-96-1896", "from": 1957, "to": 1958 },
+      { "teamName": "Preußen Münster", "from": 1958, "to": 1961 },
+      { "teamName": "Schwarz-Weiß Essen", "from": 1961, "to": 1963 },
+      { "team": "fortuna-dusseldorf-1895", "from": 1963, "to": 1967 },
+      { "teamName": "Wuppertaler SV", "from": 1967, "to": 1968 },
+      { "team": "rot-weiss-essen-1907", "from": 1968, "to": 1969 },
+      { "team": "nurnberg-1900", "from": 1969, "to": 1970 },
+      { "teamName": "Kickers Offenbach", "from": 1970, "to": 1972 },
+      { "team": "hamburger-sv-1887", "from": 1973, "to": 1977 },
+      { "team": "hertha-bsc-1892", "from": 1977, "to": 1980 },
+      { "team": "werder-bremen-1899", "from": 1980, "to": 1981 },
+      { "team": "msv-duisburg-1902", "from": 1981, "to": 1982 }
+    ],
+    "honours": [
+      { "team": "fortuna-dusseldorf-1895", "competition": "UEFA Intertoto Cup", "season": "1967" },
+      { "team": "hamburger-sv-1887", "competition": "DFB-Pokal", "season": "1975/76" },
+      { "team": "hamburger-sv-1887", "competition": "UEFA Cup Winners' Cup", "season": "1976/77" },
+      { "team": "werder-bremen-1899", "competition": "2. Bundesliga", "season": "1980/81" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q537059" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Kuno_Klötzer" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 579,
+        "sources": [
+          { "reference": "Q537059", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Kuno_Klötzer", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with the DFB-Pokal and European Cup Winners' Cup with Hamburger SV, but no league titles or sustained success at the highest level."
+      },
+      "dnaCode": "OZE",
+      "id": 11379
+    }
+  }
+}

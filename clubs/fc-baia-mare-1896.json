@@ -1,0 +1,52 @@
+{
+  "name": "FC Baia Mare",
+  "shortName": "BAI",
+  "country": "ROU",
+  "founded": "1896",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fcce45",
+        "pattern": "plain",
+        "trim": "#1f40b4",
+        "shorts": "#fcce45",
+        "socks": "#fcce45",
+        "description": "yellow, royal blue trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#1f40b4",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#1f40b4",
+        "socks": "#1f40b4",
+        "description": "royal blue, white trim; royal blue shorts, royal blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1981/82" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rivulus Dominarum Lunaris",
+      "cloneShortName": "LUR",
+      "fictionalId": 1036,
+      "foundedSource": "https://www.wikidata.org/wiki/Q994685",
+      "id": 1898,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=FC_Minerul_Baia_Mare&oldid=175211946",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=FC_Minerul_Baia_Mare&oldid=175211946",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rivulus Dominarum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

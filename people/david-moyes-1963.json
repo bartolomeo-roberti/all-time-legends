@@ -1,0 +1,51 @@
+{
+  "name": { "known": "David Moyes", "given": "David", "family": "Moyes" },
+  "born": "1963",
+  "nationality": "SCO",
+  "appearance": { "skinTone": "very-light" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "teamName": "Preston North End", "from": 1998, "to": 2002 },
+      { "team": "everton-1878", "from": 2002, "to": 2013 },
+      { "team": "manchester-united-1878", "from": 2013, "to": 2014 },
+      { "team": "real-sociedad-1909", "from": 2014, "to": 2015 },
+      { "team": "sunderland-a-f-c-1879", "from": 2016, "to": 2017 },
+      { "team": "west-ham-1895", "from": 2017, "to": 2018 },
+      { "team": "west-ham-1895", "from": 2019, "to": 2024 },
+      { "team": "everton-1878", "from": 2025 }
+    ],
+    "honours": [
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "2013/14" },
+      { "team": "west-ham-1895", "competition": "UEFA Conference League", "season": "2022/23" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q297252" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/David_Moyes" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His reputation as a disciplinarian could be seen to manifest in Everton's yellow card count.",
+            "source": "https://en.wikipedia.org/wiki/David_Moyes"
+          }
+        ],
+        "id": 401,
+        "sources": [
+          { "reference": "Q297252", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/David_Moyes", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a UEFA Europa Conference League title and multiple seasons of stability at Everton and West Ham United."
+      },
+      "dnaCode": "DAM",
+      "id": 11263,
+      "lookPhotoDate": "2025-08-24",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:David_Moyes_2025.jpg"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Rubin Kazan",
+  "fullName": "FC Rubin Kazan",
+  "shortName": "RUB",
+  "country": "RUS",
+  "founded": "1958",
+  "colours": { "primary": "#88282e", "secondary": "#50b04a" },
+  "crest": { "partition": "per-pale", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#aa2704",
+        "pattern": "plain",
+        "trim": "#9a2103",
+        "shorts": "#aa2704",
+        "socks": "#aa2704",
+        "description": "dark red; dark red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#f1ebdb",
+        "pattern": "plain",
+        "trim": "#e8e2d2",
+        "shorts": "#f1ebdb",
+        "socks": "#f1ebdb",
+        "description": "cream; cream shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Russian Premier League", "season": "2008" },
+    { "competition": "Russian Premier League", "season": "2009" },
+    { "competition": "Commonwealth of Independent States Cup", "season": "2010" },
+    { "competition": "Russian Super Cup", "season": "2010" },
+    { "competition": "Russian Cup (football)", "season": "2011/12" },
+    { "competition": "Marbella Cup", "season": "2012" },
+    { "competition": "Russian Super Cup", "season": "2012/13" },
+    { "competition": "Russian First League", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q170040" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Casanum Barbaricum",
+      "cloneShortName": "BRB",
+      "fictionalId": 395,
+      "foundedSource": "https://www.wikidata.org/wiki/Q170040",
+      "id": 617,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Rubin_Kazan&oldid=1381774952",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Rubin_Kazan&oldid=1381774952",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Casanum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

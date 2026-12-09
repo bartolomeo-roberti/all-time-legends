@@ -1,0 +1,55 @@
+{
+  "name": "Pécsi MFC",
+  "shortName": "PMF",
+  "country": "HUN",
+  "founded": "1950",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Nemzeti Bajnokság II", "season": "2010/11" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q934780" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Quinque Ecclesiae Thermarum",
+      "cloneShortName": "QUE",
+      "fictionalId": 571,
+      "foundedSource": "https://www.wikidata.org/wiki/Q934780",
+      "id": 867,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=P%C3%A9csi_MFC&oldid=1364090256",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=P%C3%A9csi_MFC&oldid=1364090256",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Quinque Ecclesiae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

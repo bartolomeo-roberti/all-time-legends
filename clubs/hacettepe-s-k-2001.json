@@ -1,0 +1,51 @@
+{
+  "name": "Hacettepe S.K.",
+  "fullName": "Hacettepe Spor Kulübü",
+  "shortName": "HSK",
+  "country": "TUR",
+  "founded": "2001",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "ancora" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#612e97",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#612e97",
+        "shorts": "#612e97",
+        "socks": "#612e97",
+        "description": "purple and white vertical stripes; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ancyra Ancorae",
+      "cloneShortName": "NCR",
+      "fictionalId": 1232,
+      "foundedSource": "https://www.wikidata.org/wiki/Q340133",
+      "id": 2109,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hacettepe_S.K.&oldid=1303062387",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hacettepe_S.K.&oldid=1303062387",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ancyra",
+      "latinCitySource": "la-label"
+    }
+  }
+}

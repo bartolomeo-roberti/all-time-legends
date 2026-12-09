@@ -1,0 +1,44 @@
+{
+  "name": { "known": "Oliver Glasner", "given": "Oliver", "family": "Glasner" },
+  "born": "1974",
+  "nationality": "AUT",
+  "appearance": { "hairStyle": "crop", "hairColour": "brown", "beardStyle": "stubble", "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "SV Ried", "from": 2014, "to": 2015 },
+      { "team": "lask-linz-1908", "from": 2015, "to": 2019 },
+      { "team": "vfl-wolfsburg-1945", "from": 2019, "to": 2021 },
+      { "team": "eintracht-frankfurt-1899", "from": 2021, "to": 2023 },
+      { "team": "crystal-palace-1905", "from": 2024, "to": 2026 },
+      { "team": "nottingham-forest-1865", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "lask-linz-1908", "competition": "2. Liga (Austria)", "season": "2016/17" },
+      { "team": "eintracht-frankfurt-1899", "competition": "UEFA Europa League", "season": "2021/22" },
+      { "team": "crystal-palace-1905", "competition": "FA Cup", "season": "2024/25" },
+      { "team": "crystal-palace-1905", "competition": "FA Community Shield", "season": "2025/26" },
+      { "team": "crystal-palace-1905", "competition": "UEFA Conference League", "season": "2025/26" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q874777" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Oliver_Glasner" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 718,
+        "sources": [
+          { "reference": "Q874777", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Oliver_Glasner", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the UEFA Europa League with Eintracht Frankfurt and the FA Cup with Crystal Palace, along with other domestic and European honors, marking a solid top-division career."
+      },
+      "dnaCode": "OOG",
+      "id": 11484,
+      "lookPhotoDate": "2009-07-18",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:SV_Ried_%E2%80%93_Oliver_Glasner_(bearb.).JPG"
+    }
+  }
+}

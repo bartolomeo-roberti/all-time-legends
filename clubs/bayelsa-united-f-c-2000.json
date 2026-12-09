@@ -1,0 +1,56 @@
+{
+  "name": "Bayelsa United F.C.",
+  "shortName": "BUF",
+  "country": "NGA",
+  "founded": "2000",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#ffff00",
+        "description": "yellow; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Nigeria Premier Football League", "season": "2006" },
+    { "competition": "Nigeria Premier Football League", "season": "2009" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q812127" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sapela Fluvialis",
+      "cloneShortName": "SPL",
+      "fictionalId": 1665,
+      "foundedSource": "https://www.wikidata.org/wiki/Q812127",
+      "id": 2565,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bayelsa_United_F.C.&oldid=1361508404",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bayelsa_United_F.C.&oldid=1361508404",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sapela",
+      "latinCitySource": "latinized"
+    }
+  }
+}

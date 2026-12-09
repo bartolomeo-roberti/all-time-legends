@@ -1,0 +1,55 @@
+{
+  "name": "ADO Den Haag",
+  "fullName": "Alles Door Oefening Den Haag",
+  "shortName": "ADO",
+  "country": "NED",
+  "founded": "1905",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-pale", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffde00",
+        "pattern": "stripes",
+        "patternColour": "#005221",
+        "trim": "#f3d400",
+        "shorts": "#ffdd00",
+        "socks": "#ffdd00",
+        "description": "yellow and dark green vertical stripes; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#aea17a",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, grey trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "KNVB Cup", "season": "1974/75" },
+    { "competition": "Eerste Divisie", "season": "1985/86" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Haga Pacata",
+      "cloneShortName": "PCT",
+      "fictionalId": 142,
+      "foundedSource": "https://www.wikidata.org/wiki/Q24904",
+      "id": 275,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ADO_Den_Haag&oldid=1383865355",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ADO_Den_Haag&oldid=1383865355",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Haga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

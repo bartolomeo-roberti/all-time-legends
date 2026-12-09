@@ -1,0 +1,69 @@
+{
+  "name": "Schalke 04",
+  "fullName": "Fußball-Club Gelsenkirchen-Schalke 04",
+  "shortName": "S04",
+  "country": "GER",
+  "founded": "1904",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000a2",
+        "pattern": "plain",
+        "trim": "#0000d3",
+        "shorts": "#ffffff",
+        "socks": "#0000dd",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#00003d",
+        "shorts": "#000040",
+        "socks": "#ffffff",
+        "description": "white, navy trim; navy shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "DFB-Pokal", "season": "1936/37" },
+    { "competition": "DFB-Pokal", "season": "1937/38" },
+    { "competition": "DFB-Pokal", "season": "1971/72" },
+    { "competition": "2. Bundesliga", "season": "1990/91" },
+    { "competition": "UEFA Europa League", "season": "1996/97" },
+    { "competition": "DFB-Pokal", "season": "2000/01" },
+    { "competition": "DFB-Pokal", "season": "2001/02" },
+    { "competition": "UEFA Intertoto Cup", "season": "2003" },
+    { "competition": "UEFA Intertoto Cup", "season": "2004" },
+    { "competition": "DFL-Ligapokal", "season": "2005" },
+    { "competition": "DFB-Pokal", "season": "2010/11" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "2011/12" },
+    { "competition": "2. Bundesliga", "season": "2021/22" },
+    { "competition": "2. Bundesliga", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q32494" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gelsenkircha Carbonaria",
+      "cloneShortName": "CAA",
+      "fictionalId": 63,
+      "foundedSource": "https://www.wikidata.org/wiki/Q32494",
+      "id": 126,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Schalke_04&oldid=1383336689",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Schalke_04&oldid=1383336689",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gelsenkircha",
+      "latinCitySource": "la-label"
+    }
+  }
+}

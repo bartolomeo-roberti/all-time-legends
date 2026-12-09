@@ -1,0 +1,50 @@
+{
+  "name": "A.D. Machico",
+  "fullName": "Associação Desportiva Machico",
+  "shortName": "MAC",
+  "country": "POR",
+  "founded": "1969",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#006400",
+        "pattern": "plain",
+        "trim": "#006400",
+        "shorts": "#0000ff",
+        "socks": "#006400",
+        "description": "dark green; blue shorts, dark green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Machicum Maris",
+      "cloneShortName": "MCH",
+      "fictionalId": 1483,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2868243",
+      "id": 2375,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=A.D._Machico&oldid=1367811963",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=A.D._Machico&oldid=1367811963",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Machicum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

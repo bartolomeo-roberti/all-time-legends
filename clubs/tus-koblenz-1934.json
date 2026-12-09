@@ -1,0 +1,54 @@
+{
+  "name": "TuS Koblenz",
+  "fullName": "Turn- und Sportverein Koblenz",
+  "shortName": "TSK",
+  "country": "GER",
+  "founded": "1934",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#0000ff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "blue and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white, red trim; red shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q155452" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Confluentes Rheni",
+      "cloneShortName": "RNI",
+      "fictionalId": 815,
+      "foundedSource": "https://www.wikidata.org/wiki/Q155452",
+      "id": 1238,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=TuS_Koblenz&oldid=1361523516",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=TuS_Koblenz&oldid=1361523516",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Confluentes",
+      "latinCitySource": "la-label"
+    }
+  }
+}

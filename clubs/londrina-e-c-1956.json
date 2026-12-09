@@ -1,0 +1,55 @@
+{
+  "name": "Londrina E.C.",
+  "fullName": "Londrina Esporte Clube",
+  "shortName": "LON",
+  "country": "BRA",
+  "founded": "1956",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#3ea0ff",
+        "trim": "#3ea0ff",
+        "shorts": "#ffffff",
+        "socks": "#3ea0ff",
+        "description": "white and sky blue vertical stripes, sky blue trim; white shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#3c9bf7",
+        "shorts": "#3ea0ff",
+        "socks": "#ffffff",
+        "description": "white, sky blue trim; sky blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Paranaense", "season": "2014" },
+    { "competition": "Primeira Liga (Brazil)", "season": "2017" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londrina Rubra",
+      "cloneShortName": "RRA",
+      "fictionalId": 723,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1633430",
+      "id": 1092,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Londrina_Esporte_Clube&oldid=1380641697",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Londrina_Esporte_Clube&oldid=1380641697",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londrina",
+      "latinCitySource": "la-label"
+    }
+  }
+}

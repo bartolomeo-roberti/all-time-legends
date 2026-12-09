@@ -1,0 +1,51 @@
+{
+  "name": "SC Paderborn 07",
+  "fullName": "Sport-Club Paderborn 07",
+  "shortName": "PAD",
+  "country": "GER",
+  "founded": "1907",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, blue trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ff6327",
+        "trim": "#f3b34d",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red and orange vertical stripes, gold trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Paderbronna Librorum",
+      "cloneShortName": "LIB",
+      "fictionalId": 918,
+      "foundedSource": "https://www.wikidata.org/wiki/Q160532",
+      "id": 1727,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Paderborn_07&oldid=1383335349",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Paderborn_07&oldid=1383335349",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Paderbronna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

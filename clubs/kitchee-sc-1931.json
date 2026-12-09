@@ -1,0 +1,67 @@
+{
+  "name": "Kitchee SC",
+  "fullName": "Kitchee Sports Club",
+  "shortName": "KIT",
+  "country": "HKG",
+  "founded": "1931",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#050e15",
+        "pattern": "plain",
+        "trim": "#052d54",
+        "shorts": "#052d54",
+        "socks": "#052d54",
+        "description": "black, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#052d54",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Hong Kong FA Cup", "season": "2016/17" },
+    { "competition": "Hong Kong Premier League", "season": "2016/17" },
+    { "competition": "Hong Kong Senior Shield", "season": "2016/17" },
+    { "competition": "Hong Kong Community Cup", "season": "2017" },
+    { "competition": "Hong Kong Community Cup", "season": "2017/18" },
+    { "competition": "Hong Kong FA Cup", "season": "2017/18" },
+    { "competition": "Hong Kong Premier League", "season": "2017/18" },
+    { "competition": "Hong Kong Sapling Cup", "season": "2017/18" },
+    { "competition": "Hong Kong FA Cup", "season": "2018/19" },
+    { "competition": "Hong Kong Senior Shield", "season": "2018/19" },
+    { "competition": "Hong Kong FA Cup", "season": "2022/23" },
+    { "competition": "Hong Kong Premier League", "season": "2022/23" },
+    { "competition": "HKPLC Cup", "season": "2023/24" },
+    { "competition": "Hong Kong Senior Shield", "season": "2023/24" },
+    { "competition": "Hong Kong Premier League", "season": "2025/26" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hongcongum Mercaturae",
+      "cloneShortName": "HNG",
+      "fictionalId": 1194,
+      "foundedSource": "https://www.wikidata.org/wiki/Q141045",
+      "id": 2070,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kitchee_SC&oldid=1383895270",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kitchee_SC&oldid=1383895270",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hongcongum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

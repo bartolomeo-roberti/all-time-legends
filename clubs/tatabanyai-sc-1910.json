@@ -1,0 +1,55 @@
+{
+  "name": "Tatabányai SC",
+  "fullName": "Tatabányai Sport Club",
+  "shortName": "TAT",
+  "country": "HUN",
+  "founded": "1910",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "blue; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#00ccff",
+        "trim": "#00bfff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and turquoise vertical stripes, turquoise trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q785203" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tatabania Vitrea",
+      "cloneShortName": "VTR",
+      "fictionalId": 678,
+      "foundedSource": "https://www.wikidata.org/wiki/Q785203",
+      "id": 1026,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tatab%C3%A1nyai_SC&oldid=1384484021",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts", "socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tatab%C3%A1nyai_SC&oldid=1384484021",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tatabania",
+      "latinCitySource": "latinized"
+    }
+  }
+}

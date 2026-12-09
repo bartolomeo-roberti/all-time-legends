@@ -1,0 +1,55 @@
+{
+  "name": "FC Ural Yekaterinburg",
+  "shortName": "URY",
+  "country": "RUS",
+  "founded": "1930",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e9613e",
+        "pattern": "plain",
+        "trim": "#ee754c",
+        "shorts": "#ff6000",
+        "socks": "#ff6000",
+        "description": "orange; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FNL Cup", "season": "2018" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q889348" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Catharinoburgum Urbis",
+      "cloneShortName": "UIS",
+      "fictionalId": 1690,
+      "foundedSource": "https://www.wikidata.org/wiki/Q889348",
+      "id": 2592,
+      "kits": {
+        "away": {
+          "source": "https://ru.wikipedia.org/w/index.php?title=%D0%A3%D1%80%D0%B0%D0%BB_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1)&oldid=155690775",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ru.wikipedia.org/w/index.php?title=%D0%A3%D1%80%D0%B0%D0%BB_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BB%D1%83%D0%B1)&oldid=155690775",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Catharinoburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "St. Louis City SC",
+  "fullName": "St. Louis City Soccer Club",
+  "shortName": "SAU",
+  "country": "USA",
+  "founded": "2019",
+  "colours": { "primary": "#dc3a2c", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-bend", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f6325c",
+        "pattern": "plain",
+        "trim": "#7f263a",
+        "shorts": "#ec1458",
+        "socks": "#ec1458",
+        "description": "magenta, claret trim; magenta shorts, magenta socks"
+      },
+      "away": {
+        "shirt": "#d1b88b",
+        "pattern": "plain",
+        "trim": "#cab286",
+        "shorts": "#d4bb8d",
+        "socks": "#d4bb8d",
+        "description": "beige; beige shorts, beige socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Western Conference (MLS)", "season": "2023" },
+    { "competition": "U.S. Open Cup", "season": "2026" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q66642491" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctus Ludovicus Confluentis",
+      "cloneShortName": "COE",
+      "fictionalId": 1802,
+      "foundedSource": "https://www.wikidata.org/wiki/Q66642491",
+      "id": 2737,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=St._Louis_City_SC&oldid=1384678983",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=St._Louis_City_SC&oldid=1384678983",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctus Ludovicus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

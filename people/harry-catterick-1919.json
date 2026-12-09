@@ -1,0 +1,64 @@
+{
+  "name": { "known": "Harry Catterick", "given": "Harry", "family": "Catterick" },
+  "born": "1919",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 156,
+    "characteristics": { "discipline": 2, "reading": -1, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "teamName": "Crewe Alexandra", "from": 1951, "to": 1953 },
+      { "teamName": "Rochdale", "from": 1953, "to": 1958 },
+      { "team": "sheffield-wednesday-f-c-1867", "from": 1958, "to": 1961 },
+      { "team": "everton-1878", "from": 1961, "to": 1973 },
+      { "teamName": "Preston North End", "from": 1975, "to": 1977 }
+    ],
+    "honours": [
+      { "team": "sheffield-wednesday-f-c-1867", "competition": "Football League Second Division", "season": "1958/59" },
+      { "team": "everton-1878", "competition": "Football League First Division", "season": "1962/63" },
+      { "team": "everton-1878", "competition": "FA Community Shield", "season": "1963/64" },
+      { "team": "everton-1878", "competition": "FA Cup", "season": "1965/66" },
+      { "team": "everton-1878", "competition": "Football League First Division", "season": "1969/70" },
+      { "team": "everton-1878", "competition": "FA Community Shield", "season": "1970/71" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q583712" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Harry_Catterick" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Under his authoritarian guidance, Everton won the First Division championship in the 1962–63 season and the 1966 FA Cup Final.",
+            "source": "https://en.wikipedia.org/wiki/Harry_Catterick"
+          },
+          {
+            "kind": "reading",
+            "quote": "He made Everton competitive over a long spell and guided them to repeated title challenges, but the record does not show him as an especially outstanding in-game adjuster compared with the very best managers.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "At Everton he brought through a notable group of young players including Colin Harvey, John Hurst, Jimmy Husband, Joe Royle and Roger Kenyon into the first-team setup.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won two First Division titles and an FA Cup at Everton, including the 1969–70 title with a team that was not widely regarded as the strongest in the country.",
+            "source": "editor"
+          }
+        ],
+        "id": 607,
+        "sources": [
+          { "reference": "Q583712", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Harry_Catterick", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two First Division titles and an FA Cup with Everton, along with a Second Division title with Sheffield Wednesday, over a 14-year top-division managerial career."
+      },
+      "dnaCode": "HYI",
+      "id": 11396
+    }
+  }
+}

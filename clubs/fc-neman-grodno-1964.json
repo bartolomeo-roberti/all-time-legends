@@ -1,0 +1,50 @@
+{
+  "name": "FC Neman Grodno",
+  "fullName": "Football Club Neman Grodno",
+  "shortName": "NEM",
+  "country": "BLR",
+  "founded": "1964",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "plain", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#fff200",
+        "shorts": "#007000",
+        "socks": "#ffee00",
+        "description": "green, yellow trim; dark green shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#333333",
+        "pattern": "plain",
+        "trim": "#595959",
+        "shorts": "#333333",
+        "socks": "#333333",
+        "description": "dark grey; dark grey shorts, dark grey socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Grodna Nemorum",
+      "cloneShortName": "GRD",
+      "fictionalId": 1179,
+      "foundedSource": "https://www.wikidata.org/wiki/Q545869",
+      "id": 2052,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Neman_Grodno&oldid=1377215062",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Neman_Grodno&oldid=1377215062",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Grodna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

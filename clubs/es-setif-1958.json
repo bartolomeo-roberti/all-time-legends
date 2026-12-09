@@ -1,0 +1,60 @@
+{
+  "name": "ES Sétif",
+  "fullName": "Entente Sportive Sétif",
+  "shortName": "ESS",
+  "country": "ALG",
+  "founded": "1958",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Arab Club Champions Cup", "season": "2007/08" },
+    { "competition": "Algerian Ligue Professionnelle 1", "season": "2008/09" },
+    { "competition": "North African Cup Winners Cup", "season": "2010" },
+    { "competition": "North African Super Cup", "season": "2010" },
+    { "competition": "Algerian Cup", "season": "2011/12" },
+    { "competition": "Algerian Ligue Professionnelle 1", "season": "2011/12" },
+    { "competition": "Algerian Ligue Professionnelle 1", "season": "2016/17" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sitifis Aurea",
+      "cloneShortName": "SIT",
+      "fictionalId": 560,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1059484",
+      "id": 852,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ES_S%C3%A9tif&oldid=1382401210",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ES_S%C3%A9tif&oldid=1382401210",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sitifis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

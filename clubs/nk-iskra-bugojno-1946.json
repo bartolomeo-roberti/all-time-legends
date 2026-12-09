@@ -1,0 +1,53 @@
+{
+  "name": "NK Iskra Bugojno",
+  "fullName": "Nogometni Klub Iskra Bugojno",
+  "shortName": "BUG",
+  "country": "BIH",
+  "founded": "1946",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Mitropa Cup", "season": "1985" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bugoinum Montium",
+      "cloneShortName": "BUG",
+      "fictionalId": 1591,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1809931",
+      "id": 2489,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Iskra_Bugojno&oldid=1353832943",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Iskra_Bugojno&oldid=1353832943",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bugoinum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

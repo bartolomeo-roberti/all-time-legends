@@ -1,0 +1,54 @@
+{
+  "name": "MFK Ružomberok",
+  "fullName": "Mestský Futbalový Klub Ružomberok",
+  "shortName": "RUZ",
+  "country": "SVK",
+  "founded": "1906",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#f76100",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, orange trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f76100",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, orange trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Slovak Cup", "season": "2005/06" },
+    { "competition": "Slovak First Football League", "season": "2005/06" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ruzomberocum Saxorum",
+      "cloneShortName": "RUZ",
+      "fictionalId": 1130,
+      "foundedSource": "https://www.wikidata.org/wiki/Q757110",
+      "id": 2000,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MFK_Ru%C5%BEomberok&oldid=1376163285",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MFK_Ru%C5%BEomberok&oldid=1376163285",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ruzomberocum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

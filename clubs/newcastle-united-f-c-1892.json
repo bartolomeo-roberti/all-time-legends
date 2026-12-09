@@ -1,0 +1,66 @@
+{
+  "name": "Newcastle United F.C.",
+  "fullName": "Newcastle United Football Club",
+  "shortName": "NCL",
+  "country": "ENG",
+  "founded": "1892",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#9c9c9c",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and grey vertical stripes, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#0f1d32",
+        "pattern": "plain",
+        "trim": "#3e7f99",
+        "shorts": "#0c192c",
+        "socks": "#0c192c",
+        "description": "black, teal trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FA Cup", "season": "1950/51" },
+    { "competition": "FA Cup", "season": "1951/52" },
+    { "competition": "FA Cup", "season": "1954/55" },
+    { "competition": "Texaco Cup", "season": "1973/74" },
+    { "competition": "FA Youth Cup", "season": "1984/85" },
+    { "competition": "Football League First Division", "season": "1992/93" },
+    { "competition": "UEFA Intertoto Cup", "season": "2006" },
+    { "competition": "EFL Championship", "season": "2009/10" },
+    { "competition": "EFL Championship", "season": "2016/17" },
+    { "competition": "EFL Cup", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18716" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novum Castellum Fulminis",
+      "cloneShortName": "NOM",
+      "fictionalId": 202,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18716",
+      "id": 352,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Newcastle_United_F.C.&oldid=1383913290",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Newcastle_United_F.C.&oldid=1383913290",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Novum Castellum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

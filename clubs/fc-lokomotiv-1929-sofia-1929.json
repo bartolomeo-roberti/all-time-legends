@@ -1,0 +1,60 @@
+{
+  "name": "FC Lokomotiv 1929 Sofia",
+  "fullName": "Football Club Lokomotiv 1929 Sofia",
+  "shortName": "LSO",
+  "country": "BUL",
+  "founded": "1929",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "black and red vertical stripes, red trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "First Professional Football League (Bulgaria)", "season": "1963/64" },
+    { "competition": "Balkans Cup", "season": "1973" },
+    { "competition": "First Professional Football League (Bulgaria)", "season": "1977/78" },
+    { "competition": "Bulgarian Cup", "season": "1982" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q309025" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Serdica Serpentina",
+      "cloneShortName": "SAD",
+      "fictionalId": 850,
+      "foundedSource": "https://www.wikidata.org/wiki/Q309025",
+      "id": 1475,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lokomotiv_Sofia&oldid=1382838185",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lokomotiv_Sofia&oldid=1382838185",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Serdica",
+      "latinCitySource": "la-label"
+    }
+  }
+}

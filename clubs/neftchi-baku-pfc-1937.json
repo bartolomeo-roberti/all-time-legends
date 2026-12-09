@@ -1,0 +1,57 @@
+{
+  "name": "Neftchi Baku PFC",
+  "fullName": "Neftchi Baku Professional Football Club",
+  "shortName": "NBP",
+  "country": "AZE",
+  "founded": "1937",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black, white trim; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#bfbfbf",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; black shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Azerbaijan Premier League", "season": "2010/11" },
+    { "competition": "Azerbaijan Premier League", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q218074" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bacua Petrae",
+      "cloneShortName": "PET",
+      "fictionalId": 557,
+      "foundedSource": "https://www.wikidata.org/wiki/Q218074",
+      "id": 842,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Neft%C3%A7i_PFK&oldid=1381169564",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Neft%C3%A7i_PFK&oldid=1381169564",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bacua",
+      "latinCitySource": "la-label"
+    }
+  }
+}

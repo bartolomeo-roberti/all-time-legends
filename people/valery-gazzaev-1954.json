@@ -1,0 +1,81 @@
+{
+  "name": { "known": "Valery Gazzaev", "given": "Valery", "family": "Gazzaev" },
+  "born": "1954",
+  "nationality": "URS",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 156,
+    "formation": "3-5-2",
+    "characteristics": { "discipline": 0, "reading": 0, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "teamName": "Spartak Ordzhonikidze", "from": 1989, "to": 1991 },
+      { "team": "fc-dinamo-moscow-1923", "from": 1991, "to": 1993 },
+      { "team": "fc-alania-vladikavkaz-1921", "from": 1994, "to": 1999 },
+      { "team": "fc-dinamo-moscow-1923", "from": 1999, "to": 2001 },
+      { "teamName": "Russia U21", "from": 2001, "to": 2002 },
+      { "team": "pfc-cska-moscow-1911", "from": 2001, "to": 2003 },
+      { "team": "RUS", "from": 2002, "to": 2003 },
+      { "team": "pfc-cska-moscow-1911", "from": 2004, "to": 2008 },
+      { "team": "dynamo-kyiv-1927", "from": 2009, "to": 2010 },
+      { "team": "fc-alania-vladikavkaz-1921", "from": 2011, "to": 2014 }
+    ],
+    "honours": [
+      { "team": "fc-alania-vladikavkaz-1921", "competition": "Russian Premier League", "season": "1995" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Russian Cup (football)", "season": "2001/02" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Russian Premier League", "season": "2003" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Russian Super Cup", "season": "2004" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Russian Cup (football)", "season": "2004/05" },
+      { "team": "pfc-cska-moscow-1911", "competition": "UEFA Europa League", "season": "2004/05" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Russian Premier League", "season": "2005" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Russian Cup (football)", "season": "2005/06" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Russian Premier League", "season": "2006" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Russian Super Cup", "season": "2006" },
+      { "team": "pfc-cska-moscow-1911", "competition": "Russian Super Cup", "season": "2007" },
+      { "team": "dynamo-kyiv-1927", "competition": "Ukrainian Super Cup", "season": "2009/10" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q319517" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Valery_Gazzaev" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His long-running teams often kept clear structure and strong results, especially CSKA’s sustained domestic dominance from 2003 to 2008.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He adapted well across different jobs, from Russia U21 and the national team to CSKA and Dynamo Kyiv, where his side won the 2009 Ukrainian Super Cup.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He repeatedly trusted youth at Dynamo Moscow, Alania Vladikavkaz and CSKA, and UEFA noted that his CSKA side was youthful even by his standards.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He turned Alania into the first Russian champions outside Moscow or Saint Petersburg in 1995 and later led CSKA to four league titles and the 2005 UEFA Cup.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "Неужели Валерий Газзаев решил изменить своей излюбленной расстановке 3–5–2, о преимуществах которой армейский наставник докладывал на заседании элитных тренеров мира и которую в некоторых матчах не без успеха стала применять российская сборная?",
+        "formationSource": "https://www.sportsdaily.ru/articles/ekspertiza-koni-na-pereprave-14216/",
+        "id": 134,
+        "sources": [
+          { "reference": "Q319517", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Valery_Gazzaev", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three Russian Premier League titles, three Russian Cups, three Russian Super Cups, and the UEFA Cup with CSKA Moscow, establishing a strong domestic and continental record over a long top-division career."
+      },
+      "dnaCode": "VZZ",
+      "id": 11091,
+      "lookPhotoDate": "2007-07-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Valeriy_Gazzaev.jpg"
+    }
+  }
+}

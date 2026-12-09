@@ -1,0 +1,57 @@
+{
+  "name": "Jagiellonia Białystok",
+  "fullName": "Jagiellonia Białystok Spółka Akcyjna",
+  "shortName": "JAG",
+  "country": "POL",
+  "founded": "1920",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "chief", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffcc00",
+        "pattern": "hoops",
+        "patternColour": "#ff0000",
+        "trim": "#ff6d00",
+        "shorts": "#ff0000",
+        "socks": "#ffcc00",
+        "description": "yellow and red hoops, orange trim; red shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#fefce7",
+        "pattern": "plain",
+        "trim": "#fefce7",
+        "shorts": "#fefce7",
+        "socks": "#fefce7",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Polish Cup", "season": "2009/10" },
+    { "competition": "Polish Super Cup", "season": "2010/11" },
+    { "competition": "Ekstraklasa", "season": "2023/24" },
+    { "competition": "Polish Super Cup", "season": "2024/25" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bialistocum Silvae",
+      "cloneShortName": "BLS",
+      "fictionalId": 467,
+      "foundedSource": "https://www.wikidata.org/wiki/Q189170",
+      "id": 715,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Jagiellonia_Bia%C5%82ystok&oldid=1383960158",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Jagiellonia_Bia%C5%82ystok&oldid=1383960158",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bialistocum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

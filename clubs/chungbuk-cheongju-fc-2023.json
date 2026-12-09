@@ -1,0 +1,50 @@
+{
+  "name": "Chungbuk Cheongju FC",
+  "fullName": "Chungbuk Cheongju Football Club",
+  "shortName": "CHU",
+  "country": "KOR",
+  "founded": "2023",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-saltire", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0e1451",
+        "pattern": "plain",
+        "trim": "#0e1451",
+        "shorts": "#0e1451",
+        "socks": "#0e1451",
+        "description": "navy; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cheongium Apium",
+      "cloneShortName": "APM",
+      "fictionalId": 973,
+      "foundedSource": "https://www.wikidata.org/wiki/Q626785",
+      "id": 1810,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chungbuk_Cheongju_FC&oldid=1374868088",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chungbuk_Cheongju_FC&oldid=1374868088",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cheongium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

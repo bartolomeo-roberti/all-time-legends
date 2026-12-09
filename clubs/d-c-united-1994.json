@@ -1,0 +1,67 @@
+{
+  "name": "D.C. United",
+  "shortName": "DCU",
+  "country": "USA",
+  "founded": "1994",
+  "colours": { "primary": "#1b1712", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-fess", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#f30000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ebe2d9",
+        "pattern": "plain",
+        "trim": "#ebe2d9",
+        "shorts": "#ebe2d9",
+        "socks": "#ebe2d9",
+        "description": "cream; cream shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eastern Conference (MLS)", "season": "1996" },
+    { "competition": "MLS Cup", "season": "1996" },
+    { "competition": "U.S. Open Cup", "season": "1996" },
+    { "competition": "Eastern Conference (MLS)", "season": "1997" },
+    { "competition": "MLS Cup", "season": "1997" },
+    { "competition": "Supporters' Shield", "season": "1997" },
+    { "competition": "CONCACAF Champions Cup", "season": "1998" },
+    { "competition": "Copa Interamericana", "season": "1998" },
+    { "competition": "Eastern Conference (MLS)", "season": "1998" },
+    { "competition": "MLS Cup", "season": "1999" },
+    { "competition": "MLS Cup", "season": "2004" },
+    { "competition": "U.S. Open Cup", "season": "2008" },
+    { "competition": "U.S. Open Cup", "season": "2013" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q238593" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vasingtonia Aurea",
+      "cloneShortName": "VSN",
+      "fictionalId": 746,
+      "foundedSource": "https://www.wikidata.org/wiki/Q238593",
+      "id": 1127,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=D.C._United&oldid=1384435751",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=D.C._United&oldid=1384435751",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vasingtonia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

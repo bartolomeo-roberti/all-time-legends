@@ -1,0 +1,50 @@
+{
+  "name": "Llaneros",
+  "fullName": "Club Deportivo Llaneros de Guanare",
+  "shortName": "LLN",
+  "country": "COL",
+  "founded": "2012",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#d2bb7a",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, beige trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#191919",
+        "pattern": "plain",
+        "trim": "#c3a147",
+        "shorts": "#ffffff",
+        "socks": "#100f0f",
+        "description": "black, gold trim; white shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Villavicencium Pluviae",
+      "cloneShortName": "PLU",
+      "fictionalId": 1604,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6661327",
+      "id": 2502,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Llaneros_F.C.&oldid=1382766279",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Llaneros_F.C.&oldid=1382766279",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Villavicencium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

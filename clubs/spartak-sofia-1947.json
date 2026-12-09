@@ -1,0 +1,56 @@
+{
+  "name": "Spartak Sofia",
+  "fullName": "Professional Football Club Spartak Sofia",
+  "shortName": "SPS",
+  "country": "BUL",
+  "founded": "1947",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Bulgarian Cup", "season": "1967/68" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q966310" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Serdica Serpentis",
+      "cloneShortName": "SES",
+      "fictionalId": 797,
+      "foundedSource": "https://www.wikidata.org/wiki/Q966310",
+      "id": 1213,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=FC_Spartak_Sofia&oldid=174697492",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=FC_Spartak_Sofia&oldid=174697492",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Serdica",
+      "latinCitySource": "la-label"
+    }
+  }
+}

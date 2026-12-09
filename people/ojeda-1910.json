@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Ojeda", "given": "Tomás", "family": "Ojeda", "full": "Tomás Ojeda Álvarez" },
+  "born": "1910",
+  "nationality": "CHI",
+  "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1936,
+    "mainClub": "audax-italiano-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 42,
+        "aerialCommand": 42,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CFW known for his dribbling and creativity; a versatile attacker in the 1910s.",
+    "careerSummary": "Emerged at Santiago Wanderers; prolific peak at Colo-Colo (1920s-30s); 4 league titles.",
+    "career": [
+      { "season": "1933", "club": "audax-italiano-1910" },
+      { "season": "1934", "club": "audax-italiano-1910" },
+      { "season": "1936", "club": "audax-italiano-1910" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1930, "to": 1930 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1363740" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "OJE",
+      "id": 5962,
+      "lookPhotoDate": "1930-06-20",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Tom%C3%A1s_Ojeda,_Los_Sports,_1930-06-20_(378).jpg",
+      "player": {
+        "careerSources": ["period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 2, "from": 1930, "goals": 0, "rows": 1, "team": "Chile", "to": 1930 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "audax-italiano-1910", "from": 1933, "to": 1934 },
+          { "club": "audax-italiano-1910", "from": 1936, "to": 1936 }
+        ]
+      }
+    }
+  }
+}

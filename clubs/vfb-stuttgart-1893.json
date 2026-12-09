@@ -1,0 +1,65 @@
+{
+  "name": "VfB Stuttgart",
+  "fullName": "Verein für Bewegungsspiele Stuttgart 1893 e.V.",
+  "shortName": "STT",
+  "country": "GER",
+  "founded": "1893",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Bundesliga", "season": "1983/84" },
+    { "competition": "Bundesliga", "season": "1991/92" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "1992/93" },
+    { "competition": "DFB-Pokal", "season": "1996/97" },
+    { "competition": "UEFA Intertoto Cup", "season": "2000" },
+    { "competition": "UEFA Intertoto Cup", "season": "2002" },
+    { "competition": "Bundesliga", "season": "2006/07" },
+    { "competition": "UEFA Intertoto Cup", "season": "2008" },
+    { "competition": "2. Bundesliga", "season": "2016/17" },
+    { "competition": "DFB-Pokal", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q4512" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Stutgardia Equorum",
+      "cloneShortName": "EQR",
+      "fictionalId": 1069,
+      "foundedSource": "https://www.wikidata.org/wiki/Q4512",
+      "id": 1936,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=VfB_Stuttgart&oldid=1383645356",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=VfB_Stuttgart&oldid=1383645356",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Stutgardia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

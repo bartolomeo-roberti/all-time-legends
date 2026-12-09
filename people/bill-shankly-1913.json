@@ -1,0 +1,68 @@
+{
+  "name": { "known": "Bill Shankly", "given": "Bill", "family": "Shankly" },
+  "born": "1913",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 213,
+    "characteristics": { "discipline": 2, "reading": -1, "developing": 1, "motivating": 2 },
+    "spells": [
+      { "team": "carlisle-united-f-c-1904", "from": 1949, "to": 1951 },
+      { "team": "grimsby-town-f-c-1878", "from": 1951, "to": 1954 },
+      { "teamName": "Workington", "from": 1954, "to": 1955 },
+      { "team": "huddersfield-town-a-f-c-1908", "from": 1956, "to": 1959 },
+      { "team": "liverpool-1892", "from": 1959, "to": 1974 }
+    ],
+    "honours": [
+      { "team": "liverpool-1892", "competition": "Football League Second Division", "season": "1961/62" },
+      { "team": "liverpool-1892", "competition": "Football League First Division", "season": "1963/64" },
+      { "team": "liverpool-1892", "competition": "FA Community Shield", "season": "1964/65" },
+      { "team": "liverpool-1892", "competition": "FA Cup", "season": "1964/65" },
+      { "team": "liverpool-1892", "competition": "FA Community Shield", "season": "1965/66" },
+      { "team": "liverpool-1892", "competition": "Football League First Division", "season": "1965/66" },
+      { "team": "liverpool-1892", "competition": "FA Community Shield", "season": "1966/67" },
+      { "team": "liverpool-1892", "competition": "Football League First Division", "season": "1972/73" },
+      { "team": "liverpool-1892", "competition": "UEFA Europa League", "season": "1972/73" },
+      { "team": "liverpool-1892", "competition": "FA Cup", "season": "1973/74" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q207457" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Bill_Shankly" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "He instilled pride, discipline, loyalty and a relentless work ethic.\" Shankly was a father figure to many of his players, including Tommy Smith, the \"Anfield Iron\", who had lost his own father shortly before he signed as a 15-year-old, while John Toshack, in awe of his manager when meeting him as a 21-year-old, spoke on his impact on his players:",
+            "source": "https://en.wikipedia.org/wiki/Bill_Shankly"
+          },
+          {
+            "kind": "reading",
+            "quote": "He was strong on preparation and tactical clarity, but his teams are remembered more for system and intensity than for a distinctive record of in-game reshaping through substitutions or live adjustments.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He brought through Ian Callaghan, Tommy Smith and Chris Lawler from the Liverpool youth system into long-term first-team regulars and England internationals.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "Paisley's influence at Liverpool was crucial for, as Kelly puts it, Shankly was \"the great motivating force behind Liverpool, but it was Paisley who was the tactician\".",
+            "source": "editor"
+          }
+        ],
+        "id": 42,
+        "sources": [
+          { "reference": "Q207457", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Bill_Shankly", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three First Division titles and a UEFA Cup with Liverpool, transforming the club into a dominant force in English football over a 15-year tenure."
+      },
+      "dnaCode": "BIN",
+      "id": 11042
+    }
+  }
+}

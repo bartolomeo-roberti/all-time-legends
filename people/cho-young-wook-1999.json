@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Cho Young-wook", "given": "Young-wook", "family": "Cho", "full": "Cho Young-wook" },
+  "born": "1999",
+  "nationality": "KOR",
+  "appearance": { "height": 178, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "fc-seoul-1983",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CFW known for rapid acceleration and composed finishing; 2020s South Korea.",
+    "careerSummary": "Emerged at FC Seoul; peak at Gimcheon Sangmu (2020s); emerging South Korean forward.",
+    "career": [
+      { "season": "2018", "club": "fc-seoul-1983", "apps": 30, "goals": 3 },
+      { "season": "2019", "club": "fc-seoul-1983", "apps": 18, "goals": 2 },
+      { "season": "2020", "club": "fc-seoul-1983", "apps": 20, "goals": 3 },
+      { "season": "2021", "club": "fc-seoul-1983", "apps": 36, "goals": 8 },
+      { "season": "2022", "club": "fc-seoul-1983", "apps": 37, "goals": 6 },
+      { "season": "2023", "club": "gimcheon-sangmu-fc-2021", "apps": 28, "goals": 13 },
+      { "season": "2024", "club": "fc-seoul-1983", "apps": 23, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "KOR", "from": 2022, "to": 2022, "caps": 4, "goals": 1 }
+    ],
+    "honours": [
+      { "team": "KOR", "competition": "Asian Youth Games", "season": "2013" },
+      { "team": "KOR", "competition": "Football at the Asian Games", "season": "2022" },
+      { "team": "gimcheon-sangmu-fc-2021", "competition": "K League 2", "season": "2023" },
+      { "team": "fc-seoul-1983", "competition": "K League 1", "season": "2026" }
+    ],
+    "awards": [
+      { "name": "Korean FA Young Player of the Year", "season": "2016" },
+      { "name": "K League Player of the Month", "season": "2021" },
+      { "name": "AFC U-23 Asian Cup top goalscorer", "season": "2022" },
+      { "name": "K League All-Star", "season": "2022" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q47227845" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "YOW",
+      "id": 7221,
+      "lookPhotoDate": "2024-09-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:240914_FC_%EC%84%9C%EC%9A%B8_vs_%EB%8C%80%EC%A0%84_(%EC%A1%B0%EC%98%81%EC%9A%B1).jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 1, "team": "South Korea" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "fc-seoul-1983", "from": 2018 },
+          { "club": "gimcheon-sangmu-fc-2021", "from": 2023, "to": 2024 }
+        ]
+      }
+    }
+  }
+}

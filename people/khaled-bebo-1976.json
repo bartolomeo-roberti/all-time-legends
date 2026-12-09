@@ -1,0 +1,152 @@
+{
+  "name": { "known": "Khaled Bebo", "given": "Khaled", "family": "El-Amin", "full": "Khaled Ali Mohamed El Amin" },
+  "born": "1976",
+  "nationality": "EGY",
+  "appearance": {
+    "height": 182,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2003,
+    "mainClub": "al-ahly-sc-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Striker known for his clinical finishing and ability to exploit defensive gaps in 1990s Egyptian football.",
+    "careerSummary": "Emerged at Al-Merreikh; prolific at Ismaily (1999-2003); faded after UAE move.",
+    "career": [
+      { "season": "1997/98", "club": "ismaily-sc-1924" },
+      { "season": "1998/99", "club": "ismaily-sc-1924" },
+      { "season": "1999/00", "club": "ismaily-sc-1924" },
+      { "season": "2000/01", "club": "al-ahly-sc-1907" },
+      { "season": "2001/02", "club": "al-ahly-sc-1907" },
+      { "season": "2002/03", "club": "al-ahly-sc-1907" },
+      { "season": "2003/04", "club": "al-ahly-sc-1907" },
+      { "season": "2004/05", "club": "al-ahly-sc-1907" },
+      { "season": "2005/06", "club": "al-masry-sc-1920" },
+      { "season": "2006/07", "club": "petrojet-fc-1980" },
+      { "season": "2007/08", "club": "petrojet-fc-1980" }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "from": 1998, "to": 1998 },
+      { "team": "EGY", "from": 1999, "to": 1999 },
+      { "team": "EGY", "from": 2000, "to": 2000 },
+      { "team": "EGY", "from": 2001, "to": 2001 },
+      { "team": "EGY", "from": 2002, "to": 2002 },
+      { "team": "EGY", "from": 2003, "to": 2003 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3814915" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "EEM",
+      "id": 7589,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 19, "from": 1998, "goals": 2, "rows": 6, "team": "Egypt", "to": 2003 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "ismaily-sc-1924", "from": 1997, "to": 2000 },
+          { "club": "al-ahly-sc-1907", "from": 2000, "to": 2005 },
+          { "club": "al-masry-sc-1920", "from": 2005, "to": 2006 },
+          { "club": "petrojet-fc-1980", "from": 2006, "to": 2008 }
+        ]
+      }
+    }
+  }
+}

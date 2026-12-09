@@ -1,0 +1,55 @@
+{
+  "name": "Stal Mielec",
+  "fullName": "Robotniczy Klub Sportowy Stal Mielec",
+  "shortName": "MIE",
+  "country": "POL",
+  "founded": "1939",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000f3",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "UEFA Intertoto Cup", "season": "1971" },
+    { "competition": "Ekstraklasa", "season": "1972/73" },
+    { "competition": "Ekstraklasa", "season": "1975/76" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mielecum Silvarum",
+      "cloneShortName": "MIE",
+      "fictionalId": 39,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1388790",
+      "id": 82,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stal_Mielec&oldid=1384474738",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stal_Mielec&oldid=1384474738",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mielecum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

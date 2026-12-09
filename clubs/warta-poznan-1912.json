@@ -1,0 +1,52 @@
+{
+  "name": "Warta Poznań",
+  "shortName": "POZ",
+  "country": "POL",
+  "founded": "1912",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fbfbfb",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ekstraklasa", "season": "1929" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Posnania Vivida",
+      "cloneShortName": "VIV",
+      "fictionalId": 820,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1198772",
+      "id": 1244,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Warta_Pozna%C5%84&oldid=1375595147",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Warta_Pozna%C5%84&oldid=1375595147",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Posnania",
+      "latinCitySource": "la-label"
+    }
+  }
+}

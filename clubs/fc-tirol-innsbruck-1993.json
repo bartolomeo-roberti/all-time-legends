@@ -1,0 +1,57 @@
+{
+  "name": "FC Tirol Innsbruck",
+  "fullName": "Fußballclub Tirol Innsbruck",
+  "shortName": "INN",
+  "country": "AUT",
+  "founded": "1993",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#137932",
+        "pattern": "plain",
+        "trim": "#d8d8d8",
+        "shorts": "#000000",
+        "socks": "#137932",
+        "description": "green, light grey trim; black shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#d8d8d8",
+        "shorts": "#137932",
+        "socks": "#ff0000",
+        "description": "red, light grey trim; green shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Austrian Football Bundesliga", "season": "1989/90" },
+    { "competition": "Austrian Cup", "season": "1992/93" },
+    { "competition": "Austrian Football Bundesliga", "season": "1999/00" },
+    { "competition": "Austrian Football Bundesliga", "season": "2000/01" },
+    { "competition": "Austrian Football Bundesliga", "season": "2001/02" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pons Aeni Nivium",
+      "cloneShortName": "PBK",
+      "fictionalId": 335,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2387559",
+      "id": 539,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Tirol_Innsbruck&oldid=1373736485",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Tirol_Innsbruck&oldid=1373736485",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pons Aeni",
+      "latinCitySource": "la-label"
+    }
+  }
+}

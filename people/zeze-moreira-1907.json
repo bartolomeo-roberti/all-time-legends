@@ -1,0 +1,89 @@
+{
+  "name": { "known": "Zezé Moreira", "given": "Zezé", "family": "Moreira" },
+  "born": "1907",
+  "nationality": "BRA",
+  "appearance": { "hairStyle": "bald", "beardStyle": "none" },
+  "coach": {
+    "stature": 175,
+    "formation": "4-3-3",
+    "characteristics": { "discipline": 1, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "botafogo-f-r-1904", "from": 1948, "to": 1949 },
+      { "team": "fluminense-1902", "from": 1951, "to": 1954 },
+      { "team": "BRA", "from": 1952, "to": 1952 },
+      { "team": "BRA", "from": 1954, "to": 1955 },
+      { "team": "botafogo-f-r-1904", "from": 1954, "to": 1956 },
+      { "team": "fluminense-1902", "from": 1958, "to": 1962 },
+      { "team": "c-d-palestino-1920", "from": 1963, "to": 1963 },
+      { "team": "nacional-1899", "from": 1964, "to": 1964 },
+      { "team": "vasco-da-gama-1898", "from": 1965, "to": 1966 },
+      { "team": "corinthians-1910", "from": 1966, "to": 1967 },
+      { "team": "nacional-1899", "from": 1968, "to": 1969 },
+      { "team": "sao-paulo-1930", "from": 1970, "to": 1970 },
+      { "team": "belenenses-1919", "from": 1971, "to": 1972 },
+      { "team": "fluminense-1902", "from": 1973, "to": 1973 },
+      { "team": "esporte-clube-bahia-1931", "from": 1975, "to": 1975 },
+      { "team": "cruzeiro-1921", "from": 1975, "to": 1977 },
+      { "team": "esporte-clube-bahia-1931", "from": 1978, "to": 1981 },
+      { "teamName": "Canto do Rio", "from": 1981, "to": 1981 }
+    ],
+    "honours": [
+      { "team": "botafogo-f-r-1904", "competition": "Campeonato Carioca", "season": "1948" },
+      { "team": "fluminense-1902", "competition": "Campeonato Carioca", "season": "1951" },
+      { "team": "fluminense-1902", "competition": "Copa Rio (international tournament)", "season": "1952" },
+      { "team": "BRA", "competition": "Panamerican Championship", "season": "1952" },
+      { "team": "fluminense-1902", "competition": "Campeonato Carioca", "season": "1959" },
+      { "team": "vasco-da-gama-1898", "competition": "Torneio Rio–São Paulo", "season": "1966" },
+      { "team": "nacional-1899", "competition": "Liga AUF Uruguaya", "season": "1969" },
+      { "team": "sao-paulo-1930", "competition": "Campeonato Paulista", "season": "1970" },
+      { "team": "cruzeiro-1921", "competition": "Campeonato Mineiro", "season": "1975" },
+      { "team": "cruzeiro-1921", "competition": "Copa Libertadores", "season": "1976" },
+      { "team": "esporte-clube-bahia-1931", "competition": "Campeonato Baiano", "season": "1978" },
+      { "team": "esporte-clube-bahia-1931", "competition": "Campeonato Baiano", "season": "1979" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2546156" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Zezé_Moreira" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His best-known teams were usually organized and competitive, but the record provided does not show enough evidence of exceptional control or famously rigid dressing-room discipline.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Leading Brazil through the 1954 World Cup and winning 7 of 10 matches in his second spell suggests solid match management, though not the elite in-game adaptability of the very greatest coaches.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His 1954 Brazil squad leaned on younger players rather than veterans, but the record here shows no clear, long-running academy-style breakthrough comparable to the great developer-managers.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won the 1952 Panamerican Championship and took Brazil to a 70% record in his 1954–55 spell, which points to strong squad management rather than all-time elite motivational force.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "Nesse sentido, em seu currículo, se destaca, principalmente, a utilização do esquema 4-3-3.",
+        "formationSource": "https://www.fluminense.com.br/noticia/no-dia-16-de-outubro-de-1907-nascia-zeze-moreira",
+        "id": 113,
+        "sources": [
+          { "reference": "Q2546156", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Zezé_Moreira", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple domestic titles in Brazil and Uruguay, the Copa Libertadores with Cruzeiro, and led Brazil to the Copa América final and World Cup quarter-finals."
+      },
+      "dnaCode": "ZOI",
+      "id": 11079,
+      "lookPhotoDate": "1954-01-16",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Zez%C3%A9_Moreira,_Estadio,_1954-01-16_(557).jpg"
+    }
+  }
+}

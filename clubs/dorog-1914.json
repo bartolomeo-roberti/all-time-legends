@@ -1,0 +1,54 @@
+{
+  "name": "Dorog",
+  "fullName": "Dorogi Football Club",
+  "shortName": "DOR",
+  "country": "HUN",
+  "founded": "1914",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red and black vertical stripes, black trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#4bdded",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#4bdded",
+        "socks": "#4bdded",
+        "description": "sky blue, black trim; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q606773" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dorogum Carbonum",
+      "cloneShortName": "DOR",
+      "fictionalId": 87,
+      "foundedSource": "https://www.wikidata.org/wiki/Q606773",
+      "id": 172,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dorogi_FC&oldid=1382904569",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Dorogi_FC&oldid=1382904569",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dorogum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

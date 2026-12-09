@@ -1,0 +1,36 @@
+{
+  "name": { "known": "Lee Wai Tong", "given": "Lee", "family": "Wai Tong" },
+  "born": "1905",
+  "nationality": "CHN",
+  "appearance": { "hairStyle": "crop", "beardStyle": "moustache" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Fudan University", "from": 1926, "to": 1930 },
+      { "team": "CHN", "from": 1934, "to": 1934 },
+      { "team": "CHN", "from": 1948, "to": 1948 },
+      { "teamName": "Republic of China", "from": 1954, "to": 1960 },
+      { "teamName": "Ming Chuan College (women)", "from": 1966, "to": 1966 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6515454" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Lee_Wai_Tong" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 634,
+        "sources": [
+          { "reference": "Q6515454", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Lee_Wai_Tong", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career with the Republic of China national team, winning the Asian Cup in 1960 and two Asian Games titles, but no top-division club experience."
+      },
+      "dnaCode": "LWT",
+      "id": 11422,
+      "lookPhotoDate": "1950-08-03",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Lee_Wai_Tong.jpg"
+    }
+  }
+}

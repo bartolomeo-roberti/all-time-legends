@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Samuel Aguilar", "given": "Samuel", "family": "Aguilar", "full": "Samuel Aguilar Alvarenga" },
+  "born": "1933",
+  "nationality": "PAR",
+  "appearance": { "height": 188, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1960,
+    "mainClub": "libertad-2018",
+    "categories": {
+      "technical": 7,
+      "physical": 80,
+      "mental": 80,
+      "tactical": 80,
+      "goalkeeping": 175,
+      "intangibles": 80
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 61,
+        "balance": 61,
+        "strength": 80,
+        "stamina": 61,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 80,
+        "leadership": 61,
+        "flair": 23,
+        "determination": 99,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 80,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 118,
+        "vision": 42,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 99,
+        "sweeping": 80,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 80,
+        "versatility": 42,
+        "adaptability": 61,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 99,
+        "ambition": 80,
+        "bigGameTemperament": 99
+      }
+    },
+    "playingStyle": "GK known for acrobatic saves; 1950s Paraguayan shot-stopper.",
+    "careerSummary": "Debuted at Sport Boys; legendary at Alianza Lima (1950s); Peru's 1950s starting GK before abrupt retirement.",
+    "career": [
+      { "season": "1965", "club": "deportivo-pereira-1944" },
+      { "season": "1966", "club": "deportivo-pereira-1944" },
+      { "season": "1967", "club": "deportivo-pereira-1944" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1958, "to": 1958 },
+      { "team": "PAR", "from": 1959, "to": 1959 },
+      { "team": "PAR", "from": 1960, "to": 1960 },
+      { "team": "PAR", "from": 1961, "to": 1961 },
+      { "team": "PAR", "from": 1962, "to": 1962 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q280921" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "UIL",
+      "id": 7146,
+      "player": {
+        "careerSources": ["period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 18, "from": 1958, "goals": 0, "rows": 5, "team": "Paraguay", "to": 1962 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 11, "club": "deportivo-pereira-1944", "from": 1965, "goals": 0, "to": 1967 },
+          { "club": "libertad-2018" },
+          { "club": "olimpia-1902" },
+          { "clubName": "Club Sport Colombia" }
+        ]
+      }
+    }
+  }
+}

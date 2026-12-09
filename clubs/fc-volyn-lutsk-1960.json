@@ -1,0 +1,53 @@
+{
+  "name": "FC Volyn Lutsk",
+  "fullName": "Football Club Volyn Lutsk",
+  "shortName": "VLY",
+  "country": "UKR",
+  "founded": "1960",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#f90000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q837558" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Luceoria Lacustris",
+      "cloneShortName": "LAD",
+      "fictionalId": 691,
+      "foundedSource": "https://www.wikidata.org/wiki/Q837558",
+      "id": 1046,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Volyn_Lutsk&oldid=1368087311",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Volyn_Lutsk&oldid=1368087311",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Luceoria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

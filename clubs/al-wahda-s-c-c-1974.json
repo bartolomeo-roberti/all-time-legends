@@ -1,0 +1,64 @@
+{
+  "name": "Al-Wahda S.C.C.",
+  "fullName": "Al-Wahda Abu Dhabi",
+  "shortName": "ALW",
+  "country": "UAE",
+  "founded": "1974",
+  "colours": { "primary": "#88282e", "secondary": "#2e3d7a" },
+  "crest": { "partition": "plain", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#730c0c",
+        "pattern": "plain",
+        "trim": "#e1c67a",
+        "shorts": "#8e1111",
+        "socks": "#8e1111",
+        "description": "maroon, beige trim; dark red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "UAE Pro League", "season": "2005" },
+    { "competition": "UAE Pro League", "season": "2009/10" },
+    { "competition": "UAE Super Cup", "season": "2011/12" },
+    { "competition": "UAE League Cup", "season": "2015/16" },
+    { "competition": "UAE President's Cup", "season": "2016/17" },
+    { "competition": "UAE League Cup", "season": "2017/18" },
+    { "competition": "UAE Super Cup", "season": "2017/18" },
+    { "competition": "UAE Super Cup", "season": "2018/19" },
+    { "competition": "Egyptian League Cup", "season": "2022" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q283767" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Abu Dhabi Desertorum",
+      "cloneShortName": "DEM",
+      "fictionalId": 1734,
+      "foundedSource": "https://www.wikidata.org/wiki/Q283767",
+      "id": 2669,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Wahda_FC&oldid=1379022408",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Wahda_FC&oldid=1379022408",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Abu Dhabi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

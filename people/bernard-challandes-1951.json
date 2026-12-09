@@ -1,0 +1,52 @@
+{
+  "name": { "known": "Bernard Challandes", "given": "Bernard", "family": "Challandes" },
+  "born": "1951",
+  "nationality": "SUI",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Saint-Imier", "from": 1978, "to": 1982 },
+      { "teamName": "Le Locle", "from": 1982, "to": 1985 },
+      { "team": "fc-la-chaux-de-fonds-1894", "from": 1985, "to": 1987 },
+      { "teamName": "Yverdon Sports", "from": 1987, "to": 1994 },
+      { "team": "young-boys-1898", "from": 1994, "to": 1995 },
+      { "team": "servette-1890", "from": 1995, "to": 1995 },
+      { "teamName": "Switzerland U17", "from": 1996, "to": 2000 },
+      { "teamName": "Switzerland U18", "from": 2000, "to": 2001 },
+      { "teamName": "Switzerland U21", "from": 2001, "to": 2007 },
+      { "team": "zurich-1896", "from": 2007, "to": 2010 },
+      { "team": "fc-sion-1909", "from": 2010, "to": 2011 },
+      { "team": "neuchatel-xamax-fcs-1912", "from": 2011, "to": 2011 },
+      { "teamName": "Thun", "from": 2011, "to": 2012 },
+      { "team": "young-boys-1898", "from": 2013, "to": 2013 },
+      { "team": "ARM", "from": 2014, "to": 2015 },
+      { "team": "fc-basel-1893", "from": 2015, "to": 2017 },
+      { "team": "KVX", "from": 2018, "to": 2021 }
+    ],
+    "honours": [
+      { "team": "zurich-1896", "competition": "Swiss Super League", "season": "2008/09" },
+      { "team": "fc-sion-1909", "competition": "Swiss Cup", "season": "2010/11" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q115973" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Bernard_Challandes" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 195,
+        "sources": [
+          { "reference": "Q115973", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Bernard_Challandes", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career with a Swiss Super League title and a Swiss Cup, but no sustained success at the highest level."
+      },
+      "dnaCode": "BAD",
+      "id": 11129,
+      "lookPhotoDate": "2007",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Bernard_Challandes.jpg"
+    }
+  }
+}

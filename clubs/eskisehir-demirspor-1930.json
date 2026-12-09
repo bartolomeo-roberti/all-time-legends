@@ -1,0 +1,49 @@
+{
+  "name": "Eskişehir Demirspor",
+  "shortName": "ESD",
+  "country": "TUR",
+  "founded": "1930",
+  "colours": { "primary": "#2e3d7a", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-fess", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000080",
+        "socks": "#ffffff",
+        "description": "red; navy shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dorylaeum Argillae",
+      "cloneShortName": "ARG",
+      "fictionalId": 1091,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5398173",
+      "id": 1959,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Eski%C5%9Fehir_Demirspor&oldid=1352651250",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Eski%C5%9Fehir_Demirspor&oldid=1352651250",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dorylaeum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

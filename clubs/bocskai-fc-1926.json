@@ -1,0 +1,56 @@
+{
+  "name": "Bocskai FC",
+  "fullName": "Bocskai Football Club",
+  "shortName": "BOI",
+  "country": "HUN",
+  "founded": "1926",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-fess", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000080",
+        "pattern": "plain",
+        "trim": "#000080",
+        "shorts": "#ffd700",
+        "socks": "#ffd700",
+        "description": "navy; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#333333",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Magyar Kupa", "season": "1929/30" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q522901" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Debrecinum Nitrosum",
+      "cloneShortName": "NIT",
+      "fictionalId": 913,
+      "foundedSource": "https://www.wikidata.org/wiki/Q522901",
+      "id": 1721,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bocskai_FC&oldid=1382956202",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bocskai_FC&oldid=1382956202",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Debrecinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

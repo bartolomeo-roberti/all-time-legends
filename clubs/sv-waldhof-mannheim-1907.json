@@ -1,0 +1,50 @@
+{
+  "name": "SV Waldhof Mannheim",
+  "shortName": "SVW",
+  "country": "GER",
+  "founded": "1907",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and blue vertical stripes, blue trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Manhemium Palatinum",
+      "cloneShortName": "PAL",
+      "fictionalId": 406,
+      "foundedSource": "https://www.wikidata.org/wiki/Q170134",
+      "id": 636,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Waldhof_Mannheim&oldid=1383336155",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Waldhof_Mannheim&oldid=1383336155",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Manhemium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

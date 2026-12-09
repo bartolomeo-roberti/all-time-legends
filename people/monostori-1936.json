@@ -1,0 +1,156 @@
+{
+  "name": { "known": "Monostori", "given": "Tivadar", "family": "Monostori", "full": "Tivadar Monostori" },
+  "born": "1936",
+  "nationality": "HUN",
+  "appearance": { "height": 179, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1960,
+    "mainClub": "dorog-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Forward known for his speed and clinical finishing; a key figure in Hungary's attacking prowess during the 1930s.",
+    "careerSummary": "Emerged at Salgótarjáni BTC; peak at Vasas SC (1950s); Hungarian league top scorer (1954).",
+    "career": [
+      { "season": "1954", "club": "dorog-1914" },
+      { "season": "1955", "club": "dorog-1914" },
+      { "season": "1956", "club": "dorog-1914" },
+      { "season": "1957/58", "club": "dorog-1914" },
+      { "season": "1958/59", "club": "dorog-1914" },
+      { "season": "1959/60", "club": "dorog-1914" },
+      { "season": "1960/61", "club": "dorog-1914" },
+      { "season": "1961/62", "club": "dorog-1914" },
+      { "season": "1962/63", "club": "dorog-1914" },
+      { "season": "1963", "club": "dorog-1914" },
+      { "season": "1964", "club": "dorog-1914" },
+      { "season": "1965", "club": "dorog-1914" },
+      { "season": "1966", "club": "dorog-1914" },
+      { "season": "1967", "club": "dorog-1914" },
+      { "season": "1968", "club": "tatabanyai-sc-1910" },
+      { "season": "1969", "club": "tatabanyai-sc-1910" },
+      { "season": "1970/71", "club": "tatabanyai-sc-1910" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1958, "to": 1958 },
+      { "team": "HUN", "from": 1959, "to": 1959 },
+      { "team": "HUN", "from": 1960, "to": 1960 },
+      { "team": "HUN", "from": 1961, "to": 1961 },
+      { "team": "HUN", "from": 1962, "to": 1962 },
+      { "team": "HUN", "from": 1963, "to": 1963 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q839211" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TVM",
+      "id": 6803,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 9, "from": 1958, "goals": 4, "rows": 6, "team": "Hungary", "to": 1963 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 243, "club": "dorog-1914", "from": 1954, "goals": 94, "to": 1967 },
+          { "apps": 51, "club": "tatabanyai-sc-1910", "from": 1968, "goals": 11, "to": 1971 }
+        ]
+      }
+    }
+  }
+}

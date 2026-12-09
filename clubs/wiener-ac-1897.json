@@ -1,0 +1,53 @@
+{
+  "name": "Wiener AC",
+  "fullName": "Wiener Athletiksport Club",
+  "shortName": "WAC",
+  "country": "AUT",
+  "founded": "1897",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q581990" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vindobona Pannoniae",
+      "cloneShortName": "VAJ",
+      "fictionalId": 783,
+      "foundedSource": "https://www.wikidata.org/wiki/Q581990",
+      "id": 1185,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wiener_AC&oldid=1372097493",
+          "sourceRead": "2026-11-24"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wiener_AC&oldid=1372097493",
+          "sourceRead": "2026-11-24"
+        }
+      },
+      "latinCity": "Vindobona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

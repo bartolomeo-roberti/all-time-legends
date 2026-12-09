@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Zoltán Opata", "given": "Zoltán", "family": "Opata" },
+  "born": "1900",
+  "nationality": "HUN",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "HUN", "from": 1936, "to": 1936 },
+      { "teamName": "HAŠK", "from": 1937, "to": 1938 },
+      { "teamName": "Kolozsvári AC", "from": 1941, "to": 1945 },
+      { "teamName": "ITA Arad", "from": 1946, "to": 1947 },
+      { "team": "ferencvarosi-tc-1899", "from": 1947, "to": 1947 },
+      { "teamName": "Újpest FC", "from": 1950, "to": 1951 },
+      { "teamName": "Csepel SC", "from": 1951, "to": 1951 },
+      { "team": "gornik-zabrze-1948", "from": 1957, "to": 1958 },
+      { "team": "cfr-cluj-1907" }
+    ],
+    "honours": [
+      { "team": "gornik-zabrze-1948", "competition": "Ekstraklasa", "season": "1957" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q219004" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Zoltán_Opata" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 324,
+        "sources": [
+          { "reference": "Q219004", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Zoltán_Opata", "type": "wikipedia" }
+        ],
+        "starsReason": "Won league titles in Yugoslavia, Romania, and Poland, demonstrating success across multiple countries, but with limited top-division longevity and no major international tournament involvement."
+      },
+      "dnaCode": "ZOP",
+      "id": 11212
+    }
+  }
+}

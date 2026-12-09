@@ -1,0 +1,50 @@
+{
+  "name": "Lisleby FK",
+  "shortName": "LIS",
+  "country": "NOR",
+  "founded": "1920",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-fess", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#006600",
+        "pattern": "stripes",
+        "patternColour": "#ffff00",
+        "trim": "#006600",
+        "shorts": "#006600",
+        "socks": "#ffff00",
+        "description": "dark green and yellow vertical stripes; dark green shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#006600",
+        "pattern": "plain",
+        "trim": "#006600",
+        "shorts": "#006600",
+        "socks": "#006600",
+        "description": "dark green; dark green shorts, dark green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Fridericopolis Regalis",
+      "cloneShortName": "FRD",
+      "fictionalId": 1098,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1798298",
+      "id": 1966,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lisleby_FK&oldid=1330090450",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lisleby_FK&oldid=1330090450",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Fridericopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

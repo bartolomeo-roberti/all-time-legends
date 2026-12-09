@@ -1,0 +1,53 @@
+{
+  "name": "Club Sportivo Desamparados",
+  "shortName": "DES",
+  "country": "ARG",
+  "founded": "1919",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green and white vertical stripes, white trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffad5b",
+        "pattern": "plain",
+        "trim": "#ff8100",
+        "shorts": "#ff7f00",
+        "socks": "#ff7f00",
+        "description": "gold, orange trim; orange shorts, orange socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Torneo Argentino A", "season": "2006" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctus Ioannes Montium",
+      "cloneShortName": "SAI",
+      "fictionalId": 1278,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2638852",
+      "id": 2155,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sportivo_Desamparados&oldid=1345203749",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sportivo_Desamparados&oldid=1345203749",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctus Ioannes",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Yeni Malatyaspor",
+  "shortName": "YEM",
+  "country": "TUR",
+  "founded": "1986",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q303121" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Melitene Armena",
+      "cloneShortName": "ARA",
+      "fictionalId": 1682,
+      "foundedSource": "https://www.wikidata.org/wiki/Q303121",
+      "id": 2583,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Yeni_Malatyaspor&oldid=1371221714",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Yeni_Malatyaspor&oldid=1371221714",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Melitene",
+      "latinCitySource": "la-label"
+    }
+  }
+}

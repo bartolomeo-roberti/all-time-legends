@@ -1,0 +1,55 @@
+{
+  "name": "CSM Reșița",
+  "fullName": "Club Sportiv Municipal Reșița",
+  "shortName": "CSM",
+  "country": "ROU",
+  "founded": "1926",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red and black vertical stripes, white trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffdd00",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffdd00",
+        "socks": "#ffdd00",
+        "description": "yellow, white trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1996/97" },
+    { "competition": "Liga III", "season": "2004/05" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Resita Ignium",
+      "cloneShortName": "REA",
+      "fictionalId": 669,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1024397",
+      "id": 1016,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CSM_Re%C8%99i%C8%9Ba&oldid=1381206513",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CSM_Re%C8%99i%C8%9Ba&oldid=1381206513",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Resita",
+      "latinCitySource": "latinized"
+    }
+  }
+}

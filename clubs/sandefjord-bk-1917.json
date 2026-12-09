@@ -1,0 +1,50 @@
+{
+  "name": "Sandefjord BK",
+  "fullName": "Sandefjord Fotball",
+  "shortName": "SRD",
+  "country": "NOR",
+  "founded": "1917",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffde00",
+        "pattern": "plain",
+        "trim": "#ffde00",
+        "shorts": "#000000",
+        "socks": "#ffde00",
+        "description": "yellow; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ff3300",
+        "pattern": "plain",
+        "trim": "#ff3300",
+        "shorts": "#000000",
+        "socks": "#ff3300",
+        "description": "red; black shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sandefiordum Cetorum",
+      "cloneShortName": "CTR",
+      "fictionalId": 1008,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2053643",
+      "id": 1864,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sandefjord_BK&oldid=1285740934",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sandefjord_BK&oldid=1285740934",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sandefiordum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

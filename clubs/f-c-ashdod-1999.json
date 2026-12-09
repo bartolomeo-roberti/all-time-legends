@@ -1,0 +1,57 @@
+{
+  "name": "F.C. Ashdod",
+  "fullName": "Football Club Ashdod",
+  "shortName": "SHD",
+  "country": "ISR",
+  "founded": "1999",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "chief", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fbfbfb",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Lithuanian Football Cup", "season": "2019" },
+    { "competition": "Toplyga", "season": "2019" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1138191" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Azotus Salina",
+      "cloneShortName": "AZO",
+      "fictionalId": 885,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1138191",
+      "id": 1662,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Ashdod&oldid=1378870384",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Ashdod&oldid=1378870384",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Azotus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

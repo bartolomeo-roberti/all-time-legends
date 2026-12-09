@@ -1,0 +1,52 @@
+{
+  "name": "AFC Wimbledon",
+  "shortName": "WDN",
+  "country": "ENG",
+  "founded": "2002",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-saltire", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffe200",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, yellow trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#c40233",
+        "pattern": "plain",
+        "trim": "#ffe200",
+        "shorts": "#c40233",
+        "socks": "#c40233",
+        "description": "dark red, yellow trim; dark red shorts, dark red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FA Cup", "season": "1987/88" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Navigatorum",
+      "cloneShortName": "LON",
+      "fictionalId": 832,
+      "foundedSource": "https://www.wikidata.org/wiki/Q48851",
+      "id": 1261,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AFC_Wimbledon&oldid=1382371508",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AFC_Wimbledon&oldid=1382371508",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

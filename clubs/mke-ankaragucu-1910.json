@@ -1,0 +1,56 @@
+{
+  "name": "MKE Ankaragücü",
+  "shortName": "MKE",
+  "country": "TUR",
+  "founded": "1910",
+  "colours": { "primary": "#ecc42a", "secondary": "#2e3d7a" },
+  "crest": { "partition": "bordure", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#040d42",
+        "pattern": "plain",
+        "trim": "#040d42",
+        "shorts": "#040d42",
+        "socks": "#040d42",
+        "description": "navy; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#efdd00",
+        "pattern": "plain",
+        "trim": "#efdd00",
+        "shorts": "#efdd00",
+        "socks": "#efdd00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "TFF 2. Lig", "season": "2016/17" },
+    { "competition": "TFF 1. Lig", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q492826" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ancyra Militaris",
+      "cloneShortName": "ANC",
+      "fictionalId": 498,
+      "foundedSource": "https://www.wikidata.org/wiki/Q492826",
+      "id": 757,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MKE_Ankarag%C3%BCc%C3%BC&oldid=1379011593",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MKE_Ankarag%C3%BCc%C3%BC&oldid=1379011593",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ancyra",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "FC Akhmat Grozny",
+  "fullName": "Football Club Akhmat Grozny",
+  "shortName": "AKH",
+  "country": "RUS",
+  "founded": "1946",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00782f",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#006c2c",
+        "shorts": "#00782f",
+        "socks": "#00782f",
+        "description": "green and white vertical stripes, dark green trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#f9f9f9",
+        "pattern": "plain",
+        "trim": "#0051c3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Russian Cup (football)", "season": "2003/04" },
+    { "competition": "Russian First League", "season": "2004" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q240444" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Severa Fortis",
+      "cloneShortName": "SEV",
+      "fictionalId": 437,
+      "foundedSource": "https://www.wikidata.org/wiki/Q240444",
+      "id": 675,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Akhmat_Grozny&oldid=1384296861",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Akhmat_Grozny&oldid=1384296861",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Severa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

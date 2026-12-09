@@ -1,0 +1,50 @@
+{
+  "name": "Liberty Professionals F.C.",
+  "fullName": "Liberty Professionals Football Club",
+  "shortName": "LPF",
+  "country": "GHA",
+  "founded": "1996",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "blue, white trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "white; white shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Accara Magna Opulenta",
+      "cloneShortName": "OTA",
+      "fictionalId": 664,
+      "foundedSource": "https://www.wikidata.org/wiki/Q603633",
+      "id": 1008,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Liberty_Professionals_F.C.&oldid=1368869106",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Liberty_Professionals_F.C.&oldid=1368869106",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Accara Magna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

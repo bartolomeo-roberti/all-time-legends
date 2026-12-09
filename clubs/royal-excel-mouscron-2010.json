@@ -1,0 +1,53 @@
+{
+  "name": "Royal Excel Mouscron",
+  "shortName": "REM",
+  "country": "BEL",
+  "founded": "2010",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#fd777a",
+        "trim": "#fc0a10",
+        "shorts": "#fc0a10",
+        "socks": "#fc0a10",
+        "description": "white and pink vertical stripes, red trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#202020",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2195773" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Musera Textrina",
+      "cloneShortName": "TNA",
+      "fictionalId": 1553,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2195773",
+      "id": 2451,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Royal_Excel_Mouscron&oldid=1362035183",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Royal_Excel_Mouscron&oldid=1362035183",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Musera",
+      "latinCitySource": "la-label"
+    }
+  }
+}

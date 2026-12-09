@@ -1,0 +1,50 @@
+{
+  "name": "Ironi Kiryat Shmona",
+  "fullName": "Hapoel Ironi Kiryat Shmona FC",
+  "shortName": "KIR",
+  "country": "ISR",
+  "founded": "2000",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ciriatshmona Fulguris",
+      "cloneShortName": "CIR",
+      "fictionalId": 975,
+      "foundedSource": "https://www.wikidata.org/wiki/Q907321",
+      "id": 1813,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hapoel_Ironi_Kiryat_Shmona_F.C.&oldid=1379074053",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hapoel_Ironi_Kiryat_Shmona_F.C.&oldid=1379074053",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ciriatshmona",
+      "latinCitySource": "latinized"
+    }
+  }
+}

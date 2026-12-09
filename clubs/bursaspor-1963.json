@@ -1,0 +1,59 @@
+{
+  "name": "Bursaspor",
+  "shortName": "BAD",
+  "country": "TUR",
+  "founded": "1963",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#006e00",
+        "trim": "#fbfbfb",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and dark green vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fbfbfb",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Prime Minister's Cup (Turkey)", "season": "1992" },
+    { "competition": "Süper Lig", "season": "2009/10" },
+    { "competition": "Turkish Cup", "season": "2017/18" },
+    { "competition": "Turkish Super Cup", "season": "2018/19" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q203573" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Prusa Serica",
+      "cloneShortName": "SRC",
+      "fictionalId": 569,
+      "foundedSource": "https://www.wikidata.org/wiki/Q203573",
+      "id": 864,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bursaspor&oldid=1384584936",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bursaspor&oldid=1384584936",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Prusa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

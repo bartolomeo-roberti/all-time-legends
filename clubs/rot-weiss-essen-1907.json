@@ -1,0 +1,56 @@
+{
+  "name": "Rot-Weiss Essen",
+  "shortName": "RWE",
+  "country": "GER",
+  "founded": "1907",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f1ebdb",
+        "pattern": "plain",
+        "trim": "#d80000",
+        "shorts": "#d80000",
+        "socks": "#f1ebdb",
+        "description": "cream, red trim; red shorts, cream socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "DFB-Pokal", "season": "1952/53" },
+    { "competition": "List of German football champions", "season": "1954/55" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q155218" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Assindia Carbonis",
+      "cloneShortName": "CAR",
+      "fictionalId": 11,
+      "foundedSource": "https://www.wikidata.org/wiki/Q155218",
+      "id": 26,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rot-Weiss_Essen&oldid=1383335147",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rot-Weiss_Essen&oldid=1383335147",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Assindia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

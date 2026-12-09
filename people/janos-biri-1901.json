@@ -1,0 +1,51 @@
+{
+  "name": { "known": "János Biri", "given": "János", "family": "Biri" },
+  "born": "1901",
+  "nationality": "HUN",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "porto-1893", "from": 1935, "to": 1936 },
+      { "team": "porto-1893", "from": 1937, "to": 1939 },
+      { "team": "s-l-benfica-1904", "from": 1939, "to": 1947 },
+      { "teamName": "Estoril Praia", "from": 1947, "to": 1949 },
+      { "team": "vitoria-s-c-1922", "from": 1949, "to": 1951 },
+      { "team": "atletico-clube-de-portugal-1942", "from": 1951, "to": 1952 },
+      { "teamName": "Setúbal", "from": 1952, "to": 1955 },
+      { "teamName": "Oriental", "from": 1955, "to": 1956 },
+      { "teamName": "Fabril Barreiro", "from": 1956, "to": 1957 },
+      { "teamName": "Oriental", "from": 1957, "to": 1958 },
+      { "teamName": "Lusitânia", "from": 1958, "to": 1958 },
+      { "teamName": "Académica", "from": 1958, "to": 1959 },
+      { "teamName": "Lusitano Évora", "from": 1959, "to": 1960 },
+      { "teamName": "Setúbal", "from": 1960, "to": 1961 },
+      { "teamName": "Lusitano Évora", "from": 1965, "to": 1966 }
+    ],
+    "honours": [
+      { "team": "s-l-benfica-1904", "competition": "Taça de Portugal", "season": "1939/40" },
+      { "team": "s-l-benfica-1904", "competition": "Primeira Liga", "season": "1941/42" },
+      { "team": "s-l-benfica-1904", "competition": "Primeira Liga", "season": "1942/43" },
+      { "team": "s-l-benfica-1904", "competition": "Taça de Portugal", "season": "1942/43" },
+      { "team": "s-l-benfica-1904", "competition": "Taça de Portugal", "season": "1943/44" },
+      { "team": "s-l-benfica-1904", "competition": "Primeira Liga", "season": "1944/45" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q803941" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/János_Biri" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 707,
+        "sources": [
+          { "reference": "Q803941", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/János_Biri", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple Primeira Liga titles and Taça de Portugal wins at Benfica."
+      },
+      "dnaCode": "NJS",
+      "id": 11474
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Pyongyang FC",
+  "shortName": "PYO",
+  "country": "PRK",
+  "founded": "1956",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0f2a9d",
+        "pattern": "plain",
+        "trim": "#ff0707",
+        "shorts": "#0f2a9d",
+        "socks": "#ff0707",
+        "description": "royal blue, red trim; royal blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0707",
+        "shorts": "#18309b",
+        "socks": "#ff0707",
+        "description": "white, red trim; royal blue shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q700455" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pyeongyang Silentii",
+      "cloneShortName": "PYE",
+      "fictionalId": 1157,
+      "foundedSource": "https://www.wikidata.org/wiki/Q700455",
+      "id": 2029,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pyongyang_Sports_Club&oldid=1384594554",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pyongyang_Sports_Club&oldid=1384594554",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts"]
+        }
+      },
+      "latinCity": "Pyeongyang",
+      "latinCitySource": "la-label"
+    }
+  }
+}

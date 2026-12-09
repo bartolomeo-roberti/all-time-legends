@@ -1,0 +1,50 @@
+{
+  "name": "Portland Thorns FC",
+  "fullName": "Portland Thorns Football Club",
+  "shortName": "THO",
+  "country": "USA",
+  "founded": "2012",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffbf",
+        "pattern": "plain",
+        "trim": "#ff937f",
+        "shorts": "#ee4935",
+        "socks": "#ff937f",
+        "description": "cream, pink trim; orange shorts, pink socks"
+      },
+      "away": {
+        "shirt": "#111111",
+        "pattern": "plain",
+        "trim": "#ff0a00",
+        "shorts": "#111111",
+        "socks": "#111111",
+        "description": "black, red trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Portlandia Silvae",
+      "cloneShortName": "PAJ",
+      "fictionalId": 1529,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1446672",
+      "id": 2427,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Portland_Thorns_FC&oldid=1384568233",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Portland_Thorns_FC&oldid=1384568233",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Portlandia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

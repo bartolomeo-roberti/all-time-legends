@@ -1,0 +1,34 @@
+{
+  "name": { "known": "Slavko Luštica", "given": "Slavko", "family": "Luštica" },
+  "born": "1923",
+  "nationality": "CRO",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "hajduk-split-1911", "from": 1969, "to": 1972 },
+      { "team": "nk-olimpija-ljubljana-1911", "from": 1973, "to": 1976 },
+      { "team": "YUG", "from": 1978, "to": 1978 }
+    ],
+    "honours": [
+      { "team": "hajduk-split-1911", "competition": "Yugoslav First League", "season": "1970/71" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3512811" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Slavko_Luštica" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 460,
+        "sources": [
+          { "reference": "Q3512811", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Slavko_Luštica", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with Hajduk Split and Olimpija Ljubljana, including a Yugoslav Championship title in 1970/71."
+      },
+      "dnaCode": "USI",
+      "id": 11302
+    }
+  }
+}

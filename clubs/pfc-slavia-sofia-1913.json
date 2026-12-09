@@ -1,0 +1,63 @@
+{
+  "name": "PFC Slavia Sofia",
+  "fullName": "Professional Football Club Slavia Sofia",
+  "shortName": "SLS",
+  "country": "BUL",
+  "founded": "1913",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#b92424",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark red, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Bulgarian Cup", "season": "1962/63" },
+    { "competition": "Bulgarian Cup", "season": "1963/64" },
+    { "competition": "Bulgarian Cup", "season": "1975" },
+    { "competition": "Bulgarian Cup", "season": "1980" },
+    { "competition": "Balkans Cup", "season": "1986" },
+    { "competition": "Balkans Cup", "season": "1988" },
+    { "competition": "Bulgarian Cup", "season": "1995/96" },
+    { "competition": "First Professional Football League (Bulgaria)", "season": "1995/96" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q643434" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Serdica Serica",
+      "cloneShortName": "SRD",
+      "fictionalId": 642,
+      "foundedSource": "https://www.wikidata.org/wiki/Q643434",
+      "id": 978,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Slavia_Sofia&oldid=1378442082",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Slavia_Sofia&oldid=1378442082",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Serdica",
+      "latinCitySource": "la-label"
+    }
+  }
+}

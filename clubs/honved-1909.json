@@ -1,0 +1,74 @@
+{
+  "name": "Honvéd",
+  "fullName": "Budapest Honvéd Football Club",
+  "shortName": "HON",
+  "country": "HUN",
+  "founded": "1909",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f0f0f0",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Nemzeti Bajnokság I", "season": "1950" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1952" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1954" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1955" },
+    { "competition": "Mitropa Cup", "season": "1959" },
+    { "competition": "Magyar Kupa", "season": "1964" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1983/84" },
+    { "competition": "Magyar Kupa", "season": "1984/85" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1984/85" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1985/86" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1986" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1988" },
+    { "competition": "Magyar Kupa", "season": "1989" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1989" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1991" },
+    { "competition": "Nemzeti Bajnokság I", "season": "2016/17" },
+    { "competition": "Magyar Kupa", "season": "2019/20" },
+    { "competition": "Magyar Kupa", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q275612" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Budapestinum Pannonicum",
+      "cloneShortName": "BAV",
+      "fictionalId": 77,
+      "foundedSource": "https://www.wikidata.org/wiki/Q275612",
+      "id": 153,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kispest-Honv%C3%A9d_FC&oldid=1380620395",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kispest-Honv%C3%A9d_FC&oldid=1380620395",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Budapestinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

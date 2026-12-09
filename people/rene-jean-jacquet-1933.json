@@ -1,0 +1,132 @@
+{
+  "name": { "known": "René-Jean Jacquet", "given": "René-Jean", "family": "Jacquet", "full": "René-Jean Jacquet" },
+  "born": "1933",
+  "nationality": "FRA",
+  "appearance": { "height": 169, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1960,
+    "mainClub": "reims-1931",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 175,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 80,
+        "sweeping": 61,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Reliable goalkeeper known for his shot-stopping and consistency; a respected figure in French football during the 1950s.",
+    "careerSummary": "Emerged in France; dependable goalkeeper at Reims (1950s-60s); title-winning era.",
+    "career": [
+      { "season": "1954/55", "club": "bordeaux-1881" },
+      { "season": "1955/56", "club": "reims-1931", "apps": 14, "goals": 0 },
+      { "season": "1956/57", "club": "reims-1931", "apps": 34, "goals": 0 },
+      { "season": "1957/58", "club": "reims-1931", "apps": 2, "goals": 0 },
+      { "season": "1958/59", "club": "reims-1931", "apps": 10, "goals": 0 },
+      { "season": "1959/60", "club": "reims-1931", "apps": 6, "goals": 0 },
+      { "season": "1960/61", "club": "reims-1931", "apps": 11, "goals": 0 },
+      { "season": "1961/62", "club": "lille-osc-1944" }
+    ],
+    "honours": [
+      { "team": "reims-1931", "competition": "Ligue 1", "season": "1959/60" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q660551" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JQT",
+      "id": 9688,
+      "player": {
+        "careerSources": ["period", "sonar", "sonar", "sonar", "sonar", "sonar", "sonar", "period"],
+        "confidence": "low",
+        "palmares": [
+          { "competition": "Ligue 1", "count": 1 }
+        ],
+        "stays": [
+          { "club": "bordeaux-1881", "from": 1954, "to": 1955 },
+          { "apps": 76, "club": "reims-1931", "from": 1955, "goals": 0, "to": 1961 },
+          { "club": "lille-osc-1944", "from": 1961, "to": 1962 }
+        ]
+      }
+    }
+  }
+}

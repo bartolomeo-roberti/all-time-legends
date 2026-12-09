@@ -1,0 +1,58 @@
+{
+  "name": "Luton Town F.C.",
+  "fullName": "Luton Town Football Club",
+  "shortName": "LUT",
+  "country": "ENG",
+  "founded": "1885",
+  "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff4000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000421",
+        "socks": "#ffffff",
+        "description": "orange, white trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#e5e5e5",
+        "pattern": "plain",
+        "trim": "#00051d",
+        "shorts": "#ffffff",
+        "socks": "#2d2d2d",
+        "description": "cream, black trim; white shorts, dark grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL Cup", "season": "1987/88" },
+    { "competition": "League of Ireland First Division", "season": "2002/03" },
+    { "competition": "EFL League One", "season": "2004/05" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18520" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lutonia Textoria",
+      "cloneShortName": "LUT",
+      "fictionalId": 1331,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18520",
+      "id": 2208,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Luton_Town_F.C.&oldid=1384274906",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Luton_Town_F.C.&oldid=1384274906",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lutonia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

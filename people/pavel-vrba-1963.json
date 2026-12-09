@@ -1,0 +1,56 @@
+{
+  "name": { "known": "Pavel Vrba", "given": "Pavel", "family": "Vrba" },
+  "born": "1963",
+  "nationality": "CZE",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "FK Přerov", "from": 1994, "to": 1996 },
+      { "team": "fc-banik-ostrava-1922", "from": 2003, "to": 2003 },
+      { "teamName": "Púchov", "from": 2004, "to": 2006 },
+      { "teamName": "Žilina", "from": 2006, "to": 2008 },
+      { "team": "viktoria-plzen-1911", "from": 2008, "to": 2013 },
+      { "team": "CZE", "from": 2014, "to": 2016 },
+      { "teamName": "Anzhi Makhachkala", "from": 2016, "to": 2016 },
+      { "team": "viktoria-plzen-1911", "from": 2017, "to": 2019 },
+      { "team": "pfc-ludogorets-1945-2001", "from": 2019, "to": 2020 },
+      { "team": "ac-sparta-prague-1893", "from": 2021, "to": 2022 },
+      { "team": "fc-banik-ostrava-1922", "from": 2022, "to": 2022 },
+      { "teamName": "Zlín", "from": 2022, "to": 2023 },
+      { "teamName": "Líšeň", "from": 2024, "to": 2025 }
+    ],
+    "honours": [
+      { "team": "viktoria-plzen-1911", "competition": "Czech Cup", "season": "2009/10" },
+      { "team": "viktoria-plzen-1911", "competition": "Czech First League", "season": "2010/11" },
+      { "team": "viktoria-plzen-1911", "competition": "Czech Supercup", "season": "2011/12" },
+      { "team": "viktoria-plzen-1911", "competition": "Czech First League", "season": "2012/13" },
+      { "team": "viktoria-plzen-1911", "competition": "Czech First League", "season": "2017/18" },
+      {
+        "team": "pfc-ludogorets-1945-2001",
+        "competition": "First Professional Football League (Bulgaria)",
+        "season": "2019/20"
+      }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q929118" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Pavel_Vrba" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 733,
+        "sources": [
+          { "reference": "Q929118", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Pavel_Vrba", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles in the Czech Republic and Slovakia, and a Bulgarian league title with Ludogorets Razgrad."
+      },
+      "dnaCode": "PVB",
+      "id": 11494,
+      "lookPhotoDate": "2013-06-26",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Pavel_Vrba_04.jpg"
+    }
+  }
+}

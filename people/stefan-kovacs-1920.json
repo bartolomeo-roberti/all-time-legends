@@ -1,0 +1,78 @@
+{
+  "name": { "known": "Ștefan Kovács", "given": "Ștefan", "family": "Kovács" },
+  "born": "1920",
+  "nationality": "ROU",
+  "coach": {
+    "stature": 213,
+    "characteristics": { "discipline": -2, "reading": 2, "developing": 1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Universitatea Cluj", "from": 1952, "to": 1953 },
+      { "teamName": "Universitatea Cluj", "from": 1954, "to": 1955 },
+      { "teamName": "Universitatea Cluj", "from": 1956, "to": 1956 },
+      { "teamName": "Universitatea Cluj", "from": 1957, "to": 1958 },
+      { "teamName": "Dermata Cluj", "from": 1959, "to": 1960 },
+      { "team": "cfr-cluj-1907", "from": 1960, "to": 1962 },
+      { "team": "fcsb-1947", "from": 1967, "to": 1970 },
+      { "teamName": "Steaua București", "from": 1967, "to": 1970 },
+      { "team": "afc-ajax-1900", "from": 1971, "to": 1973 },
+      { "team": "FRA", "from": 1973, "to": 1975 },
+      { "team": "ROU", "from": 1976, "to": 1979 },
+      { "team": "ROU", "from": 1980, "to": 1980 },
+      { "team": "panathinaikos-f-c-1908", "from": 1981, "to": 1983 },
+      { "team": "monaco-1924", "from": 1986, "to": 1987 }
+    ],
+    "honours": [
+      { "team": "fcsb-1947", "competition": "Liga I", "season": "1967/68" },
+      { "team": "fcsb-1947", "competition": "Cupa României", "season": "1968/69" },
+      { "team": "fcsb-1947", "competition": "Cupa României", "season": "1969/70" },
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "1971/72" },
+      { "team": "afc-ajax-1900", "competition": "KNVB Cup", "season": "1971/72" },
+      { "team": "afc-ajax-1900", "competition": "UEFA Champions League", "season": "1971/72" },
+      { "team": "afc-ajax-1900", "competition": "Intercontinental Cup (1960–2004)", "season": "1972" },
+      { "team": "afc-ajax-1900", "competition": "Eredivisie", "season": "1972/73" },
+      { "team": "afc-ajax-1900", "competition": "UEFA Champions League", "season": "1972/73" },
+      { "team": "afc-ajax-1900", "competition": "UEFA Super Cup", "season": "1972/73" },
+      { "team": "panathinaikos-f-c-1908", "competition": "Greek Football Cup", "season": "1981/82" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q397125" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Ștefan_Kovács" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "During his spell at Ajax he was known for promoting a more relaxed environment in the team, Johan Cruyff saying:\"Ștefan Kovács was a very pleasant coach, but much less strict than Michels when it came to discipline.",
+            "source": "https://en.wikipedia.org/wiki/%C8%98tefan_Kov%C3%A1cs"
+          },
+          {
+            "kind": "reading",
+            "quote": "He succeeded Rinus Michels as the head of Ajax in 1971, continuing and expanding on his \"total football\" philosophy.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "In this position he raised the young generations of French talents, giving debuts to 33 players, including Dominique Rocheteau, Bernard Lacombe and Alain Giresse.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Ajax to two European Cup titles in 1972 and 1973, showing the ability to lift elite squads to the very top.",
+            "source": "editor"
+          }
+        ],
+        "id": 67,
+        "sources": [
+          { "reference": "Q397125", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Ștefan_Kovács", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two European Cups with Ajax, along with multiple league titles and domestic cups in Romania and the Netherlands, establishing a strong legacy in top-tier European football."
+      },
+      "dnaCode": "SSS",
+      "id": 11054
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Aberdeen",
+  "fullName": "Aberdeen Football Club",
+  "shortName": "ABE",
+  "country": "SCO",
+  "founded": "1903",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "plain",
+        "trim": "#ef0000",
+        "shorts": "#ff0000",
+        "socks": "#880000",
+        "description": "red; red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ef0000",
+        "shorts": "#000029",
+        "socks": "#000029",
+        "description": "white, red trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Aberdeenshire Cup", "season": "1971/72" },
+    { "competition": "Scottish League Cup", "season": "1976/77" },
+    { "competition": "Scottish Football League Premier Division", "season": "1979/80" },
+    { "competition": "Drybrough Cup", "season": "1980" },
+    { "competition": "Aberdeenshire Cup", "season": "1980/81" },
+    { "competition": "Drybrough Cup", "season": "1980/81" },
+    { "competition": "Scottish Cup", "season": "1981/82" },
+    { "competition": "Aberdeenshire Cup", "season": "1982/83" },
+    { "competition": "Scottish Cup", "season": "1982/83" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1982/83" },
+    { "competition": "Scottish Cup", "season": "1983/84" },
+    { "competition": "Scottish Football League Premier Division", "season": "1983/84" },
+    { "competition": "UEFA Super Cup", "season": "1983/84" },
+    { "competition": "Scottish Football League Premier Division", "season": "1984/85" },
+    { "competition": "Scottish Cup", "season": "1985/86" },
+    { "competition": "Scottish League Cup", "season": "1985/86" },
+    { "competition": "Scottish Cup", "season": "1989/90" },
+    { "competition": "Scottish League Cup", "season": "1989/90" },
+    { "competition": "Lincolnshire Senior Cup", "season": "2005/06" },
+    { "competition": "Scottish League Cup", "season": "2013/14" },
+    { "competition": "Scottish Cup", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q187326" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aberdonia Cetariae",
+      "cloneShortName": "CET",
+      "fictionalId": 985,
+      "foundedSource": "https://www.wikidata.org/wiki/Q187326",
+      "id": 1835,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Aberdeen_F.C.&oldid=1384728211",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Aberdeen_F.C.&oldid=1384728211",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aberdonia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

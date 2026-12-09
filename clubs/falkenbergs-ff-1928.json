@@ -1,0 +1,50 @@
+{
+  "name": "Falkenbergs FF",
+  "fullName": "Falkenbergs Fotbollsförening",
+  "shortName": "FFF",
+  "country": "SWE",
+  "founded": "1928",
+  "colours": { "primary": "#ecc42a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "falco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffee00",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ffee00",
+        "description": "yellow, white trim; white shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000066",
+        "pattern": "plain",
+        "trim": "#000066",
+        "shorts": "#ffffff",
+        "socks": "#000066",
+        "description": "navy; white shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Falcenbergum Aquilonis",
+      "cloneShortName": "QLN",
+      "fictionalId": 1215,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1394197",
+      "id": 2092,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Falkenbergs_FF&oldid=1381845070",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Falkenbergs_FF&oldid=1381845070",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Falcenbergum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

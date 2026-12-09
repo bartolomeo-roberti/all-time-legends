@@ -1,0 +1,53 @@
+{
+  "name": "HFC Haarlem",
+  "fullName": "Haarlem Football Club",
+  "shortName": "HAA",
+  "country": "NED",
+  "founded": "1889",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000080",
+        "pattern": "plain",
+        "trim": "#bb0000",
+        "shorts": "#bb0000",
+        "socks": "#000080",
+        "description": "navy, red trim; red shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffee00",
+        "pattern": "plain",
+        "trim": "#300089",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "yellow, navy trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eerste Divisie", "season": "1980/81" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Harlemum Batavorum",
+      "cloneShortName": "BAA",
+      "fictionalId": 371,
+      "foundedSource": "https://www.wikidata.org/wiki/Q854141",
+      "id": 586,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=HFC_Haarlem&oldid=1368390253",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=HFC_Haarlem&oldid=1368390253",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Harlemum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

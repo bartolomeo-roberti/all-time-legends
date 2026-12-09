@@ -1,0 +1,58 @@
+{
+  "name": "Vissel Kobe",
+  "shortName": "VIS",
+  "country": "JPN",
+  "founded": "1966",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#7c011d",
+        "pattern": "stripes",
+        "patternColour": "#1c1c1c",
+        "trim": "#ffffff",
+        "shorts": "#5f0101",
+        "socks": "#5f0101",
+        "description": "dark red and black vertical stripes, white trim; maroon shorts, maroon socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Emperor's Cup", "season": "2019" },
+    { "competition": "Japanese Super Cup", "season": "2020" },
+    { "competition": "J1 League", "season": "2023" },
+    { "competition": "Emperor's Cup", "season": "2024" },
+    { "competition": "J1 League", "season": "2024" },
+    { "competition": "J1 100 Year Vision League", "season": "2026" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Coba Aenea",
+      "cloneShortName": "AEN",
+      "fictionalId": 243,
+      "foundedSource": "https://www.wikidata.org/wiki/Q844271",
+      "id": 403,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vissel_Kobe&oldid=1383770621",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vissel_Kobe&oldid=1383770621",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Coba",
+      "latinCitySource": "latinized"
+    }
+  }
+}

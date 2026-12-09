@@ -1,0 +1,55 @@
+{
+  "name": "Stevenage F.C.",
+  "fullName": "Stevenage Football Club",
+  "shortName": "STV",
+  "country": "ENG",
+  "founded": "1976",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#b20000",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "red, dark red trim; red shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "hoops",
+        "patternColour": "#e1ff00",
+        "trim": "#be9c17",
+        "shorts": "#e2ff00",
+        "socks": "#e2ff00",
+        "description": "black and yellow hoops, gold trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Isthmian League", "season": "1993/94" },
+    { "competition": "National League (English football)", "season": "1995/96" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Stevenaga Aratoris",
+      "cloneShortName": "STE",
+      "fictionalId": 1628,
+      "foundedSource": "https://www.wikidata.org/wiki/Q9426",
+      "id": 2527,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stevenage_F.C.&oldid=1380362931",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stevenage_F.C.&oldid=1380362931",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Stevenaga",
+      "latinCitySource": "latinized"
+    }
+  }
+}

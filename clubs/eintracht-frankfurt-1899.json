@@ -1,0 +1,66 @@
+{
+  "name": "Eintracht Frankfurt",
+  "shortName": "EFR",
+  "country": "GER",
+  "founded": "1899",
+  "colours": { "primary": "#1b1712", "secondary": "#dc3a2c" },
+  "crest": { "partition": "plain", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#d21f27",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#171717",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Oberliga Süd (1945–1963)", "season": "1952/53" },
+    { "competition": "List of German football champions", "season": "1958/59" },
+    { "competition": "Oberliga Süd (1945–1963)", "season": "1958/59" },
+    { "competition": "UEFA Intertoto Cup", "season": "1967" },
+    { "competition": "DFB-Pokal", "season": "1973/74" },
+    { "competition": "DFB-Pokal", "season": "1974/75" },
+    { "competition": "UEFA Europa League", "season": "1979/80" },
+    { "competition": "DFB-Pokal", "season": "1980/81" },
+    { "competition": "DFB-Pokal", "season": "1987/88" },
+    { "competition": "DFB-Pokal", "season": "2017/18" },
+    { "competition": "UEFA Europa League", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q38245" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Francofurtum Mercatorium",
+      "cloneShortName": "MEU",
+      "fictionalId": 134,
+      "foundedSource": "https://www.wikidata.org/wiki/Q38245",
+      "id": 262,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Eintracht_Frankfurt&oldid=1383334036",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Eintracht_Frankfurt&oldid=1383334036",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Francofurtum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

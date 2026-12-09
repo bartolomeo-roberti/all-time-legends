@@ -1,0 +1,50 @@
+{
+  "name": "FC Kufstein",
+  "fullName": "Fußballclub Kufstein",
+  "shortName": "KUF",
+  "country": "AUT",
+  "founded": "1987",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cufsteinum Alpinum",
+      "cloneShortName": "CUF",
+      "fictionalId": 816,
+      "foundedSource": "https://www.wikidata.org/wiki/Q453016",
+      "id": 1239,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Kufstein&oldid=1379007133",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Kufstein&oldid=1379007133",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cufsteinum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

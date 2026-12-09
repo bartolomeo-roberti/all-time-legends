@@ -1,0 +1,57 @@
+{
+  "name": "Milton Keynes Dons F.C.",
+  "fullName": "Milton Keynes Dons Football Club",
+  "shortName": "MKD",
+  "country": "ENG",
+  "founded": "2004",
+  "colours": { "primary": "#efe6d4", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-chevron", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#d5c782",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, beige trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#171412",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#242424",
+        "socks": "#242424",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL League Two", "season": "2007/08" },
+    { "competition": "EFL Trophy", "season": "2007/08" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q248188" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Miltonceinesum Convallium",
+      "cloneShortName": "CNV",
+      "fictionalId": 1162,
+      "foundedSource": "https://www.wikidata.org/wiki/Q248188",
+      "id": 2035,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Milton_Keynes_Dons_F.C.&oldid=1383836787",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Milton_Keynes_Dons_F.C.&oldid=1383836787",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Miltonceinesum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

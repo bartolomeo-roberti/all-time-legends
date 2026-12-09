@@ -1,0 +1,53 @@
+{
+  "name": "Peterborough United F.C.",
+  "fullName": "Peterborough United Football Club",
+  "shortName": "PEU",
+  "country": "ENG",
+  "founded": "1934",
+  "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0044ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0044ff",
+        "socks": "#ffffff",
+        "description": "blue, white trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19495" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Petroburgum Fluviorum",
+      "cloneShortName": "PTR",
+      "fictionalId": 1760,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19495",
+      "id": 2695,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Peterborough_United_F.C.&oldid=1384671505",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Peterborough_United_F.C.&oldid=1384671505",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Petroburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

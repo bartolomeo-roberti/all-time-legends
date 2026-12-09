@@ -1,0 +1,38 @@
+{
+  "name": { "known": "John Dick", "given": "John", "family": "Dick" },
+  "born": "1877",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "ac-sparta-prague-1893", "from": 1919, "to": 1923 },
+      { "team": "beerschot-1899", "from": 1923, "to": 1929 },
+      { "team": "ac-sparta-prague-1893", "from": 1928, "to": 1933 }
+    ],
+    "honours": [
+      { "team": "beerschot-1899", "competition": "Belgian Pro League", "season": "1923/24" },
+      { "team": "beerschot-1899", "competition": "Belgian Pro League", "season": "1924/25" },
+      { "team": "beerschot-1899", "competition": "Belgian Pro League", "season": "1925/26" },
+      { "team": "beerschot-1899", "competition": "Belgian Pro League", "season": "1927/28" },
+      { "team": "ac-sparta-prague-1893", "competition": "Czechoslovak First League", "season": "1931/32" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q366710" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/John_Dick_(footballer,_born_1876)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 475,
+        "sources": [
+          { "reference": "Q366710", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/John_Dick_(footballer,_born_1876)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles in Czechoslovakia and Belgium, including the Czechoslovak First League and Belgian First Division."
+      },
+      "dnaCode": "OJC",
+      "id": 11308
+    }
+  }
+}

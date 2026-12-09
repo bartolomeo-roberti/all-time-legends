@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Dick Advocaat", "given": "Dick", "family": "Advocaat" },
+  "born": "1947",
+  "nationality": "NED",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 175,
+    "formation": "4-3-3",
+    "characteristics": { "discipline": 1, "reading": 1, "developing": 0, "motivating": 2 },
+    "spells": [
+      { "teamName": "DSVP", "from": 1980, "to": 1984 },
+      { "teamName": "Netherlands Women", "from": 1987, "to": 1987 },
+      { "teamName": "Haarlem", "from": 1987, "to": 1989 },
+      { "teamName": "SVV", "from": 1989, "to": 1991 },
+      { "teamName": "Dordrecht", "from": 1991, "to": 1992 },
+      { "team": "NED", "from": 1992, "to": 1994 },
+      { "team": "psv-eindhoven-1913", "from": 1994, "to": 1998 },
+      { "team": "rangers-f-c-1872", "from": 1998, "to": 2001 },
+      { "team": "NED", "from": 2002, "to": 2004 },
+      { "team": "borussia-monchengladbach-1900", "from": 2004, "to": 2005 },
+      { "team": "UAE", "from": 2005, "to": 2005 },
+      { "team": "KOR", "from": 2005, "to": 2006 },
+      { "team": "fc-zenit-saint-petersburg-1925", "from": 2006, "to": 2009 },
+      { "team": "az-alkmaar-1967", "from": 2009, "to": 2010 },
+      { "team": "BEL", "from": 2009, "to": 2010 },
+      { "team": "RUS", "from": 2010, "to": 2012 },
+      { "team": "psv-eindhoven-1913", "from": 2012, "to": 2013 },
+      { "team": "az-alkmaar-1967", "from": 2013, "to": 2014 },
+      { "team": "SRB", "from": 2014, "to": 2014 },
+      { "team": "sunderland-a-f-c-1879", "from": 2015, "to": 2015 },
+      { "team": "fenerbahce-istanbul-1907", "from": 2016, "to": 2017 },
+      { "team": "NED", "from": 2017, "to": 2017 },
+      { "team": "sparta-rotterdam-1888", "from": 2017, "to": 2018 },
+      { "team": "fc-utrecht-1970", "from": 2018, "to": 2019 },
+      { "team": "feyenoord-1908", "from": 2019, "to": 2021 },
+      { "team": "IRQ", "from": 2021, "to": 2021 },
+      { "teamName": "ADO Den Haag", "from": 2022, "to": 2023 },
+      { "team": "CUW", "from": 2024 }
+    ],
+    "honours": [
+      { "team": "psv-eindhoven-1913", "competition": "KNVB Cup", "season": "1995/96" },
+      { "team": "psv-eindhoven-1913", "competition": "Eredivisie", "season": "1996/97" },
+      { "team": "psv-eindhoven-1913", "competition": "Johan Cruyff Shield", "season": "1996/97" },
+      { "team": "psv-eindhoven-1913", "competition": "Johan Cruyff Shield", "season": "1997/98" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Cup", "season": "1998/99" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish League Cup", "season": "1998/99" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Premier League", "season": "1998/99" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Cup", "season": "1999/00" },
+      { "team": "rangers-f-c-1872", "competition": "Scottish Premier League", "season": "1999/00" },
+      { "team": "fc-zenit-saint-petersburg-1925", "competition": "Russian Premier League", "season": "2007" },
+      { "team": "fc-zenit-saint-petersburg-1925", "competition": "UEFA Europa League", "season": "2007/08" },
+      { "team": "fc-zenit-saint-petersburg-1925", "competition": "UEFA Super Cup", "season": "2008/09" },
+      { "team": "psv-eindhoven-1913", "competition": "Johan Cruyff Shield", "season": "2012/13" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q11949" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Dick_Advocaat" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Reports on his Sunderland appointment and Rangers era describe him as tough and strict, and his teams were usually organized and hard to beat.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "His 2008 Zenit side beat Rangers in the UEFA Cup final and then won the UEFA Super Cup against Manchester United, which points to effective in-game and opponent-specific adjustments.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He did bring through some younger players in structured environments like PSV and Rangers, but his record is defined more by established squads and trophy-winning setups than by elite youth development.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won league titles with PSV, Rangers, and Zenit, including Zenit’s 2008 UEFA Cup and Super Cup run, showing strong ability to lift squads to major trophies.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "Holland coach Dick Advocaat has hinted that he will ditch his preferred 4-3-3 system in favour of a team with two strikers.",
+        "formationSource": "https://www.skysports.com/football/news/2301304/advocaat-may-switch-systems",
+        "id": 90,
+        "sources": [
+          { "reference": "Q11949", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Dick_Advocaat", "type": "wikipedia" }
+        ],
+        "starsReason": "Won league titles in the Netherlands and Scotland, the UEFA Cup with Zenit, and had a long career with multiple national teams."
+      },
+      "dnaCode": "DAD",
+      "id": 11066,
+      "lookPhotoDate": "2011-08-30",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Dick_Advocaat_2011_Russia.jpg"
+    }
+  }
+}

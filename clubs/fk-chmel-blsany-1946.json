@@ -1,0 +1,38 @@
+{
+  "name": "FK Chmel Blšany",
+  "fullName": "Fotbalový Klub Chmel Blšany",
+  "shortName": "CHB",
+  "country": "CZE",
+  "founded": "1946",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000080",
+        "socks": "#ffff00",
+        "description": "yellow; navy shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Blsania Humida",
+      "cloneShortName": "HUM",
+      "fictionalId": 278,
+      "foundedSource": "https://www.wikidata.org/wiki/Q612017",
+      "id": 451,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Chmel_Bl%C5%A1any&oldid=1360346615",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Blsania",
+      "latinCitySource": "latinized"
+    }
+  }
+}

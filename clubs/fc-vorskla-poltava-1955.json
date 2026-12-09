@@ -1,0 +1,53 @@
+{
+  "name": "FC Vorskla Poltava",
+  "fullName": "Football Club Vorskla Poltava",
+  "shortName": "VOR",
+  "country": "UKR",
+  "founded": "1955",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f2f2f2",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#38db8c",
+        "pattern": "plain",
+        "trim": "#35d889",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "turquoise; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ukrainian Cup", "season": "2009/10" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Poltava Heroica",
+      "cloneShortName": "HEA",
+      "fictionalId": 1195,
+      "foundedSource": "https://www.wikidata.org/wiki/Q274762",
+      "id": 2071,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Vorskla_Poltava&oldid=1380049145",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Vorskla_Poltava&oldid=1380049145",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Poltava",
+      "latinCitySource": "la-label"
+    }
+  }
+}

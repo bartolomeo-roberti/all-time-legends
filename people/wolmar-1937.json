@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Wolmar", "given": "Bent", "family": "Wolmar", "full": "Bent Wolmar" },
+  "born": "1937",
+  "nationality": "DEN",
+  "appearance": { "height": 186, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1960,
+    "mainClub": "aarhus-gymnastikforening-1880",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Solid center-back known for physicality and composure; a cornerstone of Denmark's defense in the late 1930s.",
+    "careerSummary": "Aarhus GF defensive rock (1956-68); won 1957 Danish Cup; capped 10 times for Denmark.",
+    "career": [
+      { "season": "1962", "club": "aarhus-gymnastikforening-1880" },
+      { "season": "1963", "club": "aarhus-gymnastikforening-1880" },
+      { "season": "1964", "club": "aarhus-gymnastikforening-1880" },
+      { "season": "1965", "club": "aarhus-gymnastikforening-1880" },
+      { "season": "1966", "club": "aarhus-gymnastikforening-1880" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 1964, "to": 1964 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2481670" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "WMA",
+      "id": 9361,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 6, "from": 1964, "goals": 0, "rows": 1, "team": "Denmark", "to": 1964 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "aarhus-gymnastikforening-1880", "from": 1962, "to": 1966 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Universidad César Vallejo",
+  "fullName": "Club Deportivo Universidad César Vallejo",
+  "shortName": "UCV",
+  "country": "PER",
+  "founded": "1996",
+  "colours": { "primary": "#3a72c8", "secondary": "#ec7820" },
+  "crest": { "partition": "per-bend-sinister", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fd4500",
+        "pattern": "plain",
+        "trim": "#ff4d00",
+        "shorts": "#ff4d00",
+        "socks": "#ff4d00",
+        "description": "orange; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#000a1a",
+        "pattern": "plain",
+        "trim": "#000e29",
+        "shorts": "#000e29",
+        "socks": "#000e29",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Truxillum Artis",
+      "cloneShortName": "TRU",
+      "fictionalId": 1224,
+      "foundedSource": "https://www.wikidata.org/wiki/Q603023",
+      "id": 2101,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Deportivo_Universidad_C%C3%A9sar_Vallejo&oldid=1375481966",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Deportivo_Universidad_C%C3%A9sar_Vallejo&oldid=1375481966",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Truxillum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

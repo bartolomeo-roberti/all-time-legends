@@ -1,0 +1,55 @@
+{
+  "name": "Simurq PFC",
+  "shortName": "SIM",
+  "country": "AZE",
+  "founded": "2005",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fff000",
+        "pattern": "plain",
+        "trim": "#fff000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#f8f8ff",
+        "pattern": "plain",
+        "trim": "#f8f8ff",
+        "shorts": "#f8f8ff",
+        "socks": "#f8f8ff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Macedonian First Football League", "season": "2015/16" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1050268" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Zagatala Armena",
+      "cloneShortName": "ANA",
+      "fictionalId": 1804,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1050268",
+      "id": 2739,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Simurq_PIK&oldid=1383900196",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Simurq_PIK&oldid=1383900196",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Zagatala",
+      "latinCitySource": "latinized"
+    }
+  }
+}

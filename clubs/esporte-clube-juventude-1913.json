@@ -1,0 +1,60 @@
+{
+  "name": "Esporte Clube Juventude",
+  "shortName": "ECJ",
+  "country": "BRA",
+  "founded": "1913",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007b2b",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "green and white vertical stripes, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#00442b",
+        "shorts": "#007b2b",
+        "socks": "#ffffff",
+        "description": "white, dark green trim; green shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Brasileiro Série B", "season": "1994" },
+    { "competition": "Campeonato Gaúcho", "season": "1998" },
+    { "competition": "Copa do Brasil", "season": "1999" },
+    { "competition": "Copa FGF", "season": "2011" },
+    { "competition": "Copa FGF", "season": "2012" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q910453" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Caxiasum Vineale",
+      "cloneShortName": "VLE",
+      "fictionalId": 1367,
+      "foundedSource": "https://www.wikidata.org/wiki/Q910453",
+      "id": 2245,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Esporte_Clube_Juventude&oldid=1383934010",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Esporte_Clube_Juventude&oldid=1383934010",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Caxiasum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

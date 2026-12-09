@@ -1,0 +1,74 @@
+{
+  "name": "Al-Nassr",
+  "shortName": "NAS",
+  "country": "KSA",
+  "founded": "1955",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#f9f900",
+        "shorts": "#000044",
+        "socks": "#ffff00",
+        "description": "yellow; navy shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000f36",
+        "pattern": "plain",
+        "trim": "#f3e599",
+        "shorts": "#00122c",
+        "socks": "#00122c",
+        "description": "black, cream trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Saudi Pro League", "season": "1974/75" },
+    { "competition": "King's Cup (Saudi Arabia)", "season": "1976" },
+    { "competition": "Prince Faisal bin Fahd Cup", "season": "1976" },
+    { "competition": "King's Cup (Saudi Arabia)", "season": "1986" },
+    { "competition": "King's Cup (Saudi Arabia)", "season": "1987" },
+    { "competition": "Saudi Pro League", "season": "1989" },
+    { "competition": "King's Cup (Saudi Arabia)", "season": "1990" },
+    { "competition": "Saudi Pro League", "season": "1993/94" },
+    { "competition": "Saudi Pro League", "season": "1994/95" },
+    { "competition": "GFF Gulf Club Champions League", "season": "1996" },
+    { "competition": "GFF Gulf Club Champions League", "season": "1997" },
+    { "competition": "Asian Cup Winners' Cup", "season": "1998" },
+    { "competition": "Asian Super Cup", "season": "1998" },
+    { "competition": "Prince Faisal bin Fahd Cup", "season": "1998" },
+    { "competition": "Saudi Pro League", "season": "2014/15" },
+    { "competition": "Saudi Pro League", "season": "2018/19" },
+    { "competition": "Saudi Super Cup", "season": "2019/20" },
+    { "competition": "Saudi Super Cup", "season": "2020/21" },
+    { "competition": "Arab Club Champions Cup", "season": "2023" },
+    { "competition": "Saudi Pro League", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q482764" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Riadum Ferax",
+      "cloneShortName": "FEX",
+      "fictionalId": 503,
+      "foundedSource": "https://www.wikidata.org/wiki/Q482764",
+      "id": 762,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Nassr_FC&oldid=1384706035",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Nassr_FC&oldid=1384706035",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Riadum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

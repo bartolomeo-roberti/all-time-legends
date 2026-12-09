@@ -1,0 +1,43 @@
+{
+  "name": { "known": "Titus Ozon", "given": "Titus", "family": "Ozon" },
+  "born": "1927",
+  "nationality": "ROU",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "progresul-bucuresti-1944", "from": 1964, "to": 1966 },
+      { "teamName": "Jiul Petroșani", "from": 1968, "to": 1970 },
+      { "team": "fc-arges-1953", "from": 1970, "to": 1971 },
+      { "teamName": "Libya", "from": 1972, "to": 1974 },
+      { "teamName": "Jiul Petroșani", "from": 1974, "to": 1975 },
+      { "teamName": "FC Brăila", "from": 1975, "to": 1976 },
+      { "team": "cs-pandurii-targu-jiu-1962", "from": 1976, "to": 1977 },
+      { "teamName": "Azotul Slobozia", "from": 1977, "to": 1978 },
+      { "teamName": "Șoimii Sibiu", "from": 1978, "to": 1979 }
+    ],
+    "honours": [
+      { "team": "fc-arges-1953", "competition": "Liga I", "season": "1971/72" },
+      { "team": "cs-pandurii-targu-jiu-1962", "competition": "Liga III", "season": "1976/77" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q966802" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Titus_Ozon" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 748,
+        "sources": [
+          { "reference": "Q966802", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Titus_Ozon", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a national title (Divizia A with Argeș Pitești) but no sustained success at the highest level."
+      },
+      "dnaCode": "TTZ",
+      "id": 11504,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Titus_Ozon.jpg"
+    }
+  }
+}

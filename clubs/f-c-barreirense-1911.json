@@ -1,0 +1,51 @@
+{
+  "name": "F.C. Barreirense",
+  "fullName": "Futebol Clube Barreirense",
+  "shortName": "BSE",
+  "country": "POR",
+  "founded": "1911",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red and white vertical stripes; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#f0dc82",
+        "pattern": "plain",
+        "trim": "#f0dc82",
+        "shorts": "#f0dc82",
+        "socks": "#f0dc82",
+        "description": "beige; beige shorts, beige socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barreirum Salutare",
+      "cloneShortName": "BAQ",
+      "fictionalId": 1560,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1386912",
+      "id": 2458,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Barreirense&oldid=1375736159",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Barreirense&oldid=1375736159",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barreirum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

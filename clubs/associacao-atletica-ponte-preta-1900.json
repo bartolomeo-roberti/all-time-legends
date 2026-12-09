@@ -1,0 +1,55 @@
+{
+  "name": "Associação Atlética Ponte Preta",
+  "shortName": "PON",
+  "country": "BRA",
+  "founded": "1900",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#cecece",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#383838",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, dark grey trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Paulista Série A2", "season": "1969" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q219120" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Campinasum Pontium",
+      "cloneShortName": "PNT",
+      "fictionalId": 898,
+      "foundedSource": "https://www.wikidata.org/wiki/Q219120",
+      "id": 1688,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Ponte_Preta&oldid=1383205726",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Ponte_Preta&oldid=1383205726",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Campinasum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

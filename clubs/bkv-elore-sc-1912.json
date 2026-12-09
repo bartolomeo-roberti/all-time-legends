@@ -1,0 +1,50 @@
+{
+  "name": "BKV Előre SC",
+  "fullName": "BKV Előre Sport Club",
+  "shortName": "BKV",
+  "country": "HUN",
+  "founded": "1912",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fee100",
+        "pattern": "plain",
+        "trim": "#053484",
+        "shorts": "#fee100",
+        "socks": "#004b96",
+        "description": "yellow, dark blue trim; yellow shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#000001",
+        "pattern": "plain",
+        "trim": "#000001",
+        "shorts": "#000001",
+        "socks": "#000001",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Budapestinum Curarum",
+      "cloneShortName": "BBL",
+      "fictionalId": 1518,
+      "foundedSource": "https://www.wikidata.org/wiki/Q642801",
+      "id": 2415,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=BKV_El%C5%91re_SC&oldid=1382900915",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=BKV_El%C5%91re_SC&oldid=1382900915",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Budapestinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

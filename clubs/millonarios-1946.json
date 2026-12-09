@@ -1,0 +1,76 @@
+{
+  "name": "Millonarios",
+  "fullName": "Millonarios Fútbol Club",
+  "shortName": "MIL",
+  "country": "COL",
+  "founded": "1946",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000d0",
+        "pattern": "plain",
+        "trim": "#b8b8b8",
+        "shorts": "#0415ba",
+        "socks": "#0415ba",
+        "description": "blue, light grey trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#e0d3e9",
+        "pattern": "plain",
+        "trim": "#a9e8ef",
+        "shorts": "#cfc5d9",
+        "socks": "#cfc5d9",
+        "description": "light grey, light blue trim; light grey shorts, light grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga DIMAYOR", "season": "1949" },
+    { "competition": "Liga DIMAYOR", "season": "1951" },
+    { "competition": "Liga DIMAYOR", "season": "1952" },
+    { "competition": "Copa Colombia", "season": "1953" },
+    { "competition": "Liga DIMAYOR", "season": "1959" },
+    { "competition": "Liga DIMAYOR", "season": "1961" },
+    { "competition": "Liga DIMAYOR", "season": "1962" },
+    { "competition": "Liga DIMAYOR", "season": "1963" },
+    { "competition": "Liga DIMAYOR", "season": "1964" },
+    { "competition": "Liga DIMAYOR", "season": "1972" },
+    { "competition": "Liga DIMAYOR", "season": "1978" },
+    { "competition": "Liga DIMAYOR", "season": "1987" },
+    { "competition": "Liga DIMAYOR", "season": "1988" },
+    { "competition": "Copa Merconorte", "season": "2001" },
+    { "competition": "Copa Colombia", "season": "2011" },
+    { "competition": "Liga DIMAYOR", "season": "2012" },
+    { "competition": "Liga DIMAYOR", "season": "2017" },
+    { "competition": "Superliga Colombiana", "season": "2018" },
+    { "competition": "Copa Colombia", "season": "2022" },
+    { "competition": "Liga DIMAYOR", "season": "2023" },
+    { "competition": "Superliga Colombiana", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q391984" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bogota Altitudinis",
+      "cloneShortName": "LTT",
+      "fictionalId": 155,
+      "foundedSource": "https://www.wikidata.org/wiki/Q391984",
+      "id": 292,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Millonarios_F.C.&oldid=1384356330",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Millonarios_F.C.&oldid=1384356330",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bogota",
+      "latinCitySource": "la-label"
+    }
+  }
+}

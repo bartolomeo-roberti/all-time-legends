@@ -1,0 +1,49 @@
+{
+  "name": "ASK Voitsberg",
+  "shortName": "VOI",
+  "country": "AUT",
+  "founded": "1921",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Voitsbergum Carbonum",
+      "cloneShortName": "CBO",
+      "fictionalId": 1575,
+      "foundedSource": "https://www.wikidata.org/wiki/Q297832",
+      "id": 2473,
+      "kits": {
+        "away": {
+          "source": "https://de.wikipedia.org/w/index.php?title=ASK_Voitsberg&oldid=271853419",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://de.wikipedia.org/w/index.php?title=ASK_Voitsberg&oldid=271853419",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Voitsbergum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

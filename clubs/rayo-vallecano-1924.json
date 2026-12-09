@@ -1,0 +1,56 @@
+{
+  "name": "Rayo Vallecano",
+  "fullName": "Rayo Vallecano de Madrid",
+  "shortName": "RAY",
+  "country": "ESP",
+  "founded": "1924",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-saltire", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "2017/18" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q10300" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Matritum Astrorum",
+      "cloneShortName": "ASM",
+      "fictionalId": 482,
+      "foundedSource": "https://www.wikidata.org/wiki/Q10300",
+      "id": 738,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rayo_Vallecano&oldid=1383505374",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rayo_Vallecano&oldid=1383505374",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Matritum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

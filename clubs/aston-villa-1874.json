@@ -1,0 +1,79 @@
+{
+  "name": "Aston Villa",
+  "fullName": "Aston Villa Football Club",
+  "shortName": "AVL",
+  "country": "ENG",
+  "founded": "1874",
+  "colours": { "primary": "#7fbcdc", "secondary": "#88282e" },
+  "crest": { "partition": "plain", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#65081a",
+        "pattern": "plain",
+        "trim": "#bbd5f2",
+        "shorts": "#bbd5f2",
+        "socks": "#bbd5f2",
+        "description": "maroon, light blue trim; light blue shorts, light blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#640214",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, maroon trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FA Cup", "season": "1886/87" },
+    { "competition": "FA Cup", "season": "1894/95" },
+    { "competition": "FA Cup", "season": "1896/97" },
+    { "competition": "FA Cup", "season": "1904/05" },
+    { "competition": "FA Cup", "season": "1912/13" },
+    { "competition": "FA Cup", "season": "1919/20" },
+    { "competition": "FA Cup", "season": "1956/57" },
+    { "competition": "Football League Second Division", "season": "1959/60" },
+    { "competition": "EFL Cup", "season": "1960/61" },
+    { "competition": "EFL Cup", "season": "1974/75" },
+    { "competition": "EFL Cup", "season": "1976/77" },
+    { "competition": "Football League First Division", "season": "1980/81" },
+    { "competition": "FA Community Shield", "season": "1981/82" },
+    { "competition": "UEFA Champions League", "season": "1981/82" },
+    { "competition": "UEFA Super Cup", "season": "1982/83" },
+    { "competition": "EFL Cup", "season": "1993/94" },
+    { "competition": "EFL Cup", "season": "1995/96" },
+    { "competition": "UEFA Intertoto Cup", "season": "2001" },
+    { "competition": "FA Youth Cup", "season": "2001/02" },
+    { "competition": "Premier Reserve League", "season": "2009/10" },
+    { "competition": "National League North", "season": "2015/16" },
+    { "competition": "EFL Championship play-offs", "season": "2019" },
+    { "competition": "FA Youth Cup", "season": "2020/21" },
+    { "competition": "UEFA Europa League", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18711" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Birminghamia Fabrorum",
+      "cloneShortName": "BIA",
+      "fictionalId": 158,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18711",
+      "id": 295,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Aston_Villa_F.C.&oldid=1384585134",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Aston_Villa_F.C.&oldid=1384585134",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Birminghamia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

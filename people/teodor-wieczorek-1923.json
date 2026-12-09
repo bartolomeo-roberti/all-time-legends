@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Teodor Wieczorek", "given": "Teodor", "family": "Wieczorek" },
+  "born": "1923",
+  "nationality": "POL",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "AKS Chorzów", "from": 1955, "to": 1957 },
+      { "teamName": "Odra Opole", "from": 1957, "to": 1962 },
+      { "teamName": "Zagłębie Sosnowiec", "from": 1962, "to": 1966 },
+      { "teamName": "Ruch Chorzów", "from": 1966, "to": 1969 },
+      { "teamName": "Odra Opole", "from": 1969, "to": 1969 },
+      { "team": "zaglebie-walbrzych-1945", "from": 1969, "to": 1970 },
+      { "teamName": "Szombierki Bytom", "from": 1970, "to": 1971 },
+      { "teamName": "ROW Rybnik", "from": 1971, "to": 1973 },
+      { "team": "gornik-zabrze-1948", "from": 1973, "to": 1975 },
+      { "teamName": "AKS Chorzów", "from": 1975, "to": 1977 },
+      { "teamName": "ROW Rybnik", "from": 1977, "to": 1977 },
+      { "teamName": "Ruch Chorzów", "from": 1977, "to": 1978 },
+      { "teamName": "Polonia Bytom", "from": 1978, "to": 1979 },
+      { "teamName": "Piast Gliwice", "from": 1982, "to": 1983 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q9356855" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Teodor_Wieczorek" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 740,
+        "sources": [
+          { "reference": "Q9356855", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Teodor_Wieczorek", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Poland with one Ekstraklasa title and two Polish Cups."
+      },
+      "dnaCode": "WEO",
+      "id": 11499
+    }
+  }
+}

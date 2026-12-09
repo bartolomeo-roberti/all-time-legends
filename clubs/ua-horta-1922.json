@@ -1,0 +1,52 @@
+{
+  "name": "UA Horta",
+  "shortName": "UAH",
+  "country": "ESP",
+  "founded": "1922",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q6742905" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Horta Volatica",
+      "cloneShortName": "VOA",
+      "fictionalId": 1719,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6742905",
+      "id": 2654,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=UA_Horta&oldid=1360493865",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=UA_Horta&oldid=1360493865",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Horta",
+      "latinCitySource": "latinized"
+    }
+  }
+}

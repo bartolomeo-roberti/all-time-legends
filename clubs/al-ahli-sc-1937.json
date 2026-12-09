@@ -1,0 +1,71 @@
+{
+  "name": "Al Ahli SC",
+  "fullName": "Al Ahli Saudi Football Club",
+  "shortName": "AHI",
+  "country": "KSA",
+  "founded": "1937",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008456",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#008456",
+        "description": "green, white trim; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#f9f7f2",
+        "pattern": "plain",
+        "trim": "#005742",
+        "shorts": "#008456",
+        "socks": "#008456",
+        "description": "white, dark green trim; green shorts, green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Saudi Pro League", "season": "1977/78" },
+    { "competition": "King's Cup (Saudi Arabia)", "season": "1978" },
+    { "competition": "King's Cup (Saudi Arabia)", "season": "1979" },
+    { "competition": "Prince Faisal bin Fahd Cup", "season": "1982" },
+    { "competition": "King's Cup (Saudi Arabia)", "season": "1983" },
+    { "competition": "Saudi Pro League", "season": "1983/84" },
+    { "competition": "GFF Gulf Club Champions League", "season": "1985" },
+    { "competition": "Arab Club Champions Cup", "season": "2002" },
+    { "competition": "Saudi Crown Prince Cup", "season": "2014/15" },
+    { "competition": "Saudi Pro League", "season": "2015/16" },
+    { "competition": "King's Cup (Saudi Arabia)", "season": "2016" },
+    { "competition": "Saudi Super Cup", "season": "2016/17" },
+    { "competition": "Saudi First Division League", "season": "2022/23" },
+    { "competition": "AFC Champions League Elite", "season": "2024/25" },
+    { "competition": "AFC Champions League Elite", "season": "2025/26" },
+    { "competition": "Saudi Super Cup", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q44441" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iedda Astronomica",
+      "cloneShortName": "IDD",
+      "fictionalId": 512,
+      "foundedSource": "https://www.wikidata.org/wiki/Q44441",
+      "id": 783,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Ahli_Saudi_FC&oldid=1383238716",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al-Ahli_Saudi_FC&oldid=1383238716",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iedda",
+      "latinCitySource": "la-label"
+    }
+  }
+}

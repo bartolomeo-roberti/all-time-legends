@@ -1,0 +1,52 @@
+{
+  "name": "Pro Sesto 1913",
+  "shortName": "PSE",
+  "country": "ITA",
+  "founded": "1913",
+  "colours": { "primary": "#efe6d4", "secondary": "#7fbcdc" },
+  "crest": { "partition": "plain", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2703612" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sestosangiovannium Opificum",
+      "cloneShortName": "OPI",
+      "fictionalId": 1721,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2703612",
+      "id": 2656,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pro_Sesto_1913&oldid=1384614675",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pro_Sesto_1913&oldid=1384614675",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sestosangiovannium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

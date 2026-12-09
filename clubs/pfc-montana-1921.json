@@ -1,0 +1,49 @@
+{
+  "name": "PFC Montana",
+  "shortName": "MOA",
+  "country": "BUL",
+  "founded": "1921",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#3f48cc",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0033ff",
+        "socks": "#0033ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow, black trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Montana Rupium",
+      "cloneShortName": "MNA",
+      "fictionalId": 1100,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1462564",
+      "id": 1968,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Montana&oldid=1365988867",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Montana&oldid=1365988867",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Montana",
+      "latinCitySource": "latinized"
+    }
+  }
+}

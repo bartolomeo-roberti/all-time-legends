@@ -1,0 +1,51 @@
+{
+  "name": "FC Chiasso",
+  "fullName": "Football Club Chiasso",
+  "shortName": "CHI",
+  "country": "SUI",
+  "founded": "1905",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "porta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#f20000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue and red vertical stripes, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Clasus Limitis",
+      "cloneShortName": "LMI",
+      "fictionalId": 1385,
+      "foundedSource": "https://www.wikidata.org/wiki/Q668573",
+      "id": 2263,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Chiasso&oldid=1324401618",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Chiasso&oldid=1324401618",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Clasus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

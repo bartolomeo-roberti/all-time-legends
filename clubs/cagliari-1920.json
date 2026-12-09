@@ -1,0 +1,62 @@
+{
+  "name": "Cagliari",
+  "fullName": "Cagliari Calcio",
+  "shortName": "CAG",
+  "country": "ITA",
+  "founded": "1920",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ae0c21",
+        "pattern": "halves",
+        "patternColour": "#022249",
+        "trim": "#022249",
+        "shorts": "#022249",
+        "socks": "#022249",
+        "description": "dark red and navy halves, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie A", "season": "1969/70" },
+    { "competition": "Coppa Italia Serie C", "season": "1988/89" },
+    { "competition": "Serie C1", "season": "1988/89" },
+    { "competition": "Serie B", "season": "1989/90" },
+    { "competition": "Serie B", "season": "2015/16" },
+    { "competition": "Serie B", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1900" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Carales Sardae",
+      "cloneShortName": "SAR",
+      "fictionalId": 133,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1900",
+      "id": 259,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cagliari_Calcio&oldid=1384110279",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cagliari_Calcio&oldid=1384110279",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Carales",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "name": "Chelsea",
+  "fullName": "Chelsea Football Club",
+  "shortName": "CHE",
+  "country": "ENG",
+  "founded": "1905",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1144cc",
+        "pattern": "plain",
+        "trim": "#1144cc",
+        "shorts": "#14349b",
+        "socks": "#ffffff",
+        "description": "blue; royal blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#fadb04",
+        "shorts": "#000000",
+        "socks": "#f0d104",
+        "description": "black, yellow trim; black shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League First Division", "season": "1954/55" },
+    { "competition": "FA Community Shield", "season": "1955/56" },
+    { "competition": "FA Youth Cup", "season": "1959/60" },
+    { "competition": "EFL Cup", "season": "1964/65" },
+    { "competition": "FA Cup", "season": "1969/70" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1970/71" },
+    { "competition": "Football League Second Division", "season": "1983/84" },
+    { "competition": "Football League Second Division", "season": "1988/89" },
+    { "competition": "Full Members' Cup", "season": "1989/90" },
+    { "competition": "FA Cup", "season": "1996/97" },
+    { "competition": "EFL Cup", "season": "1997/98" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1997/98" },
+    { "competition": "UEFA Super Cup", "season": "1998/99" },
+    { "competition": "FA Cup", "season": "1999/00" },
+    { "competition": "FA Community Shield", "season": "2000/01" },
+    { "competition": "EFL Cup", "season": "2004/05" },
+    { "competition": "Premier League", "season": "2004/05" },
+    { "competition": "FA Community Shield", "season": "2005/06" },
+    { "competition": "Premier League", "season": "2005/06" },
+    { "competition": "EFL Cup", "season": "2006/07" },
+    { "competition": "FA Cup", "season": "2006/07" },
+    { "competition": "FA Cup", "season": "2008/09" },
+    { "competition": "FA Community Shield", "season": "2009/10" },
+    { "competition": "FA Cup", "season": "2009/10" },
+    { "competition": "Premier League", "season": "2009/10" },
+    { "competition": "Premier Reserve League", "season": "2010/11" },
+    { "competition": "FA Cup", "season": "2011/12" },
+    { "competition": "FA Youth Cup", "season": "2011/12" },
+    { "competition": "UEFA Champions League", "season": "2011/12" },
+    { "competition": "UEFA Europa League", "season": "2012/13" },
+    { "competition": "FA Youth Cup", "season": "2013/14" },
+    { "competition": "Professional Development League", "season": "2013/14" },
+    { "competition": "EFL Cup", "season": "2014/15" },
+    { "competition": "FA Youth Cup", "season": "2014/15" },
+    { "competition": "Premier League", "season": "2014/15" },
+    { "competition": "UEFA Youth League", "season": "2014/15" },
+    { "competition": "FA Youth Cup", "season": "2015/16" },
+    { "competition": "UEFA Youth League", "season": "2015/16" },
+    { "competition": "FA Youth Cup", "season": "2016/17" },
+    { "competition": "Premier League", "season": "2016/17" },
+    { "competition": "Professional Development League", "season": "2016/17" },
+    { "competition": "FA Cup", "season": "2017/18" },
+    { "competition": "FA Youth Cup", "season": "2017/18" },
+    { "competition": "Premier League Cup (football)", "season": "2017/18" },
+    { "competition": "Professional Development League", "season": "2017/18" },
+    { "competition": "UEFA Europa League", "season": "2018/19" },
+    { "competition": "UEFA Champions League", "season": "2020/21" },
+    { "competition": "FIFA Club World Cup", "season": "2021" },
+    { "competition": "UEFA Super Cup", "season": "2021/22" },
+    { "competition": "FIFA Intercontinental Cup", "season": "2022" },
+    { "competition": "UEFA Conference League", "season": "2024/25" },
+    { "competition": "FIFA Club World Cup", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q9616" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Obtusum",
+      "cloneShortName": "OBT",
+      "fictionalId": 127,
+      "foundedSource": "https://www.wikidata.org/wiki/Q9616",
+      "id": 247,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chelsea_F.C.&oldid=1381752924",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chelsea_F.C.&oldid=1381752924",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

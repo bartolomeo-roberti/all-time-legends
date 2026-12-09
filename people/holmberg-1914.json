@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Holmberg", "given": "Rolf", "family": "Holmberg", "full": "Rolf Holmberg" },
+  "born": "1914",
+  "nationality": "NOR",
+  "appearance": {
+    "height": 172,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1940,
+    "mainClub": "odds-bk-1894",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Pre-WWII midfield playmaker known for vision; dictated tempo in early professional era.",
+    "careerSummary": "Emerged at Odds BK; peak at Odds BK (1930s-40s); retired as a club icon.",
+    "career": [
+      { "season": "1933/34", "club": "odds-bk-1894" },
+      { "season": "1934/35", "club": "odds-bk-1894" },
+      { "season": "1935/36", "club": "odds-bk-1894" },
+      { "season": "1936/37", "club": "odds-bk-1894" },
+      { "season": "1937/38", "club": "odds-bk-1894" },
+      { "season": "1938/39", "club": "odds-bk-1894" },
+      { "season": "1939/40", "club": "odds-bk-1894" }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "from": 1936, "to": 1936 },
+      { "team": "NOR", "from": 1937, "to": 1937 },
+      { "team": "NOR", "from": 1938, "to": 1938 },
+      { "team": "NOR", "from": 1939, "to": 1939 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q924826" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "HMB",
+      "id": 5566,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Rolf_Holmberg_-_Bronselaget_1936_(cropped).jpg",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 26, "from": 1936, "goals": 0, "rows": 4, "team": "Norway", "to": 1939 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "odds-bk-1894" }
+        ]
+      }
+    }
+  }
+}

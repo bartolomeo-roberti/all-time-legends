@@ -1,0 +1,50 @@
+{
+  "name": "Vanløse IF",
+  "fullName": "Vanløse Idrætsforening",
+  "shortName": "VAN",
+  "country": "DEN",
+  "founded": "1921",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hafnia Mercatoria",
+      "cloneShortName": "HFN",
+      "fictionalId": 712,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1193532",
+      "id": 1076,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vanl%C3%B8se_IF&oldid=1370385625",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vanl%C3%B8se_IF&oldid=1370385625",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hafnia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

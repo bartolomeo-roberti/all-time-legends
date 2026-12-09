@@ -1,0 +1,68 @@
+{
+  "name": "Borussia Mönchengladbach",
+  "fullName": "Verein für Leibesübungen Borussia Mönchengladbach",
+  "shortName": "BMG",
+  "country": "GER",
+  "founded": "1900",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#00a663",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "DFB-Pokal", "season": "1959/60" },
+    { "competition": "Bundesliga", "season": "1969/70" },
+    { "competition": "Bundesliga", "season": "1970/71" },
+    { "competition": "DFB-Pokal", "season": "1972/73" },
+    { "competition": "Bundesliga", "season": "1974/75" },
+    { "competition": "UEFA Europa League", "season": "1974/75" },
+    { "competition": "Bundesliga", "season": "1975/76" },
+    { "competition": "Bundesliga", "season": "1976/77" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "1977" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "1977/78" },
+    { "competition": "UEFA Europa League", "season": "1978/79" },
+    { "competition": "DFB-Pokal", "season": "1994/95" },
+    { "competition": "2. Bundesliga", "season": "2007/08" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q101959" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gladbacum Monachorum Benedictum",
+      "cloneShortName": "BEN",
+      "fictionalId": 152,
+      "foundedSource": "https://www.wikidata.org/wiki/Q101959",
+      "id": 289,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Borussia_M%C3%B6nchengladbach&oldid=1384434665",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Borussia_M%C3%B6nchengladbach&oldid=1384434665",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gladbacum Monachorum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

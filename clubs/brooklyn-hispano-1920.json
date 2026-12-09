@@ -1,0 +1,51 @@
+{
+  "name": "Brooklyn Hispano",
+  "shortName": "BYN",
+  "country": "USA",
+  "founded": "1920",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff6600",
+        "pattern": "plain",
+        "trim": "#ff6600",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "orange; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "halves",
+        "patternColour": "#0000ff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue halves; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novum Eboracum Vectigalium",
+      "cloneShortName": "VEC",
+      "fictionalId": 1627,
+      "foundedSource": "https://es.wikipedia.org/w/index.php?title=Brooklyn_Hispano&oldid=167833049",
+      "id": 2526,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Brooklyn_Hispano&oldid=167833049",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts"]
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Brooklyn_Hispano&oldid=167833049",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Novum Eboracum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

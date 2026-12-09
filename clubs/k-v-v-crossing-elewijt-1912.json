@@ -1,0 +1,51 @@
+{
+  "name": "K.V.V. Crossing Elewijt",
+  "fullName": "Koninklijke Voetbalvereniging Crossing Elewijt",
+  "shortName": "KVV",
+  "country": "BEL",
+  "founded": "1912",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#008040",
+        "trim": "#004404",
+        "shorts": "#ffffff",
+        "socks": "#008000",
+        "description": "white and green hoops, dark green trim; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffd700",
+        "pattern": "plain",
+        "trim": "#007636",
+        "shorts": "#ffd700",
+        "socks": "#ffffff",
+        "description": "yellow, green trim; yellow shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Eleviitum Pacis",
+      "cloneShortName": "PAI",
+      "fictionalId": 1446,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3191556",
+      "id": 2332,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KCVV_Elewijt&oldid=1356048137",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KCVV_Elewijt&oldid=1356048137",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Eleviitum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

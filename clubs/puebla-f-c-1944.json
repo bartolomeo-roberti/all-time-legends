@@ -1,0 +1,65 @@
+{
+  "name": "Puebla F.C.",
+  "fullName": "Club de Fútbol Puebla",
+  "shortName": "PUE",
+  "country": "MEX",
+  "founded": "1944",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#00c4f3",
+        "description": "white; white shorts, turquoise socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#134b4c",
+        "shorts": "#134b4c",
+        "socks": "#000000",
+        "description": "black, dark teal trim; dark teal shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga MX", "season": "1954/55" },
+    { "competition": "Liga MX", "season": "1982/83" },
+    { "competition": "Copa MX", "season": "1987/88" },
+    { "competition": "Campeón de Campeones", "season": "1989/90" },
+    { "competition": "Copa MX", "season": "1989/90" },
+    { "competition": "Liga MX", "season": "1989/90" },
+    { "competition": "Campeón de Campeones", "season": "1990/91" },
+    { "competition": "CONCACAF Champions Cup", "season": "1991" },
+    { "competition": "Copa MX", "season": "2015" },
+    { "competition": "Supercopa MX", "season": "2015/16" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q646596" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Angelopolis Serena",
+      "cloneShortName": "ANS",
+      "fictionalId": 791,
+      "foundedSource": "https://www.wikidata.org/wiki/Q646596",
+      "id": 1198,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Puebla&oldid=1381493834",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Puebla&oldid=1381493834",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Angelopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Weymouth F.C.",
+  "fullName": "Weymouth Football Club",
+  "shortName": "WEY",
+  "country": "ENG",
+  "founded": "1891",
+  "colours": { "primary": "#88282e", "secondary": "#7fbcdc" },
+  "crest": { "partition": "bordure", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#880000",
+        "pattern": "plain",
+        "trim": "#00b7ff",
+        "shorts": "#00b7ff",
+        "socks": "#00b7ff",
+        "description": "dark red, turquoise trim; turquoise shorts, turquoise socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vimutium Maris",
+      "cloneShortName": "VMT",
+      "fictionalId": 1298,
+      "foundedSource": "https://www.wikidata.org/wiki/Q599356",
+      "id": 2175,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Weymouth_F.C.&oldid=1377261911",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Weymouth_F.C.&oldid=1377261911",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vimutium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

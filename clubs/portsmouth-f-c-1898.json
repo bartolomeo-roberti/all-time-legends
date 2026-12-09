@@ -1,0 +1,60 @@
+{
+  "name": "Portsmouth F.C.",
+  "fullName": "Portsmouth Football Club",
+  "shortName": "PTH",
+  "country": "ENG",
+  "founded": "1898",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "blue; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "yellow, blue trim; blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Premier League", "season": "1948/49" },
+    { "competition": "Premier League", "season": "1949/50" },
+    { "competition": "Football League First Division", "season": "2002/03" },
+    { "competition": "FA Cup", "season": "2007/08" },
+    { "competition": "EFL League One", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19604" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Portus Ostium Classis",
+      "cloneShortName": "POO",
+      "fictionalId": 387,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19604",
+      "id": 608,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Portsmouth_F.C.&oldid=1381016368",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Portsmouth_F.C.&oldid=1381016368",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Portus Ostium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

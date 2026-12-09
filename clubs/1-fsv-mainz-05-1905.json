@@ -1,0 +1,56 @@
+{
+  "name": "1. FSV Mainz 05",
+  "fullName": "1. Fußball- und Sportverein Mainz 05",
+  "shortName": "FSV",
+  "country": "GER",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "porta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Under 19 Bundesliga", "season": "2008/09" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q105254" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Moguntiacum Moenium",
+      "cloneShortName": "MOE",
+      "fictionalId": 269,
+      "foundedSource": "https://www.wikidata.org/wiki/Q105254",
+      "id": 435,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FSV_Mainz_05&oldid=1383334323",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=1._FSV_Mainz_05&oldid=1383334323",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Moguntiacum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

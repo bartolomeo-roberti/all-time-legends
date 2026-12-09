@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Bartolec", "given": "Karlo", "family": "Bartolec", "full": "Karlo Bartolec" },
+  "born": "1995",
+  "nationality": "CRO",
+  "appearance": {
+    "height": 178,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "f-c-copenhagen-1992",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Offensive-minded RB with crossing ability; adapts to wing-back roles in current setups.",
+    "careerSummary": "Emerged at Dinamo Zagreb; peak at Copenhagen (2017-19, 2× Danish Superliga); later moved to Legia Warsaw (2020-22).",
+    "career": [
+      { "season": "2013/14", "club": "nk-lokomotiva-1914", "apps": 7, "goals": 0 },
+      { "season": "2014/15", "club": "nk-lokomotiva-1914", "apps": 25, "goals": 0 },
+      { "season": "2015/16", "club": "nk-lokomotiva-1914", "apps": 24, "goals": 0 },
+      { "season": "2016/17", "club": "nk-lokomotiva-1914", "apps": 5, "goals": 0 },
+      { "season": "2016/17", "club": "fc-nordsjaelland-1991", "apps": 21, "goals": 1 },
+      { "season": "2017/18", "club": "fc-nordsjaelland-1991", "apps": 34, "goals": 4 },
+      { "season": "2018/19", "club": "fc-nordsjaelland-1991", "apps": 34, "goals": 2 },
+      { "season": "2019/20", "club": "f-c-copenhagen-1992", "apps": 24, "goals": 1 },
+      { "season": "2020/21", "club": "f-c-copenhagen-1992", "apps": 17, "goals": 1 },
+      { "season": "2021/22", "club": "nk-osijek-1947", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "squad": "U19", "from": 2013, "to": 2013 },
+      { "team": "CRO", "squad": "U21", "from": 2013, "to": 2013 },
+      { "team": "CRO", "squad": "U21", "from": 2014, "to": 2014 },
+      { "team": "CRO", "from": 2018, "to": 2018, "caps": 1, "goals": 0 },
+      { "team": "CRO", "from": 2019, "to": 2019, "caps": 4, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q18125262" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "KBT",
+      "id": 6165,
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "apps": 5, "from": 2013, "goals": 0, "rows": 1, "team": "Croatia U19", "to": 2013 },
+          { "apps": 1, "from": 2013, "goals": 0, "rows": 2, "team": "Croatia U21", "to": 2014 },
+          { "rows": 2, "team": "Croatia" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "nk-lokomotiva-1914", "from": 2014, "to": 2016 },
+          { "club": "fc-nordsjaelland-1991", "from": 2016, "to": 2019 },
+          { "club": "f-c-copenhagen-1992", "from": 2019 },
+          { "club": "nk-osijek-1947" }
+        ]
+      }
+    }
+  }
+}

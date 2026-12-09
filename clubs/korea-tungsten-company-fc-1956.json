@@ -1,0 +1,56 @@
+{
+  "name": "Korea Tungsten Company FC",
+  "fullName": "Korea Tungsten Company Football Club",
+  "shortName": "KTC",
+  "country": "KOR",
+  "founded": "1956",
+  "colours": { "primary": "#dc3a2c", "secondary": "#a59c8c" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Korean President's Cup National Football Tournament", "season": "1965" },
+    { "competition": "National Semi-professional Football League (South Korea)", "season": "1965" },
+    { "competition": "Korean President's Cup National Football Tournament", "season": "1966" },
+    { "competition": "National Semi-professional Football League (South Korea)", "season": "1966" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Seulum Pilarum",
+      "cloneShortName": "PIU",
+      "fictionalId": 1177,
+      "foundedSource": "https://www.wikidata.org/wiki/Q495601",
+      "id": 2050,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Tungsten_Company_FC&oldid=162087250",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Tungsten_Company_FC&oldid=162087250",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Seulum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Nîmes Olympique",
+  "shortName": "NIM",
+  "country": "FRA",
+  "founded": "1937",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e50000",
+        "pattern": "plain",
+        "trim": "#e50000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#e50000",
+        "socks": "#000000",
+        "description": "white, black trim; red shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q730809" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nemausus Antiquus",
+      "cloneShortName": "AUS",
+      "fictionalId": 1067,
+      "foundedSource": "https://www.wikidata.org/wiki/Q730809",
+      "id": 1934,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=N%C3%AEmes_Olympique&oldid=1380186157",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=N%C3%AEmes_Olympique&oldid=1380186157",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nemausus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

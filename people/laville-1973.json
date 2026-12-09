@@ -1,0 +1,155 @@
+{
+  "name": { "known": "Laville", "given": "Florent", "family": "Laville", "full": "Florent Laville" },
+  "born": "1973",
+  "nationality": "FRA",
+  "appearance": { "height": 185, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2001,
+    "mainClub": "lyon-1950",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Central defender known for his composure and tackling ability; a dependable presence in French football during the early 2000s.",
+    "careerSummary": "Emerged at Lens; Ligue 1 peak at Lyon (2001-03); injury-plagued after England move.",
+    "career": [
+      { "season": "1993/94", "club": "lyon-1950" },
+      { "season": "1994/95", "club": "lyon-1950" },
+      { "season": "1995/96", "club": "lyon-1950" },
+      { "season": "1996/97", "club": "lyon-1950" },
+      { "season": "1997/98", "club": "lyon-1950" },
+      { "season": "1998/99", "club": "lyon-1950" },
+      { "season": "1999/00", "club": "lyon-1950" },
+      { "season": "2000/01", "club": "lyon-1950" },
+      { "season": "2001/02", "club": "lyon-1950" },
+      { "season": "2002/03", "club": "lyon-1950" },
+      { "season": "2002/03", "club": "bolton-1874" },
+      { "season": "2003/04", "club": "bolton-1874" },
+      { "season": "2004/05", "club": "coventry-city-f-c-1883" },
+      { "season": "2005/06", "club": "coventry-city-f-c-1883" },
+      { "season": "2005/06", "club": "sc-bastia-1905" },
+      { "season": "2006/07", "club": "sc-bastia-1905" }
+    ],
+    "honours": [
+      { "team": "lyon-1950", "competition": "UEFA Intertoto Cup", "season": "1997" },
+      { "team": "lyon-1950", "competition": "Ligue 1", "season": "2001/02" },
+      { "team": "lyon-1950", "competition": "Ligue 1", "season": "2002/03" },
+      { "team": "lyon-1950", "competition": "Trophée des Champions", "season": "2002/03" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1112218" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "FLV",
+      "id": 10245,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "palmares": [
+          { "competition": "Ligue 1", "count": 2 }
+        ],
+        "stays": [
+          { "apps": 204, "club": "lyon-1950", "from": 1993, "goals": 2, "to": 2003 },
+          { "club": "bolton-1874", "from": 2002, "to": 2004 },
+          { "apps": 6, "club": "coventry-city-f-c-1883", "from": 2004, "goals": 0, "to": 2004 },
+          { "club": "coventry-city-f-c-1883", "from": 2004, "to": 2005 },
+          { "apps": 6, "club": "coventry-city-f-c-1883", "from": 2005, "goals": 0, "to": 2005 },
+          { "apps": 37, "club": "sc-bastia-1905", "from": 2005, "goals": 1, "to": 2007 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Atlanta United FC",
+  "shortName": "TLN",
+  "country": "USA",
+  "founded": "2014",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "falco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#df0003",
+        "trim": "#df0003",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#e7e1e3",
+        "pattern": "plain",
+        "trim": "#006b75",
+        "shorts": "#e7e1e3",
+        "socks": "#e7e1e3",
+        "description": "cream, teal trim; cream shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eastern Conference (MLS)", "season": "2018" },
+    { "competition": "MLS Cup", "season": "2018" },
+    { "competition": "Campeones Cup", "season": "2019" },
+    { "competition": "U.S. Open Cup", "season": "2019" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q16836317" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Atlanta Volatica",
+      "cloneShortName": "ATL",
+      "fictionalId": 1795,
+      "foundedSource": "https://www.wikidata.org/wiki/Q16836317",
+      "id": 2730,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atlanta_United_FC&oldid=1384435671",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atlanta_United_FC&oldid=1384435671",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Atlanta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

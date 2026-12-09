@@ -1,0 +1,40 @@
+{
+  "name": "Zagłębie Wałbrzych",
+  "shortName": "ZAE",
+  "country": "POL",
+  "founded": "1945",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007f44",
+        "pattern": "plain",
+        "trim": "#007f44",
+        "shorts": "#000000",
+        "socks": "#007f44",
+        "description": "green; black shorts, green socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q140500" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Waldberga Carbonaria",
+      "cloneShortName": "WAL",
+      "fictionalId": 1810,
+      "foundedSource": "https://www.wikidata.org/wiki/Q140500",
+      "id": 2745,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Zag%C5%82%C4%99bie_Wa%C5%82brzych&oldid=1316500574",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Waldberga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

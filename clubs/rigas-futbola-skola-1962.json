@@ -1,0 +1,50 @@
+{
+  "name": "Rigas Futbola Skola",
+  "fullName": "Rīgas Futbola Skola",
+  "shortName": "RFS",
+  "country": "LVA",
+  "founded": "1962",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000e8",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#eeeeee",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Riga Fluvialis",
+      "cloneShortName": "FLU",
+      "fictionalId": 939,
+      "foundedSource": "https://www.wikidata.org/wiki/Q995093",
+      "id": 1758,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_RFS&oldid=1384585514",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_RFS&oldid=1384585514",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Riga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

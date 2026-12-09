@@ -1,0 +1,50 @@
+{
+  "name": "Royal Daring Club Molenbeek",
+  "shortName": "RDC",
+  "country": "BEL",
+  "founded": "1895",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bruxellae Gentium",
+      "cloneShortName": "BRX",
+      "fictionalId": 1201,
+      "foundedSource": "https://www.wikidata.org/wiki/Q578104",
+      "id": 2077,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Royal_Daring_Club_de_Bruxelles&oldid=1383462691",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Royal_Daring_Club_de_Bruxelles&oldid=1383462691",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bruxellae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

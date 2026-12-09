@@ -1,0 +1,60 @@
+{
+  "name": { "known": "Juan López", "given": "Juan", "family": "López" },
+  "born": "1908",
+  "nationality": "URU",
+  "coach": {
+    "stature": 194,
+    "characteristics": { "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "URU", "from": 1946, "to": 1955 },
+      { "team": "penarol-1891", "from": 1952, "to": 1955 },
+      { "team": "URU", "from": 1957, "to": 1959 },
+      { "team": "ECU", "from": 1959, "to": 1960 }
+    ],
+    "honours": [
+      { "team": "URU", "competition": "FIFA World Cup", "season": "1950" },
+      { "team": "penarol-1891", "competition": "Liga AUF Uruguaya", "season": "1953" },
+      { "team": "penarol-1891", "competition": "Liga AUF Uruguaya", "season": "1954" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q721989" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Juan_López_(football_manager,_born_1908)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Managing Uruguay for multiple periods and also controlling Peñarol suggests strong authority and order, but there is no standout record of extreme defensive discipline or temper control.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Paolo, 2026-12-02, on G90f's table of the great coaches whose famous trait sat under their top value: \"Raise them to tie\". His famous trait, game reading, ties his top value.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record shows no clear evidence of bringing through young stars, and his major honors came with established Uruguay sides rather than a youth-production pipeline.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Uruguay to the 1950 World Cup title and later kept the national team competitive across long spells, which marks him as an elite motivator.",
+            "source": "editor"
+          }
+        ],
+        "id": 83,
+        "sources": [
+          { "reference": "Q721989", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Juan_López_(football_manager,_born_1908)", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the 1950 FIFA World Cup with Uruguay and two Uruguayan Primera División titles with Peñarol."
+      },
+      "dnaCode": "OPE",
+      "id": 11061
+    }
+  }
+}

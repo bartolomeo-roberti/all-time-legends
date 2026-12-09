@@ -1,0 +1,54 @@
+{
+  "name": "ASA Târgu Mureș",
+  "fullName": "Asociația Sportivă Armata Târgu Mureș",
+  "shortName": "ASA",
+  "country": "ROU",
+  "founded": "1962",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#dd0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#dd0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#0000dd",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0000dd",
+        "description": "blue, white trim; white shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1970/71" },
+    { "competition": "Supercupa României", "season": "2015/16" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novum Forum Siculorum Saltuum",
+      "cloneShortName": "SAT",
+      "fictionalId": 1001,
+      "foundedSource": "https://www.wikidata.org/wiki/Q298201",
+      "id": 1854,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ASA_T%C3%A2rgu_Mure%C8%99_(1962)&oldid=1383052427",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ASA_T%C3%A2rgu_Mure%C8%99_(1962)&oldid=1383052427",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Novum Forum Siculorum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

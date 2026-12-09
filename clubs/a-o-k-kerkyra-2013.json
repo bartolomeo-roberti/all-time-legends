@@ -1,0 +1,39 @@
+{
+  "name": "A.O.K. Kerkyra",
+  "fullName": "Athlitikos Omilos Kerkyra",
+  "shortName": "AOK",
+  "country": "GRE",
+  "founded": "2013",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-fess", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000bb",
+        "pattern": "stripes",
+        "patternColour": "#aa0000",
+        "trim": "#0000bb",
+        "shorts": "#0000bc",
+        "socks": "#0000bc",
+        "description": "blue and dark red vertical stripes; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Corcyra Serena",
+      "cloneShortName": "CRY",
+      "fictionalId": 1567,
+      "foundedSource": "https://www.wikidata.org/wiki/Q296046",
+      "id": 2465,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PAE_Kerkyra&oldid=1359340547",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Corcyra",
+      "latinCitySource": "la-label"
+    }
+  }
+}

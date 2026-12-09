@@ -1,0 +1,143 @@
+{
+  "name": {
+    "known": "Miguel Ángel Ponce",
+    "given": "Miguel",
+    "family": "Ángel Ponce",
+    "full": "Miguel Ángel Ponce Briseño"
+  },
+  "born": "1989",
+  "nationality": "MEX",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2015,
+    "mainClub": "c-d-guadalajara-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "2000s-era center-back known for positional awareness and aerial duels.",
+    "careerSummary": "Emerged at Pachuca; steady peak at León (2013-17); dependable CB with Liga MX success.",
+    "career": [
+      { "season": "2010/11", "club": "c-d-guadalajara-1906" },
+      { "season": "2014/15", "club": "toluca-fc-1917" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 2011, "to": 2011, "caps": 2, "goals": 0 },
+      { "team": "MEX", "from": 2013, "to": 2013, "caps": 2, "goals": 1 },
+      { "team": "MEX", "from": 2014, "to": 2014, "caps": 8, "goals": 0 },
+      { "team": "MEX", "squad": "U23", "from": 2011, "to": 2011 },
+      { "team": "MEX", "squad": "U23", "from": 2012, "to": 2012 },
+      { "team": "MEX", "squad": "Olympic", "from": 2012, "to": 2012 }
+    ],
+    "honours": [
+      { "team": "MEX", "competition": "Football at the Pan American Games", "season": "2011" },
+      { "team": "MEX", "competition": "CONCACAF Men's Olympic Qualifying Championship", "season": "2012" },
+      { "team": "MEX", "competition": "Football at the Summer Olympics", "season": "2012" },
+      { "team": "MEX", "competition": "Maurice Revello Tournament", "season": "2012" },
+      { "team": "c-d-guadalajara-1906", "competition": "Copa MX", "season": "2015" },
+      { "team": "c-d-guadalajara-1906", "competition": "Supercopa MX", "season": "2016/17" },
+      { "team": "c-d-guadalajara-1906", "competition": "Copa MX", "season": "2017" },
+      { "team": "c-d-guadalajara-1906", "competition": "Liga MX", "season": "2017" },
+      { "team": "necaxa-1923", "competition": "Copa MX", "season": "2018" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q518170" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "PON",
+      "id": 4814,
+      "player": {
+        "careerSources": ["period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 2, "from": 2011, "goals": 0, "rows": 3, "team": "Mexico", "to": 2011 },
+          { "apps": 22, "from": 2011, "goals": 5, "rows": 2, "team": "Mexico U23", "to": 2012 },
+          { "apps": 5, "from": 2012, "goals": 0, "rows": 1, "team": "Mexico Olympic", "to": 2012 }
+        ],
+        "palmares": [
+          { "competition": "Olympic Gold", "count": 1 }
+        ],
+        "stays": [
+          { "club": "c-d-guadalajara-1906", "from": 2010 },
+          { "apps": 36, "club": "toluca-fc-1917", "from": 2014, "goals": 3, "to": 2014 }
+        ]
+      }
+    }
+  }
+}

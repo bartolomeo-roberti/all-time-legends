@@ -1,0 +1,52 @@
+{
+  "name": "A.D. Sanjoanense",
+  "shortName": "SNJ",
+  "country": "POR",
+  "founded": "1924",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "white; white shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2868240" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Saoioaum Fabrorum",
+      "cloneShortName": "SBC",
+      "fictionalId": 1715,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2868240",
+      "id": 2650,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=A.D._Sanjoanense&oldid=1369717553",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=A.D._Sanjoanense&oldid=1369717553",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Saoioaum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

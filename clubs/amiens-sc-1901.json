@@ -1,0 +1,52 @@
+{
+  "name": "Amiens SC",
+  "shortName": "AMI",
+  "country": "FRA",
+  "founded": "1901",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q866884" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Samarobriva Amnis",
+      "cloneShortName": "AMN",
+      "fictionalId": 504,
+      "foundedSource": "https://www.wikidata.org/wiki/Q866884",
+      "id": 763,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Amiens_SC&oldid=1384515883",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Amiens_SC&oldid=1384515883",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Samarobriva",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "name": { "known": "Tom Watson", "given": "Tom", "family": "Watson" },
+  "born": "1859",
+  "nationality": "ENG",
+  "appearance": { "beardStyle": "moustache" },
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 0, "reading": -1, "developing": 1, "motivating": 2 },
+    "spells": [
+      { "team": "sunderland-a-f-c-1879", "from": 1888, "to": 1896 },
+      { "team": "liverpool-1892", "from": 1896, "to": 1915 },
+      { "teamName": "Newcastle West End" },
+      { "teamName": "Newcastle East End" }
+    ],
+    "honours": [
+      { "team": "sunderland-a-f-c-1879", "competition": "Football League First Division", "season": "1891/92" },
+      { "team": "sunderland-a-f-c-1879", "competition": "Football League First Division", "season": "1892/93" },
+      { "team": "sunderland-a-f-c-1879", "competition": "Football League First Division", "season": "1894/95" },
+      { "team": "liverpool-1892", "competition": "Football League First Division", "season": "1900/01" },
+      { "team": "liverpool-1892", "competition": "Football League Second Division", "season": "1904/05" },
+      { "team": "liverpool-1892", "competition": "Football League First Division", "season": "1905/06" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1190596" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Tom_Watson_(football_manager)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His long, stable spells at Sunderland and Liverpool, plus the fact that he held managerial authority for years in the early professional era, suggest strong control, though the record is less specific on strict dress-room discipline.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He repeatedly adapted well enough to win titles at two different clubs and reached an FA Cup final with Liverpool, but the available record gives little evidence of modern-style in-game tactical turning points.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "At Sunderland he built a title-winning side around recruits such as Charlie Thomson and the Scottish talent pipeline, and at Liverpool he helped develop future regulars like Sam Hardy and Alex Raisbeck into key first-team players.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won five First Division titles in total, including the first league championships for both Sunderland and Liverpool, which shows an exceptional ability to galvanize successful squads over long reigns.",
+            "source": "editor"
+          }
+        ],
+        "id": 89,
+        "sources": [
+          { "reference": "Q1190596", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Tom_Watson_(football_manager)", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Football League First Division titles with Sunderland and Liverpool, becoming the first manager to win the league with two different clubs, and had a long, successful top-division career spanning over two decades."
+      },
+      "dnaCode": "TWA",
+      "id": 11065,
+      "lookPhotoDate": "1896",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Tom_Watson_-_football_manager.jpg"
+    }
+  }
+}

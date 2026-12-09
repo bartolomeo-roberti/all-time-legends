@@ -1,0 +1,50 @@
+{
+  "name": "POFC Botev Vratsa",
+  "fullName": "Professional Football Club Botev Vratsa",
+  "shortName": "POF",
+  "country": "BUL",
+  "founded": "1921",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007722",
+        "pattern": "plain",
+        "trim": "#006c1e",
+        "shorts": "#007722",
+        "socks": "#007722",
+        "description": "green, dark green trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vratsa Draconis",
+      "cloneShortName": "VRA",
+      "fictionalId": 845,
+      "foundedSource": "https://www.wikidata.org/wiki/Q634701",
+      "id": 1286,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=POFC_Botev_Vratsa&oldid=1376677258",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=POFC_Botev_Vratsa&oldid=1376677258",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vratsa",
+      "latinCitySource": "latinized"
+    }
+  }
+}

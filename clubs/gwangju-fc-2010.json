@@ -1,0 +1,54 @@
+{
+  "name": "Gwangju FC",
+  "fullName": "Gwangju Football Club",
+  "shortName": "GWA",
+  "country": "KOR",
+  "founded": "2010",
+  "colours": { "primary": "#ecc42a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#edba23",
+        "pattern": "plain",
+        "trim": "#edba23",
+        "shorts": "#641c20",
+        "socks": "#edba23",
+        "description": "amber; maroon shorts, amber socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "National Semi-professional Football League (South Korea)", "season": "2002" },
+    { "competition": "K League 2", "season": "2022" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Kuangiu Serenum",
+      "cloneShortName": "KUA",
+      "fictionalId": 1061,
+      "foundedSource": "https://www.wikidata.org/wiki/Q168364",
+      "id": 1926,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gwangju_FC&oldid=1380536193",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gwangju_FC&oldid=1380536193",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Kuangiu",
+      "latinCitySource": "la-label"
+    }
+  }
+}

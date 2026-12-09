@@ -1,0 +1,170 @@
+{
+  "name": { "known": "Antal Szalay", "given": "Antal", "family": "Szalay", "full": "Antal Szalay" },
+  "born": "1912",
+  "nationality": "HUN",
+  "appearance": {
+    "height": 170,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Slight frame; quick and mobile; part of Hungary's 1938 World Cup Final squad"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CAM", "level": 2 },
+      { "position": "CDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1938,
+    "mainClub": "ujpest-1885",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "playingStyle": "Compact and mobile at 170 cm, built for Hungary's quick technical attacking football. Technically sound with sharp passing and good stamina, Szalay linked defence and attack for Újpest and contributed to Hungary's remarkable run to the 1938 World Cup Final.",
+    "careerSummary": "Hungarian midfielder who played for Újpest FC and represented Hungary at both the 1934 and 1938 FIFA World Cups. Part of the 1938 generation that reached the final in Colombes, France, where Hungary fell 4–2 to hosts Italy — one of the most significant matches of the pre-war era.",
+    "career": [
+      { "season": "1930/31", "club": "ujpest-1885" },
+      { "season": "1931/32", "club": "ujpest-1885" },
+      { "season": "1932/33", "club": "ujpest-1885" },
+      { "season": "1933/34", "club": "ujpest-1885" },
+      { "season": "1934/35", "club": "ujpest-1885" },
+      { "season": "1935/36", "club": "ujpest-1885" },
+      { "season": "1936/37", "club": "ujpest-1885" },
+      { "season": "1937/38", "club": "ujpest-1885" },
+      { "season": "1938/39", "club": "ujpest-1885" },
+      { "season": "1939/40", "club": "ujpest-1885" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1933, "to": 1933 },
+      { "team": "HUN", "from": 1934, "to": 1934 },
+      { "team": "HUN", "from": 1935, "to": 1935 },
+      { "team": "HUN", "from": 1936, "to": 1936 },
+      { "team": "HUN", "from": 1937, "to": 1937 },
+      { "team": "HUN", "from": 1938, "to": 1938 },
+      { "team": "HUN", "from": 1939, "to": 1939 }
+    ],
+    "awards": [
+      { "name": "Hungarian Championship", "season": "1930/31" },
+      { "name": "Hungarian Championship", "season": "1932/33" },
+      { "name": "Hungarian Championship", "season": "1934/35" },
+      { "name": "Hungarian Championship", "season": "1938/39" },
+      { "name": "Mitropa Cup", "season": "1939" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q570803" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "SZL",
+      "hairText": "Short dark hair, conventional 1930s style",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 191,
+      "player": {
+        "awards": [
+          { "source": "wikipedia" },
+          { "source": "wikipedia" },
+          { "source": "wikipedia" },
+          { "source": "wikipedia" },
+          { "source": "wikipedia" }
+        ],
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "medium",
+        "national": [
+          { "apps": 24, "from": 1933, "goals": 0, "rows": 7, "team": "Hungary", "to": 1939 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 178, "club": "ujpest-1885", "from": 1930, "goals": 2, "to": 1940 }
+        ]
+      }
+    }
+  }
+}

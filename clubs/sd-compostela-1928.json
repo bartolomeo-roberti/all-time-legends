@@ -1,0 +1,53 @@
+{
+  "name": "SD Compostela",
+  "fullName": "Sociedad Deportiva Compostela",
+  "shortName": "SDC",
+  "country": "ESP",
+  "founded": "1928",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#87ceeb",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#87ceeb",
+        "description": "sky blue, white trim; white shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#dbbd6d",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, beige trim; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q929753" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Compostella Peregrina",
+      "cloneShortName": "PEA",
+      "fictionalId": 1307,
+      "foundedSource": "https://www.wikidata.org/wiki/Q929753",
+      "id": 2184,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SD_Compostela&oldid=1383724723",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SD_Compostela&oldid=1383724723",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Compostella",
+      "latinCitySource": "la-label"
+    }
+  }
+}

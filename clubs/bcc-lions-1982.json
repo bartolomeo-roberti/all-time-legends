@@ -1,0 +1,51 @@
+{
+  "name": "BCC Lions",
+  "fullName": "BCC Lions Football Club",
+  "shortName": "BCC",
+  "country": "NGA",
+  "founded": "1982",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gbocum Leonum",
+      "cloneShortName": "LEM",
+      "fictionalId": 1574,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2301230",
+      "id": 2472,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=BCC_Lions&oldid=173642915",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=BCC_Lions&oldid=173642915",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gbocum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

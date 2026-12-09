@@ -1,0 +1,52 @@
+{
+  "name": "Harrison F.C.",
+  "shortName": "HRR",
+  "country": "USA",
+  "founded": "1919",
+  "colours": { "primary": "#1b1712", "secondary": "#ec7820" },
+  "crest": { "partition": "per-saltire", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q4616555" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cearnia Pellium",
+      "cloneShortName": "CBS",
+      "fictionalId": 1891,
+      "foundedSource": "https://nl.wikipedia.org/w/index.php?title=Harrison_FC&oldid=70933144",
+      "id": 2840,
+      "kits": {
+        "away": {
+          "source": "https://nl.wikipedia.org/w/index.php?title=Harrison_FC&oldid=70933144",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://nl.wikipedia.org/w/index.php?title=Harrison_FC&oldid=70933144",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cearnia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

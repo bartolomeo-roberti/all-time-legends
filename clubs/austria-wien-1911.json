@@ -1,0 +1,111 @@
+{
+  "name": "Austria Wien",
+  "fullName": "Fußballklub Austria Wien",
+  "shortName": "FAK",
+  "country": "AUT",
+  "founded": "1911",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5e3883",
+        "pattern": "plain",
+        "trim": "#5e3883",
+        "shorts": "#5e3883",
+        "socks": "#5f04b4",
+        "description": "purple; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Austrian Cup", "season": "1925" },
+    { "competition": "Austrian Cup", "season": "1926" },
+    { "competition": "List of Austrian football champions", "season": "1926" },
+    { "competition": "Austrian Cup", "season": "1933" },
+    { "competition": "Mitropa Cup", "season": "1933" },
+    { "competition": "Austrian Cup", "season": "1935" },
+    { "competition": "Austrian Cup", "season": "1936" },
+    { "competition": "Mitropa Cup", "season": "1936" },
+    { "competition": "Austrian Cup", "season": "1947" },
+    { "competition": "Austrian Cup", "season": "1948" },
+    { "competition": "Austrian Cup", "season": "1949" },
+    { "competition": "Austrian Football Bundesliga", "season": "1949" },
+    { "competition": "Austrian Football Bundesliga", "season": "1950" },
+    { "competition": "Austrian Football Bundesliga", "season": "1953" },
+    { "competition": "Austrian Cup", "season": "1962" },
+    { "competition": "Austrian Football Bundesliga", "season": "1962" },
+    { "competition": "Austrian Football Bundesliga", "season": "1963" },
+    { "competition": "Austrian Cup", "season": "1966/67" },
+    { "competition": "Austrian Cup", "season": "1968/69" },
+    { "competition": "Austrian Football Bundesliga", "season": "1968/69" },
+    { "competition": "Austrian Football Bundesliga", "season": "1969/70" },
+    { "competition": "Austrian Cup", "season": "1970/71" },
+    { "competition": "Austrian Cup", "season": "1973/74" },
+    { "competition": "Austrian Football Bundesliga", "season": "1975/76" },
+    { "competition": "Austrian Cup", "season": "1976/77" },
+    { "competition": "Austrian Football Bundesliga", "season": "1977/78" },
+    { "competition": "Austrian Football Bundesliga", "season": "1978/79" },
+    { "competition": "Austrian Cup", "season": "1979/80" },
+    { "competition": "Austrian Football Bundesliga", "season": "1979/80" },
+    { "competition": "Austrian Football Bundesliga", "season": "1980/81" },
+    { "competition": "Austrian Cup", "season": "1981/82" },
+    { "competition": "Austrian Cup", "season": "1983/84" },
+    { "competition": "Austrian Football Bundesliga", "season": "1983/84" },
+    { "competition": "Austrian Football Bundesliga", "season": "1984/85" },
+    { "competition": "Austrian Cup", "season": "1985/86" },
+    { "competition": "Austrian Football Bundesliga", "season": "1985/86" },
+    { "competition": "Austrian Cup", "season": "1989/90" },
+    { "competition": "Austrian Football Bundesliga", "season": "1990/91" },
+    { "competition": "Austrian Supercup", "season": "1990/91" },
+    { "competition": "Austrian Cup", "season": "1991/92" },
+    { "competition": "Austrian Football Bundesliga", "season": "1991/92" },
+    { "competition": "Austrian Supercup", "season": "1991/92" },
+    { "competition": "Austrian Football Bundesliga", "season": "1992/93" },
+    { "competition": "Austrian Supercup", "season": "1992/93" },
+    { "competition": "Austrian Cup", "season": "1993/94" },
+    { "competition": "Austrian Supercup", "season": "1993/94" },
+    { "competition": "Austrian Cup", "season": "2002/03" },
+    { "competition": "Austrian Football Bundesliga", "season": "2002/03" },
+    { "competition": "Austrian Football Bundesliga", "season": "2003/04" },
+    { "competition": "Austrian Supercup", "season": "2003/04" },
+    { "competition": "Austrian Cup", "season": "2004/05" },
+    { "competition": "Austrian Cup", "season": "2005/06" },
+    { "competition": "Austrian Football Bundesliga", "season": "2005/06" },
+    { "competition": "Austrian Cup", "season": "2006/07" },
+    { "competition": "Austrian Cup", "season": "2008/09" },
+    { "competition": "Austrian Football Bundesliga", "season": "2012/13" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q131209" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vindobona Musica",
+      "cloneShortName": "MCA",
+      "fictionalId": 57,
+      "foundedSource": "https://www.wikidata.org/wiki/Q131209",
+      "id": 115,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Austria_Wien&oldid=1383816724",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Austria_Wien&oldid=1383816724",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vindobona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

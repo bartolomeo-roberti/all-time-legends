@@ -1,0 +1,50 @@
+{
+  "name": "Tecos F.C.",
+  "fullName": "Club Deportivo Tecos",
+  "shortName": "TEC",
+  "country": "MEX",
+  "founded": "1971",
+  "colours": { "primary": "#ecc42a", "secondary": "#88282e" },
+  "crest": { "partition": "per-fess", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffd700",
+        "shorts": "#ffd700",
+        "socks": "#ffd700",
+        "description": "red, yellow trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Zapopanum Solare",
+      "cloneShortName": "SOE",
+      "fictionalId": 1592,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1023185",
+      "id": 2490,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tecos_F.C.&oldid=1377837547",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tecos_F.C.&oldid=1377837547",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Zapopanum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

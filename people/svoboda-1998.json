@@ -1,0 +1,151 @@
+{
+  "name": { "known": "Svoboda", "given": "Michael", "family": "Svoboda", "full": "Michael Svoboda" },
+  "born": "1998",
+  "nationality": "AUT",
+  "appearance": { "height": 195, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2024,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 250,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 250,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 175,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "2020s CDF known for composure; Czech league ball-playing defender.",
+    "careerSummary": "Emerged at Slavia Praha; peak at Sparta Praha (2010s); Czech league stalwart, late-career move to Austria.",
+    "career": [
+      { "season": "2015/16", "club": "sv-schwechat-1903", "apps": 3, "goals": 0 },
+      { "season": "2016/17", "clubName": "Stadlau", "apps": 11, "goals": 1 },
+      { "season": "2017/18", "clubName": "Stadlau", "apps": 31, "goals": 2 },
+      { "season": "2018/19", "clubName": "WSG Tirol", "apps": 26, "goals": 4 },
+      { "season": "2019/20", "clubName": "WSG Tirol", "apps": 31, "goals": 1 },
+      { "season": "2020/21", "club": "venezia-1907", "apps": 19, "goals": 1 },
+      { "season": "2021/22", "club": "venezia-1907", "apps": 18, "goals": 0 },
+      { "season": "2022/23", "club": "venezia-1907", "apps": 22, "goals": 0 },
+      { "season": "2023/24", "club": "venezia-1907", "apps": 23, "goals": 0 },
+      { "season": "2024/25", "club": "venezia-1907", "apps": 16, "goals": 1 },
+      { "season": "2025/26", "club": "venezia-1907", "apps": 29, "goals": 3 },
+      { "season": "2026/27", "club": "brighton-1901", "apps": 2, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 2024, "to": 2024, "caps": 2, "goals": 0 },
+      { "team": "AUT", "from": 2026, "to": 2026, "caps": 2, "goals": 0 }
+    ],
+    "awards": [
+      { "name": "2. Liga", "season": "2018/19" },
+      { "name": "Serie B Promotion play-offs", "season": "2023/24" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q55813157" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MVO",
+      "id": 5783,
+      "lookPhotoDate": "2019",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_WSG_Swarowski_Tirol_(7._Dezember_2019)_62_(Michael_Svoboda).jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "WSG Tirol" },
+          { "source": "wikipedia", "team": "Venezia" }
+        ],
+        "careerSources": [
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table"
+        ],
+        "confidence": "low",
+        "national": [
+          { "rows": 2, "team": "Austria" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "sv-schwechat-1903" }
+        ]
+      }
+    }
+  }
+}

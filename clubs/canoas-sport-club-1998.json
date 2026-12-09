@@ -1,0 +1,49 @@
+{
+  "name": "Canoas Sport Club",
+  "shortName": "CNS",
+  "country": "BRA",
+  "founded": "1998",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#dd0000",
+        "pattern": "plain",
+        "trim": "#dd0000",
+        "shorts": "#dd0000",
+        "socks": "#dd0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#fefefe",
+        "pattern": "plain",
+        "trim": "#fefefe",
+        "shorts": "#fefefe",
+        "socks": "#fefefe",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Canoasum Fertile",
+      "cloneShortName": "CBB",
+      "fictionalId": 1459,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2714208",
+      "id": 2351,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Canoas_Sport_Club&oldid=1354531703",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Canoas_Sport_Club&oldid=1354531703",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Canoasum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

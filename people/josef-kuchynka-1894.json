@@ -1,0 +1,45 @@
+{
+  "name": { "known": "Josef Kuchynka", "given": "Josef", "family": "Kuchynka" },
+  "born": "1894",
+  "nationality": "TCH",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "SK Kladno", "from": 1935, "to": 1936 },
+      { "teamName": "SK Kladno", "from": 1938, "to": 1938 },
+      { "team": "fc-zbrojovka-brno-1913", "from": 1939, "to": 1939 },
+      { "team": "ac-sparta-prague-1893", "from": 1939, "to": 1944 },
+      { "teamName": "Slovena Žilina", "from": 1945, "to": 1946 },
+      { "team": "fc-banik-ostrava-1922", "from": 1946, "to": 1948 },
+      { "teamName": "Garbarnia Kraków", "from": 1948, "to": 1948 },
+      { "team": "wisla-krakow-1906", "from": 1948, "to": 1950 },
+      { "teamName": "Svit Gottwaldov", "from": 1952, "to": 1953 },
+      { "teamName": "Garbarnia Kraków", "from": 1955, "to": 1956 },
+      { "team": "wisla-krakow-1906", "from": 1958, "to": 1958 }
+    ],
+    "honours": [
+      { "team": "ac-sparta-prague-1893", "competition": "Czechoslovak First League", "season": "1938/39" },
+      { "team": "ac-sparta-prague-1893", "competition": "Czechoslovak First League", "season": "1943/44" },
+      { "team": "wisla-krakow-1906", "competition": "Ekstraklasa", "season": "1949" },
+      { "team": "wisla-krakow-1906", "competition": "Ekstraklasa", "season": "1950" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6279958" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Josef_Kuchynka" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 625,
+        "sources": [
+          { "reference": "Q6279958", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Josef_Kuchynka", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Czechoslovak First League titles with Sparta Prague and two Ekstraklasa titles with Wisła Kraków, marking a long top-division career with national titles."
+      },
+      "dnaCode": "JFY",
+      "id": 11413
+    }
+  }
+}

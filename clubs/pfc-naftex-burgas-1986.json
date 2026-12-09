@@ -1,0 +1,50 @@
+{
+  "name": "PFC Naftex Burgas",
+  "shortName": "NAF",
+  "country": "BUL",
+  "founded": "1986",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#009f00",
+        "trim": "#008000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and green vertical stripes, green trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffc907",
+        "pattern": "plain",
+        "trim": "#ffc907",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "amber; green shorts, green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Burgasum Salinarum",
+      "cloneShortName": "BAZ",
+      "fictionalId": 1170,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2299849",
+      "id": 2043,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=PFC_Naftex_Burgas&oldid=168753626",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=PFC_Naftex_Burgas&oldid=168753626",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Burgasum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

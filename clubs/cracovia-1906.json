@@ -1,0 +1,60 @@
+{
+  "name": "Cracovia",
+  "fullName": "Klub Sportowy Cracovia",
+  "shortName": "CRA",
+  "country": "POL",
+  "founded": "1906",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend-sinister", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#f9f9f9",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and red vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "List of Polish football champions", "season": "1921" },
+    { "competition": "Ekstraklasa", "season": "1948" },
+    { "competition": "Polish Cup", "season": "2019/20" },
+    { "competition": "IV liga Lesser Poland", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q24074158" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cracovia Draconis",
+      "cloneShortName": "DRC",
+      "fictionalId": 33,
+      "foundedSource": "https://www.wikidata.org/wiki/Q24074158",
+      "id": 74,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KS_Cracovia&oldid=1384475762",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KS_Cracovia&oldid=1384475762",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cracovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

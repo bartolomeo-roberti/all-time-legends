@@ -1,0 +1,60 @@
+{
+  "name": "Vejle Boldklub",
+  "shortName": "VEJ",
+  "country": "DEN",
+  "founded": "1891",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#e60000",
+        "shorts": "#ffffff",
+        "socks": "#ef0000",
+        "description": "red; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#16544a",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#16544a",
+        "socks": "#000000",
+        "description": "dark teal, white trim; dark teal shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "List of Danish football champions", "season": "1971" },
+    { "competition": "Danish Cup", "season": "1972" },
+    { "competition": "List of Danish football champions", "season": "1972" },
+    { "competition": "Danish Cup", "season": "1976/77" },
+    { "competition": "Danish 1st Division", "season": "1978" },
+    { "competition": "Danish Cup", "season": "1981" },
+    { "competition": "Danish 1st Division", "season": "1984" },
+    { "competition": "List of Danish football champions", "season": "1984" },
+    { "competition": "Danish 1st Division", "season": "2022/23" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Veila Silvestris",
+      "cloneShortName": "VEI",
+      "fictionalId": 424,
+      "foundedSource": "https://www.wikidata.org/wiki/Q737936",
+      "id": 660,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vejle_Boldklub&oldid=1377473685",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Vejle_Boldklub&oldid=1377473685",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Veila",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "name": "IFK Göteborg",
+  "shortName": "GOT",
+  "country": "SWE",
+  "founded": "1904",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0023dd",
+        "trim": "#0023dd",
+        "shorts": "#0023dd",
+        "socks": "#0023dd",
+        "description": "white and blue vertical stripes, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Allsvenskan", "season": "1934/35" },
+    { "competition": "Allsvenskan", "season": "1941/42" },
+    { "competition": "Svenska Cupen", "season": "1978/79" },
+    { "competition": "Svenska Cupen", "season": "1981/82" },
+    { "competition": "UEFA Europa League", "season": "1981/82" },
+    { "competition": "Allsvenskan", "season": "1982" },
+    { "competition": "List of Swedish football champions", "season": "1982" },
+    { "competition": "Svenska Cupen", "season": "1982/83" },
+    { "competition": "Allsvenskan", "season": "1983" },
+    { "competition": "List of Swedish football champions", "season": "1983" },
+    { "competition": "Allsvenskan", "season": "1984" },
+    { "competition": "List of Swedish football champions", "season": "1984" },
+    { "competition": "UEFA Europa League", "season": "1986/87" },
+    { "competition": "Allsvenskan", "season": "1987" },
+    { "competition": "Allsvenskan play-offs", "season": "1987" },
+    { "competition": "List of Swedish football champions", "season": "1987" },
+    { "competition": "Allsvenskan", "season": "1990" },
+    { "competition": "Allsvenskan play-offs", "season": "1990" },
+    { "competition": "List of Swedish football champions", "season": "1990" },
+    { "competition": "Allsvenskan", "season": "1991" },
+    { "competition": "List of Swedish football champions", "season": "1991" },
+    { "competition": "Svenska Cupen", "season": "1991" },
+    { "competition": "Allsvenskan", "season": "1993" },
+    { "competition": "List of Swedish football champions", "season": "1993" },
+    { "competition": "Allsvenskan", "season": "1994" },
+    { "competition": "List of Swedish football champions", "season": "1994" },
+    { "competition": "Allsvenskan", "season": "1995" },
+    { "competition": "List of Swedish football champions", "season": "1995" },
+    { "competition": "Allsvenskan", "season": "1996" },
+    { "competition": "Allsvenskan", "season": "2007" },
+    { "competition": "Svenska Cupen", "season": "2008" },
+    { "competition": "Svenska Supercupen", "season": "2008" },
+    { "competition": "Svenska Cupen", "season": "2012/13" },
+    { "competition": "Svenska Cupen", "season": "2014/15" },
+    { "competition": "Svenska Cupen", "season": "2019/20" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q201567" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gothoburgum Piscatorum",
+      "cloneShortName": "PSC",
+      "fictionalId": 62,
+      "foundedSource": "https://www.wikidata.org/wiki/Q201567",
+      "id": 124,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IFK_G%C3%B6teborg&oldid=1382262987",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=IFK_G%C3%B6teborg&oldid=1382262987",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gothoburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

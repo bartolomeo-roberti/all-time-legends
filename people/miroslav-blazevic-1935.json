@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Miroslav Blažević", "given": "Miroslav", "family": "Blažević" },
+  "born": "1935",
+  "nationality": "CRO",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 175,
+    "otherFormations": ["3-5-2"],
+    "characteristics": { "discipline": -1, "reading": 0, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "teamName": "Vevey", "from": 1968, "to": 1971 },
+      { "team": "fc-sion-1909", "from": 1971, "to": 1976 },
+      { "team": "SUI", "from": 1976, "to": 1976 },
+      { "team": "lausanne-sport-2003", "from": 1976, "to": 1979 },
+      { "team": "hnk-rijeka-1946", "from": 1979, "to": 1980 },
+      { "team": "dinamo-zagreb-1911", "from": 1980, "to": 1983 },
+      { "team": "grasshopper-1886", "from": 1983, "to": 1985 },
+      { "teamName": "Priština", "from": 1985, "to": 1985 },
+      { "team": "dinamo-zagreb-1911", "from": 1986, "to": 1988 },
+      { "team": "nantes-1943", "from": 1988, "to": 1991 },
+      { "team": "paok-fc-1926", "from": 1991, "to": 1992 },
+      { "team": "dinamo-zagreb-1911", "from": 1992, "to": 1994 },
+      { "team": "CRO", "from": 1994, "to": 2000 },
+      { "team": "IRN", "from": 2001, "to": 2001 },
+      { "team": "nk-osijek-1947", "from": 2002, "to": 2002 },
+      { "team": "dinamo-zagreb-1911", "from": 2002, "to": 2003 },
+      { "teamName": "Mura", "from": 2003, "to": 2003 },
+      { "teamName": "Varteks", "from": 2003, "to": 2005 },
+      { "team": "hajduk-split-1911", "from": 2005, "to": 2005 },
+      { "team": "neuchatel-xamax-fcs-1912", "from": 2005, "to": 2006 },
+      { "team": "n-k-zagreb-1903", "from": 2006, "to": 2008 },
+      { "team": "BIH", "from": 2008, "to": 2009 },
+      { "teamName": "Shanghai Shenhua", "from": 2009, "to": 2010 },
+      { "teamName": "China U-23", "from": 2010, "to": 2011 },
+      { "teamName": "Mes Kerman", "from": 2011, "to": 2012 },
+      { "team": "n-k-zagreb-1903", "from": 2012, "to": 2013 },
+      { "teamName": "Sloboda Tuzla", "from": 2014, "to": 2014 },
+      { "teamName": "Zadar", "from": 2014, "to": 2015 }
+    ],
+    "honours": [
+      { "team": "fc-sion-1909", "competition": "Swiss Cup", "season": "1973/74" },
+      { "team": "dinamo-zagreb-1911", "competition": "Yugoslav First League", "season": "1981/82" },
+      { "team": "dinamo-zagreb-1911", "competition": "Yugoslav Cup", "season": "1982/83" },
+      { "team": "grasshopper-1886", "competition": "Swiss Super League", "season": "1983/84" },
+      { "team": "dinamo-zagreb-1911", "competition": "First Football League (Croatia)", "season": "1992/93" },
+      { "team": "dinamo-zagreb-1911", "competition": "Croatian Football Cup", "season": "1993/94" },
+      { "team": "dinamo-zagreb-1911", "competition": "Croatian Football Super Cup", "season": "2002/03" },
+      { "team": "dinamo-zagreb-1911", "competition": "First Football League (Croatia)", "season": "2002/03" },
+      { "team": "hajduk-split-1911", "competition": "Croatian Football Super Cup", "season": "2005/06" },
+      {
+        "team": "n-k-zagreb-1903",
+        "competition": "First League of the Federation of Bosnia and Herzegovina",
+        "season": "2013/14"
+      }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q366788" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Miroslav_Blažević" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His long spell in charge of Croatia and multiple returns to Dinamo Zagreb suggest strong authority and dressing-room control, but his career also included short, unstable jobs that point to less-than-absolute order.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "At the 1998 World Cup he repeatedly adjusted Croatia through knockout wins, including the semifinal run that turned a newly independent nation into a surprise third-place finisher.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He helped develop major young talents in the Croatia setup, most famously the 1998 World Cup generation featuring Boban, Prosinečki, Šuker, Štimac and Jarni, who matured into elite internationals under him.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He took Croatia to third place at the 1998 World Cup, an overachievement that showed he could unify a squad and produce results beyond the paper strength of the team.",
+            "source": "editor"
+          }
+        ],
+        "id": 141,
+        "otherFormations": [
+          {
+            "formation": "3-5-2",
+            "quote": "He kept the 3–5–2 formation that Iran had played with previously in the 96 Asian Cup, in which Iranian national team had won third place.",
+            "source": "https://en.wikipedia.org/wiki/Miroslav_Blažević"
+          }
+        ],
+        "sources": [
+          { "reference": "Q366788", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Miroslav_Blažević", "type": "wikipedia" }
+        ],
+        "starsReason": "Won league titles in Switzerland and Yugoslavia, led Croatia to a World Cup semifinal, and had a long top-division career with multiple domestic trophies."
+      },
+      "dnaCode": "MII",
+      "id": 11095,
+      "lookPhotoDate": "1978-10-16",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Miroslav_Bla%C5%BEevi%C4%87_1978.jpg"
+    }
+  }
+}

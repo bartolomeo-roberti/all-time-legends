@@ -1,0 +1,154 @@
+{
+  "name": { "known": "Tommy Hansson", "given": "Tommy", "family": "Hansson", "full": "Tommy Hansson" },
+  "born": "1956",
+  "nationality": "SWE",
+  "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1985,
+    "mainClub": "malmo-ff-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CFW known for his speed and goal-scoring instincts in the mid-1980s; a standout forward for Sweden.",
+    "careerSummary": "Emerged in Sweden; peak at Malmö FF (late 1970s-early 1980s); contributed to their domestic dominance.",
+    "career": [
+      { "season": "1975", "club": "malmo-ff-1910" },
+      { "season": "1976", "club": "malmo-ff-1910" },
+      { "season": "1977", "club": "malmo-ff-1910" },
+      { "season": "1978", "club": "malmo-ff-1910" },
+      { "season": "1979", "club": "malmo-ff-1910" },
+      { "season": "1980", "club": "malmo-ff-1910" },
+      { "season": "1981", "club": "malmo-ff-1910" },
+      { "season": "1981", "clubName": "IFK Malmö Fotboll" },
+      { "season": "1982", "clubName": "IFK Malmö Fotboll" },
+      { "season": "1983", "clubName": "IFK Malmö Fotboll" },
+      { "season": "1984", "clubName": "IFK Malmö Fotboll" },
+      { "season": "1985", "clubName": "Lunds BK" },
+      { "season": "1986", "clubName": "Lunds BK" },
+      { "season": "1987", "clubName": "Lunds BK" },
+      { "season": "1988", "clubName": "Trelleborgs FF" },
+      { "season": "1989", "clubName": "Trelleborgs FF" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1977, "to": 1977 }
+    ],
+    "honours": [
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "1977" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3992900" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TYA",
+      "id": 9770,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 1, "from": 1977, "goals": 0, "rows": 1, "team": "Sweden", "to": 1977 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 85, "club": "malmo-ff-1910", "from": 1975, "goals": 25, "to": 1981 },
+          { "apps": 98, "clubName": "IFK Malmö Fotboll", "from": 1981, "goals": 34, "to": 1984 },
+          { "clubName": "Lunds BK", "from": 1985, "to": 1987 },
+          { "apps": 43, "clubName": "Trelleborgs FF", "from": 1988, "goals": 13, "to": 1989 }
+        ]
+      }
+    }
+  }
+}

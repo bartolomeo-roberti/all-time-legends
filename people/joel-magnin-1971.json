@@ -1,0 +1,34 @@
+{
+  "name": { "known": "Joël Magnin", "given": "Joël", "family": "Magnin" },
+  "born": "1971",
+  "nationality": "SUI",
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "team": "young-boys-1898", "from": 2008, "to": 2019 },
+      { "team": "neuchatel-xamax-fcs-1912", "from": 2019, "to": 2020 },
+      { "team": "young-boys-1898", "from": 2022 }
+    ],
+    "honours": [
+      { "team": "young-boys-1898", "competition": "Swiss Super League", "season": "2023/24" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1710251" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Joël_Magnin" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 267,
+        "sources": [
+          { "reference": "Q1710251", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Joël_Magnin", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Swiss Super League in 2023/24 with BSC Young Boys but has only a few top-division seasons as head coach."
+      },
+      "dnaCode": "OMG",
+      "id": 11172
+    }
+  }
+}

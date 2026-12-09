@@ -1,0 +1,53 @@
+{
+  "name": "Maccabi Petah Tikva F.C.",
+  "fullName": "Maccabi Petah Tikva Football Club",
+  "shortName": "MPT",
+  "country": "ISR",
+  "founded": "1912",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Toto Cup", "season": "2015/16" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Petah Tikva Sideris",
+      "cloneShortName": "SID",
+      "fictionalId": 612,
+      "foundedSource": "https://www.wikidata.org/wiki/Q49711",
+      "id": 932,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Maccabi_Petah_Tikva_F.C.&oldid=1384394787",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Maccabi_Petah_Tikva_F.C.&oldid=1384394787",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Petah Tikva",
+      "latinCitySource": "la-label"
+    }
+  }
+}

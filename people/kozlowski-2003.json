@@ -1,0 +1,148 @@
+{
+  "name": { "known": "Kozłowski", "given": "Kacper", "family": "Kozłowski", "full": "Kacper Szymon Kozłowski" },
+  "born": "2003",
+  "nationality": "POL",
+  "appearance": {
+    "height": 177,
+    "hairStyle": "crop",
+    "hairColour": "blond",
+    "beardStyle": "stubble",
+    "beardColour": "brown",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2026,
+    "mainClub": "gaziantep-f-k-1988",
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "CMF known for progressive carries and late box arrivals; 2020s Polish league box-to-box talent.",
+    "careerSummary": "Emerged at Pogoń Szczecin; promising at Brighton (2022-); loaned to Vitesse for development.",
+    "career": [
+      { "season": "2018/19", "club": "pogon-szczecin-1948", "apps": 10, "goals": 1 },
+      { "season": "2019/20", "club": "pogon-szczecin-1948", "apps": 10, "goals": 2 },
+      { "season": "2020/21", "club": "pogon-szczecin-1948", "apps": 5, "goals": 2 },
+      { "season": "2021/22", "club": "pogon-szczecin-1948", "apps": 16, "goals": 3 },
+      { "season": "2021/22", "club": "union-saint-gilloise-1897", "apps": 9, "goals": 0 },
+      { "season": "2022/23", "club": "sbv-vitesse-1892", "apps": 29, "goals": 2 },
+      { "season": "2023/24", "club": "sbv-vitesse-1892", "apps": 30, "goals": 3 },
+      { "season": "2024/25", "club": "gaziantep-f-k-1988", "apps": 27, "goals": 4 },
+      { "season": "2025/26", "club": "gaziantep-f-k-1988", "apps": 31, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 2021, "to": 2021, "caps": 6, "goals": 0 },
+      { "team": "POL", "from": 2025, "to": 2025, "caps": 1, "goals": 0 },
+      { "team": "POL", "from": 2026, "to": 2026, "caps": 1, "goals": 0 }
+    ],
+    "awards": [
+      { "name": "Ekstraklasa Young Player of the Month", "season": "2020" },
+      { "name": "Polish Newcomer of the Year", "season": "2021" },
+      { "name": "NXGN (19th of 50)", "season": "2022" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q65973532" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "KZL",
+      "id": 4981,
+      "lookPhotoDate": "2022-11-13",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:GAE_-_Vitesse_-_52498793614_(Kacper_Koz%C5%82owski).jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 3, "team": "Poland" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "pogon-szczecin-1948" }
+        ]
+      }
+    }
+  }
+}

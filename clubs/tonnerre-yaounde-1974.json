@@ -1,0 +1,54 @@
+{
+  "name": "Tonnerre Yaoundé",
+  "shortName": "TOY",
+  "country": "CMR",
+  "founded": "1974",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Cameroonian Cup", "season": "1989" },
+    { "competition": "Cameroonian Cup", "season": "1991" },
+    { "competition": "Cameroonian Cup", "season": "1992" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Yaunde Silvarum",
+      "cloneShortName": "YAU",
+      "fictionalId": 772,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1324370",
+      "id": 1168,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tonnerre_Yaound%C3%A9&oldid=1378046196",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tonnerre_Yaound%C3%A9&oldid=1378046196",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Yaunde",
+      "latinCitySource": "la-label"
+    }
+  }
+}

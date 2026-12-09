@@ -1,0 +1,49 @@
+{
+  "name": "Sagan Tosu",
+  "shortName": "TOS",
+  "country": "JPN",
+  "founded": "1997",
+  "colours": { "primary": "#7fbcdc", "secondary": "#ec729c" },
+  "crest": { "partition": "per-fess", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0d8ac8",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#1ca2d0",
+        "socks": "#1ca2d0",
+        "description": "teal, white trim; turquoise shorts, turquoise socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tosum Limarium",
+      "cloneShortName": "LMR",
+      "fictionalId": 656,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1051238",
+      "id": 998,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sagan_Tosu&oldid=1384385302",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sagan_Tosu&oldid=1384385302",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tosum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

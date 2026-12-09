@@ -1,0 +1,50 @@
+{
+  "name": "A.C. Legnano",
+  "shortName": "LGN",
+  "country": "ITA",
+  "founded": "1913",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#d4aaff",
+        "pattern": "plain",
+        "trim": "#fefefe",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "lilac, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0e0e0e",
+        "pattern": "plain",
+        "trim": "#c891ff",
+        "shorts": "#0e0e0e",
+        "socks": "#0e0e0e",
+        "description": "black, lilac trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ledegnanum Armiferum",
+      "cloneShortName": "RMF",
+      "fictionalId": 857,
+      "foundedSource": "https://www.wikidata.org/wiki/Q289289",
+      "id": 1606,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Legnano&oldid=1382163251",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Legnano&oldid=1382163251",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        }
+      },
+      "latinCity": "Ledegnanum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

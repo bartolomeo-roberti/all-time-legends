@@ -1,0 +1,54 @@
+{
+  "name": "Whitby Town F.C.",
+  "fullName": "Whitby Town Football Club",
+  "shortName": "WHT",
+  "country": "ENG",
+  "founded": "1880",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#3664bc",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and royal blue hoops; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18306" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Witebia Maris",
+      "cloneShortName": "MAS",
+      "fictionalId": 1741,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18306",
+      "id": 2676,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Whitby_Town_F.C.&oldid=1379252194",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Whitby_Town_F.C.&oldid=1379252194",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Witebia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

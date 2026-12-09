@@ -1,0 +1,50 @@
+{
+  "name": "Club Sport Uruguay de Coronado",
+  "shortName": "URU",
+  "country": "CRC",
+  "founded": "1936",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffe517",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "yellow and black vertical stripes, white trim; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffe517",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "yellow, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Iosephopolis Pacata",
+      "cloneShortName": "IOS",
+      "fictionalId": 1256,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1024486",
+      "id": 2133,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Sport_Uruguay&oldid=1384586634",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Sport_Uruguay&oldid=1384586634",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Iosephopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

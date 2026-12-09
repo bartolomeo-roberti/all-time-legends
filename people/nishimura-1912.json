@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Nishimura", "given": "Shōichi", "family": "Nishimura", "full": "Shōichi Nishimura" },
+  "born": "1912",
+  "nationality": "JPN",
+  "appearance": {
+    "height": 178,
+    "build": "athletic",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Nishimura possessed a sharp, athletic build that allowed for quick bursts of speed. His posture was often upright and confident, a reflection of his prowess as a prolific striker."
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1938,
+    "mainClub": "kwangaku-club",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "A classic centre-forward with a deadly eye for goal, Nishimura excels at finding space in the box and finishing with precision, often being the focal point of attacks.",
+    "careerSummary": "Emerging in the early 20th century, Nishimura quickly became a prolific goalscorer for his club, his remarkable finishing ability making him a feared striker in his era and a legend for his national team.",
+    "nationalTeam": [
+      { "team": "JPN", "from": 1934, "to": 1934, "caps": 2, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2535896" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "NSU",
+      "hairText": "Dark, short, slicked back",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 2348,
+      "player": {
+        "confidence": "medium",
+        "national": [
+          { "apps": 2, "from": 1934, "goals": 1, "rows": 1, "team": "Japan", "to": 1934 }
+        ],
+        "noHonours": true
+      }
+    }
+  }
+}

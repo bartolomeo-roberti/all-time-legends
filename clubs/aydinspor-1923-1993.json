@@ -1,0 +1,50 @@
+{
+  "name": "Aydınspor 1923",
+  "shortName": "AYD",
+  "country": "TUR",
+  "founded": "1993",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and white vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "white; white shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tralles Florae",
+      "cloneShortName": "FAE",
+      "fictionalId": 848,
+      "foundedSource": "https://www.wikidata.org/wiki/Q792916",
+      "id": 1292,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ayd%C4%B1nspor_1923&oldid=1346066906",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ayd%C4%B1nspor_1923&oldid=1346066906",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tralles",
+      "latinCitySource": "la-label"
+    }
+  }
+}

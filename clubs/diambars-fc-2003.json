@@ -1,0 +1,51 @@
+{
+  "name": "Diambars FC",
+  "fullName": "Diambars Football Club",
+  "shortName": "DMB",
+  "country": "SEN",
+  "founded": "2003",
+  "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#010101",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red, black trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#ff0000",
+        "trim": "#ff6f00",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white and red hoops, orange trim; red shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Salia Salubris",
+      "cloneShortName": "SLB",
+      "fictionalId": 545,
+      "foundedSource": "https://www.wikidata.org/wiki/Q657883",
+      "id": 824,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Diambars_FC&oldid=1375845900",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Diambars_FC&oldid=1375845900",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Salia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "SD Indautxu",
+  "shortName": "SDI",
+  "country": "ESP",
+  "founded": "1924",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#0000ff",
+        "socks": "#ff0000",
+        "description": "white, red trim; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ff0000",
+        "description": "white, blue trim; blue shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q912844" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bilbaum Montium",
+      "cloneShortName": "BLB",
+      "fictionalId": 1729,
+      "foundedSource": "https://www.wikidata.org/wiki/Q912844",
+      "id": 2664,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SD_Indautxu&oldid=1350613231",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SD_Indautxu&oldid=1350613231",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bilbaum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

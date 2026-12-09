@@ -1,0 +1,34 @@
+{
+  "name": { "known": "Willie Waddell", "given": "Willie", "family": "Waddell" },
+  "born": "1921",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Kilmarnock", "from": 1957, "to": 1965 },
+      { "team": "rangers-f-c-1872", "from": 1969, "to": 1972 }
+    ],
+    "honours": [
+      { "team": "rangers-f-c-1872", "competition": "Scottish League Cup", "season": "1970/71" },
+      { "team": "rangers-f-c-1872", "competition": "UEFA Cup Winners' Cup", "season": "1971/72" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q8019867" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Willie_Waddell" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 706,
+        "sources": [
+          { "reference": "Q8019867", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Willie_Waddell", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Scottish League title, a League Cup, and a UEFA Cup Winners' Cup."
+      },
+      "dnaCode": "WWD",
+      "id": 11473
+    }
+  }
+}

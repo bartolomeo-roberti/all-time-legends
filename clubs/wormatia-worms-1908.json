@@ -1,0 +1,52 @@
+{
+  "name": "Wormatia Worms",
+  "shortName": "WOR",
+  "country": "GER",
+  "founded": "1908",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q819419" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Wormatia Draconis",
+      "cloneShortName": "DIS",
+      "fictionalId": 1723,
+      "foundedSource": "https://www.wikidata.org/wiki/Q819419",
+      "id": 2658,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wormatia_Worms&oldid=1368392327",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Wormatia_Worms&oldid=1368392327",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Wormatia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

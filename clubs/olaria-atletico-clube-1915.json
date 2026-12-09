@@ -1,0 +1,52 @@
+{
+  "name": "Olaria Atlético Clube",
+  "shortName": "OLA",
+  "country": "BRA",
+  "founded": "1915",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#2e3192",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#2e3192",
+        "socks": "#2e3192",
+        "description": "royal blue, white trim; royal blue shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#2e3192",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, royal blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2018179" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Flumen Ianuarii Gemmarum",
+      "cloneShortName": "FEN",
+      "fictionalId": 1766,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2018179",
+      "id": 2701,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olaria_Atl%C3%A9tico_Clube&oldid=1373525361",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olaria_Atl%C3%A9tico_Clube&oldid=1373525361",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Flumen Ianuarii",
+      "latinCitySource": "la-label"
+    }
+  }
+}

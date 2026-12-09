@@ -1,0 +1,55 @@
+{
+  "name": "FC Krylia Sovetov Samara",
+  "shortName": "KRS",
+  "country": "RUS",
+  "founded": "1942",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "falco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#54a5f6",
+        "pattern": "plain",
+        "trim": "#6eb5fc",
+        "shorts": "#000060",
+        "socks": "#000060",
+        "description": "sky blue; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ededed",
+        "pattern": "plain",
+        "trim": "#f6f6f6",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Russian First League", "season": "2014/15" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q274778" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Samara Volucris",
+      "cloneShortName": "VLC",
+      "fictionalId": 889,
+      "foundedSource": "https://www.wikidata.org/wiki/Q274778",
+      "id": 1668,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Krylia_Sovetov_Samara&oldid=1374293838",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Krylia_Sovetov_Samara&oldid=1374293838",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Samara",
+      "latinCitySource": "la-label"
+    }
+  }
+}

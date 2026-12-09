@@ -1,0 +1,56 @@
+{
+  "name": "Hapoel Petah Tikva F.C.",
+  "fullName": "Hapoel Petah Tikva Football Club",
+  "shortName": "HPT",
+  "country": "ISR",
+  "founded": "1934",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga Leumit", "season": "1960/61" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1130537" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Petah Tikva Aeternum",
+      "cloneShortName": "AEM",
+      "fictionalId": 1128,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1130537",
+      "id": 1998,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hapoel_Petah_Tikva_F.C.&oldid=1375184897",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hapoel_Petah_Tikva_F.C.&oldid=1375184897",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Petah Tikva",
+      "latinCitySource": "la-label"
+    }
+  }
+}

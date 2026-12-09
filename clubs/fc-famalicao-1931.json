@@ -1,0 +1,52 @@
+{
+  "name": "FC Famalicão",
+  "shortName": "FAM",
+  "country": "POR",
+  "founded": "1931",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000065",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000066",
+        "pattern": "plain",
+        "trim": "#000065",
+        "shorts": "#000066",
+        "socks": "#000066",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1387105" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vilanova Florum",
+      "cloneShortName": "VIL",
+      "fictionalId": 1705,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1387105",
+      "id": 2640,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Famalic%C3%A3o&oldid=1384313171",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Famalic%C3%A3o&oldid=1384313171",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vilanova",
+      "latinCitySource": "latinized"
+    }
+  }
+}

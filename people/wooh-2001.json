@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Wooh", "given": "Christopher", "family": "Wooh", "full": "Christopher Maurice Wooh" },
+  "born": "2001",
+  "nationality": "CMR",
+  "appearance": {
+    "height": 187,
+    "build": "athletic",
+    "hairStyle": "curls",
+    "hairColour": "black",
+    "beardStyle": "stubble",
+    "skinTone": "dark",
+    "features": "He moves with a fluid, athletic grace, covering ground quickly. His posture is balanced and ready for action."
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "CDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2025,
+    "mainClub": "spartak-moscow-1922",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 42,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "A quick and agile centre-back who is strong in the tackle and good in the air. He offers good recovery pace and reads the game well to intercept passes.",
+    "careerSummary": "Wooh emerged at Rennes, peaking at Burnley, with his later chapter unassigned.",
+    "career": [
+      { "season": "2018/19", "club": "a-s-nancy-lorraine-1910", "apps": 7, "goals": 0 },
+      { "season": "2020/21", "club": "a-s-nancy-lorraine-1910", "apps": 2, "goals": 0 },
+      { "season": "2021/22", "club": "lens-1906", "apps": 5, "goals": 2 },
+      { "season": "2022/23", "club": "lens-1906", "apps": 1, "goals": 0 },
+      { "season": "2022/23", "club": "stade-rennais-f-c-1901", "apps": 13, "goals": 0 },
+      { "season": "2023/24", "club": "stade-rennais-f-c-1901", "apps": 18, "goals": 1 },
+      { "season": "2024/25", "club": "stade-rennais-f-c-1901", "apps": 20, "goals": 0 },
+      { "season": "2025/26", "club": "stade-rennais-f-c-1901", "apps": 2, "goals": 0 },
+      { "season": "2025/26", "club": "spartak-moscow-1922", "apps": 19, "goals": 2 },
+      { "season": "2026/27", "club": "spartak-moscow-1922", "apps": 9, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 2022, "to": 2022, "caps": 4, "goals": 0 },
+      { "team": "CMR", "from": 2023, "to": 2023, "caps": 4, "goals": 1 },
+      { "team": "CMR", "from": 2024, "to": 2024, "caps": 12, "goals": 1 },
+      { "team": "CMR", "from": 2025, "to": 2025, "caps": 4, "goals": 0 },
+      { "team": "CMR", "from": 2026, "to": 2026, "caps": 1, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "spartak-moscow-1922", "competition": "Russian Cup (football)", "season": "2025/26" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q105484986" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "WOO",
+      "hairText": "Black, short, cropped",
+      "id": 2000,
+      "lookPhotoDate": "2025-02-08",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Wooh_asse_srfc_2425.png",
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "medium",
+        "national": [
+          { "rows": 5, "team": "Cameroon" }
+        ],
+        "noHonours": true
+      }
+    }
+  }
+}

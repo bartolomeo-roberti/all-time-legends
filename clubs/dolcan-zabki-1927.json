@@ -1,0 +1,49 @@
+{
+  "name": "Dolcan Ząbki",
+  "shortName": "DOL",
+  "country": "POL",
+  "founded": "1927",
+  "colours": { "primary": "#dc3a2c", "secondary": "#2e3d7a" },
+  "crest": { "partition": "quarterly", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#cc0000",
+        "pattern": "plain",
+        "trim": "#cc0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#b9f571",
+        "pattern": "plain",
+        "trim": "#b9f571",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "beige; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Zabcium Frugiferum",
+      "cloneShortName": "FRM",
+      "fictionalId": 1601,
+      "foundedSource": "https://www.wikidata.org/wiki/Q608642",
+      "id": 2499,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Z%C4%85bkovia_Z%C4%85bki&oldid=1364103852",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Z%C4%85bkovia_Z%C4%85bki&oldid=1364103852",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Zabcium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

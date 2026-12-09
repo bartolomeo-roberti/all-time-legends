@@ -1,0 +1,55 @@
+{
+  "name": "Sociedad Deportiva Aucas",
+  "shortName": "SDA",
+  "country": "ECU",
+  "founded": "1845",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-chevron", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fff200",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#cccccc",
+        "description": "yellow, red trim; red shorts, light grey socks"
+      },
+      "away": {
+        "shirt": "#303030",
+        "pattern": "plain",
+        "trim": "#ffcc00",
+        "shorts": "#111111",
+        "socks": "#000000",
+        "description": "dark grey, yellow trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "LigaPro Serie A", "season": "2022" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2476133" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Quitum Ignium",
+      "cloneShortName": "IGM",
+      "fictionalId": 843,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2476133",
+      "id": 1283,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.D._Aucas&oldid=1383288162",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.D._Aucas&oldid=1383288162",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Quitum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

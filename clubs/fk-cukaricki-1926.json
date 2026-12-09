@@ -1,0 +1,53 @@
+{
+  "name": "FK Čukarički",
+  "fullName": "Fudbalski klub Čukarički",
+  "shortName": "CUK",
+  "country": "SRB",
+  "founded": "1926",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serbian Cup", "season": "2014/15" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Belgradum Gentium",
+      "cloneShortName": "GUM",
+      "fictionalId": 602,
+      "foundedSource": "https://www.wikidata.org/wiki/Q213161",
+      "id": 915,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_%C4%8Cukari%C4%8Dki&oldid=1380633339",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_%C4%8Cukari%C4%8Dki&oldid=1380633339",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Belgradum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

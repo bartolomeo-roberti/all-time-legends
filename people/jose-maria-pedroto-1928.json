@@ -1,0 +1,76 @@
+{
+  "name": { "known": "José Maria Pedroto", "given": "José", "family": "Maria Pedroto" },
+  "born": "1928",
+  "nationality": "POR",
+  "coach": {
+    "stature": 156,
+    "characteristics": { "passingStyle": 1, "discipline": 1, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Académica", "from": 1962, "to": 1964 },
+      { "teamName": "Leixões", "from": 1964, "to": 1965 },
+      { "team": "varzim-s-c-1915", "from": 1965, "to": 1966 },
+      { "team": "porto-1893", "from": 1966, "to": 1969 },
+      { "teamName": "Vitória Setúbal", "from": 1969, "to": 1974 },
+      { "team": "boavista-f-c-1903", "from": 1974, "to": 1976 },
+      { "team": "POR", "from": 1974, "to": 1976 },
+      { "team": "porto-1893", "from": 1976, "to": 1980 },
+      { "team": "vitoria-s-c-1922", "from": 1980, "to": 1982 },
+      { "team": "porto-1893", "from": 1982, "to": 1984 }
+    ],
+    "honours": [
+      { "team": "porto-1893", "competition": "Taça de Portugal", "season": "1967/68" },
+      { "team": "boavista-f-c-1903", "competition": "Taça de Portugal", "season": "1974/75" },
+      { "team": "boavista-f-c-1903", "competition": "Taça de Portugal", "season": "1975/76" },
+      { "team": "porto-1893", "competition": "Taça de Portugal", "season": "1976/77" },
+      { "team": "porto-1893", "competition": "Primeira Liga", "season": "1977/78" },
+      { "team": "porto-1893", "competition": "Primeira Liga", "season": "1978/79" },
+      { "team": "porto-1893", "competition": "Supertaça Cândido de Oliveira", "season": "1983/84" },
+      { "team": "porto-1893", "competition": "Taça de Portugal", "season": "1983/84" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6293101" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/José_Maria_Pedroto" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "passingStyle",
+            "quote": "His sides excelled in ball possession and attacking football, and he was also one of the first managers to introduce a team physician; he was accused by fellow coach Mário Wilson of being a \"master of conflict\" and for having attitudes that \"bordered on racism\", with the pair being often involved in wars of words.",
+            "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Maria_Pedroto"
+          },
+          {
+            "kind": "discipline",
+            "quote": "His teams were known for strong organization and ball possession, but contemporaries also described him as a figure of conflict, which suggests control without elite calm and order.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "He guided Porto to the 1968 Taça de Portugal and led Vitória de Setúbal past Liverpool in the 1969–70 Inter-Cities Fairs Cup, evidence of effective in-game and opponent-specific management.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He was trusted with Portugal’s U18 side early in his coaching career, but his senior record is remembered far more for titles at Porto and Boavista than for producing a stream of youth graduates.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He won two league titles and four Taça de Portugal trophies, including Porto’s first league crown in 19 years in 1977–78, showing a strong ability to lift winning standards.",
+            "source": "editor"
+          }
+        ],
+        "id": 626,
+        "sources": [
+          { "reference": "Q6293101", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/José_Maria_Pedroto", "type": "wikipedia" }
+        ],
+        "starsReason": "Won multiple Primeira Liga titles and Taça de Portugal trophies with Porto and Boavista, establishing a strong domestic record over a long top-division career."
+      },
+      "dnaCode": "OIP",
+      "id": 11414
+    }
+  }
+}

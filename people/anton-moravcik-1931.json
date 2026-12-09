@@ -1,0 +1,148 @@
+{
+  "name": { "known": "Anton Moravčík", "given": "Anton", "family": "Moravčík", "full": "Anton Moravčík" },
+  "born": "1931",
+  "nationality": "TCH",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1960,
+    "mainClub": "sk-slovan-bratislava-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Playmaker known for elegant passing and free kicks; 1950s Czechoslovak midfield maestro.",
+    "careerSummary": "Žilina icon (1953-61); 1960 Czechoslovak League title; 25 caps.",
+    "career": [
+      { "season": "1952", "club": "msk-zilina-1909" },
+      { "season": "1953", "club": "dukla-prague-1948" },
+      { "season": "1954", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1955", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1956", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1957/58", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1958/59", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1959/60", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1960/61", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1961/62", "club": "sk-slovan-bratislava-1919" },
+      { "season": "1962/63", "club": "sk-slovan-bratislava-1919" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1952, "to": 1952 },
+      { "team": "TCH", "from": 1953, "to": 1953 },
+      { "team": "TCH", "from": 1954, "to": 1954 },
+      { "team": "TCH", "from": 1955, "to": 1955 },
+      { "team": "TCH", "from": 1956, "to": 1956 },
+      { "team": "TCH", "from": 1957, "to": 1957 },
+      { "team": "TCH", "from": 1958, "to": 1958 },
+      { "team": "TCH", "from": 1959, "to": 1959 },
+      { "team": "TCH", "from": 1960, "to": 1960 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2464605" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "AVK",
+      "id": 9277,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 25, "from": 1952, "goals": 10, "rows": 9, "team": "Czechoslovakia", "to": 1960 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "msk-zilina-1909", "from": 1952, "to": 1952 },
+          { "club": "dukla-prague-1948", "from": 1953, "to": 1953 },
+          { "club": "sk-slovan-bratislava-1919", "from": 1954, "to": 1963 }
+        ]
+      }
+    }
+  }
+}

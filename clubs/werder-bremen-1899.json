@@ -1,0 +1,76 @@
+{
+  "name": "Werder Bremen",
+  "fullName": "Sportverein Werder Bremen 1899",
+  "shortName": "WER",
+  "country": "GER",
+  "founded": "1899",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#009958",
+        "trim": "#009a59",
+        "shorts": "#ffffff",
+        "socks": "#009a59",
+        "description": "white and green vertical stripes, green trim; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#004432",
+        "pattern": "plain",
+        "trim": "#004432",
+        "shorts": "#004432",
+        "socks": "#004432",
+        "description": "dark green; dark green shorts, dark green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "DFB-Pokal", "season": "1960/61" },
+    { "competition": "Bundesliga", "season": "1964/65" },
+    { "competition": "2. Bundesliga", "season": "1980/81" },
+    { "competition": "Bundesliga", "season": "1987/88" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "1988/89" },
+    { "competition": "DFB-Pokal", "season": "1990/91" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1991/92" },
+    { "competition": "Bundesliga", "season": "1992/93" },
+    { "competition": "DFB-Pokal", "season": "1993/94" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "1993/94" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "1994/95" },
+    { "competition": "UEFA Intertoto Cup", "season": "1998" },
+    { "competition": "DFB-Pokal", "season": "1998/99" },
+    { "competition": "Bundesliga", "season": "2003/04" },
+    { "competition": "DFB-Pokal", "season": "2003/04" },
+    { "competition": "DFL-Ligapokal", "season": "2006" },
+    { "competition": "DFB-Pokal", "season": "2008/09" },
+    { "competition": "Franz Beckenbauer Supercup", "season": "2009/10" },
+    { "competition": "3. Liga", "season": "2022/23" },
+    { "competition": "Saarland Cup", "season": "2022/23" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q51976" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Brema Mercatoria",
+      "cloneShortName": "BMA",
+      "fictionalId": 1510,
+      "foundedSource": "https://www.wikidata.org/wiki/Q51976",
+      "id": 270,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Werder_Bremen&oldid=1383730391",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Werder_Bremen&oldid=1383730391",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Brema",
+      "latinCitySource": "la-label"
+    }
+  }
+}

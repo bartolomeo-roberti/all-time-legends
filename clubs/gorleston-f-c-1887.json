@@ -1,0 +1,50 @@
+{
+  "name": "Gorleston F.C.",
+  "fullName": "Gorleston Football Club",
+  "shortName": "GRL",
+  "country": "ENG",
+  "founded": "1887",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#1a5a00",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green, dark green trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#3333ff",
+        "pattern": "plain",
+        "trim": "#0000cc",
+        "shorts": "#3333ff",
+        "socks": "#3333ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gorlestonum Maris",
+      "cloneShortName": "GRL",
+      "fictionalId": 1374,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5586588",
+      "id": 2252,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gorleston_F.C.&oldid=1369999645",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gorleston_F.C.&oldid=1369999645",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gorlestonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

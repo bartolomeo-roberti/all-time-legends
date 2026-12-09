@@ -1,0 +1,38 @@
+{
+  "name": "SC Veendam",
+  "fullName": "Sportclub Veendam",
+  "shortName": "SCV",
+  "country": "NED",
+  "founded": "1894",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffd700",
+        "pattern": "plain",
+        "trim": "#ffd700",
+        "shorts": "#000000",
+        "socks": "#ffd700",
+        "description": "yellow; black shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Veendamum Turris",
+      "cloneShortName": "TIS",
+      "fictionalId": 1468,
+      "foundedSource": "https://www.wikidata.org/wiki/Q648382",
+      "id": 2360,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Veendam&oldid=1306969587",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Veendamum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "CF Pachuca",
+  "fullName": "Club de Fútbol Pachuca",
+  "shortName": "CFP",
+  "country": "MEX",
+  "founded": "1901",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#093066",
+        "trim": "#093066",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and dark blue vertical stripes, dark blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#093066",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#093066",
+        "socks": "#093066",
+        "description": "dark blue, white trim; dark blue shorts, dark blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ascenso MX", "season": "1995/96" },
+    { "competition": "Liga MX", "season": "1999" },
+    { "competition": "Liga MX", "season": "2001" },
+    { "competition": "CONCACAF Champions Cup", "season": "2002" },
+    { "competition": "Liga MX", "season": "2003" },
+    { "competition": "Copa Sudamericana", "season": "2006" },
+    { "competition": "Liga MX", "season": "2006" },
+    { "competition": "CONCACAF Champions Cup", "season": "2006/07" },
+    { "competition": "Liga MX", "season": "2007" },
+    { "competition": "North American SuperLiga", "season": "2007" },
+    { "competition": "CONCACAF Champions Cup", "season": "2007/08" },
+    { "competition": "CONCACAF Champions Cup", "season": "2009/10" },
+    { "competition": "Copa Pachuca", "season": "2013" },
+    { "competition": "Copa Pachuca", "season": "2014" },
+    { "competition": "Liga MX", "season": "2016" },
+    { "competition": "CONCACAF Champions Cup", "season": "2016/17" },
+    { "competition": "Liga MX", "season": "2022" },
+    { "competition": "CONCACAF Champions Cup", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q736937" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pasuca Sotoensis Auraria",
+      "cloneShortName": "ARR",
+      "fictionalId": 380,
+      "foundedSource": "https://www.wikidata.org/wiki/Q736937",
+      "id": 598,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.F._Pachuca&oldid=1383157762",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.F._Pachuca&oldid=1383157762",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pasuca Sotoensis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

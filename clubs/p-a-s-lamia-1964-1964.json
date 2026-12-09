@@ -1,0 +1,50 @@
+{
+  "name": "P.A.S. Lamia 1964",
+  "fullName": "Panthessalikos Athlitikos Syllogos Lamia 1964",
+  "shortName": "LAB",
+  "country": "GRE",
+  "founded": "1964",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lamia Leonina",
+      "cloneShortName": "LEA",
+      "fictionalId": 1608,
+      "foundedSource": "https://www.wikidata.org/wiki/Q6481836",
+      "id": 2506,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PAS_Lamia_1964&oldid=1379328339",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PAS_Lamia_1964&oldid=1379328339",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lamia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

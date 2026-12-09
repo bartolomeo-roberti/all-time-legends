@@ -1,0 +1,62 @@
+{
+  "name": { "known": "Čestmír Vycpálek", "given": "Čestmír", "family": "Vycpálek" },
+  "born": "1921",
+  "nationality": "CZE",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "palermo-1900", "from": 1958, "to": 1960 },
+      { "teamName": "Siracusa", "from": 1960, "to": 1961 },
+      { "teamName": "Valdagno", "from": 1962, "to": 1964 },
+      { "team": "palermo-1900", "from": 1964, "to": 1965 },
+      { "teamName": "Mazara", "from": 1970, "to": 1970 },
+      { "team": "juventus-1897", "from": 1970, "to": 1974 },
+      { "teamName": "Juve Bagheria" }
+    ],
+    "honours": [
+      { "team": "juventus-1897", "competition": "Serie A", "season": "1971/72" },
+      { "team": "juventus-1897", "competition": "Serie A", "season": "1972/73" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q341391" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Čestmír_Vycpálek" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His Juventus side under him was stable enough to win successive championships and reach the 1973 European Cup final, suggesting good control and organization rather than chaos.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Juventus under Vycpálek reached the 1972–73 European Cup final and the 1973–74 Intercontinental Cup final, showing he could manage big matches and adapt across competition formats.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record centers on established teams rather than clear youth breakthroughs, and the available club histories for Palermo and Juventus do not show a notable stream of teenagers or academy players becoming regulars under him.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Juventus to back-to-back Serie A titles in 1971–72 and 1972–73, a strong sign of a squad he could keep focused and winning over a sustained period.",
+            "source": "editor"
+          }
+        ],
+        "id": 451,
+        "sources": [
+          { "reference": "Q341391", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Čestmír_Vycpálek", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Serie A titles with Juventus in the early 1970s, marking a significant but brief peak in his coaching career."
+      },
+      "dnaCode": "VYC",
+      "id": 11294
+    }
+  }
+}

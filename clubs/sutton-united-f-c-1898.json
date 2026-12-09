@@ -1,0 +1,50 @@
+{
+  "name": "Sutton United F.C.",
+  "fullName": "Sutton United Football Club",
+  "shortName": "SUT",
+  "country": "ENG",
+  "founded": "1898",
+  "colours": { "primary": "#ecc42a", "secondary": "#8e5a2e" },
+  "crest": { "partition": "bordure", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdd00",
+        "pattern": "plain",
+        "trim": "#503121",
+        "shorts": "#ffde00",
+        "socks": "#ffde00",
+        "description": "yellow, maroon trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#045362",
+        "pattern": "plain",
+        "trim": "#045362",
+        "shorts": "#045362",
+        "socks": "#045362",
+        "description": "dark teal; dark teal shorts, dark teal socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Londinium Hortorum",
+      "cloneShortName": "HOT",
+      "fictionalId": 1675,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2454929",
+      "id": 2575,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sutton_United_F.C.&oldid=1384328218",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sutton_United_F.C.&oldid=1384328218",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Londinium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": { "known": "Leslie Lievesley", "given": "Leslie", "family": "Lievesley" },
+  "born": "1911",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 2, "reading": -2, "developing": 0, "motivating": 2 },
+    "spells": [
+      { "teamName": "Heracles Almelo", "from": 1945, "to": 1946 },
+      { "team": "torino-2005", "from": 1947, "to": 1949 },
+      { "teamName": "Italy Olympic", "from": 1948, "to": 1948 }
+    ],
+    "honours": [
+      { "team": "torino-2005", "competition": "Serie A", "season": "1948/49" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3830914" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Leslie_Lievesley" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "He was specifically hired at Torino for his reputation as a tough fitness trainer, which points to a strong emphasis on control and physical standards.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "The record shows him rising from youth coach to first-team duty at Torino, but it does not provide evidence of major in-game tactical interventions or notable match-turning adjustments.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He was first used at Torino as a youth-team coach and there is no record here of him bringing through a notable young player into the first team as a star or regular.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "Torino won the 1948–49 Serie A title with Lievesley on the staff, showing he was part of a championship-winning environment at one of Europe’s strongest sides.",
+            "source": "editor"
+          }
+        ],
+        "id": 486,
+        "sources": [
+          { "reference": "Q3830914", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Leslie_Lievesley", "type": "wikipedia" }
+        ],
+        "starsReason": "Won Serie A with Torino in 1948/49, his only major honour in a brief top-division coaching career."
+      },
+      "dnaCode": "IEE",
+      "id": 11316
+    }
+  }
+}

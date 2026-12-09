@@ -1,0 +1,58 @@
+{
+  "name": "Cosenza Calcio",
+  "fullName": "Cosenza Calcio Srl",
+  "shortName": "CSN",
+  "country": "ITA",
+  "founded": "1914",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "aper" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000050",
+        "pattern": "stripes",
+        "patternColour": "#bb0000",
+        "trim": "#000042",
+        "shorts": "#000050",
+        "socks": "#000050",
+        "description": "navy and red vertical stripes; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie C1", "season": "1987/88" },
+    { "competition": "Serie C1", "season": "1997/98" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1136016" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Consentia Monticola",
+      "cloneShortName": "MLA",
+      "fictionalId": 1716,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1136016",
+      "id": 2651,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cosenza_Calcio&oldid=1380962750",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cosenza_Calcio&oldid=1380962750",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Consentia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

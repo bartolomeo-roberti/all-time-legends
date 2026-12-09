@@ -1,0 +1,53 @@
+{
+  "name": "Selangor F.C.",
+  "fullName": "Selangor Football Club",
+  "shortName": "SEL",
+  "country": "MAS",
+  "founded": "1936",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-chevron", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "plain",
+        "trim": "#faed00",
+        "shorts": "#ef0000",
+        "socks": "#ef0000",
+        "description": "red, yellow trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#4a0018",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, maroon trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Malaysia FA Cup", "season": "1997" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Shahalamum Opulentum",
+      "cloneShortName": "OPL",
+      "fictionalId": 556,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1835695",
+      "id": 841,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Selangor_F.C.&oldid=1382524793",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Selangor_F.C.&oldid=1382524793",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Shahalamum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

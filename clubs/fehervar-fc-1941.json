@@ -1,0 +1,63 @@
+{
+  "name": "Fehérvár FC",
+  "fullName": "Fehérvár Futball Club",
+  "shortName": "FEH",
+  "country": "HUN",
+  "founded": "1941",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "stripes",
+        "patternColour": "#410046",
+        "trim": "#ef0000",
+        "shorts": "#000060",
+        "socks": "#ef0000",
+        "description": "red and maroon vertical stripes; navy shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Nemzeti Bajnokság I", "season": "2010/11" },
+    { "competition": "Ligakupa", "season": "2011/12" },
+    { "competition": "Szuperkupa", "season": "2011/12" },
+    { "competition": "Szuperkupa", "season": "2012/13" },
+    { "competition": "Nemzeti Bajnokság I", "season": "2014/15" },
+    { "competition": "Nemzeti Bajnokság I", "season": "2017/18" },
+    { "competition": "Magyar Kupa", "season": "2018/19" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q326811" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alba Regalis Arborea",
+      "cloneShortName": "ARO",
+      "fictionalId": 535,
+      "foundedSource": "https://www.wikidata.org/wiki/Q326811",
+      "id": 811,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Videoton_FC_Feh%C3%A9rv%C3%A1r&oldid=1384093672",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Videoton_FC_Feh%C3%A9rv%C3%A1r&oldid=1384093672",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alba Regalis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

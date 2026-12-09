@@ -1,0 +1,81 @@
+{
+  "name": "MTK Budapest",
+  "fullName": "Magyar Testgyakorlók Köre Budapest Futball Club",
+  "shortName": "MTK",
+  "country": "HUN",
+  "founded": "1888",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000e8",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f2f2f2",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Nemzeti Bajnokság I", "season": "1903/04" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1907/08" },
+    { "competition": "Magyar Kupa", "season": "1909/10" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1916/17" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1917/18" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1918/19" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1919/20" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1920/21" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1921/22" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1928/29" },
+    { "competition": "Magyar Kupa", "season": "1932" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1936" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1937" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1951" },
+    { "competition": "Magyar Kupa", "season": "1952" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1953" },
+    { "competition": "Mitropa Cup", "season": "1955" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1958" },
+    { "competition": "Magyar Kupa", "season": "1997" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1997" },
+    { "competition": "Magyar Kupa", "season": "1998" },
+    { "competition": "Nemzeti Bajnokság I", "season": "1999" },
+    { "competition": "Magyar Kupa", "season": "1999/00" },
+    { "competition": "Nemzeti Bajnokság I", "season": "2002/03" },
+    { "competition": "Szuperkupa", "season": "2003/04" },
+    { "competition": "Nemzeti Bajnokság II", "season": "2019/20" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q208406" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Budapestinum Thermarum",
+      "cloneShortName": "BUD",
+      "fictionalId": 83,
+      "foundedSource": "https://www.wikidata.org/wiki/Q208406",
+      "id": 167,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MTK_Budapest_FC&oldid=1380856465",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MTK_Budapest_FC&oldid=1380856465",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Budapestinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

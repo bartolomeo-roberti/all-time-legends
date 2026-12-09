@@ -1,0 +1,52 @@
+{
+  "name": "Red Bull Bragantino",
+  "shortName": "BUL",
+  "country": "BRA",
+  "founded": "1928",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "quarterly", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white; red shorts, white socks"
+      },
+      "away": {
+        "shirt": "#5a0a16",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "maroon, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Paulista", "season": "1990" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bragancapaulista Aurea",
+      "cloneShortName": "BAB",
+      "fictionalId": 866,
+      "foundedSource": "https://www.wikidata.org/wiki/Q541744",
+      "id": 1617,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Red_Bull_Bragantino&oldid=1383207966",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Red_Bull_Bragantino&oldid=1383207966",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bragancapaulista",
+      "latinCitySource": "latinized"
+    }
+  }
+}

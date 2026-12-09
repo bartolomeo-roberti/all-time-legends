@@ -1,0 +1,39 @@
+{
+  "name": "Anadia FC",
+  "fullName": "Anadia Futebol Clube",
+  "shortName": "ANA",
+  "country": "POR",
+  "founded": "1926",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "aper" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white and blue vertical stripes; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Anadia Pacata",
+      "cloneShortName": "PTA",
+      "fictionalId": 990,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2845081",
+      "id": 1842,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Anadia_F.C.&oldid=1374391321",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Anadia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

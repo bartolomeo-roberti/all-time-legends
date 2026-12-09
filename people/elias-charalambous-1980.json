@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Elias Charalambous", "given": "Elias", "family": "Charalambous" },
+  "born": "1980",
+  "nationality": "CYP",
+  "appearance": { "hairStyle": "crop", "hairColour": "black", "beardStyle": "full", "skinTone": "medium" },
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "teamName": "AEK Larnaca", "from": 2019, "to": 2020, "caretaker": true },
+      { "teamName": "Ethnikos Achna", "from": 2020, "to": 2021 },
+      { "teamName": "Doxa Katokopias", "from": 2021, "to": 2022 },
+      { "team": "fcsb-1947", "from": 2023, "to": 2026 },
+      { "teamName": "Levadiakos", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "fcsb-1947", "competition": "Liga I", "season": "2023/24" },
+      { "team": "fcsb-1947", "competition": "Liga I", "season": "2024/25" },
+      { "team": "fcsb-1947", "competition": "Supercupa României", "season": "2024/25" },
+      { "team": "fcsb-1947", "competition": "Supercupa României", "season": "2025/26" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1329030" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Elias_Charalambous" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 217,
+        "sources": [
+          { "reference": "Q1329030", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Elias_Charalambous", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Liga I titles and two Supercupa României with FCSB, but has only a few top-division seasons as a head coach."
+      },
+      "dnaCode": "EHB",
+      "id": 11145,
+      "lookPhotoDate": "2023-07-03",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Elias_Charalambous_-_3_July_2023_(cropped).jpg"
+    }
+  }
+}

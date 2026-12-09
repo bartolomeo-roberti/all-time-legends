@@ -1,0 +1,50 @@
+{
+  "name": "FC Bihor Oradea",
+  "fullName": "Fotbal Club Bihor Oradea",
+  "shortName": "BIH",
+  "country": "ROU",
+  "founded": "1958",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#002147",
+        "socks": "#ff0000",
+        "description": "red; navy shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Varadinum Thermarum",
+      "cloneShortName": "VAM",
+      "fictionalId": 1534,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1386940",
+      "id": 2432,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Bihor_Oradea_(1958)&oldid=1380600740",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Bihor_Oradea_(1958)&oldid=1380600740",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Varadinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

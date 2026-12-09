@@ -1,0 +1,56 @@
+{
+  "name": "FC Wacker Innsbruck",
+  "fullName": "Fußballclub Wacker Innsbruck",
+  "shortName": "WAK",
+  "country": "AUT",
+  "founded": "1915",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#008000",
+        "description": "green and black vertical stripes, black trim; white shorts, green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Austrian Cup", "season": "1969/70" },
+    { "competition": "Austrian Football Bundesliga", "season": "1970/71" },
+    { "competition": "Austrian Football Bundesliga", "season": "1971/72" },
+    { "competition": "Austrian Cup", "season": "1972/73" },
+    { "competition": "Austrian Football Bundesliga", "season": "1972/73" },
+    { "competition": "Austrian Cup", "season": "1974/75" },
+    { "competition": "Austrian Football Bundesliga", "season": "1974/75" },
+    { "competition": "Mitropa Cup", "season": "1975" },
+    { "competition": "Mitropa Cup", "season": "1976" },
+    { "competition": "Austrian Football Bundesliga", "season": "1976/77" },
+    { "competition": "Austrian Cup", "season": "1977/78" },
+    { "competition": "Austrian Cup", "season": "1978/79" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2291116" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pons Aeni Transalpinus",
+      "cloneShortName": "TRL",
+      "fictionalId": 523,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2291116",
+      "id": 794,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Wacker_Innsbruck&oldid=1360342045",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pons Aeni",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": { "known": "André Gérard", "given": "André", "family": "Gérard" },
+  "born": "1911",
+  "nationality": "FRA",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "bordeaux-1881", "from": 1947, "to": 1957 },
+      { "teamName": "Nancy", "from": 1957, "to": 1959 },
+      { "team": "sporting-toulon-var-1944", "from": 1959, "to": 1961 },
+      { "team": "TUN", "from": 1963, "to": 1965 },
+      { "team": "stade-francais-football-1900", "from": 1965, "to": 1967 },
+      { "teamName": "Rouen", "from": 1968, "to": 1970 },
+      { "team": "bordeaux-1881", "from": 1970, "to": 1972 }
+    ],
+    "honours": [
+      { "team": "bordeaux-1881", "competition": "Ligue 1", "season": "1949/50" },
+      { "team": "TUN", "competition": "FIFA Arab Cup", "season": "1963" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q118088" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/André_Gérard" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 198,
+        "sources": [
+          { "reference": "Q118088", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/André_Gérard", "type": "wikipedia" }
+        ],
+        "starsReason": "Won Ligue 1 with Bordeaux and the Arab Cup with Tunisia, with a long top-division career spanning over a decade."
+      },
+      "dnaCode": "NDG",
+      "id": 11132
+    }
+  }
+}

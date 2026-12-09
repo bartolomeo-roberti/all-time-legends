@@ -1,0 +1,53 @@
+{
+  "name": "FC Zlín",
+  "shortName": "ZLN",
+  "country": "CZE",
+  "founded": "1919",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "luna" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#aaaacb",
+        "pattern": "hoops",
+        "patternColour": "#ffff00",
+        "trim": "#0000f3",
+        "shorts": "#0000ff",
+        "socks": "#ffff00",
+        "description": "lilac and yellow hoops, blue trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000066",
+        "pattern": "plain",
+        "trim": "#f3f300",
+        "shorts": "#000066",
+        "socks": "#000066",
+        "description": "navy, yellow trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czech Cup", "season": "2016/17" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Zlinum Silenti",
+      "cloneShortName": "SII",
+      "fictionalId": 412,
+      "foundedSource": "https://www.wikidata.org/wiki/Q39183",
+      "id": 642,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Zl%C3%ADn&oldid=1384735087",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Zl%C3%ADn&oldid=1384735087",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Zlinum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "PFC Lokomotiv Mezdra",
+  "shortName": "LME",
+  "country": "BUL",
+  "founded": "1929",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black and white vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mezdra Rupium",
+      "cloneShortName": "MEZ",
+      "fictionalId": 1169,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1868622",
+      "id": 2042,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lokomotiv_Mezdra&oldid=1355914883",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lokomotiv_Mezdra&oldid=1355914883",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mezdra",
+      "latinCitySource": "latinized"
+    }
+  }
+}

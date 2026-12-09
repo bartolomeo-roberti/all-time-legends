@@ -1,0 +1,65 @@
+{
+  "name": "Deportivo La Coruña",
+  "fullName": "Real Club Deportivo de La Coruña",
+  "shortName": "DEP",
+  "country": "ESP",
+  "founded": "1906",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#c0c0c0",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and white vertical stripes, light grey trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, blue trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "1961/62" },
+    { "competition": "Copa del Rey", "season": "1994/95" },
+    { "competition": "Supercopa de España", "season": "1995/96" },
+    { "competition": "La Liga", "season": "1999/00" },
+    { "competition": "Supercopa de España", "season": "2000/01" },
+    { "competition": "Copa del Rey", "season": "2001/02" },
+    { "competition": "Supercopa de España", "season": "2002/03" },
+    { "competition": "UEFA Intertoto Cup", "season": "2008" },
+    { "competition": "Segunda División", "season": "2011/12" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8760" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Acoruna Phari",
+      "cloneShortName": "PHA",
+      "fictionalId": 130,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8760",
+      "id": 253,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_de_A_Coru%C3%B1a&oldid=1384588682",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_de_A_Coru%C3%B1a&oldid=1384588682",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Acoruna",
+      "latinCitySource": "latinized"
+    }
+  }
+}

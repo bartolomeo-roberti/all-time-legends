@@ -1,0 +1,56 @@
+{
+  "name": "Mansfield Town F.C.",
+  "fullName": "Mansfield Town Football Club",
+  "shortName": "MAT",
+  "country": "ENG",
+  "founded": "1897",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "chief", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffc000",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ffe100",
+        "description": "amber, blue trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fafafa",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "FAI Cup", "season": "2002" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18522" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mansfieldum Carbonum",
+      "cloneShortName": "MAE",
+      "fictionalId": 1778,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18522",
+      "id": 2713,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Mansfield_Town_F.C.&oldid=1383549157",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Mansfield_Town_F.C.&oldid=1383549157",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mansfieldum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

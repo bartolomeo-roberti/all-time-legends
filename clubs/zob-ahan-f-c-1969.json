@@ -1,0 +1,50 @@
+{
+  "name": "Zob Ahan F.C.",
+  "fullName": "Zob Ahan Football Club",
+  "shortName": "ZAF",
+  "country": "IRN",
+  "founded": "1969",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#143a37",
+        "pattern": "plain",
+        "trim": "#22353f",
+        "shorts": "#17403c",
+        "socks": "#17403c",
+        "description": "dark green, dark grey trim; dark green shorts, dark green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gabae Zephyri",
+      "cloneShortName": "ZEP",
+      "fictionalId": 1158,
+      "foundedSource": "https://www.wikidata.org/wiki/Q218033",
+      "id": 2030,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Zob_Ahan_Esfahan_F.C.&oldid=1383765687",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Zob_Ahan_Esfahan_F.C.&oldid=1383765687",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gabae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

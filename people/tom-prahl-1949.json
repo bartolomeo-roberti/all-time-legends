@@ -1,0 +1,43 @@
+{
+  "name": { "known": "Tom Prahl", "given": "Tom", "family": "Prahl" },
+  "born": "1949",
+  "nationality": "SWE",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Onslunda IF", "from": 1972, "to": 1975 },
+      { "teamName": "IFK Trelleborg", "from": 1976, "to": 1976 },
+      { "teamName": "Onslunda IF", "from": 1977, "to": 1978 },
+      { "teamName": "IFK Kristianstad", "from": 1979, "to": 1981 },
+      { "teamName": "Kirsebergs IF", "from": 1982, "to": 1989 },
+      { "teamName": "Trelleborgs FF", "from": 1990, "to": 1995 },
+      { "team": "halmstads-bk-1914", "from": 1996, "to": 2001 },
+      { "team": "malmo-ff-1910", "from": 2002, "to": 2005 },
+      { "team": "viking-fk-1899", "from": 2006, "to": 2006 },
+      { "teamName": "Trelleborgs FF", "from": 2007, "to": 2011 }
+    ],
+    "honours": [
+      { "team": "halmstads-bk-1914", "competition": "Allsvenskan", "season": "1997" },
+      { "team": "halmstads-bk-1914", "competition": "Allsvenskan", "season": "2000" },
+      { "team": "malmo-ff-1910", "competition": "Allsvenskan", "season": "2004" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1857644" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Tom_Prahl" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 281,
+        "sources": [
+          { "reference": "Q1857644", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Tom_Prahl", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Sweden with three Allsvenskan titles (Halmstads BK in 1997 and 2000, Malmö FF in 2004)."
+      },
+      "dnaCode": "TLP",
+      "id": 11184
+    }
+  }
+}

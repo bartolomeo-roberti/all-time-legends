@@ -1,0 +1,80 @@
+{
+  "name": "Valencia",
+  "fullName": "Valencia Club de Fútbol",
+  "shortName": "VAL",
+  "country": "ESP",
+  "founded": "1919",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#700010",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white, maroon trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#024560",
+        "pattern": "plain",
+        "trim": "#e86710",
+        "shorts": "#024560",
+        "socks": "#024560",
+        "description": "dark teal, orange trim; dark teal shorts, dark teal socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa del Rey", "season": "1941" },
+    { "competition": "La Liga", "season": "1941/42" },
+    { "competition": "La Liga", "season": "1943/44" },
+    { "competition": "La Liga", "season": "1946/47" },
+    { "competition": "Copa del Rey", "season": "1948/49" },
+    { "competition": "Copa Eva Duarte", "season": "1949/50" },
+    { "competition": "Copa del Rey", "season": "1954" },
+    { "competition": "List of Valencia CF records and statistics", "season": "1954" },
+    { "competition": "Inter-Cities Fairs Cup", "season": "1961/62" },
+    { "competition": "Inter-Cities Fairs Cup", "season": "1962/63" },
+    { "competition": "La Liga", "season": "1970/71" },
+    { "competition": "Copa del Rey", "season": "1978/79" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1979/80" },
+    { "competition": "UEFA Super Cup", "season": "1980/81" },
+    { "competition": "Segunda División", "season": "1986/87" },
+    { "competition": "UEFA Intertoto Cup", "season": "1998" },
+    { "competition": "Copa del Rey", "season": "1998/99" },
+    { "competition": "Supercopa de España", "season": "1999/00" },
+    { "competition": "La Liga", "season": "2001/02" },
+    { "competition": "La Liga", "season": "2003/04" },
+    { "competition": "UEFA Europa League", "season": "2003/04" },
+    { "competition": "UEFA Super Cup", "season": "2004/05" },
+    { "competition": "Copa del Rey", "season": "2007/08" },
+    { "competition": "Tercera División", "season": "2010/11" },
+    { "competition": "Copa del Rey", "season": "2018/19" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q10333" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Valentia Batavorum",
+      "cloneShortName": "BTV",
+      "fictionalId": 129,
+      "foundedSource": "https://www.wikidata.org/wiki/Q10333",
+      "id": 251,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Valencia_CF&oldid=1383867100",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Valencia_CF&oldid=1383867100",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Valentia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

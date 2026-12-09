@@ -1,0 +1,154 @@
+{
+  "name": { "known": "Fernando Vega", "given": "Fernando", "family": "Vega", "full": "Fernando Vega Torres" },
+  "born": "1984",
+  "nationality": "ESP",
+  "appearance": {
+    "height": 177,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "stubble",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2009,
+    "mainClub": "real-betis-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CDF known for composed defending in the late 2000s; strong in aerial duels and precise tackling.",
+    "careerSummary": "Emerged at Real Betis; peaked as a solid defender at Real Betis (2008-10); remembered for his leadership in La Liga.",
+    "career": [
+      { "season": "2003/04", "club": "sevilla-atletico-1958" },
+      { "season": "2004/05", "club": "sevilla-atletico-1958" },
+      { "season": "2005/06", "clubName": "Lorca Deportiva CF", "apps": 39, "goals": 0 },
+      { "season": "2006/07", "club": "real-betis-1907" },
+      { "season": "2007/08", "club": "real-betis-1907" },
+      { "season": "2008/09", "club": "real-betis-1907" },
+      { "season": "2009/10", "club": "real-betis-1907" },
+      { "season": "2010/11", "club": "real-betis-1907" },
+      { "season": "2012/13", "club": "recreativo-de-huelva-1889" },
+      { "season": "2013/14", "club": "recreativo-de-huelva-1889" },
+      { "season": "2014/15", "club": "recreativo-de-huelva-1889" },
+      { "season": "2015/16", "club": "club-deportivo-lugo-1953" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U20", "from": 2002, "to": 2002 },
+      { "team": "ESP", "squad": "U21", "from": 2004, "to": 2004 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1371965" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "FVE",
+      "id": 10237,
+      "lookPhotoDate": "2010-10-27",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Fernandovegabetis.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "sonar",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 3, "from": 2002, "goals": 0, "rows": 1, "team": "Spain U20", "to": 2002 },
+          { "apps": 1, "from": 2004, "goals": 0, "rows": 1, "team": "Spain U21", "to": 2004 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 71, "club": "sevilla-atletico-1958", "from": 2003, "goals": 0, "to": 2005 },
+          { "apps": 39, "clubName": "Lorca Deportiva CF", "from": 2005, "goals": 0, "to": 2006 },
+          { "apps": 115, "club": "real-betis-1907", "from": 2006, "goals": 2, "to": 2011 },
+          { "apps": 77, "club": "recreativo-de-huelva-1889", "from": 2012, "goals": 4, "to": 2015 },
+          { "club": "club-deportivo-lugo-1953", "from": 2015 }
+        ]
+      }
+    }
+  }
+}

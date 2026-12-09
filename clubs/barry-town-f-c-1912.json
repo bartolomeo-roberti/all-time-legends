@@ -1,0 +1,54 @@
+{
+  "name": "Barry Town F.C.",
+  "fullName": "Barry Town United Football Club",
+  "shortName": "BRY",
+  "country": "WAL",
+  "founded": "1912",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "yellow, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#093624",
+        "pattern": "plain",
+        "trim": "#083423",
+        "shorts": "#093624",
+        "socks": "#093624",
+        "description": "dark green; dark green shorts, dark green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Cymru Premier", "season": "2002/03" },
+    { "competition": "Welsh Cup", "season": "2002/03" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barria Vigilans",
+      "cloneShortName": "VIS",
+      "fictionalId": 1066,
+      "foundedSource": "https://www.wikidata.org/wiki/Q809114",
+      "id": 1933,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Barry_Town_United_F.C.&oldid=1379863530",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Barry_Town_United_F.C.&oldid=1379863530",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barria",
+      "latinCitySource": "latinized"
+    }
+  }
+}

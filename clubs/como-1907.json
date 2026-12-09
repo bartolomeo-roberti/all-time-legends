@@ -1,0 +1,58 @@
+{
+  "name": "Como",
+  "fullName": "Como 1907",
+  "shortName": "COM",
+  "country": "ITA",
+  "founded": "1907",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#215aae",
+        "pattern": "plain",
+        "trim": "#215aae",
+        "shorts": "#ffffff",
+        "socks": "#215aae",
+        "description": "royal blue; white shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#000055",
+        "socks": "#ffffff",
+        "description": "white; navy shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie C", "season": "1978/79" },
+    { "competition": "Serie C1", "season": "2000/01" },
+    { "competition": "Serie B", "season": "2001/02" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1120838" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novum Comum Lacustre",
+      "cloneShortName": "LAE",
+      "fictionalId": 6,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1120838",
+      "id": 13,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Como_1907&oldid=1384516647",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Como_1907&oldid=1384516647",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Novum Comum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

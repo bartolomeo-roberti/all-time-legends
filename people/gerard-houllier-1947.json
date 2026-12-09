@@ -1,0 +1,62 @@
+{
+  "name": { "known": "Gérard Houllier", "given": "Gérard", "family": "Houllier" },
+  "born": "1947",
+  "nationality": "FRA",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "teamName": "Le Touquet", "from": 1973, "to": 1976 },
+      { "teamName": "Nœux-les-Mines", "from": 1976, "to": 1982 },
+      { "team": "lens-1906", "from": 1982, "to": 1985 },
+      { "team": "paris-saint-germain-1970", "from": 1985, "to": 1988 },
+      { "team": "FRA", "from": 1992, "to": 1993 },
+      { "teamName": "France U18", "from": 1994, "to": 1996 },
+      { "teamName": "France U20", "from": 1996, "to": 1997 },
+      { "team": "liverpool-1892", "from": 1998, "to": 2004 },
+      { "team": "lyon-1950", "from": 2005, "to": 2007 },
+      { "team": "aston-villa-1874", "from": 2010, "to": 2011 }
+    ],
+    "honours": [
+      { "team": "paris-saint-germain-1970", "competition": "Ligue 1", "season": "1985/86" },
+      { "team": "liverpool-1892", "competition": "EFL Cup", "season": "2000/01" },
+      { "team": "liverpool-1892", "competition": "FA Cup", "season": "2000/01" },
+      { "team": "liverpool-1892", "competition": "UEFA Europa League", "season": "2000/01" },
+      { "team": "liverpool-1892", "competition": "FA Community Shield", "season": "2001/02" },
+      { "team": "liverpool-1892", "competition": "UEFA Super Cup", "season": "2001/02" },
+      { "team": "liverpool-1892", "competition": "EFL Cup", "season": "2002/03" },
+      { "team": "lyon-1950", "competition": "Ligue 1", "season": "2005/06" },
+      { "team": "lyon-1950", "competition": "Trophée des Champions", "season": "2005/06" },
+      { "team": "lyon-1950", "competition": "Ligue 1", "season": "2006/07" },
+      { "team": "lyon-1950", "competition": "Trophée des Champions", "season": "2006/07" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q295615" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Gérard_Houllier" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Houllier began what he described as a five-year programme to rebuild the team, and restore discipline to a squad that had been labelled widely as \"Spice Boys\", as well as begin a continental approach, both tactically and in terms of personnel, to the game starting in 1999.",
+            "source": "https://en.wikipedia.org/wiki/G%C3%A9rard_Houllier"
+          }
+        ],
+        "id": 118,
+        "sources": [
+          { "reference": "Q295615", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Gérard_Houllier", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple league titles (Ligue 1 with PSG and Lyon) and domestic cups (FA Cup, League Cup with Liverpool), as well as a UEFA Cup and UEFA Super Cup."
+      },
+      "dnaCode": "HOE",
+      "id": 11083,
+      "lookPhotoDate": "2008-02-16",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:G%C3%A9rard_Houllier_(cropped).jpg"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Miguel Mejía Barón", "given": "Miguel", "family": "Mejía Barón" },
+  "born": "1944",
+  "nationality": "MEX",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "pumas-unam-1954", "from": 1988, "to": 2002 },
+      { "team": "monterrey-1945", "from": 1991, "to": 1992 },
+      { "team": "MEX", "from": 1993, "to": 1995 },
+      { "team": "atlante-1916", "from": 1996, "to": 1998 },
+      { "team": "tigres-uanl-1960", "from": 1999, "to": 1999 },
+      { "team": "puebla-f-c-1944", "from": 2000, "to": 2000 },
+      { "team": "tigres-uanl-1960", "from": 2016, "to": 2021 }
+    ],
+    "honours": [
+      { "team": "pumas-unam-1954", "competition": "CONCACAF Champions Cup", "season": "1989" },
+      { "team": "pumas-unam-1954", "competition": "Liga MX", "season": "1990/91" },
+      { "team": "MEX", "competition": "CONCACAF Gold Cup", "season": "1993" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1932691" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Miguel_Mejía_Barón" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 290,
+        "sources": [
+          { "reference": "Q1932691", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Miguel_Mejía_Barón", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a national title (Mexican Primera División 1990/91) and continental honours (CONCACAF Champions' Cup 1989, Gold Cup 1993)."
+      },
+      "dnaCode": "MGJ",
+      "id": 11190
+    }
+  }
+}

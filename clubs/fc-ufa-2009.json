@@ -1,0 +1,49 @@
+{
+  "name": "FC Ufa",
+  "shortName": "UFA",
+  "country": "RUS",
+  "founded": "2009",
+  "colours": { "primary": "#8054c0", "secondary": "#50b04a" },
+  "crest": { "partition": "per-bend", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#6c3082",
+        "pattern": "plain",
+        "trim": "#6c3082",
+        "shorts": "#6c3082",
+        "socks": "#6c3082",
+        "description": "purple; purple shorts, purple socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ufa Fluvialis",
+      "cloneShortName": "UFA",
+      "fictionalId": 489,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2137561",
+      "id": 746,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Ufa&oldid=1375882167",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Ufa&oldid=1375882167",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ufa",
+      "latinCitySource": "la-label"
+    }
+  }
+}

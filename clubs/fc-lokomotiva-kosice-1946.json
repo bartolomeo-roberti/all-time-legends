@@ -1,0 +1,57 @@
+{
+  "name": "FC Lokomotíva Košice",
+  "fullName": "Futbalový Klub Lokomotíva Košice",
+  "shortName": "KOS",
+  "country": "SVK",
+  "founded": "1946",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#333366",
+        "pattern": "plain",
+        "trim": "#333366",
+        "shorts": "#333366",
+        "socks": "#333366",
+        "description": "dark blue; dark blue shorts, dark blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czechoslovak Cup", "season": "1977" },
+    { "competition": "Czechoslovak Cup", "season": "1979" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q750974" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cassovia Artificum",
+      "cloneShortName": "RTF",
+      "fictionalId": 1353,
+      "foundedSource": "https://www.wikidata.org/wiki/Q750974",
+      "id": 2230,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lokomot%C3%ADva_Ko%C5%A1ice&oldid=1380286309",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Lokomot%C3%ADva_Ko%C5%A1ice&oldid=1380286309",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cassovia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

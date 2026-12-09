@@ -1,0 +1,59 @@
+{
+  "name": "VfL Bochum",
+  "fullName": "Verein für Leibesübungen Bochum 1848",
+  "shortName": "BCH",
+  "country": "GER",
+  "founded": "1938",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "corvus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#30335a",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#313055",
+        "socks": "#313055",
+        "description": "dark grey, black trim; dark grey shorts, dark grey socks"
+      },
+      "away": {
+        "shirt": "#fdfdff",
+        "pattern": "plain",
+        "trim": "#7edbfe",
+        "shorts": "#81d0fb",
+        "socks": "#fdfdff",
+        "description": "white, sky blue trim; sky blue shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "2. Bundesliga", "season": "1993/94" },
+    { "competition": "2. Bundesliga", "season": "1995/96" },
+    { "competition": "2. Bundesliga", "season": "2005/06" },
+    { "competition": "2. Bundesliga", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q105861" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Baucum Carbonum",
+      "cloneShortName": "BCM",
+      "fictionalId": 274,
+      "foundedSource": "https://www.wikidata.org/wiki/Q105861",
+      "id": 445,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=VfL_Bochum&oldid=1384515873",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=VfL_Bochum&oldid=1384515873",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Baucum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

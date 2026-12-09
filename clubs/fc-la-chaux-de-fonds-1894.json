@@ -1,0 +1,65 @@
+{
+  "name": "FC La Chaux-de-Fonds",
+  "fullName": "Football Club La Chaux-de-Fonds",
+  "shortName": "LCD",
+  "country": "SUI",
+  "founded": "1894",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdd00",
+        "pattern": "plain",
+        "trim": "#ffdd00",
+        "shorts": "#0000ff",
+        "socks": "#ffdd00",
+        "description": "yellow; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#0033ff",
+        "pattern": "plain",
+        "trim": "#f64545",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue, magenta trim; white shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss Cup", "season": "1948" },
+    { "competition": "Swiss Cup", "season": "1951" },
+    { "competition": "Swiss Cup", "season": "1953/54" },
+    { "competition": "Swiss Super League", "season": "1953/54" },
+    { "competition": "Swiss Cup", "season": "1954" },
+    { "competition": "Swiss Super League", "season": "1954/55" },
+    { "competition": "Swiss Cup", "season": "1955" },
+    { "competition": "Swiss Cup", "season": "1956/57" },
+    { "competition": "Swiss Cup", "season": "1957" },
+    { "competition": "Swiss Cup", "season": "1961" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q669109" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chauxum Textorum",
+      "cloneShortName": "CHX",
+      "fictionalId": 997,
+      "foundedSource": "https://www.wikidata.org/wiki/Q669109",
+      "id": 1850,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_La_Chaux-de-Fonds&oldid=1348044762",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_La_Chaux-de-Fonds&oldid=1348044762",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chauxum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

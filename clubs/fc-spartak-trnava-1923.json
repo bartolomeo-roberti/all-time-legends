@@ -1,0 +1,67 @@
+{
+  "name": "FC Spartak Trnava",
+  "fullName": "Football Club Spartak Trnava",
+  "shortName": "TRN",
+  "country": "SVK",
+  "founded": "1923",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Czechoslovak Cup", "season": "1967" },
+    { "competition": "Mitropa Cup", "season": "1967" },
+    { "competition": "Czechoslovak First League", "season": "1967/68" },
+    { "competition": "Czechoslovak First League", "season": "1971/72" },
+    { "competition": "Czechoslovak First League", "season": "1972/73" },
+    { "competition": "Czechoslovak Cup", "season": "1975" },
+    { "competition": "Slovak Cup", "season": "1997/98" },
+    { "competition": "Slovak Super Cup", "season": "1998" },
+    { "competition": "Slovak First Football League", "season": "2017/18" },
+    { "competition": "Slovak Cup", "season": "2021/22" },
+    { "competition": "Slovak Cup", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q459218" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tyrnavia Castrensis",
+      "cloneShortName": "TYR",
+      "fictionalId": 1064,
+      "foundedSource": "https://www.wikidata.org/wiki/Q459218",
+      "id": 1931,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Spartak_Trnava&oldid=1383946626",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Spartak_Trnava&oldid=1383946626",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tyrnavia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

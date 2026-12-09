@@ -1,0 +1,154 @@
+{
+  "name": { "known": "Javier Cárdenas", "given": "Javier", "family": "Cárdenas", "full": "Javier Cárdenas Martínez" },
+  "born": "1952",
+  "nationality": "MEX",
+  "appearance": {
+    "height": 174,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1978,
+    "mainClub": "toluca-fc-1917",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "1970s CMF known for creative playmaking; elegant dribbling in tight spaces.",
+    "careerSummary": "Emerged at Oro; peak at León (1970s); 1971-72 Liga MX winner, 8 Mexico caps.",
+    "career": [
+      { "season": "1973/74", "club": "toluca-fc-1917" },
+      { "season": "1974/75", "club": "toluca-fc-1917" },
+      { "season": "1975/76", "club": "toluca-fc-1917" },
+      { "season": "1976/77", "club": "toluca-fc-1917" },
+      { "season": "1977/78", "club": "toluca-fc-1917" },
+      { "season": "1978/79", "club": "c-d-guadalajara-1906" },
+      { "season": "1979/80", "club": "c-d-guadalajara-1906" },
+      { "season": "1980/81", "club": "c-d-guadalajara-1906" },
+      { "season": "1981/82", "club": "c-d-guadalajara-1906" },
+      { "season": "1982/83", "club": "c-d-guadalajara-1906" },
+      { "season": "1983/84", "club": "c-d-guadalajara-1906" },
+      { "season": "1984/85", "club": "c-d-guadalajara-1906" },
+      { "season": "1985/86", "clubName": "Atlético Irapuato" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1975, "to": 1975 },
+      { "team": "MEX", "from": 1976, "to": 1976 },
+      { "team": "MEX", "from": 1977, "to": 1977 },
+      { "team": "MEX", "from": 1978, "to": 1978 },
+      { "team": "MEX", "from": 1979, "to": 1979 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1495889" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "JAV",
+      "id": 6180,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 12, "from": 1975, "goals": 2, "rows": 5, "team": "Mexico", "to": 1979 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 82, "club": "toluca-fc-1917", "from": 1973, "goals": 22, "to": 1978 },
+          { "apps": 305, "club": "c-d-guadalajara-1906", "from": 1978, "goals": 15, "to": 1985 },
+          { "apps": 0, "clubName": "Atlético Irapuato", "from": 1985, "goals": 0, "to": 1986 }
+        ]
+      }
+    }
+  }
+}

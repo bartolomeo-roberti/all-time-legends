@@ -1,0 +1,50 @@
+{
+  "name": "SV Grödig",
+  "fullName": "Sportverein Grödig",
+  "shortName": "GRD",
+  "country": "AUT",
+  "founded": "1948",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000066",
+        "shorts": "#0000bb",
+        "socks": "#ffffff",
+        "description": "white, navy trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Grodigum Montis",
+      "cloneShortName": "MNT",
+      "fictionalId": 1654,
+      "foundedSource": "https://www.wikidata.org/wiki/Q696514",
+      "id": 2554,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Gr%C3%B6dig&oldid=1378035029",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Gr%C3%B6dig&oldid=1378035029",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Grodigum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

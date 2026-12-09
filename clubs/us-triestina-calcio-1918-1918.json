@@ -1,0 +1,52 @@
+{
+  "name": "US Triestina Calcio 1918",
+  "shortName": "TNA",
+  "country": "ITA",
+  "founded": "1918",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#f8f8f8",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q13381" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tergeste Luminis",
+      "cloneShortName": "TTE",
+      "fictionalId": 1743,
+      "foundedSource": "https://www.wikidata.org/wiki/Q13381",
+      "id": 2678,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Triestina_Calcio_1918&oldid=1382042991",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Triestina_Calcio_1918&oldid=1382042991",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tergeste",
+      "latinCitySource": "la-label"
+    }
+  }
+}

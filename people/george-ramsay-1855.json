@@ -1,0 +1,65 @@
+{
+  "name": { "known": "George Ramsay", "given": "George", "family": "Ramsay" },
+  "born": "1855",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 213,
+    "characteristics": { "passingStyle": 1, "discipline": 1, "reading": 2, "developing": 0, "motivating": 2 },
+    "spells": [
+      { "team": "aston-villa-1874", "from": 1886, "to": 1926 }
+    ],
+    "honours": [
+      { "team": "aston-villa-1874", "competition": "FA Cup", "season": "1886/87" },
+      { "team": "aston-villa-1874", "competition": "FA Cup", "season": "1894/95" },
+      { "team": "aston-villa-1874", "competition": "FA Cup", "season": "1896/97" },
+      { "team": "aston-villa-1874", "competition": "FA Cup", "season": "1904/05" },
+      { "team": "aston-villa-1874", "competition": "FA Cup", "season": "1912/13" },
+      { "team": "aston-villa-1874", "competition": "FA Cup", "season": "1919/20" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1508144" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/George_Ramsay_(footballer,_born_1855)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "passingStyle",
+            "quote": "A pioneer of the passing game, which he learned in his native Scotland, Aston Villa became renowned for their short, slick combination passing under his leadership.",
+            "source": "https://en.wikipedia.org/wiki/George_Ramsay_(footballer%2C_born_1855)"
+          },
+          {
+            "kind": "discipline",
+            "quote": "His long, stable hold over Villa for 1,327 matches suggests strong control and organization, though the record does not provide specific evidence of unusually strict discipline.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Le sue idee innovative, la sua arma più potente, una fitta ragnatela di passaggi, corti e veloci, e la sua \"sagacia tattica\" lasciarono un profondo segno nella storia del football.",
+            "source": "https://it.wikipedia.org/wiki/George_Ramsay"
+          },
+          {
+            "kind": "developing",
+            "quote": "Local players such as Devey, Athersmith, Spencer, Bache, Walker and Moss were the stars of Aston Villa's six league titles under him.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "George Ramsay led Aston Villa for 42 years and delivered six Football League titles and six FA Cups, a haul that ranks among the greatest reigns in football history.",
+            "source": "editor"
+          }
+        ],
+        "id": 30,
+        "sources": [
+          { "reference": "Q1508144", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/George_Ramsay_(footballer,_born_1855)", "type": "wikipedia" }
+        ],
+        "starsReason": "Won six First Division titles and six FA Cups with Aston Villa over a 30-year top-division career, establishing them as a dominant force in early English football."
+      },
+      "dnaCode": "RAA",
+      "id": 11036
+    }
+  }
+}

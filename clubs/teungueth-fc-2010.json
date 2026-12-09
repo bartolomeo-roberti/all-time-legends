@@ -1,0 +1,50 @@
+{
+  "name": "Teungueth FC",
+  "fullName": "Teungueth Football Club",
+  "shortName": "TEU",
+  "country": "SEN",
+  "founded": "2010",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow, blue trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000044",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white, navy trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rufisqua Salutaris",
+      "cloneShortName": "RUF",
+      "fictionalId": 1231,
+      "foundedSource": "https://www.wikidata.org/wiki/Q104698417",
+      "id": 2108,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Teungueth_FC&oldid=176069005",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Teungueth_FC&oldid=176069005",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rufisqua",
+      "latinCitySource": "latinized"
+    }
+  }
+}

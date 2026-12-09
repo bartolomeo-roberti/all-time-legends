@@ -1,0 +1,50 @@
+{
+  "name": "FC Rotor Volgograd",
+  "fullName": "Football Club Rotor Volgograd",
+  "shortName": "ROV",
+  "country": "RUS",
+  "founded": "1929",
+  "colours": { "primary": "#3a72c8", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-pale", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#80bfff",
+        "pattern": "plain",
+        "trim": "#000066",
+        "shorts": "#000066",
+        "socks": "#81c0ff",
+        "description": "sky blue, navy trim; navy shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f6f6f6",
+        "shorts": "#000066",
+        "socks": "#ffffff",
+        "description": "white; navy shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Volgogradum Aeneum",
+      "cloneShortName": "VAD",
+      "fictionalId": 1440,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1059186",
+      "id": 2326,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Rotor_Volgograd&oldid=1374355266",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Rotor_Volgograd&oldid=1374355266",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Volgogradum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

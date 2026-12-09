@@ -1,0 +1,54 @@
+{
+  "name": "FC Anyang",
+  "fullName": "Football Club Anyang",
+  "shortName": "ANY",
+  "country": "KOR",
+  "founded": "2013",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#4b1d80",
+        "pattern": "plain",
+        "trim": "#4b1d80",
+        "shorts": "#171715",
+        "socks": "#171715",
+        "description": "purple; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "K League", "season": "2000" },
+    { "competition": "K League Super Cup", "season": "2001" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aniangum Montium",
+      "cloneShortName": "NNG",
+      "fictionalId": 530,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1833814",
+      "id": 805,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Anyang&oldid=1380980029",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Anyang&oldid=1380980029",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aniangum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

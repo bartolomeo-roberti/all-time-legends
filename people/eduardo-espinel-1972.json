@@ -1,0 +1,39 @@
+{
+  "name": { "known": "Eduardo Espinel", "given": "Eduardo", "family": "Espinel" },
+  "born": "1972",
+  "nationality": "URU",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Unión", "from": 2008, "to": 2009 },
+      { "teamName": "Rodó", "from": 2010, "to": 2010 },
+      { "teamName": "Plaza Colonia", "from": 2014, "to": 2016 },
+      { "teamName": "Santiago Wanderers", "from": 2016, "to": 2017 },
+      { "team": "montevideo-wanderers-futbol-club-1902", "from": 2018, "to": 2018 },
+      { "team": "rampla-juniors-football-club-1914", "from": 2019, "to": 2019 },
+      { "teamName": "Guabirá", "from": 2019, "to": 2020 },
+      { "teamName": "Plaza Colonia", "from": 2021, "to": 2022 },
+      { "teamName": "Cerro Largo", "from": 2023, "to": 2023 },
+      { "team": "racing-montevideo-1919", "from": 2023, "to": 2024 },
+      { "teamName": "CD Olimpia", "from": 2025 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q24567379" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Eduardo_Espinel" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 346,
+        "sources": [
+          { "reference": "Q24567379", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Eduardo_Espinel", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career in top divisions with two league titles in Uruguay and Honduras, but no sustained success at the highest level."
+      },
+      "dnaCode": "ESP",
+      "id": 11226
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": { "known": "Dariusz Wdowczyk", "given": "Dariusz", "family": "Wdowczyk" },
+  "born": "1962",
+  "nationality": "POL",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Polonia Warsaw", "from": 1998, "to": 2000 },
+      { "teamName": "Wisła Płock", "from": 2000, "to": 2001 },
+      { "team": "rts-widzew-lodz-1910", "from": 2001, "to": 2002 },
+      { "teamName": "Korona Kielce", "from": 2002, "to": 2004 },
+      { "team": "legia-warsaw-1916", "from": 2005, "to": 2007 },
+      { "teamName": "Polonia Warsaw", "from": 2007, "to": 2008 },
+      { "team": "pogon-szczecin-1948", "from": 2013, "to": 2014 },
+      { "team": "wisla-krakow-1906", "from": 2016, "to": 2016 },
+      { "teamName": "Piast Gliwice", "from": 2017, "to": 2017 }
+    ],
+    "honours": [
+      { "team": "legia-warsaw-1916", "competition": "Ekstraklasa", "season": "2005/06" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q932537" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Dariusz_Wdowczyk" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 737,
+        "sources": [
+          { "reference": "Q932537", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Dariusz_Wdowczyk", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Poland with two Ekstraklasa titles and domestic cups, but no major international success."
+      },
+      "dnaCode": "WDW",
+      "id": 11497,
+      "lookPhotoDate": "2013-09-20",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Dariusz_Wdowczyk_2013.jpg"
+    }
+  }
+}

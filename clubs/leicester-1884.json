@@ -1,0 +1,70 @@
+{
+  "name": "Leicester",
+  "fullName": "Leicester City Football Club",
+  "shortName": "LEI",
+  "country": "ENG",
+  "founded": "1884",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#5d0018",
+        "pattern": "plain",
+        "trim": "#fcfaf5",
+        "shorts": "#ffffff",
+        "socks": "#800000",
+        "description": "maroon, white trim; white shorts, dark red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL Cup", "season": "1963/64" },
+    { "competition": "Football League Second Division", "season": "1970/71" },
+    { "competition": "FA Community Shield", "season": "1971/72" },
+    { "competition": "Football League Second Division", "season": "1979/80" },
+    { "competition": "EFL Championship play-offs", "season": "1994" },
+    { "competition": "EFL Championship play-offs", "season": "1996" },
+    { "competition": "EFL Cup", "season": "1996/97" },
+    { "competition": "EFL Cup", "season": "1999/00" },
+    { "competition": "EFL League One", "season": "2008/09" },
+    { "competition": "National League (division)", "season": "2011/12" },
+    { "competition": "EFL Championship", "season": "2013/14" },
+    { "competition": "Premier League", "season": "2015/16" },
+    { "competition": "FA Cup", "season": "2020/21" },
+    { "competition": "FA Community Shield", "season": "2021/22" },
+    { "competition": "EFL Championship", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19481" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Leicestria Venatica",
+      "cloneShortName": "VCA",
+      "fictionalId": 121,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19481",
+      "id": 234,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Leicester_City_F.C.&oldid=1384678619",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Leicester_City_F.C.&oldid=1384678619",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Leicestria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

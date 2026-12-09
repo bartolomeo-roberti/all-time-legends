@@ -1,0 +1,54 @@
+{
+  "name": "Envigado Fútbol Club",
+  "shortName": "ENV",
+  "country": "COL",
+  "founded": "1989",
+  "colours": { "primary": "#ec7820", "secondary": "#50b04a" },
+  "crest": { "partition": "per-fess", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#20611e",
+        "pattern": "stripes",
+        "patternColour": "#ff7010",
+        "trim": "#de4514",
+        "shorts": "#de4514",
+        "socks": "#de4514",
+        "description": "dark green and orange vertical stripes, orange trim; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#ff7010",
+        "trim": "#ffa970",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and orange vertical stripes, pink trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Categoría Primera B", "season": "2007" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Envigadum Montium",
+      "cloneShortName": "ENV",
+      "fictionalId": 601,
+      "foundedSource": "https://www.wikidata.org/wiki/Q332636",
+      "id": 913,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Envigado_F.C.&oldid=1379190090",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Envigado_F.C.&oldid=1379190090",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Envigadum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

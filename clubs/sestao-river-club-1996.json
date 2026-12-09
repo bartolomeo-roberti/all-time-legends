@@ -1,0 +1,53 @@
+{
+  "name": "Sestao River Club",
+  "shortName": "SRI",
+  "country": "ESP",
+  "founded": "1996",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#00782f",
+        "trim": "#00792b",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and green vertical stripes, green trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#e3f6fc",
+        "pattern": "plain",
+        "trim": "#a3e3f3",
+        "shorts": "#ffffff",
+        "socks": "#aee6f5",
+        "description": "white, light blue trim; white shorts, light blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q579901" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sestaum Piscatorum",
+      "cloneShortName": "STM",
+      "fictionalId": 1859,
+      "foundedSource": "https://www.wikidata.org/wiki/Q579901",
+      "id": 2794,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sestao_River_Club&oldid=1382324557",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sestao_River_Club&oldid=1382324557",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sestaum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

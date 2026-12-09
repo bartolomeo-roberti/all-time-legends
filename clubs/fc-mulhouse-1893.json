@@ -1,0 +1,54 @@
+{
+  "name": "FC Mulhouse",
+  "fullName": "Football Club Mulhouse",
+  "shortName": "MUL",
+  "country": "FRA",
+  "founded": "1893",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000088",
+        "socks": "#ffffff",
+        "description": "white; navy shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000088",
+        "pattern": "plain",
+        "trim": "#87cefa",
+        "shorts": "#000088",
+        "socks": "#000088",
+        "description": "navy, sky blue trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q640726" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mulhusia Textoria",
+      "cloneShortName": "TIA",
+      "fictionalId": 1079,
+      "foundedSource": "https://www.wikidata.org/wiki/Q640726",
+      "id": 1947,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Mulhouse&oldid=1371670193",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Mulhouse&oldid=1371670193",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mulhusia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

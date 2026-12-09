@@ -1,0 +1,56 @@
+{
+  "name": "Excelsior AC Roubaix",
+  "shortName": "EXR",
+  "country": "FRA",
+  "founded": "1922",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "lupa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coupe de France", "season": "1933" },
+    { "competition": "Coupe de la Réunion", "season": "2004" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1383478" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rosbacum Lanariorum",
+      "cloneShortName": "RAD",
+      "fictionalId": 1765,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1383478",
+      "id": 2700,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Excelsior_AC_(France)&oldid=1342206859",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Excelsior_AC_(France)&oldid=1342206859",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rosbacum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

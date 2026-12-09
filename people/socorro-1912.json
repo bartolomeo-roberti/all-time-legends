@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Socorro", "given": "Héctor", "family": "Socorro", "full": "Héctor Socorro Varela" },
+  "born": "1912",
+  "nationality": "CUB",
+  "appearance": { "height": 175, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "iberia",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CFW known for clinical finishing in 1935; Cuba's prolific goal-poacher.",
+    "careerSummary": "Cuban star of the 1930s; prolific scorer in domestic leagues; key figure in Cuba's 1938 World Cup campaign.",
+    "career": [
+      { "season": "1933/34", "clubName": "Iberia Havanna" },
+      { "season": "1934/35", "clubName": "Iberia Havanna" },
+      { "season": "1935/36", "clubName": "Iberia Havanna" },
+      { "season": "1936/37", "clubName": "Iberia Havanna" },
+      { "season": "1938/39", "clubName": "CD Puentes Grandes" }
+    ],
+    "nationalTeam": [
+      { "teamName": "Cuban", "from": 1934, "to": 1934 },
+      { "teamName": "Cuban", "from": 1935, "to": 1935 },
+      { "teamName": "Cuban", "from": 1936, "to": 1936 },
+      { "teamName": "Cuban", "from": 1937, "to": 1937 },
+      { "teamName": "Cuban", "from": 1938, "to": 1938 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2697559" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "HCC",
+      "id": 10920,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "from": 1934, "rows": 5, "team": "Cuban", "to": 1938 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "iberia" }
+        ]
+      }
+    }
+  }
+}

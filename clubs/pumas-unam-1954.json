@@ -1,0 +1,71 @@
+{
+  "name": "Pumas UNAM",
+  "fullName": "Club Universidad Nacional A.C.",
+  "shortName": "PUN",
+  "country": "MEX",
+  "founded": "1954",
+  "colours": { "primary": "#2e3d7a", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-saltire", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#131739",
+        "pattern": "plain",
+        "trim": "#caab71",
+        "shorts": "#ffffff",
+        "socks": "#131739",
+        "description": "navy, beige trim; white shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#caab71",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, beige trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa MX", "season": "1974/75" },
+    { "competition": "Campeón de Campeones", "season": "1975/76" },
+    { "competition": "Liga MX", "season": "1976/77" },
+    { "competition": "CONCACAF Champions Cup", "season": "1980" },
+    { "competition": "Liga MX", "season": "1980/81" },
+    { "competition": "Copa Interamericana", "season": "1981" },
+    { "competition": "CONCACAF Champions Cup", "season": "1982" },
+    { "competition": "CONCACAF Champions Cup", "season": "1989" },
+    { "competition": "Liga MX", "season": "1990/91" },
+    { "competition": "Copa Pachuca", "season": "1994" },
+    { "competition": "Liga MX", "season": "2004" },
+    { "competition": "Santiago Bernabéu Trophy", "season": "2004" },
+    { "competition": "Campeón de Campeones", "season": "2004/05" },
+    { "competition": "Liga MX", "season": "2009" },
+    { "competition": "Liga MX", "season": "2011" },
+    { "competition": "Indian Super League", "season": "2014" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1143000" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mexicopolis Aurea",
+      "cloneShortName": "MEX",
+      "fictionalId": 471,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1143000",
+      "id": 720,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pumas_UNAM&oldid=1384540741",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pumas_UNAM&oldid=1384540741",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mexicopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

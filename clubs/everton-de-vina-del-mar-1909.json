@@ -1,0 +1,49 @@
+{
+  "name": "Everton de Viña del Mar",
+  "shortName": "EVM",
+  "country": "CHI",
+  "founded": "1909",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#002544",
+        "pattern": "plain",
+        "trim": "#ffed00",
+        "shorts": "#003159",
+        "socks": "#003159",
+        "description": "navy, yellow trim; dark blue shorts, dark blue socks"
+      },
+      "away": {
+        "shirt": "#ffed00",
+        "pattern": "plain",
+        "trim": "#1f3281",
+        "shorts": "#ffed00",
+        "socks": "#ffed00",
+        "description": "yellow, dark blue trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vinea Maris Litoralis",
+      "cloneShortName": "VMA",
+      "fictionalId": 576,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1103684",
+      "id": 877,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Everton_de_Vi%C3%B1a_del_Mar&oldid=1382136062",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Everton_de_Vi%C3%B1a_del_Mar&oldid=1382136062",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vinea Maris",
+      "latinCitySource": "la-label"
+    }
+  }
+}

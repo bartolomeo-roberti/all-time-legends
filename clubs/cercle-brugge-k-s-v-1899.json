@@ -1,0 +1,56 @@
+{
+  "name": "Cercle Brugge K.S.V.",
+  "fullName": "Cercle Brugge Koninklijke Sportvereniging",
+  "shortName": "CEB",
+  "country": "BEL",
+  "founded": "1899",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#0ed926",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, green trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#eeeeee",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Belgian Second Division", "season": "1970/71" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q364698" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Brugae Textrinae",
+      "cloneShortName": "BAK",
+      "fictionalId": 737,
+      "foundedSource": "https://www.wikidata.org/wiki/Q364698",
+      "id": 1115,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cercle_Brugge_KSV&oldid=1383729077",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cercle_Brugge_KSV&oldid=1383729077",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Brugae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

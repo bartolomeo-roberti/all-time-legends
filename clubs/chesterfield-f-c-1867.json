@@ -1,0 +1,52 @@
+{
+  "name": "Chesterfield F.C.",
+  "shortName": "CHS",
+  "country": "ENG",
+  "founded": "1867",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0044ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0042ff",
+        "description": "blue, white trim; white shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ff6170",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, pink trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "EFL League Two", "season": "2013/14" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chesterfieldum Carbonis",
+      "cloneShortName": "CHS",
+      "fictionalId": 487,
+      "foundedSource": "https://www.wikidata.org/wiki/Q48935",
+      "id": 744,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chesterfield_F.C.&oldid=1383877946",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chesterfield_F.C.&oldid=1383877946",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chesterfieldum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

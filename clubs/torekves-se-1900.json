@@ -1,0 +1,53 @@
+{
+  "name": "Törekvés SE",
+  "fullName": "Törekvés Sport Egyesület",
+  "shortName": "TRK",
+  "country": "HUN",
+  "founded": "1900",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "blue; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "blue; white shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Nemzeti Bajnokság II", "season": "1941/42" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Budapestinum Pulcherrimum",
+      "cloneShortName": "BAY",
+      "fictionalId": 993,
+      "foundedSource": "https://www.wikidata.org/wiki/Q12816605",
+      "id": 1846,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=T%C3%B6rekv%C3%A9s_SE&oldid=1328601005",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=T%C3%B6rekv%C3%A9s_SE&oldid=1328601005",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Budapestinum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

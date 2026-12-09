@@ -1,0 +1,39 @@
+{
+  "name": { "known": "Miroslav Brozović", "given": "Miroslav", "family": "Brozović" },
+  "born": "1917",
+  "nationality": "YUG",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "fk-sarajevo-1946", "from": 1948, "to": 1952 },
+      { "team": "fk-sarajevo-1946", "from": 1954, "to": 1956 },
+      { "team": "fk-zeljeznicar-sarajevo-1921", "from": 1956, "to": 1958 },
+      { "team": "fk-sarajevo-1946", "from": 1959, "to": 1961 },
+      { "team": "fk-sarajevo-1946", "from": 1966, "to": 1967 },
+      { "team": "fk-sarajevo-1946", "from": 1969, "to": 1970 }
+    ],
+    "honours": [
+      { "team": "fk-sarajevo-1946", "competition": "Yugoslav Second League", "season": "1948/49" },
+      { "team": "fk-zeljeznicar-sarajevo-1921", "competition": "Yugoslav Second League", "season": "1956/57" },
+      { "team": "fk-sarajevo-1946", "competition": "Yugoslav First League", "season": "1966/67" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1280887" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Miroslav_Brozović" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 212,
+        "sources": [
+          { "reference": "Q1280887", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Miroslav_Brozović", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Yugoslav First League title with Sarajevo in 1966/67, but no other major titles."
+      },
+      "dnaCode": "OZO",
+      "id": 11141
+    }
+  }
+}

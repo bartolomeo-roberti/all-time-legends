@@ -1,0 +1,59 @@
+{
+  "name": { "known": "Fred Pentland", "given": "Fred", "family": "Pentland" },
+  "born": "1883",
+  "nationality": "ENG",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "passingStyle": 1 },
+    "spells": [
+      { "teamName": "Germany Olympic", "from": 1914, "to": 1914 },
+      { "teamName": "AS Strasbourg", "from": 1919, "to": 1919 },
+      { "teamName": "France Olympic", "from": 1920, "to": 1920 },
+      { "team": "racing-de-santander-1913", "from": 1920, "to": 1921 },
+      { "team": "athletic-bilbao-1898", "from": 1922, "to": 1925 },
+      { "team": "atletico-madrid-1903", "from": 1925, "to": 1926 },
+      { "team": "real-oviedo-1926", "from": 1926, "to": 1927 },
+      { "team": "atletico-madrid-1903", "from": 1927, "to": 1929 },
+      { "team": "athletic-bilbao-1898", "from": 1929, "to": 1933 },
+      { "team": "atletico-madrid-1903", "from": 1934, "to": 1935 },
+      { "teamName": "Barrow", "from": 1938, "to": 1940 }
+    ],
+    "honours": [
+      { "team": "athletic-bilbao-1898", "competition": "Copa del Rey", "season": "1923" },
+      { "team": "athletic-bilbao-1898", "competition": "La Liga", "season": "1929/30" },
+      { "team": "athletic-bilbao-1898", "competition": "Copa del Rey", "season": "1930" },
+      { "team": "athletic-bilbao-1898", "competition": "La Liga", "season": "1930/31" },
+      { "team": "athletic-bilbao-1898", "competition": "Copa del Rey", "season": "1931" },
+      { "team": "athletic-bilbao-1898", "competition": "Copa del Rey", "season": "1932" },
+      { "team": "athletic-bilbao-1898", "competition": "Copa del Rey", "season": "1933" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2476354" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Fred_Pentland" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "passingStyle",
+            "quote": "He revolutionised the way Athletic Club played, favouring the short-passing game, and in 1923 he led the club to victory in the Copa del Rey.",
+            "source": "https://en.wikipedia.org/wiki/Fred_Pentland"
+          }
+        ],
+        "id": 348,
+        "sources": [
+          { "reference": "Q2476354", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Fred_Pentland", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple La Liga titles and Copa del Rey wins at Athletic Bilbao."
+      },
+      "dnaCode": "FFP",
+      "id": 11227,
+      "lookPhotoDate": "1909",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Fredbpentlandengland1909.jpg"
+    }
+  }
+}

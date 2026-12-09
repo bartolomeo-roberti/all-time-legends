@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Zafeiris", "given": "Christos", "family": "Zafeiris", "full": "Christos Zafeiris" },
+  "born": "2003",
+  "nationality": "GRE",
+  "appearance": {
+    "height": 174,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2026,
+    "mainClub": "paok-fc-1926",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Central midfielder known for his energy and versatility; a promising talent in Greek football in the early 2020s.",
+    "careerSummary": "Emerged at Panionios; peak at AEK Athens (2020-23); emerging as a key midfielder in Greek football.",
+    "career": [
+      { "season": "2020", "clubName": "Grorud", "apps": 20, "goals": 0 },
+      { "season": "2021", "clubName": "Grorud", "apps": 27, "goals": 2 },
+      { "season": "2022", "club": "fk-haugesund-1993", "apps": 29, "goals": 4 },
+      { "season": "2022/23", "club": "sk-slavia-prague-1892", "apps": 15, "goals": 1 },
+      { "season": "2023/24", "club": "sk-slavia-prague-1892", "apps": 27, "goals": 3 },
+      { "season": "2024/25", "club": "sk-slavia-prague-1892", "apps": 30, "goals": 5 },
+      { "season": "2024/25", "club": "slavia-prag-b", "apps": 1, "goals": 0 },
+      { "season": "2025/26", "club": "sk-slavia-prague-1892", "apps": 17, "goals": 3 },
+      { "season": "2025/26", "club": "paok-fc-1926", "apps": 16, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 2024, "to": 2024, "caps": 5, "goals": 0 },
+      { "team": "GRE", "from": 2025, "to": 2025, "caps": 9, "goals": 0 },
+      { "team": "GRE", "from": 2026, "to": 2026, "caps": 6, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "sk-slavia-prague-1892", "competition": "Czech Cup", "season": "2022/23" },
+      { "team": "sk-slavia-prague-1892", "competition": "Czech First League", "season": "2024/25" }
+    ],
+    "awards": [
+      { "name": "Eliteserien Young Player of the Month", "season": "2022" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q108938309" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ZAF",
+      "id": 7532,
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 3, "team": "Greece" }
+        ],
+        "noHonours": true
+      }
+    }
+  }
+}

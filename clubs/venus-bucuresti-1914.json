@@ -1,0 +1,63 @@
+{
+  "name": "Venus București",
+  "shortName": "VEN",
+  "country": "ROU",
+  "founded": "1914",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#979700",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#000000",
+        "description": "gold, yellow trim; yellow shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga I", "season": "1928/29" },
+    { "competition": "Liga I", "season": "1931/32" },
+    { "competition": "Romanian Hockey League", "season": "1933" },
+    { "competition": "Liga I", "season": "1933/34" },
+    { "competition": "Romanian Hockey League", "season": "1936" },
+    { "competition": "Liga I", "season": "1936/37" },
+    { "competition": "Liga I", "season": "1938/39" },
+    { "competition": "Liga I", "season": "1939/40" },
+    { "competition": "Romanian Hockey League", "season": "1944" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1635116" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bucaresta Silvestris",
+      "cloneShortName": "BUC",
+      "fictionalId": 28,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1635116",
+      "id": 64,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Venus_Bucure%C8%99ti&oldid=1381877342",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Venus_Bucure%C8%99ti&oldid=1381877342",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bucaresta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

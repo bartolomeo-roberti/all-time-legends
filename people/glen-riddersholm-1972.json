@@ -1,0 +1,39 @@
+{
+  "name": { "known": "Glen Riddersholm", "given": "Glen", "family": "Riddersholm" },
+  "born": "1972",
+  "nationality": "DEN",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Ikast fS (youth)", "from": 1995, "to": 1999 },
+      { "team": "fc-midtjylland-1999", "from": 1999, "to": 2006 },
+      { "teamName": "Denmark U17", "from": 2006, "to": 2008 },
+      { "team": "fc-midtjylland-1999", "from": 2011, "to": 2015 },
+      { "team": "aarhus-gymnastikforening-1880", "from": 2015, "to": 2017 },
+      { "team": "sonderjyske-fodbold-2004", "from": 2019, "to": 2021 },
+      { "teamName": "IFK Norrköping", "from": 2022, "to": 2023 }
+    ],
+    "honours": [
+      { "team": "fc-midtjylland-1999", "competition": "Danish Superliga", "season": "2014/15" },
+      { "team": "sonderjyske-fodbold-2004", "competition": "Danish Cup", "season": "2019/20" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5567989" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Glen_Riddersholm" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 596,
+        "sources": [
+          { "reference": "Q5567989", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Glen_Riddersholm", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Denmark with a Danish Superliga title and a Danish Cup, but no major international success."
+      },
+      "dnaCode": "IDD",
+      "id": 11390
+    }
+  }
+}

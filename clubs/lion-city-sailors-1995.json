@@ -1,0 +1,58 @@
+{
+  "name": "Lion City Sailors",
+  "fullName": "Lion City Sailors Football Club",
+  "shortName": "LCS",
+  "country": "SGP",
+  "founded": "1995",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#0000dd",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000dd",
+        "pattern": "plain",
+        "trim": "#80bfff",
+        "shorts": "#ffffff",
+        "socks": "#0000dd",
+        "description": "blue, sky blue trim; white shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Singapore Community Shield", "season": "2022" },
+    { "competition": "Singapore Cup", "season": "2022/23" },
+    { "competition": "Singapore Community Shield", "season": "2024" },
+    { "competition": "Singapore Cup", "season": "2024/25" },
+    { "competition": "Singapore Premier League", "season": "2024/25" },
+    { "competition": "Singapore Cup", "season": "2025/26" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Singapora Mercatoria",
+      "cloneShortName": "SNG",
+      "fictionalId": 931,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1140598",
+      "id": 1749,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lion_City_Sailors_FC&oldid=1384392427",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lion_City_Sailors_FC&oldid=1384392427",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Singapora",
+      "latinCitySource": "latinized"
+    }
+  }
+}

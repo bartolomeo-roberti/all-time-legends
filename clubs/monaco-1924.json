@@ -1,0 +1,76 @@
+{
+  "name": "Monaco",
+  "fullName": "Association Sportive de Monaco Football Club",
+  "shortName": "ASM",
+  "country": "FRA",
+  "founded": "1924",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#fe0000",
+        "socks": "#fe0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#563138",
+        "pattern": "plain",
+        "trim": "#522830",
+        "shorts": "#542d34",
+        "socks": "#542d34",
+        "description": "dark grey, maroon trim; dark grey shorts, dark grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coupe de France", "season": "1959/60" },
+    { "competition": "Ligue 1", "season": "1960/61" },
+    { "competition": "Coupe Charles Drago", "season": "1961" },
+    { "competition": "Trophée des Champions", "season": "1961/62" },
+    { "competition": "Coupe de France", "season": "1962/63" },
+    { "competition": "Ligue 1", "season": "1962/63" },
+    { "competition": "Ligue 2", "season": "1976/77" },
+    { "competition": "Ligue 1", "season": "1977/78" },
+    { "competition": "Coupe de France", "season": "1979/80" },
+    { "competition": "Ligue 1", "season": "1981/82" },
+    { "competition": "Coupe de France", "season": "1984/85" },
+    { "competition": "Trophée des Champions", "season": "1985/86" },
+    { "competition": "Ligue 1", "season": "1987/88" },
+    { "competition": "Coupe de France", "season": "1990/91" },
+    { "competition": "Ligue 1", "season": "1996/97" },
+    { "competition": "Trophée des Champions", "season": "1997/98" },
+    { "competition": "Ligue 1", "season": "1999/00" },
+    { "competition": "Trophée des Champions", "season": "2000/01" },
+    { "competition": "Coupe de la Ligue", "season": "2002/03" },
+    { "competition": "Ligue 2", "season": "2012/13" },
+    { "competition": "Ligue 1", "season": "2016/17" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q180305" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Monoecus Rupis",
+      "cloneShortName": "RPS",
+      "fictionalId": 125,
+      "foundedSource": "https://www.wikidata.org/wiki/Q180305",
+      "id": 244,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Monaco_FC&oldid=1384303490",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Monaco_FC&oldid=1384303490",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Monoecus",
+      "latinCitySource": "latinized"
+    }
+  }
+}

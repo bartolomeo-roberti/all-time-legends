@@ -1,0 +1,56 @@
+{
+  "name": "FC Ingolstadt 04",
+  "shortName": "FCI",
+  "country": "GER",
+  "founded": "2004",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#080808",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "2. Bundesliga", "season": "2014/15" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q170117" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ingolstadium Castrense",
+      "cloneShortName": "CSE",
+      "fictionalId": 596,
+      "foundedSource": "https://www.wikidata.org/wiki/Q170117",
+      "id": 904,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Ingolstadt_04&oldid=1381498532",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Ingolstadt_04&oldid=1381498532",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ingolstadium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

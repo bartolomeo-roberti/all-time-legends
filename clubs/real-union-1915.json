@@ -1,0 +1,53 @@
+{
+  "name": "Real Unión",
+  "shortName": "UNN",
+  "country": "ESP",
+  "founded": "1915",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#670e36",
+        "pattern": "plain",
+        "trim": "#66ccff",
+        "shorts": "#ffffff",
+        "socks": "#95bfe5",
+        "description": "maroon, sky blue trim; white shorts, sky blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q726810" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Oeasso Silvestris",
+      "cloneShortName": "SIS",
+      "fictionalId": 1730,
+      "foundedSource": "https://www.wikidata.org/wiki/Q726810",
+      "id": 2665,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Uni%C3%B3n&oldid=1383785761",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Uni%C3%B3n&oldid=1383785761",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Oeasso",
+      "latinCitySource": "la-label"
+    }
+  }
+}

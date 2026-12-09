@@ -1,0 +1,53 @@
+{
+  "name": "Stade Lavallois",
+  "fullName": "Stade Lavallois Mayenne Football Club",
+  "shortName": "LAV",
+  "country": "FRA",
+  "founded": "1902",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff6000",
+        "pattern": "plain",
+        "trim": "#ff6000",
+        "shorts": "#ff6000",
+        "socks": "#ff6000",
+        "description": "orange; orange shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff6000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, orange trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q760736" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vallis Guidonis Fluvialis",
+      "cloneShortName": "VLL",
+      "fictionalId": 483,
+      "foundedSource": "https://www.wikidata.org/wiki/Q760736",
+      "id": 740,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stade_Lavallois&oldid=1374008850",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stade_Lavallois&oldid=1374008850",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vallis Guidonis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

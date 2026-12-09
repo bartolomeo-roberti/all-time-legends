@@ -1,0 +1,49 @@
+{
+  "name": "Fremad Amager",
+  "shortName": "FRD",
+  "country": "DEN",
+  "founded": "1910",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1b47a5",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#1b47a5",
+        "description": "royal blue, white trim; white shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hafnia Daniae",
+      "cloneShortName": "HAH",
+      "fictionalId": 983,
+      "foundedSource": "https://www.wikidata.org/wiki/Q549650",
+      "id": 1833,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fremad_Amager&oldid=1382992991",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Fremad_Amager&oldid=1382992991",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hafnia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

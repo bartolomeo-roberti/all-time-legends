@@ -1,0 +1,49 @@
+{
+  "name": "Richmond Kickers",
+  "shortName": "RIC",
+  "country": "USA",
+  "founded": "1993",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#1a315d",
+        "pattern": "plain",
+        "trim": "#1a315d",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark blue; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ricmondia Fluvialis",
+      "cloneShortName": "RIC",
+      "fictionalId": 1221,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1784644",
+      "id": 2098,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Richmond_Kickers&oldid=1379537929",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Richmond_Kickers&oldid=1379537929",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ricmondia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "name": { "known": "Baby", "given": "Amara", "family": "Baby", "full": "Amara Baby" },
+  "born": "1989",
+  "nationality": "SEN",
+  "appearance": {
+    "height": 183,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2012,
+    "mainClub": "lb-chateauroux-1883",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CDF known for aggressive man-marking and leadership; late 2000s Senegalese defensive stalwart.",
+    "careerSummary": "Emerged at ASC Linguère; rock at Rennes (1995-2002); Coupe de France winner (1999).",
+    "career": [
+      { "season": "2008/09", "club": "lb-chateauroux-1883" },
+      { "season": "2009/10", "club": "lb-chateauroux-1883" },
+      { "season": "2010/11", "club": "lb-chateauroux-1883" },
+      { "season": "2011/12", "club": "lb-chateauroux-1883" },
+      { "season": "2012/13", "club": "lb-chateauroux-1883" },
+      { "season": "2012/13", "club": "le-mans-f-c-1985" },
+      { "season": "2013/14", "club": "lb-chateauroux-1883" },
+      { "season": "2013/14", "club": "stade-lavallois-1902" },
+      { "season": "2014/15", "club": "aj-auxerre-1905" },
+      { "season": "2015/16", "club": "royal-charleroi-s-c-1904" }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "from": 2015, "to": 2015 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2841178" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "BAY",
+      "id": 7595,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "from": 2015, "rows": 1, "team": "Senegal", "to": 2015 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 87, "club": "lb-chateauroux-1883", "from": 2008, "goals": 8, "to": 2014 },
+          { "apps": 32, "club": "le-mans-f-c-1985", "from": 2012, "goals": 1, "to": 2013 },
+          { "apps": 25, "club": "stade-lavallois-1902", "from": 2013, "goals": 6, "to": 2014 },
+          { "apps": 20, "club": "aj-auxerre-1905", "from": 2014, "goals": 5, "to": 2015 },
+          { "club": "royal-charleroi-s-c-1904", "from": 2015 }
+        ]
+      }
+    }
+  }
+}

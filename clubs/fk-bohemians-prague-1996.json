@@ -1,0 +1,50 @@
+{
+  "name": "FK Bohemians Prague",
+  "shortName": "BOH",
+  "country": "CZE",
+  "founded": "1996",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#008000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "green and white vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Praga Vltavensis",
+      "cloneShortName": "VLT",
+      "fictionalId": 1041,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1388830",
+      "id": 1905,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Bohemians_Prague_(St%C5%99%C3%AD%C5%BEkov)&oldid=1366328968",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Bohemians_Prague_(St%C5%99%C3%AD%C5%BEkov)&oldid=1366328968",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Praga",
+      "latinCitySource": "la-label"
+    }
+  }
+}

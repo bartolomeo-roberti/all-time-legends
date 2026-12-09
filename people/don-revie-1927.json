@@ -1,0 +1,72 @@
+{
+  "name": { "known": "Don Revie", "given": "Don", "family": "Revie" },
+  "born": "1927",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "tempo": 5, "discipline": 1, "reading": -1, "developing": 2, "motivating": 0 },
+    "spells": [
+      { "team": "leeds-1919", "from": 1961, "to": 1974 },
+      { "team": "ENG", "from": 1974, "to": 1977 },
+      { "team": "UAE", "from": 1977, "to": 1980 },
+      { "teamName": "Al-Nasr", "from": 1980, "to": 1984 },
+      { "teamName": "Al-Ahly", "from": 1984, "to": 1984 }
+    ],
+    "honours": [
+      { "team": "leeds-1919", "competition": "Football League Second Division", "season": "1963/64" },
+      { "team": "leeds-1919", "competition": "EFL Cup", "season": "1967/68" },
+      { "team": "leeds-1919", "competition": "Inter-Cities Fairs Cup", "season": "1967/68" },
+      { "team": "leeds-1919", "competition": "Football League First Division", "season": "1968/69" },
+      { "team": "leeds-1919", "competition": "FA Community Shield", "season": "1969/70" },
+      { "team": "leeds-1919", "competition": "Inter-Cities Fairs Cup", "season": "1970/71" },
+      { "team": "leeds-1919", "competition": "FA Cup", "season": "1971/72" },
+      { "team": "leeds-1919", "competition": "Football League First Division", "season": "1973/74" },
+      { "team": "ENG", "competition": "British Home Championship", "season": "1974/75" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q350795" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Don_Revie" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "tempo",
+            "quote": "Considerato come uno dei più grandi maestri del calcio inglese della panchina, Revie importò il suo modo di giocare nella fase offensiva dove cercava di non dare punti di riferimento agli avversari, per questo motivo voleva un gioco veloce, basato molto sui cambi di posizione e sui continui spostamenti di centrocampisti e attaccanti che si muovevano in perfetta sintonia.",
+            "source": "https://it.wikipedia.org/wiki/Don_Revie"
+          },
+          {
+            "kind": "discipline",
+            "quote": "Revie’s Leeds were famed for their structured, disciplined style, and the 1973–74 title team set a Football League record by going 29 league matches unbeaten at the start of the season.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "His Leeds side repeatedly adapted across a long spell at the top, but his England tenure produced only 14 wins in 29 matches, suggesting excellent preparation yet not quite elite in-game adjustment at international level.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "He developed a youth policy at the club, notable graduates of which would be Eddie Gray, Norman Hunter, Peter Lorimer and Paul Reaney.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He turned Leeds into a title force, winning the First Division in 1968–69 and 1973–74 plus the FA Cup in 1972, despite the club being much less decorated before his reign.",
+            "source": "editor"
+          }
+        ],
+        "id": 55,
+        "sources": [
+          { "reference": "Q350795", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Don_Revie", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two First Division titles, an FA Cup, and two Inter-Cities Fairs Cups with Leeds United over a 13-year spell, establishing them as a top club in England."
+      },
+      "dnaCode": "REE",
+      "id": 11046
+    }
+  }
+}

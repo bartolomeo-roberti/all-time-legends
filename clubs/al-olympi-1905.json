@@ -1,0 +1,56 @@
+{
+  "name": "Al-Olympi",
+  "fullName": "Al-Olympi Club Alexandria",
+  "shortName": "ALY",
+  "country": "EGY",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Egyptian Premier League", "season": "1965/66" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2741517" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alexandria Luminosa",
+      "cloneShortName": "LSA",
+      "fictionalId": 1070,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2741517",
+      "id": 194,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympic_Club_(Egypt)&oldid=1383569774",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympic_Club_(Egypt)&oldid=1383569774",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alexandria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

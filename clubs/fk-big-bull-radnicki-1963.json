@@ -1,0 +1,51 @@
+{
+  "name": "FK Big Bull Radnički",
+  "fullName": "Fudbalski Klub Big Bull Radnički",
+  "shortName": "BIG",
+  "country": "SRB",
+  "founded": "1963",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "hoops",
+        "patternColour": "#fff000",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#0047ab",
+        "description": "black and yellow hoops, yellow trim; black shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#fdee00",
+        "pattern": "plain",
+        "trim": "#fdee00",
+        "shorts": "#007ba7",
+        "socks": "#007ba7",
+        "description": "yellow; teal shorts, teal socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Naissus Thermarum",
+      "cloneShortName": "NAI",
+      "fictionalId": 1117,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5426069",
+      "id": 1986,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Ba%C4%8Dinci&oldid=1347248238",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Ba%C4%8Dinci&oldid=1347248238",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Naissus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

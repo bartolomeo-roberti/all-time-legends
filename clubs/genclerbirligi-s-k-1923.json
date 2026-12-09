@@ -1,0 +1,59 @@
+{
+  "name": "Gençlerbirliği S.K.",
+  "fullName": "Gençlerbirliği Spor Kulübü",
+  "shortName": "GEN",
+  "country": "TUR",
+  "founded": "1923",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ff0909",
+        "trim": "#404040",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes, dark grey trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Albanian Cup", "season": "1996/97" },
+    { "competition": "Turkish Cup", "season": "2000/01" },
+    { "competition": "Icelandic Men's Football Cup", "season": "2019" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q641373" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ancyra Leonum",
+      "cloneShortName": "LEO",
+      "fictionalId": 549,
+      "foundedSource": "https://www.wikidata.org/wiki/Q641373",
+      "id": 831,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gen%C3%A7lerbirli%C4%9Fi_S.K.&oldid=1380965460",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gen%C3%A7lerbirli%C4%9Fi_S.K.&oldid=1380965460",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ancyra",
+      "latinCitySource": "la-label"
+    }
+  }
+}

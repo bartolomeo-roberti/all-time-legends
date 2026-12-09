@@ -1,0 +1,155 @@
+{
+  "name": { "known": "Munguía", "given": "Antonio", "family": "Munguía", "full": "Antonio Munguía Flores" },
+  "born": "1942",
+  "nationality": "MEX",
+  "appearance": {
+    "height": 173,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1968,
+    "mainClub": "cruz-azul-1927",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "Central midfielder known for his creative playmaking and vision in the late 1960s Mexican league.",
+    "careerSummary": "Emerged at León; peak at Guadalajara (1960s); midfield icon in Mexican football.",
+    "career": [
+      { "season": "1962/63", "club": "necaxa-1923" },
+      { "season": "1963/64", "club": "necaxa-1923" },
+      { "season": "1964/65", "club": "necaxa-1923" },
+      { "season": "1965/66", "club": "necaxa-1923" },
+      { "season": "1966/67", "club": "cruz-azul-1927" },
+      { "season": "1967/68", "club": "cruz-azul-1927" },
+      { "season": "1968/69", "club": "cruz-azul-1927" },
+      { "season": "1969/70", "club": "cruz-azul-1927" },
+      { "season": "1970/71", "club": "cruz-azul-1927" },
+      { "season": "1971/72", "club": "cruz-azul-1927" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1965, "to": 1965 },
+      { "team": "MEX", "from": 1966, "to": 1966 },
+      { "team": "MEX", "from": 1967, "to": 1967 },
+      { "team": "MEX", "from": 1968, "to": 1968 },
+      { "team": "MEX", "from": 1969, "to": 1969 },
+      { "team": "MEX", "from": 1970, "to": 1970 },
+      { "team": "MEX", "from": 1971, "to": 1971 }
+    ],
+    "honours": [
+      { "team": "MEX", "competition": "CONCACAF Gold Cup", "season": "1965" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q603767" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ANU",
+      "id": 8832,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Antonio_Mungu%C3%ADa.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 44, "from": 1965, "goals": 0, "rows": 7, "team": "Mexico", "to": 1971 }
+        ],
+        "palmares": [
+          { "competition": "CONCACAF Gold Cup", "count": 1 }
+        ],
+        "stays": [
+          { "club": "necaxa-1923", "from": 1962, "goals": 12, "to": 1966 },
+          { "club": "cruz-azul-1927", "from": 1966, "goals": 15, "to": 1972 }
+        ]
+      }
+    }
+  }
+}

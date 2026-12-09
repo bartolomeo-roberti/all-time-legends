@@ -1,0 +1,54 @@
+{
+  "name": "Preston North End F.C.",
+  "fullName": "Preston North End Football Club",
+  "shortName": "PNE",
+  "country": "ENG",
+  "founded": "1880",
+  "colours": { "primary": "#efe6d4", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-fess", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#151e46",
+        "shorts": "#000055",
+        "socks": "#ffffff",
+        "description": "white, navy trim; navy shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0937b0",
+        "pattern": "plain",
+        "trim": "#ffe100",
+        "shorts": "#ffffff",
+        "socks": "#0033ff",
+        "description": "royal blue, yellow trim; white shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Second Division", "season": "1950/51" },
+    { "competition": "EFL League One play-offs", "season": "2015" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Prestonum Riparum",
+      "cloneShortName": "RIM",
+      "fictionalId": 222,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19612",
+      "id": 375,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Preston_North_End_F.C.&oldid=1384703941",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Preston_North_End_F.C.&oldid=1384703941",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Prestonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

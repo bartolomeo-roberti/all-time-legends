@@ -1,0 +1,53 @@
+{
+  "name": "Quilmes",
+  "fullName": "Quilmes Atlético Club",
+  "shortName": "QUI",
+  "country": "ARG",
+  "founded": "1887",
+  "colours": { "primary": "#efe6d4", "secondary": "#2e3d7a" },
+  "crest": { "partition": "plain", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000040",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Primera C Metropolitana", "season": "1945" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Quilmesum Salinarum",
+      "cloneShortName": "QLM",
+      "fictionalId": 1412,
+      "foundedSource": "https://www.wikidata.org/wiki/Q775966",
+      "id": 2297,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Quilmes_Atl%C3%A9tico_Club&oldid=1381363578",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Quilmes_Atl%C3%A9tico_Club&oldid=1381363578",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Quilmesum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

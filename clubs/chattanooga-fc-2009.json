@@ -1,0 +1,50 @@
+{
+  "name": "Chattanooga FC",
+  "fullName": "Chattanooga Football Club",
+  "shortName": "CGA",
+  "country": "USA",
+  "founded": "2009",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000066",
+        "pattern": "plain",
+        "trim": "#000066",
+        "shorts": "#87ceeb",
+        "socks": "#000066",
+        "description": "navy; sky blue shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#bbe4f3",
+        "pattern": "plain",
+        "trim": "#f9f9f9",
+        "shorts": "#ffffff",
+        "socks": "#87ceeb",
+        "description": "light blue, white trim; white shorts, sky blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Chattanooga Montium",
+      "cloneShortName": "CHT",
+      "fictionalId": 971,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5087878",
+      "id": 1808,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chattanooga_FC&oldid=1384614350",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Chattanooga_FC&oldid=1384614350",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Chattanooga",
+      "latinCitySource": "latinized"
+    }
+  }
+}

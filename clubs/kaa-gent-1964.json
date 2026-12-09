@@ -1,0 +1,61 @@
+{
+  "name": "KAA Gent",
+  "fullName": "Koninklijke Atletiek Associatie Gent",
+  "shortName": "KAA",
+  "country": "BEL",
+  "founded": "1964",
+  "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0023dd",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0023dd",
+        "socks": "#0023dd",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0023dd",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Belgian Second Division", "season": "1979/80" },
+    { "competition": "Belgian Cup", "season": "1983/84" },
+    { "competition": "Belgian Cup", "season": "2009/10" },
+    { "competition": "Belgian Pro League", "season": "2014/15" },
+    { "competition": "Belgian Super Cup", "season": "2015/16" },
+    { "competition": "Belgian Cup", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18232" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gandavum Artium",
+      "cloneShortName": "RTM",
+      "fictionalId": 300,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18232",
+      "id": 478,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KAA_Gent&oldid=1383478084",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=KAA_Gent&oldid=1383478084",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gandavum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

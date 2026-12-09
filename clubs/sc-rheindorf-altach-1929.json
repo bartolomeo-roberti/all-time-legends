@@ -1,0 +1,50 @@
+{
+  "name": "SC Rheindorf Altach",
+  "fullName": "Sportclub Rheindorf Altach",
+  "shortName": "SCR",
+  "country": "AUT",
+  "founded": "1929",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffee00",
+        "pattern": "plain",
+        "trim": "#ffee00",
+        "shorts": "#000000",
+        "socks": "#ffee00",
+        "description": "yellow; black shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Altachum Alpium",
+      "cloneShortName": "ALM",
+      "fictionalId": 727,
+      "foundedSource": "https://www.wikidata.org/wiki/Q670438",
+      "id": 1097,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Rheindorf_Altach&oldid=1373916086",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Rheindorf_Altach&oldid=1373916086",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Altachum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

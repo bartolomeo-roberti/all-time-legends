@@ -1,0 +1,68 @@
+{
+  "name": { "known": "Jimmy Hagan", "given": "Jimmy", "family": "Hagan" },
+  "born": "1918",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 175,
+    "characteristics": { "discipline": 2, "reading": 0, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "peterborough-united-f-c-1934", "from": 1958, "to": 1962 },
+      { "team": "west-brom-1878", "from": 1963, "to": 1967 },
+      { "team": "s-l-benfica-1904", "from": 1970, "to": 1973 },
+      { "teamName": "Estoril Praia", "from": 1973, "to": 1975 },
+      { "team": "sporting-cp-1906", "from": 1976, "to": 1977 },
+      { "team": "boavista-f-c-1903", "from": 1978, "to": 1979 },
+      { "teamName": "Vitória Setúbal", "from": 1979, "to": 1980 },
+      { "team": "belenenses-1919", "from": 1980, "to": 1981 },
+      { "teamName": "Estoril Praia", "from": 1981, "to": 1982 }
+    ],
+    "honours": [
+      { "team": "west-brom-1878", "competition": "EFL Cup", "season": "1965/66" },
+      { "team": "s-l-benfica-1904", "competition": "Primeira Liga", "season": "1970/71" },
+      { "team": "s-l-benfica-1904", "competition": "Primeira Liga", "season": "1971/72" },
+      { "team": "s-l-benfica-1904", "competition": "Taça de Portugal", "season": "1971/72" },
+      { "team": "s-l-benfica-1904", "competition": "Primeira Liga", "season": "1972/73" },
+      { "team": "boavista-f-c-1903", "competition": "Taça de Portugal", "season": "1978/79" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6200266" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Jimmy_Hagan" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Eusébio, with whom Hagan enjoyed a lifelong friendship since those days, described the coach as \"a strong disciplinarian\".",
+            "source": "https://en.wikipedia.org/wiki/Jimmy_Hagan"
+          },
+          {
+            "kind": "reading",
+            "quote": "His record includes long runs of success at Peterborough and Benfica, but there is little specific evidence of in-game tactical turning points or adaptive substitutions beyond his repeated title-winning seasons.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "His record shows no clear evidence of bringing through young first-team regulars or stars, with his success at Peterborough, West Brom and Benfica built mainly on team results rather than academy promotion.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He led Peterborough to the Fourth Division title with a record 134 goals and then won three straight Portuguese championships with Benfica, which shows an exceptional ability to lift squads to sustained success.",
+            "source": "editor"
+          }
+        ],
+        "id": 620,
+        "sources": [
+          { "reference": "Q6200266", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Jimmy_Hagan", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three Primeira Liga titles and a Portuguese Cup with Benfica, along with a Football League Cup with West Bromwich Albion, marking a solid but not elite coaching career."
+      },
+      "dnaCode": "IYH",
+      "id": 11408
+    }
+  }
+}

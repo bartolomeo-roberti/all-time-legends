@@ -1,0 +1,51 @@
+{
+  "name": "Jasper United",
+  "fullName": "Jasper United Football Club",
+  "shortName": "JAU",
+  "country": "NGA",
+  "founded": "1991",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-chevron", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#008000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "green and black vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#008000",
+        "description": "white; black shorts, green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Onitsha Fluvialis",
+      "cloneShortName": "ONI",
+      "fictionalId": 1577,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3163031",
+      "id": 2475,
+      "kits": {
+        "away": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Jasper_United&oldid=161468047",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://es.wikipedia.org/w/index.php?title=Jasper_United&oldid=161468047",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Onitsha",
+      "latinCitySource": "latinized"
+    }
+  }
+}

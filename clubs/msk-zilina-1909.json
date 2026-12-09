@@ -1,0 +1,62 @@
+{
+  "name": "MŠK Žilina",
+  "shortName": "MSK",
+  "country": "SVK",
+  "founded": "1909",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-fess", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#008000",
+        "socks": "#ffff00",
+        "description": "yellow; green shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#ffff00",
+        "socks": "#008000",
+        "description": "green; yellow shorts, green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Slovak First Football League", "season": "2002/03" },
+    { "competition": "Slovak First Football League", "season": "2003/04" },
+    { "competition": "Slovak Super Cup", "season": "2004/05" },
+    { "competition": "Slovak First Football League", "season": "2006/07" },
+    { "competition": "Slovak Super Cup", "season": "2007/08" },
+    { "competition": "Slovak First Football League", "season": "2009/10" },
+    { "competition": "Slovak Super Cup", "season": "2010/11" },
+    { "competition": "Slovak Cup", "season": "2011/12" },
+    { "competition": "Slovak First Football League", "season": "2011/12" },
+    { "competition": "Slovak First Football League", "season": "2016/17" },
+    { "competition": "Slovak Cup", "season": "2025/26" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Solna Silvestris",
+      "cloneShortName": "SOA",
+      "fictionalId": 744,
+      "foundedSource": "https://www.wikidata.org/wiki/Q209640",
+      "id": 1125,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=M%C5%A0K_%C5%BDilina&oldid=1380226523",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=M%C5%A0K_%C5%BDilina&oldid=1380226523",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Solna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

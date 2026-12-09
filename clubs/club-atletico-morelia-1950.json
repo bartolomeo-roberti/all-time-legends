@@ -1,0 +1,56 @@
+{
+  "name": "Club Atlético Morelia",
+  "shortName": "MOR",
+  "country": "MEX",
+  "founded": "1950",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fef200",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#fbf105",
+        "socks": "#fbf105",
+        "description": "yellow, red trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000040",
+        "pattern": "plain",
+        "trim": "#01015c",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga MX", "season": "2000" },
+    { "competition": "Supercopa MX", "season": "2014/15" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1480985" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Morelia Monumentalis",
+      "cloneShortName": "MNM",
+      "fictionalId": 657,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1480985",
+      "id": 1000,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Morelia&oldid=1384717909",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atl%C3%A9tico_Morelia&oldid=1384717909",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Morelia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

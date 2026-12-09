@@ -1,0 +1,50 @@
+{
+  "name": "Strømmen IF",
+  "fullName": "Strømmen Idrettsforening",
+  "shortName": "STM",
+  "country": "NOR",
+  "founded": "1911",
+  "colours": { "primary": "#a59c8c", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-saltire", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#aaaaaa",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "lilac, red trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#aaaaaa",
+        "socks": "#aaaaaa",
+        "description": "red; lilac shorts, lilac socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Scedsmum Lacus",
+      "cloneShortName": "SCE",
+      "fictionalId": 1546,
+      "foundedSource": "https://www.wikidata.org/wiki/Q222074",
+      "id": 2444,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Str%C3%B8mmen_IF&oldid=1384501173",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Str%C3%B8mmen_IF&oldid=1384501173",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Scedsmum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "name": { "known": "Eteki", "given": "Yan Brice", "family": "Eteki", "full": "Yan Brice Eteki" },
+  "born": "1997",
+  "nationality": "CMR",
+  "appearance": {
+    "height": 180,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "very-dark"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2024,
+    "mainClub": "lyon-1950",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CMF known for vision and passing range; a late-90s Cameroonian midfielder who orchestrated play with elegance.",
+    "careerSummary": "Emerged at Sevilla B; peak at Granada (2019-21); recognized for his midfield contributions in La Liga.",
+    "career": [
+      { "season": "2014/15", "club": "sevilla-atletico-1958", "apps": 1, "goals": 0 },
+      { "season": "2015/16", "club": "sevilla-atletico-1958", "apps": 1, "goals": 0 },
+      { "season": "2016/17", "club": "sevilla-atletico-1958", "apps": 38, "goals": 1 },
+      { "season": "2017/18", "club": "sevilla-atletico-1958", "apps": 30, "goals": 0 },
+      { "season": "2018/19", "club": "union-deportiva-almeria-1989", "apps": 31, "goals": 0 },
+      { "season": "2019/20", "club": "granada-cf-1931", "apps": 28, "goals": 0 },
+      { "season": "2020/21", "club": "granada-cf-1931", "apps": 25, "goals": 0 },
+      { "season": "2021/22", "club": "granada-cf-1931", "apps": 12, "goals": 0 },
+      { "season": "2022/23", "clubName": "Casa Pia A.C.", "apps": 17, "goals": 0 },
+      { "season": "2022/23", "clubName": "FC Cartagena", "apps": 10, "goals": 0 },
+      { "season": "2023/24", "clubName": "Alcorcón" },
+      { "season": "2024/25", "clubName": "Noah" },
+      { "season": "2025/26", "clubName": "Noah" }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 2020, "to": 2020, "caps": 1, "goals": 0 },
+      { "team": "CMR", "from": 2021, "to": 2021, "caps": 1, "goals": 0 }
+    ],
+    "awards": [
+      { "name": "Armenian Cup", "season": "2025/26" },
+      { "name": "Armenian Supercup", "season": "2025/26" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q26704649" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "YEI",
+      "id": 7566,
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Noah" },
+          { "source": "wikipedia", "team": "Noah" }
+        ],
+        "careerSources": [
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "rows": 2, "team": "Cameroon" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "lyon-1950" }
+        ]
+      }
+    }
+  }
+}

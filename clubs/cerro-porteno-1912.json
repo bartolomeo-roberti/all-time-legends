@@ -1,0 +1,76 @@
+{
+  "name": "Cerro Porteño",
+  "fullName": "Club Cerro Porteño",
+  "shortName": "CEP",
+  "country": "PAR",
+  "founded": "1912",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000050",
+        "trim": "#000050",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red and navy vertical stripes, navy trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#e2c7a1",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#ffffff",
+        "socks": "#000050",
+        "description": "beige, navy trim; white shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "APF División de Honor", "season": "1950" },
+    { "competition": "APF División de Honor", "season": "1954" },
+    { "competition": "APF División de Honor", "season": "1987" },
+    { "competition": "APF División de Honor", "season": "1990" },
+    { "competition": "APF División de Honor", "season": "1991" },
+    { "competition": "Torneo República", "season": "1991" },
+    { "competition": "APF División de Honor", "season": "1992" },
+    { "competition": "APF División de Honor", "season": "1994" },
+    { "competition": "APF División de Honor", "season": "2001" },
+    { "competition": "APF División de Honor", "season": "2002" },
+    { "competition": "APF División de Honor", "season": "2004" },
+    { "competition": "APF División de Honor", "season": "2005" },
+    { "competition": "APF División de Honor", "season": "2009" },
+    { "competition": "APF División Intermedia", "season": "2011" },
+    { "competition": "APF División de Honor", "season": "2012" },
+    { "competition": "APF División de Honor", "season": "2013" },
+    { "competition": "APF División de Honor", "season": "2015" },
+    { "competition": "APF División de Honor", "season": "2017" },
+    { "competition": "APF División de Honor", "season": "2020" },
+    { "competition": "APF División de Honor", "season": "2021" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q914086" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Assumptio Lateraria",
+      "cloneShortName": "AAF",
+      "fictionalId": 96,
+      "foundedSource": "https://www.wikidata.org/wiki/Q914086",
+      "id": 188,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cerro_Porte%C3%B1o&oldid=1384585620",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cerro_Porte%C3%B1o&oldid=1384585620",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Assumptio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

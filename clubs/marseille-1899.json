@@ -1,0 +1,81 @@
+{
+  "name": "Marseille",
+  "fullName": "Olympique de Marseille",
+  "shortName": "MAR",
+  "country": "FRA",
+  "founded": "1899",
+  "colours": { "primary": "#efe6d4", "secondary": "#7fbcdc" },
+  "crest": { "partition": "bordure", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000cc",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#28273d",
+        "pattern": "plain",
+        "trim": "#59a6b5",
+        "shorts": "#2c2c3e",
+        "socks": "#2c2c3e",
+        "description": "navy, turquoise trim; dark grey shorts, dark grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ligue 1", "season": "1929/30" },
+    { "competition": "Coupe de France", "season": "1934" },
+    { "competition": "Coupe de France", "season": "1935" },
+    { "competition": "Ligue 1", "season": "1936/37" },
+    { "competition": "Coupe de France", "season": "1938" },
+    { "competition": "Coupe de France", "season": "1942/43" },
+    { "competition": "Ligue 1", "season": "1970/71" },
+    { "competition": "Coupe de France", "season": "1971/72" },
+    { "competition": "Ligue 1", "season": "1971/72" },
+    { "competition": "Trophée des Champions", "season": "1971/72" },
+    { "competition": "Coupe de France", "season": "1975/76" },
+    { "competition": "Coupe de France", "season": "1988/89" },
+    { "competition": "Ligue 1", "season": "1988/89" },
+    { "competition": "Ligue 1", "season": "1989/90" },
+    { "competition": "Ligue 1", "season": "1990/91" },
+    { "competition": "Ligue 1", "season": "1991/92" },
+    { "competition": "Ligue 1", "season": "1992/93" },
+    { "competition": "UEFA Champions League", "season": "1992/93" },
+    { "competition": "Ligue 2", "season": "1994/95" },
+    { "competition": "UEFA Intertoto Cup", "season": "2005" },
+    { "competition": "Coupe de la Ligue", "season": "2009/10" },
+    { "competition": "Ligue 1", "season": "2009/10" },
+    { "competition": "Coupe de la Ligue", "season": "2010/11" },
+    { "competition": "Trophée des Champions", "season": "2010/11" },
+    { "competition": "Coupe de la Ligue", "season": "2011/12" },
+    { "competition": "Trophée des Champions", "season": "2011/12" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q132885" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Massilia Phoeniciae",
+      "cloneShortName": "PHN",
+      "fictionalId": 171,
+      "foundedSource": "https://www.wikidata.org/wiki/Q132885",
+      "id": 310,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympique_de_Marseille&oldid=1384397421",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Olympique_de_Marseille&oldid=1384397421",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Massilia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

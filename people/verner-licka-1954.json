@@ -1,0 +1,45 @@
+{
+  "name": { "known": "Verner Lička", "given": "Verner", "family": "Lička" },
+  "born": "1954",
+  "nationality": "TCH",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "fc-banik-ostrava-1922", "from": 1993, "to": 1995 },
+      { "teamName": "FC Zlín", "from": 1995, "to": 1996 },
+      { "team": "fc-banik-ostrava-1922", "from": 1997, "to": 2001 },
+      { "teamName": "Qatar SC", "from": 2000, "to": 2001 },
+      { "teamName": "Polonia Warsaw", "from": 2001, "to": 2002 },
+      { "team": "gornik-zabrze-1948", "from": 2004, "to": 2004 },
+      { "team": "wisla-krakow-1906", "from": 2004, "to": 2005 },
+      { "teamName": "Dyskobolia Grodzisk Wielkopolski", "from": 2005, "to": 2006 },
+      { "team": "fc-banik-ostrava-1922", "from": 2009, "to": 2009, "caretaker": true },
+      { "team": "fc-banik-ostrava-1922", "from": 2010, "to": 2010, "caretaker": true },
+      { "teamName": "Radomiak Radom", "from": 2016, "to": 2017 }
+    ],
+    "honours": [
+      { "team": "wisla-krakow-1906", "competition": "Ekstraklasa", "season": "2004/05" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1341997" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Verner_Lička" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 224,
+        "sources": [
+          { "reference": "Q1341997", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Verner_Lička", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with one Ekstraklasa title (Wisła Kraków) but no other major honours."
+      },
+      "dnaCode": "VEE",
+      "id": 11149,
+      "lookPhotoDate": "2007-08-14",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Werner_Liczka.jpg"
+    }
+  }
+}

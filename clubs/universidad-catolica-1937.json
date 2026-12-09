@@ -1,0 +1,85 @@
+{
+  "name": "Universidad Católica",
+  "fullName": "Club Deportivo Universidad Católica",
+  "shortName": "UNC",
+  "country": "CHI",
+  "founded": "1937",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "hasta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#3dceff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, sky blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#0066cc",
+        "description": "red, white trim; white shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga de Primera", "season": "1949" },
+    { "competition": "Liga de Primera", "season": "1954" },
+    { "competition": "Campeonato Nacional Primera B", "season": "1956" },
+    { "competition": "Liga de Primera", "season": "1961" },
+    { "competition": "Liga de Primera", "season": "1966" },
+    { "competition": "Campeonato Nacional Primera B", "season": "1975" },
+    { "competition": "Copa Chile", "season": "1983" },
+    { "competition": "Liga de Primera", "season": "1984" },
+    { "competition": "Copa Chile", "season": "1985" },
+    { "competition": "Liga de Primera", "season": "1987" },
+    { "competition": "Copa Chile", "season": "1991" },
+    { "competition": "Copa Interamericana", "season": "1993" },
+    { "competition": "Copa Interamericana", "season": "1994" },
+    { "competition": "Copa Chile", "season": "1995" },
+    { "competition": "Liga de Primera", "season": "1997" },
+    { "competition": "Liga de Primera", "season": "2002" },
+    { "competition": "Liga de Primera", "season": "2005" },
+    { "competition": "Liga de Primera", "season": "2010" },
+    { "competition": "Copa Chile", "season": "2011" },
+    { "competition": "Liga de Primera", "season": "2016" },
+    { "competition": "Supercopa de Chile", "season": "2016" },
+    { "competition": "Liga de Primera", "season": "2017" },
+    { "competition": "Liga de Primera", "season": "2018" },
+    { "competition": "Exhibition game", "season": "2019" },
+    { "competition": "Liga de Primera", "season": "2019" },
+    { "competition": "Supercopa de Chile", "season": "2019" },
+    { "competition": "Liga de Primera", "season": "2020" },
+    { "competition": "Supercopa de Chile", "season": "2020" },
+    { "competition": "Liga de Primera", "season": "2021" },
+    { "competition": "Supercopa de Chile", "season": "2021" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q427446" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sanctus Iacobus Peregrinus",
+      "cloneShortName": "PRG",
+      "fictionalId": 82,
+      "foundedSource": "https://www.wikidata.org/wiki/Q427446",
+      "id": 163,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Deportivo_Universidad_Cat%C3%B3lica&oldid=1382951844",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Deportivo_Universidad_Cat%C3%B3lica&oldid=1382951844",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sanctus Iacobus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

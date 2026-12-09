@@ -1,0 +1,58 @@
+{
+  "name": "US Cremonese",
+  "shortName": "CRM",
+  "country": "ITA",
+  "founded": "1903",
+  "colours": { "primary": "#a59c8c", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#b4b4b4",
+        "trim": "#464646",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red and light grey vertical stripes, dark grey trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#d4d4d4",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie C", "season": "1976/77" },
+    { "competition": "Anglo-Italian Cup", "season": "1992/93" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q759482" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cremona Fidens",
+      "cloneShortName": "FID",
+      "fictionalId": 505,
+      "foundedSource": "https://www.wikidata.org/wiki/Q759482",
+      "id": 764,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Cremonese&oldid=1383026503",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Cremonese&oldid=1383026503",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cremona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

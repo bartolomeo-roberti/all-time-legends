@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Gayón", "given": "Roberto", "family": "Gayón", "full": "Roberto Gayón Márquez" },
+  "born": "1905",
+  "nationality": "MEX",
+  "appearance": { "height": 177, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1931,
+    "mainClub": "club-america-1916",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 250,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "playingStyle": "CFW known for pioneering attacking play; an early 20th-century forward with a knack for goals.",
+    "careerSummary": "Emerged at España; peak at Necaxa (1920s); early Mexican football pioneer.",
+    "career": [
+      { "season": "1927/28", "club": "club-america-1916" },
+      { "season": "1928/29", "club": "club-america-1916" },
+      { "season": "1929/30", "club": "club-america-1916" },
+      { "season": "1930/31", "club": "club-america-1916" },
+      { "season": "1931/32", "club": "club-america-1916" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1930, "to": 1930 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q924411" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "GYN",
+      "id": 5454,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 2, "from": 1930, "goals": 1, "rows": 1, "team": "Mexico", "to": 1930 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "club-america-1916" }
+        ]
+      }
+    }
+  }
+}

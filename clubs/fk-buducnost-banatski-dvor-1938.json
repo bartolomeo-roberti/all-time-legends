@@ -1,0 +1,53 @@
+{
+  "name": "FK Budućnost Banatski Dvor",
+  "fullName": "Fudbalski Klub Budućnost Banatski Dvor",
+  "shortName": "BUB",
+  "country": "SRB",
+  "founded": "1938",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "falco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, black trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#000099",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, dark blue trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Second League of Serbia and Montenegro", "season": "2004/05" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Banatscidvorum Falconum",
+      "cloneShortName": "FAL",
+      "fictionalId": 912,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2513289",
+      "id": 1718,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Budu%C4%87nost_Banatski_Dvor&oldid=1347249464",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Budu%C4%87nost_Banatski_Dvor&oldid=1347249464",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Banatscidvorum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

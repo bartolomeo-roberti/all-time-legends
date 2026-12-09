@@ -1,0 +1,55 @@
+{
+  "name": "FCM Dunărea Galați",
+  "shortName": "FCD",
+  "country": "ROU",
+  "founded": "1970",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1973/74" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1266355" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Galatzium Fluvii",
+      "cloneShortName": "FII",
+      "fictionalId": 1700,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1266355",
+      "id": 2635,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FCM_Dun%C4%83rea_Gala%C8%9Bi&oldid=1370383821",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FCM_Dun%C4%83rea_Gala%C8%9Bi&oldid=1370383821",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Galatzium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

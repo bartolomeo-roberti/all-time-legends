@@ -1,0 +1,149 @@
+{
+  "name": {
+    "known": "Valery Nepomnyashchy",
+    "given": "Valeri",
+    "family": "Nepomnyashchy",
+    "full": "Valery Kuzmich Nepomnyashchy"
+  },
+  "born": "1943",
+  "nationality": "RUS",
+  "appearance": {
+    "height": 178,
+    "build": "athletic",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "He had a powerful, almost predatory stance when facing goal, a testament to his scoring instincts. His running style was explosive and direct."
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1969,
+    "mainClub": "fk-dinamo-samarqand-1960",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 137,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "playingStyle": "Instinctive goal-scorer and prolific center forward. Excels with finishing and off-the-ball movement. Known for his instinct and ability to find the net.",
+    "careerSummary": "A short playing career at SKIF Ashgabat and Dinamo Samarqand ended in the late 1960s due to health problems; Nepomnyashchy found far greater fame afterward as a coach.",
+    "career": [
+      { "season": "1965", "club": "fk-dinamo-samarqand-1960" },
+      { "season": "1966", "club": "fk-dinamo-samarqand-1960" },
+      { "season": "1967", "club": "fk-dinamo-samarqand-1960" }
+    ],
+    "awards": [
+      { "name": "Honored coach of the Turkmen SSR ()", "season": "1990" },
+      { "name": "Legion of Honor (Cameroon, )", "season": "1990" },
+      { "name": "Award for \"Contribution to the development of the South Korean Football\" ()", "season": "1996" },
+      { "name": "Best Coach of the Year in China ()", "season": "2000" },
+      { "name": "The badge \"For Services to the Tomsk region\" ()", "season": "2010" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q483076" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "NPM",
+      "hairText": "Dark, receding, short",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 3727,
+      "lookPhotoDate": "2010-04-24",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:ValeryNepomnyaschy.jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia" },
+          { "source": "wikipedia" },
+          { "source": "wikipedia" },
+          { "source": "wikipedia" },
+          { "source": "wikipedia" }
+        ],
+        "careerSources": ["period", "period", "period"],
+        "confidence": "low",
+        "noHonours": true,
+        "stays": [
+          { "club": "fk-dinamo-samarqand-1960", "from": 1965, "to": 1967 }
+        ]
+      }
+    }
+  }
+}

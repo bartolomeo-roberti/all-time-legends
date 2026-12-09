@@ -1,0 +1,57 @@
+{
+  "name": "Rio Ave F.C.",
+  "fullName": "Rio Ave Futebol Clube",
+  "shortName": "RAF",
+  "country": "POR",
+  "founded": "1939",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#007711",
+        "trim": "#f3f3f3",
+        "shorts": "#007711",
+        "socks": "#007711",
+        "description": "white and dark green vertical stripes; dark green shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#000055",
+        "pattern": "plain",
+        "trim": "#87ceeb",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "navy, sky blue trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Indian Super League", "season": "2016" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q622432" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vila Piscatoria",
+      "cloneShortName": "VLA",
+      "fictionalId": 1314,
+      "foundedSource": "https://www.wikidata.org/wiki/Q622432",
+      "id": 2191,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rio_Ave_F.C.&oldid=1384273829",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rio_Ave_F.C.&oldid=1384273829",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vila",
+      "latinCitySource": "latinized"
+    }
+  }
+}

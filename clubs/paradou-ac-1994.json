@@ -1,0 +1,50 @@
+{
+  "name": "Paradou AC",
+  "fullName": "Paradou Athletic Club",
+  "shortName": "PAC",
+  "country": "ALG",
+  "founded": "1994",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "yellow, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ef",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Algeria Solaris",
+      "cloneShortName": "ALG",
+      "fictionalId": 1326,
+      "foundedSource": "https://www.wikidata.org/wiki/Q428782",
+      "id": 2203,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Paradou_AC&oldid=1375427657",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Paradou_AC&oldid=1375427657",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Algeria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

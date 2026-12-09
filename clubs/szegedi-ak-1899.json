@@ -1,0 +1,53 @@
+{
+  "name": "Szegedi AK",
+  "fullName": "Szegedi Atlétikai Klub",
+  "shortName": "SZA",
+  "country": "HUN",
+  "founded": "1899",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#00000f",
+        "socks": "#00000f",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#333333",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q614358" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Partiscum Fluvii",
+      "cloneShortName": "FLI",
+      "fictionalId": 1050,
+      "foundedSource": "https://www.wikidata.org/wiki/Q614358",
+      "id": 1915,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Szegedi_AK&oldid=1383612624",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Szegedi_AK&oldid=1383612624",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Partiscum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

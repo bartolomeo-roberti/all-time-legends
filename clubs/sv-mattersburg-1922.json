@@ -1,0 +1,51 @@
+{
+  "name": "SV Mattersburg",
+  "fullName": "Sportverein Mattersburg",
+  "shortName": "SVM",
+  "country": "AUT",
+  "founded": "1922",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#006600",
+        "trim": "#00aa00",
+        "shorts": "#ffffff",
+        "socks": "#00aa00",
+        "description": "white and dark green vertical stripes, green trim; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#880000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "dark red, red trim; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mattersburgum Ferri",
+      "cloneShortName": "MAK",
+      "fictionalId": 534,
+      "foundedSource": "https://www.wikidata.org/wiki/Q263320",
+      "id": 810,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Mattersburg&oldid=1346119443",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Mattersburg&oldid=1346119443",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mattersburgum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

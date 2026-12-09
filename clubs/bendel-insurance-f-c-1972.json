@@ -1,0 +1,50 @@
+{
+  "name": "Bendel Insurance F.C.",
+  "fullName": "Bendel Insurance Football Club",
+  "shortName": "BND",
+  "country": "NGA",
+  "founded": "1972",
+  "colours": { "primary": "#50b04a", "secondary": "#ecc42a" },
+  "crest": { "partition": "bordure", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#00ff00",
+        "pattern": "plain",
+        "trim": "#00ff00",
+        "shorts": "#00ff00",
+        "socks": "#00ff00",
+        "description": "green; green shorts, green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Beninum Regium",
+      "cloneShortName": "REM",
+      "fictionalId": 565,
+      "foundedSource": "https://www.wikidata.org/wiki/Q816763",
+      "id": 858,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bendel_Insurance_F.C.&oldid=1371500508",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Bendel_Insurance_F.C.&oldid=1371500508",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Beninum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

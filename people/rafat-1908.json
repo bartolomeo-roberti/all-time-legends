@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Rafat", "given": "Ismail", "family": "Rafat", "full": "Ismail Rafaat" },
+  "born": "1908",
+  "nationality": "EGY",
+  "appearance": {
+    "height": 185,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "fc-sochaux-montbeliard-1928",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CDF known for early 20th century physicality; 1900s Egyptian football pioneer.",
+    "careerSummary": "Emerged at Al Mokawloon; brief peak at Zamalek (1920s); early Egyptian football pioneer.",
+    "career": [
+      { "season": "1935/36", "club": "fc-sochaux-montbeliard-1928" }
+    ],
+    "honours": [
+      { "team": "zamalek-1911", "competition": "Cairo League", "season": "1931/32" },
+      { "team": "zamalek-1911", "competition": "Egypt Cup", "season": "1931/32" },
+      { "team": "zamalek-1911", "competition": "Cairo League", "season": "1933/34" },
+      { "team": "zamalek-1911", "competition": "King's Cup (Egypt)", "season": "1933/34" },
+      { "team": "fc-sochaux-montbeliard-1928", "competition": "Ligue 1", "season": "1937/38" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q402214" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "IRF",
+      "id": 6983,
+      "lookPhotoDate": "1932",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Ismail_Raafat_(footballer).jpg",
+      "player": {
+        "careerSources": ["period"],
+        "confidence": "low",
+        "national": [
+          { "rows": 0, "team": "Egypt" }
+        ],
+        "palmares": [
+          { "competition": "Ligue 1", "count": 1 }
+        ],
+        "stays": [
+          { "club": "fc-sochaux-montbeliard-1928", "from": 1935, "to": 1936 },
+          { "club": "zamalek-1911" }
+        ]
+      }
+    }
+  }
+}

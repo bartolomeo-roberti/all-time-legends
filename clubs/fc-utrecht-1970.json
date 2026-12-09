@@ -1,0 +1,57 @@
+{
+  "name": "FC Utrecht",
+  "shortName": "UTR",
+  "country": "NED",
+  "founded": "1970",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ed1a2f",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ed1a2f",
+        "socks": "#ed1a2f",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#17495c",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#313c2c",
+        "socks": "#313c2c",
+        "description": "dark teal, white trim; dark grey shorts, dark grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "KNVB Cup", "season": "1984/85" },
+    { "competition": "KNVB Cup", "season": "2002/03" },
+    { "competition": "Johan Cruyff Shield", "season": "2004/05" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q24680" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Traiectum Domitorum",
+      "cloneShortName": "DMT",
+      "fictionalId": 493,
+      "foundedSource": "https://www.wikidata.org/wiki/Q24680",
+      "id": 752,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Utrecht&oldid=1383671173",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Utrecht&oldid=1383671173",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Traiectum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

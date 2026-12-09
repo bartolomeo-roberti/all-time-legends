@@ -1,0 +1,68 @@
+{
+  "name": "AC Omonia",
+  "fullName": "Athletic Club Omonia",
+  "shortName": "ACO",
+  "country": "CYP",
+  "founded": "1948",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#9eb59e",
+        "trim": "#007110",
+        "shorts": "#ffffff",
+        "socks": "#007711",
+        "description": "white and grey vertical stripes, dark green trim; white shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#a2f351",
+        "shorts": "#000000",
+        "socks": "#aaff55",
+        "description": "black, lime trim; black shorts, lime socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Cypriot Cup", "season": "1982" },
+    { "competition": "Cypriot First Division", "season": "1982" },
+    { "competition": "Cypriot Cup", "season": "1983" },
+    { "competition": "Cypriot First Division", "season": "1983" },
+    { "competition": "Cypriot First Division", "season": "1984" },
+    { "competition": "Cypriot First Division", "season": "2009/10" },
+    { "competition": "Cypriot Super Cup", "season": "2009/10" },
+    { "competition": "Cypriot Cup", "season": "2010/11" },
+    { "competition": "Cypriot Super Cup", "season": "2010/11" },
+    { "competition": "Cypriot Cup", "season": "2011/12" },
+    { "competition": "Cypriot First Division", "season": "2020/21" },
+    { "competition": "Cypriot Cup", "season": "2021/22" },
+    { "competition": "Cypriot Super Cup", "season": "2021/22" },
+    { "competition": "Cypriot Cup", "season": "2022/23" },
+    { "competition": "Cypriot First Division", "season": "2025/26" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nicosia Aurea",
+      "cloneShortName": "NCS",
+      "fictionalId": 646,
+      "foundedSource": "https://www.wikidata.org/wiki/Q240783",
+      "id": 982,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Omonia&oldid=1384118741",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AC_Omonia&oldid=1384118741",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nicosia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

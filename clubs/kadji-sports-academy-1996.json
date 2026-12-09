@@ -1,0 +1,49 @@
+{
+  "name": "Kadji Sports Academy",
+  "shortName": "KSA",
+  "country": "CMR",
+  "founded": "1996",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "chief", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008633",
+        "pattern": "plain",
+        "trim": "#008633",
+        "shorts": "#ffffff",
+        "socks": "#008633",
+        "description": "green; white shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#008633",
+        "socks": "#ffffff",
+        "description": "white; green shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Duala Opulenta",
+      "cloneShortName": "DLA",
+      "fictionalId": 1533,
+      "foundedSource": "https://en.wikipedia.org/w/index.php?title=Kadji_Sports_Academy&oldid=1331137036",
+      "id": 2431,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kadji_Sports_Academy&oldid=1331137036",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kadji_Sports_Academy&oldid=1331137036",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Duala",
+      "latinCitySource": "la-label"
+    }
+  }
+}

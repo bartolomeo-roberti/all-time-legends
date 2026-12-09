@@ -1,0 +1,99 @@
+{
+  "name": "Rapid Wien",
+  "fullName": "Sportklub Rapid Wien",
+  "shortName": "WIE",
+  "country": "AUT",
+  "founded": "1899",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#009150",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#009150",
+        "socks": "#009150",
+        "description": "green and white vertical stripes, white trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#bc012d",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#010141",
+        "shorts": "#fe0000",
+        "socks": "#fe0000",
+        "description": "dark red and red vertical stripes, navy trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Austrian Cup", "season": "1927" },
+    { "competition": "Austrian Football Bundesliga", "season": "1928/29" },
+    { "competition": "Austrian Football Bundesliga", "season": "1929/30" },
+    { "competition": "Austrian Football Bundesliga", "season": "1934/35" },
+    { "competition": "List of Austrian football champions", "season": "1934/35" },
+    { "competition": "Austrian Football Bundesliga", "season": "1945/46" },
+    { "competition": "Austrian Cup", "season": "1946" },
+    { "competition": "Austrian Football Bundesliga", "season": "1948" },
+    { "competition": "Austrian Football Bundesliga", "season": "1951" },
+    { "competition": "Mitropa Cup", "season": "1951" },
+    { "competition": "Austrian Football Bundesliga", "season": "1952" },
+    { "competition": "Austrian Football Bundesliga", "season": "1954" },
+    { "competition": "Austrian Football Bundesliga", "season": "1956" },
+    { "competition": "Austrian Football Bundesliga", "season": "1957" },
+    { "competition": "Austrian Football Bundesliga", "season": "1960" },
+    { "competition": "Austrian Cup", "season": "1961" },
+    { "competition": "Austrian Football Bundesliga", "season": "1963/64" },
+    { "competition": "Austrian Football Bundesliga", "season": "1964" },
+    { "competition": "Austrian Football Bundesliga", "season": "1966/67" },
+    { "competition": "Austrian Cup", "season": "1967/68" },
+    { "competition": "Austrian Football Bundesliga", "season": "1967/68" },
+    { "competition": "Austrian Cup", "season": "1971/72" },
+    { "competition": "Austrian Cup", "season": "1975/76" },
+    { "competition": "Austrian Football Bundesliga", "season": "1981/82" },
+    { "competition": "Austrian Cup", "season": "1982/83" },
+    { "competition": "Austrian Football Bundesliga", "season": "1982/83" },
+    { "competition": "Austrian Cup", "season": "1983/84" },
+    { "competition": "Austrian Cup", "season": "1984/85" },
+    { "competition": "Austrian Cup", "season": "1986/87" },
+    { "competition": "Austrian Football Bundesliga", "season": "1986/87" },
+    { "competition": "Austrian Supercup", "season": "1986/87" },
+    { "competition": "Austrian Cup", "season": "1987/88" },
+    { "competition": "Austrian Football Bundesliga", "season": "1987/88" },
+    { "competition": "Austrian Supercup", "season": "1987/88" },
+    { "competition": "Austrian Supercup", "season": "1988/89" },
+    { "competition": "Austrian Cup", "season": "1994/95" },
+    { "competition": "Austrian Football Bundesliga", "season": "1995/96" },
+    { "competition": "Austrian Supercup", "season": "1996/97" },
+    { "competition": "Austrian Football Bundesliga", "season": "2004/05" },
+    { "competition": "UEFA Intertoto Cup", "season": "2007" },
+    { "competition": "Austrian Football Bundesliga", "season": "2007/08" },
+    { "competition": "Austrian Supercup", "season": "2008/09" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q131215" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vindobona Saltuum",
+      "cloneShortName": "SAU",
+      "fictionalId": 108,
+      "foundedSource": "https://www.wikidata.org/wiki/Q131215",
+      "id": 209,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SK_Rapid_Wien&oldid=1383989818",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SK_Rapid_Wien&oldid=1383989818",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vindobona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

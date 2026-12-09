@@ -1,0 +1,50 @@
+{
+  "name": "NK Pomorac Kostrena",
+  "fullName": "Nogometni klub Pomorac Kostrena",
+  "shortName": "NKP",
+  "country": "CRO",
+  "founded": "1921",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#be0c03",
+        "pattern": "plain",
+        "trim": "#be0c03",
+        "shorts": "#29459b",
+        "socks": "#be0c03",
+        "description": "red; royal blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#29459b",
+        "pattern": "plain",
+        "trim": "#29459b",
+        "shorts": "#be0c03",
+        "socks": "#29459b",
+        "description": "royal blue; red shorts, royal blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Costrena Salutifera",
+      "cloneShortName": "SRA",
+      "fictionalId": 1060,
+      "foundedSource": "https://www.wikidata.org/wiki/Q910331",
+      "id": 1925,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Pomorac_1921&oldid=1354005797",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Pomorac_1921&oldid=1354005797",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Costrena",
+      "latinCitySource": "latinized"
+    }
+  }
+}

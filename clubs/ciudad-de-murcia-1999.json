@@ -1,0 +1,55 @@
+{
+  "name": "Ciudad de Murcia",
+  "shortName": "CIU",
+  "country": "ESP",
+  "founded": "1999",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e30817",
+        "pattern": "plain",
+        "trim": "#e30817",
+        "shorts": "#000000",
+        "socks": "#e30817",
+        "description": "red; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#e4f604",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "2002/03" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1195376" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Murcia Fluvialis",
+      "cloneShortName": "MUA",
+      "fictionalId": 1828,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1195376",
+      "id": 2763,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ciudad_de_Murcia&oldid=1344064794",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ciudad_de_Murcia&oldid=1344064794",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Murcia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Free State Stars F.C.",
+  "shortName": "FSS",
+  "country": "RSA",
+  "founded": "1977",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1453444" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bethlehemum Nativitatis",
+      "cloneShortName": "NAT",
+      "fictionalId": 1836,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1453444",
+      "id": 2771,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Free_State_Stars_F.C.&oldid=1333796704",
+          "sourceRead": "2026-11-10",
+          "tradition": ["socks"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Free_State_Stars_F.C.&oldid=1333796704",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bethlehemum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

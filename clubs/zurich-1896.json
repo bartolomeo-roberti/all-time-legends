@@ -1,0 +1,71 @@
+{
+  "name": "Zürich",
+  "fullName": "FC Zürich",
+  "shortName": "ZUR",
+  "country": "SUI",
+  "founded": "1896",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#101010",
+        "pattern": "plain",
+        "trim": "#141414",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss Cup", "season": "1935/36" },
+    { "competition": "Swiss Super League", "season": "1973/74" },
+    { "competition": "Swiss Super League", "season": "1974/75" },
+    { "competition": "Swiss Super League", "season": "1975/76" },
+    { "competition": "Swiss Super League", "season": "1980/81" },
+    { "competition": "Swiss League Cup", "season": "1981" },
+    { "competition": "Swiss Cup", "season": "1999/00" },
+    { "competition": "Swiss Cup", "season": "2004/05" },
+    { "competition": "Swiss Super League", "season": "2005/06" },
+    { "competition": "Swiss Super League", "season": "2006/07" },
+    { "competition": "Swiss Super League", "season": "2008/09" },
+    { "competition": "Swiss Cup", "season": "2013/14" },
+    { "competition": "Swiss Cup", "season": "2015/16" },
+    { "competition": "Swiss Challenge League", "season": "2016/17" },
+    { "competition": "Swiss Cup", "season": "2017/18" },
+    { "competition": "Swiss Super League", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q206692" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Turicum Negotiatorum",
+      "cloneShortName": "NEG",
+      "fictionalId": 76,
+      "foundedSource": "https://www.wikidata.org/wiki/Q206692",
+      "id": 148,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Z%C3%BCrich&oldid=1384102122",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Z%C3%BCrich&oldid=1384102122",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Turicum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "FC Barcelona Femení",
+  "fullName": "Futbol Club Barcelona Femení",
+  "shortName": "FEM",
+  "country": "ESP",
+  "founded": "1988",
+  "colours": { "primary": "#3a72c8", "secondary": "#88282e" },
+  "crest": { "partition": "per-bend", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#061c56",
+        "pattern": "stripes",
+        "patternColour": "#a00634",
+        "trim": "#050039",
+        "shorts": "#05003b",
+        "socks": "#05003b",
+        "description": "navy and dark red vertical stripes; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#791ed6",
+        "shorts": "#7f20e0",
+        "socks": "#000000",
+        "description": "black, purple trim; purple shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barcino Condita",
+      "cloneShortName": "CND",
+      "fictionalId": 1531,
+      "foundedSource": "https://www.wikidata.org/wiki/Q522899",
+      "id": 2429,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Barcelona_Femen%C3%AD&oldid=1383822116",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Barcelona_Femen%C3%AD&oldid=1383822116",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barcino",
+      "latinCitySource": "la-label"
+    }
+  }
+}

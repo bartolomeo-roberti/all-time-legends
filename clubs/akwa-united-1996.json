@@ -1,0 +1,50 @@
+{
+  "name": "Akwa United",
+  "fullName": "Akwa United Football Club",
+  "shortName": "AKW",
+  "country": "NGA",
+  "founded": "1996",
+  "colours": { "primary": "#ec7820", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f8580a",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff6600",
+        "description": "orange, white trim; white shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#111111",
+        "pattern": "plain",
+        "trim": "#f8580a",
+        "shorts": "#ff6600",
+        "socks": "#ff6600",
+        "description": "black, orange trim; orange shorts, orange socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Uium Stagni",
+      "cloneShortName": "STG",
+      "fictionalId": 1391,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2829181",
+      "id": 2271,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Akwa_United_F.C.&oldid=1373687403",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Akwa_United_F.C.&oldid=1373687403",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Uium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

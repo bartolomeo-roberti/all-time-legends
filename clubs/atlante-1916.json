@@ -1,0 +1,60 @@
+{
+  "name": "Atlante",
+  "fullName": "Club de Fútbol Atlante",
+  "shortName": "ATL",
+  "country": "MEX",
+  "founded": "1916",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "quarterly", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1b1b55",
+        "pattern": "stripes",
+        "patternColour": "#8f100b",
+        "trim": "#1b1b55",
+        "shorts": "#1c1c57",
+        "socks": "#1c1c57",
+        "description": "navy and dark red vertical stripes; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#030391",
+        "shorts": "#e01409",
+        "socks": "#e01409",
+        "description": "white, navy trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "CONCACAF Champions Cup", "season": "1983" },
+    { "competition": "Liga MX", "season": "1992/93" },
+    { "competition": "Liga MX", "season": "2007" },
+    { "competition": "CONCACAF Champions Cup", "season": "2008/09" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q849949" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mexicopolis Solaris",
+      "cloneShortName": "SOS",
+      "fictionalId": 17,
+      "foundedSource": "https://www.wikidata.org/wiki/Q849949",
+      "id": 41,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atlante_F.C.&oldid=1381691248",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Atlante_F.C.&oldid=1381691248",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mexicopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

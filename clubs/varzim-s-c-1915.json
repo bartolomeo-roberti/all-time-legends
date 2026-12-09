@@ -1,0 +1,58 @@
+{
+  "name": "Varzim S.C.",
+  "fullName": "Varzim Sport Club",
+  "shortName": "VIM",
+  "country": "POR",
+  "founded": "1915",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ff3300",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ff3300",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, red trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda Divisão", "season": "1975/76" },
+    { "competition": "Segunda Divisão", "season": "2011/12" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1429473" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Villa Euracini Piscatorum",
+      "cloneShortName": "VEU",
+      "fictionalId": 1712,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1429473",
+      "id": 2647,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Varzim_S.C.&oldid=1375953829",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Varzim_S.C.&oldid=1375953829",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Villa Euracini",
+      "latinCitySource": "la-label"
+    }
+  }
+}

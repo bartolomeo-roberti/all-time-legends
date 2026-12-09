@@ -1,0 +1,58 @@
+{
+  "name": "Stabæk Fotball",
+  "shortName": "STF",
+  "country": "NOR",
+  "founded": "1995",
+  "colours": { "primary": "#3a72c8", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-chevron", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#000055",
+        "trim": "#000050",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "blue and navy vertical stripes, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f2f2f2",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Norwegian Football Cup", "season": "1998" },
+    { "competition": "Eliteserien", "season": "2008" },
+    { "competition": "Mesterfinalen", "season": "2009" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q217233" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Baerum Silvestre",
+      "cloneShortName": "BRM",
+      "fictionalId": 608,
+      "foundedSource": "https://www.wikidata.org/wiki/Q217233",
+      "id": 925,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stab%C3%A6k_Fotball&oldid=1384499930",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stab%C3%A6k_Fotball&oldid=1384499930",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Baerum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

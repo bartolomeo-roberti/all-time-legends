@@ -1,0 +1,65 @@
+{
+  "name": { "known": "Alberto Malesani", "given": "Alberto", "family": "Malesani" },
+  "born": "1954",
+  "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "characteristics": { "pressing": 4, "lineHeight": 5 },
+    "spells": [
+      { "team": "ac-chievoverona-1929", "from": 1987, "to": 1991 },
+      { "team": "ac-chievoverona-1929", "from": 1993, "to": 1997 },
+      { "team": "acf-fiorentina-1926", "from": 1997, "to": 1998 },
+      { "team": "parma-1913", "from": 1998, "to": 2001 },
+      { "team": "hellas-verona-1903", "from": 2001, "to": 2003 },
+      { "teamName": "Modena", "from": 2003, "to": 2004 },
+      { "team": "panathinaikos-f-c-1908", "from": 2005, "to": 2006 },
+      { "team": "udinese-1896", "from": 2007, "to": 2007 },
+      { "team": "empoli-fc-1920", "from": 2007, "to": 2008 },
+      { "team": "siena-fc-1904", "from": 2009, "to": 2010 },
+      { "team": "bologna-1909", "from": 2010, "to": 2011 },
+      { "team": "genoa-cfc-1893", "from": 2011, "to": 2011 },
+      { "team": "genoa-cfc-1893", "from": 2012, "to": 2012 },
+      { "team": "palermo-1900", "from": 2013, "to": 2013 },
+      { "team": "sassuolo-1920", "from": 2014, "to": 2014 }
+    ],
+    "honours": [
+      { "team": "ac-chievoverona-1929", "competition": "Serie C1", "season": "1993/94" },
+      { "team": "parma-1913", "competition": "Coppa Italia", "season": "1998/99" },
+      { "team": "parma-1913", "competition": "UEFA Europa League", "season": "1998/99" },
+      { "team": "parma-1913", "competition": "Supercoppa Italiana", "season": "1999/00" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q957291" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Alberto_Malesani" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "pressing",
+            "quote": "Off the ball, the team made use of pressing.",
+            "source": "https://en.wikipedia.org/wiki/Alberto_Malesani"
+          },
+          {
+            "kind": "lineHeight",
+            "quote": "Malesani also mimicked Van Gaal's use of a sweeper keeper at both Ajax and Barcelona (Gianluigi Buffon), who would not only rush out of his area to clear the ball away from danger, allowing the team to keep a high defensive line, but also build-up plays with short passes out from the back.",
+            "source": "https://en.wikipedia.org/wiki/Alberto_Malesani"
+          }
+        ],
+        "id": 745,
+        "sources": [
+          { "reference": "Q957291", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Alberto_Malesani", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career without a major title, including spells at clubs like Parma and Fiorentina, but no significant trophies as head coach."
+      },
+      "dnaCode": "ITA",
+      "id": 11502,
+      "lookPhotoDate": "2010-11-25",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Malesani2010_(cropped).jpg"
+    }
+  }
+}

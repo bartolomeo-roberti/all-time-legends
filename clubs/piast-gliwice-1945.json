@@ -1,0 +1,52 @@
+{
+  "name": "Piast Gliwice",
+  "shortName": "PIG",
+  "country": "POL",
+  "founded": "1945",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "plain", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#dbb97f",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "blue, beige trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#494949",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "dark grey, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Ekstraklasa", "season": "2018/19" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Glivica Carbonaria",
+      "cloneShortName": "GLV",
+      "fictionalId": 893,
+      "foundedSource": "https://www.wikidata.org/wiki/Q668112",
+      "id": 1680,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Piast_Gliwice&oldid=1375106840",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Piast_Gliwice&oldid=1375106840",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Glivica",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Pyramids FC",
+  "fullName": "Pyramids Football Club",
+  "shortName": "PYR",
+  "country": "EGY",
+  "founded": "2008",
+  "colours": { "primary": "#2e3d7a", "secondary": "#7fbcdc" },
+  "crest": { "partition": "chief", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#80bfed",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and sky blue vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#00ffee",
+        "pattern": "plain",
+        "trim": "#00924f",
+        "shorts": "#00ffee",
+        "socks": "#00924f",
+        "description": "turquoise, green trim; turquoise shorts, green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Egypt Cup", "season": "2023/24" },
+    { "competition": "CAF Champions League", "season": "2024/25" },
+    { "competition": "CAF Super Cup", "season": "2025" },
+    { "competition": "FIFA African–Asian–Pacific Cup", "season": "2025" },
+    { "competition": "Egypt Cup", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18207291" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cairus Sphingea",
+      "cloneShortName": "SPA",
+      "fictionalId": 980,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18207291",
+      "id": 1829,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pyramids_FC&oldid=1383849223",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Pyramids_FC&oldid=1383849223",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cairus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Atlético Mexiquense",
+  "fullName": "Club Atlético Mexiquense",
+  "shortName": "MEX",
+  "country": "MEX",
+  "founded": "1997",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ed1c24",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ed1c24",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Toluca Clarissima",
+      "cloneShortName": "CLR",
+      "fictionalId": 1605,
+      "foundedSource": "https://www.wikidata.org/wiki/Q757454",
+      "id": 2503,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Toluca_FC&oldid=1382141244",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Toluca_FC&oldid=1382141244",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Toluca",
+      "latinCitySource": "la-label"
+    }
+  }
+}

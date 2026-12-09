@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Vente", "given": "Leen", "family": "Vente", "full": "Leendert Roelof Jan Vente" },
+  "born": "1911",
+  "nationality": "NED",
+  "appearance": {
+    "height": 172,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1935,
+    "mainClub": "feyenoord-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "Dynamic striker known for speed and goal-scoring instincts; a standout in Dutch football during the early 1900s.",
+    "careerSummary": "Emerged at Defensor; peak at Peñarol (1930s); influential in Uruguay's football history.",
+    "career": [
+      { "season": "1933/34", "clubName": "Neptunus" },
+      { "season": "1934/35", "clubName": "Neptunus" },
+      { "season": "1936/37", "club": "feyenoord-1908" },
+      { "season": "1937/38", "club": "feyenoord-1908" },
+      { "season": "1938/39", "club": "feyenoord-1908" },
+      { "season": "1939/40", "club": "feyenoord-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1933, "to": 1933 },
+      { "team": "NED", "from": 1934, "to": 1934, "caps": 7, "goals": 9 },
+      { "team": "NED", "from": 1935, "to": 1935, "caps": 2, "goals": 0 },
+      { "team": "NED", "from": 1936, "to": 1936 },
+      { "team": "NED", "from": 1937, "to": 1937, "caps": 2, "goals": 1 },
+      { "team": "NED", "from": 1938, "to": 1938, "caps": 4, "goals": 2 },
+      { "team": "NED", "from": 1939, "to": 1939, "caps": 4, "goals": 6 },
+      { "team": "NED", "from": 1940, "to": 1940, "caps": 2, "goals": 1 }
+    ],
+    "honours": [
+      { "team": "feyenoord-1908", "competition": "Eredivisie", "season": "1937/38" },
+      { "team": "feyenoord-1908", "competition": "Eredivisie", "season": "1939/40" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1812124" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "VTE",
+      "id": 8378,
+      "lookPhotoDate": "1935",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Leen_Vente.jpg",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 21, "from": 1933, "goals": 19, "rows": 8, "team": "Netherlands", "to": 1940 }
+        ],
+        "palmares": [
+          { "competition": "Eredivisie", "count": 2 }
+        ],
+        "stays": [
+          { "clubName": "Neptunus", "from": 1933, "to": 1935 },
+          { "apps": 82, "club": "feyenoord-1908", "from": 1936, "goals": 65, "to": 1940 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "SKN St. Pölten",
+  "fullName": "Sportklub Niederösterreich St. Pölten",
+  "shortName": "SKN",
+  "country": "AUT",
+  "founded": "2000",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#000055",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, navy trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f2f2f2",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cetium Norici",
+      "cloneShortName": "NOI",
+      "fictionalId": 1490,
+      "foundedSource": "https://www.wikidata.org/wiki/Q427491",
+      "id": 2382,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SKN_St._P%C3%B6lten&oldid=1383818141",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SKN_St._P%C3%B6lten&oldid=1383818141",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cetium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

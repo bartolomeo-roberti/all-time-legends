@@ -1,0 +1,59 @@
+{
+  "name": "OFI Crete F.C.",
+  "shortName": "OFI",
+  "country": "GRE",
+  "founded": "1925",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#191919",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Greek Football Cup", "season": "1986/87" },
+    { "competition": "Balkans Cup", "season": "1989" },
+    { "competition": "Gamma Ethniki", "season": "2015/16" },
+    { "competition": "Greek Football Cup", "season": "2025/26" },
+    { "competition": "Greek Super Cup", "season": "2026/27" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q931704" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Heracleum Labyrinthi",
+      "cloneShortName": "LBY",
+      "fictionalId": 1800,
+      "foundedSource": "https://www.wikidata.org/wiki/Q931704",
+      "id": 2735,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OFI_Crete_F.C.&oldid=1384626938",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OFI_Crete_F.C.&oldid=1384626938",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Heracleum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

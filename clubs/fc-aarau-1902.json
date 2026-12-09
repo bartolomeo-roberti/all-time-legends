@@ -1,0 +1,58 @@
+{
+  "name": "FC Aarau",
+  "shortName": "AAU",
+  "country": "SUI",
+  "founded": "1902",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#db3e1f",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#db3e1f",
+        "socks": "#db3e1f",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Swiss Challenge League", "season": "1983/84" },
+    { "competition": "Swiss Cup", "season": "1984/85" },
+    { "competition": "Swiss Super League", "season": "1992/93" },
+    { "competition": "Swiss Challenge League", "season": "2011/12" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q603271" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Aravia Rivularis",
+      "cloneShortName": "RIV",
+      "fictionalId": 987,
+      "foundedSource": "https://www.wikidata.org/wiki/Q603271",
+      "id": 1837,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Aarau&oldid=1376703314",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Aarau&oldid=1376703314",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Aravia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

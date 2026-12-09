@@ -1,0 +1,59 @@
+{
+  "name": "Venezia",
+  "fullName": "Venezia FC",
+  "shortName": "VNZ",
+  "country": "ITA",
+  "founded": "1907",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ff7e00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, orange trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ece3da",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ece3da",
+        "socks": "#ece3da",
+        "description": "cream, black trim; cream shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coppa Italia", "season": "1940/41" },
+    { "competition": "Serie C2", "season": "1989/90" },
+    { "competition": "Serie C1", "season": "1990/91" },
+    { "competition": "Coppa Italia Serie C", "season": "2016/17" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q501245" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Venetiae Serpentum",
+      "cloneShortName": "VEE",
+      "fictionalId": 976,
+      "foundedSource": "https://www.wikidata.org/wiki/Q501245",
+      "id": 1814,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Venezia_FC&oldid=1382366061",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Venezia_FC&oldid=1382366061",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Venetiae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

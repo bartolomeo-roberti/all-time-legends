@@ -1,0 +1,59 @@
+{
+  "name": "Hamilton Academical F.C.",
+  "fullName": "Hamilton Academical Football Club",
+  "shortName": "HML",
+  "country": "SCO",
+  "founded": "1874",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#ff0000",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and red hoops, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000080",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#000080",
+        "socks": "#000080",
+        "description": "navy, red trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "West of Scotland Junior Cup", "season": "1999/00" },
+    { "competition": "Scottish Football League First Division", "season": "2007/08" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q498473" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hamiltonum Carbonis",
+      "cloneShortName": "HML",
+      "fictionalId": 1759,
+      "foundedSource": "https://www.wikidata.org/wiki/Q498473",
+      "id": 2694,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hamilton_Academical_F.C.&oldid=1384459741",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hamilton_Academical_F.C.&oldid=1384459741",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts", "socks"]
+        }
+      },
+      "latinCity": "Hamiltonum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

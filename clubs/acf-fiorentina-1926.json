@@ -1,0 +1,77 @@
+{
+  "name": "ACF Fiorentina",
+  "fullName": "Associazione Calcio Fiorentina",
+  "shortName": "ACF",
+  "country": "ITA",
+  "founded": "1926",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#6a2c91",
+        "pattern": "plain",
+        "trim": "#f3f1ea",
+        "shorts": "#f3f1ea",
+        "socks": "#6a2c91",
+        "description": "viola, white trim; white shorts, viola socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie B", "season": "1930/31" },
+    { "competition": "Serie A", "season": "1955/56" },
+    { "competition": "Coppa dell'Amicizia", "season": "1958/59" },
+    { "competition": "Coppa dell'Amicizia", "season": "1959/60" },
+    { "competition": "Cup of the Alps", "season": "1959/60" },
+    { "competition": "Coppa Italia", "season": "1960/61" },
+    { "competition": "Cup of the Alps", "season": "1960/61" },
+    { "competition": "UEFA Cup Winners' Cup", "season": "1960/61" },
+    { "competition": "Coppa Italia", "season": "1965/66" },
+    { "competition": "Mitropa Cup", "season": "1966" },
+    { "competition": "Serie A", "season": "1968/69" },
+    { "competition": "Coppa Italia", "season": "1974/75" },
+    { "competition": "Anglo-Italian League Cup", "season": "1975" },
+    { "competition": "Serie B", "season": "1993/94" },
+    { "competition": "Coppa Italia", "season": "1995/96" },
+    { "competition": "Supercoppa Italiana", "season": "1996/97" },
+    { "competition": "Coppa Italia", "season": "2000/01" },
+    { "competition": "Serie C2", "season": "2001/02" },
+    { "competition": "Serie C1", "season": "2002/03" },
+    { "competition": "Serie C2", "season": "2002/03" },
+    { "competition": "Coppa Italia Primavera", "season": "2018/19" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2052" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Florentia Purpurea",
+      "cloneShortName": "PUR",
+      "fictionalId": 242,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2052",
+      "id": 401,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=ACF_Fiorentina&oldid=1382898748",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://www.footyheadlines.com/3437788331/no-more-kappa-joma-fiorentina-26-27-centenary-home-away-kits-released.html",
+          "sourceRead": "2026-11-07",
+          "tradition": ["shorts", "socks"]
+        }
+      },
+      "latinCity": "Florentia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "OFK Beograd",
+  "fullName": "Omladinski Fudbalski Klub Beograd",
+  "shortName": "OFK",
+  "country": "SRB",
+  "founded": "1911",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "falco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#fafafa",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and white vertical stripes, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f0f0f0",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Yugoslav Cup", "season": "1961/62" },
+    { "competition": "Yugoslav Cup", "season": "1965/66" },
+    { "competition": "Yugoslav Second League", "season": "1979/80" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q209619" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Belgradum Albidum",
+      "cloneShortName": "LBD",
+      "fictionalId": 658,
+      "foundedSource": "https://www.wikidata.org/wiki/Q209619",
+      "id": 1002,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OFK_Beograd&oldid=1381999009",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=OFK_Beograd&oldid=1381999009",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Belgradum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

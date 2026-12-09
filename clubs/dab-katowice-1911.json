@@ -1,0 +1,37 @@
+{
+  "name": "Dąb Katowice",
+  "shortName": "DKA",
+  "country": "POL",
+  "founded": "1911",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "green; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Katovicum Fabrorum",
+      "cloneShortName": "FBR",
+      "fictionalId": 1251,
+      "foundedSource": "https://www.wikidata.org/wiki/Q5320513",
+      "id": 2128,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=D%C4%85b_Katowice&oldid=1343692520",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Katovicum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Ankaraspor",
+  "shortName": "NKR",
+  "country": "TUR",
+  "founded": "1978",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#f8f8f8",
+        "shorts": "#0000ee",
+        "socks": "#0000ee",
+        "description": "blue and white vertical stripes, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q556570" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ancyra Montium",
+      "cloneShortName": "NCY",
+      "fictionalId": 1681,
+      "foundedSource": "https://www.wikidata.org/wiki/Q556570",
+      "id": 2582,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ankaraspor&oldid=1381654547",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ankaraspor&oldid=1381654547",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ancyra",
+      "latinCitySource": "la-label"
+    }
+  }
+}

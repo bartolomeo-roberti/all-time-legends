@@ -1,0 +1,61 @@
+{
+  "name": "LASK Linz",
+  "fullName": "Linzer Athletik-Sport-Klub",
+  "shortName": "LAS",
+  "country": "AUT",
+  "founded": "1908",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#dd0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "2. Liga (Austria)", "season": "1995/96" },
+    { "competition": "2. Liga (Austria)", "season": "2006/07" },
+    { "competition": "2. Liga (Austria)", "season": "2016/17" },
+    { "competition": "Austrian Cup", "season": "2025/26" },
+    { "competition": "Austrian Football Bundesliga", "season": "2025/26" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q392310" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lentia Textorum",
+      "cloneShortName": "TXR",
+      "fictionalId": 259,
+      "foundedSource": "https://www.wikidata.org/wiki/Q392310",
+      "id": 423,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=LASK&oldid=1381496442",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=LASK&oldid=1381496442",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lentia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

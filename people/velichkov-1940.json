@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Velichkov", "given": "Petar", "family": "Velichkov", "full": "Petar Yordanov Velichkov" },
+  "born": "1940",
+  "nationality": "BUL",
+  "appearance": { "height": 192, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1965,
+    "mainClub": "pfc-slavia-sofia-1913",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "CFW known for creative link-up play; technical 1960s false nine prototype.",
+    "careerSummary": "Emerged at Slavia Sofia; peak at CSKA Sofia (1960s); legendary for goal-scoring prowess and national team contributions.",
+    "career": [
+      { "season": "1958", "club": "pfc-slavia-sofia-1913" },
+      { "season": "1959/60", "club": "pfc-slavia-sofia-1913" },
+      { "season": "1960/61", "club": "pfc-slavia-sofia-1913" },
+      { "season": "1961/62", "club": "pfc-slavia-sofia-1913" },
+      { "season": "1962/63", "club": "pfc-slavia-sofia-1913" },
+      { "season": "1963/64", "club": "pfc-slavia-sofia-1913" },
+      { "season": "1964/65", "club": "pfc-slavia-sofia-1913" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 1960, "to": 1960 },
+      { "team": "BUL", "from": 1961, "to": 1961 },
+      { "team": "BUL", "from": 1962, "to": 1962 },
+      { "team": "BUL", "from": 1963, "to": 1963 },
+      { "team": "BUL", "from": 1964, "to": 1964 }
+    ],
+    "honours": [
+      { "team": "BUL", "competition": "UEFA European Under-19 Championship", "season": "1959" },
+      { "team": "pfc-slavia-sofia-1913", "competition": "Bulgarian Cup", "season": "1962/63" },
+      { "team": "pfc-slavia-sofia-1913", "competition": "Bulgarian Cup", "season": "1963/64" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q538148" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "VHK",
+      "id": 7431,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 16, "from": 1960, "goals": 1, "rows": 5, "team": "Bulgaria", "to": 1964 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "pfc-slavia-sofia-1913", "from": 1960, "to": 1964 }
+        ]
+      }
+    }
+  }
+}

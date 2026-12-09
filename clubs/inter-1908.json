@@ -1,0 +1,112 @@
+{
+  "name": "Inter",
+  "fullName": "Football Club Internazionale Milano",
+  "shortName": "INT",
+  "country": "ITA",
+  "founded": "1908",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#141414",
+        "pattern": "stripes",
+        "patternColour": "#1e66d0",
+        "trim": "#141414",
+        "shorts": "#141414",
+        "socks": "#141414",
+        "description": "black and blue vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000054",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, navy trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie A", "season": "1929/30" },
+    { "competition": "Serie A", "season": "1937/38" },
+    { "competition": "Coppa Italia", "season": "1938/39" },
+    { "competition": "Serie A", "season": "1939/40" },
+    { "competition": "Serie A", "season": "1952/53" },
+    { "competition": "Serie A", "season": "1953/54" },
+    { "competition": "Serie A", "season": "1962/63" },
+    { "competition": "UEFA Champions League", "season": "1963/64" },
+    { "competition": "Intercontinental Cup (1960–2004)", "season": "1964" },
+    { "competition": "Serie A", "season": "1964/65" },
+    { "competition": "UEFA Champions League", "season": "1964/65" },
+    { "competition": "Intercontinental Cup (1960–2004)", "season": "1965" },
+    { "competition": "Serie A", "season": "1965/66" },
+    { "competition": "Serie A", "season": "1970/71" },
+    { "competition": "Coppa Italia", "season": "1977/78" },
+    { "competition": "Serie A", "season": "1979/80" },
+    { "competition": "Coppa Italia", "season": "1981/82" },
+    { "competition": "Serie A", "season": "1988/89" },
+    { "competition": "Supercoppa Italiana", "season": "1989/90" },
+    { "competition": "Balkans Cup", "season": "1990/91" },
+    { "competition": "UEFA Europa League", "season": "1990/91" },
+    { "competition": "UEFA Europa League", "season": "1993/94" },
+    { "competition": "UEFA Europa League", "season": "1997/98" },
+    { "competition": "Coppa Italia", "season": "2004/05" },
+    { "competition": "Coppa Italia", "season": "2005/06" },
+    { "competition": "Serie A", "season": "2005/06" },
+    { "competition": "Supercoppa Italiana", "season": "2005/06" },
+    { "competition": "Coppa Italia Primavera", "season": "2006" },
+    { "competition": "Serie A", "season": "2006/07" },
+    { "competition": "Supercoppa Italiana", "season": "2006/07" },
+    { "competition": "Serie A", "season": "2007/08" },
+    { "competition": "Serie A", "season": "2008/09" },
+    { "competition": "Supercoppa Italiana", "season": "2008/09" },
+    { "competition": "Coppa Italia", "season": "2009/10" },
+    { "competition": "Serie A", "season": "2009/10" },
+    { "competition": "UEFA Champions League", "season": "2009/10" },
+    { "competition": "FIFA Club World Cup", "season": "2010" },
+    { "competition": "Coppa Italia", "season": "2010/11" },
+    { "competition": "Supercoppa Italiana", "season": "2010/11" },
+    { "competition": "Campionato Nazionale Primavera", "season": "2011/12" },
+    { "competition": "NextGen Series", "season": "2011/12" },
+    { "competition": "Serie A", "season": "2020/21" },
+    { "competition": "Coppa Italia", "season": "2021/22" },
+    { "competition": "Supercoppa Italiana", "season": "2021/22" },
+    { "competition": "Coppa Italia", "season": "2022/23" },
+    { "competition": "Supercoppa Italiana", "season": "2022/23" },
+    { "competition": "Leagues Cup", "season": "2023" },
+    { "competition": "Serie A", "season": "2023/24" },
+    { "competition": "Supercoppa Italiana", "season": "2023/24" },
+    { "competition": "Eastern Conference (MLS)", "season": "2024" },
+    { "competition": "Supporters' Shield", "season": "2024" },
+    { "competition": "Eastern Conference (MLS)", "season": "2025" },
+    { "competition": "MLS Cup", "season": "2025" },
+    { "competition": "Coppa Italia", "season": "2025/26" },
+    { "competition": "Serie A", "season": "2025/26" },
+    { "competition": "Campeones Cup", "season": "2026" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q631" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mediolanum Gentium",
+      "cloneShortName": "GEN",
+      "fictionalId": 154,
+      "foundedSource": "https://www.wikidata.org/wiki/Q631",
+      "id": 291,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Inter_Milan&oldid=1384307434",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://www.inter.it/en/news/inter-nike-new-home-kit-2026-2027-season",
+          "sourceRead": "2026-11-07"
+        }
+      },
+      "latinCity": "Mediolanum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

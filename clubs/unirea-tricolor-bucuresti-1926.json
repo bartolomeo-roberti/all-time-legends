@@ -1,0 +1,55 @@
+{
+  "name": "Unirea Tricolor București",
+  "shortName": "UNT",
+  "country": "ROU",
+  "founded": "1926",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffde00",
+        "pattern": "plain",
+        "trim": "#ffde00",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "yellow; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffde00",
+        "socks": "#0000ff",
+        "description": "blue; yellow shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Liga II", "season": "1938/39" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2036021" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bucaresta Aurigarum",
+      "cloneShortName": "RGR",
+      "fictionalId": 1807,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2036021",
+      "id": 2742,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Unirea_Tricolor_Bucure%C8%99ti&oldid=1373856497",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Unirea_Tricolor_Bucure%C8%99ti&oldid=1373856497",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bucaresta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

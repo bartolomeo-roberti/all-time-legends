@@ -1,0 +1,42 @@
+{
+  "name": "FK Hvězda Cheb",
+  "fullName": "Fotbalový Klub Hvězda Cheb",
+  "shortName": "HVE",
+  "country": "CZE",
+  "founded": "2001",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-pale", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#00ccff",
+        "trim": "#00ccff",
+        "shorts": "#ffffff",
+        "socks": "#00ccff",
+        "description": "white and turquoise vertical stripes, turquoise trim; white shorts, turquoise socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "UEFA Intertoto Cup", "season": "1981" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Egra Salubris",
+      "cloneShortName": "SAB",
+      "fictionalId": 465,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1441523",
+      "id": 713,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Hv%C4%9Bzda_Cheb&oldid=1279851698",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Egra",
+      "latinCitySource": "la-label"
+    }
+  }
+}

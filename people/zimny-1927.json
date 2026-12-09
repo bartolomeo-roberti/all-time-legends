@@ -1,0 +1,149 @@
+{
+  "name": { "known": "Zimny", "given": "Simon", "family": "Zimny", "full": "Simon Zimny" },
+  "born": "1927",
+  "nationality": "FRA",
+  "appearance": { "height": 179, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1955,
+    "mainClub": "reims-1931",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "Central defender known for his elegance and ball-playing skills; a standout in 1940s French football.",
+    "careerSummary": "Emerged in France; peaked in the late 1940s; known for his defensive contributions in French football.",
+    "career": [
+      { "season": "1949/50", "club": "reims-1931" },
+      { "season": "1950/51", "club": "reims-1931", "apps": 6, "goals": 1 },
+      { "season": "1951/52", "club": "reims-1931", "apps": 14, "goals": 0 },
+      { "season": "1952/53", "club": "reims-1931", "apps": 33, "goals": 0 },
+      { "season": "1953/54", "club": "reims-1931", "apps": 31, "goals": 0 },
+      { "season": "1954/55", "club": "reims-1931", "apps": 31, "goals": 0 },
+      { "season": "1955/56", "club": "reims-1931", "apps": 31, "goals": 0 },
+      { "season": "1956/57", "club": "reims-1931", "apps": 22, "goals": 0 },
+      { "season": "1957/58", "club": "reims-1931", "apps": 29, "goals": 0 },
+      { "season": "1958/59", "club": "stade-francais-football-1900" },
+      { "season": "1959/60", "club": "stade-francais-football-1900" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1955, "to": 1955 }
+    ],
+    "honours": [
+      { "team": "reims-1931", "competition": "Coupe de France", "season": "1957/58" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q640135" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ZMY",
+      "id": 9667,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Simon_Zimny.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 1, "from": 1955, "goals": 0, "rows": 1, "team": "France", "to": 1955 }
+        ],
+        "palmares": [
+          { "competition": "Coupe de France", "count": 1 }
+        ],
+        "stays": [
+          { "apps": 199, "club": "reims-1931", "from": 1949, "goals": 1, "to": 1958 },
+          { "club": "stade-francais-football-1900", "from": 1958, "to": 1960 },
+          { "clubName": "US Nœux-les-Mines", "to": 1949 }
+        ]
+      }
+    }
+  }
+}

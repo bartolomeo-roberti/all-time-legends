@@ -1,0 +1,64 @@
+{
+  "name": { "known": "Eugenio Bersellini", "given": "Eugenio", "family": "Bersellini" },
+  "born": "1936",
+  "nationality": "ITA",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "characteristics": { "discipline": 2 },
+    "spells": [
+      { "team": "lecce-1908", "from": 1969, "to": 1971 },
+      { "team": "como-1907", "from": 1971, "to": 1973 },
+      { "teamName": "Cesena", "from": 1973, "to": 1975 },
+      { "team": "u-c-sampdoria-1946", "from": 1975, "to": 1977 },
+      { "team": "inter-1908", "from": 1977, "to": 1982 },
+      { "team": "torino-2005", "from": 1982, "to": 1984 },
+      { "team": "u-c-sampdoria-1946", "from": 1984, "to": 1986 },
+      { "team": "acf-fiorentina-1926", "from": 1986, "to": 1987 },
+      { "team": "u-s-avellino-1912-1912", "from": 1987, "to": 1988 },
+      { "team": "ascoli-calcio-1898-fc-1898", "from": 1988, "to": 1990 },
+      { "team": "como-1907", "from": 1990, "to": 1991 },
+      { "teamName": "Modena", "from": 1991, "to": 1992 },
+      { "team": "bologna-1909", "from": 1992, "to": 1993 },
+      { "team": "pisa-sc-1909", "from": 1994, "to": 1994 },
+      { "teamName": "Saronno", "from": 1995, "to": 1996 },
+      { "teamName": "Libya", "from": 1999, "to": 1999 },
+      { "teamName": "Al Ahli Tripoli", "from": 2001, "to": 2001 },
+      { "teamName": "Al-Ittihad Tripoli", "from": 2002, "to": 2002 },
+      { "teamName": "Lavagnese", "from": 2006, "to": 2006 }
+    ],
+    "honours": [
+      { "team": "inter-1908", "competition": "Coppa Italia", "season": "1977/78" },
+      { "team": "inter-1908", "competition": "Serie A", "season": "1979/80" },
+      { "team": "inter-1908", "competition": "Coppa Italia", "season": "1981/82" },
+      { "team": "u-c-sampdoria-1946", "competition": "Coppa Italia", "season": "1984/85" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1407829" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Eugenio_Bersellini" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Per i suoi metodi di allenamento particolarmente duri e rigidi veniva soprannominato Il sergente di ferro.",
+            "source": "https://it.wikipedia.org/wiki/Eugenio_Bersellini"
+          }
+        ],
+        "id": 240,
+        "sources": [
+          { "reference": "Q1407829", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Eugenio_Bersellini", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a Serie A title and multiple Coppa Italia wins, including spells at Inter Milan and Sampdoria."
+      },
+      "dnaCode": "EEE",
+      "id": 11157,
+      "lookPhotoDate": "1973",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Eugenio_Bersellini_1973.jpg"
+    }
+  }
+}

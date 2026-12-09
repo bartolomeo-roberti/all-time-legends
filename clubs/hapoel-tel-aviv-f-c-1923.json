@@ -1,0 +1,72 @@
+{
+  "name": "Hapoel Tel Aviv F.C.",
+  "fullName": "Hapoel Tel Aviv Football Club",
+  "shortName": "HTL",
+  "country": "ISR",
+  "founded": "1923",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#de0609",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#eeeeee",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Israel State Cup", "season": "1934" },
+    { "competition": "Israel State Cup", "season": "1937" },
+    { "competition": "Israel State Cup", "season": "1938" },
+    { "competition": "Israel State Cup", "season": "1939" },
+    { "competition": "Israel State Cup", "season": "1995/96" },
+    { "competition": "Israeli Premier League", "season": "1995/96" },
+    { "competition": "Israeli Premier League", "season": "1997/98" },
+    { "competition": "Toto Cup", "season": "1997/98" },
+    { "competition": "Israeli Premier League", "season": "1999/00" },
+    { "competition": "Israel State Cup", "season": "2000" },
+    { "competition": "Toto Cup", "season": "2001/02" },
+    { "competition": "Israel State Cup", "season": "2005/06" },
+    { "competition": "Israel State Cup", "season": "2006/07" },
+    { "competition": "Israel State Cup", "season": "2009/10" },
+    { "competition": "Israeli Premier League", "season": "2009/10" },
+    { "competition": "Israel State Cup", "season": "2010/11" },
+    { "competition": "Israel State Cup", "season": "2011/12" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q206585" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Telavivum Solarium",
+      "cloneShortName": "TEL",
+      "fictionalId": 420,
+      "foundedSource": "https://www.wikidata.org/wiki/Q206585",
+      "id": 655,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hapoel_Tel_Aviv_F.C.&oldid=1382708626",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hapoel_Tel_Aviv_F.C.&oldid=1382708626",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Telavivum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

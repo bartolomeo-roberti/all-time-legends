@@ -1,0 +1,50 @@
+{
+  "name": "FC Gratkorn",
+  "fullName": "Fußballclub Gratkorn",
+  "shortName": "GRA",
+  "country": "AUT",
+  "founded": "1921",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#ffff00",
+        "description": "yellow; black shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gratcornum Siliceum",
+      "cloneShortName": "GRM",
+      "fictionalId": 814,
+      "foundedSource": "https://www.wikidata.org/wiki/Q697322",
+      "id": 1237,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Gratkorn&oldid=1255149077",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Gratkorn&oldid=1255149077",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gratcornum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

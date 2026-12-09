@@ -1,0 +1,55 @@
+{
+  "name": "Gimnàstic de Tarragona",
+  "shortName": "GIM",
+  "country": "ESP",
+  "founded": "1886",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ef0000",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "red, white trim; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#fff200",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#0de4a8",
+        "socks": "#fff200",
+        "description": "yellow, black trim; turquoise shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Copa Catalunya", "season": "2007" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q257984" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tarraco Amphitheatri",
+      "cloneShortName": "AMP",
+      "fictionalId": 922,
+      "foundedSource": "https://www.wikidata.org/wiki/Q257984",
+      "id": 1736,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gimn%C3%A0stic_de_Tarragona&oldid=1374394967",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gimn%C3%A0stic_de_Tarragona&oldid=1374394967",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tarraco",
+      "latinCitySource": "la-label"
+    }
+  }
+}

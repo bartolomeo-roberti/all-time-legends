@@ -1,0 +1,50 @@
+{
+  "name": "Eastern Company SC",
+  "fullName": "Eastern Company Sporting Club",
+  "shortName": "ECS",
+  "country": "EGY",
+  "founded": "1953",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00c35e",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#00c35e",
+        "socks": "#00c35e",
+        "description": "green, white trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f00000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Giza Sphingis",
+      "cloneShortName": "SPH",
+      "fictionalId": 1234,
+      "foundedSource": "https://www.wikidata.org/wiki/Q21181077",
+      "id": 2111,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Eastern_Company_SC&oldid=1350640069",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Eastern_Company_SC&oldid=1350640069",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Giza",
+      "latinCitySource": "la-label"
+    }
+  }
+}

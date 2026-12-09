@@ -1,0 +1,53 @@
+{
+  "name": "FC Kryvbas Kryvyi Rih",
+  "fullName": "Football Club Kryvbas Kryvyi Rih",
+  "shortName": "KRY",
+  "country": "UKR",
+  "founded": "1959",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q750434" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Criviirihum Fodinae",
+      "cloneShortName": "CBQ",
+      "fictionalId": 1315,
+      "foundedSource": "https://www.wikidata.org/wiki/Q750434",
+      "id": 2192,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Kryvbas_Kryvyi_Rih&oldid=1383590893",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Kryvbas_Kryvyi_Rih&oldid=1383590893",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Criviirihum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

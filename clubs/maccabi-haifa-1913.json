@@ -1,0 +1,84 @@
+{
+  "name": "Maccabi Haifa",
+  "fullName": "Maccabi Haifa Football Club",
+  "shortName": "MHA",
+  "country": "ISR",
+  "founded": "1913",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007711",
+        "pattern": "plain",
+        "trim": "#007110",
+        "shorts": "#007711",
+        "socks": "#ffffff",
+        "description": "dark green; dark green shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#007110",
+        "shorts": "#ffffff",
+        "socks": "#007711",
+        "description": "white, dark green trim; white shorts, dark green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Israeli Premier League", "season": "1984/85" },
+    { "competition": "Israel Super Cup", "season": "1985" },
+    { "competition": "UEFA Intertoto Cup", "season": "1985" },
+    { "competition": "Israeli Premier League", "season": "1986/87" },
+    { "competition": "Israel State Cup", "season": "1990/91" },
+    { "competition": "Israeli Premier League", "season": "1990/91" },
+    { "competition": "Liga Leumit", "season": "1990/91" },
+    { "competition": "Israeli Premier League", "season": "1991" },
+    { "competition": "Israel State Cup", "season": "1992/93" },
+    { "competition": "Liga Leumit", "season": "1993/94" },
+    { "competition": "Toto Cup", "season": "1993/94" },
+    { "competition": "Israel State Cup", "season": "1994/95" },
+    { "competition": "Israeli Premier League", "season": "2000/01" },
+    { "competition": "Israeli Premier League", "season": "2001/02" },
+    { "competition": "List of Israeli football champions", "season": "2001/02" },
+    { "competition": "Toto Cup", "season": "2001/02" },
+    { "competition": "Toto Cup", "season": "2002/03" },
+    { "competition": "Israeli Premier League", "season": "2003/04" },
+    { "competition": "List of Israeli football champions", "season": "2003/04" },
+    { "competition": "List of Israeli football champions", "season": "2004/05" },
+    { "competition": "Israeli Premier League", "season": "2008/09" },
+    { "competition": "Israeli Premier League", "season": "2010/11" },
+    { "competition": "Israel State Cup", "season": "2015/16" },
+    { "competition": "Israeli Premier League", "season": "2020/21" },
+    { "competition": "Israel Super Cup", "season": "2021/22" },
+    { "competition": "Israeli Premier League", "season": "2021/22" },
+    { "competition": "Toto Cup", "season": "2021/22" },
+    { "competition": "Israeli Premier League", "season": "2022/23" },
+    { "competition": "Israel Super Cup", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2129100" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hepha Fumaria",
+      "cloneShortName": "FAI",
+      "fictionalId": 940,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2129100",
+      "id": 1759,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Maccabi_Haifa_F.C.&oldid=1384482934",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Maccabi_Haifa_F.C.&oldid=1384482934",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hepha",
+      "latinCitySource": "la-label"
+    }
+  }
+}

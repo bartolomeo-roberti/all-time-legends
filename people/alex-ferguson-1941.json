@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Alex Ferguson", "given": "Alex", "family": "Ferguson" },
+  "born": "1941",
+  "nationality": "SCO",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 250,
+    "formation": "4-4-2",
+    "otherFormations": ["4-2-3-1", "4-3-3"],
+    "characteristics": { "tempo": 5, "width": 5, "discipline": 2, "reading": 0, "developing": 2, "motivating": 1 },
+    "spells": [
+      { "teamName": "East Stirlingshire", "from": 1974, "to": 1974 },
+      { "teamName": "St Mirren", "from": 1974, "to": 1978 },
+      { "team": "aberdeen-1903", "from": 1978, "to": 1986 },
+      { "team": "SCO", "from": 1985, "to": 1986 },
+      { "team": "manchester-united-1878", "from": 1986, "to": 2013 }
+    ],
+    "honours": [
+      { "team": "aberdeen-1903", "competition": "Scottish Football League Premier Division", "season": "1979/80" },
+      { "team": "aberdeen-1903", "competition": "Drybrough Cup", "season": "1980" },
+      { "team": "aberdeen-1903", "competition": "Scottish Cup", "season": "1981/82" },
+      { "team": "aberdeen-1903", "competition": "Scottish Cup", "season": "1982/83" },
+      { "team": "aberdeen-1903", "competition": "UEFA Cup Winners' Cup", "season": "1982/83" },
+      { "team": "aberdeen-1903", "competition": "Scottish Cup", "season": "1983/84" },
+      { "team": "aberdeen-1903", "competition": "Scottish Football League Premier Division", "season": "1983/84" },
+      { "team": "aberdeen-1903", "competition": "UEFA Super Cup", "season": "1983/84" },
+      { "team": "aberdeen-1903", "competition": "Scottish Football League Premier Division", "season": "1984/85" },
+      { "team": "aberdeen-1903", "competition": "Scottish Cup", "season": "1985/86" },
+      { "team": "aberdeen-1903", "competition": "Scottish League Cup", "season": "1985/86" },
+      { "team": "manchester-united-1878", "competition": "FA Cup", "season": "1989/90" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1990/91" },
+      { "team": "manchester-united-1878", "competition": "UEFA Cup Winners' Cup", "season": "1990/91" },
+      { "team": "manchester-united-1878", "competition": "EFL Cup", "season": "1991/92" },
+      { "team": "manchester-united-1878", "competition": "UEFA Super Cup", "season": "1991/92" },
+      { "team": "manchester-united-1878", "competition": "Premier League", "season": "1992/93" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1993/94" },
+      { "team": "manchester-united-1878", "competition": "FA Cup", "season": "1993/94" },
+      { "team": "manchester-united-1878", "competition": "Premier League", "season": "1993/94" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1994/95" },
+      { "team": "manchester-united-1878", "competition": "FA Cup", "season": "1995/96" },
+      { "team": "manchester-united-1878", "competition": "Premier League", "season": "1995/96" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1996/97" },
+      { "team": "manchester-united-1878", "competition": "Premier League", "season": "1996/97" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "1997/98" },
+      { "team": "manchester-united-1878", "competition": "FA Cup", "season": "1998/99" },
+      { "team": "manchester-united-1878", "competition": "Premier League", "season": "1998/99" },
+      { "team": "manchester-united-1878", "competition": "UEFA Champions League", "season": "1998/99" },
+      { "team": "manchester-united-1878", "competition": "Intercontinental Cup (1960–2004)", "season": "1999" },
+      { "team": "manchester-united-1878", "competition": "Premier League", "season": "1999/00" },
+      { "team": "manchester-united-1878", "competition": "Premier League", "season": "2000/01" },
+      { "team": "manchester-united-1878", "competition": "Premier League", "season": "2002/03" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "2003/04" },
+      { "team": "manchester-united-1878", "competition": "FA Cup", "season": "2003/04" },
+      { "team": "manchester-united-1878", "competition": "EFL Cup", "season": "2005/06" },
+      { "team": "manchester-united-1878", "competition": "Premier League", "season": "2006/07" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "2007/08" },
+      { "team": "manchester-united-1878", "competition": "Premier League", "season": "2007/08" },
+      { "team": "manchester-united-1878", "competition": "UEFA Champions League", "season": "2007/08" },
+      { "team": "manchester-united-1878", "competition": "FIFA Club World Cup", "season": "2008" },
+      { "team": "manchester-united-1878", "competition": "EFL Cup", "season": "2008/09" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "2008/09" },
+      { "team": "manchester-united-1878", "competition": "Premier League", "season": "2008/09" },
+      { "team": "manchester-united-1878", "competition": "EFL Cup", "season": "2009/10" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "2010/11" },
+      { "team": "manchester-united-1878", "competition": "Premier League", "season": "2010/11" },
+      { "team": "manchester-united-1878", "competition": "FA Community Shield", "season": "2011/12" },
+      { "team": "manchester-united-1878", "competition": "Premier League", "season": "2012/13" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q44980" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Alex_Ferguson" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "tempo",
+            "quote": "His sides emphasised attacking width, a high tempo and rapid counter-attacks, with the pace of Ryan Giggs, Lee Sharpe and Andrei Kanchelskis contributing to United's early Premier League success.",
+            "source": "https://en.wikipedia.org/wiki/Alex_Ferguson"
+          },
+          {
+            "kind": "width",
+            "quote": "His sides emphasised attacking width, a high tempo and rapid counter-attacks, with the pace of Ryan Giggs, Lee Sharpe and Andrei Kanchelskis contributing to United's early Premier League success.",
+            "source": "https://en.wikipedia.org/wiki/Alex_Ferguson"
+          },
+          {
+            "kind": "discipline",
+            "quote": "Ferguson was renowned for his leadership, ability to motivate players, and emphasis on discipline.",
+            "source": "https://en.wikipedia.org/wiki/Alex_Ferguson"
+          },
+          {
+            "kind": "reading",
+            "quote": "He showed elite live management in the 1999 Champions League final by changing shape and introducing Teddy Sheringham and Ole Gunnar Solskjær to flip the match late.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "Giggs debuted in 1990–91 aged 17, Gary Neville, Butt and Scholes broke through in 1994–95, and in 1995 he let established stars leave and relied on his young players.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He repeatedly lifted squads beyond their paper strength, from Aberdeen’s disruption of Celtic and Rangers to Manchester United’s long title-winning reign, including the 1999 Treble.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "During the 1990s, his Manchester United teams generally employed variations of the 4–4–2 formation, often resembling a 4–4–1–1 when one forward dropped deeper.",
+        "formationSource": "https://en.wikipedia.org/wiki/Alex_Ferguson",
+        "id": 8,
+        "otherFormations": [
+          {
+            "formation": "4-2-3-1",
+            "quote": "The signing of Juan Sebastián Verón in 2001 marked an early attempt to reshape the midfield, while subsequent seasons saw experimentation with 4–4–1–1, 4–2–3–1 and 4–3–3 formations.",
+            "source": "https://en.wikipedia.org/wiki/Alex_Ferguson"
+          },
+          {
+            "formation": "4-3-3",
+            "quote": "The signing of Juan Sebastián Verón in 2001 marked an early attempt to reshape the midfield, while subsequent seasons saw experimentation with 4–4–1–1, 4–2–3–1 and 4–3–3 formations.",
+            "source": "https://en.wikipedia.org/wiki/Alex_Ferguson"
+          }
+        ],
+        "sources": [
+          { "reference": "Q44980", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Alex_Ferguson", "type": "wikipedia" }
+        ],
+        "starsReason": "Decades of winning at the top, including 13 Premier League titles and 2 UEFA Champions League trophies with Manchester United, along with numerous domestic and European honors, solidifying his place among the greatest head coaches of all time."
+      },
+      "dnaCode": "LXF",
+      "id": 11027,
+      "lookPhotoDate": "2006-12-09",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Alex_Ferguson.jpg"
+    }
+  }
+}

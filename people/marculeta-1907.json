@@ -1,0 +1,148 @@
+{
+  "name": { "known": "Marculeta", "given": "Martín", "family": "Marculeta", "full": "Martín Marculeta Barbería" },
+  "born": "1907",
+  "nationality": "ESP",
+  "appearance": { "height": 178, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1930,
+    "mainClub": "real-sociedad-1909",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "CMF known for precise passing; Spanish midfield anchor in 1920s-30s.",
+    "careerSummary": "Emerged at Racing Club; peak at Racing Club (1920s); early Argentine midfield star.",
+    "career": [
+      { "season": "1924/25", "club": "real-sociedad-1909" },
+      { "season": "1925/26", "club": "real-sociedad-1909" },
+      { "season": "1926/27", "club": "real-sociedad-1909" },
+      { "season": "1927/28", "club": "real-sociedad-1909" },
+      { "season": "1928/29", "club": "real-sociedad-1909" },
+      { "season": "1929/30", "club": "real-sociedad-1909" },
+      { "season": "1930/31", "club": "real-sociedad-1909" },
+      { "season": "1931/32", "club": "real-sociedad-1909" },
+      { "season": "1932/33", "club": "real-sociedad-1909" },
+      { "season": "1933/34", "club": "real-sociedad-1909" },
+      { "season": "1934/35", "club": "atletico-madrid-1903", "apps": 21, "goals": 0 },
+      { "season": "1935/36", "club": "atletico-madrid-1903", "apps": 20, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1928, "to": 1928 },
+      { "team": "ESP", "from": 1929, "to": 1929 },
+      { "team": "ESP", "from": 1930, "to": 1930 },
+      { "team": "ESP", "from": 1931, "to": 1931 },
+      { "team": "ESP", "from": 1932, "to": 1932 },
+      { "team": "ESP", "from": 1933, "to": 1933 },
+      { "team": "ESP", "from": 1934, "to": 1934 },
+      { "team": "ESP", "from": 1935, "to": 1935 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q950676" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MCU",
+      "id": 8446,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 15, "from": 1928, "goals": 1, "rows": 8, "team": "Spain", "to": 1935 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 106, "club": "real-sociedad-1909", "from": 1924, "goals": 4, "to": 1934 },
+          { "apps": 41, "club": "atletico-madrid-1903", "from": 1934, "goals": 2, "to": 1936 }
+        ]
+      }
+    }
+  }
+}

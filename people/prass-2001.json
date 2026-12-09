@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Prass", "given": "Alexander", "family": "Prass", "full": "Alexander Prass" },
+  "born": "2001",
+  "nationality": "AUT",
+  "appearance": {
+    "height": 180,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2026,
+    "mainClub": "tsg-1899-hoffenheim-1899",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "CMF known for dynamic box-to-box energy and aggressive tackling in current Austrian Bundesliga; LASK's midfield engine.",
+    "careerSummary": "Emerged at Internacional; peak at Athletico Paranaense (2020-23); versatile midfielder, Copa Sudamericana winner.",
+    "career": [
+      { "season": "2018/19", "club": "fc-liefering-1947", "apps": 4, "goals": 0 },
+      { "season": "2019/20", "club": "fc-liefering-1947", "apps": 27, "goals": 6 },
+      { "season": "2020/21", "club": "fc-liefering-1947", "apps": 28, "goals": 6 },
+      { "season": "2021/22", "club": "sk-sturm-graz-1909", "apps": 28, "goals": 0 },
+      { "season": "2022/23", "club": "sk-sturm-graz-1909", "apps": 32, "goals": 3 },
+      { "season": "2023/24", "club": "sk-sturm-graz-1909", "apps": 30, "goals": 7 },
+      { "season": "2024/25", "club": "tsg-1899-hoffenheim-1899", "apps": 23, "goals": 0 },
+      { "season": "2025/26", "club": "tsg-1899-hoffenheim-1899", "apps": 32, "goals": 3 },
+      { "season": "2026/27", "club": "tsg-1899-hoffenheim-1899", "apps": 3, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 2022, "to": 2022, "caps": 1, "goals": 0 },
+      { "team": "AUT", "from": 2023, "to": 2023, "caps": 2, "goals": 0 },
+      { "team": "AUT", "from": 2024, "to": 2024, "caps": 10, "goals": 0 },
+      { "team": "AUT", "from": 2025, "to": 2025, "caps": 3, "goals": 0 },
+      { "team": "AUT", "from": 2026, "to": 2026, "caps": 8, "goals": 1 }
+    ],
+    "honours": [
+      { "team": "sk-sturm-graz-1909", "competition": "Austrian Cup", "season": "2022/23" },
+      { "team": "sk-sturm-graz-1909", "competition": "Austrian Cup", "season": "2023/24" },
+      { "team": "sk-sturm-graz-1909", "competition": "Austrian Football Bundesliga", "season": "2023/24" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q62006510" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "AXP",
+      "id": 5153,
+      "lookPhotoDate": "2019-04-19",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_FC_Juniors_O%C3%96._(19._April_2019)_34.jpg",
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 5, "team": "Austria" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "fc-liefering-1947" }
+        ]
+      }
+    }
+  }
+}

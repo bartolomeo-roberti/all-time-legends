@@ -1,0 +1,55 @@
+{
+  "name": "PAS Giannina F.C.",
+  "fullName": "PAS Giannina Football Club",
+  "shortName": "GIA",
+  "country": "GRE",
+  "founded": "1966",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000084",
+        "trim": "#ffffff",
+        "shorts": "#000080",
+        "socks": "#ffffff",
+        "description": "white and navy vertical stripes; navy shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000080",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#000080",
+        "shorts": "#000080",
+        "socks": "#000080",
+        "description": "navy and white vertical stripes; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League (Greece)", "season": "1999/00" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ioannina Lacustris",
+      "cloneShortName": "IOA",
+      "fictionalId": 647,
+      "foundedSource": "https://www.wikidata.org/wiki/Q280679",
+      "id": 983,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PAS_Giannina_F.C.&oldid=1384708799",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PAS_Giannina_F.C.&oldid=1384708799",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ioannina",
+      "latinCitySource": "la-label"
+    }
+  }
+}

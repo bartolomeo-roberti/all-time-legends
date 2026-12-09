@@ -1,0 +1,56 @@
+{
+  "name": "Paraná Clube",
+  "shortName": "PRN",
+  "country": "BRA",
+  "founded": "1989",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-saltire", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "halves",
+        "patternColour": "#0000dd",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "red and blue halves, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000dd",
+        "socks": "#0000dd",
+        "description": "white; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Paranaense", "season": "1993" },
+    { "competition": "Campeonato Paranaense", "season": "1995" },
+    { "competition": "Campeonato Paranaense", "season": "1996" },
+    { "competition": "Campeonato Paranaense", "season": "1997" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Curitiba Matutina",
+      "cloneShortName": "MAT",
+      "fictionalId": 345,
+      "foundedSource": "https://www.wikidata.org/wiki/Q838534",
+      "id": 549,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Paran%C3%A1_Clube&oldid=1377003195",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Paran%C3%A1_Clube&oldid=1377003195",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Curitiba",
+      "latinCitySource": "la-label"
+    }
+  }
+}

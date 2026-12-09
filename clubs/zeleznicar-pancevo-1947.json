@@ -1,0 +1,50 @@
+{
+  "name": "Železničar Pančevo",
+  "fullName": "FK Železničar Pančevo",
+  "shortName": "ZEL",
+  "country": "SRB",
+  "founded": "1947",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000060",
+        "pattern": "plain",
+        "trim": "#3e3e87",
+        "shorts": "#000060",
+        "socks": "#000060",
+        "description": "navy, royal blue trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Pancevum Salinarum",
+      "cloneShortName": "PNC",
+      "fictionalId": 937,
+      "foundedSource": "https://en.wikipedia.org/w/index.php?title=FK_%C5%BDelezni%C4%8Dar_Pan%C4%8Devo&oldid=1383009896",
+      "id": 1756,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_%C5%BDelezni%C4%8Dar_Pan%C4%8Devo&oldid=1383009896",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_%C5%BDelezni%C4%8Dar_Pan%C4%8Devo&oldid=1383009896",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Pancevum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

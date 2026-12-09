@@ -1,0 +1,50 @@
+{
+  "name": "CD Toledo",
+  "fullName": "Club Deportivo Toledo",
+  "shortName": "TLD",
+  "country": "ESP",
+  "founded": "1928",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#006633",
+        "pattern": "plain",
+        "trim": "#006633",
+        "shorts": "#ffffff",
+        "socks": "#006633",
+        "description": "dark green; white shorts, dark green socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#006633",
+        "socks": "#ffffff",
+        "description": "black; dark green shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Toletum Gladii",
+      "cloneShortName": "GLI",
+      "fictionalId": 1071,
+      "foundedSource": "https://www.wikidata.org/wiki/Q856179",
+      "id": 1938,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Toledo&oldid=1381870131",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Toledo&oldid=1381870131",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Toletum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

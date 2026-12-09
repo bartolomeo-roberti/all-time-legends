@@ -1,0 +1,57 @@
+{
+  "name": "Çaykur Rizespor",
+  "shortName": "RIZ",
+  "country": "TUR",
+  "founded": "1953",
+  "colours": { "primary": "#50b04a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000e9",
+        "pattern": "stripes",
+        "patternColour": "#007711",
+        "trim": "#0404e9",
+        "shorts": "#008000",
+        "socks": "#0000ff",
+        "description": "blue and dark green vertical stripes; green shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#0042e0",
+        "pattern": "plain",
+        "trim": "#0000f3",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "blue; green shorts, green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "TFF 1. Lig", "season": "2012/13" },
+    { "competition": "TFF 1. Lig", "season": "2017/18" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q272712" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Riza Tetrica",
+      "cloneShortName": "TET",
+      "fictionalId": 477,
+      "foundedSource": "https://www.wikidata.org/wiki/Q272712",
+      "id": 729,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%87aykur_Rizespor&oldid=1381175580",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%87aykur_Rizespor&oldid=1381175580",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Riza",
+      "latinCitySource": "latinized"
+    }
+  }
+}

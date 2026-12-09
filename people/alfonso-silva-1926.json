@@ -1,0 +1,155 @@
+{
+  "name": { "known": "Alfonso Silva", "given": "Alfonso", "family": "Silva", "full": "Alfonso Silva Placeres" },
+  "born": "1926",
+  "nationality": "ESP",
+  "appearance": { "height": 176, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1955,
+    "mainClub": "atletico-madrid-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "playingStyle": "CMF known for precise passing; 1950s Spanish midfield metronome.",
+    "careerSummary": "Emerged in Peru; peak at Alianza Lima (1950s); revered as a creative midfield force domestically.",
+    "career": [
+      { "season": "1946/47", "club": "atletico-madrid-1903" },
+      { "season": "1947/48", "club": "atletico-madrid-1903" },
+      { "season": "1948/49", "club": "atletico-madrid-1903" },
+      { "season": "1949/50", "club": "atletico-madrid-1903" },
+      { "season": "1950/51", "club": "atletico-madrid-1903" },
+      { "season": "1951/52", "club": "atletico-madrid-1903" },
+      { "season": "1952/53", "club": "atletico-madrid-1903" },
+      { "season": "1953/54", "club": "atletico-madrid-1903" },
+      { "season": "1954/55", "club": "atletico-madrid-1903" },
+      { "season": "1955/56", "club": "atletico-madrid-1903" },
+      { "season": "1956/57", "club": "atletico-madrid-1903" },
+      { "season": "1956/57", "club": "ud-las-palmas-1949", "apps": 10, "goals": 1 },
+      { "season": "1957/58", "club": "ud-las-palmas-1949", "apps": 9, "goals": 5 },
+      { "season": "1958/59", "club": "ud-las-palmas-1949", "apps": 17, "goals": 5 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1949, "to": 1949 },
+      { "team": "ESP", "from": 1950, "to": 1950 },
+      { "team": "ESP", "from": 1951, "to": 1951 }
+    ],
+    "honours": [
+      { "team": "atletico-madrid-1903", "competition": "La Liga", "season": "1949/50" },
+      { "team": "atletico-madrid-1903", "competition": "La Liga", "season": "1950/51" },
+      { "team": "atletico-madrid-1903", "competition": "Copa Eva Duarte", "season": "1951/52" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q628508" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "AFO",
+      "id": 8773,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "sonar"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 5, "from": 1949, "goals": 1, "rows": 3, "team": "Spain", "to": 1951 }
+        ],
+        "palmares": [
+          { "competition": "La Liga", "count": 2 }
+        ],
+        "stays": [
+          { "club": "atletico-madrid-1903", "from": 1946, "to": 1957 },
+          { "apps": 36, "club": "ud-las-palmas-1949", "from": 1956, "goals": 11, "to": 1959 },
+          { "club": "real-club-victoria-1910" }
+        ]
+      }
+    }
+  }
+}

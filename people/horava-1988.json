@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Hořava", "given": "Tomáš", "family": "Hořava", "full": "Tomáš Hořava" },
+  "born": "1988",
+  "nationality": "CZE",
+  "appearance": {
+    "height": 181,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "stubble",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2015,
+    "mainClub": "viktoria-plzen-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "High-energy Czech league ball-winner (2010s); disrupted opposition rhythm with tactical fouls and aggressive interceptions.",
+    "careerSummary": "Emerged at youth level (1988); consistent peak at Jablonec (2005-12); retired as a midfield workhorse.",
+    "career": [
+      { "season": "2006/07", "club": "sk-sigma-olomouc-1919", "apps": 6, "goals": 0 },
+      { "season": "2007/08", "club": "sk-sigma-olomouc-1919", "apps": 8, "goals": 0 },
+      { "season": "2008/09", "club": "sk-sigma-olomouc-1919", "apps": 26, "goals": 4 },
+      { "season": "2009/10", "club": "sk-sigma-olomouc-1919", "apps": 22, "goals": 2 },
+      { "season": "2010/11", "club": "sk-sigma-olomouc-1919", "apps": 28, "goals": 2 },
+      { "season": "2011/12", "club": "sk-sigma-olomouc-1919", "apps": 15, "goals": 2 },
+      { "season": "2012/13", "club": "sk-sigma-olomouc-1919", "apps": 27, "goals": 0 },
+      { "season": "2013/14", "club": "viktoria-plzen-1911", "apps": 28, "goals": 1 },
+      { "season": "2014/15", "club": "viktoria-plzen-1911", "apps": 26, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "CZE", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "CZE", "squad": "U21", "from": 2010, "to": 2010 },
+      { "team": "CZE", "squad": "U21", "from": 2011, "to": 2011 },
+      { "team": "CZE", "from": 2012, "to": 2012 }
+    ],
+    "honours": [
+      { "team": "sk-sigma-olomouc-1919", "competition": "Czech Supercup", "season": "2012/13" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2012705" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "HVA",
+      "id": 6786,
+      "lookPhotoDate": "2014-06-03",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:14-06-03-%C4%8Cesko-Rakousko-Olomouc-nr18-3.jpg",
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "apps": 13, "from": 2008, "goals": 1, "rows": 4, "team": "Czech Republic U21", "to": 2011 },
+          { "from": 2012, "rows": 1, "team": "Czechia", "to": 2012 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 132, "club": "sk-sigma-olomouc-1919", "from": 2006, "goals": 10, "to": 2013 },
+          { "club": "viktoria-plzen-1911", "from": 2013 }
+        ]
+      }
+    }
+  }
+}

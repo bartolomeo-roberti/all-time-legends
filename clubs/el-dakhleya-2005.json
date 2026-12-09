@@ -1,0 +1,50 @@
+{
+  "name": "El Dakhleya",
+  "fullName": "El Dakhleya Sporting Club",
+  "shortName": "DAK",
+  "country": "EGY",
+  "founded": "2005",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ea1c18",
+        "pattern": "plain",
+        "trim": "#020202",
+        "shorts": "#000000",
+        "socks": "#ea1c18",
+        "description": "red, black trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#25caf3",
+        "shorts": "#ffffff",
+        "socks": "#25caf3",
+        "description": "white, turquoise trim; white shorts, turquoise socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cairus Mystica",
+      "cloneShortName": "MYS",
+      "fictionalId": 1571,
+      "foundedSource": "https://www.wikidata.org/wiki/Q4261895",
+      "id": 2469,
+      "kits": {
+        "away": {
+          "source": "https://ar.wikipedia.org/w/index.php?title=%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9&oldid=74216587",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ar.wikipedia.org/w/index.php?title=%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9&oldid=74216587",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cairus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

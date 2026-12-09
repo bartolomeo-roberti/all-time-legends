@@ -1,0 +1,52 @@
+{
+  "name": "SV Meppen",
+  "shortName": "MPP",
+  "country": "GER",
+  "founded": "1912",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000e1",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#eeeeee",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q819400" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Meppea Rustica",
+      "cloneShortName": "RCA",
+      "fictionalId": 1774,
+      "foundedSource": "https://www.wikidata.org/wiki/Q819400",
+      "id": 2709,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Meppen&oldid=1366537484",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SV_Meppen&oldid=1366537484",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Meppea",
+      "latinCitySource": "la-label"
+    }
+  }
+}

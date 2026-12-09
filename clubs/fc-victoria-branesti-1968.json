@@ -1,0 +1,51 @@
+{
+  "name": "FC Victoria Brănești",
+  "shortName": "VBR",
+  "country": "ROU",
+  "founded": "1968",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "red and white vertical stripes, white trim; red shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue and white vertical stripes, white trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Branestium Transsilvanum",
+      "cloneShortName": "BRN",
+      "fictionalId": 1618,
+      "foundedSource": "https://www.wikidata.org/wiki/Q301964",
+      "id": 2517,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CS_Br%C4%83ne%C8%99ti&oldid=1382358410",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CS_Br%C4%83ne%C8%99ti&oldid=1382358410",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Branestium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

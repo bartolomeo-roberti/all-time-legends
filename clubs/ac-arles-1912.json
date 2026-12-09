@@ -1,0 +1,55 @@
+{
+  "name": "AC Arles",
+  "fullName": "Athletic Club Arles-Avignon",
+  "shortName": "ARL",
+  "country": "FRA",
+  "founded": "1912",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-pale", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffdd00",
+        "pattern": "halves",
+        "patternColour": "#00007f",
+        "trim": "#00007f",
+        "shorts": "#ffdd00",
+        "socks": "#ffdd00",
+        "description": "yellow and navy halves, navy trim; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#eec91a",
+        "pattern": "plain",
+        "trim": "#2050ae",
+        "shorts": "#ffffff",
+        "socks": "#eeba1a",
+        "description": "amber, royal blue trim; white shorts, amber socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q222837" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Avennio Pontina",
+      "cloneShortName": "POA",
+      "fictionalId": 1688,
+      "foundedSource": "https://www.wikidata.org/wiki/Q222837",
+      "id": 2590,
+      "kits": {
+        "away": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Athl%C3%A9tic_Club_arl%C3%A9sien&oldid=239187313",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Athl%C3%A9tic_Club_arl%C3%A9sien&oldid=239187313",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts"]
+        }
+      },
+      "latinCity": "Avennio",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Jönköpings Södra IF",
+  "shortName": "JON",
+  "country": "SWE",
+  "founded": "1922",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#00924f",
+        "pattern": "plain",
+        "trim": "#008a4b",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "green; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#eeeeee",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ioncopingum Silvarum",
+      "cloneShortName": "ION",
+      "fictionalId": 856,
+      "foundedSource": "https://www.wikidata.org/wiki/Q931714",
+      "id": 1605,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=J%C3%B6nk%C3%B6pings_S%C3%B6dra_IF&oldid=1384327050",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=J%C3%B6nk%C3%B6pings_S%C3%B6dra_IF&oldid=1384327050",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ioncopingum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

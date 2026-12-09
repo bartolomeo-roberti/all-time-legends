@@ -1,0 +1,37 @@
+{
+  "name": { "known": "George Kay", "given": "George", "family": "Kay" },
+  "born": "1891",
+  "nationality": "ENG",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "luton-town-f-c-1885", "from": 1929, "to": 1931 },
+      { "team": "southampton-f-c-1885", "from": 1931, "to": 1936 },
+      { "team": "liverpool-1892", "from": 1936, "to": 1951 }
+    ],
+    "honours": [
+      { "team": "liverpool-1892", "competition": "Football League First Division", "season": "1946/47" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1009479" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/George_Kay_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 174,
+        "sources": [
+          { "reference": "Q1009479", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/George_Kay_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a league title at Liverpool in 1946/47."
+      },
+      "dnaCode": "EOE",
+      "id": 11113,
+      "lookPhotoDate": "1923-04-28",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:George_Kay,_1923.jpg"
+    }
+  }
+}

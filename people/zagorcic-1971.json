@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Zagorčić", "given": "Zlatomir", "family": "Zagorčić", "full": "Zlatomir Zagorčić" },
+  "born": "1971",
+  "nationality": "BUL",
+  "appearance": {
+    "height": 182,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2000,
+    "mainClub": "fc-lugano-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "CDF (1990s-00s) known for aerial dominance; strong in set-piece situations at both ends.",
+    "careerSummary": "Bulgarian defender who played abroad at Adanaspor in Turkey.",
+    "career": [
+      { "season": "1999/00", "club": "adanaspor-1954", "apps": 3, "goals": 0 },
+      { "season": "2000/01", "club": "fc-lugano-1908" },
+      { "season": "2001/02", "club": "fc-lugano-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 1998, "to": 1998 },
+      { "team": "BUL", "from": 1999, "to": 1999 },
+      { "team": "BUL", "from": 2000, "to": 2000 },
+      { "team": "BUL", "from": 2001, "to": 2001 },
+      { "team": "BUL", "from": 2002, "to": 2002 },
+      { "team": "BUL", "from": 2003, "to": 2003 },
+      { "team": "BUL", "from": 2004, "to": 2004 }
+    ],
+    "honours": [
+      { "team": "fc-lovech-1921", "competition": "First Professional Football League (Bulgaria)", "season": "1997/98" },
+      { "team": "fc-lovech-1921", "competition": "First Professional Football League (Bulgaria)", "season": "1998/99" },
+      { "team": "fc-lovech-1921", "competition": "Bulgarian Cup", "season": "2003/04" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1589484" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ZAR",
+      "id": 7542,
+      "lookPhotoDate": "2010-05-09",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Zlatomir_Zagor%C4%8Di%C4%87.JPG",
+      "player": {
+        "careerSources": ["sonar", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 23, "from": 1998, "goals": 0, "rows": 7, "team": "Bulgaria", "to": 2004 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 3, "club": "adanaspor-1954", "from": 1999, "goals": 0, "to": 1999 },
+          { "apps": 65, "club": "fc-lugano-1908", "from": 2000, "goals": 0, "to": 2002 },
+          { "club": "fc-lovech-1921" }
+        ]
+      }
+    }
+  }
+}

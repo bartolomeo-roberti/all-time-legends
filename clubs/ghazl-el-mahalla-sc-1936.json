@@ -1,0 +1,50 @@
+{
+  "name": "Ghazl El Mahalla SC",
+  "fullName": "Ghazl El Mahalla Sporting Club",
+  "shortName": "GHA",
+  "country": "EGY",
+  "founded": "1936",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "apis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#4dc5fa",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "sky blue, white trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#042b16",
+        "pattern": "plain",
+        "trim": "#043919",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black, dark green trim; white shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mahallacubra Textorum",
+      "cloneShortName": "MAH",
+      "fictionalId": 1014,
+      "foundedSource": "https://www.wikidata.org/wiki/Q968592",
+      "id": 1870,
+      "kits": {
+        "away": {
+          "source": "https://ar.wikipedia.org/w/index.php?title=%D9%86%D8%A7%D8%AF%D9%8A_%D8%BA%D8%B2%D9%84_%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9&oldid=74489212",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ar.wikipedia.org/w/index.php?title=%D9%86%D8%A7%D8%AF%D9%8A_%D8%BA%D8%B2%D9%84_%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9&oldid=74489212",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mahallacubra",
+      "latinCitySource": "latinized"
+    }
+  }
+}

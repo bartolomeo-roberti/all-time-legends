@@ -1,0 +1,50 @@
+{
+  "name": "MFK Vítkovice",
+  "fullName": "Moravskoslezský fotbalový klub Vítkovice",
+  "shortName": "MFV",
+  "country": "CZE",
+  "founded": "1919",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000cd",
+        "pattern": "plain",
+        "trim": "#0000cd",
+        "shorts": "#0000cd",
+        "socks": "#ffffff",
+        "description": "blue; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#c0ff3e",
+        "pattern": "plain",
+        "trim": "#c0ff3e",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "lime; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ostravia Draconum",
+      "cloneShortName": "OAA",
+      "fictionalId": 1302,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1387864",
+      "id": 2179,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MFK_V%C3%ADtkovice&oldid=1378069019",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MFK_V%C3%ADtkovice&oldid=1378069019",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ostravia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

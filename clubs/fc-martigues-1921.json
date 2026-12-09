@@ -1,0 +1,50 @@
+{
+  "name": "FC Martigues",
+  "fullName": "Football Club de Martigues",
+  "shortName": "MES",
+  "country": "FRA",
+  "founded": "1921",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "quarterly", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#f50000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fbfbfb",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Martiguesum Piscatorum",
+      "cloneShortName": "MAP",
+      "fictionalId": 1498,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1132418",
+      "id": 2390,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Martigues&oldid=1364184067",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Martigues&oldid=1364184067",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Martiguesum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

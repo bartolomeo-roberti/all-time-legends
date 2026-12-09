@@ -1,0 +1,50 @@
+{
+  "name": "Entente SSG",
+  "fullName": "Entente Sannois Saint-Gratien",
+  "shortName": "ENT",
+  "country": "FRA",
+  "founded": "1989",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#9090ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, lilac trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#7f7f7f",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow, grey trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Saintgratienum Sanctum",
+      "cloneShortName": "SBJ",
+      "fictionalId": 1555,
+      "foundedSource": "https://www.wikidata.org/wiki/Q265105",
+      "id": 2453,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Entente_SSG&oldid=1363723053",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Entente_SSG&oldid=1363723053",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Saintgratienum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

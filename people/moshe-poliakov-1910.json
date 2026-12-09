@@ -1,0 +1,40 @@
+{
+  "name": { "known": "Moshe Poliakov", "given": "Moshe", "family": "Poliakov" },
+  "born": "1910",
+  "nationality": "ISR",
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "team": "hapoel-tel-aviv-f-c-1923", "from": 1934, "to": 1947 },
+      { "team": "hapoel-petah-tikva-f-c-1934", "from": 1947, "to": 1953 },
+      { "team": "hapoel-tel-aviv-f-c-1923", "from": 1954, "to": 1955 },
+      { "team": "hapoel-kfar-saba-f-c-1928", "from": 1955, "to": 1956 },
+      { "teamName": "Hapoel Jerusalem", "from": 1956, "to": 1957 },
+      { "teamName": "Hapoel Holon", "from": 1957, "to": 1959 }
+    ],
+    "honours": [
+      { "team": "hapoel-tel-aviv-f-c-1923", "competition": "Israel State Cup", "season": "1934" },
+      { "team": "hapoel-tel-aviv-f-c-1923", "competition": "Israel State Cup", "season": "1937" },
+      { "team": "hapoel-tel-aviv-f-c-1923", "competition": "Israel State Cup", "season": "1938" },
+      { "team": "hapoel-tel-aviv-f-c-1923", "competition": "Israel State Cup", "season": "1939" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q55649477" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Moshe_Poliakov" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 594,
+        "sources": [
+          { "reference": "Q55649477", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Moshe_Poliakov", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career in Israeli football with multiple State Cups and championships, but no clear record of top-division success or major international honors."
+      },
+      "dnaCode": "OIO",
+      "id": 11388
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "NK Jadran Luka Ploče",
+  "fullName": "Nogometni Klub Jadran Luka Ploče",
+  "shortName": "NKJ",
+  "country": "CRO",
+  "founded": "1959",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ploca Salubris",
+      "cloneShortName": "SUR",
+      "fictionalId": 721,
+      "foundedSource": "https://www.wikidata.org/wiki/Q9193729",
+      "id": 1089,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Jadran_Luka_Plo%C4%8De&oldid=1357719053",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Jadran_Luka_Plo%C4%8De&oldid=1357719053",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ploca",
+      "latinCitySource": "la-label"
+    }
+  }
+}

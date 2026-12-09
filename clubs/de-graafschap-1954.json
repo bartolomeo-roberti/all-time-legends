@@ -1,0 +1,54 @@
+{
+  "name": "De Graafschap",
+  "shortName": "GRF",
+  "country": "NED",
+  "founded": "1954",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue hoops, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#162359",
+        "pattern": "plain",
+        "trim": "#162359",
+        "shorts": "#162359",
+        "socks": "#162359",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Tweede Divisie", "season": "1969" },
+    { "competition": "Eerste Divisie", "season": "2006/07" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Doetinchemum Riparum",
+      "cloneShortName": "DOE",
+      "fictionalId": 972,
+      "foundedSource": "https://www.wikidata.org/wiki/Q221927",
+      "id": 1809,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=De_Graafschap&oldid=1379402703",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=De_Graafschap&oldid=1379402703",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Doetinchemum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

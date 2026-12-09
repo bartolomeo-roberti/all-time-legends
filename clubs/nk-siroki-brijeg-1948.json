@@ -1,0 +1,54 @@
+{
+  "name": "NK Široki Brijeg",
+  "fullName": "Nogometni Klub Široki Brijeg",
+  "shortName": "NKB",
+  "country": "BIH",
+  "founded": "1948",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#000066",
+        "shorts": "#000066",
+        "socks": "#0000ff",
+        "description": "blue, navy trim; navy shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#b9b9ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Premier League of Bosnia and Herzegovina", "season": "2005/06" },
+    { "competition": "Bosnia and Herzegovina Football Cup", "season": "2007" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Collis Amplus Fortis",
+      "cloneShortName": "FRT",
+      "fictionalId": 761,
+      "foundedSource": "https://www.wikidata.org/wiki/Q263258",
+      "id": 1149,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_%C5%A0iroki_Brijeg&oldid=1375089478",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_%C5%A0iroki_Brijeg&oldid=1375089478",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Collis Amplus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

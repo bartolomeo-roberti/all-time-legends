@@ -1,0 +1,61 @@
+{
+  "name": "Hull",
+  "fullName": "Hull City Association Football Club",
+  "shortName": "HUL",
+  "country": "ENG",
+  "founded": "1904",
+  "colours": { "primary": "#1b1712", "secondary": "#ec7820" },
+  "crest": { "partition": "per-bend-sinister", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff9000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "orange and black vertical stripes, white trim; white shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#191919",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "East Riding Senior Cup", "season": "1990/91" },
+    { "competition": "EFL Championship play-offs", "season": "2008" },
+    { "competition": "EFL Championship play-offs", "season": "2016" },
+    { "competition": "EFL League One", "season": "2020/21" },
+    { "competition": "EFL Championship play-offs", "season": "2026" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19477" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Kingstonium Piscatorum",
+      "cloneShortName": "PST",
+      "fictionalId": 22,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19477",
+      "id": 51,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hull_City_A.F.C.&oldid=1383042633",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Hull_City_A.F.C.&oldid=1383042633",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Kingstonium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

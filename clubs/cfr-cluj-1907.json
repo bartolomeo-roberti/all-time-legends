@@ -1,0 +1,73 @@
+{
+  "name": "CFR Cluj",
+  "fullName": "Fotbal Club CFR 1907 Cluj",
+  "shortName": "CFR",
+  "country": "ROU",
+  "founded": "1907",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#770000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#780000",
+        "socks": "#780000",
+        "description": "dark red, white trim; dark red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#770000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Cupa României", "season": "1942/43" },
+    { "competition": "Cupa României", "season": "2007/08" },
+    { "competition": "Liga I", "season": "2007/08" },
+    { "competition": "Cupa României", "season": "2008/09" },
+    { "competition": "Cupa României", "season": "2009/10" },
+    { "competition": "Liga I", "season": "2009/10" },
+    { "competition": "Supercupa României", "season": "2009/10" },
+    { "competition": "Supercupa României", "season": "2010/11" },
+    { "competition": "Liga I", "season": "2011/12" },
+    { "competition": "Liga III", "season": "2016/17" },
+    { "competition": "Liga I", "season": "2017/18" },
+    { "competition": "Liga I", "season": "2018/19" },
+    { "competition": "Supercupa României", "season": "2018/19" },
+    { "competition": "Liga I", "season": "2019/20" },
+    { "competition": "Liga I", "season": "2020/21" },
+    { "competition": "Supercupa României", "season": "2020/21" },
+    { "competition": "Liga I", "season": "2021/22" },
+    { "competition": "Cupa României", "season": "2024/25" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q205998" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Claudiopolis Saltatricis",
+      "cloneShortName": "CBH",
+      "fictionalId": 799,
+      "foundedSource": "https://www.wikidata.org/wiki/Q205998",
+      "id": 1216,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CFR_Cluj&oldid=1383698986",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CFR_Cluj&oldid=1383698986",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Claudiopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

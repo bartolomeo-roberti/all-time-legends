@@ -1,0 +1,51 @@
+{
+  "name": "MFK Vranov nad Topľou",
+  "fullName": "Mestský Futbalový Klub Vranov nad Topľou",
+  "shortName": "VRA",
+  "country": "SVK",
+  "founded": "1901",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#2d8e62",
+        "pattern": "plain",
+        "trim": "#2d8e62",
+        "shorts": "#2d8e62",
+        "socks": "#2d8e62",
+        "description": "green; green shorts, green socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vranovum Fontium",
+      "cloneShortName": "VRM",
+      "fictionalId": 1355,
+      "foundedSource": "https://www.wikidata.org/wiki/Q9155943",
+      "id": 2232,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MFK_Vranov_nad_Top%C4%BEou&oldid=1359356852",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=MFK_Vranov_nad_Top%C4%BEou&oldid=1359356852",
+          "sourceRead": "2026-11-10",
+          "tradition": ["trim"]
+        }
+      },
+      "latinCity": "Vranovum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

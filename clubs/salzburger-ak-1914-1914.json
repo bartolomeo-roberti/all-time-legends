@@ -1,0 +1,50 @@
+{
+  "name": "Salzburger AK 1914",
+  "fullName": "Salzburger Athletiksport-Klub 1914",
+  "shortName": "SLZ",
+  "country": "AUT",
+  "founded": "1914",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "yellow; blue shorts, blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Salisburgum Montium",
+      "cloneShortName": "SAF",
+      "fictionalId": 996,
+      "foundedSource": "https://www.wikidata.org/wiki/Q873705",
+      "id": 1849,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Salzburger_AK_1914&oldid=1380764838",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Salzburger_AK_1914&oldid=1380764838",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Salisburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

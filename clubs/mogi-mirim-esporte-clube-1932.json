@@ -1,0 +1,55 @@
+{
+  "name": "Mogi Mirim Esporte Clube",
+  "shortName": "MOM",
+  "country": "BRA",
+  "founded": "1932",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Paulista Série A2", "season": "1995" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2419887" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mogimirimum Fontium",
+      "cloneShortName": "MOG",
+      "fictionalId": 1870,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2419887",
+      "id": 2805,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Mogi_Mirim_Esporte_Clube&oldid=1367356337",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Mogi_Mirim_Esporte_Clube&oldid=1367356337",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mogimirimum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

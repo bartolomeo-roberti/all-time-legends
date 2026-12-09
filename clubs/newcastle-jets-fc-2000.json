@@ -1,0 +1,56 @@
+{
+  "name": "Newcastle Jets FC",
+  "fullName": "Newcastle United Jets Football Club",
+  "shortName": "NEJ",
+  "country": "AUS",
+  "founded": "2000",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#b89c5c",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "gold, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffcc00",
+        "shorts": "#cdab81",
+        "socks": "#ffffff",
+        "description": "white, yellow trim; beige shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "A-League Men", "season": "2007/08" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q732929" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nevcastla Carbonaria",
+      "cloneShortName": "NEV",
+      "fictionalId": 1781,
+      "foundedSource": "https://www.wikidata.org/wiki/Q732929",
+      "id": 2716,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Newcastle_Jets_FC&oldid=1384139934",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Newcastle_Jets_FC&oldid=1384139934",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nevcastla",
+      "latinCitySource": "latinized"
+    }
+  }
+}

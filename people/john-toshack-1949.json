@@ -1,0 +1,59 @@
+{
+  "name": { "known": "John Toshack", "given": "John", "family": "Toshack" },
+  "born": "1949",
+  "nationality": "WAL",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "swansea-city-a-f-c-1912", "from": 1978, "to": 1984 },
+      { "team": "sporting-cp-1906", "from": 1984, "to": 1985 },
+      { "team": "real-sociedad-1909", "from": 1985, "to": 1989 },
+      { "team": "real-madrid-1902", "from": 1989, "to": 1990 },
+      { "team": "real-sociedad-1909", "from": 1991, "to": 1994 },
+      { "team": "WAL", "from": 1994, "to": 1994 },
+      { "team": "deportivo-la-coruna-1906", "from": 1995, "to": 1997 },
+      { "team": "besiktas-j-k-football-1903", "from": 1997, "to": 1999 },
+      { "team": "real-madrid-1902", "from": 1999, "to": 1999 },
+      { "team": "saint-etienne-1919", "from": 2000, "to": 2000 },
+      { "team": "real-sociedad-1909", "from": 2000, "to": 2002 },
+      { "team": "catania-1908", "from": 2002, "to": 2003 },
+      { "teamName": "Real Murcia", "from": 2004, "to": 2004 },
+      { "team": "WAL", "from": 2004, "to": 2010 },
+      { "team": "MKD", "from": 2011, "to": 2012 },
+      { "teamName": "Khazar Lankaran", "from": 2013, "to": 2013 },
+      { "teamName": "Wydad Casablanca", "from": 2014, "to": 2016 },
+      { "teamName": "Tractor", "from": 2018, "to": 2018 }
+    ],
+    "honours": [
+      { "team": "swansea-city-a-f-c-1912", "competition": "Welsh Cup", "season": "1980/81" },
+      { "team": "swansea-city-a-f-c-1912", "competition": "Welsh Cup", "season": "1981/82" },
+      { "team": "swansea-city-a-f-c-1912", "competition": "Welsh Cup", "season": "1982/83" },
+      { "team": "real-sociedad-1909", "competition": "Copa del Rey", "season": "1986/87" },
+      { "team": "real-madrid-1902", "competition": "La Liga", "season": "1989/90" },
+      { "team": "deportivo-la-coruna-1906", "competition": "Supercopa de España", "season": "1995/96" },
+      { "team": "besiktas-j-k-football-1903", "competition": "Turkish Cup", "season": "1997/98" },
+      { "team": "besiktas-j-k-football-1903", "competition": "Turkish Super Cup", "season": "1998/99" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q342989" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/John_Toshack" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 453,
+        "sources": [
+          { "reference": "Q342989", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/John_Toshack", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a La Liga title (Real Madrid) and multiple domestic cups (Welsh Cup, Copa del Rey, Turkish Cup)."
+      },
+      "dnaCode": "OHC",
+      "id": 11296,
+      "lookPhotoDate": "2011-09-01",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:John_Toshack_2011.jpg"
+    }
+  }
+}

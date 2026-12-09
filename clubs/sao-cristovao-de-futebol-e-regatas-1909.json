@@ -1,0 +1,37 @@
+{
+  "name": "São Cristóvão de Futebol e Regatas",
+  "shortName": "SCF",
+  "country": "BRA",
+  "founded": "1909",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffaec9",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, pink trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Flumen Ianuarii Saxeti",
+      "cloneShortName": "SXT",
+      "fictionalId": 1268,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2708265",
+      "id": 2145,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S%C3%A3o_Crist%C3%B3v%C3%A3o_de_Futebol_e_Regatas&oldid=1372950811",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Flumen Ianuarii",
+      "latinCitySource": "la-label"
+    }
+  }
+}

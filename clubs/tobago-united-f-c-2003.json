@@ -1,0 +1,41 @@
+{
+  "name": "Tobago United F.C.",
+  "shortName": "TOB",
+  "country": "TRI",
+  "founded": "2003",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "ancora" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5b0cb3",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#5b0cb3",
+        "shorts": "#5b0cb3",
+        "socks": "#ffffff",
+        "description": "purple and white vertical stripes; purple shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1440594" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bacoletum Litoris",
+      "cloneShortName": "LIT",
+      "fictionalId": 1736,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1440594",
+      "id": 2671,
+      "kits": {
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Tobago_United_F.C.&oldid=1355219353",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bacoletum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

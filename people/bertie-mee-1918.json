@@ -1,0 +1,57 @@
+{
+  "name": { "known": "Bertie Mee", "given": "Bertie", "family": "Mee" },
+  "born": "1918",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 156,
+    "characteristics": { "discipline": 0, "reading": -2, "developing": 2, "motivating": 1 },
+    "spells": [
+      { "team": "arsenal-1886", "from": 1966, "to": 1976 }
+    ],
+    "honours": [
+      { "team": "arsenal-1886", "competition": "Inter-Cities Fairs Cup", "season": "1969/70" },
+      { "team": "arsenal-1886", "competition": "FA Cup", "season": "1970/71" },
+      { "team": "arsenal-1886", "competition": "Football League First Division", "season": "1970/71" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q544272" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Bertie_Mee" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "Mee built a side noted for shape and organisation, but his 1975–76 team became less controlled and his reputation was stronger for structure than for ruthless dressing-room authority.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Mee recruited Dave Sexton and Don Howe as his assistants, in order to make up for any tactical shortcomings of his own.",
+            "source": "https://en.wikipedia.org/wiki/Bertie_Mee"
+          },
+          {
+            "kind": "developing",
+            "quote": "Under Mee, with a crop of players from Arsenal's youth system, such as Charlie George, John Radford, Pat Rice and Ray Kennedy, Arsenal began to show promise.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He ended Arsenal’s 17-year trophy drought with the 1970 Inter-Cities Fairs Cup and then won the 1970–71 league-and-FA Cup Double, lifting a squad not regarded as the strongest in England.",
+            "source": "editor"
+          }
+        ],
+        "id": 584,
+        "sources": [
+          { "reference": "Q544272", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Bertie_Mee", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the First Division, FA Cup, and Inter-Cities Fairs Cup with Arsenal over a 10-year top-division career."
+      },
+      "dnaCode": "BIT",
+      "id": 11382
+    }
+  }
+}

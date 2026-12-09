@@ -1,0 +1,62 @@
+{
+  "name": "Heart of Midlothian F.C.",
+  "fullName": "Heart of Midlothian Football Club",
+  "shortName": "HMF",
+  "country": "SCO",
+  "founded": "1874",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#601b2b",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#601f2e",
+        "description": "maroon, white trim; white shorts, maroon socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#5b1929",
+        "shorts": "#601f2e",
+        "socks": "#601f2e",
+        "description": "white, maroon trim; maroon shorts, maroon socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Scottish League Cup", "season": "1962/63" },
+    { "competition": "Scottish Cup", "season": "1997/98" },
+    { "competition": "Scottish Youth Cup", "season": "1999/00" },
+    { "competition": "SPFL Development League", "season": "2000/01" },
+    { "competition": "Scottish Cup", "season": "2005/06" },
+    { "competition": "Scottish Cup", "season": "2011/12" },
+    { "competition": "Scottish Championship", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q202093" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Edimburgum Saxosum",
+      "cloneShortName": "SXM",
+      "fictionalId": 666,
+      "foundedSource": "https://www.wikidata.org/wiki/Q202093",
+      "id": 1011,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Heart_of_Midlothian_F.C.&oldid=1384365178",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Heart_of_Midlothian_F.C.&oldid=1384365178",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Edimburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

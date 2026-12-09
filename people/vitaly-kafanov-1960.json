@@ -1,0 +1,37 @@
+{
+  "name": { "known": "Vitaly Kafanov", "given": "Vitaly", "family": "Kafanov" },
+  "born": "1960",
+  "nationality": "KAZ",
+  "appearance": { "skinTone": "light" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Kristall Smolensk", "from": 2001, "to": 2001 },
+      { "teamName": "Kazakhstan (goalkeeping coach)", "from": 2014, "to": 2015 },
+      { "team": "fc-rostov-1930", "from": 2015, "to": 2017 },
+      { "team": "rubin-kazan-1958", "from": 2017, "to": 2018 },
+      { "team": "fc-rostov-1930", "from": 2021, "to": 2022 },
+      { "teamName": "Russia (goalkeeping coach)", "from": 2021 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4217676" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Vitaly_Kafanov" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 500,
+        "sources": [
+          { "reference": "Q4217676", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Vitaly_Kafanov", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career as an assistant and goalkeeping coach with notable clubs like Rubin Kazan and Rostov, but limited head coaching experience and no major titles as a head coach."
+      },
+      "dnaCode": "KFO",
+      "id": 11326,
+      "lookPhotoDate": "2010",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Witaliy_Kafanow.jpg"
+    }
+  }
+}

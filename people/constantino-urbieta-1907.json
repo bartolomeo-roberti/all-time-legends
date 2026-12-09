@@ -1,0 +1,134 @@
+{
+  "name": {
+    "known": "Constantino Urbieta",
+    "given": "Constantino",
+    "family": "Urbieta Sosa",
+    "full": "Constantino Urbieta Sosa"
+  },
+  "born": "1907",
+  "nationality": "ARG",
+  "appearance": { "height": 169, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1930,
+    "mainClub": "nacional-1899",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Central midfielder known for vision and passing accuracy; a key orchestrator in Argentina's midfield in the early 1900s.",
+    "careerSummary": "Emerged at Olimpia Asunción; peak at Olimpia Asunción (1920s); Paraguayan football pioneer.",
+    "career": [
+      { "season": "1931", "clubName": "Club Nacional" },
+      { "season": "1931", "club": "newells-old-boys-1903", "apps": 3, "goals": 0 },
+      { "season": "1932", "club": "club-atletico-tigre-1902", "apps": 21, "goals": 1 },
+      { "season": "1933", "club": "godoy-cruz-antonio-tomba-1921" },
+      { "season": "1934", "club": "godoy-cruz-antonio-tomba-1921" },
+      { "season": "1935", "club": "san-lorenzo-de-almagro-1908", "apps": 3, "goals": 0 },
+      { "season": "1939", "club": "estudiantes-1905", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1931, "to": 1931 },
+      { "team": "ARG", "from": 1934, "to": 1934 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q571973" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "UBI",
+      "id": 8824,
+      "player": {
+        "careerSources": ["period", "sonar", "sonar", "period", "period", "sonar", "sonar"],
+        "confidence": "low",
+        "national": [
+          { "apps": 2, "from": 1931, "goals": 0, "rows": 1, "team": "Paraguay", "to": 1931 },
+          { "apps": 1, "from": 1934, "goals": 0, "rows": 1, "team": "Argentina", "to": 1934 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "clubName": "Club Nacional", "from": 1931, "to": 1931 },
+          { "apps": 4, "club": "newells-old-boys-1903", "from": 1931, "goals": 0, "to": 1931 },
+          { "apps": 21, "club": "club-atletico-tigre-1902", "from": 1932, "goals": 1, "to": 1932 },
+          { "club": "godoy-cruz-antonio-tomba-1921", "from": 1933, "to": 1934 },
+          { "apps": 3, "club": "san-lorenzo-de-almagro-1908", "from": 1935, "goals": 0, "to": 1935 },
+          { "apps": 6, "club": "estudiantes-1905", "from": 1939, "to": 1939 }
+        ]
+      }
+    }
+  }
+}

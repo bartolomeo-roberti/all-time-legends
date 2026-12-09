@@ -1,0 +1,57 @@
+{
+  "name": "Portimonense S.C.",
+  "fullName": "Portimonense Sporting Clube",
+  "shortName": "PSC",
+  "country": "POR",
+  "founded": "1914",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#fff200",
+        "pattern": "plain",
+        "trim": "#fff200",
+        "shorts": "#fff200",
+        "socks": "#fff200",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "China League One", "season": "2019" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q621120" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Portus Hannibalis Piscatorum",
+      "cloneShortName": "PIO",
+      "fictionalId": 1126,
+      "foundedSource": "https://www.wikidata.org/wiki/Q621120",
+      "id": 1996,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Portimonense_S.C.&oldid=1379202162",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Portimonense_S.C.&oldid=1379202162",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Portus Hannibalis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

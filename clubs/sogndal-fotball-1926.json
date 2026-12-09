@@ -1,0 +1,56 @@
+{
+  "name": "Sogndal Fotball",
+  "shortName": "SOG",
+  "country": "NOR",
+  "founded": "1926",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Norwegian First Division", "season": "2010" },
+    { "competition": "Norwegian First Division", "season": "2015" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q571158" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sogndalum Montis",
+      "cloneShortName": "SOG",
+      "fictionalId": 749,
+      "foundedSource": "https://www.wikidata.org/wiki/Q571158",
+      "id": 1130,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sogndal_Fotball&oldid=1384502178",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Sogndal_Fotball&oldid=1384502178",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sogndalum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

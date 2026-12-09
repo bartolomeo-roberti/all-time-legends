@@ -1,0 +1,65 @@
+{
+  "name": "Melbourne City FC",
+  "fullName": "Melbourne City Football Club",
+  "shortName": "MEE",
+  "country": "AUS",
+  "founded": "2009",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#81c1ff",
+        "pattern": "plain",
+        "trim": "#66b3ff",
+        "shorts": "#ffffff",
+        "socks": "#81c1ff",
+        "description": "sky blue; white shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#1a2040",
+        "pattern": "plain",
+        "trim": "#131a33",
+        "shorts": "#1a2040",
+        "socks": "#1a2040",
+        "description": "navy, black trim; navy shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "List of A-League Men honours", "season": "2013/14" },
+    { "competition": "Australia Cup", "season": "2016" },
+    { "competition": "A-League Men", "season": "2020/21" },
+    { "competition": "List of A-League Men honours", "season": "2020/21" },
+    { "competition": "A-League Men", "season": "2021/22" },
+    { "competition": "List of A-League Men honours", "season": "2021/22" },
+    { "competition": "A-League Men", "season": "2022/23" },
+    { "competition": "List of A-League Men honours", "season": "2022/23" },
+    { "competition": "A-League Men", "season": "2024/25" },
+    { "competition": "List of A-League Men honours", "season": "2025" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q748725" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Melburnia Aestiva",
+      "cloneShortName": "MAU",
+      "fictionalId": 1342,
+      "foundedSource": "https://www.wikidata.org/wiki/Q748725",
+      "id": 2219,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Melbourne_City_FC&oldid=1384157085",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Melbourne_City_FC&oldid=1384157085",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Melburnia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

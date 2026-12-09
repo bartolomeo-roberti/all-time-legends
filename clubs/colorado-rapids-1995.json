@@ -1,0 +1,57 @@
+{
+  "name": "Colorado Rapids",
+  "shortName": "CLR",
+  "country": "USA",
+  "founded": "1995",
+  "colours": { "primary": "#88282e", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-saltire", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#0d0d0d",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#dbe7e7",
+        "pattern": "plain",
+        "trim": "#dbe7e7",
+        "shorts": "#dbe7e7",
+        "socks": "#dbe7e7",
+        "description": "cream; cream shorts, cream socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Eastern Conference (MLS)", "season": "2010" },
+    { "competition": "MLS Cup", "season": "2010" },
+    { "competition": "Western Conference (MLS)", "season": "2010" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q642408" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Commerca Mercantilis",
+      "cloneShortName": "CMM",
+      "fictionalId": 1010,
+      "foundedSource": "https://www.wikidata.org/wiki/Q642408",
+      "id": 1866,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Colorado_Rapids&oldid=1384436899",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Colorado_Rapids&oldid=1384436899",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Commerca",
+      "latinCitySource": "latinized"
+    }
+  }
+}

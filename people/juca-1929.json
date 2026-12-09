@@ -1,0 +1,45 @@
+{
+  "name": { "known": "Juca", "given": "Júlio", "family": "Juca" },
+  "born": "1929",
+  "nationality": "POR",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "sporting-cp-1906", "from": 1961, "to": 1963 },
+      { "team": "sporting-cp-1906", "from": 1964, "to": 1965 },
+      { "team": "vitoria-s-c-1922", "from": 1967, "to": 1968 },
+      { "teamName": "Académica", "from": 1969, "to": 1972 },
+      { "teamName": "Barreirense", "from": 1973, "to": 1974 },
+      { "team": "sporting-cp-1906", "from": 1975, "to": 1976 },
+      { "teamName": "Académica", "from": 1976, "to": 1979 },
+      { "team": "POR", "from": 1977, "to": 1978 },
+      { "team": "belenenses-1919", "from": 1979, "to": 1980 },
+      { "team": "POR", "from": 1980, "to": 1982 },
+      { "team": "s-c-braga-1921", "from": 1982, "to": 1983 },
+      { "team": "POR", "from": 1987, "to": 1989 }
+    ],
+    "honours": [
+      { "team": "sporting-cp-1906", "competition": "Primeira Liga", "season": "1961/62" },
+      { "team": "sporting-cp-1906", "competition": "Taça de Portugal", "season": "1962/63" },
+      { "team": "sporting-cp-1906", "competition": "Primeira Liga", "season": "1965/66" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q808777" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Juca" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 712,
+        "sources": [
+          { "reference": "Q808777", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Juca", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Primeira Liga titles and a Taça de Portugal with Sporting CP, with a long career in Portugal's top division."
+      },
+      "dnaCode": "ULJ",
+      "id": 11479
+    }
+  }
+}

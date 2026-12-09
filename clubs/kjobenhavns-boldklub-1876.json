@@ -1,0 +1,50 @@
+{
+  "name": "Kjøbenhavns Boldklub",
+  "shortName": "KJB",
+  "country": "DEN",
+  "founded": "1876",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "ursus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes, blue trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Hafnia Aquilonis",
+      "cloneShortName": "AIS",
+      "fictionalId": 630,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1359341",
+      "id": 960,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kj%C3%B8benhavns_Boldklub&oldid=1379475175",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Kj%C3%B8benhavns_Boldklub&oldid=1379475175",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Hafnia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

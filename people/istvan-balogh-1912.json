@@ -1,0 +1,159 @@
+{
+  "name": { "known": "István Balogh", "given": "István", "family": "Balogh", "full": "István Balogh" },
+  "born": "1912",
+  "nationality": "HUN",
+  "appearance": {
+    "height": 175,
+    "build": "athletic",
+    "hairStyle": "crop",
+    "hairColour": "brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Balogh had a compact build and a dynamic way of moving, often seen with a slight forward lean. His energetic presence and quick footwork were hallmarks of his midfield play."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "RMF", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1937,
+    "mainClub": "ujpest-1885",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 232,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 232,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "playingStyle": "A technically refined central midfielder in the classic Central European style. Balogh combined neat close control and precise short passing with positional discipline and defensive awareness — a cultured two-way midfielder shaped by the Hungarian school of the late 1930s.",
+    "careerSummary": "A midfielder for Újpest FC during one of the club's strongest eras. Represented Hungary at the 1938 FIFA World Cup in France, where a formidable Hungarian side reached the final — making Balogh a member of one of the decade's most celebrated national teams.",
+    "career": [
+      { "season": "1933/34", "club": "ujpest-1885" },
+      { "season": "1934/35", "club": "ujpest-1885" },
+      { "season": "1935/36", "club": "ujpest-1885" },
+      { "season": "1936/37", "club": "ujpest-1885" },
+      { "season": "1937/38", "club": "ujpest-1885" },
+      { "season": "1938/39", "club": "ujpest-1885" },
+      { "season": "1939/40", "club": "ujpest-1885" },
+      { "season": "1940/41", "club": "ujpest-1885" },
+      { "season": "1941/42", "club": "ujpest-1885" },
+      { "season": "1942/43", "club": "ujpest-1885" },
+      { "season": "1943/44", "club": "ujpest-1885" },
+      { "season": "1944/45", "club": "ujpest-1885" },
+      { "season": "1945/46", "club": "ujpest-1885" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1937, "to": 1937 },
+      { "team": "HUN", "from": 1938, "to": 1938 },
+      { "team": "HUN", "from": 1939, "to": 1939 },
+      { "team": "HUN", "from": 1940, "to": 1940 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q789611" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "BLG",
+      "hairText": "Brown, short, slightly tousled",
+      "hairTextFields": ["hairStyle", "hairColour"],
+      "id": 584,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 13, "from": 1937, "goals": 0, "rows": 4, "team": "Hungary", "to": 1940 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 231, "club": "ujpest-1885", "from": 1933, "goals": 0, "to": 1946 }
+        ]
+      }
+    }
+  }
+}

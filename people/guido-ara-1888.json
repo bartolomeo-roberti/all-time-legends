@@ -1,0 +1,39 @@
+{
+  "name": { "known": "Guido Ara", "given": "Guido", "family": "Ara" },
+  "born": "1888",
+  "nationality": "ITA",
+  "appearance": { "hairStyle": "bald", "beardStyle": "none" },
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "teamName": "Pro Vercelli", "from": 1919, "to": 1926 },
+      { "team": "como-1907", "from": 1927, "to": 1929 },
+      { "teamName": "Pro Vercelli", "from": 1932, "to": 1934 },
+      { "team": "acf-fiorentina-1926", "from": 1934, "to": 1937 },
+      { "team": "roma-1927", "from": 1937, "to": 1940 },
+      { "team": "milan-1899", "from": 1940, "to": 1941 },
+      { "team": "genoa-cfc-1893", "from": 1941, "to": 1944 },
+      { "team": "acf-fiorentina-1926", "from": 1946, "to": 1947 },
+      { "teamName": "Lecco", "from": 1947, "to": 1948 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q986195" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Guido_Ara" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 756,
+        "sources": [
+          { "reference": "Q986195", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Guido_Ara", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with one Italian Football Championship title but no other major honours."
+      },
+      "dnaCode": "UID",
+      "id": 11511,
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Guido_Ara.png"
+    }
+  }
+}

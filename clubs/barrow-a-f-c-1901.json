@@ -1,0 +1,51 @@
+{
+  "name": "Barrow A.F.C.",
+  "fullName": "Barrow Association Football Club",
+  "shortName": "BAF",
+  "country": "ENG",
+  "founded": "1901",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "ancora" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0073ff",
+        "shorts": "#0074ff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffdd00",
+        "pattern": "hoops",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow and black hoops, black trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Barrovum Navium",
+      "cloneShortName": "BRR",
+      "fictionalId": 1272,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18507",
+      "id": 2149,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Barrow_A.F.C.&oldid=1380265876",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Barrow_A.F.C.&oldid=1380265876",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Barrovum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

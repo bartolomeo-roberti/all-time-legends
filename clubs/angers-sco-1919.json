@@ -1,0 +1,54 @@
+{
+  "name": "Angers SCO",
+  "fullName": "Angers Sporting Club de l'Ouest",
+  "shortName": "ANG",
+  "country": "FRA",
+  "founded": "1919",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#a2a2a2",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q845137" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Andecavi Vinorum",
+      "cloneShortName": "VIM",
+      "fictionalId": 703,
+      "foundedSource": "https://www.wikidata.org/wiki/Q845137",
+      "id": 1062,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Angers_SCO&oldid=1382361035",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Angers_SCO&oldid=1382361035",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Andecavi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

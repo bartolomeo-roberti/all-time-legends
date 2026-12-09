@@ -1,0 +1,51 @@
+{
+  "name": "Östersunds FK",
+  "fullName": "Östersunds Fotbollsklubb",
+  "shortName": "OSS",
+  "country": "SWE",
+  "founded": "1996",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ef0000",
+        "trim": "#ef0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and red vertical stripes, red trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#e1c67a",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, beige trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ostersundum Glaciale",
+      "cloneShortName": "GLE",
+      "fictionalId": 715,
+      "foundedSource": "https://www.wikidata.org/wiki/Q306797",
+      "id": 1079,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%96stersunds_FK&oldid=1373211913",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C3%96stersunds_FK&oldid=1373211913",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ostersundum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Aris Thessaloniki F.C.",
+  "fullName": "Aris Thessaloniki Football Club",
+  "shortName": "THE",
+  "country": "GRE",
+  "founded": "1914",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "hoops",
+        "patternColour": "#000000",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow and black hoops; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q219926" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Thessalonica Mercatorum",
+      "cloneShortName": "TCA",
+      "fictionalId": 1093,
+      "foundedSource": "https://www.wikidata.org/wiki/Q219926",
+      "id": 1961,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Aris_Thessaloniki_F.C.&oldid=1377653650",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Aris_Thessaloniki_F.C.&oldid=1377653650",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Thessalonica",
+      "latinCitySource": "la-label"
+    }
+  }
+}

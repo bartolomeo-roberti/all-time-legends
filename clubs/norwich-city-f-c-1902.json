@@ -1,0 +1,64 @@
+{
+  "name": "Norwich City F.C.",
+  "fullName": "Norwich City Football Club",
+  "shortName": "NCF",
+  "country": "ENG",
+  "founded": "1902",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-chevron", "charge": "pons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#009a40",
+        "socks": "#ffff00",
+        "description": "yellow; green shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and white vertical stripes; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Second Division", "season": "1971/72" },
+    { "competition": "EFL Cup", "season": "1984/85" },
+    { "competition": "Football League Second Division", "season": "1985/86" },
+    { "competition": "Football League First Division", "season": "2003/04" },
+    { "competition": "EFL League One", "season": "2009/10" },
+    { "competition": "EFL Championship play-offs", "season": "2015" },
+    { "competition": "EFL Championship", "season": "2018/19" },
+    { "competition": "EFL Championship", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q18721" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nordovicum Canalis",
+      "cloneShortName": "CNL",
+      "fictionalId": 234,
+      "foundedSource": "https://www.wikidata.org/wiki/Q18721",
+      "id": 389,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Norwich_City_F.C.&oldid=1384339003",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Norwich_City_F.C.&oldid=1384339003",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nordovicum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

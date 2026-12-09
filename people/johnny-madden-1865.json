@@ -1,0 +1,39 @@
+{
+  "name": { "known": "Johnny Madden", "given": "Johnny", "family": "Madden" },
+  "born": "1865",
+  "nationality": "SCO",
+  "appearance": { "hairStyle": "crop", "beardStyle": "moustache" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "sk-slavia-prague-1892", "from": 1905, "to": 1930 },
+      { "teamName": "Bohemia", "from": 1911, "to": 1911 },
+      { "team": "TCH", "from": 1919, "to": 1919 }
+    ],
+    "honours": [
+      { "team": "sk-slavia-prague-1892", "competition": "Czechoslovak First League", "season": "1925" },
+      { "team": "sk-slavia-prague-1892", "competition": "Czechoslovak First League", "season": "1928/29" },
+      { "team": "sk-slavia-prague-1892", "competition": "Czechoslovak First League", "season": "1929/30" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1700951" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Johnny_Madden" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 266,
+        "sources": [
+          { "reference": "Q1700951", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Johnny_Madden", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with multiple national titles and cups with Slavia Prague, including three Czechoslovak First League titles and several regional and charity cups."
+      },
+      "dnaCode": "OYM",
+      "id": 11171,
+      "lookPhotoDate": "1913-11-21",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Johnny_Madden_(Sv%C4%9Btozor,_1913).jpg"
+    }
+  }
+}

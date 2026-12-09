@@ -1,0 +1,57 @@
+{
+  "name": "Modena F.C.",
+  "fullName": "Modena Football Club",
+  "shortName": "MOD",
+  "country": "ITA",
+  "founded": "1912",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#000044",
+        "shorts": "#000040",
+        "socks": "#000040",
+        "description": "yellow, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#000444",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "navy, yellow trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serie C", "season": "1985/86" },
+    { "competition": "Serie C", "season": "1989/90" },
+    { "competition": "Serie C1", "season": "1989/90" },
+    { "competition": "Serie C1", "season": "2000/01" },
+    { "competition": "Supercoppa di Serie C", "season": "2000/01" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mutina Artificum",
+      "cloneShortName": "MUT",
+      "fictionalId": 1339,
+      "foundedSource": "https://www.wikidata.org/wiki/Q8408",
+      "id": 2216,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Modena_FC_2018&oldid=1380962524",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Modena_FC_2018&oldid=1380962524",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mutina",
+      "latinCitySource": "la-label"
+    }
+  }
+}

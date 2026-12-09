@@ -1,0 +1,32 @@
+{
+  "name": { "known": "Roman Jakóbczak", "given": "Roman", "family": "Jakóbczak" },
+  "born": "1946",
+  "nationality": "POL",
+  "coach": {
+    "stature": 61,
+    "spells": [
+      { "team": "lech-poznan-1922", "from": 1993, "to": 1993 }
+    ],
+    "honours": [
+      { "team": "lech-poznan-1922", "competition": "Ekstraklasa", "season": "1992/93" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q738284" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Roman_Jakóbczak" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 686,
+        "sources": [
+          { "reference": "Q738284", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Roman_Jakóbczak", "type": "wikipedia" }
+        ],
+        "starsReason": "Won the Ekstraklasa with Lech Poznań in 1992/93 but had a very brief and otherwise unremarkable top-division coaching career."
+      },
+      "dnaCode": "RJZ",
+      "id": 11457
+    }
+  }
+}

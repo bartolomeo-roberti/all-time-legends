@@ -1,0 +1,50 @@
+{
+  "name": "FC Unirea Dej",
+  "shortName": "DEJ",
+  "country": "ROU",
+  "founded": "1921",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "white and blue vertical stripes, blue trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Deium Solis",
+      "cloneShortName": "DAF",
+      "fictionalId": 1101,
+      "foundedSource": "https://www.wikidata.org/wiki/Q966392",
+      "id": 1969,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Unirea_Dej&oldid=1372813808",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Unirea_Dej&oldid=1372813808",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Deium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

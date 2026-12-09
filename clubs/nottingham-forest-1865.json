@@ -1,0 +1,72 @@
+{
+  "name": "Nottingham Forest",
+  "fullName": "Nottingham Forest Football Club",
+  "shortName": "NFO",
+  "country": "ENG",
+  "founded": "1865",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#d70926",
+        "pattern": "plain",
+        "trim": "#f30000",
+        "shorts": "#ffffff",
+        "socks": "#d70926",
+        "description": "red; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#163429",
+        "pattern": "plain",
+        "trim": "#f30000",
+        "shorts": "#0a3023",
+        "socks": "#0a3023",
+        "description": "dark green, red trim; dark green shorts, dark green socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Irish Cup", "season": "1970/71" },
+    { "competition": "Anglo-Scottish Cup", "season": "1975/76" },
+    { "competition": "Anglo-Scottish Cup", "season": "1976/77" },
+    { "competition": "EFL Cup", "season": "1977/78" },
+    { "competition": "Football League First Division", "season": "1977/78" },
+    { "competition": "EFL Cup", "season": "1978/79" },
+    { "competition": "FA Community Shield", "season": "1978/79" },
+    { "competition": "UEFA Champions League", "season": "1978/79" },
+    { "competition": "UEFA Champions League", "season": "1979/80" },
+    { "competition": "UEFA Super Cup", "season": "1979/80" },
+    { "competition": "Football League Centenary Tournament", "season": "1988" },
+    { "competition": "EFL Cup", "season": "1988/89" },
+    { "competition": "Full Members' Cup", "season": "1988/89" },
+    { "competition": "EFL Cup", "season": "1989/90" },
+    { "competition": "Full Members' Cup", "season": "1991/92" },
+    { "competition": "Football League First Division", "season": "1997/98" },
+    { "competition": "EFL Championship play-offs", "season": "2022" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19490" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nottinghamia Silvana",
+      "cloneShortName": "SIA",
+      "fictionalId": 170,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19490",
+      "id": 309,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Nottingham_Forest_F.C.&oldid=1384331712",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Nottingham_Forest_F.C.&oldid=1384331712",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nottinghamia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

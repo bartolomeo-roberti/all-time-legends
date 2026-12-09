@@ -1,0 +1,157 @@
+{
+  "name": { "known": "Kozma", "given": "Mihály", "family": "Kozma", "full": "Mihály Kozma" },
+  "born": "1949",
+  "nationality": "HUN",
+  "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1970,
+    "mainClub": "honved-1909",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Center forward known for his clinical finishing and aerial prowess in the 1970s Hungarian league.",
+    "careerSummary": "Emerged in Hungary; peaked in the 1970s; known for his prolific scoring in Hungarian football.",
+    "career": [
+      { "season": "1969", "club": "honved-1909" },
+      { "season": "1970/71", "club": "honved-1909" },
+      { "season": "1971/72", "club": "honved-1909" },
+      { "season": "1972/73", "club": "honved-1909" },
+      { "season": "1973/74", "club": "honved-1909" },
+      { "season": "1974/75", "club": "honved-1909" },
+      { "season": "1975/76", "club": "honved-1909" },
+      { "season": "1976/77", "club": "honved-1909" },
+      { "season": "1977/78", "club": "honved-1909" },
+      { "season": "1978/79", "club": "honved-1909" },
+      { "season": "1979/80", "club": "honved-1909" },
+      { "season": "1980/81", "club": "honved-1909" },
+      { "season": "1981/82", "club": "k-waterschei-s-v-thor-genk-1919" },
+      { "season": "1982/83", "club": "honved-1909", "apps": 18, "goals": 8 },
+      { "season": "1982/83", "club": "k-waterschei-s-v-thor-genk-1919" },
+      { "season": "1983/84", "club": "honved-1909", "apps": 15, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1969, "to": 1969 },
+      { "team": "HUN", "from": 1970, "to": 1970 },
+      { "team": "HUN", "from": 1971, "to": 1971 },
+      { "team": "HUN", "from": 1972, "to": 1972 },
+      { "team": "HUN", "from": 1973, "to": 1973 },
+      { "team": "HUN", "from": 1974, "to": 1974 },
+      { "team": "HUN", "from": 1975, "to": 1975 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q631924" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "MYZ",
+      "id": 9333,
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "period",
+          "sonar"
+        ],
+        "confidence": "low",
+        "national": [
+          { "apps": 17, "from": 1969, "goals": 3, "rows": 7, "team": "Hungary", "to": 1975 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 310, "club": "honved-1909", "from": 1969, "goals": 206, "to": 1981 },
+          { "club": "k-waterschei-s-v-thor-genk-1919", "from": 1981, "to": 1983 },
+          { "apps": 33, "club": "honved-1909", "from": 1982, "goals": 12, "to": 1984 },
+          { "clubName": "Szegedi EAC" }
+        ]
+      }
+    }
+  }
+}

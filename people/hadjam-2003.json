@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Hadjam", "given": "Jaouen", "family": "Hadjam", "full": "Jaouen Djimmy Hadjam" },
+  "born": "2003",
+  "nationality": "FRA",
+  "appearance": {
+    "height": 184,
+    "hairStyle": "ponytail",
+    "hairColour": "dark-brown",
+    "beardStyle": "full",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "young-boys-1898",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "Central defender known for his athleticism and defensive awareness; a promising talent in early 21st-century French football.",
+    "careerSummary": "Emerged at AC Ajaccio; peak at Le Havre (2020s); emerging as a promising defender in French football.",
+    "career": [
+      { "season": "2020/21", "club": "paris-fc-1969", "apps": 6, "goals": 0 },
+      { "season": "2021/22", "club": "paris-fc-1969", "apps": 3, "goals": 0 },
+      { "season": "2022/23", "club": "paris-fc-1969", "apps": 1, "goals": 0 },
+      { "season": "2022/23", "club": "nantes-1943", "apps": 13, "goals": 0 },
+      { "season": "2023/24", "club": "nantes-1943", "apps": 8, "goals": 0 },
+      { "season": "2023/24", "club": "young-boys-1898", "apps": 15, "goals": 2 },
+      { "season": "2024/25", "club": "young-boys-1898", "apps": 35, "goals": 2 },
+      { "season": "2025/26", "club": "young-boys-1898", "apps": 20, "goals": 2 },
+      { "season": "2026/27", "club": "young-boys-1898", "apps": 3, "goals": 0 },
+      { "season": "2026/27", "club": "brighton-1901", "apps": 3, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ALG", "from": 2023, "to": 2023, "caps": 2, "goals": 0 },
+      { "team": "ALG", "from": 2024, "to": 2024, "caps": 5, "goals": 0 },
+      { "team": "ALG", "from": 2025, "to": 2025, "caps": 9, "goals": 3 },
+      { "team": "ALG", "from": 2026, "to": 2026, "caps": 8, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q98561102" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "HJM",
+      "id": 8591,
+      "lookPhotoDate": "2023",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:RC_Lens_-_FC_Nantes_(28-10-2023)_10.jpg",
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 4, "team": "Algeria" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "paris-fc-1969", "from": 2020, "to": 2023 },
+          { "club": "nantes-1943", "from": 2023, "to": 2024 },
+          { "club": "young-boys-1898", "from": 2024 }
+        ]
+      }
+    }
+  }
+}

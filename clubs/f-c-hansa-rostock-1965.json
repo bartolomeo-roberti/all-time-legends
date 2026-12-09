@@ -1,0 +1,53 @@
+{
+  "name": "F.C. Hansa Rostock",
+  "fullName": "Fußballclub Hansa Rostock",
+  "shortName": "HAN",
+  "country": "GER",
+  "founded": "1965",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#006eb9",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#006eb9",
+        "description": "teal, white trim; white shorts, teal socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#006eb9",
+        "shorts": "#006eb9",
+        "socks": "#ffffff",
+        "description": "white, teal trim; teal shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q142005" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Rostochium Silvarum",
+      "cloneShortName": "RAC",
+      "fictionalId": 1151,
+      "foundedSource": "https://www.wikidata.org/wiki/Q142005",
+      "id": 2023,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Hansa_Rostock&oldid=1383334126",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Hansa_Rostock&oldid=1383334126",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Rostochium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

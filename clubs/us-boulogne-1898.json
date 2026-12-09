@@ -1,0 +1,53 @@
+{
+  "name": "US Boulogne",
+  "fullName": "Union Sportive Boulogne Côte d'Opale",
+  "shortName": "USB",
+  "country": "FRA",
+  "founded": "1898",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff3232",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ff3232",
+        "description": "red, black trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q309400" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gesoriacum Morinorum",
+      "cloneShortName": "MRN",
+      "fictionalId": 668,
+      "foundedSource": "https://www.wikidata.org/wiki/Q309400",
+      "id": 1014,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Boulogne&oldid=1373708044",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=US_Boulogne&oldid=1373708044",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gesoriacum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

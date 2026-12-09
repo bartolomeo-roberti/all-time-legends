@@ -1,0 +1,60 @@
+{
+  "name": "N.K. Zagreb",
+  "fullName": "Nogometni Klub Zagreb",
+  "shortName": "ZGR",
+  "country": "CRO",
+  "founded": "1903",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#e21a22",
+        "pattern": "plain",
+        "trim": "#d91820",
+        "shorts": "#e21a22",
+        "socks": "#e21a22",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Yugoslav Second League", "season": "1975/76" },
+    { "competition": "Yugoslav Second League", "season": "1990/91" },
+    { "competition": "Croatian Football League", "season": "2001/02" },
+    { "competition": "First League of the Federation of Bosnia and Herzegovina", "season": "2013/14" },
+    { "competition": "Second Football League (Croatia)", "season": "2013/14" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q462411" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Zagrabia Montium",
+      "cloneShortName": "ZIA",
+      "fictionalId": 1872,
+      "foundedSource": "https://www.wikidata.org/wiki/Q462411",
+      "id": 580,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Zagreb&oldid=1380368912",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=NK_Zagreb&oldid=1380368912",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Zagrabia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

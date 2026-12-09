@@ -1,0 +1,51 @@
+{
+  "name": "F.C. Vizela",
+  "fullName": "Futebol Clube de Vizela",
+  "shortName": "VIZ",
+  "country": "POR",
+  "founded": "1939",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#66d2fd",
+        "pattern": "stripes",
+        "patternColour": "#356eb4",
+        "trim": "#00004f",
+        "shorts": "#000066",
+        "socks": "#66d2fd",
+        "description": "sky blue and teal vertical stripes, navy trim; navy shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#fff200",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "yellow, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vizela Viridis",
+      "cloneShortName": "VRD",
+      "fictionalId": 1193,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1387855",
+      "id": 2069,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Vizela&oldid=1377500802",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=F.C._Vizela&oldid=1377500802",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vizela",
+      "latinCitySource": "latinized"
+    }
+  }
+}

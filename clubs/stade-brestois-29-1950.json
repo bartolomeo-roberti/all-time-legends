@@ -1,0 +1,52 @@
+{
+  "name": "Stade Brestois 29",
+  "shortName": "BIS",
+  "country": "FRA",
+  "founded": "1950",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e00000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ef0000",
+        "socks": "#ef0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000051",
+        "shorts": "#00003a",
+        "socks": "#ffffff",
+        "description": "white, navy trim; navy shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q218372" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Brestia Fortis",
+      "cloneShortName": "BRE",
+      "fictionalId": 1462,
+      "foundedSource": "https://www.wikidata.org/wiki/Q218372",
+      "id": 2354,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stade_Brestois_29&oldid=1382561805",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stade_Brestois_29&oldid=1382561805",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Brestia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

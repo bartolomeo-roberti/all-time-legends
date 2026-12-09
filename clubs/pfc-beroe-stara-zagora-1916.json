@@ -1,0 +1,60 @@
+{
+  "name": "PFC Beroe Stara Zagora",
+  "fullName": "Professional Football Club Beroe Stara Zagora",
+  "shortName": "BSZ",
+  "country": "BUL",
+  "founded": "1916",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#007800",
+        "shorts": "#008100",
+        "socks": "#008100",
+        "description": "green, dark green trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#eeeeee",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Balkans Cup", "season": "1967/68" },
+    { "competition": "Balkans Cup", "season": "1969" },
+    { "competition": "First Professional Football League (Bulgaria)", "season": "1985/86" },
+    { "competition": "Bulgarian Cup", "season": "2012/13" },
+    { "competition": "Bulgarian Supercup", "season": "2013/14" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q374254" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Starazagora Florum",
+      "cloneShortName": "STA",
+      "fictionalId": 798,
+      "foundedSource": "https://www.wikidata.org/wiki/Q374254",
+      "id": 1214,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Beroe_Stara_Zagora&oldid=1381912018",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=PFC_Beroe_Stara_Zagora&oldid=1381912018",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Starazagora",
+      "latinCitySource": "latinized"
+    }
+  }
+}

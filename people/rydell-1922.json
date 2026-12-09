@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Rydell", "given": "Ingvar", "family": "Rydell", "full": "Gustav Ingvar Rydell" },
+  "born": "1922",
+  "nationality": "SWE",
+  "appearance": { "height": 178, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1948,
+    "mainClub": "malmo-ff-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "CFW (1940s-50s) known for prolific scoring and flair; legendary IFK Göteborg striker in Sweden's early pro era.",
+    "careerSummary": "Emerged at AIK; peak at Juventus (1949-52); trailblazing Swedish forward, Serie A's first foreign star.",
+    "career": [
+      { "season": "1947/48", "club": "malmo-ff-1910" },
+      { "season": "1948/49", "club": "malmo-ff-1910" },
+      { "season": "1949/50", "club": "malmo-ff-1910" },
+      { "season": "1950/51", "club": "malmo-ff-1910" },
+      { "season": "1951/52", "club": "malmo-ff-1910" },
+      { "season": "1952/53", "club": "malmo-ff-1910" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1948, "to": 1948 },
+      { "team": "SWE", "from": 1949, "to": 1949 },
+      { "team": "SWE", "from": 1950, "to": 1950 },
+      { "team": "SWE", "from": 1951, "to": 1951 },
+      { "team": "SWE", "from": 1952, "to": 1952 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q577311" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "RYL",
+      "id": 5721,
+      "lookPhotoDate": "1951",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:IngvarRydell1951.jpg",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 13, "from": 1948, "goals": 9, "rows": 5, "team": "Sweden", "to": 1952 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "malmo-ff-1910", "from": 1947, "to": 1953 },
+          { "club": "u-c-sampdoria-1946" }
+        ]
+      }
+    }
+  }
+}

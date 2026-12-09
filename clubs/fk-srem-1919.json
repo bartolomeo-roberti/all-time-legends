@@ -1,0 +1,49 @@
+{
+  "name": "FK Srem",
+  "shortName": "SRE",
+  "country": "SRB",
+  "founded": "1919",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sirmium Imperii",
+      "cloneShortName": "MPR",
+      "fictionalId": 1432,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2505672",
+      "id": 2318,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Srem&oldid=1346977667",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Srem&oldid=1346977667",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sirmium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

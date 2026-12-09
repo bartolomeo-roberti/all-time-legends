@@ -1,0 +1,50 @@
+{
+  "name": "S.C. Braga B",
+  "fullName": "Sporting Clube de Braga B",
+  "shortName": "BGB",
+  "country": "POR",
+  "founded": "1999",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#409fff",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#212d56",
+        "socks": "#429eff",
+        "description": "sky blue, navy trim; dark blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bracara Augusta Gallica",
+      "cloneShortName": "GAA",
+      "fictionalId": 739,
+      "foundedSource": "https://www.wikidata.org/wiki/Q7387158",
+      "id": 1119,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.C._Braga_B&oldid=1353816982",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=S.C._Braga_B&oldid=1353816982",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bracara Augusta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

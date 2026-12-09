@@ -1,0 +1,57 @@
+{
+  "name": "Oxford",
+  "fullName": "Oxford United Football Club",
+  "shortName": "OXF",
+  "country": "ENG",
+  "founded": "1893",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f9e758",
+        "pattern": "plain",
+        "trim": "#000040",
+        "shorts": "#000040",
+        "socks": "#f9e758",
+        "description": "yellow, navy trim; navy shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#222222",
+        "pattern": "plain",
+        "trim": "#222222",
+        "shorts": "#222222",
+        "socks": "#222222",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Football League Second Division", "season": "1984/85" },
+    { "competition": "EFL Cup", "season": "1985/86" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q48946" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Oxonia Scribarum",
+      "cloneShortName": "SCR",
+      "fictionalId": 30,
+      "foundedSource": "https://www.wikidata.org/wiki/Q48946",
+      "id": 70,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Oxford_United_F.C.&oldid=1384519820",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Oxford_United_F.C.&oldid=1384519820",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Oxonia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

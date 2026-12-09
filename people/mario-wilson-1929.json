@@ -1,0 +1,55 @@
+{
+  "name": { "known": "Mário Wilson", "given": "Mário", "family": "Wilson" },
+  "born": "1929",
+  "nationality": "MOZ",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Académica", "from": 1964, "to": 1968 },
+      { "team": "belenenses-1919", "from": 1968, "to": 1970 },
+      { "teamName": "Tirsense", "from": 1971, "to": 1971 },
+      { "team": "vitoria-s-c-1922", "from": 1971, "to": 1975 },
+      { "team": "s-l-benfica-1904", "from": 1975, "to": 1976 },
+      { "team": "boavista-f-c-1903", "from": 1976, "to": 1977 },
+      { "team": "vitoria-s-c-1922", "from": 1977, "to": 1979 },
+      { "team": "POR", "from": 1978, "to": 1980 },
+      { "team": "s-l-benfica-1904", "from": 1979, "to": 1980 },
+      { "teamName": "Académica", "from": 1980, "to": 1983 },
+      { "teamName": "Estoril", "from": 1983, "to": 1986 },
+      { "team": "boavista-f-c-1903", "from": 1984, "to": 1984 },
+      { "teamName": "Cova Piedade", "from": 1986, "to": 1987 },
+      { "teamName": "Louletano", "from": 1987, "to": 1988 },
+      { "teamName": "Torreense", "from": 1988, "to": 1989 },
+      { "teamName": "Louletano", "from": 1989, "to": 1989 },
+      { "team": "s-c-olhanense-1912", "from": 1989, "to": 1990 },
+      { "teamName": "Águeda", "from": 1990, "to": 1991 },
+      { "team": "far-rabat-1958", "from": 1993, "to": 1995 },
+      { "team": "s-l-benfica-1904", "from": 1995, "to": 1996 },
+      { "team": "s-l-benfica-1904", "from": 1997, "to": 1997, "caretaker": true },
+      { "teamName": "Alverca", "from": 1997, "to": 1999 }
+    ],
+    "honours": [
+      { "team": "s-l-benfica-1904", "competition": "Primeira Liga", "season": "1975/76" },
+      { "team": "s-l-benfica-1904", "competition": "Taça de Portugal", "season": "1979/80" },
+      { "team": "s-l-benfica-1904", "competition": "Taça de Portugal", "season": "1995/96" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1337958" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Mário_Wilson" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 221,
+        "sources": [
+          { "reference": "Q1337958", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Mário_Wilson", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with three major trophies (one Primeira Liga title and two Taça de Portugal wins) at Benfica."
+      },
+      "dnaCode": "MWI",
+      "id": 11147
+    }
+  }
+}

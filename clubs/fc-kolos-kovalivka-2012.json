@@ -1,0 +1,50 @@
+{
+  "name": "FC Kolos Kovalivka",
+  "fullName": "Football Club Kolos Kovalivka",
+  "shortName": "KOL",
+  "country": "UKR",
+  "founded": "2012",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f3f3f3",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#141414",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Covalivca Fertilis",
+      "cloneShortName": "CVL",
+      "fictionalId": 1226,
+      "foundedSource": "https://www.wikidata.org/wiki/Q20077871",
+      "id": 2103,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Kolos_Kovalivka&oldid=1375207336",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Kolos_Kovalivka&oldid=1375207336",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Covalivca",
+      "latinCitySource": "latinized"
+    }
+  }
+}

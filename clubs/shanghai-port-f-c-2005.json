@@ -1,0 +1,60 @@
+{
+  "name": "Shanghai Port F.C.",
+  "fullName": "Shanghai Port Football Club",
+  "shortName": "SHP",
+  "country": "CHN",
+  "founded": "2005",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#a40000",
+        "pattern": "plain",
+        "trim": "#930000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "dark red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f4f4f4",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "A3 Champions Cup", "season": "2007" },
+    { "competition": "Chinese Super League", "season": "2018" },
+    { "competition": "Chinese FA Super Cup", "season": "2019" },
+    { "competition": "Chinese Super League", "season": "2023" },
+    { "competition": "Chinese FA Cup", "season": "2024" },
+    { "competition": "Chinese Super League", "season": "2024" },
+    { "competition": "Piala Presiden (Indonesia)", "season": "2025" },
+    { "competition": "Thai League Cup", "season": "2025/26" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sciamhaevum Sericorum",
+      "cloneShortName": "SBZ",
+      "fictionalId": 1062,
+      "foundedSource": "https://www.wikidata.org/wiki/Q564216",
+      "id": 1927,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Shanghai_Port_F.C.&oldid=1384466551",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Shanghai_Port_F.C.&oldid=1384466551",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sciamhaevum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

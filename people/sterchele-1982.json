@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Sterchele", "given": "François", "family": "Sterchele", "full": "François Sterchele" },
+  "born": "1982",
+  "nationality": "BEL",
+  "appearance": {
+    "height": 184,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "stubble",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2008,
+    "mainClub": "club-brugge-k-v-1891",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CFW known for explosive pace and poacher's instinct; late 2000s speedster.",
+    "careerSummary": "Broke through at Standard Liège; tragic death at 25 after promising start at Cercle Brugge (2006-08).",
+    "career": [
+      { "season": "2000/01", "club": "r-f-c-de-liege-1892" },
+      { "season": "2001/02", "clubName": "Union La Calamine" },
+      { "season": "2002/03", "clubName": "Union La Calamine" },
+      { "season": "2003/04", "clubName": "Union La Calamine" },
+      { "season": "2004/05", "club": "oud-heverlee-leuven-1957", "apps": 31, "goals": 32 },
+      { "season": "2005/06", "club": "royal-charleroi-s-c-1904", "apps": 31, "goals": 9 },
+      { "season": "2006/07", "clubName": "Beerschot A.C.", "apps": 31, "goals": 21 },
+      { "season": "2007/08", "club": "club-brugge-k-v-1891", "apps": 31, "goals": 11 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 2007, "to": 2007, "caps": 4, "goals": 0 }
+    ],
+    "awards": [
+      { "name": "Belgian Pro League top scorer", "season": "2006/07" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q469593" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "FSL",
+      "id": 4922,
+      "lookPhotoDate": "2004-10",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Francois-Sterchele-Octobre2004.JPG",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["period", "period", "period", "period", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "apps": 4, "from": 2007, "goals": 0, "rows": 1, "team": "Belgium", "to": 2007 }
+        ],
+        "palmares": [
+          { "competition": "League top scorer (capocannoniere)", "count": 1 }
+        ],
+        "stays": [
+          { "club": "r-f-c-de-liege-1892", "from": 2000, "to": 2001 },
+          { "apps": 86, "clubName": "Union La Calamine", "from": 2001, "goals": 48, "to": 2004 },
+          { "apps": 31, "club": "oud-heverlee-leuven-1957", "from": 2004, "goals": 32, "to": 2005 },
+          { "apps": 31, "club": "royal-charleroi-s-c-1904", "from": 2005, "goals": 9, "to": 2006 },
+          { "apps": 32, "clubName": "Beerschot A.C.", "from": 2006, "goals": 21, "to": 2007 },
+          { "apps": 31, "club": "club-brugge-k-v-1891", "from": 2007, "goals": 11, "to": 2008 }
+        ]
+      }
+    }
+  }
+}

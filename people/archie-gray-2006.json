@@ -1,0 +1,145 @@
+{
+  "name": { "known": "Archie Gray", "given": "Archie", "family": "Gray", "full": "Archie James Francis Gray" },
+  "born": "2006",
+  "nationality": "ENG",
+  "appearance": {
+    "height": 187,
+    "hairStyle": "curls",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "very-light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "tottenham-1882",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "playingStyle": "CDF known for mature positioning and ball-playing composure; Gen Z English defensive prodigy.",
+    "careerSummary": "Emerged at Tottenham; promising youth career; yet to establish senior legacy.",
+    "career": [
+      { "season": "2023/24", "club": "leeds-1919", "apps": 44, "goals": 0 },
+      { "season": "2024/25", "club": "tottenham-1882", "apps": 28, "goals": 0 },
+      { "season": "2025/26", "club": "tottenham-1882", "apps": 24, "goals": 2 },
+      { "season": "2026/27", "club": "tottenham-1882", "apps": 8, "goals": 1 }
+    ],
+    "honours": [
+      { "team": "tottenham-1882", "competition": "UEFA Europa League", "season": "2024/25" },
+      { "team": "ENG", "competition": "UEFA European Under-21 Championship", "season": "2025" }
+    ],
+    "awards": [
+      { "name": "EFL Championship Young Player of the Season", "season": "2023/24" },
+      { "name": "EFL Championship Apprentice of the Season", "season": "2023/24" },
+      { "name": "Leeds United Young Player of the Season", "season": "2023/24" },
+      { "name": "PFA Team of the Year", "season": "2023/24" },
+      { "name": "London Football Awards Young Player of the Year", "season": "2025" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q114826394" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ACY",
+      "id": 9814,
+      "lookPhotoDate": "2024-12-12",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Rangers_v_Tottenham_Hotspur_-_54202663229_(Archie_Gray).jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "table", "table"],
+        "confidence": "low",
+        "palmares": [
+          { "competition": "UEFA Europa League / UEFA Cup", "count": 1 }
+        ],
+        "stays": [
+          { "club": "leeds-1919", "from": 2023, "to": 2024 },
+          { "club": "tottenham-1882", "from": 2024 }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "SC Austria Lustenau",
+  "fullName": "Sportclub Austria Lustenau",
+  "shortName": "AUS",
+  "country": "AUT",
+  "founded": "1914",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "green; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "2. Liga (Austria)", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q696507" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lustenaum Ripae",
+      "cloneShortName": "LST",
+      "fictionalId": 463,
+      "foundedSource": "https://www.wikidata.org/wiki/Q696507",
+      "id": 711,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Austria_Lustenau&oldid=1383744873",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SC_Austria_Lustenau&oldid=1383744873",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lustenaum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

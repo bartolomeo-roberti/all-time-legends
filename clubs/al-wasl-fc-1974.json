@@ -1,0 +1,60 @@
+{
+  "name": "Al Wasl FC",
+  "fullName": "Al Wasl Football Club",
+  "shortName": "AWA",
+  "country": "UAE",
+  "founded": "1974",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e9e900",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#ffff00",
+        "description": "yellow; yellow shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#426542",
+        "pattern": "plain",
+        "trim": "#364e36",
+        "shorts": "#4b774b",
+        "socks": "#4b774b",
+        "description": "dark grey; dark grey shorts, dark grey socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "UAE President's Cup", "season": "1987" },
+    { "competition": "UAE Pro League", "season": "1987/88" },
+    { "competition": "Campeonato Pernambucano", "season": "1988" },
+    { "competition": "UAE President's Cup", "season": "2023/24" },
+    { "competition": "UAE Pro League", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q520066" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dubai Arenae",
+      "cloneShortName": "DUB",
+      "fictionalId": 1838,
+      "foundedSource": "https://www.wikidata.org/wiki/Q520066",
+      "id": 2773,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Wasl_F.C.&oldid=1381442268",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Al_Wasl_F.C.&oldid=1381442268",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dubai",
+      "latinCitySource": "la-label"
+    }
+  }
+}

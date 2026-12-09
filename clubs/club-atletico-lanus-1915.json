@@ -1,0 +1,65 @@
+{
+  "name": "Club Atlético Lanús",
+  "shortName": "LAN",
+  "country": "ARG",
+  "founded": "1915",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#800000",
+        "pattern": "plain",
+        "trim": "#ffa3b1",
+        "shorts": "#800000",
+        "socks": "#58151c",
+        "description": "dark red, pink trim; dark red shorts, maroon socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Primera B Metropolitana", "season": "1971" },
+    { "competition": "Primera Nacional", "season": "1991/92" },
+    { "competition": "Copa CONMEBOL", "season": "1996" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2007" },
+    { "competition": "Copa Sudamericana", "season": "2013" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2016" },
+    { "competition": "Copa Bicentenario", "season": "2016" },
+    { "competition": "List of Argentine football national cups", "season": "2016" },
+    { "competition": "Supercopa Argentina", "season": "2016/17" },
+    { "competition": "Copa Sudamericana", "season": "2025" },
+    { "competition": "Recopa Sudamericana", "season": "2026" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q324589" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lanusum Hortorum",
+      "cloneShortName": "HOM",
+      "fictionalId": 890,
+      "foundedSource": "https://www.wikidata.org/wiki/Q324589",
+      "id": 1669,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Lan%C3%BAs&oldid=1375626674",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Club_Atl%C3%A9tico_Lan%C3%BAs&oldid=1375626674",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lanusum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

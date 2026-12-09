@@ -1,0 +1,53 @@
+{
+  "name": "Municipal Liberia",
+  "fullName": "Asociación Deportivo Municipal Liberia",
+  "shortName": "MLI",
+  "country": "CRC",
+  "founded": "1977",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffcc00",
+        "pattern": "plain",
+        "trim": "#171717",
+        "shorts": "#ffcc00",
+        "socks": "#000000",
+        "description": "yellow, black trim; yellow shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1424158" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Liberia Pacis",
+      "cloneShortName": "LAY",
+      "fictionalId": 1782,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1424158",
+      "id": 2717,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Municipal_Liberia&oldid=1360659730",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Municipal_Liberia&oldid=1360659730",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Liberia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

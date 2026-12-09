@@ -1,0 +1,41 @@
+{
+  "name": { "known": "Karsten Johannessen", "given": "Karsten", "family": "Johannessen" },
+  "born": "1925",
+  "nationality": "NOR",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "ik-start-1905", "from": 1954, "to": 1955 },
+      { "team": "ik-start-1905", "from": 1957, "to": 1957 },
+      { "team": "ik-start-1905", "from": 1961, "to": 1961 },
+      { "team": "ik-start-1905", "from": 1967, "to": 1968 },
+      { "team": "ik-start-1905", "from": 1971, "to": 1974 },
+      { "team": "ik-start-1905", "from": 1978, "to": 1981 },
+      { "team": "ik-start-1905", "from": 1985, "to": 1985 },
+      { "team": "ik-start-1905", "from": 1988, "to": 1989 },
+      { "team": "ik-start-1905", "from": 1996, "to": 1996 }
+    ],
+    "honours": [
+      { "team": "ik-start-1905", "competition": "Eliteserien", "season": "1978" },
+      { "team": "ik-start-1905", "competition": "Eliteserien", "season": "1980" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6373439" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Karsten_Johannessen" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 629,
+        "sources": [
+          { "reference": "Q6373439", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Karsten_Johannessen", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with two Norwegian league titles at Start, but no major international or continental honours."
+      },
+      "dnaCode": "RSJ",
+      "id": 11417
+    }
+  }
+}

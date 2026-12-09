@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Austin", "given": "Dean", "family": "Austin", "full": "Dean Barry Austin" },
+  "born": "1970",
+  "nationality": "ENG",
+  "appearance": { "height": 182, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1998,
+    "mainClub": "tottenham-1882",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "playingStyle": "CDF known for leadership in the late 1990s; England’s lower-league defensive stalwart.",
+    "careerSummary": "Emerged at Tottenham; physical peak under Gross (1998-99); tough-tackling defensive mainstay.",
+    "career": [
+      { "season": "1989/90", "clubName": "St Albans City F.C." },
+      { "season": "1990/91", "clubName": "Southend United F.C." },
+      { "season": "1991/92", "clubName": "Southend United F.C." },
+      { "season": "1992/93", "club": "tottenham-1882", "apps": 34, "goals": 0 },
+      { "season": "1993/94", "club": "tottenham-1882", "apps": 23, "goals": 0 },
+      { "season": "1994/95", "club": "tottenham-1882", "apps": 24, "goals": 0 },
+      { "season": "1995/96", "club": "tottenham-1882", "apps": 28, "goals": 0 },
+      { "season": "1996/97", "club": "tottenham-1882", "apps": 15, "goals": 0 },
+      { "season": "1997/98", "club": "tottenham-1882", "apps": 0, "goals": 0 },
+      { "season": "1998/99", "club": "crystal-palace-1905" },
+      { "season": "1999/00", "club": "crystal-palace-1905" },
+      { "season": "2000/01", "club": "crystal-palace-1905" },
+      { "season": "2001/02", "club": "crystal-palace-1905" },
+      { "season": "2002/03", "clubName": "Woking F.C." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5245988" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "DAU",
+      "id": 10281,
+      "lookPhotoDate": "2015-05-02",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Dean_Austin_2015.jpg",
+      "player": {
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
+        "confidence": "low",
+        "noHonours": true,
+        "stays": [
+          { "apps": 75, "clubName": "St Albans City F.C.", "from": 1989, "goals": 9, "to": 1990 },
+          { "apps": 96, "clubName": "Southend United F.C.", "from": 1990, "goals": 2, "to": 1992 },
+          { "apps": 124, "club": "tottenham-1882", "from": 1992, "goals": 0, "to": 1998 },
+          { "apps": 142, "club": "crystal-palace-1905", "from": 1998, "goals": 6, "to": 2002 },
+          { "apps": 17, "clubName": "Woking F.C.", "from": 2002, "goals": 2, "to": 2003 }
+        ]
+      }
+    }
+  }
+}

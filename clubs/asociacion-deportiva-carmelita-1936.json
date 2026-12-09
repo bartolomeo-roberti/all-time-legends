@@ -1,0 +1,50 @@
+{
+  "name": "Asociación Deportiva Carmelita",
+  "shortName": "ADC",
+  "country": "CRC",
+  "founded": "1936",
+  "colours": { "primary": "#50b04a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#049444",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, green trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#049444",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alaiuela Aurea",
+      "cloneShortName": "ALL",
+      "fictionalId": 1369,
+      "foundedSource": "https://www.wikidata.org/wiki/Q290806",
+      "id": 2247,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Asociaci%C3%B3n_Deportiva_Carmelita&oldid=1352713872",
+          "sourceRead": "2026-11-10",
+          "tradition": ["shorts"]
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Asociaci%C3%B3n_Deportiva_Carmelita&oldid=1352713872",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alaiuela",
+      "latinCitySource": "latinized"
+    }
+  }
+}

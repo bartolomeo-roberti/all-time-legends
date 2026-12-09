@@ -1,0 +1,145 @@
+{
+  "name": { "known": "Vinícius", "given": "Abner", "family": "Vinícius", "full": "Abner Vinícius da Silva Santos" },
+  "born": "2000",
+  "nationality": "BRA",
+  "appearance": {
+    "height": 181,
+    "hairStyle": "crop",
+    "hairColour": "black",
+    "beardStyle": "none",
+    "skinTone": "medium"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "club-athletico-paranaense-1924",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "CDF known for athleticism and tactical awareness in the mid-2020s; a modern defender with versatility.",
+    "careerSummary": "Emerged at Athletico Paranaense; defensive leader at Athletico Paranaense (2020-24); Copa Sudamericana winner, late bloomer.",
+    "career": [
+      { "season": "2019", "club": "club-athletico-paranaense-1924", "apps": 7, "goals": 0 },
+      { "season": "2019", "club": "associacao-atletica-ponte-preta-1900", "apps": 9, "goals": 1 },
+      { "season": "2020", "club": "club-athletico-paranaense-1924", "apps": 34, "goals": 3 },
+      { "season": "2021", "club": "club-athletico-paranaense-1924", "apps": 24, "goals": 0 },
+      { "season": "2022", "club": "club-athletico-paranaense-1924", "apps": 28, "goals": 1 },
+      { "season": "2022/23", "club": "real-betis-1907", "apps": 13, "goals": 0 },
+      { "season": "2023/24", "club": "real-betis-1907", "apps": 23, "goals": 0 },
+      { "season": "2024/25", "club": "lyon-1950", "apps": 19, "goals": 1 },
+      { "season": "2025/26", "club": "lyon-1950", "apps": 26, "goals": 3 },
+      { "season": "2026/27", "club": "lyon-1950", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2024, "to": 2024, "caps": 4, "goals": 0 }
+    ],
+    "honours": [
+      { "team": "club-athletico-paranaense-1924", "competition": "Campeonato Paranaense", "season": "2020" },
+      { "team": "BRA", "competition": "Football at the Summer Olympics", "season": "2020" },
+      { "team": "club-athletico-paranaense-1924", "competition": "Copa Sudamericana", "season": "2021" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q66651898" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "VIU",
+      "id": 10548,
+      "lookPhotoDate": "2025-04-20",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Vinicius_asse_ol_2425.png",
+      "player": {
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "low",
+        "national": [
+          { "rows": 1, "team": "Brazil" }
+        ],
+        "palmares": [
+          { "competition": "Copa Sudamericana", "count": 1 },
+          { "competition": "Olympic Gold", "count": 1 }
+        ],
+        "stays": [
+          { "club": "club-athletico-paranaense-1924" },
+          { "club": "associacao-atletica-ponte-preta-1900" }
+        ]
+      }
+    }
+  }
+}

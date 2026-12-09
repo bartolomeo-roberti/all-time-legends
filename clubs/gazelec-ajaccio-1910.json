@@ -1,0 +1,53 @@
+{
+  "name": "Gazélec Ajaccio",
+  "fullName": "Gazélec Football Club Ajaccio",
+  "shortName": "GAA",
+  "country": "FRA",
+  "founded": "1910",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ec0000",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "red; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000f4",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Munster Minor Hurling Championship", "season": "2003" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Adiacium Nivium",
+      "cloneShortName": "ADI",
+      "fictionalId": 585,
+      "foundedSource": "https://www.wikidata.org/wiki/Q627334",
+      "id": 889,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gaz%C3%A9lec_Ajaccio&oldid=1362984101",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Gaz%C3%A9lec_Ajaccio&oldid=1362984101",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Adiacium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

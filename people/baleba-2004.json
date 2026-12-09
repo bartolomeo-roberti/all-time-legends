@@ -1,0 +1,150 @@
+{
+  "name": { "known": "Baleba", "given": "Carlos", "family": "Baleba", "full": "Carlos Noom Quomah Baleba" },
+  "born": "2004",
+  "nationality": "CMR",
+  "appearance": {
+    "height": 185,
+    "build": "athletic",
+    "hairStyle": "curls",
+    "hairColour": "black",
+    "beardStyle": "stubble",
+    "skinTone": "dark",
+    "features": "Possesses a strong, athletic frame. His gait is powerful and purposeful."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2025,
+    "mainClub": "brighton-1901",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "A dynamic and tenacious defensive midfielder, Baleba excels in breaking up play with his aggressive tackling and intelligent positioning. He also possesses good ball-carrying ability and can initiate attacks with his progressive passing.",
+    "careerSummary": "Emerged at Lille; developing at Brighton, his peak is yet to be defined, promising a dynamic midfield presence.",
+    "career": [
+      { "season": "2021/22", "club": "lille-osc-1944", "apps": 9, "goals": 1 },
+      { "season": "2022/23", "club": "lille-osc-1944", "apps": 4, "goals": 0 },
+      { "season": "2023/24", "club": "lille-osc-1944", "apps": 2, "goals": 0 },
+      { "season": "2023/24", "club": "brighton-1901", "apps": 27, "goals": 0 },
+      { "season": "2024/25", "club": "brighton-1901", "apps": 34, "goals": 3 },
+      { "season": "2025/26", "club": "brighton-1901", "apps": 31, "goals": 0 },
+      { "season": "2026/27", "club": "manchester-united-1878", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 2024, "to": 2024, "caps": 5, "goals": 0 },
+      { "team": "CMR", "from": 2025, "to": 2025, "caps": 9, "goals": 0 },
+      { "team": "CMR", "from": 2026, "to": 2026, "caps": 2, "goals": 0 }
+    ],
+    "awards": [
+      { "name": "Brighton & Hove Albion Young Player of the Season", "season": "2024/25" },
+      { "name": "Premier League Goal of the Month", "season": "2025" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q113472432" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "BEB",
+      "hairText": "Dark, short, slightly wavy",
+      "id": 1969,
+      "lookPhotoDate": "2026-01-24",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Carlos_Baleba_2026.jpg",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Individual" },
+          { "source": "wikipedia", "team": "Individual" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "high",
+        "national": [
+          { "apps": 16, "from": 2024, "goals": 0, "rows": 3, "team": "Cameroon", "to": 2024 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 21, "club": "lille-osc-1944", "from": 2022, "goals": 0, "to": 2023 },
+          { "apps": 92, "club": "brighton-1901", "from": 2023, "goals": 3, "to": 2026 },
+          { "apps": 0, "club": "manchester-united-1878", "from": 2026, "goals": 0 }
+        ]
+      }
+    }
+  }
+}

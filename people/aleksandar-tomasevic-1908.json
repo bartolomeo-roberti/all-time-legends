@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Aleksandar Tomašević", "given": "Aleksandar", "family": "Tomašević" },
+  "born": "1908",
+  "nationality": "YUG",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "crvena-zvezda-1945", "from": 1948, "to": 1950 },
+      { "team": "fk-sarajevo-1946", "from": 1953, "to": 1953 },
+      { "team": "hajduk-split-1911", "from": 1954, "to": 1955 },
+      { "team": "fk-partizan-1945", "from": 1955, "to": 1956 },
+      { "team": "fk-sarajevo-1946", "from": 1957, "to": 1958 },
+      { "team": "g-s-iraklis-thessalonikis-mens-association-football-1908", "from": 1960, "to": 1961 },
+      { "teamName": "Vardar", "from": 1963, "to": 1964 },
+      { "team": "fk-zeljeznicar-sarajevo-1921" },
+      { "teamName": "Krim Ljubljana" },
+      { "teamName": "Odred Ljubljana" },
+      { "team": "fk-radnicki-beograd-1920" }
+    ],
+    "honours": [
+      { "team": "hajduk-split-1911", "competition": "Yugoslav First League", "season": "1954/55" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1261633" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Aleksandar_Tomašević" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 209,
+        "sources": [
+          { "reference": "Q1261633", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Aleksandar_Tomašević", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with two Yugoslav Cups and a Yugoslav First League title."
+      },
+      "dnaCode": "OAE",
+      "id": 11138
+    }
+  }
+}

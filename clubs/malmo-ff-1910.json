@@ -1,0 +1,116 @@
+{
+  "name": "Malmö FF",
+  "fullName": "Malmö Fotbollförening",
+  "shortName": "MFF",
+  "country": "SWE",
+  "founded": "1910",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#80bfff",
+        "pattern": "plain",
+        "trim": "#7dbbf9",
+        "shorts": "#ffffff",
+        "socks": "#77bbff",
+        "description": "sky blue; white shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Division 2 (Swedish football)", "season": "1934/35" },
+    { "competition": "Division 2 (Swedish football)", "season": "1935/36" },
+    { "competition": "Allsvenskan", "season": "1943/44" },
+    { "competition": "List of Swedish football champions", "season": "1943/44" },
+    { "competition": "Svenska Cupen", "season": "1944" },
+    { "competition": "Svenska Cupen", "season": "1946" },
+    { "competition": "Svenska Cupen", "season": "1947" },
+    { "competition": "Allsvenskan", "season": "1948/49" },
+    { "competition": "List of Swedish football champions", "season": "1948/49" },
+    { "competition": "Allsvenskan", "season": "1949/50" },
+    { "competition": "List of Swedish football champions", "season": "1949/50" },
+    { "competition": "Allsvenskan", "season": "1950/51" },
+    { "competition": "List of Swedish football champions", "season": "1950/51" },
+    { "competition": "Svenska Cupen", "season": "1951" },
+    { "competition": "List of Swedish football champions", "season": "1952/53" },
+    { "competition": "Allsvenskan", "season": "1953" },
+    { "competition": "Svenska Cupen", "season": "1953" },
+    { "competition": "Allsvenskan", "season": "1965" },
+    { "competition": "Svenska Cupen", "season": "1966/67" },
+    { "competition": "Allsvenskan", "season": "1967" },
+    { "competition": "Allsvenskan", "season": "1970" },
+    { "competition": "Allsvenskan", "season": "1971" },
+    { "competition": "Svenska Cupen", "season": "1972/73" },
+    { "competition": "Svenska Cupen", "season": "1973/74" },
+    { "competition": "Allsvenskan", "season": "1974" },
+    { "competition": "List of Swedish football champions", "season": "1974" },
+    { "competition": "Svenska Cupen", "season": "1974/75" },
+    { "competition": "Allsvenskan", "season": "1975" },
+    { "competition": "List of Swedish football champions", "season": "1975" },
+    { "competition": "Allsvenskan", "season": "1977" },
+    { "competition": "List of Swedish football champions", "season": "1977" },
+    { "competition": "Svenska Cupen", "season": "1977/78" },
+    { "competition": "Svenska Dagbladet Gold Medal", "season": "1979" },
+    { "competition": "Svenska Cupen", "season": "1979/80" },
+    { "competition": "Svenska Cupen", "season": "1983/84" },
+    { "competition": "Allsvenskan", "season": "1985" },
+    { "competition": "Svenska Cupen", "season": "1985/86" },
+    { "competition": "Allsvenskan", "season": "1986" },
+    { "competition": "List of Swedish football champions", "season": "1986" },
+    { "competition": "Allsvenskan", "season": "1987" },
+    { "competition": "Svenska Cupen", "season": "1987/88" },
+    { "competition": "Allsvenskan", "season": "1988" },
+    { "competition": "List of Swedish football champions", "season": "1988" },
+    { "competition": "Svenska Cupen", "season": "1988/89" },
+    { "competition": "Allsvenskan", "season": "1989" },
+    { "competition": "Svenska Cupen", "season": "1989" },
+    { "competition": "Allsvenskan", "season": "2004" },
+    { "competition": "Allsvenskan", "season": "2010" },
+    { "competition": "Allsvenskan", "season": "2013" },
+    { "competition": "Svenska Supercupen", "season": "2013" },
+    { "competition": "Allsvenskan", "season": "2014" },
+    { "competition": "Svenska Supercupen", "season": "2014" },
+    { "competition": "Allsvenskan", "season": "2016" },
+    { "competition": "Allsvenskan", "season": "2017" },
+    { "competition": "Allsvenskan", "season": "2020" },
+    { "competition": "Allsvenskan", "season": "2021" },
+    { "competition": "Division 5 (Swedish football)", "season": "2021" },
+    { "competition": "Svenska Cupen", "season": "2021/22" },
+    { "competition": "Allsvenskan", "season": "2023" },
+    { "competition": "Svenska Cupen", "season": "2023/24" },
+    { "competition": "Allsvenskan", "season": "2024" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q204881" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Malmogia Borealis",
+      "cloneShortName": "BOE",
+      "fictionalId": 280,
+      "foundedSource": "https://www.wikidata.org/wiki/Q204881",
+      "id": 454,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Malm%C3%B6_FF&oldid=1384698150",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Malm%C3%B6_FF&oldid=1384698150",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Malmogia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

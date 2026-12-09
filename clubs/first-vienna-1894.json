@@ -1,0 +1,58 @@
+{
+  "name": "First Vienna",
+  "fullName": "First Vienna Football Club 1894",
+  "shortName": "FVI",
+  "country": "AUT",
+  "founded": "1894",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-saltire", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#ffff00",
+        "description": "yellow, blue trim; blue shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#000055",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffff00",
+        "socks": "#000055",
+        "description": "navy, yellow trim; yellow shorts, navy socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "List of Austrian football champions", "season": "1943" },
+    { "competition": "List of Austrian football champions", "season": "1944" },
+    { "competition": "List of Austrian football champions", "season": "1954/55" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q686826" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Vindobona Musarum",
+      "cloneShortName": "MSR",
+      "fictionalId": 26,
+      "foundedSource": "https://www.wikidata.org/wiki/Q686826",
+      "id": 61,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=First_Vienna_FC&oldid=1378368781",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=First_Vienna_FC&oldid=1378368781",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Vindobona",
+      "latinCitySource": "la-label"
+    }
+  }
+}

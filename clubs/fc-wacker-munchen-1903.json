@@ -1,0 +1,49 @@
+{
+  "name": "FC Wacker München",
+  "shortName": "WKM",
+  "country": "GER",
+  "founded": "1903",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "hasta" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "blue; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Monacum Cervisarium",
+      "cloneShortName": "CEM",
+      "fictionalId": 1293,
+      "foundedSource": "https://www.wikidata.org/wiki/Q681889",
+      "id": 2170,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Wacker_M%C3%BCnchen&oldid=1288658484",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Wacker_M%C3%BCnchen&oldid=1288658484",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Monacum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

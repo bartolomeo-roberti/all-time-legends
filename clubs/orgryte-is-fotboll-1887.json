@@ -1,0 +1,56 @@
+{
+  "name": "Örgryte IS Fotboll",
+  "shortName": "ISF",
+  "country": "SWE",
+  "founded": "1887",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#971b2f",
+        "pattern": "plain",
+        "trim": "#971b2f",
+        "shorts": "#1b365d",
+        "socks": "#ffffff",
+        "description": "dark red; dark blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Division 2 (Swedish football)", "season": "1957/58" },
+    { "competition": "Svenska Cupen", "season": "2000" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q11903335" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Gothoburgum Navigantium",
+      "cloneShortName": "GTH",
+      "fictionalId": 488,
+      "foundedSource": "https://sv.wikipedia.org/w/index.php?title=%C3%96rgryte_IS&oldid=59843261",
+      "id": 745,
+      "kits": {
+        "away": {
+          "source": "https://sv.wikipedia.org/w/index.php?title=%C3%96rgryte_IS&oldid=59843261",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://sv.wikipedia.org/w/index.php?title=%C3%96rgryte_IS&oldid=59843261",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Gothoburgum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

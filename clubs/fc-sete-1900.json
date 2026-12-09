@@ -1,0 +1,58 @@
+{
+  "name": "FC Sète",
+  "fullName": "Football Club de Sète",
+  "shortName": "SET",
+  "country": "FRA",
+  "founded": "1900",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#007f46",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and green hoops; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#008000",
+        "shorts": "#008000",
+        "socks": "#000000",
+        "description": "red, green trim; green shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coupe de France", "season": "1929/30" },
+    { "competition": "Coupe de France", "season": "1934" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q940001" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Seta Piscatoria",
+      "cloneShortName": "SET",
+      "fictionalId": 1354,
+      "foundedSource": "https://www.wikidata.org/wiki/Q940001",
+      "id": 2231,
+      "kits": {
+        "away": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Football_Club_de_S%C3%A8te&oldid=241079847",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://fr.wikipedia.org/w/index.php?title=Football_Club_de_S%C3%A8te&oldid=241079847",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Seta",
+      "latinCitySource": "la-label"
+    }
+  }
+}

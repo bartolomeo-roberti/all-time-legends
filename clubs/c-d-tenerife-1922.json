@@ -1,0 +1,53 @@
+{
+  "name": "C.D. Tenerife",
+  "fullName": "Club Deportivo Tenerife",
+  "shortName": "TEN",
+  "country": "ESP",
+  "founded": "1922",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000bc",
+        "socks": "#ffffff",
+        "description": "white; blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#882321",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#882321",
+        "socks": "#882321",
+        "description": "claret, white trim; claret shorts, claret socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q216661" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Sancta Crux Nivariae Ignifera",
+      "cloneShortName": "IGI",
+      "fictionalId": 472,
+      "foundedSource": "https://www.wikidata.org/wiki/Q216661",
+      "id": 721,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Tenerife&oldid=1383683886",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Tenerife&oldid=1383683886",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Sancta Crux Nivariae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

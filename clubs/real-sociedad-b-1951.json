@@ -1,0 +1,50 @@
+{
+  "name": "Real Sociedad B",
+  "shortName": "RSB",
+  "country": "ESP",
+  "founded": "1951",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0013ad",
+        "trim": "#0012a5",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes, royal blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#0d0d0d",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Fanum Sancti Sebastiani Maris",
+      "cloneShortName": "FNM",
+      "fictionalId": 203,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1067750",
+      "id": 353,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Sociedad_B&oldid=1380175161",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Real_Sociedad_B&oldid=1380175161",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Fanum Sancti Sebastiani",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Odds BK",
+  "fullName": "Odds Ballklubb",
+  "shortName": "OBK",
+  "country": "NOR",
+  "founded": "1894",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#111111",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white, black trim; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#bababa",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black, light grey trim; white shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Scienum Lacus",
+      "cloneShortName": "SCI",
+      "fictionalId": 376,
+      "foundedSource": "https://www.wikidata.org/wiki/Q215302",
+      "id": 594,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Odds_BK&oldid=1384500378",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Odds_BK&oldid=1384500378",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Scienum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

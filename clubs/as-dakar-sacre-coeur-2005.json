@@ -1,0 +1,50 @@
+{
+  "name": "AS Dakar Sacré-Cœur",
+  "fullName": "Association Sportive Dakar Sacré-Cœur",
+  "shortName": "ASD",
+  "country": "SEN",
+  "founded": "2005",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#fefefe",
+        "pattern": "plain",
+        "trim": "#fefefe",
+        "shorts": "#fefefe",
+        "socks": "#fefefe",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Dacarum Arenae",
+      "cloneShortName": "DAJ",
+      "fictionalId": 1196,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2819494",
+      "id": 2072,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Dakar_Sacr%C3%A9-C%C5%93ur&oldid=1367889340",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AS_Dakar_Sacr%C3%A9-C%C5%93ur&oldid=1367889340",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Dacarum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

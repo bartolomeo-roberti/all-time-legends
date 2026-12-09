@@ -1,0 +1,58 @@
+{
+  "name": "Deportivo Alavés",
+  "shortName": "LVS",
+  "country": "ESP",
+  "founded": "1921",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0000ff",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and blue vertical stripes, blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#45323b",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black, dark grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Segunda División", "season": "1997/98" },
+    { "competition": "Segunda División", "season": "2015/16" },
+    { "competition": "La Liga play-offs", "season": "2023" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q223620" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Nova Victoria Triumphalis",
+      "cloneShortName": "TRH",
+      "fictionalId": 431,
+      "foundedSource": "https://www.wikidata.org/wiki/Q223620",
+      "id": 669,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_Alav%C3%A9s&oldid=1383820000",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Deportivo_Alav%C3%A9s&oldid=1383820000",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Nova Victoria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

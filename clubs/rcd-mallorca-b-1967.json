@@ -1,0 +1,50 @@
+{
+  "name": "RCD Mallorca B",
+  "fullName": "Real Club Deportivo Mallorca B",
+  "shortName": "MLB",
+  "country": "ESP",
+  "founded": "1967",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ccff00",
+        "pattern": "plain",
+        "trim": "#2c2c2c",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "yellow, dark grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Palma Floralis",
+      "cloneShortName": "PAK",
+      "fictionalId": 1630,
+      "foundedSource": "https://www.wikidata.org/wiki/Q914169",
+      "id": 2529,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RCD_Mallorca_B&oldid=1375785337",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=RCD_Mallorca_B&oldid=1375785337",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Palma",
+      "latinCitySource": "latinized"
+    }
+  }
+}

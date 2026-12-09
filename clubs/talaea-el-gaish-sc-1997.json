@@ -1,0 +1,50 @@
+{
+  "name": "Tala'ea El-Gaish SC",
+  "fullName": "Tala'ea El-Gaish Sporting Club",
+  "shortName": "TEG",
+  "country": "EGY",
+  "founded": "1997",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#e90000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#e90000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cairus Sphingis",
+      "cloneShortName": "SPS",
+      "fictionalId": 1185,
+      "foundedSource": "https://www.wikidata.org/wiki/Q2541016",
+      "id": 2060,
+      "kits": {
+        "away": {
+          "source": "https://ar.wikipedia.org/w/index.php?title=%D8%B7%D9%84%D8%A7%D8%A6%D8%B9_%D8%A7%D9%84%D8%AC%D9%8A%D8%B4&oldid=76714504",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ar.wikipedia.org/w/index.php?title=%D8%B7%D9%84%D8%A7%D8%A6%D8%B9_%D8%A7%D9%84%D8%AC%D9%8A%D8%B4&oldid=76714504",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cairus",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "A.P.S. Panthrakikos",
+  "fullName": "Athlitikos Podosferikos Syllogos Panthrakikos",
+  "shortName": "APS",
+  "country": "GRE",
+  "founded": "1964",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007500",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#008000",
+        "socks": "#008000",
+        "description": "dark green, white trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, white trim; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Comotena Fluvialis",
+      "cloneShortName": "CMT",
+      "fictionalId": 1171,
+      "foundedSource": "https://www.wikidata.org/wiki/Q433230",
+      "id": 2044,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Panthrakikos_F.C.&oldid=1376335083",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Panthrakikos_F.C.&oldid=1376335083",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Comotena",
+      "latinCitySource": "la-label"
+    }
+  }
+}

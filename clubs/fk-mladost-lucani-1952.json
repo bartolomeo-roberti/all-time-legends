@@ -1,0 +1,55 @@
+{
+  "name": "FK Mladost Lučani",
+  "shortName": "MLD",
+  "country": "SRB",
+  "founded": "1952",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#011ad3",
+        "pattern": "plain",
+        "trim": "#0f2f70",
+        "shorts": "#191970",
+        "socks": "#0000cd",
+        "description": "blue, dark blue trim; navy shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0119d3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Serbian First League", "season": "2013/14" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1945740" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lucanium Montium",
+      "cloneShortName": "LAG",
+      "fictionalId": 1827,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1945740",
+      "id": 2762,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Mladost_Lu%C4%8Dani&oldid=1382859454",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FK_Mladost_Lu%C4%8Dani&oldid=1382859454",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lucanium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

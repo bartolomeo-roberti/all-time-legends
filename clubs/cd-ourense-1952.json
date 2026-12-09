@@ -1,0 +1,50 @@
+{
+  "name": "CD Ourense",
+  "fullName": "Club Deportivo Ourense",
+  "shortName": "OUR",
+  "country": "ESP",
+  "founded": "1952",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#cc0000",
+        "pattern": "plain",
+        "trim": "#cc0000",
+        "shorts": "#3333aa",
+        "socks": "#cc0000",
+        "description": "red; royal blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Auria Fervens",
+      "cloneShortName": "AIA",
+      "fictionalId": 1564,
+      "foundedSource": "https://www.wikidata.org/wiki/Q856137",
+      "id": 2462,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Ourense&oldid=1357196490",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=CD_Ourense&oldid=1357196490",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Auria",
+      "latinCitySource": "la-label"
+    }
+  }
+}

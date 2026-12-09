@@ -1,0 +1,50 @@
+{
+  "name": "FC Zvezda Irkutsk",
+  "fullName": "Football Club Zvezda Irkutsk",
+  "shortName": "ZVI",
+  "country": "RUS",
+  "founded": "1957",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "draco" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ircutia Baicalensis",
+      "cloneShortName": "BAI",
+      "fictionalId": 1481,
+      "foundedSource": "https://www.wikidata.org/wiki/Q391107",
+      "id": 2373,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Zvezda_Irkutsk&oldid=1316214049",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Zvezda_Irkutsk&oldid=1316214049",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ircutia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

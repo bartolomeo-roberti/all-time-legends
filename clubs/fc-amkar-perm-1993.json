@@ -1,0 +1,53 @@
+{
+  "name": "FC Amkar Perm",
+  "shortName": "AMK",
+  "country": "RUS",
+  "founded": "1993",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0909",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#fb0000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red and black vertical stripes; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f8f8f8",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "white; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Russian Second League", "season": "1998" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Permia Lapidea",
+      "cloneShortName": "LPD",
+      "fictionalId": 575,
+      "foundedSource": "https://www.wikidata.org/wiki/Q274642",
+      "id": 874,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Amkar_Perm&oldid=1382014446",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Amkar_Perm&oldid=1382014446",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Permia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

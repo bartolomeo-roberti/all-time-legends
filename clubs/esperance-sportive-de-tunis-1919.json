@@ -1,0 +1,58 @@
+{
+  "name": "Espérance Sportive de Tunis",
+  "shortName": "ESE",
+  "country": "TUN",
+  "founded": "1919",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#fedc02",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red and yellow vertical stripes, black trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#06874f",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and green vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Tunisian Ligue Professionnelle 1", "season": "2009/10" },
+    { "competition": "Tunisian Cup", "season": "2010/11" },
+    { "competition": "Tunisian Ligue Professionnelle 1", "season": "2010/11" },
+    { "competition": "Tunisian Ligue Professionnelle 1", "season": "2011/12" },
+    { "competition": "Tunisian Ligue Professionnelle 1", "season": "2013/14" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tunes Didonis",
+      "cloneShortName": "DID",
+      "fictionalId": 904,
+      "foundedSource": "https://www.wikidata.org/wiki/Q44897",
+      "id": 1700,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Esp%C3%A9rance_Sportive_de_Tunis&oldid=1384591223",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Esp%C3%A9rance_Sportive_de_Tunis&oldid=1384591223",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tunes",
+      "latinCitySource": "la-label"
+    }
+  }
+}

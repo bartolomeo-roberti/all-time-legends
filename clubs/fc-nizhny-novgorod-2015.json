@@ -1,0 +1,53 @@
+{
+  "name": "FC Nizhny Novgorod",
+  "fullName": "FC Olimpiyets Nizhny Novgorod",
+  "shortName": "NIZ",
+  "country": "RUS",
+  "founded": "2015",
+  "colours": { "primary": "#3a72c8", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-chevron", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#070095",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, navy trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q20740338" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Novogardia Inferior Volgensis",
+      "cloneShortName": "VOS",
+      "fictionalId": 1825,
+      "foundedSource": "https://www.wikidata.org/wiki/Q20740338",
+      "id": 2760,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Nizhny_Novgorod&oldid=1374354744",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Nizhny_Novgorod&oldid=1374354744",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Novogardia Inferior",
+      "latinCitySource": "la-label"
+    }
+  }
+}

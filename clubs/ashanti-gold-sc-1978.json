@@ -1,0 +1,53 @@
+{
+  "name": "Ashanti Gold SC",
+  "fullName": "Ashanti Gold Sporting Club",
+  "shortName": "ASH",
+  "country": "GHA",
+  "founded": "1978",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#ffff00",
+        "description": "yellow; black shorts, yellow socks"
+      },
+      "away": {
+        "shirt": "#b22222",
+        "pattern": "plain",
+        "trim": "#b22222",
+        "shorts": "#000000",
+        "socks": "#fffff0",
+        "description": "dark red; black shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q511902" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Obuasium Laterum",
+      "cloneShortName": "BSM",
+      "fictionalId": 907,
+      "foundedSource": "https://www.wikidata.org/wiki/Q511902",
+      "id": 1706,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ashanti_Gold_S.C.&oldid=1384582819",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Ashanti_Gold_S.C.&oldid=1384582819",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Obuasium",
+      "latinCitySource": "latinized"
+    }
+  }
+}

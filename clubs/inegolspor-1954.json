@@ -1,0 +1,50 @@
+{
+  "name": "İnegölspor",
+  "shortName": "INE",
+  "country": "TUR",
+  "founded": "1954",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#990000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#990000",
+        "shorts": "#990000",
+        "socks": "#990000",
+        "description": "dark red and white vertical stripes; dark red shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#990000",
+        "shorts": "#990000",
+        "socks": "#990000",
+        "description": "white, dark red trim; dark red shorts, dark red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Inegolum Marmoris",
+      "cloneShortName": "MRM",
+      "fictionalId": 696,
+      "foundedSource": "https://www.wikidata.org/wiki/Q343957",
+      "id": 1054,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C4%B0neg%C3%B6lspor&oldid=1343138559",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C4%B0neg%C3%B6lspor&oldid=1343138559",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Inegolum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

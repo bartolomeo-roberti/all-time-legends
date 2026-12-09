@@ -1,0 +1,52 @@
+{
+  "name": "S.S. Arezzo",
+  "shortName": "ARE",
+  "country": "ITA",
+  "founded": "1923",
+  "colours": { "primary": "#88282e", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#8e3145",
+        "pattern": "plain",
+        "trim": "#8e3145",
+        "shorts": "#000000",
+        "socks": "#8e3145",
+        "description": "claret; black shorts, claret socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#8e3145",
+        "socks": "#ffffff",
+        "description": "white; claret shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q297430" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Arretium Gemmarum",
+      "cloneShortName": "GMM",
+      "fictionalId": 1732,
+      "foundedSource": "https://www.wikidata.org/wiki/Q297430",
+      "id": 2667,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SS_Arezzo&oldid=1383892307",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=SS_Arezzo&oldid=1383892307",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Arretium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

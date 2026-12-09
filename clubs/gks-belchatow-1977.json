@@ -1,0 +1,56 @@
+{
+  "name": "GKS Bełchatów",
+  "shortName": "GKS",
+  "country": "POL",
+  "founded": "1977",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#009156",
+        "pattern": "plain",
+        "trim": "#9b9b9b",
+        "shorts": "#009156",
+        "socks": "#009156",
+        "description": "green, grey trim; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#007947",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Polish Cup", "season": "1985/86" },
+    { "competition": "Polish Cup", "season": "1990/91" },
+    { "competition": "Polish Super Cup", "season": "1991/92" },
+    { "competition": "Polish Cup", "season": "1992/93" },
+    { "competition": "I liga", "season": "2013/14" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Belchatovum Lignorum",
+      "cloneShortName": "LIG",
+      "fictionalId": 597,
+      "foundedSource": "https://www.wikidata.org/wiki/Q753580",
+      "id": 907,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=GKS_Be%C5%82chat%C3%B3w&oldid=1384594543",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=GKS_Be%C5%82chat%C3%B3w&oldid=1384594543",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Belchatovum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

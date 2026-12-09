@@ -1,0 +1,55 @@
+{
+  "name": "AGOVV Apeldoorn",
+  "shortName": "AGA",
+  "country": "NED",
+  "founded": "1913",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "fons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#002fa7",
+        "pattern": "plain",
+        "trim": "#002fa7",
+        "shorts": "#002fa7",
+        "socks": "#ffffff",
+        "description": "royal blue; royal blue shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Vierde Divisie", "season": "2002" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q292618" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Apeldornium Fontium",
+      "cloneShortName": "FON",
+      "fictionalId": 1707,
+      "foundedSource": "https://www.wikidata.org/wiki/Q292618",
+      "id": 2642,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AGOVV&oldid=1368376618",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=AGOVV&oldid=1368376618",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Apeldornium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

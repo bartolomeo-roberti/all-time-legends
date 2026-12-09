@@ -1,0 +1,59 @@
+{
+  "name": "Altay S.K.",
+  "fullName": "Altay Spor Kulübü",
+  "shortName": "LTY",
+  "country": "TUR",
+  "founded": "1914",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#efefef",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#eeeeee",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Turkish Cup", "season": "1966/67" },
+    { "competition": "Turkish Cup", "season": "1979/80" },
+    { "competition": "TFF 1. Lig", "season": "2020/21" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q434929" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Smyrna Mercatoria",
+      "cloneShortName": "MIA",
+      "fictionalId": 672,
+      "foundedSource": "https://www.wikidata.org/wiki/Q434929",
+      "id": 1019,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Altay_S.K.&oldid=1378850161",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Altay_S.K.&oldid=1378850161",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Smyrna",
+      "latinCitySource": "la-label"
+    }
+  }
+}

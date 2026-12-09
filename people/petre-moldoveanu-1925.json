@@ -1,0 +1,44 @@
+{
+  "name": { "known": "Petre Moldoveanu", "given": "Petre", "family": "Moldoveanu" },
+  "born": "1925",
+  "nationality": "ROU",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "CS Târgoviște", "from": 1963, "to": 1964 },
+      { "teamName": "Siderurgistul Galați", "from": 1964, "to": 1965 },
+      { "team": "progresul-bucuresti-1944", "from": 1965, "to": 1967 },
+      { "team": "progresul-bucuresti-1944", "from": 1971, "to": 1971 },
+      { "teamName": "CSM Suceava", "from": 1972, "to": 1973 },
+      { "teamName": "Hafia", "from": 1974, "to": 1977 },
+      { "team": "GUI", "from": 1975, "to": 1976 },
+      { "teamName": "Universitatea Cluj", "from": 1977, "to": 1978 },
+      { "team": "progresul-bucuresti-1944", "from": 1980, "to": 1981 },
+      { "team": "progresul-bucuresti-1944", "from": 1982, "to": 1983 }
+    ],
+    "honours": [
+      { "team": "progresul-bucuresti-1944", "competition": "Liga II", "season": "1979/80" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q55418119" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Petre_Moldoveanu" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 593,
+        "sources": [
+          { "reference": "Q55418119", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Petre_Moldoveanu", "type": "wikipedia" }
+        ],
+        "starsReason": "Won three consecutive Ligue 1 Pro titles with Hafia and led Guinea to the Africa Cup of Nations final, marking a notable but not elite career."
+      },
+      "dnaCode": "ODV",
+      "id": 11387,
+      "lookPhotoDate": "1966",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Petre_Moldoveanu_1966_(cropped).jpg"
+    }
+  }
+}

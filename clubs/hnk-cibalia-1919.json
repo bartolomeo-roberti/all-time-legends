@@ -1,0 +1,53 @@
+{
+  "name": "HNK Cibalia",
+  "fullName": "Hrvatski nogometni klub Cibalia",
+  "shortName": "CIB",
+  "country": "CRO",
+  "founded": "1919",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#54a3ec",
+        "pattern": "plain",
+        "trim": "#54a3ec",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "sky blue; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "First Football League (Croatia)", "season": "1997/98" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Cibalae Veteres",
+      "cloneShortName": "CIB",
+      "fictionalId": 604,
+      "foundedSource": "https://www.wikidata.org/wiki/Q726271",
+      "id": 917,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=HNK_Cibalia&oldid=1371483365",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=HNK_Cibalia&oldid=1371483365",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Cibalae",
+      "latinCitySource": "la-label"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "name": { "known": "Albert Batteux", "given": "Albert", "family": "Batteux" },
+  "born": "1919",
+  "nationality": "FRA",
+  "appearance": { "hairStyle": "crop", "beardStyle": "none" },
+  "coach": {
+    "stature": 213,
+    "characteristics": { "discipline": -1, "reading": 2, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "reims-1931", "from": 1950, "to": 1963 },
+      { "team": "FRA", "from": 1955, "to": 1962 },
+      { "teamName": "Grenoble", "from": 1963, "to": 1967 },
+      { "team": "saint-etienne-1919", "from": 1967, "to": 1972 },
+      { "team": "avignon-foot-84-1931", "from": 1976, "to": 1977 },
+      { "team": "nice-1904", "from": 1979, "to": 1979 },
+      { "team": "marseille-1899", "from": 1980, "to": 1981 }
+    ],
+    "honours": [
+      { "team": "reims-1931", "competition": "Ligue 1", "season": "1952/53" },
+      { "team": "reims-1931", "competition": "Latin Cup", "season": "1953" },
+      { "team": "reims-1931", "competition": "Ligue 1", "season": "1954/55" },
+      { "team": "reims-1931", "competition": "Coupe de France", "season": "1957/58" },
+      { "team": "reims-1931", "competition": "Ligue 1", "season": "1957/58" },
+      { "team": "reims-1931", "competition": "Ligue 1", "season": "1959/60" },
+      { "team": "reims-1931", "competition": "Ligue 1", "season": "1961/62" },
+      { "team": "saint-etienne-1919", "competition": "Ligue 1", "season": "1966/67" },
+      { "team": "saint-etienne-1919", "competition": "Coupe de France", "season": "1967/68" },
+      { "team": "saint-etienne-1919", "competition": "Ligue 1", "season": "1967/68" },
+      { "team": "saint-etienne-1919", "competition": "Ligue 1", "season": "1968/69" },
+      { "team": "saint-etienne-1919", "competition": "Coupe de France", "season": "1969/70" },
+      { "team": "saint-etienne-1919", "competition": "Ligue 1", "season": "1969/70" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2143268" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Albert_Batteux" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "discipline",
+            "quote": "His Reims and Saint-Étienne sides were highly organized and successful over long periods, but the record points more to elegance than to hard-edged control.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Batteux's style of play gained the nickname 'Champagne football', which involved short passes and constant movement, and influenced managers like Michel Hidalgo, Claude Le Roy, Aimé Jacquet, and Robert Herbin.",
+            "source": "editor"
+          },
+          {
+            "kind": "developing",
+            "quote": "The page lists only signings at Reims, Kopa, Fontaine and Piantoni among them, and no academy promotions.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "Batteux led Reims to five league titles and two European Cup finals, then repeated domestic dominance at Saint-Étienne with three straight league wins from 1967 to 1970.",
+            "source": "editor"
+          }
+        ],
+        "id": 43,
+        "sources": [
+          { "reference": "Q2143268", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Albert_Batteux", "type": "wikipedia" }
+        ],
+        "starsReason": "Won five Division 1 titles with Reims and four more with Saint-Étienne, plus multiple Coupe de France titles, and led France to the semifinals of the 1958 World Cup and 1960 European Championship."
+      },
+      "dnaCode": "BAT",
+      "id": 11043,
+      "lookPhotoDate": "1949-04-23",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Albert_Batteux_(1949).png"
+    }
+  }
+}

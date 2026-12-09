@@ -1,0 +1,54 @@
+{
+  "name": "Ceará Sporting Club",
+  "shortName": "CEA",
+  "country": "BRA",
+  "founded": "1914",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and white vertical stripes, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Campeonato Cearense", "season": "2002" },
+    { "competition": "Campeonato Cearense", "season": "2011" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Fortalexia Castrensis",
+      "cloneShortName": "FAC",
+      "fictionalId": 1473,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1052219",
+      "id": 2365,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cear%C3%A1_Sporting_Club&oldid=1378240701",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Cear%C3%A1_Sporting_Club&oldid=1378240701",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Fortalexia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

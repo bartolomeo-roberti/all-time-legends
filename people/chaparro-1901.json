@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Chaparro", "given": "Ernesto", "family": "Chaparro", "full": "Ernesto Antonio Chaparro Esquivel" },
+  "born": "1901",
+  "nationality": "CHI",
+  "appearance": {
+    "height": 165,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1927,
+    "mainClub": "club-social-y-deportivo-colo-colo-1925",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "CDF known for his rugged defending and composure; a reliable center-back in the early 1900s.",
+    "careerSummary": "Emerged at Santiago National; defensive stalwart at Colo-Colo (1920s); 2 early league titles.",
+    "career": [
+      { "season": "1927", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1928", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1929", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1930", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1931", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1932", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1933", "club": "club-social-y-deportivo-colo-colo-1925" },
+      { "season": "1934", "club": "club-social-y-deportivo-colo-colo-1925" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1928, "to": 1928 },
+      { "team": "CHI", "from": 1929, "to": 1929 },
+      { "team": "CHI", "from": 1930, "to": 1930 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1356747" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "ECP",
+      "id": 5960,
+      "lookPhotoDate": "1928",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Ernesto_Chaparro_(1928).png",
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 5, "from": 1928, "goals": 0, "rows": 3, "team": "Chile", "to": 1930 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "club": "club-social-y-deportivo-colo-colo-1925", "from": 1927, "to": 1934 }
+        ]
+      }
+    }
+  }
+}

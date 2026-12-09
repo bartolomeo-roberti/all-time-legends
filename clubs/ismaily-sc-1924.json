@@ -1,0 +1,62 @@
+{
+  "name": "Ismaily SC",
+  "fullName": "Ismaily Sporting Club",
+  "shortName": "ISC",
+  "country": "EGY",
+  "founded": "1924",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffe300",
+        "pattern": "plain",
+        "trim": "#fff000",
+        "shorts": "#000add",
+        "socks": "#000add",
+        "description": "yellow; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0058eb",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Egyptian Premier League", "season": "1966/67" },
+    { "competition": "CAF Champions League", "season": "1969" },
+    { "competition": "Palestine Cup of Nations", "season": "1972" },
+    { "competition": "Egypt Cup", "season": "1996/97" },
+    { "competition": "Egypt Cup", "season": "2000" },
+    { "competition": "Egyptian Premier League", "season": "2001/02" },
+    { "competition": "2000 EFA League Cup", "season": "2022" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1329368" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Ismailia Canalis",
+      "cloneShortName": "ISM",
+      "fictionalId": 329,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1329368",
+      "id": 531,
+      "kits": {
+        "away": {
+          "source": "https://ar.wikipedia.org/w/index.php?title=%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A&oldid=77148227",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://ar.wikipedia.org/w/index.php?title=%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A&oldid=77148227",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Ismailia",
+      "latinCitySource": "la-label"
+    }
+  }
+}

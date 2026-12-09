@@ -1,0 +1,61 @@
+{
+  "name": "FC Tokyo",
+  "fullName": "Football Club Tokyo",
+  "shortName": "TOK",
+  "country": "JPN",
+  "founded": "1935",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000055",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#0000b8",
+        "socks": "#ff0000",
+        "description": "navy, white trim; blue shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "J.League Cup", "season": "2004" },
+    { "competition": "J.League Cup", "season": "2009" },
+    { "competition": "J.League Cup / Copa Sudamericana Championship", "season": "2010" },
+    { "competition": "Emperor's Cup", "season": "2011" },
+    { "competition": "J2 League", "season": "2011" },
+    { "competition": "J.League Cup", "season": "2020" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q856619" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Tokium Fulminis",
+      "cloneShortName": "TKM",
+      "fictionalId": 224,
+      "foundedSource": "https://www.wikidata.org/wiki/Q856619",
+      "id": 378,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Tokyo&oldid=1381764210",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Tokyo&oldid=1381764210",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Tokium",
+      "latinCitySource": "la-label"
+    }
+  }
+}

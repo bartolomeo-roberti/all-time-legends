@@ -1,0 +1,57 @@
+{
+  "name": "Aalesunds FK",
+  "fullName": "Aalesunds Fotballklubb",
+  "shortName": "LSN",
+  "country": "NOR",
+  "founded": "1914",
+  "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff5f00",
+        "pattern": "plain",
+        "trim": "#ff5f00",
+        "shorts": "#0000ff",
+        "socks": "#ff5f00",
+        "description": "orange; blue shorts, orange socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ff5f00",
+        "shorts": "#ff3300",
+        "socks": "#0000ff",
+        "description": "blue, orange trim; red shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Norwegian Football Cup", "season": "2009" },
+    { "competition": "Norwegian Football Cup", "season": "2011" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q214992" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Alesundum Montis",
+      "cloneShortName": "LSN",
+      "fictionalId": 1018,
+      "foundedSource": "https://www.wikidata.org/wiki/Q214992",
+      "id": 1877,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Aalesunds_FK&oldid=1383063972",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Aalesunds_FK&oldid=1383063972",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Alesundum",
+      "latinCitySource": "latinized"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Svanström", "given": "Kurt", "family": "Svanström", "full": "Kurt Svanström" },
+  "born": "1915",
+  "nationality": "SWE",
+  "appearance": { "height": 173, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1941,
+    "mainClub": "orgryte-is-fotboll-1887",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "playingStyle": "Central midfielder known for stamina and precise distribution; a key Swedish playmaker in the early 20th century.",
+    "careerSummary": "Rose at Örgryte IS; creative midfielder in Swedish football (1930s-40s); instrumental in Örgryte's midfield for over a decade.",
+    "career": [
+      { "season": "1933/34", "club": "orgryte-is-fotboll-1887" },
+      { "season": "1934/35", "club": "orgryte-is-fotboll-1887" },
+      { "season": "1935/36", "club": "orgryte-is-fotboll-1887" },
+      { "season": "1936/37", "club": "orgryte-is-fotboll-1887" },
+      { "season": "1937/38", "club": "orgryte-is-fotboll-1887" },
+      { "season": "1938/39", "club": "orgryte-is-fotboll-1887" },
+      { "season": "1939/40", "club": "orgryte-is-fotboll-1887" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1937, "to": 1937 },
+      { "team": "SWE", "from": 1938, "to": 1938 },
+      { "team": "SWE", "from": 1939, "to": 1939 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1781960" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "KVN",
+      "id": 8803,
+      "player": {
+        "careerSources": ["period", "period", "period", "period", "period", "period", "period"],
+        "confidence": "low",
+        "national": [
+          { "apps": 10, "from": 1937, "goals": 1, "rows": 3, "team": "Sweden", "to": 1939 }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 105, "club": "orgryte-is-fotboll-1887", "from": 1933, "goals": 10, "to": 1940 }
+        ]
+      }
+    }
+  }
+}

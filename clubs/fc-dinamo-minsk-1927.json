@@ -1,0 +1,58 @@
+{
+  "name": "FC Dinamo Minsk",
+  "shortName": "DMI",
+  "country": "BLR",
+  "founded": "1927",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#99d9ea",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light blue trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0033ff",
+        "pattern": "plain",
+        "trim": "#6facf0",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue, sky blue trim; blue shorts, blue socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Soviet Top League", "season": "1982" },
+    { "competition": "Belarusian Premier League", "season": "1992/93" },
+    { "competition": "Belarusian Cup", "season": "1993/94" },
+    { "competition": "Belarusian Premier League", "season": "1993/94" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q211477" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Minscum Gentium",
+      "cloneShortName": "MIN",
+      "fictionalId": 700,
+      "foundedSource": "https://www.wikidata.org/wiki/Q211477",
+      "id": 1059,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dinamo_Minsk&oldid=1381600987",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Dinamo_Minsk&oldid=1381600987",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Minscum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

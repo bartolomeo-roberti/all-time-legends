@@ -1,0 +1,49 @@
+{
+  "name": "Stationery Stores F.C.",
+  "shortName": "STS",
+  "country": "NGA",
+  "founded": "1958",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffd700",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffd700",
+        "socks": "#800000",
+        "description": "yellow, red trim; yellow shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#800000",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#800000",
+        "socks": "#800000",
+        "description": "dark red, yellow trim; dark red shorts, dark red socks"
+      }
+    }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Lacupolis Mercatoria",
+      "cloneShortName": "MAO",
+      "fictionalId": 854,
+      "foundedSource": "https://www.wikidata.org/wiki/Q3115652",
+      "id": 1600,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stationery_Stores_F.C.&oldid=1366375286",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Stationery_Stores_F.C.&oldid=1366375286",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Lacupolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

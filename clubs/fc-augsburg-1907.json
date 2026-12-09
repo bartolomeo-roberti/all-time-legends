@@ -1,0 +1,56 @@
+{
+  "name": "FC Augsburg",
+  "fullName": "Fußball-Club Augsburg",
+  "shortName": "AUG",
+  "country": "GER",
+  "founded": "1907",
+  "colours": { "primary": "#dc3a2c", "secondary": "#50b04a" },
+  "crest": { "partition": "per-pale", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ede6dc",
+        "pattern": "plain",
+        "trim": "#680f00",
+        "shorts": "#680f00",
+        "socks": "#ede6dc",
+        "description": "cream, maroon trim; maroon shorts, cream socks"
+      },
+      "away": {
+        "shirt": "#016c76",
+        "pattern": "plain",
+        "trim": "#016770",
+        "shorts": "#016c76",
+        "socks": "#016c76",
+        "description": "teal; teal shorts, teal socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Regionalliga Süd (1963–1974)", "season": "1973/74" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q15755" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Augusta Vindelicorum Victricis",
+      "cloneShortName": "VIC",
+      "fictionalId": 254,
+      "foundedSource": "https://www.wikidata.org/wiki/Q15755",
+      "id": 414,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Augsburg&oldid=1383334429",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Augsburg&oldid=1383334429",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Augusta Vindelicorum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

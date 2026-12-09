@@ -1,0 +1,58 @@
+{
+  "name": "FC Tobol",
+  "shortName": "TBL",
+  "country": "KAZ",
+  "founded": "1967",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-fess", "charge": "arbor" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f0f0f0",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#1d1d1d",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Kazakhstan Premier League", "season": "2021" },
+    { "competition": "Armenian Premier League", "season": "2021/22" },
+    { "competition": "Kazakhstan Super Cup", "season": "2022" },
+    { "competition": "Armenian Premier League", "season": "2023/24" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q477814" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Costanaia Fertilis",
+      "cloneShortName": "COA",
+      "fictionalId": 1754,
+      "foundedSource": "https://www.wikidata.org/wiki/Q477814",
+      "id": 2689,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Tobol&oldid=1383381111",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=FC_Tobol&oldid=1383381111",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Costanaia",
+      "latinCitySource": "latinized"
+    }
+  }
+}

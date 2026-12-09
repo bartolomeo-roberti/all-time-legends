@@ -1,0 +1,52 @@
+{
+  "name": "Rot-Weiss Frankfurt",
+  "shortName": "WEI",
+  "country": "GER",
+  "founded": "1946",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "corvus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#6495ed",
+        "pattern": "plain",
+        "trim": "#6495ed",
+        "shorts": "#6495ed",
+        "socks": "#6495ed",
+        "description": "sky blue; sky blue shorts, sky blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q543035" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Francofurtum Mercatorum",
+      "cloneShortName": "MRA",
+      "fictionalId": 1771,
+      "foundedSource": "https://www.wikidata.org/wiki/Q543035",
+      "id": 2706,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rot-Weiss_Frankfurt&oldid=1288664433",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Rot-Weiss_Frankfurt&oldid=1288664433",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Francofurtum",
+      "latinCitySource": "la-label"
+    }
+  }
+}

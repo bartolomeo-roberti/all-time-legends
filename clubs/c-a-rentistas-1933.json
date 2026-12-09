@@ -1,0 +1,53 @@
+{
+  "name": "C.A. Rentistas",
+  "fullName": "Club Atlético Rentistas",
+  "shortName": "REN",
+  "country": "URU",
+  "founded": "1933",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#f4f4f4",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1022933" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Mons Videi Aestuosus",
+      "cloneShortName": "VID",
+      "fictionalId": 1263,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1022933",
+      "id": 2140,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.A._Rentistas&oldid=1344341366",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=C.A._Rentistas&oldid=1344341366",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Mons Videi",
+      "latinCitySource": "la-label"
+    }
+  }
+}

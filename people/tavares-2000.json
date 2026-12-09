@@ -1,0 +1,150 @@
+{
+  "name": { "known": "Tavares", "given": "Nuno", "family": "Tavares", "full": "Nuno Albertino Varela Tavares" },
+  "born": "2000",
+  "nationality": "POR",
+  "appearance": {
+    "height": 185,
+    "build": "athletic",
+    "hairStyle": "curls",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "dark",
+    "features": "Tavares has a powerful frame and a determined look. He moves with a strong, grounded presence on the pitch."
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2025,
+    "mainClub": "arsenal-1886",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "playingStyle": "A no-nonsense centre-back, strong in the tackle and aerial duels. He offers a reliable defensive presence but lacks flair and attacking contribution.",
+    "careerSummary": "Broke through at Benfica before a move to Nottingham Forest. He aims to prove his defensive mettle in the Premier League, with Arsenal as his prime club.",
+    "career": [
+      { "season": "2018/19", "club": "s-l-benfica-b-1999", "apps": 12, "goals": 0 },
+      { "season": "2019/20", "club": "s-l-benfica-1904", "apps": 11, "goals": 1 },
+      { "season": "2019/20", "club": "s-l-benfica-b-1999", "apps": 7, "goals": 0 },
+      { "season": "2020/21", "club": "s-l-benfica-1904", "apps": 14, "goals": 0 },
+      { "season": "2021/22", "club": "arsenal-1886", "apps": 22, "goals": 1 },
+      { "season": "2022/23", "club": "marseille-1899", "apps": 31, "goals": 6 },
+      { "season": "2023/24", "club": "nottingham-forest-1865", "apps": 8, "goals": 0 },
+      { "season": "2024/25", "club": "lazio-1900", "apps": 23, "goals": 0 },
+      { "season": "2025/26", "club": "lazio-1900", "apps": 33, "goals": 1 },
+      { "season": "2026/27", "club": "lazio-1900", "apps": 10, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 2024, "to": 2024, "caps": 1, "goals": 0 },
+      { "team": "POR", "from": 2025, "to": 2025, "caps": 2, "goals": 0 },
+      { "team": "POR", "from": 2026, "to": 2026, "caps": 2, "goals": 0 }
+    ],
+    "awards": [
+      { "name": "Supertaça Cândido de Oliveira", "season": "2019/20" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q60676459" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "dnaCode": "TVR",
+      "hairText": "Black, short, wavy",
+      "id": 1958,
+      "lookPhotoDate": "2019-07-12",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Nuno_Tavares_2019.png",
+      "player": {
+        "awards": [
+          { "source": "wikipedia", "team": "Benfica" }
+        ],
+        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "confidence": "medium",
+        "national": [
+          { "rows": 3, "team": "Portugal" }
+        ],
+        "noHonours": true,
+        "stays": [
+          { "apps": 25, "club": "s-l-benfica-1904", "from": 2019, "to": 2021 },
+          { "club": "arsenal-1886", "from": 2021 }
+        ]
+      }
+    }
+  }
+}

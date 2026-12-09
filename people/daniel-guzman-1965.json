@@ -1,0 +1,47 @@
+{
+  "name": { "known": "Daniel Guzmán", "given": "Daniel", "family": "Guzmán" },
+  "born": "1965",
+  "nationality": "MEX",
+  "coach": {
+    "stature": 99,
+    "spells": [
+      { "team": "c-d-guadalajara-1906", "from": 2002, "to": 2002 },
+      { "team": "tiburones-rojos-de-veracruz-1943", "from": 2003, "to": 2004 },
+      { "teamName": "Irapuato", "from": 2004, "to": 2004 },
+      { "teamName": "UAG", "from": 2004, "to": 2005 },
+      { "teamName": "Atlas", "from": 2005, "to": 2006 },
+      { "teamName": "Querétaro", "from": 2006, "to": 2006 },
+      { "team": "santos-laguna-1982", "from": 2006, "to": 2009 },
+      { "team": "tigres-uanl-1960", "from": 2009, "to": 2010 },
+      { "team": "puebla-f-c-1944", "from": 2012, "to": 2012 },
+      { "team": "atlante-1916", "from": 2013, "to": 2013 },
+      { "teamName": "Tijuana", "from": 2014, "to": 2015 },
+      { "teamName": "UdeG", "from": 2015, "to": 2016 },
+      { "teamName": "Tampico Madero", "from": 2016, "to": 2017 },
+      { "teamName": "Guastatoya", "from": 2021, "to": 2021 },
+      { "teamName": "Tepatitlán", "from": 2023, "to": 2023 }
+    ],
+    "honours": [
+      { "team": "santos-laguna-1982", "competition": "Liga MX", "season": "2008" },
+      { "team": "tigres-uanl-1960", "competition": "North American SuperLiga", "season": "2009" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q459601" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Daniel_Guzmán_(footballer)" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 523,
+        "sources": [
+          { "reference": "Q459601", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Daniel_Guzmán_(footballer)", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career in the Mexican top division with one league title (Santos Laguna 2008) and the North American SuperLiga (Tigres UANL 2009), but no sustained success at the highest level."
+      },
+      "dnaCode": "DIE",
+      "id": 11343
+    }
+  }
+}

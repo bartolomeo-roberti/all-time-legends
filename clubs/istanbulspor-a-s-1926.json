@@ -1,0 +1,58 @@
+{
+  "name": "İstanbulspor A.Ş.",
+  "fullName": "İstanbulspor Anonim Şirketi",
+  "shortName": "STN",
+  "country": "TUR",
+  "founded": "1926",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffee00",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "yellow and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "halves",
+        "patternColour": "#ffee00",
+        "trim": "#ffee00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and yellow halves, yellow trim; black shorts, black socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "TFF 2. Lig", "season": "2016/17" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q344328" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Constantinopolis Imperatoria",
+      "cloneShortName": "IMP",
+      "fictionalId": 673,
+      "foundedSource": "https://www.wikidata.org/wiki/Q344328",
+      "id": 1020,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C4%B0stanbulspor&oldid=1383132624",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=%C4%B0stanbulspor&oldid=1383132624",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Constantinopolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

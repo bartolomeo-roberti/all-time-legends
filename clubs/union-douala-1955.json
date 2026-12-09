@@ -1,0 +1,57 @@
+{
+  "name": "Union Douala",
+  "fullName": "Union Sportive de Douala",
+  "shortName": "DOU",
+  "country": "CMR",
+  "founded": "1955",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#008633",
+        "pattern": "plain",
+        "trim": "#008633",
+        "shorts": "#008633",
+        "socks": "#008633",
+        "description": "green; green shorts, green socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "CAF Champions League", "season": "1979" },
+    { "competition": "Elite One", "season": "2012" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1340181" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Duala Fluvialis",
+      "cloneShortName": "DUA",
+      "fictionalId": 1129,
+      "foundedSource": "https://www.wikidata.org/wiki/Q1340181",
+      "id": 1999,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Union_Douala&oldid=1380974969",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Union_Douala&oldid=1380974969",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Duala",
+      "latinCitySource": "la-label"
+    }
+  }
+}

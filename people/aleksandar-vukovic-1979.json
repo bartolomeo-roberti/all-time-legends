@@ -1,0 +1,38 @@
+{
+  "name": { "known": "Aleksandar Vuković", "given": "Aleksandar", "family": "Vuković" },
+  "born": "1979",
+  "nationality": "SRB",
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "team": "legia-warsaw-1916", "from": 2016, "to": 2016, "caretaker": true },
+      { "team": "legia-warsaw-1916", "from": 2018, "to": 2018, "caretaker": true },
+      { "team": "legia-warsaw-1916", "from": 2019, "to": 2020 },
+      { "team": "legia-warsaw-1916", "from": 2021, "to": 2022 },
+      { "teamName": "Piast Gliwice", "from": 2022, "to": 2025 },
+      { "team": "rts-widzew-lodz-1910", "from": 2026, "to": 2026 },
+      { "team": "cracovia-1906", "from": 2026 }
+    ],
+    "honours": [
+      { "team": "legia-warsaw-1916", "competition": "Ekstraklasa", "season": "2019/20" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2741461" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Aleksandar_Vuković" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 387,
+        "sources": [
+          { "reference": "Q2741461", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Aleksandar_Vuković", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career with a national title (Ekstraklasa with Legia Warsaw) and multiple spells in Poland's top league."
+      },
+      "dnaCode": "VUI",
+      "id": 11254
+    }
+  }
+}

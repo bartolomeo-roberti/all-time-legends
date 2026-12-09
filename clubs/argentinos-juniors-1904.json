@@ -1,0 +1,65 @@
+{
+  "name": "Argentinos Juniors",
+  "fullName": "Asociación Atlética Argentinos Juniors",
+  "shortName": "ARJ",
+  "country": "ARG",
+  "founded": "1904",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#dbdbdb",
+        "pattern": "plain",
+        "trim": "#f2f2f2",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "cream, white trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1984" },
+    { "competition": "Metropolitano championship", "season": "1984" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "1984/85" },
+    { "competition": "Copa Interamericana", "season": "1985" },
+    { "competition": "Copa Libertadores", "season": "1985" },
+    { "competition": "Nacional championship", "season": "1985" },
+    { "competition": "Copa Interamericana", "season": "1986" },
+    { "competition": "Primera Nacional", "season": "1996/97" },
+    { "competition": "AFA Liga Profesional de Fútbol", "season": "2010" },
+    { "competition": "Primera Nacional", "season": "2016/17" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q220621" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Bonaeropolis Pacata",
+      "cloneShortName": "BAC",
+      "fictionalId": 354,
+      "foundedSource": "https://www.wikidata.org/wiki/Q220621",
+      "id": 560,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Argentinos_Juniors&oldid=1382319587",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Argentinos_Juniors&oldid=1382319587",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Bonaeropolis",
+      "latinCitySource": "la-label"
+    }
+  }
+}

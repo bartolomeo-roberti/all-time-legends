@@ -1,0 +1,48 @@
+{
+  "name": { "known": "Barak Bakhar", "given": "Barak", "family": "Bakhar" },
+  "born": "1979",
+  "nationality": "ISR",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Ironi Kiryat Shmona", "from": 2012, "to": 2015 },
+      { "team": "hapoel-beer-sheva-f-c-1949", "from": 2015, "to": 2020 },
+      { "team": "maccabi-haifa-1913", "from": 2020, "to": 2023 },
+      { "team": "crvena-zvezda-1945", "from": 2023, "to": 2023 },
+      { "team": "maccabi-haifa-1913", "from": 2024, "to": 2026 }
+    ],
+    "honours": [
+      { "team": "hapoel-beer-sheva-f-c-1949", "competition": "Israeli Premier League", "season": "2015/16" },
+      { "team": "hapoel-beer-sheva-f-c-1949", "competition": "Israel Super Cup", "season": "2016/17" },
+      { "team": "hapoel-beer-sheva-f-c-1949", "competition": "Israeli Premier League", "season": "2016/17" },
+      { "team": "hapoel-beer-sheva-f-c-1949", "competition": "Israel Super Cup", "season": "2017/18" },
+      { "team": "hapoel-beer-sheva-f-c-1949", "competition": "Israeli Premier League", "season": "2017/18" },
+      { "team": "maccabi-haifa-1913", "competition": "Israeli Premier League", "season": "2020/21" },
+      { "team": "maccabi-haifa-1913", "competition": "Israel Super Cup", "season": "2021/22" },
+      { "team": "maccabi-haifa-1913", "competition": "Israeli Premier League", "season": "2021/22" },
+      { "team": "maccabi-haifa-1913", "competition": "Toto Cup", "season": "2021/22" },
+      { "team": "maccabi-haifa-1913", "competition": "Israeli Premier League", "season": "2022/23" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4858229" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Barak_Bakhar" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 544,
+        "sources": [
+          { "reference": "Q4858229", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Barak_Bakhar", "type": "wikipedia" }
+        ],
+        "starsReason": "A long top-division career in Israel with multiple league titles and domestic cups, but no continental or major international success."
+      },
+      "dnaCode": "BBB",
+      "id": 11357,
+      "lookPhotoDate": "2014-08-02",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Dinamo-Hapoel_(5).jpg"
+    }
+  }
+}

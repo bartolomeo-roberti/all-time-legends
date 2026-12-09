@@ -1,0 +1,77 @@
+{
+  "name": { "known": "Simone Inzaghi", "given": "Simone", "family": "Inzaghi" },
+  "born": "1976",
+  "nationality": "ITA",
+  "appearance": { "hairStyle": "long", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
+  "coach": {
+    "stature": 156,
+    "formation": "3-5-2",
+    "characteristics": { "width": 4, "discipline": 0, "reading": 2, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "team": "lazio-1900", "from": 2016, "to": 2021 },
+      { "team": "inter-1908", "from": 2021, "to": 2025 },
+      { "team": "al-hilal-club-1957", "from": 2025 }
+    ],
+    "honours": [
+      { "team": "lazio-1900", "competition": "Supercoppa Italiana", "season": "2017/18" },
+      { "team": "lazio-1900", "competition": "Coppa Italia", "season": "2018/19" },
+      { "team": "lazio-1900", "competition": "Supercoppa Italiana", "season": "2019/20" },
+      { "team": "inter-1908", "competition": "Coppa Italia", "season": "2021/22" },
+      { "team": "inter-1908", "competition": "Supercoppa Italiana", "season": "2021/22" },
+      { "team": "inter-1908", "competition": "Coppa Italia", "season": "2022/23" },
+      { "team": "inter-1908", "competition": "Supercoppa Italiana", "season": "2022/23" },
+      { "team": "inter-1908", "competition": "Serie A", "season": "2023/24" },
+      { "team": "inter-1908", "competition": "Supercoppa Italiana", "season": "2023/24" },
+      { "team": "al-hilal-club-1957", "competition": "King's Cup (Saudi Arabia)", "season": "2025/26" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q314670" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Simone_Inzaghi" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "characteristics": [
+          {
+            "kind": "width",
+            "quote": "He is known for deploying a 3–5–2 formation with wing-backs that like to get forward and join in the attacking play.",
+            "source": "https://en.wikipedia.org/wiki/Simone_Inzaghi"
+          },
+          {
+            "kind": "discipline",
+            "quote": "His teams have generally kept strong structure in his long Lazio and Inter reigns, but his sides have not been famous for extreme rigidity or for always staying out of trouble in big, heated matches.",
+            "source": "editor"
+          },
+          {
+            "kind": "reading",
+            "quote": "Beyond his tactical prowess, Inzaghi has also been praised for his leadership qualities as a manager, with James Horncastle of BBC Sport also noting in 2023 that he \"is adaptable, a good man-manager and someone who manages moments in games\".",
+            "source": "https://en.wikipedia.org/wiki/Simone_Inzaghi"
+          },
+          {
+            "kind": "developing",
+            "quote": "He brought through Lazio youth players after working in the club’s academy and then used young squad players such as Nicolò Rovella and Luka Romero at Lazio, but his senior record is still built more on managing ready-made talents than on producing elite stars from scratch.",
+            "source": "editor"
+          },
+          {
+            "kind": "motivating",
+            "quote": "He turned Inter into a title-winning side, including the 2023-24 Serie A crown and multiple cups and Super Cups, and also kept them competitive deep into the Champions League with two final runs.",
+            "source": "editor"
+          }
+        ],
+        "formationQuote": "He is known for deploying a 3–5–2 formation with wing-backs that like to get forward and join in the attacking play.",
+        "formationSource": "https://en.wikipedia.org/wiki/Simone_Inzaghi",
+        "id": 129,
+        "sources": [
+          { "reference": "Q314670", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Simone_Inzaghi", "type": "wikipedia" }
+        ],
+        "starsReason": "A Serie A title with Inter Milan, multiple domestic cups and super cups in Italy, and a King's Cup in Saudi Arabia, showcasing consistent success over nearly a decade in top-division management."
+      },
+      "dnaCode": "IZA",
+      "id": 11088,
+      "lookPhotoDate": "2011-07-09",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Simone_Inzaghi_(2).jpg"
+    }
+  }
+}

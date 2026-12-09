@@ -1,0 +1,48 @@
+{
+  "name": { "known": "Attila Supka", "given": "Attila", "family": "Supka" },
+  "born": "1962",
+  "nationality": "HUN",
+  "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "medium" },
+  "coach": {
+    "stature": 137,
+    "spells": [
+      { "teamName": "Soproni FAC", "from": 1996, "to": 1996 },
+      { "teamName": "Soproni FAC", "from": 1997, "to": 1998 },
+      { "teamName": "AC Petõháza", "from": 1999, "to": 2000 },
+      { "teamName": "Artheim", "from": 2000, "to": 2002 },
+      { "teamName": "Békéscsaba 1912 Előre SE", "from": 2003, "to": 2004 },
+      { "teamName": "Debreceni VSC", "from": 2004, "to": 2006 },
+      { "team": "honved-1909", "from": 2006, "to": 2008 },
+      { "teamName": "Zalaegerszegi TE", "from": 2008, "to": 2009 },
+      { "teamName": "Nea Salamis Famagusta FC", "from": 2009, "to": 2009 },
+      { "team": "honved-1909", "from": 2011, "to": 2012 },
+      { "team": "pecsi-mfc-1950", "from": 2012, "to": 2012 },
+      { "teamName": "Soproni VSE", "from": 2013, "to": 2017 },
+      { "team": "szegedi-ak-1899", "from": 2017, "to": 2017 },
+      { "team": "honved-1909", "from": 2017, "to": 2019 },
+      { "teamName": "Haladás", "from": 2019, "to": 2019 },
+      { "teamName": "Kisvárda", "from": 2020, "to": 2021 },
+      { "teamName": "Mezőkövesd", "from": 2021, "to": 2022 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q690590" },
+    { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Attila_Supka" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 653,
+        "sources": [
+          { "reference": "Q690590", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Attila_Supka", "type": "wikipedia" }
+        ],
+        "starsReason": "Won two Hungarian top-division titles with Debreceni VSC and had a long career in Hungarian football."
+      },
+      "dnaCode": "UPK",
+      "id": 11434,
+      "lookPhotoDate": "2008",
+      "lookSource": "https://commons.wikimedia.org/wiki/File:Supka_Attila.jpg"
+    }
+  }
+}

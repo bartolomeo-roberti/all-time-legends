@@ -1,0 +1,65 @@
+{
+  "name": "Lille OSC",
+  "fullName": "Lille Olympique Sporting Club",
+  "shortName": "LOS",
+  "country": "FRA",
+  "founded": "1944",
+  "colours": { "primary": "#dc3a2c", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-bend", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#221f64",
+        "socks": "#221f64",
+        "description": "red, white trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#fcfcfc",
+        "pattern": "plain",
+        "trim": "#2560a1",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, royal blue trim; white shorts, white socks"
+      }
+    }
+  ],
+  "trophies": [
+    { "competition": "Coupe de France", "season": "1952/53" },
+    { "competition": "Copa Perú", "season": "1984" },
+    { "competition": "Liga FUTVE", "season": "1990/91" },
+    { "competition": "Botola Pro", "season": "1997/98" },
+    { "competition": "Ligue 2", "season": "1999/00" },
+    { "competition": "UEFA Intertoto Cup", "season": "2004" },
+    { "competition": "Coupe de France", "season": "2010/11" },
+    { "competition": "Ligue 1", "season": "2010/11" },
+    { "competition": "Ligue 1", "season": "2020/21" },
+    { "competition": "Trophée des Champions", "season": "2021/22" }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q19516" }
+  ],
+  "extensions": {
+    "footballReborn": {
+      "cloneName": "Insula Fluvialis",
+      "cloneShortName": "INA",
+      "fictionalId": 308,
+      "foundedSource": "https://www.wikidata.org/wiki/Q19516",
+      "id": 488,
+      "kits": {
+        "away": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lille_OSC&oldid=1382895352",
+          "sourceRead": "2026-11-10"
+        },
+        "home": {
+          "source": "https://en.wikipedia.org/w/index.php?title=Lille_OSC&oldid=1382895352",
+          "sourceRead": "2026-11-10"
+        }
+      },
+      "latinCity": "Insula",
+      "latinCitySource": "la-label"
+    }
+  }
+}
