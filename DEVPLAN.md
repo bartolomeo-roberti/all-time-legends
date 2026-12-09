@@ -45,7 +45,7 @@ Approved by the user on 2026-12-09 (all four items, then release 0.2). Values st
 
 Correction to the earlier finding: `add-person.ts` and `add-club.ts` do not write `cloneName`, `cloneShortName` or `dnaCode` (they leave them empty and the game derives them), so the migration did not break them. What is wrong is `lib/rating.ts` (`checkAnswer`), which still sets an outfield player's goalkeeping to 0.5, against the 60/25/15 draw of M-RATINGS-2.
 
-- [ ] 1. Appearance spot check: a second independent Sonar plus Haiku read on about 40 well-known players; every disagreement with the stored look is reviewed and fixed
+- [x] 1. Appearance spot check on 56 well-known players (skin tone right in all but one) and on the 87 sub-Saharan players stored as light or medium: 16 looks corrected; about 45% of the filled fields had no evidence behind them, so 1,334 files lose a guessed hair style or beard (the game draws them at random) and 66 guessed light skins of sub-Saharan players become dark (`prune-look-guesses.ts`)
 - [x] 2. `lib/rating.ts`: an outfield player's goalkeeping comes from `outfieldKeepingValue(id, attr)`, not 0.5 (executor, with tests); stale comment in `add-club.ts`
 - [ ] 3. Roles: Transfermarkt role per player against the file's role and Wikidata's; Haiku decides the disputed cases (about 700); list shown before writing
 - [ ] 4. Saturation at the top: re-rate the attributes of the players whose stature is at the maximum so that no more than a few attributes sit at 250 without evidence; list shown before writing

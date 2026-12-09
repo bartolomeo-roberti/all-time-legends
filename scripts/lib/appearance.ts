@@ -22,6 +22,47 @@ const REQUIRED = ['skinTone', 'hairColour', 'hairStyle', 'beardStyle'] as const
 
 const present = (v: unknown): boolean => v !== undefined && v !== null && v !== ''
 
+/** The phrasings a proposal uses when it has no evidence behind a value: a guess dressed as a default, a typical look,
+ * an unavailable source, or an admission that nothing describes or shows the field. */
+const GUESS_PATTERNS: readonly RegExp[] = [
+  /no\s+(?:(?:reliable|visual|usable|direct|specific|photo\w*|image[- ]based)\s+)*(?:evidence|information|data|sources?|description)/i,
+  /not\s+(?:describe|provide|document|specify|mention)/i,
+  /unavailable/i,
+  /insufficient/i,
+  /cannot/i,
+  /can.t/i,
+  /retain/i,
+  /keeping/i,
+  /default/i,
+  /assum/i,
+  /typical/i,
+  /likely/i,
+  /probably/i,
+  /most common/i,
+  /unable/i,
+  /without\s+(?:photographic\s+)?evidence/i,
+  /standard for/i,
+  /baseline/i,
+  /suggests?/i,
+  /absent contradicting/i,
+]
+
+/** True when a proposal's reason says there was no evidence for the value. */
+export function isGuess(reason: string): boolean {
+  return typeof reason === 'string' && GUESS_PATTERNS.some((pattern) => pattern.test(reason))
+}
+
+/** The brief's ISO-style sub-Saharan codes and the almanac's own codes for the same countries (RSA for ZAF, CGO for
+ * COG, GAM for GMB, ZIM for ZWE, ZAM for ZMB, TAN for TZA, EQG for GNQ). */
+const SUB_SAHARAN = new Set([
+  'NGA', 'GHA', 'CIV', 'SEN', 'CMR', 'MLI', 'COD', 'COG', 'CGO', 'GAB', 'GUI', 'TOG', 'BEN', 'BFA', 'LBR', 'SLE',
+  'GMB', 'GAM', 'ZAF', 'RSA', 'ZWE', 'ZIM', 'ZMB', 'ZAM', 'ANG', 'KEN', 'UGA', 'TZA', 'TAN', 'ETH', 'CPV', 'GNB',
+  'GNQ', 'EQG', 'MOZ', 'NAM', 'SDN', 'BDI', 'RWA',
+])
+
+/** A skin a guess filled light; it becomes dark for a sub-Saharan player. */
+const GUESSED_LIGHT_SKINS = new Set(['very-light', 'light', 'medium'])
+
 /**
  * Why a proposed look cannot be saved, or an empty list. `hadBeardStyle` says whether the current look already has a
  * beard: a look that leaves the beard style out (which is still an error) may then carry a beard colour for it.
@@ -127,4 +168,37 @@ export function applyLook(doc: Doc, proposal: Doc): Doc {
   if (proposal?.beardStyle === 'none' || !present(proposal?.beardColour)) delete next.appearance.beardColour
   else next.appearance.beardColour = proposal.beardColour
   return next
+}
+
+/**
+ * The appearance a saved proposal leaves after its evidence-free values are undone, or null when nothing changes. A
+ * guessed hair style whose before value was empty and whose stored value is still the proposal's is removed so the game
+ * draws it at random; a guessed beard style is removed the same way, except a guessed `none`, which is the right prior
+ * for old eras, and a removed beard style takes its colour with it. Hair colour is left alone: a nationality-based
+ * colour is a reasonable prior, and a random draw could make a Ghanaian blond. A guessed light skin on a sub-Saharan
+ * player becomes dark; every other skin is left alone. height, build, features and other keys stay.
+ */
+export function pruneLook(stored: Doc, proposal: Doc, nationality: string): Doc | null {
+  const next = structuredClone(stored ?? {})
+  const before = proposal?.before ?? {}
+  const look = proposal?.look ?? {}
+  const why = proposal?.why ?? {}
+  let changed = false
+
+  for (const field of ['hairStyle', 'beardStyle'] as const) {
+    if (present(before[field]) || !isGuess(why[field])) continue
+    if (field === 'beardStyle' && look[field] === 'none') continue
+    if (!present(next[field]) || next[field] !== look[field]) continue
+    delete next[field]
+    changed = true
+    if (field === 'beardStyle') delete next.beardColour
+  }
+
+  const code = String(nationality ?? '').toUpperCase()
+  if (!present(before.skinTone) && isGuess(why.skinTone) && SUB_SAHARAN.has(code) && GUESSED_LIGHT_SKINS.has(next.skinTone)) {
+    next.skinTone = 'dark'
+    changed = true
+  }
+
+  return changed ? next : null
 }
