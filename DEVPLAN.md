@@ -38,3 +38,15 @@ Rules for the proposals: values only from the format's lists; `light` for olive 
 - [x] Copy without history, without `scripts/out/` and without the handover note that carries local paths
 - [x] `manifest.json`: name `All-Time Legends`, author `bartolomeo-roberti`, licence `CC-BY-SA-4.0`; `LICENSE` added; rebuild and validate pass
 - [x] First commit and push to `bartolomeo-roberti/all-time-legends`
+
+## 🔄 M-QUALITY-1 — quality pass before 0.2
+
+Approved by the user on 2026-12-09 (all four items, then release 0.2). Values stay on the 14-level grid; data work by Haiku with Sonar evidence; the user sees the list of changes for items 3 and 4 before they are written when a change moves more than a few hundred files.
+
+Correction to the earlier finding: `add-person.ts` and `add-club.ts` do not write `cloneName`, `cloneShortName` or `dnaCode` (they leave them empty and the game derives them), so the migration did not break them. What is wrong is `lib/rating.ts` (`checkAnswer`), which still sets an outfield player's goalkeeping to 0.5, against the 60/25/15 draw of M-RATINGS-2.
+
+- [ ] 1. Appearance spot check: a second independent Sonar plus Haiku read on about 40 well-known players; every disagreement with the stored look is reviewed and fixed
+- [ ] 2. `lib/rating.ts`: an outfield player's goalkeeping comes from `outfieldKeepingValue(id, attr)`, not 0.5 (executor, with tests); stale comment in `add-club.ts`
+- [ ] 3. Roles: Transfermarkt role per player against the file's role and Wikidata's; Haiku decides the disputed cases (about 700); list shown before writing
+- [ ] 4. Saturation at the top: re-rate the attributes of the players whose stature is at the maximum so that no more than a few attributes sit at 250 without evidence; list shown before writing
+- [ ] 5. Rebuild, validate, commit, push, release `v0.2`
