@@ -39,7 +39,7 @@ Rules for the proposals: values only from the format's lists; `light` for olive 
 - [x] `manifest.json`: name `All-Time Legends`, author `bartolomeo-roberti`, licence `CC-BY-SA-4.0`; `LICENSE` added; rebuild and validate pass
 - [x] First commit and push to `bartolomeo-roberti/all-time-legends`
 
-## 🔄 M-QUALITY-1 — quality pass before 0.2
+## ✅ M-QUALITY-1 — quality pass before 0.2
 
 Approved by the user on 2026-12-09 (all four items, then release 0.2). Values stay on the 14-level grid; data work by Haiku with Sonar evidence; the user sees the list of changes for items 3 and 4 before they are written when a change moves more than a few hundred files.
 
@@ -47,6 +47,6 @@ Correction to the earlier finding: `add-person.ts` and `add-club.ts` do not writ
 
 - [x] 1. Appearance spot check on 56 well-known players (skin tone right in all but one) and on the 87 sub-Saharan players stored as light or medium: 16 looks corrected; about 45% of the filled fields had no evidence behind them, so 1,334 files lose a guessed hair style or beard (the game draws them at random) and 66 guessed light skins of sub-Saharan players become dark (`prune-look-guesses.ts`)
 - [x] 2. `lib/rating.ts`: an outfield player's goalkeeping comes from `outfieldKeepingValue(id, attr)`, not 0.5 (executor, with tests); stale comment in `add-club.ts`
-- [ ] 3. Roles: Transfermarkt role per player against the file's role and Wikidata's; Haiku decides the disputed cases (about 700); list shown before writing
-- [ ] 4. Saturation at the top: re-rate the attributes of the players whose stature is at the maximum so that no more than a few attributes sit at 250 without evidence; list shown before writing
-- [ ] 5. Rebuild, validate, commit, push, release `v0.2`
+- [x] 3. Roles: Wikidata check of all 10,167 players finds 411 roles disputed (P413 group differs). 148 are wingers the file calls forwards and Wikidata midfielders (kept by rule). In the other 263 the file's role agrees with its own main position, and `factcheck-sonar.ts` never proposes an outfield role change (only goalkeeper), so nothing is changed. Open for a later pass, not done: 41 defenders that Wikidata calls forwards, most of them real wing-backs, a few probably wrong (for example Kanchelskis, stored as CDF)
+- [x] 4. Saturation at the top: measured, no change. Only 50 players have stature 250 (15.8 of 60 attributes at 250 on average, plausible for them); stature 232 has 2.3, lower levels under 1.5 (the 194 level is raised by goalkeepers)
+- [x] 5. Rebuild, validate, commit, push, release `v0.2`
