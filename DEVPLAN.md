@@ -51,7 +51,7 @@ Correction to the earlier finding: `add-person.ts` and `add-club.ts` do not writ
 - [x] 4. Saturation at the top: measured, no change. Only 50 players have stature 250 (15.8 of 60 attributes at 250 on average, plausible for them); stature 232 has 2.3, lower levels under 1.5 (the 194 level is raised by goalkeepers)
 - [x] 5. Rebuild, validate, commit, push, release `v0.2`
 
-## 🔄 M-OPEN-1 — open items and truncated names
+## ✅ M-OPEN-1 — open items and truncated names
 
 Asked by the user on 2026-12-11 ("sistema le cose aperte", plus Júlio César of Inter shown as "César"). The user sees the list of changes before any data is written. Evidence by Sonar, judgement by Haiku. Ids never change.
 
@@ -60,4 +60,4 @@ Asked by the user on 2026-12-11 ("sistema le cose aperte", plus Júlio César of
 - [x] The 121 Wikidata fixes verified one by one: 65 club and 6 nationality changes proposed; 5 more clubs are not in the almanac; birth years: Maresca and Pepe right as stored, Villalobos 1906 → 1905 (id kept)
 - [x] The 44 defenders Wikidata calls forwards reviewed: 11 positions to change
 - [x] Appearance of `margas-1969` rated (no photo evidence: skin, hair colour and no beard only)
-- [ ] List shown to the user, approved changes written, build, validate, commit, push
+- [x] List shown to the user, approved changes written (66 names, 65 clubs, 6 nationalities, 11 positions, Margas look; 7 players rated again), build, validate, commit, push. Villalobos stays 1906: a person's id ends in the birth year and ids never change
