@@ -50,3 +50,14 @@ Correction to the earlier finding: `add-person.ts` and `add-club.ts` do not writ
 - [x] 3. Roles: Wikidata check of all 10,167 players finds 411 roles disputed (P413 group differs). 148 are wingers the file calls forwards and Wikidata midfielders (kept by rule). In the other 263 the file's role agrees with its own main position, and `factcheck-sonar.ts` never proposes an outfield role change (only goalkeeper), so nothing is changed. Open for a later pass, not done: 41 defenders that Wikidata calls forwards, most of them real wing-backs, a few probably wrong (for example Kanchelskis, stored as CDF)
 - [x] 4. Saturation at the top: measured, no change. Only 50 players have stature 250 (15.8 of 60 attributes at 250 on average, plausible for them); stature 232 has 2.3, lower levels under 1.5 (the 194 level is raised by goalkeepers)
 - [x] 5. Rebuild, validate, commit, push, release `v0.2`
+
+## 🔄 M-OPEN-1 — open items and truncated names
+
+Asked by the user on 2026-12-11 ("sistema le cose aperte", plus Júlio César of Inter shown as "César"). The user sees the list of changes before any data is written. Evidence by Sonar, judgement by Haiku. Ids never change.
+
+- [x] `scripts/review.ts`: asks Sonar then Haiku for each line of a queue, resumable
+- [x] Names: all 10,167 players compared with their Wikidata and Italian Wikipedia names, 380 reviewed; the model proposed 268 changes, most adding a first name to a surname used alone; 66 kept
+- [x] The 121 Wikidata fixes verified one by one: 65 club and 6 nationality changes proposed; 5 more clubs are not in the almanac; birth years: Maresca and Pepe right as stored, Villalobos 1906 → 1905 (id kept)
+- [x] The 44 defenders Wikidata calls forwards reviewed: 11 positions to change
+- [x] Appearance of `margas-1969` rated (no photo evidence: skin, hair colour and no beard only)
+- [ ] List shown to the user, approved changes written, build, validate, commit, push

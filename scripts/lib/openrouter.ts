@@ -33,6 +33,42 @@ export async function ask(prompt: string, options: { model?: string; temperature
   }
 }
 
+/** Sonar's answer text and the URLs it cites, or null when the call fails. */
+export async function askSonar(
+  prompt: string,
+  options: { model?: string; maxTokens?: number } = {},
+): Promise<{ text: string; sources: string[] } | null> {
+  try {
+    const res = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${process.env.OPENROUTER_API_KEY}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: options.model ?? 'perplexity/sonar', temperature: 0.1, max_tokens: options.maxTokens ?? 1500,
+        messages: [{ role: 'user', content: prompt }],
+      }),
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    })
+    if (!res.ok) { console.error(`  OpenRouter ${res.status}`); return null }
+    const data = (await res.json()) as {
+      choices?: { message?: { content?: unknown; annotations?: { url_citation?: { url?: unknown } }[] } }[]
+      citations?: unknown[]
+    }
+    const text = data?.choices?.[0]?.message?.content
+    if (typeof text !== 'string' || !text.trim()) return null
+    const sources: string[] = []
+    const add = (url: unknown) => {
+      const u = typeof url === 'string' ? url : (url as { url?: unknown })?.url
+      if (typeof u === 'string' && u.trim() && !sources.includes(u)) sources.push(u)
+    }
+    for (const a of data?.choices?.[0]?.message?.annotations ?? []) add(a?.url_citation?.url)
+    for (const c of data?.citations ?? []) add(c)
+    return { text, sources }
+  } catch (e) {
+    console.error(`  Sonar call failed: ${String((e as Error)?.message ?? e).slice(0, 120)}`)
+    return null
+  }
+}
+
 export async function askObject(prompt: string, options?: Parameters<typeof ask>[1]): Promise<Record<string, unknown> | null> {
   const content = await ask(prompt, options)
   return content ? parseJsonObject(content) : null

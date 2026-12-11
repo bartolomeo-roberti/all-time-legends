@@ -13,13 +13,12 @@ import path from 'node:path'
 import { OUT, appendJsonl, args, commit, readAlmanac, sleep, type Change, type Doc } from './lib/almanac.ts'
 import { LOOK_FIELDS, applyLook, buildLookInput, lookPrompt, lookScope, validateLook } from './lib/appearance.ts'
 import { parseJsonObject } from './lib/llm-json.ts'
-import { ask, requireKey } from './lib/openrouter.ts'
+import { ask, askSonar, requireKey } from './lib/openrouter.ts'
 
 const SONAR_MODEL = 'perplexity/sonar'
 const HAIKU_MODEL = process.env.HAIKU_MODEL || 'anthropic/claude-haiku-4.5'
 const APPEARANCE = path.join(OUT, 'appearance')
 const REJECTS = path.join(OUT, 'appearance-rejects.jsonl')
-const TIMEOUT_MS = Number(process.env.LLM_TIMEOUT_MS) || 90_000
 
 const LABELS: Record<string, string> = {
   skinTone: 'skin', hairColour: 'hair', hairStyle: 'hair style', beardStyle: 'beard', beardColour: 'beard colour',
@@ -56,40 +55,11 @@ function changeLine(id: string, before: Doc, look: Doc): string {
 }
 
 /** Sonar's answer text and the URLs it cites, or null when the call fails. */
-async function askSonar(prompt: string): Promise<{ text: string; sources: string[] } | null> {
-  try {
-    const res = await fetch('https://openrouter.ai/api/v1/chat/completions', {
-      method: 'POST',
-      headers: { Authorization: `Bearer ${process.env.OPENROUTER_API_KEY}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        model: SONAR_MODEL, temperature: 0.1, max_tokens: 1500,
-        messages: [{ role: 'user', content: prompt }],
-      }),
-      signal: AbortSignal.timeout(TIMEOUT_MS),
-    })
-    if (!res.ok) { console.error(`  OpenRouter ${res.status}`); return null }
-    const data = (await res.json()) as Doc
-    const text = data?.choices?.[0]?.message?.content
-    if (typeof text !== 'string' || !text.trim()) return null
-    const sources: string[] = []
-    const add = (url: unknown) => {
-      const u = typeof url === 'string' ? url : (url as Doc)?.url
-      if (typeof u === 'string' && u.trim() && !sources.includes(u)) sources.push(u)
-    }
-    for (const a of data?.choices?.[0]?.message?.annotations ?? []) add(a?.url_citation?.url)
-    for (const c of data?.citations ?? []) add(c)
-    return { text, sources }
-  } catch (e) {
-    console.error(`  Sonar call failed: ${String((e as Error)?.message ?? e).slice(0, 120)}`)
-    return null
-  }
-}
-
 async function sonarEvidence(input: Doc): Promise<{ text: string; sources: string[] } | null> {
   const from = Number(input.primeYear) - 3, to = Number(input.primeYear) + 3
   const prompt = `Research how the football player ${input.name} (born ${input.born}, ${input.role}, ${input.nationality}) looked around ${input.primeYear} (${from}–${to}): his skin tone, his hair colour and style, and whether he had a beard or moustache or was clean-shaven. Describe what photographs and match footage show. Cite the sources you use. Be specific and factual; do not invent details.`
   for (let attempt = 0; attempt < 2; attempt++) {
-    const got = await askSonar(prompt)
+    const got = await askSonar(prompt, { model: SONAR_MODEL })
     if (got) return got
     if (attempt === 0) await sleep(1500)
   }
