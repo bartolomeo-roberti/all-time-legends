@@ -61,3 +61,12 @@ Asked by the user on 2026-12-11 ("sistema le cose aperte", plus Júlio César of
 - [x] The 44 defenders Wikidata calls forwards reviewed: 11 positions to change
 - [x] Appearance of `margas-1969` rated (no photo evidence: skin, hair colour and no beard only)
 - [x] List shown to the user, approved changes written (66 names, 65 clubs, 6 nationalities, 11 positions, Margas look; 7 players rated again), build, validate, commit, push. Villalobos stays 1906: a person's id ends in the birth year and ids never change
+
+## ✅ M-OPEN-2 — the three lists left by M-OPEN-1
+
+Asked by the user on 2026-12-12 ("tutte e tre"). The user sees the list of changes before any data is written. Evidence by Sonar, judgement by Haiku. Ids never change.
+
+- [x] Clubs missing from the almanac: Nashville SC, Maccabi Tel Aviv and Ordabasy added with `add-club.ts` and their four club fixes applied; Providence Gold Bugs is not a football club item on Wikidata, so Dick stays at Kearny Scots
+- [x] The 202 name proposals left out: decided, the surname alone is how these players are called, so no change
+- [x] The 3,475 club and 1,742 nationality findings: one Sonar + Haiku question each; 2,056 club and 199 nationality differences, of which 545 club and 101 nationality changes kept because the almanac's own appearances and caps agree (club: at least 1.5 times and 20 more appearances; nationality: at least 1.5 times the caps and 3); 497 failed that test, 1,009 name a club the almanac lacks
+- [x] List shown to the user, approved changes written (and Gullit's look: dark skin, black hair and moustache), build, validate, commit, push

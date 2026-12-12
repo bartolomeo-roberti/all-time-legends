@@ -98,6 +98,20 @@ else {
   }
 }
 
+const gullitSource = almanac.people.get('gullit-1962')
+if (!gullitSource) console.log('SKIP gullit-1962 appearance: no such person')
+else {
+  const fields: Record<string, string> = { skinTone: 'dark', hairColour: 'black', beardColour: 'black' }
+  let gullit: Doc | undefined
+  for (const [field, value] of Object.entries(fields)) {
+    if (gullitSource.appearance?.[field] === value) { console.log(`SKIP gullit-1962 appearance.${field}: already ${JSON.stringify(value)}`); continue }
+    gullit ??= edit('gullit-1962')!
+    gullit.appearance ??= {}
+    gullit.appearance[field] = value
+    console.log(`${label} gullit-1962 appearance.${field}: ${JSON.stringify(value)}`)
+  }
+}
+
 const changes: Change[] = [...changed].map(([id, doc]) => ({ kind: 'person', id, doc }))
 console.log(`${changes.length} people to change.`)
 if (!apply) {
