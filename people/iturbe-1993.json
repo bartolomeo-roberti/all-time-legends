@@ -13,62 +13,63 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "LFW",
+    "mainPosition": "RFW",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "LFW", "level": 3 }
     ],
     "foot": "left",
-    "stature": 213,
+    "stature": 156,
     "primeYear": 2019,
     "mainClub": "club-tijuana-2007",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 213,
-        "finishing": 137,
-        "longShots": 175,
-        "shortPassing": 194,
-        "longPassing": 175,
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 156,
         "heading": 118,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
-        "balance": 213,
-        "strength": 194,
-        "stamina": 213,
-        "elevation": 156,
-        "reactions": 213,
-        "flexibility": 194,
-        "robustness": 194
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 232,
-        "leadership": 194,
-        "flair": 194,
-        "determination": 213,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 194
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 194,
+        "positioning": 175,
+        "marking": 99,
         "offTheBall": 194,
-        "anticipation": 194,
-        "vision": 194,
-        "decisions": 194,
-        "communication": 194,
-        "gameReading": 194,
-        "tacticalDiscipline": 175,
-        "gameManagement": 194
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,16 +84,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 194,
-        "versatility": 213,
-        "adaptability": 194,
-        "injuryResistance": 194,
-        "sportsmanship": 194,
-        "roleLearning": 194,
-        "consistency": 175,
-        "ambition": 213,
-        "bigGameTemperament": 194
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Attacking midfielder known for dribbling and creative playmaking; Iturbe (1993, CMF, 62).",

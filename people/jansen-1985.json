@@ -12,65 +12,64 @@
     "features": "A tall and solid defender, he stands with a strong, upright posture. His gait is steady and purposeful, conveying reliability."
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "CFW",
+    "role": "defender",
+    "mainPosition": "LDF",
     "otherPositions": [
       { "position": "RDF", "level": 2 },
-      { "position": "CDM", "level": 1 },
-      { "position": "LDF", "level": 3 }
+      { "position": "CDM", "level": 1 }
     ],
     "foot": "left",
-    "stature": 213,
+    "stature": 194,
     "primeYear": 2011,
     "mainClub": "hamburger-sv-1887",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 156,
         "dribbling": 137,
         "finishing": 99,
-        "longShots": 99,
-        "shortPassing": 194,
+        "longShots": 118,
+        "shortPassing": 175,
         "longPassing": 194,
         "crossing": 156,
         "heading": 213,
-        "tackling": 213,
-        "sliding": 194
+        "tackling": 232,
+        "sliding": 213
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 194,
-        "balance": 194,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
         "strength": 213,
         "stamina": 194,
-        "elevation": 213,
-        "reactions": 213,
-        "flexibility": 175,
-        "robustness": 156
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
       },
       "mental": {
-        "composure": 213,
+        "composure": 175,
         "workRate": 213,
-        "leadership": 213,
-        "flair": 137,
-        "determination": 213,
-        "aggression": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
         "bravery": 213,
-        "stability": 213,
-        "concentration": 232,
-        "thinkingSpeed": 213
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 232,
+        "positioning": 213,
         "marking": 232,
         "offTheBall": 137,
-        "anticipation": 232,
-        "vision": 175,
-        "decisions": 213,
-        "communication": 213,
-        "gameReading": 232,
-        "tacticalDiscipline": 232,
-        "gameManagement": 213
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -85,16 +84,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 213,
+        "naturalFitness": 194,
+        "professionalism": 175,
         "versatility": 156,
-        "adaptability": 194,
-        "injuryResistance": 137,
-        "sportsmanship": 213,
-        "roleLearning": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 194,
-        "ambition": 213,
-        "bigGameTemperament": 213
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "A commanding centre-back with strong defensive instincts and aerial prowess, he is a reliable presence at the heart of defense.",

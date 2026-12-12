@@ -13,62 +13,63 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CAM",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CFW", "level": 3 },
+      { "position": "CMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 213,
+    "stature": 175,
     "primeYear": 2010,
     "mainClub": "godoy-cruz-antonio-tomba-1921",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 194,
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 175,
         "longShots": 175,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
-        "heading": 194,
-        "tackling": 118,
-        "sliding": 99
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
-        "agility": 175,
-        "balance": 175,
-        "strength": 194,
-        "stamina": 175,
-        "elevation": 175,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 175
+        "agility": 194,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
-        "composure": 175,
+        "composure": 194,
         "workRate": 194,
         "leadership": 156,
-        "flair": 156,
-        "determination": 175,
-        "aggression": 175,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 156,
         "bravery": 175,
-        "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 194,
-        "marking": 118,
-        "offTheBall": 175,
-        "anticipation": 175,
-        "vision": 156,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,14 +84,14 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 156,
+        "versatility": 175,
         "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 175,
-        "consistency": 175,
+        "consistency": 194,
         "ambition": 175,
         "bigGameTemperament": 175
       }

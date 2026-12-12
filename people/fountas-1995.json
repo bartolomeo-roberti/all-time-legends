@@ -11,62 +11,63 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "LFW",
+    "mainPosition": "RFW",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "LFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2020,
     "mainClub": "rapid-wien-1899",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 118,
-        "longShots": 137,
-        "shortPassing": 194,
-        "longPassing": 175,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 137,
-        "heading": 156,
-        "tackling": 194,
-        "sliding": 175
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 156,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
         "balance": 175,
-        "strength": 194,
-        "stamina": 213,
+        "strength": 156,
+        "stamina": 175,
         "elevation": 156,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 194
+        "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 232,
-        "leadership": 156,
-        "flair": 118,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 175,
-        "concentration": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 194,
-        "offTheBall": 156,
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
-        "decisions": 194,
-        "communication": 175,
-        "gameReading": 194,
-        "tacticalDiscipline": 213,
-        "gameManagement": 175
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -81,16 +82,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
-        "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 194,
-        "roleLearning": 175,
-        "consistency": 175,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "CMF known for his vision and passing range in the 2010s Greek football; a midfield playmaker with a knack for assists.",

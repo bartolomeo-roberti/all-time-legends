@@ -5,58 +5,61 @@
   "appearance": { "height": 177, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1998,
     "mainClub": "acf-fiorentina-1926",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 118,
-        "longShots": 137,
-        "shortPassing": 194,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
         "longPassing": 156,
         "crossing": 118,
-        "heading": 99,
-        "tackling": 156,
-        "sliding": 137
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 137,
         "acceleration": 137,
-        "agility": 156,
+        "agility": 137,
         "balance": 156,
-        "strength": 156,
+        "strength": 175,
         "stamina": 175,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
-        "leadership": 137,
+        "workRate": 194,
+        "leadership": 156,
         "flair": 118,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 156,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
+        "positioning": 175,
+        "marking": 175,
         "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 175,
+        "anticipation": 175,
+        "vision": 156,
         "decisions": 175,
         "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -73,15 +76,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
+        "roleLearning": 175,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Central midfielder known for his work rate and tactical discipline; a reliable presence in Italy's midfield during the late 1990s.",

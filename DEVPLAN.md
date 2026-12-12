@@ -70,3 +70,12 @@ Asked by the user on 2026-12-12 ("tutte e tre"). The user sees the list of chang
 - [x] The 202 name proposals left out: decided, the surname alone is how these players are called, so no change
 - [x] The 3,475 club and 1,742 nationality findings: one Sonar + Haiku question each; 2,056 club and 199 nationality differences, of which 545 club and 101 nationality changes kept because the almanac's own appearances and caps agree (club: at least 1.5 times and 20 more appearances; nationality: at least 1.5 times the caps and 3); 497 failed that test, 1,009 name a club the almanac lacks
 - [x] List shown to the user, approved changes written (and Gullit's look: dark skin, black hair and moustache), build, validate, commit, push
+
+## ✅ M-OPEN-3 — the rest of the club, nationality and position proposals
+
+Asked by the user on 2026-12-12 ("autovaluta tutte le altre proposte", approved with "ok tutto"). Judged by the rules in the changes lists under `scripts/out/open/`. A player who plays in two lines must be rated for the position he is given, so every player whose main position changes is rated again.
+
+- [x] 397 main clubs and 19 nationalities written with `apply-fixes.ts`
+- [x] `scripts/apply-role-fixes.ts`: 86 main positions (41 change of line, 45 same line) and the wide-midfield slot of 241 attacking full-backs
+- [x] The 86 players whose main position changed rated again with `rate-player.ts`
+- [x] Build, validate, commit, push, release v0.5

@@ -5,62 +5,63 @@
   "appearance": { "height": 191, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "LMF",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CFW", "level": 3 },
+      { "position": "CMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 137,
+    "stature": 194,
     "primeYear": 1935,
     "mainClub": "sk-jugoslavija-1913",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 175,
-        "finishing": 213,
+        "finishing": 137,
         "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 99,
-        "heading": 175,
-        "tackling": 80,
-        "sliding": 61
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 194,
+        "pace": 175,
         "acceleration": 175,
-        "agility": 194,
+        "agility": 175,
         "balance": 175,
         "strength": 156,
-        "stamina": 137,
+        "stamina": 175,
         "elevation": 156,
         "reactions": 175,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 175,
         "workRate": 194,
-        "leadership": 137,
-        "flair": 175,
+        "leadership": 175,
+        "flair": 194,
         "determination": 194,
         "aggression": 156,
         "bravery": 175,
-        "stability": 156,
+        "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 80,
-        "offTheBall": 213,
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 175,
         "anticipation": 175,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "vision": 213,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -75,15 +76,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 175,
-        "ambition": 156,
+        "ambition": 194,
         "bigGameTemperament": 175
       }
     },

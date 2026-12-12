@@ -11,62 +11,63 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "RMF",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CFW", "level": 3 },
+      { "position": "CMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 194,
+    "stature": 156,
     "primeYear": 1999,
     "mainClub": "c-d-guadalajara-1906",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 232,
-        "longShots": 175,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
-        "heading": 194,
-        "tackling": 80,
-        "sliding": 61
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 213,
+        "pace": 194,
         "acceleration": 194,
         "agility": 194,
         "balance": 175,
         "strength": 156,
         "stamina": 175,
-        "elevation": 156,
-        "reactions": 194,
-        "flexibility": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 175,
         "robustness": 156
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 194,
-        "leadership": 137,
-        "flair": 194,
+        "leadership": 156,
+        "flair": 175,
         "determination": 175,
         "aggression": 156,
-        "bravery": 137,
+        "bravery": 156,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 80,
-        "offTheBall": 213,
-        "anticipation": 194,
-        "vision": 156,
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 175,
         "decisions": 175,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -82,15 +83,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 175,
-        "roleLearning": 156,
-        "consistency": 175,
+        "roleLearning": 175,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "CFW known for technical skill and vision in the late 1990s; a creative second striker.",

@@ -11,62 +11,63 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CAM",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CFW", "level": 3 },
+      { "position": "CMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2017,
     "mainClub": "fenerbahce-istanbul-1907",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 194,
         "dribbling": 194,
-        "finishing": 175,
-        "longShots": 156,
-        "shortPassing": 175,
-        "longPassing": 156,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 156,
-        "heading": 156,
-        "tackling": 99,
-        "sliding": 80
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 194,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
         "balance": 175,
-        "strength": 156,
+        "strength": 137,
         "stamina": 175,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 156,
+        "flair": 194,
         "determination": 175,
-        "aggression": 156,
-        "bravery": 156,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 99,
+        "marking": 118,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
-        "decisions": 175,
-        "communication": 137,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -82,15 +83,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "2010s center-forward known for creativity; playmaker with flair and vision.",

@@ -10,8 +10,8 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "RFW",
+    "role": "midfielder",
+    "mainPosition": "RMF",
     "otherPositions": [
       { "position": "CMF", "level": 3 }
     ],
@@ -21,22 +21,22 @@
     "mainClub": "paok-fc-1926",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
+        "ballControl": 156,
+        "dribbling": 175,
         "finishing": 137,
-        "longShots": 156,
+        "longShots": 137,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 156,
-        "heading": 137,
-        "tackling": 156,
-        "sliding": 137
+        "crossing": 175,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 175,
-        "balance": 156,
+        "balance": 175,
         "strength": 137,
         "stamina": 175,
         "elevation": 137,
@@ -47,18 +47,18 @@
       "mental": {
         "composure": 156,
         "workRate": 194,
-        "leadership": 137,
+        "leadership": 118,
         "flair": 156,
         "determination": 156,
         "aggression": 137,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
+        "positioning": 175,
+        "marking": 118,
         "offTheBall": 175,
         "anticipation": 156,
         "vision": 156,
@@ -81,16 +81,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "Versatile 2000s midfielder known for box-to-box energy and goal contributions; a modern Greek midfield engine.",
