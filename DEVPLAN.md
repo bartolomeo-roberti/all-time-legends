@@ -87,3 +87,10 @@ Asked by the user on 2026-12-12 (Wenger shown with game reading 3.5, "rivedi tut
 - [x] 262 coaches checked; the model changed 214 mostly upward, so only the 24 coaches whose stored value was -2 were corrected (26 values), Menotti kept; Kolarov given CDF level 3 and LMF level 3
 - [x] Changes listed for the user
 - [x] Approved changes written, build, validate, commit, push, release v0.5.1
+
+## ✅ M-FIX-1 — Sérgio Conceição's other positions
+
+Asked by the user on 2026-12-12 and approved after the list was shown. Sonar and Haiku: 134 appearances as right winger, 75 as right midfielder, others under 20 together.
+
+- [x] `sergio-conceicao-1974`: LFW 4→1, RMF 4→3, RAM 3→1, LAM removed; main position and role unchanged
+- [x] Build, validate, commit, push, release v0.5.2
