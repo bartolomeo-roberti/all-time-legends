@@ -79,3 +79,11 @@ Asked by the user on 2026-12-12 ("autovaluta tutte le altre proposte", approved 
 - [x] `scripts/apply-role-fixes.ts`: 86 main positions (41 change of line, 45 same line) and the wide-midfield slot of 241 attacking full-backs
 - [x] The 86 players whose main position changed rated again with `rate-player.ts`
 - [x] Build, validate, commit, push, release v0.5
+
+## ✅ M-COACH-1 — coach characteristics checked
+
+Asked by the user on 2026-12-12 (Wenger shown with game reading 3.5, "rivedi tutti"). Every coach that holds discipline, reading, developing or motivating is checked with Sonar evidence and a Haiku judgement; the user sees the changes before any write. Released as 0.5.1 (a sub-version, not 0.6).
+
+- [x] 262 coaches checked; the model changed 214 mostly upward, so only the 24 coaches whose stored value was -2 were corrected (26 values), Menotti kept; Kolarov given CDF level 3 and LMF level 3
+- [x] Changes listed for the user
+- [x] Approved changes written, build, validate, commit, push, release v0.5.1
