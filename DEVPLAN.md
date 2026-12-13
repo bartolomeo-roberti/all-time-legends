@@ -143,3 +143,10 @@ Bring right-back, left-back, defensive-midfield and attacking-midfield flank sha
 - [x] RAM, LAM, RDM added at level 3 from the existing evidence (270, 79, 243 players, main positions on the same flank first)
 - [x] Sonar pass on 2,500 centre-backs and defensive midfielders: did they play full-back or the flank of a defensive midfield; written at level 3 where the evidence says so
 - [x] Build, validate, commit, push, release v0.5.7. Full-backs written from 2,446 answers: 446 slots (220 RDF, 226 LDF); RDF reaches 11.0% against 14.4% in CM because the sources support no more right-backs
+
+## ✅ M-ROLE-4
+
+Winger slots above CM 01/02 (RFW 10.5%, LFW 9.7% against 7.6% and 5.0%). Main wingers are 4.8% and 4.9%, in line with Serie A; the excess is 582 strikers with a winger slot at level 3. Release v0.5.8.
+
+- [x] Sonar pass on the 845 players with a winger slot at level 3 or 4 who are not main wingers: how often did they start wide
+- [x] Slots the evidence does not support lowered to level 2 (kept as an alternative, not removed); build, validate, commit, push, release v0.5.8. 713 winger slots in 437 people lowered; RFW 6.8% and LFW 6.7% against 7.6% and 5.0% in CM
