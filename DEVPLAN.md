@@ -94,3 +94,11 @@ Asked by the user on 2026-12-12 and approved after the list was shown. Sonar and
 
 - [x] `sergio-conceicao-1974`: LFW 4→1, RMF 4→3, RAM 3→1, LAM removed; main position and role unchanged
 - [x] Build, validate, commit, push, release v0.5.2
+
+## ✅ M-CAREER-1 — league appearances and goals for the empty seasons
+
+Asked by the user on 2026-12-13 (Živković shows seasons with no appearances or goals): fill all of them, most important players first (stature, high to low). 54,412 seasons of 5,697 players have no `apps`. Sonar finds the season tables, Haiku reads only the rows asked for, a value is kept only when the source gives it for that club and season. The user sees the result before it is written. Released as 0.5.3.
+
+- [x] Queue of 5,697 players answered with `scripts/review.ts`; 21,242 of 54,412 seasons found, zero-appearance rows, more than 70 apps and goals above appearances dropped
+- [x] Result checked and shown to the user (counts, a sample, the rows left empty)
+- [x] Approved values written with `scripts/apply-career.ts`, build, validate, commit, push, release v0.5.3
