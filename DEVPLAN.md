@@ -135,3 +135,11 @@ Method: the Serie A comparison uses Transfermarkt's main-position labels, so the
 - [x] Main positions written from the Transfermarkt, era and wing-back passes (633 players, CMF to CAM/CFW excluded; Candreva RAM and Serginho LDF with LMF 4 on the user's word) and the players rated again
 - [x] Alternatives pass: the proportions of the CM 01/02 database (user's counts, 5,735 pages: RDF 14.4%, LDF 10.0%, RDM 4.9%, LDM 3.6%, RM 9.7%, LM 5.8%, RAM 6.3%, LAM 4.8%, RFW 7.6%, LFW 5.0%) against the share of players who can play each position at level 3 or 4 (7.9, 5.7, 1.8, 1.8, 3.6, 3.6, 3.6, 4.0, 10.3, 9.4): positions players actually played are added at level 3 from Sonar evidence
 - [x] Build, validate, commit, push, release v0.5.6. Alternatives written for the six slots below CM (RMF, LMF, RDF, LDF, RDM, LDM; LMF and RDM only for players already on that side), not for the four above it (RAM, LAM, RFW, LFW): 1,427 slots at level 3
+
+## ✅ M-ROLE-3
+
+Bring right-back, left-back, defensive-midfield and attacking-midfield flank shares towards CM 01/02 (RDF 14.4%, LDF 10.0%, RDM 4.9%, RAM 6.3%, LAM 4.8%). Release v0.5.7.
+
+- [x] RAM, LAM, RDM added at level 3 from the existing evidence (270, 79, 243 players, main positions on the same flank first)
+- [x] Sonar pass on 2,500 centre-backs and defensive midfielders: did they play full-back or the flank of a defensive midfield; written at level 3 where the evidence says so
+- [x] Build, validate, commit, push, release v0.5.7. Full-backs written from 2,446 answers: 446 slots (220 RDF, 226 LDF); RDF reaches 11.0% against 14.4% in CM because the sources support no more right-backs
