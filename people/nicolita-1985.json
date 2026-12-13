@@ -4,10 +4,11 @@
   "nationality": "ROU",
   "appearance": { "height": 177, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RAM",
+    "role": "forward",
+    "mainPosition": "RFW",
     "otherPositions": [
-      { "position": "RFW", "level": 3 }
+      { "position": "RAM", "level": 3 },
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -15,52 +16,52 @@
     "mainClub": "fcsb-1947",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 137,
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 175,
         "longShots": 156,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
         "heading": 137,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 175,
         "balance": 156,
-        "strength": 156,
-        "stamina": 175,
+        "strength": 137,
+        "stamina": 156,
         "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
         "workRate": 175,
-        "leadership": 137,
+        "leadership": 118,
         "flair": 156,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 118,
+        "positioning": 156,
+        "marking": 80,
         "offTheBall": 175,
         "anticipation": 156,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -75,16 +76,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "Pacey CFW known for direct wing play; cuts inside to shoot or cross (2000s-10s).",

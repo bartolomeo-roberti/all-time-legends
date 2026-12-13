@@ -12,13 +12,13 @@
     "features": "Possesses a strong, athletic build, often appearing ready for action. He has a determined posture and a no-nonsense stride."
   },
   "player": {
-    "role": "defender",
-    "mainPosition": "RDF",
+    "role": "midfielder",
+    "mainPosition": "RMF",
     "otherPositions": [
       { "position": "RDM", "level": 2 },
       { "position": "LDM", "level": 2 },
       { "position": "CDM", "level": 2 },
-      { "position": "RMF", "level": 4 }
+      { "position": "RDF", "level": 3 }
     ],
     "foot": "right",
     "stature": 194,
@@ -26,52 +26,52 @@
     "mainClub": "ssc-napoli-1926",
     "attributes": {
       "technical": {
-        "ballControl": 213,
+        "ballControl": 194,
         "dribbling": 194,
-        "finishing": 175,
-        "longShots": 194,
-        "shortPassing": 232,
-        "longPassing": 232,
-        "crossing": 250,
-        "heading": 213,
-        "tackling": 194,
-        "sliding": 194
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 250,
-        "acceleration": 250,
-        "agility": 232,
-        "balance": 232,
-        "strength": 213,
-        "stamina": 250,
-        "elevation": 213,
-        "reactions": 232,
-        "flexibility": 194,
-        "robustness": 232
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
-        "composure": 213,
-        "workRate": 250,
-        "leadership": 194,
-        "flair": 194,
-        "determination": 232,
-        "aggression": 194,
-        "bravery": 213,
-        "stability": 213,
-        "concentration": 213,
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
         "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 232,
-        "marking": 175,
-        "offTheBall": 232,
-        "anticipation": 213,
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 194,
         "vision": 194,
         "decisions": 194,
         "communication": 175,
         "gameReading": 194,
-        "tacticalDiscipline": 213,
-        "gameManagement": 194
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -86,16 +86,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 232,
-        "professionalism": 213,
-        "versatility": 232,
-        "adaptability": 213,
-        "injuryResistance": 213,
-        "sportsmanship": 213,
-        "roleLearning": 194,
-        "consistency": 232,
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
         "ambition": 194,
-        "bigGameTemperament": 194
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "A pacy wing-back known for energetic forward runs and accurate crossing. Strong in the tackle, he reads the game well but can be caught out of position.",

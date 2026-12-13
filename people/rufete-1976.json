@@ -11,9 +11,12 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2005,
     "mainClub": "valencia-1919",
     "attributes": {
@@ -22,40 +25,40 @@
         "dribbling": 156,
         "finishing": 118,
         "longShots": 137,
-        "shortPassing": 175,
+        "shortPassing": 156,
         "longPassing": 137,
         "crossing": 156,
-        "heading": 99,
-        "tackling": 118,
-        "sliding": 99
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 175,
-        "acceleration": 194,
-        "agility": 175,
+        "acceleration": 175,
+        "agility": 156,
         "balance": 156,
-        "strength": 118,
+        "strength": 137,
         "stamina": 175,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 175,
-        "leadership": 118,
+        "leadership": 137,
         "flair": 137,
         "determination": 156,
         "aggression": 137,
         "bravery": 137,
-        "stability": 137,
+        "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 118,
+        "marking": 137,
         "offTheBall": 156,
         "anticipation": 156,
         "vision": 156,
@@ -82,11 +85,11 @@
         "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 156
       }
     },

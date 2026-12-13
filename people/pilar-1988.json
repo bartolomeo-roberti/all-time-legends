@@ -13,11 +13,11 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LAM",
+    "mainPosition": "LMF",
     "otherPositions": [
       { "position": "RFW", "level": 2 },
       { "position": "LFW", "level": 3 },
-      { "position": "LMF", "level": 3 }
+      { "position": "LAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 137,
@@ -25,25 +25,25 @@
     "mainClub": "fc-hradec-kralove-1905",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 137,
-        "longShots": 137,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 137,
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 156,
         "heading": 99,
-        "tackling": 99,
-        "sliding": 80
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 137,
         "strength": 118,
         "stamina": 137,
-        "elevation": 99,
+        "elevation": 118,
         "reactions": 137,
         "flexibility": 118,
         "robustness": 118
@@ -57,12 +57,12 @@
         "aggression": 118,
         "bravery": 118,
         "stability": 118,
-        "concentration": 137,
+        "concentration": 118,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
-        "marking": 99,
+        "marking": 118,
         "offTheBall": 137,
         "anticipation": 137,
         "vision": 137,
@@ -87,13 +87,13 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
+        "versatility": 118,
+        "adaptability": 118,
         "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 118,
         "consistency": 137,
-        "ambition": 118,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },

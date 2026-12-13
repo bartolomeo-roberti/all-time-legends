@@ -11,10 +11,10 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LAM",
+    "mainPosition": "LMF",
     "otherPositions": [
       { "position": "CMF", "level": 3 },
-      { "position": "LMF", "level": 3 }
+      { "position": "LAM", "level": 3 }
     ],
     "foot": "left",
     "stature": 194,
@@ -28,10 +28,10 @@
         "longShots": 232,
         "shortPassing": 213,
         "longPassing": 232,
-        "crossing": 194,
+        "crossing": 213,
         "heading": 137,
-        "tackling": 99,
-        "sliding": 80
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
         "pace": 156,
@@ -59,7 +59,7 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 99,
+        "marking": 118,
         "offTheBall": 194,
         "anticipation": 194,
         "vision": 213,
@@ -91,7 +91,7 @@
         "roleLearning": 175,
         "consistency": 194,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 194
       }
     },
     "playingStyle": "CMF known for long-range strikes and left-footed brilliance; peak at Mallorca in 2009–10.",

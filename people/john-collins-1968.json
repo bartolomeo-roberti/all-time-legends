@@ -11,20 +11,23 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 1995,
     "mainClub": "celtic-1887",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 137,
+        "dribbling": 175,
+        "finishing": 156,
         "longShots": 175,
         "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 194,
+        "crossing": 175,
         "heading": 137,
         "tackling": 156,
         "sliding": 137
@@ -35,20 +38,20 @@
         "agility": 175,
         "balance": 175,
         "strength": 156,
-        "stamina": 213,
-        "elevation": 156,
+        "stamina": 194,
+        "elevation": 137,
         "reactions": 175,
         "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 232,
-        "leadership": 175,
+        "workRate": 194,
+        "leadership": 156,
         "flair": 156,
-        "determination": 194,
+        "determination": 175,
         "aggression": 156,
-        "bravery": 175,
+        "bravery": 156,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 175
@@ -59,11 +62,11 @@
         "offTheBall": 175,
         "anticipation": 175,
         "vision": 175,
-        "decisions": 194,
-        "communication": 175,
+        "decisions": 175,
+        "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,16 +81,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
-        "versatility": 194,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
         "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 175,
-        "consistency": 194,
+        "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Central midfielder known for precise passing in the mid-1990s; creative force for Celtic and Monaco.",

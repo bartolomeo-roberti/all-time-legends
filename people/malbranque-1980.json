@@ -11,59 +11,63 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 2006,
     "mainClub": "fulham-1879",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
+        "ballControl": 194,
+        "dribbling": 194,
         "finishing": 137,
         "longShots": 156,
         "shortPassing": 194,
         "longPassing": 156,
-        "crossing": 156,
-        "heading": 99,
-        "tackling": 137,
-        "sliding": 118
+        "crossing": 175,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 175,
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
         "balance": 175,
-        "strength": 118,
-        "stamina": 175,
+        "strength": 137,
+        "stamina": 194,
         "elevation": 118,
         "reactions": 175,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 194,
-        "leadership": 118,
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 137,
         "flair": 175,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 156,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 118,
-        "offTheBall": 175,
+        "offTheBall": 194,
         "anticipation": 175,
         "vision": 175,
         "decisions": 175,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -78,16 +82,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 194,
+        "professionalism": 175,
         "versatility": 175,
-        "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "CMF known for creative dribbling and work rate; standout in France during the mid-2000s.",

@@ -19,12 +19,12 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "CAM",
     "otherPositions": [
-      { "position": "CAM", "level": 3 },
       { "position": "RFW", "level": 2 },
       { "position": "LFW", "level": 2 },
-      { "position": "CFW", "level": 3 }
+      { "position": "CFW", "level": 3 },
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 213,
@@ -32,22 +32,22 @@
     "mainClub": "bayern-munich-1900",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 175,
+        "ballControl": 213,
+        "dribbling": 194,
         "finishing": 213,
         "longShots": 194,
         "shortPassing": 213,
         "longPassing": 194,
         "crossing": 175,
         "heading": 194,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 175,
-        "balance": 175,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
         "strength": 175,
         "stamina": 213,
         "elevation": 175,
@@ -65,19 +65,19 @@
         "bravery": 194,
         "stability": 194,
         "concentration": 213,
-        "thinkingSpeed": 232
+        "thinkingSpeed": 213
       },
       "tactical": {
         "positioning": 232,
-        "marking": 137,
+        "marking": 156,
         "offTheBall": 232,
         "anticipation": 232,
         "vision": 213,
-        "decisions": 232,
+        "decisions": 213,
         "communication": 194,
         "gameReading": 232,
         "tacticalDiscipline": 213,
-        "gameManagement": 213
+        "gameManagement": 194
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -96,12 +96,12 @@
         "professionalism": 213,
         "versatility": 194,
         "adaptability": 213,
-        "injuryResistance": 194,
-        "sportsmanship": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
         "roleLearning": 213,
         "consistency": 213,
         "ambition": 213,
-        "bigGameTemperament": 213
+        "bigGameTemperament": 232
       }
     },
     "playingStyle": "The archetypal Raumdeuter — space interpreter. Müller's genius lies entirely in positional intelligence, anticipation, and timing of runs into exploited gaps rather than conventional technical brilliance. Relentless work rate, clinical poaching, and exceptional big-game delivery ",

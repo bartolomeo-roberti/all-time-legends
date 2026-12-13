@@ -13,14 +13,14 @@
     "features": "He possessed a wiry frame that allowed for quick bursts of speed. His intense gaze was often noted on the pitch."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RAM",
+    "role": "forward",
+    "mainPosition": "RFW",
     "otherPositions": [
       { "position": "LAM", "level": 2 },
       { "position": "LFW", "level": 3 },
       { "position": "CFW", "level": 3 },
-      { "position": "RFW", "level": 3 },
-      { "position": "RMF", "level": 3 }
+      { "position": "RMF", "level": 3 },
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -28,20 +28,20 @@
     "mainClub": "vfl-wolfsburg-1945",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 156,
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 175,
         "longShots": 156,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 175,
         "heading": 137,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 175,
         "balance": 175,
         "strength": 156,
@@ -55,17 +55,17 @@
         "composure": 156,
         "workRate": 175,
         "leadership": 137,
-        "flair": 156,
+        "flair": 175,
         "determination": 175,
         "aggression": 156,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 118,
+        "marking": 80,
         "offTheBall": 175,
         "anticipation": 156,
         "vision": 156,
@@ -91,12 +91,12 @@
         "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 156,
-        "adaptability": 156,
+        "adaptability": 175,
         "injuryResistance": 156,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 156,
+        "ambition": 175,
         "bigGameTemperament": 156
       }
     },

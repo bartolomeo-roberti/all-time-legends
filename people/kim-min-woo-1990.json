@@ -5,10 +5,11 @@
   "appearance": { "height": 172, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LMF",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "CFW", "level": 3 },
-      { "position": "CAM", "level": 3 }
+      { "position": "LMF", "level": 3 },
+      { "position": "LDF", "level": 3 }
     ],
     "foot": "left",
     "stature": 156,
@@ -18,49 +19,49 @@
       "technical": {
         "ballControl": 156,
         "dribbling": 156,
-        "finishing": 99,
-        "longShots": 118,
+        "finishing": 137,
+        "longShots": 137,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 156,
-        "heading": 99,
-        "tackling": 137,
-        "sliding": 118
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 156,
-        "balance": 156,
-        "strength": 137,
-        "stamina": 175,
-        "elevation": 118,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
         "reactions": 137,
-        "flexibility": 137,
-        "robustness": 137
+        "flexibility": 118,
+        "robustness": 99
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 137,
         "leadership": 118,
-        "flair": 118,
+        "flair": 137,
         "determination": 137,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 118,
+        "concentration": 118,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
-        "marking": 118,
+        "marking": 99,
         "offTheBall": 137,
         "anticipation": 137,
         "vision": 137,
         "decisions": 137,
         "communication": 118,
         "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -76,7 +77,7 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
@@ -85,7 +86,7 @@
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "Versatile forward known for his work rate and link-up play; adapts well to pressing systems.",

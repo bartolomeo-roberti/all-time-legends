@@ -10,12 +10,12 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LAM",
+    "role": "forward",
+    "mainPosition": "LFW",
     "otherPositions": [
       { "position": "CMF", "level": 3 },
-      { "position": "LFW", "level": 3 },
-      { "position": "LMF", "level": 3 }
+      { "position": "LMF", "level": 3 },
+      { "position": "LAM", "level": 3 }
     ],
     "foot": "left",
     "stature": 175,
@@ -24,19 +24,19 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 156,
+        "dribbling": 194,
+        "finishing": 175,
         "longShots": 156,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 175,
         "heading": 137,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 175,
         "balance": 175,
         "strength": 156,
@@ -47,7 +47,7 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 194,
         "leadership": 137,
         "flair": 175,
@@ -60,15 +60,15 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 118,
-        "offTheBall": 175,
+        "marking": 99,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
+        "vision": 156,
         "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -85,8 +85,8 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 175,
         "roleLearning": 175,

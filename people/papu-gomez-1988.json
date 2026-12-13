@@ -13,14 +13,14 @@
     "features": "Gómez is notably short and compact, with a low center of gravity that aids his agility. He possesses a lively, almost impish demeanor, often seen with a smile."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LAM",
+    "role": "forward",
+    "mainPosition": "LFW",
     "otherPositions": [
       { "position": "RAM", "level": 3 },
       { "position": "RMF", "level": 2 },
       { "position": "LMF", "level": 2 },
       { "position": "CAM", "level": 3 },
-      { "position": "LFW", "level": 3 }
+      { "position": "LAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 213,
@@ -31,9 +31,9 @@
         "ballControl": 232,
         "dribbling": 232,
         "finishing": 194,
-        "longShots": 194,
+        "longShots": 175,
         "shortPassing": 213,
-        "longPassing": 194,
+        "longPassing": 175,
         "crossing": 194,
         "heading": 137,
         "tackling": 99,
@@ -46,34 +46,34 @@
         "balance": 213,
         "strength": 156,
         "stamina": 194,
-        "elevation": 156,
-        "reactions": 213,
-        "flexibility": 194,
-        "robustness": 175
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
-        "composure": 213,
+        "composure": 194,
         "workRate": 213,
         "leadership": 175,
         "flair": 232,
         "determination": 194,
-        "aggression": 175,
-        "bravery": 156,
+        "aggression": 156,
+        "bravery": 137,
         "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 213
+        "concentration": 175,
+        "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 194,
         "marking": 99,
         "offTheBall": 213,
-        "anticipation": 213,
-        "vision": 232,
-        "decisions": 213,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 194,
         "communication": 175,
-        "gameReading": 213,
-        "tacticalDiscipline": 194,
-        "gameManagement": 194
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -89,12 +89,12 @@
       },
       "intangibles": {
         "naturalFitness": 194,
-        "professionalism": 194,
+        "professionalism": 175,
         "versatility": 175,
-        "adaptability": 194,
+        "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 175,
-        "roleLearning": 194,
+        "roleLearning": 175,
         "consistency": 194,
         "ambition": 194,
         "bigGameTemperament": 194

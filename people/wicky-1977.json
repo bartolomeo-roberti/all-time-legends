@@ -12,6 +12,10 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "LDM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 194,
     "primeYear": 2003,

@@ -18,12 +18,12 @@
     "features": "Insigne is diminutive in stature but incredibly dynamic, with a quick, darting movement. He has a very expressive face and often displays a passionate, energetic presence on the pitch."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LAM",
+    "role": "forward",
+    "mainPosition": "LFW",
     "otherPositions": [
       { "position": "CFW", "level": 2 },
       { "position": "LMF", "level": 2 },
-      { "position": "LFW", "level": 3 }
+      { "position": "LAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 213,
@@ -39,43 +39,43 @@
         "longPassing": 175,
         "crossing": 194,
         "heading": 118,
-        "tackling": 99,
-        "sliding": 80
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
         "pace": 213,
         "acceleration": 232,
         "agility": 232,
         "balance": 213,
-        "strength": 137,
-        "stamina": 194,
-        "elevation": 137,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 118,
         "reactions": 213,
         "flexibility": 194,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 194,
-        "workRate": 213,
+        "workRate": 194,
         "leadership": 175,
-        "flair": 232,
+        "flair": 213,
         "determination": 194,
         "aggression": 156,
         "bravery": 156,
         "stability": 175,
-        "concentration": 194,
+        "concentration": 175,
         "thinkingSpeed": 213
       },
       "tactical": {
         "positioning": 194,
-        "marking": 99,
+        "marking": 80,
         "offTheBall": 213,
         "anticipation": 213,
-        "vision": 213,
-        "decisions": 213,
+        "vision": 194,
+        "decisions": 194,
         "communication": 175,
         "gameReading": 194,
-        "tacticalDiscipline": 194,
+        "tacticalDiscipline": 175,
         "gameManagement": 175
       },
       "goalkeeping": {
@@ -93,12 +93,12 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 194,
-        "versatility": 175,
+        "versatility": 156,
         "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 175,
-        "roleLearning": 194,
-        "consistency": 213,
+        "roleLearning": 175,
+        "consistency": 194,
         "ambition": 194,
         "bigGameTemperament": 194
       }

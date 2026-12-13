@@ -13,11 +13,11 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LMF",
+    "mainPosition": "RMF",
     "otherPositions": [
       { "position": "LFW", "level": 2 },
       { "position": "RFW", "level": 3 },
-      { "position": "RMF", "level": 3 }
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -31,8 +31,8 @@
         "longShots": 156,
         "shortPassing": 175,
         "longPassing": 175,
-        "crossing": 194,
-        "heading": 137,
+        "crossing": 213,
+        "heading": 156,
         "tackling": 156,
         "sliding": 137
       },
@@ -42,10 +42,10 @@
         "agility": 175,
         "balance": 175,
         "strength": 175,
-        "stamina": 194,
+        "stamina": 213,
         "elevation": 156,
         "reactions": 175,
-        "flexibility": 175,
+        "flexibility": 156,
         "robustness": 175
       },
       "mental": {
@@ -53,10 +53,10 @@
         "workRate": 213,
         "leadership": 156,
         "flair": 156,
-        "determination": 194,
+        "determination": 175,
         "aggression": 175,
         "bravery": 175,
-        "stability": 175,
+        "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 175
       },
@@ -67,7 +67,7 @@
         "anticipation": 175,
         "vision": 175,
         "decisions": 175,
-        "communication": 175,
+        "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
         "gameManagement": 156
@@ -85,7 +85,7 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
         "versatility": 175,
         "adaptability": 175,

@@ -12,11 +12,11 @@
     "features": "Carries himself with a relaxed, almost nonchalant air, but his quick footwork betrays his underlying athleticism. He has a thoughtful expression, often looking to create something out of nothing."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RAM",
+    "role": "forward",
+    "mainPosition": "RFW",
     "otherPositions": [
       { "position": "CMF", "level": 3 },
-      { "position": "RFW", "level": 3 }
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "left",
     "stature": 175,
@@ -25,51 +25,51 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 213,
+        "dribbling": 194,
         "finishing": 175,
         "longShots": 156,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 175,
+        "crossing": 156,
         "heading": 118,
         "tackling": 99,
         "sliding": 80
       },
       "physical": {
         "pace": 194,
-        "acceleration": 213,
+        "acceleration": 194,
         "agility": 194,
         "balance": 175,
         "strength": 137,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 137,
         "reactions": 175,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
-        "leadership": 118,
-        "flair": 194,
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 175,
         "determination": 156,
         "aggression": 137,
-        "bravery": 118,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
         "marking": 99,
-        "offTheBall": 194,
+        "offTheBall": 175,
         "anticipation": 175,
         "vision": 175,
         "decisions": 156,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -89,11 +89,11 @@
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Central midfielder known for his technical skill and vision; 2010s, Central Midfielder.",

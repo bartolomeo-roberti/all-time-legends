@@ -10,59 +10,62 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CMF",
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 194,
     "primeYear": 1980,
     "mainClub": "barcelona-1899",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 118,
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 194,
         "longShots": 156,
         "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
+        "longPassing": 137,
+        "crossing": 194,
         "heading": 137,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 61,
+        "sliding": 42
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
-        "balance": 156,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
         "strength": 156,
         "stamina": 175,
         "elevation": 137,
-        "reactions": 156,
-        "flexibility": 137,
+        "reactions": 194,
+        "flexibility": 175,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 194,
+        "composure": 175,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 118,
+        "flair": 194,
         "determination": 175,
         "aggression": 156,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 156,
-        "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 156,
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 175,
         "decisions": 175,
         "communication": 137,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -78,16 +81,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "CMF known for his versatility and work rate in the 1980s; a dynamic midfielder for Spain.",

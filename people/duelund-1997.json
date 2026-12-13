@@ -11,10 +11,11 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LAM",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "RFW", "level": 3 },
-      { "position": "LFW", "level": 3 }
+      { "position": "LFW", "level": 3 },
+      { "position": "LAM", "level": 3 }
     ],
     "foot": "both",
     "stature": 156,
@@ -28,45 +29,45 @@
         "longShots": 156,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 156,
+        "crossing": 137,
         "heading": 118,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 175,
-        "balance": 175,
+        "balance": 156,
         "strength": 137,
-        "stamina": 175,
-        "elevation": 137,
+        "stamina": 156,
+        "elevation": 118,
         "reactions": 156,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 118,
         "flair": 156,
-        "determination": 156,
+        "determination": 137,
         "aggression": 137,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 156,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 118,
+        "marking": 80,
         "offTheBall": 156,
         "anticipation": 156,
-        "vision": 156,
+        "vision": 175,
         "decisions": 156,
-        "communication": 137,
+        "communication": 118,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -83,14 +84,14 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },

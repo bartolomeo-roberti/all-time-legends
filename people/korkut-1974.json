@@ -11,41 +11,45 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RDM", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2000,
     "mainClub": "fenerbahce-istanbul-1907",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 118,
-        "longShots": 137,
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 175,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 137,
+        "crossing": 194,
         "heading": 137,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
-        "agility": 118,
-        "balance": 137,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
         "strength": 156,
         "stamina": 175,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 156,
         "workRate": 194,
         "leadership": 156,
-        "flair": 118,
+        "flair": 156,
         "determination": 175,
         "aggression": 137,
         "bravery": 156,
@@ -55,15 +59,15 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 156,
-        "offTheBall": 156,
-        "anticipation": 175,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 156,
         "vision": 175,
-        "decisions": 175,
-        "communication": 175,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -79,15 +83,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 175,
+        "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "CMF known for his passing range and work rate in the 2000s; a versatile midfielder for Turkey.",

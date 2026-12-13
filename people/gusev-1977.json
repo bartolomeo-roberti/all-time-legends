@@ -11,10 +11,10 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "RMF",
     "otherPositions": [
       { "position": "CMF", "level": 3 },
-      { "position": "RMF", "level": 3 }
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -25,21 +25,21 @@
         "ballControl": 175,
         "dribbling": 175,
         "finishing": 156,
-        "longShots": 156,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 175,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 194,
         "heading": 137,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
         "agility": 175,
-        "balance": 156,
+        "balance": 175,
         "strength": 156,
-        "stamina": 175,
+        "stamina": 194,
         "elevation": 137,
         "reactions": 175,
         "flexibility": 156,
@@ -47,11 +47,11 @@
       },
       "mental": {
         "composure": 175,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
         "flair": 175,
-        "determination": 156,
-        "aggression": 137,
+        "determination": 175,
+        "aggression": 156,
         "bravery": 156,
         "stability": 156,
         "concentration": 175,
@@ -59,11 +59,11 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 118,
-        "offTheBall": 175,
+        "marking": 137,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
-        "decisions": 175,
+        "vision": 194,
+        "decisions": 194,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
@@ -84,14 +84,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 156,
+        "versatility": 175,
         "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 175,
         "roleLearning": 175,
         "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "CMF known for visionary playmaking and set-piece mastery in Russia’s 2003-era creative midfield.",

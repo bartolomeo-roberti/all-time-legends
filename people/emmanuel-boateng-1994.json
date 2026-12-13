@@ -10,12 +10,13 @@
     "skinTone": "very-dark"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "LFW",
+    "role": "midfielder",
+    "mainPosition": "CMF",
     "otherPositions": [
       { "position": "CFW", "level": 3 },
       { "position": "LAM", "level": 3 },
-      { "position": "LMF", "level": 3 }
+      { "position": "LMF", "level": 3 },
+      { "position": "LFW", "level": 3 }
     ],
     "foot": "right",
     "stature": 156,
@@ -23,52 +24,52 @@
     "mainClub": "la-galaxy-1995",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 194,
-        "finishing": 175,
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 137,
         "longShots": 137,
-        "shortPassing": 137,
-        "longPassing": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 137,
-        "heading": 137,
-        "tackling": 80,
-        "sliding": 61
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 194,
-        "balance": 175,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
         "strength": 156,
         "stamina": 175,
-        "elevation": 156,
-        "reactions": 175,
+        "elevation": 137,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
         "workRate": 175,
-        "leadership": 118,
-        "flair": 175,
+        "leadership": 137,
+        "flair": 137,
         "determination": 156,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 80,
-        "offTheBall": 175,
+        "marking": 137,
+        "offTheBall": 156,
         "anticipation": 156,
-        "vision": 137,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -84,15 +85,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "CFW known for his pace and work rate in the modern era; a hardworking forward who presses defenders relentlessly.",

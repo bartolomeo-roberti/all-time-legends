@@ -11,12 +11,14 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LAM",
+    "mainPosition": "CAM",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CFW", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 194,
+    "stature": 175,
     "primeYear": 1995,
     "mainClub": "tottenham-1882",
     "attributes": {
@@ -27,7 +29,7 @@
         "longShots": 175,
         "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 175,
+        "crossing": 156,
         "heading": 137,
         "tackling": 118,
         "sliding": 99
@@ -35,38 +37,38 @@
       "physical": {
         "pace": 175,
         "acceleration": 175,
-        "agility": 194,
+        "agility": 175,
         "balance": 175,
         "strength": 156,
-        "stamina": 194,
-        "elevation": 137,
-        "reactions": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
         "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 194,
+        "workRate": 175,
         "leadership": 156,
         "flair": 194,
-        "determination": 194,
-        "aggression": 137,
+        "determination": 175,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 194
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
         "marking": 118,
-        "offTheBall": 194,
-        "anticipation": 194,
+        "offTheBall": 175,
+        "anticipation": 175,
         "vision": 194,
-        "decisions": 194,
-        "communication": 175,
-        "gameReading": 194,
-        "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -81,16 +83,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 194,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 194
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "Forward known for his technical skill and creativity; a key playmaker in Romania's 1990s attack.",

@@ -13,29 +13,29 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LAM",
+    "mainPosition": "CMF",
     "otherPositions": [
       { "position": "RAM", "level": 3 },
       { "position": "RMF", "level": 4 },
-      { "position": "CMF", "level": 3 },
-      { "position": "LMF", "level": 3 }
+      { "position": "LMF", "level": 3 },
+      { "position": "LAM", "level": 3 }
     ],
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2009,
     "mainClub": "brondby-if-1964",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 156,
         "finishing": 137,
         "longShots": 156,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 156,
         "heading": 118,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 156,
@@ -43,17 +43,17 @@
         "agility": 156,
         "balance": 156,
         "strength": 137,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 156,
+        "flair": 137,
         "determination": 156,
         "aggression": 137,
         "bravery": 137,
@@ -63,15 +63,15 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 118,
+        "marking": 137,
         "offTheBall": 156,
         "anticipation": 156,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 137,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,

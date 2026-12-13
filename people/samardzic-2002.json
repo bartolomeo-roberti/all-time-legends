@@ -13,12 +13,12 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "CDM", "level": 3 },
       { "position": "RDM", "level": 2 },
       { "position": "CMF", "level": 3 },
-      { "position": "CAM", "level": 3 }
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "left",
     "stature": 194,
@@ -26,52 +26,52 @@
     "mainClub": "atalanta-1907",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 213,
         "dribbling": 213,
-        "finishing": 156,
-        "longShots": 175,
-        "shortPassing": 194,
-        "longPassing": 175,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 194,
         "crossing": 156,
         "heading": 118,
         "tackling": 99,
         "sliding": 80
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 213,
-        "agility": 194,
-        "balance": 175,
-        "strength": 137,
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 194,
+        "strength": 156,
         "stamina": 175,
         "elevation": 137,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 137
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
-        "composure": 175,
-        "workRate": 194,
+        "composure": 194,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 194,
+        "flair": 213,
         "determination": 175,
         "aggression": 137,
-        "bravery": 137,
+        "bravery": 156,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "concentration": 175,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 99,
         "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 194,
-        "decisions": 175,
-        "communication": 137,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -87,15 +87,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "A creative CMF with excellent dribbling and flair, capable of unlocking defenses. He possesses a keen eye for goal and good short passing, though his impact can be inconsistent.",

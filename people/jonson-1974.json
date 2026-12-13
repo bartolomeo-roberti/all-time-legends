@@ -11,52 +11,55 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 156,
     "primeYear": 2000,
     "mainClub": "brondby-if-1964",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 118,
-        "longShots": 137,
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 137,
+        "crossing": 175,
         "heading": 118,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
         "balance": 156,
-        "strength": 156,
+        "strength": 137,
         "stamina": 175,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 156
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
         "workRate": 175,
         "leadership": 137,
-        "flair": 118,
+        "flair": 156,
         "determination": 156,
         "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 156,
-        "offTheBall": 137,
+        "marking": 118,
+        "offTheBall": 156,
         "anticipation": 156,
         "vision": 156,
         "decisions": 156,
@@ -79,13 +82,13 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 137,
         "bigGameTemperament": 137
       }

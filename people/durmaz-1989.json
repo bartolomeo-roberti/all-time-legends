@@ -12,15 +12,15 @@
     "features": "He has a compact, powerful build and often carries himself with an air of explosive energy. His quick, darting movements are a hallmark of his attacking style."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LMF",
+    "role": "forward",
+    "mainPosition": "LFW",
     "otherPositions": [
       { "position": "LAM", "level": 3 },
       { "position": "RAM", "level": 3 },
-      { "position": "LFW", "level": 4 },
       { "position": "RFW", "level": 4 },
       { "position": "CFW", "level": 3 },
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "left",
     "stature": 175,
@@ -29,45 +29,45 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 137,
-        "longShots": 156,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 137,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 156,
-        "heading": 118,
-        "tackling": 137,
-        "sliding": 118
+        "crossing": 194,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 175,
-        "balance": 156,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
         "strength": 156,
         "stamina": 175,
         "elevation": 137,
-        "reactions": 156,
+        "reactions": 175,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
-        "leadership": 137,
-        "flair": 156,
-        "determination": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 175,
         "aggression": 137,
-        "bravery": 137,
-        "stability": 156,
+        "bravery": 156,
+        "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 118,
-        "offTheBall": 156,
-        "anticipation": 156,
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
         "vision": 156,
         "decisions": 156,
         "communication": 137,
@@ -93,11 +93,11 @@
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 175,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Durmaz is a direct center forward who excels with his finishing and attacking runs; 1989.",

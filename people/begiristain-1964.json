@@ -13,64 +13,65 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "LMF",
     "otherPositions": [
       { "position": "CAM", "level": 3 },
       { "position": "LAM", "level": 2 },
       { "position": "RAM", "level": 2 },
-      { "position": "LDM", "level": 2 }
+      { "position": "LDM", "level": 2 },
+      { "position": "CMF", "level": 3 }
     ],
     "foot": "left",
-    "stature": 232,
+    "stature": 213,
     "primeYear": 1990,
     "mainClub": "barcelona-1899",
     "attributes": {
       "technical": {
         "ballControl": 232,
-        "dribbling": 232,
-        "finishing": 194,
+        "dribbling": 213,
+        "finishing": 175,
         "longShots": 194,
-        "shortPassing": 213,
-        "longPassing": 194,
+        "shortPassing": 232,
+        "longPassing": 213,
         "crossing": 213,
         "heading": 137,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 232,
-        "agility": 232,
-        "balance": 232,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 213,
         "strength": 156,
-        "stamina": 213,
-        "elevation": 137,
-        "reactions": 232,
-        "flexibility": 213,
-        "robustness": 156
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 175
       },
       "mental": {
-        "composure": 232,
+        "composure": 213,
         "workRate": 213,
-        "leadership": 194,
-        "flair": 232,
-        "determination": 232,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 194,
         "aggression": 156,
-        "bravery": 213,
-        "stability": 232,
-        "concentration": 232,
-        "thinkingSpeed": 232
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 137,
-        "offTheBall": 194,
+        "offTheBall": 213,
         "anticipation": 213,
         "vision": 232,
         "decisions": 232,
         "communication": 194,
         "gameReading": 213,
-        "tacticalDiscipline": 194,
+        "tacticalDiscipline": 213,
         "gameManagement": 194
       },
       "goalkeeping": {
@@ -86,16 +87,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 232,
-        "professionalism": 232,
-        "versatility": 194,
-        "adaptability": 213,
-        "injuryResistance": 213,
-        "sportsmanship": 213,
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
         "roleLearning": 213,
-        "consistency": 232,
-        "ambition": 232,
-        "bigGameTemperament": 232
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
       }
     },
     "playingStyle": "A gifted playmaker known for his exquisite passing range and vision, Begiristain dictated play from midfield with exceptional technical skill.",

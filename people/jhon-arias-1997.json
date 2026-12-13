@@ -4,11 +4,12 @@
   "nationality": "COL",
   "appearance": { "height": 168, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RAM",
+    "role": "forward",
+    "mainPosition": "RFW",
     "otherPositions": [
       { "position": "CMF", "level": 3 },
-      { "position": "RFW", "level": 3 }
+      { "position": "RAM", "level": 3 },
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -17,21 +18,21 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 175,
-        "finishing": 156,
-        "longShots": 175,
-        "shortPassing": 194,
-        "longPassing": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 175,
-        "heading": 118,
-        "tackling": 118,
-        "sliding": 99
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 175,
-        "balance": 156,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
         "strength": 156,
         "stamina": 175,
         "elevation": 156,
@@ -41,7 +42,7 @@
       },
       "mental": {
         "composure": 175,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
         "flair": 175,
         "determination": 175,
@@ -53,14 +54,14 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 118,
-        "offTheBall": 175,
+        "marking": 99,
+        "offTheBall": 194,
         "anticipation": 175,
         "vision": 175,
         "decisions": 175,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -77,15 +78,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 156,
-        "adaptability": 175,
+        "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 175,
-        "roleLearning": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
         "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Modern attacking midfielder known for progressive carries and chance creation; thrives in half-spaces.",

@@ -13,27 +13,30 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 194,
     "primeYear": 1987,
     "mainClub": "manchester-united-1878",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 194,
         "dribbling": 194,
-        "finishing": 137,
-        "longShots": 156,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 194,
-        "heading": 118,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 213,
+        "heading": 137,
         "tackling": 137,
         "sliding": 118
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 194,
         "balance": 175,
         "strength": 137,
@@ -46,14 +49,14 @@
       "mental": {
         "composure": 175,
         "workRate": 194,
-        "leadership": 137,
+        "leadership": 156,
         "flair": 194,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 156,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,

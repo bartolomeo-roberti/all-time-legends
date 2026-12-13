@@ -10,10 +10,10 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "LFW",
+    "role": "midfielder",
+    "mainPosition": "LMF",
     "otherPositions": [
-      { "position": "LMF", "level": 3 }
+      { "position": "LFW", "level": 3 }
     ],
     "foot": "left",
     "stature": 194,
@@ -22,26 +22,26 @@
     "attributes": {
       "technical": {
         "ballControl": 213,
-        "dribbling": 232,
-        "finishing": 194,
+        "dribbling": 213,
+        "finishing": 175,
         "longShots": 194,
         "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 194,
-        "heading": 156,
-        "tackling": 137,
-        "sliding": 137
+        "crossing": 213,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 232,
+        "pace": 213,
         "acceleration": 232,
-        "agility": 232,
-        "balance": 213,
+        "agility": 213,
+        "balance": 194,
         "strength": 156,
-        "stamina": 194,
-        "elevation": 175,
+        "stamina": 175,
+        "elevation": 156,
         "reactions": 194,
-        "flexibility": 194,
+        "flexibility": 175,
         "robustness": 156
       },
       "mental": {
@@ -51,21 +51,21 @@
         "flair": 213,
         "determination": 175,
         "aggression": 156,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 175,
-        "marking": 137,
+        "marking": 118,
         "offTheBall": 213,
         "anticipation": 194,
         "vision": 194,
         "decisions": 175,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -82,15 +82,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 194,
+        "professionalism": 156,
+        "versatility": 175,
         "adaptability": 175,
         "injuryResistance": 137,
-        "sportsmanship": 175,
+        "sportsmanship": 156,
         "roleLearning": 175,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 175,
-        "bigGameTemperament": 194
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "Attacking 2000s CMF/Winger known for explosive dribbling and precise crosses; injury-plagued but lethal left-footer.",

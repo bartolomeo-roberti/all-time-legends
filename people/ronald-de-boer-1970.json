@@ -19,12 +19,12 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "RMF",
     "otherPositions": [
       { "position": "CMF", "level": 3 },
       { "position": "CFW", "level": 2 },
       { "position": "CAM", "level": 3 },
-      { "position": "RMF", "level": 3 }
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 213,
@@ -34,14 +34,14 @@
       "technical": {
         "ballControl": 213,
         "dribbling": 194,
-        "finishing": 194,
+        "finishing": 175,
         "longShots": 194,
         "shortPassing": 213,
         "longPassing": 194,
-        "crossing": 175,
-        "heading": 175,
-        "tackling": 137,
-        "sliding": 118
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 194,
@@ -50,7 +50,7 @@
         "balance": 194,
         "strength": 175,
         "stamina": 194,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 194,
         "flexibility": 175,
         "robustness": 175
@@ -61,7 +61,7 @@
         "leadership": 175,
         "flair": 194,
         "determination": 194,
-        "aggression": 156,
+        "aggression": 175,
         "bravery": 175,
         "stability": 175,
         "concentration": 194,
@@ -69,7 +69,7 @@
       },
       "tactical": {
         "positioning": 194,
-        "marking": 137,
+        "marking": 156,
         "offTheBall": 194,
         "anticipation": 194,
         "vision": 213,
@@ -77,7 +77,7 @@
         "communication": 175,
         "gameReading": 194,
         "tacticalDiscipline": 194,
-        "gameManagement": 194
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,

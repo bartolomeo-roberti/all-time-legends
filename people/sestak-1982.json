@@ -11,9 +11,9 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "RFW",
+    "mainPosition": "CFW",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "RFW", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -28,45 +28,45 @@
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 137,
-        "heading": 137,
-        "tackling": 61,
-        "sliding": 42
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 175,
         "balance": 175,
-        "strength": 137,
+        "strength": 175,
         "stamina": 175,
-        "elevation": 137,
+        "elevation": 175,
         "reactions": 175,
-        "flexibility": 137,
-        "robustness": 137
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 175,
-        "leadership": 137,
-        "flair": 175,
+        "leadership": 156,
+        "flair": 156,
         "determination": 175,
         "aggression": 156,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 61,
+        "marking": 99,
         "offTheBall": 194,
         "anticipation": 175,
         "vision": 156,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -81,16 +81,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "Forward known for his clinical finishing and versatility; a prolific scorer in the Slovak league and Bundesliga in the 2000s.",

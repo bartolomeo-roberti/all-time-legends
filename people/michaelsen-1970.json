@@ -11,41 +11,45 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RDM", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 194,
+    "stature": 137,
     "primeYear": 1996,
     "mainClub": "akademisk-boldklub-1889",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 118,
+        "dribbling": 137,
         "finishing": 118,
         "longShots": 118,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 118,
-        "heading": 137,
+        "crossing": 137,
+        "heading": 118,
         "tackling": 156,
         "sliding": 137
       },
       "physical": {
         "pace": 137,
         "acceleration": 137,
-        "agility": 118,
+        "agility": 137,
         "balance": 137,
-        "strength": 156,
-        "stamina": 175,
-        "elevation": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
         "reactions": 137,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
         "workRate": 175,
-        "leadership": 137,
-        "flair": 99,
+        "leadership": 118,
+        "flair": 118,
         "determination": 156,
         "aggression": 137,
         "bravery": 137,
@@ -55,15 +59,15 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 156,
+        "marking": 137,
         "offTheBall": 137,
         "anticipation": 137,
         "vision": 137,
         "decisions": 156,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,16 +82,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 137,
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "playingStyle": "CMF known for composure and accurate distribution in the mid-1990s; a midfield anchor with excellent passing range.",

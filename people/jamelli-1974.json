@@ -12,12 +12,12 @@
     "features": "Jamelli possessed a wiry, powerful frame that allowed for explosive bursts of speed. His intense gaze and forward-leaning posture suggested a constant readiness to attack."
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "CFW",
+    "role": "midfielder",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "RAM", "level": 2 },
       { "position": "LAM", "level": 2 },
-      { "position": "CAM", "level": 3 }
+      { "position": "CFW", "level": 3 }
     ],
     "foot": "right",
     "stature": 194,
@@ -25,52 +25,52 @@
     "mainClub": "zaragoza-1932",
     "attributes": {
       "technical": {
-        "ballControl": 250,
-        "dribbling": 250,
-        "finishing": 250,
-        "longShots": 213,
-        "shortPassing": 232,
-        "longPassing": 175,
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 156,
         "crossing": 156,
         "heading": 137,
         "tackling": 99,
-        "sliding": 99
+        "sliding": 80
       },
       "physical": {
-        "pace": 250,
-        "acceleration": 250,
-        "agility": 250,
-        "balance": 250,
-        "strength": 175,
-        "stamina": 232,
-        "elevation": 175,
-        "reactions": 250,
-        "flexibility": 232,
-        "robustness": 194
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 250,
-        "workRate": 250,
-        "leadership": 175,
-        "flair": 250,
-        "determination": 250,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 194,
-        "concentration": 213,
-        "thinkingSpeed": 250
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 250,
-        "marking": 118,
-        "offTheBall": 250,
-        "anticipation": 250,
-        "vision": 250,
-        "decisions": 250,
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
         "communication": 156,
-        "gameReading": 232,
-        "tacticalDiscipline": 175,
-        "gameManagement": 213
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -85,16 +85,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 250,
-        "professionalism": 232,
-        "versatility": 175,
-        "adaptability": 194,
-        "injuryResistance": 194,
-        "sportsmanship": 175,
-        "roleLearning": 213,
-        "consistency": 250,
-        "ambition": 250,
-        "bigGameTemperament": 250
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "A quick and agile forward, Jamelli excels with his dribbling, pace, and off-the-ball movement, often creating chances through individual skill.",

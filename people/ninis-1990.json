@@ -13,13 +13,13 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "LAM", "level": 3 },
       { "position": "LFW", "level": 2 },
       { "position": "RFW", "level": 2 },
       { "position": "CFW", "level": 3 },
-      { "position": "CAM", "level": 3 }
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 156,
@@ -31,17 +31,17 @@
         "dribbling": 194,
         "finishing": 137,
         "longShots": 156,
-        "shortPassing": 175,
+        "shortPassing": 194,
         "longPassing": 156,
-        "crossing": 156,
+        "crossing": 137,
         "heading": 99,
-        "tackling": 99,
-        "sliding": 80
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
         "pace": 175,
         "acceleration": 194,
-        "agility": 194,
+        "agility": 175,
         "balance": 175,
         "strength": 118,
         "stamina": 156,
@@ -51,11 +51,11 @@
         "robustness": 118
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
+        "composure": 156,
+        "workRate": 175,
         "leadership": 118,
-        "flair": 175,
-        "determination": 137,
+        "flair": 194,
+        "determination": 156,
         "aggression": 118,
         "bravery": 118,
         "stability": 137,
@@ -64,15 +64,15 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 99,
+        "marking": 80,
         "offTheBall": 175,
         "anticipation": 156,
-        "vision": 156,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 137,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -95,7 +95,7 @@
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 137
       }
     },

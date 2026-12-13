@@ -16,10 +16,11 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "CMF", "level": 3 },
-      { "position": "CAM", "level": 3 }
+      { "position": "RAM", "level": 3 },
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "left",
     "stature": 175,
@@ -28,19 +29,19 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 213,
+        "dribbling": 194,
         "finishing": 156,
         "longShots": 156,
         "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 194,
+        "crossing": 175,
         "heading": 118,
         "tackling": 99,
         "sliding": 80
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 194,
         "balance": 175,
         "strength": 137,
@@ -52,14 +53,14 @@
       },
       "mental": {
         "composure": 175,
-        "workRate": 194,
-        "leadership": 137,
+        "workRate": 175,
+        "leadership": 156,
         "flair": 194,
         "determination": 175,
         "aggression": 137,
         "bravery": 137,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
@@ -71,8 +72,8 @@
         "decisions": 175,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -92,11 +93,11 @@
         "versatility": 156,
         "adaptability": 175,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "CMF known for creative passing and dynamic midfield control in the 2015 era; a playmaker with flair.",

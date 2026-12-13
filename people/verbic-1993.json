@@ -10,10 +10,10 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LAM",
+    "role": "forward",
+    "mainPosition": "LFW",
     "otherPositions": [
-      { "position": "LFW", "level": 3 }
+      { "position": "LAM", "level": 3 }
     ],
     "foot": "left",
     "stature": 175,
@@ -21,25 +21,25 @@
     "mainClub": "dynamo-kyiv-1927",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 194,
-        "finishing": 156,
-        "longShots": 156,
-        "shortPassing": 175,
-        "longPassing": 156,
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 175,
         "heading": 137,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 213,
+        "acceleration": 213,
         "agility": 194,
         "balance": 175,
-        "strength": 137,
+        "strength": 156,
         "stamina": 175,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 175,
         "flexibility": 156,
         "robustness": 137
@@ -48,25 +48,25 @@
         "composure": 175,
         "workRate": 194,
         "leadership": 137,
-        "flair": 175,
+        "flair": 194,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 137,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 118,
-        "offTheBall": 175,
+        "marking": 80,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -82,15 +82,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Verbič (1993, CFW, Slovenia): Creative inverted winger known for diagonal runs & late-box arrivals; 2010s hybrid wide playmaker.",

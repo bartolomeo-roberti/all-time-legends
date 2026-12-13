@@ -11,10 +11,11 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "CMF", "level": 3 },
-      { "position": "CAM", "level": 3 }
+      { "position": "RAM", "level": 3 },
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "left",
     "stature": 175,
@@ -22,20 +23,20 @@
     "mainClub": "bursaspor-1963",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 194,
         "dribbling": 194,
         "finishing": 156,
-        "longShots": 156,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 175,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
         "heading": 118,
-        "tackling": 99,
-        "sliding": 80
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
+        "pace": 156,
+        "acceleration": 175,
         "agility": 175,
         "balance": 175,
         "strength": 137,
@@ -43,31 +44,31 @@
         "elevation": 137,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 194,
         "leadership": 137,
-        "flair": 175,
+        "flair": 194,
         "determination": 175,
         "aggression": 137,
-        "bravery": 137,
+        "bravery": 156,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 99,
-        "offTheBall": 175,
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -84,14 +85,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "CMF (2010s) known for box-to-box energy; dynamic ball-winner with late runs into attack.",

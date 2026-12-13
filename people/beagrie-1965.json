@@ -4,11 +4,12 @@
   "nationality": "ENG",
   "appearance": { "height": 173, "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
-    "role": "forward",
-    "mainPosition": "LFW",
+    "role": "midfielder",
+    "mainPosition": "LMF",
     "otherPositions": [
       { "position": "CMF", "level": 3 },
-      { "position": "CFW", "level": 3 }
+      { "position": "CFW", "level": 3 },
+      { "position": "LFW", "level": 3 }
     ],
     "foot": "right",
     "stature": 156,
@@ -16,52 +17,52 @@
     "mainClub": "everton-1878",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 175,
+        "ballControl": 175,
+        "dribbling": 194,
         "finishing": 137,
-        "longShots": 137,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 156,
-        "heading": 137,
-        "tackling": 99,
-        "sliding": 80
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 156,
-        "balance": 156,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
         "strength": 137,
-        "stamina": 156,
-        "elevation": 137,
+        "stamina": 175,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 175,
-        "leadership": 118,
-        "flair": 156,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 137,
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 99,
-        "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 137,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -76,16 +77,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
+        "naturalFitness": 175,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
         "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Central midfielder known for his energetic box-to-box play and precise passing in the early 1990s.",

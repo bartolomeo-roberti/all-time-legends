@@ -11,63 +11,65 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LAM",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "RFW", "level": 3 },
-      { "position": "CAM", "level": 3 }
+      { "position": "LAM", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 175,
+    "stature": 156,
     "primeYear": 2021,
     "mainClub": "tsg-1899-hoffenheim-1899",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 175,
+        "dribbling": 194,
         "finishing": 156,
-        "longShots": 156,
+        "longShots": 137,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 156,
-        "heading": 137,
-        "tackling": 137,
-        "sliding": 118
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 175,
-        "acceleration": 175,
+        "acceleration": 194,
         "agility": 175,
-        "balance": 175,
-        "strength": 156,
-        "stamina": 175,
-        "elevation": 156,
-        "reactions": 175,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 118
       },
       "mental": {
-        "composure": 175,
-        "workRate": 175,
-        "leadership": 156,
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
         "flair": 175,
-        "determination": 175,
-        "aggression": 156,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 137,
-        "offTheBall": 175,
-        "anticipation": 175,
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 156,
         "vision": 175,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -82,16 +84,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "CFW (2010s) known for creative movement and link-up play; versatile forward.",

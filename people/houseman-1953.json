@@ -12,13 +12,14 @@
     "features": "An athletic build with a dynamic, often darting movement. He had a lively expression and a quick, purposeful gait."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CMF",
+    "role": "forward",
+    "mainPosition": "RFW",
     "otherPositions": [
       { "position": "CDM", "level": 3 },
       { "position": "CAM", "level": 3 },
       { "position": "LDM", "level": 2 },
-      { "position": "RDM", "level": 2 }
+      { "position": "RDM", "level": 2 },
+      { "position": "CMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 194,
@@ -28,50 +29,50 @@
       "technical": {
         "ballControl": 213,
         "dribbling": 232,
-        "finishing": 175,
+        "finishing": 194,
         "longShots": 156,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 213,
-        "heading": 118,
-        "tackling": 118,
-        "sliding": 99
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 250,
-        "acceleration": 250,
-        "agility": 232,
-        "balance": 213,
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 194,
         "strength": 156,
-        "stamina": 194,
-        "elevation": 175,
-        "reactions": 213,
-        "flexibility": 194,
-        "robustness": 175
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 194,
-        "workRate": 213,
-        "leadership": 156,
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
         "flair": 213,
-        "determination": 194,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 213
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 194,
-        "marking": 118,
-        "offTheBall": 232,
+        "marking": 80,
+        "offTheBall": 213,
         "anticipation": 194,
-        "vision": 194,
-        "decisions": 194,
-        "communication": 156,
-        "gameReading": 194,
-        "tacticalDiscipline": 175,
-        "gameManagement": 175
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -86,13 +87,13 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 194,
-        "versatility": 194,
-        "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 175,
-        "roleLearning": 175,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
         "consistency": 175,
         "ambition": 175,
         "bigGameTemperament": 175

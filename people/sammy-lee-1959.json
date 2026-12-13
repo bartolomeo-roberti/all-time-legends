@@ -5,9 +5,12 @@
   "appearance": { "height": 157, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1984,
     "mainClub": "liverpool-1892",
     "attributes": {
@@ -18,46 +21,46 @@
         "longShots": 156,
         "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 137,
-        "heading": 118,
-        "tackling": 156,
-        "sliding": 137
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 156,
-        "balance": 156,
-        "strength": 137,
-        "stamina": 175,
-        "elevation": 118,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 156,
         "reactions": 175,
-        "flexibility": 137,
-        "robustness": 137
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 194,
-        "leadership": 137,
-        "flair": 137,
-        "determination": 175,
-        "aggression": 137,
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 137,
-        "offTheBall": 156,
+        "marking": 156,
+        "offTheBall": 175,
         "anticipation": 175,
         "vision": 175,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +75,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "CMF known for relentless energy and tenacity; 1980s English box-to-box midfielder.",

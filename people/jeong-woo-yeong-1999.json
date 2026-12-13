@@ -5,39 +5,39 @@
   "appearance": { "height": 179, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "CMF", "level": 3 },
-      { "position": "CAM", "level": 3 }
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "right",
-    "stature": 194,
+    "stature": 175,
     "primeYear": 2025,
     "mainClub": "sc-freiburg-1904",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 194,
-        "finishing": 175,
+        "finishing": 156,
         "longShots": 156,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 175,
-        "heading": 137,
-        "tackling": 118,
-        "sliding": 99
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 194,
+        "pace": 175,
         "acceleration": 194,
         "agility": 194,
         "balance": 175,
-        "strength": 156,
+        "strength": 137,
         "stamina": 175,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 175,
-        "flexibility": 175,
-        "robustness": 156
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
@@ -46,17 +46,17 @@
         "flair": 175,
         "determination": 175,
         "aggression": 137,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 118,
+        "marking": 99,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 194,
+        "vision": 175,
         "decisions": 175,
         "communication": 156,
         "gameReading": 175,
@@ -78,12 +78,12 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 175,
+        "versatility": 156,
         "adaptability": 175,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 175,
         "roleLearning": 175,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 175,
         "bigGameTemperament": 156
       }

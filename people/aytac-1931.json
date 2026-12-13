@@ -11,62 +11,63 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RMF",
+    "mainPosition": "CAM",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 175,
+    "stature": 194,
     "primeYear": 1956,
     "mainClub": "galatasaray-s-k-1905",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 118,
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 156,
         "longShots": 137,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
         "heading": 137,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
-        "agility": 156,
-        "balance": 156,
+        "agility": 175,
+        "balance": 175,
         "strength": 137,
         "stamina": 175,
         "elevation": 137,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 194,
-        "leadership": 137,
-        "flair": 156,
-        "determination": 175,
-        "aggression": 156,
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 137,
         "bravery": 156,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 175,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -81,16 +82,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "CMF known for his tactical intelligence and playmaking in the 1950s Turkish football; a midfield orchestrator with precise passing.",

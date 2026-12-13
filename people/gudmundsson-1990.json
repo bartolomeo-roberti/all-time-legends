@@ -11,11 +11,11 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RMF",
+    "role": "forward",
+    "mainPosition": "RFW",
     "otherPositions": [
       { "position": "CFW", "level": 3 },
-      { "position": "RFW", "level": 3 }
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "left",
     "stature": 175,
@@ -24,15 +24,15 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 156,
+        "dribbling": 194,
+        "finishing": 175,
         "longShots": 156,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 175,
-        "heading": 137,
-        "tackling": 156,
-        "sliding": 137
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
         "pace": 194,
@@ -40,35 +40,35 @@
         "agility": 175,
         "balance": 175,
         "strength": 175,
-        "stamina": 194,
-        "elevation": 156,
+        "stamina": 175,
+        "elevation": 137,
         "reactions": 175,
-        "flexibility": 175,
-        "robustness": 175
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
         "composure": 175,
         "workRate": 194,
-        "leadership": 156,
-        "flair": 156,
+        "leadership": 137,
+        "flair": 175,
         "determination": 175,
-        "aggression": 156,
+        "aggression": 137,
         "bravery": 156,
-        "stability": 175,
+        "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 156,
-        "offTheBall": 175,
+        "marking": 80,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
-        "decisions": 175,
+        "vision": 156,
+        "decisions": 156,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -85,14 +85,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
         "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Icelandic poacher combining physicality with fox-in-box instincts; 2010s AZ Alkmaar finisher.",

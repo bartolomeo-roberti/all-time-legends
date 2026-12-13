@@ -5,10 +5,11 @@
   "appearance": { "height": 178, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "CMF", "level": 3 },
-      { "position": "CAM", "level": 3 }
+      { "position": "RAM", "level": 3 },
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -18,50 +19,50 @@
       "technical": {
         "ballControl": 175,
         "dribbling": 156,
-        "finishing": 175,
-        "longShots": 194,
+        "finishing": 156,
+        "longShots": 175,
         "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 175,
+        "crossing": 156,
         "heading": 137,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 156,
-        "balance": 156,
-        "strength": 137,
+        "balance": 175,
+        "strength": 156,
         "stamina": 194,
         "elevation": 137,
         "reactions": 175,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 175,
         "workRate": 213,
-        "leadership": 156,
+        "leadership": 175,
         "flair": 156,
-        "determination": 175,
-        "aggression": 156,
+        "determination": 194,
+        "aggression": 137,
         "bravery": 156,
-        "stability": 156,
+        "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 137,
-        "offTheBall": 175,
+        "marking": 118,
+        "offTheBall": 194,
         "anticipation": 175,
         "vision": 194,
         "decisions": 194,
-        "communication": 156,
+        "communication": 175,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -76,16 +77,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
         "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "CMF known for his work rate and versatility in the 2010s Dutch Eredivisie; a box-to-box midfielder.",

@@ -5,59 +5,62 @@
   "appearance": { "height": 169, "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "left",
-    "stature": 194,
+    "stature": 175,
     "primeYear": 2001,
     "mainClub": "c-d-guadalajara-1906",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 137,
+        "dribbling": 194,
+        "finishing": 156,
         "longShots": 156,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 137,
-        "heading": 118,
-        "tackling": 156,
-        "sliding": 137
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 194,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 156,
-        "balance": 156,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
         "strength": 156,
         "stamina": 194,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 175,
-        "flexibility": 156,
+        "flexibility": 175,
         "robustness": 156
       },
       "mental": {
         "composure": 175,
         "workRate": 194,
         "leadership": 156,
-        "flair": 137,
+        "flair": 175,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 156,
+        "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 156,
-        "offTheBall": 156,
+        "marking": 137,
+        "offTheBall": 175,
         "anticipation": 175,
-        "vision": 194,
-        "decisions": 194,
+        "vision": 175,
+        "decisions": 175,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +76,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "1990s-2000s deep-lying playmaker known for tactical discipline and long-range passing; Liga MX orchestrator.",

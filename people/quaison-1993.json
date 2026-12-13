@@ -12,13 +12,13 @@
     "features": "Quaison possesses a quick and agile frame, often seen darting past defenders. His movements are fluid, reflecting his versatility as a forward."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LAM",
+    "role": "forward",
+    "mainPosition": "CFW",
     "otherPositions": [
       { "position": "LFW", "level": 3 },
       { "position": "RFW", "level": 3 },
       { "position": "RAM", "level": 2 },
-      { "position": "CFW", "level": 3 }
+      { "position": "LAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -28,12 +28,12 @@
       "technical": {
         "ballControl": 175,
         "dribbling": 175,
-        "finishing": 175,
+        "finishing": 194,
         "longShots": 175,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 156,
-        "heading": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
         "tackling": 99,
         "sliding": 80
       },
@@ -42,17 +42,17 @@
         "acceleration": 194,
         "agility": 175,
         "balance": 175,
-        "strength": 156,
+        "strength": 175,
         "stamina": 175,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 175,
         "workRate": 194,
-        "leadership": 137,
+        "leadership": 156,
         "flair": 175,
         "determination": 175,
         "aggression": 156,
@@ -66,10 +66,10 @@
         "marking": 99,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
-        "decisions": 175,
+        "vision": 156,
+        "decisions": 156,
         "communication": 156,
-        "gameReading": 175,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 156
       },
@@ -88,9 +88,9 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 175,
+        "versatility": 156,
         "adaptability": 175,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 175,
         "consistency": 175,

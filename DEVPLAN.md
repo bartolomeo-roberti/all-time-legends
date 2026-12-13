@@ -120,3 +120,18 @@ Criteria: RFW/LFW winger of a front three who finishes, little defending (Robben
 - [x] Sample of 31 well-known players run with the criteria and shown to the user; two criteria corrected (wide slot only for attacking full-backs, winger who cuts inside is RAM/LAM)
 - [x] Full run over 4,340 players; 704 main positions changed (high confidence only) and 332 full-back wide slots added or raised, on the user's instruction to apply without a second look
 - [x] Changes written, changed players rated again, build, validate, commit, push, release v0.5.5
+
+## ✅ M-ROLE-2 — wide midfielders back to the Transfermarkt taxonomy, full-back wide slots, mislabelled lines
+
+Asked by the user on 2026-12-13 after v0.5.5: Candreva stays RMF, Serginho 1971 is still a central midfielder, Cancelo's wide slot was dropped by a side filter, only 33% of full-backs have a wide slot, and wide midfielders fell to 1.3% (57 LMF, 75 RMF) because v0.5.5 moved 74 of them to LAM/RAM, while the current Serie A has 2.2% by Transfermarkt's labels. Released as 0.5.6.
+
+Method: the Serie A comparison uses Transfermarkt's main-position labels, so the almanac takes the same labels as its yardstick: Right/Left Midfield → RMF/LMF, Right/Left Winger → RFW/LFW, Attacking Midfield → CAM, Second Striker → CAM, Centre-Forward → CFW, Defensive Midfield → CDM, Central Midfield → CMF, Left/Right-Back → LDF/RDF, Centre-Back → CDF. A main position changes only when the label is found with high confidence and the player is rated again. A full-back's wide slot comes from the 4,340-player run, medium confidence included, taken on the player's own side.
+
+- [x] Queue of the candidates (current LMF RMF LAM RAM CAM, forwards with a flank or attacking-midfield slot, midfielders with a full-back slot) answered with `scripts/review.ts`
+- [x] Full-back slots rebuilt from `rc-out.jsonl` on the player's own side, medium confidence included (79 more people)
+- [x] Era pass: 1,547 players with a peak from 1983 to 2009 (central and attacking midfielders, wingers, strikers with a flank slot) judged by where they started in their club's formation, because Transfermarkt's labels describe today's game and a 4-4-2 needs two wide midfielders per team
+- [x] Era pass before 1983: the same question for players with a peak from 1950 to 1982 (outside wingers, tornanti, wide midfielders of a 4-4-2 or 4-3-3)
+- [x] Wing-back pass: full-backs with a peak from 1983 to 2009, mainly used as wing-backs of a back three (3-5-2) become RMF/LMF, those used half and half get the flank at level 4
+- [x] Main positions written from the Transfermarkt, era and wing-back passes (633 players, CMF to CAM/CFW excluded; Candreva RAM and Serginho LDF with LMF 4 on the user's word) and the players rated again
+- [x] Alternatives pass: the proportions of the CM 01/02 database (user's counts, 5,735 pages: RDF 14.4%, LDF 10.0%, RDM 4.9%, LDM 3.6%, RM 9.7%, LM 5.8%, RAM 6.3%, LAM 4.8%, RFW 7.6%, LFW 5.0%) against the share of players who can play each position at level 3 or 4 (7.9, 5.7, 1.8, 1.8, 3.6, 3.6, 3.6, 4.0, 10.3, 9.4): positions players actually played are added at level 3 from Sonar evidence
+- [x] Build, validate, commit, push, release v0.5.6. Alternatives written for the six slots below CM (RMF, LMF, RDF, LDF, RDM, LDM; LMF and RDM only for players already on that side), not for the four above it (RAM, LAM, RFW, LFW): 1,427 slots at level 3

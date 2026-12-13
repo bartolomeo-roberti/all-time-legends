@@ -18,11 +18,12 @@
     "features": "Wiry but athletic at 176 cm with excellent agility and low centre of gravity. Known for constantly evolving haircuts including bleached-blonde phases and sharp fades. His Drake-inspired celebration be"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "CFW",
+    "role": "midfielder",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "LFW", "level": 3 },
-      { "position": "LAM", "level": 2 }
+      { "position": "LAM", "level": 2 },
+      { "position": "CFW", "level": 3 }
     ],
     "foot": "left",
     "stature": 232,
@@ -31,33 +32,33 @@
     "attributes": {
       "technical": {
         "ballControl": 232,
-        "dribbling": 213,
+        "dribbling": 232,
         "finishing": 232,
         "longShots": 213,
-        "shortPassing": 232,
-        "longPassing": 213,
-        "crossing": 194,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
         "heading": 175,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 232,
         "agility": 232,
-        "balance": 232,
+        "balance": 213,
         "strength": 175,
         "stamina": 213,
         "elevation": 175,
         "reactions": 232,
         "flexibility": 194,
-        "robustness": 194
+        "robustness": 175
       },
       "mental": {
         "composure": 232,
         "workRate": 232,
-        "leadership": 213,
-        "flair": 213,
+        "leadership": 194,
+        "flair": 232,
         "determination": 232,
         "aggression": 175,
         "bravery": 194,
@@ -67,14 +68,14 @@
       },
       "tactical": {
         "positioning": 232,
-        "marking": 156,
-        "offTheBall": 250,
+        "marking": 137,
+        "offTheBall": 232,
         "anticipation": 232,
         "vision": 232,
         "decisions": 232,
-        "communication": 213,
+        "communication": 194,
         "gameReading": 232,
-        "tacticalDiscipline": 232,
+        "tacticalDiscipline": 213,
         "gameManagement": 213
       },
       "goalkeeping": {
@@ -92,7 +93,7 @@
       "intangibles": {
         "naturalFitness": 213,
         "professionalism": 232,
-        "versatility": 232,
+        "versatility": 213,
         "adaptability": 232,
         "injuryResistance": 213,
         "sportsmanship": 213,

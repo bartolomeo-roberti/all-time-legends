@@ -5,59 +5,62 @@
   "appearance": { "height": 178, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1995,
     "mainClub": "tottenham-1882",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 99,
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 118,
         "longShots": 137,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 137,
+        "crossing": 175,
         "heading": 118,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 137,
-        "balance": 156,
-        "strength": 137,
-        "stamina": 175,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 156,
         "elevation": 118,
         "reactions": 137,
-        "flexibility": 137,
-        "robustness": 137
+        "flexibility": 118,
+        "robustness": 118
       },
       "mental": {
-        "composure": 156,
-        "workRate": 194,
-        "leadership": 156,
-        "flair": 99,
-        "determination": 175,
-        "aggression": 156,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 156
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 156,
-        "offTheBall": 137,
-        "anticipation": 156,
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 137,
         "vision": 156,
-        "decisions": 175,
-        "communication": 175,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +75,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "playingStyle": "CMF known for work rate and box-to-box energy in mid-1990s Premier League; a dynamic midfielder.",

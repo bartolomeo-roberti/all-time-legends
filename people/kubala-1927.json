@@ -12,12 +12,12 @@
     "features": "Broad-shouldered and barrel-chested for a forward; notably powerful build that made him extremely difficult to dispossess while retaining remarkable agility and balance."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "CFW",
     "otherPositions": [
       { "position": "CMF", "level": 2 },
       { "position": "RFW", "level": 2 },
-      { "position": "CFW", "level": 3 }
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 232,
@@ -27,42 +27,42 @@
       "technical": {
         "ballControl": 232,
         "dribbling": 232,
-        "finishing": 213,
+        "finishing": 250,
         "longShots": 213,
-        "shortPassing": 232,
-        "longPassing": 213,
+        "shortPassing": 213,
+        "longPassing": 194,
         "crossing": 194,
-        "heading": 194,
-        "tackling": 118,
-        "sliding": 99
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
+        "pace": 232,
+        "acceleration": 232,
         "agility": 232,
-        "balance": 232,
-        "strength": 194,
+        "balance": 213,
+        "strength": 213,
         "stamina": 213,
         "elevation": 194,
         "reactions": 232,
-        "flexibility": 213,
-        "robustness": 194
+        "flexibility": 194,
+        "robustness": 213
       },
       "mental": {
         "composure": 232,
         "workRate": 213,
-        "leadership": 194,
-        "flair": 232,
+        "leadership": 213,
+        "flair": 250,
         "determination": 232,
-        "aggression": 175,
-        "bravery": 194,
+        "aggression": 194,
+        "bravery": 213,
         "stability": 213,
-        "concentration": 232,
+        "concentration": 213,
         "thinkingSpeed": 232
       },
       "tactical": {
         "positioning": 232,
-        "marking": 118,
+        "marking": 99,
         "offTheBall": 232,
         "anticipation": 232,
         "vision": 232,
@@ -86,12 +86,12 @@
       },
       "intangibles": {
         "naturalFitness": 213,
-        "professionalism": 232,
-        "versatility": 213,
-        "adaptability": 232,
-        "injuryResistance": 213,
-        "sportsmanship": 232,
-        "roleLearning": 232,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 213,
         "consistency": 232,
         "ambition": 232,
         "bigGameTemperament": 232

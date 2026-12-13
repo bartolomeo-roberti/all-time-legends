@@ -13,10 +13,10 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LAM",
+    "mainPosition": "LMF",
     "otherPositions": [
       { "position": "CMF", "level": 3 },
-      { "position": "LMF", "level": 3 }
+      { "position": "LAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 232,
@@ -28,47 +28,47 @@
         "dribbling": 232,
         "finishing": 194,
         "longShots": 232,
-        "shortPassing": 213,
+        "shortPassing": 232,
         "longPassing": 213,
-        "crossing": 194,
+        "crossing": 213,
         "heading": 175,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 232,
-        "acceleration": 232,
+        "pace": 213,
+        "acceleration": 213,
         "agility": 213,
-        "balance": 213,
-        "strength": 194,
+        "balance": 232,
+        "strength": 213,
         "stamina": 232,
         "elevation": 194,
-        "reactions": 213,
-        "flexibility": 194,
-        "robustness": 213
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 232
       },
       "mental": {
-        "composure": 213,
+        "composure": 232,
         "workRate": 232,
         "leadership": 213,
         "flair": 213,
         "determination": 232,
         "aggression": 194,
-        "bravery": 194,
+        "bravery": 213,
         "stability": 213,
-        "concentration": 213,
-        "thinkingSpeed": 213
+        "concentration": 232,
+        "thinkingSpeed": 232
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 137,
+        "positioning": 232,
+        "marking": 175,
         "offTheBall": 232,
         "anticipation": 232,
         "vision": 232,
         "decisions": 232,
-        "communication": 194,
+        "communication": 213,
         "gameReading": 232,
-        "tacticalDiscipline": 213,
+        "tacticalDiscipline": 232,
         "gameManagement": 213
       },
       "goalkeeping": {
@@ -84,13 +84,13 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 213,
+        "naturalFitness": 232,
         "professionalism": 232,
-        "versatility": 194,
-        "adaptability": 213,
+        "versatility": 213,
+        "adaptability": 232,
         "injuryResistance": 213,
-        "sportsmanship": 194,
-        "roleLearning": 213,
+        "sportsmanship": 213,
+        "roleLearning": 232,
         "consistency": 232,
         "ambition": 232,
         "bigGameTemperament": 232

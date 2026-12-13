@@ -12,12 +12,13 @@
     "features": "Samedov possesses a wiry build, ideal for his winger role. He moves with a quick, agile gait, constantly looking to exploit space."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RAM",
+    "role": "forward",
+    "mainPosition": "RFW",
     "otherPositions": [
       { "position": "LMF", "level": 2 },
       { "position": "CMF", "level": 3 },
-      { "position": "RMF", "level": 3 }
+      { "position": "RMF", "level": 3 },
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -25,24 +26,24 @@
     "mainClub": "fc-dinamo-moscow-1923",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 194,
-        "finishing": 156,
-        "longShots": 156,
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 194,
+        "crossing": 175,
         "heading": 137,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 175,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
         "balance": 175,
         "strength": 156,
-        "stamina": 194,
+        "stamina": 175,
         "elevation": 137,
         "reactions": 175,
         "flexibility": 156,
@@ -52,7 +53,7 @@
         "composure": 175,
         "workRate": 194,
         "leadership": 137,
-        "flair": 156,
+        "flair": 194,
         "determination": 175,
         "aggression": 156,
         "bravery": 156,
@@ -61,9 +62,9 @@
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 118,
-        "offTheBall": 175,
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
         "anticipation": 175,
         "vision": 175,
         "decisions": 175,
@@ -87,14 +88,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 175,
+        "versatility": 156,
         "adaptability": 175,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 175,
         "roleLearning": 175,
         "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "Attacking midfielder known for creativity and precise set-piece delivery; Russia, 2000s.",

@@ -16,59 +16,62 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "left",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1999,
     "mainClub": "real-valladolid-1928",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 156,
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
         "longShots": 156,
-        "shortPassing": 156,
+        "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 175,
-        "heading": 156,
-        "tackling": 118,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 137,
         "sliding": 118
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 156,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
         "balance": 156,
-        "strength": 156,
+        "strength": 137,
         "stamina": 175,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
         "workRate": 175,
-        "leadership": 137,
+        "leadership": 118,
         "flair": 156,
         "determination": 156,
         "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
+        "bravery": 137,
+        "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 118,
         "offTheBall": 156,
         "anticipation": 156,
-        "vision": 156,
+        "vision": 175,
         "decisions": 156,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -84,15 +87,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "CM known for Basque midfield grit; late 1990s Spanish Segunda anchor.",

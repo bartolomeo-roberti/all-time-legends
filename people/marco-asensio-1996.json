@@ -13,11 +13,11 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "LAM", "level": 3 },
       { "position": "RFW", "level": 2 },
-      { "position": "CAM", "level": 3 }
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "left",
     "stature": 194,
@@ -27,8 +27,8 @@
       "technical": {
         "ballControl": 213,
         "dribbling": 194,
-        "finishing": 194,
-        "longShots": 213,
+        "finishing": 213,
+        "longShots": 232,
         "shortPassing": 194,
         "longPassing": 175,
         "crossing": 175,
@@ -37,25 +37,25 @@
         "sliding": 80
       },
       "physical": {
-        "pace": 194,
+        "pace": 175,
         "acceleration": 194,
         "agility": 194,
         "balance": 175,
-        "strength": 137,
-        "stamina": 156,
-        "elevation": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
         "reactions": 194,
         "flexibility": 175,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 175,
+        "composure": 194,
         "workRate": 175,
         "leadership": 137,
         "flair": 194,
         "determination": 175,
         "aggression": 137,
-        "bravery": 137,
+        "bravery": 156,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 194
@@ -63,14 +63,14 @@
       "tactical": {
         "positioning": 194,
         "marking": 99,
-        "offTheBall": 194,
+        "offTheBall": 213,
         "anticipation": 194,
-        "vision": 194,
-        "decisions": 175,
-        "communication": 137,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "vision": 213,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -94,7 +94,7 @@
         "roleLearning": 175,
         "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 194
       }
     },
     "playingStyle": "Left-footed attacking midfielder with a thunderous shot from distance. Elegant technician who can play across the front line, capable of scoring spectacular goals from outside the box.",

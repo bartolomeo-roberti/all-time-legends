@@ -12,63 +12,63 @@
     "features": "Compact and nimble, with a quick, almost dancing gait. Possesses a lively energy that translates to his agile dribbling."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RMF",
+    "role": "forward",
+    "mainPosition": "RFW",
     "otherPositions": [
-      { "position": "RFW", "level": 3 }
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2013,
     "mainClub": "cruz-azul-1927",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 137,
-        "longShots": 137,
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 156,
-        "heading": 118,
-        "tackling": 137,
-        "sliding": 118
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 175,
-        "balance": 156,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
         "strength": 137,
         "stamina": 175,
-        "elevation": 118,
-        "reactions": 156,
-        "flexibility": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 175,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 194,
+        "composure": 175,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 156,
+        "flair": 194,
         "determination": 175,
         "aggression": 156,
         "bravery": 156,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 175,
-        "anticipation": 156,
-        "vision": 137,
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
         "decisions": 156,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -91,7 +91,7 @@
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 156,
+        "ambition": 175,
         "bigGameTemperament": 156
       }
     },

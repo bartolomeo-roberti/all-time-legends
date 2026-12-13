@@ -13,15 +13,16 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "RMF",
     "otherPositions": [
       { "position": "LAM", "level": 3 },
       { "position": "LFW", "level": 2 },
       { "position": "RFW", "level": 3 },
-      { "position": "RMF", "level": 3 }
+      { "position": "RAM", "level": 3 },
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 213,
+    "stature": 194,
     "primeYear": 1998,
     "mainClub": "liverpool-1892",
     "attributes": {
@@ -29,49 +30,49 @@
         "ballControl": 213,
         "dribbling": 232,
         "finishing": 175,
-        "longShots": 194,
-        "shortPassing": 213,
-        "longPassing": 194,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 194,
         "heading": 137,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
-        "acceleration": 232,
+        "acceleration": 213,
         "agility": 213,
         "balance": 213,
-        "strength": 175,
-        "stamina": 213,
-        "elevation": 175,
-        "reactions": 213,
-        "flexibility": 194,
-        "robustness": 175
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
-        "composure": 213,
-        "workRate": 213,
-        "leadership": 175,
-        "flair": 232,
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 213,
         "determination": 194,
         "aggression": 156,
-        "bravery": 175,
-        "stability": 194,
-        "concentration": 194,
-        "thinkingSpeed": 213
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 194,
-        "marking": 118,
-        "offTheBall": 213,
-        "anticipation": 213,
-        "vision": 213,
-        "decisions": 213,
-        "communication": 175,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
         "gameReading": 194,
-        "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -86,16 +87,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 194,
+        "naturalFitness": 194,
+        "professionalism": 175,
         "versatility": 175,
-        "adaptability": 194,
-        "injuryResistance": 194,
+        "adaptability": 175,
+        "injuryResistance": 175,
         "sportsmanship": 175,
-        "roleLearning": 194,
-        "consistency": 213,
-        "ambition": 194,
-        "bigGameTemperament": 213
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
       }
     },
     "playingStyle": "Center Forward known for electrifying pace and skillful dribbling; dynamic attacking threat.",

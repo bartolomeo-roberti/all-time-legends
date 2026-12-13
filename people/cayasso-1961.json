@@ -11,59 +11,62 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 156,
     "primeYear": 1985,
     "mainClub": "liga-deportiva-alajuelense-1919",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 156,
         "dribbling": 156,
         "finishing": 137,
-        "longShots": 156,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 137,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
         "heading": 118,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 156,
         "balance": 156,
-        "strength": 156,
-        "stamina": 175,
+        "strength": 137,
+        "stamina": 156,
         "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 175,
-        "leadership": 156,
+        "leadership": 137,
         "flair": 137,
-        "determination": 175,
+        "determination": 156,
         "aggression": 137,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 137,
-        "concentration": 156,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 137,
+        "marking": 118,
         "offTheBall": 156,
         "anticipation": 156,
-        "vision": 175,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,16 +81,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 156,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "Central midfielder known for his creative playmaking and technical flair in the mid-1980s; a standout for Costa Rica.",

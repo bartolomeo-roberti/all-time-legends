@@ -10,60 +10,63 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "RFW",
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 175,
     "primeYear": 2004,
     "mainClub": "fc-krylia-sovetov-samara-1942",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 175,
         "finishing": 156,
-        "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 156,
-        "heading": 118,
-        "tackling": 80,
-        "sliding": 61
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
         "agility": 175,
         "balance": 156,
-        "strength": 118,
-        "stamina": 137,
-        "elevation": 118,
-        "reactions": 137,
-        "flexibility": 137,
-        "robustness": 118
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
-        "leadership": 99,
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
         "flair": 175,
-        "determination": 137,
-        "aggression": 118,
-        "bravery": 118,
-        "stability": 118,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 80,
+        "positioning": 156,
+        "marking": 137,
         "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 137,
-        "decisions": 137,
-        "communication": 99,
-        "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -78,16 +81,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 118,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 118,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 118,
-        "bigGameTemperament": 118
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "1990s Serbian winger known for dribbling and crossing; traditional touchline threat.",

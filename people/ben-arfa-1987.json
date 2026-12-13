@@ -13,11 +13,11 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "LAM", "level": 3 },
       { "position": "LFW", "level": 3 },
-      { "position": "CAM", "level": 3 }
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "left",
     "stature": 194,
@@ -29,12 +29,12 @@
         "dribbling": 250,
         "finishing": 175,
         "longShots": 194,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 175,
-        "heading": 118,
-        "tackling": 99,
-        "sliding": 80
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
         "pace": 213,
@@ -42,18 +42,18 @@
         "agility": 232,
         "balance": 213,
         "strength": 156,
-        "stamina": 156,
-        "elevation": 137,
-        "reactions": 194,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 175,
         "flexibility": 175,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
         "workRate": 137,
-        "leadership": 99,
+        "leadership": 118,
         "flair": 232,
-        "determination": 137,
+        "determination": 156,
         "aggression": 137,
         "bravery": 118,
         "stability": 137,
@@ -61,16 +61,16 @@
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 156,
         "marking": 80,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 213,
-        "decisions": 175,
+        "vision": 194,
+        "decisions": 156,
         "communication": 118,
-        "gameReading": 175,
+        "gameReading": 156,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -85,16 +85,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 118,
+        "naturalFitness": 175,
+        "professionalism": 137,
         "versatility": 156,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 118,
-        "sportsmanship": 118,
-        "roleLearning": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
         "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "A dazzling winger or attacking midfielder with exceptional dribbling ability and flair, Ben Arfa could mesmerize defenders with his close control and unpredictable movement. His powerful long shots were a significant threat from distance.",

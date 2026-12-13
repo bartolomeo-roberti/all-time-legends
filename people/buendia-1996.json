@@ -12,14 +12,14 @@
     "features": "A more compact player with a nimble, quick-footed style. He has a tendency to hold the ball close and weave through opponents."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RAM",
+    "role": "forward",
+    "mainPosition": "LFW",
     "otherPositions": [
       { "position": "CAM", "level": 3 },
       { "position": "LAM", "level": 3 },
       { "position": "RMF", "level": 2 },
       { "position": "CMF", "level": 3 },
-      { "position": "LFW", "level": 3 }
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -27,51 +27,51 @@
     "mainClub": "norwich-city-f-c-1902",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 175,
         "dribbling": 194,
         "finishing": 156,
         "longShots": 156,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 194,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 175,
         "heading": 118,
         "tackling": 99,
         "sliding": 80
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 194,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
         "balance": 175,
         "strength": 137,
-        "stamina": 175,
-        "elevation": 137,
+        "stamina": 156,
+        "elevation": 118,
         "reactions": 175,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 194,
-        "leadership": 137,
-        "flair": 194,
-        "determination": 175,
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
         "aggression": 137,
         "bravery": 137,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
         "marking": 99,
-        "offTheBall": 194,
+        "offTheBall": 175,
         "anticipation": 175,
-        "vision": 194,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -87,15 +87,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
         "bigGameTemperament": 156
       }
     },

@@ -13,13 +13,13 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "LAM", "level": 3 },
       { "position": "LMF", "level": 2 },
       { "position": "RMF", "level": 2 },
       { "position": "RFW", "level": 3 },
-      { "position": "CAM", "level": 3 }
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -27,52 +27,52 @@
     "mainClub": "manchester-united-1878",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 194,
         "dribbling": 194,
         "finishing": 175,
-        "longShots": 156,
-        "shortPassing": 175,
+        "longShots": 175,
+        "shortPassing": 194,
         "longPassing": 156,
-        "crossing": 175,
-        "heading": 137,
-        "tackling": 118,
-        "sliding": 99
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 194,
-        "balance": 175,
-        "strength": 156,
-        "stamina": 175,
-        "elevation": 156,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 137,
         "reactions": 175,
-        "flexibility": 175,
-        "robustness": 156
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
-        "workRate": 194,
+        "workRate": 213,
         "leadership": 137,
-        "flair": 175,
+        "flair": 194,
         "determination": 175,
         "aggression": 137,
-        "bravery": 175,
-        "stability": 156,
+        "bravery": 156,
+        "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 118,
-        "offTheBall": 194,
-        "anticipation": 175,
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 194,
         "vision": 175,
         "decisions": 175,
         "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -87,15 +87,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 156,
-        "ambition": 156,
+        "ambition": 175,
         "bigGameTemperament": 175
       }
     },

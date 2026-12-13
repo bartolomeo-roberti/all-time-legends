@@ -11,6 +11,10 @@
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RMF", "level": 4 },
+      { "position": "LDF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 213,
     "primeYear": 1980,

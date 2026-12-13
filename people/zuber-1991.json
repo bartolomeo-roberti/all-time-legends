@@ -12,13 +12,14 @@
     "features": "He has a strong, athletic frame built for endurance. His gait is energetic and purposeful, always seeming to cover ground efficiently."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LAM",
+    "role": "forward",
+    "mainPosition": "LFW",
     "otherPositions": [
       { "position": "RMF", "level": 3 },
       { "position": "RAM", "level": 2 },
       { "position": "CMF", "level": 3 },
-      { "position": "LMF", "level": 3 }
+      { "position": "LMF", "level": 3 },
+      { "position": "LAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -27,20 +28,20 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 137,
-        "longShots": 156,
-        "shortPassing": 194,
-        "longPassing": 175,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 194,
         "heading": 137,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 175,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
         "balance": 175,
         "strength": 156,
         "stamina": 194,
@@ -50,28 +51,28 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 213,
         "leadership": 137,
         "flair": 156,
         "determination": 175,
         "aggression": 156,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 137,
+        "marking": 118,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -90,12 +91,12 @@
         "professionalism": 175,
         "versatility": 175,
         "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "A tireless box-to-box midfielder with excellent work rate and determination, Zuber contributes significantly in attack and defense through clever off-the-ball movement and accurate crossing.",

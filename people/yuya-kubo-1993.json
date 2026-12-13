@@ -13,12 +13,12 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "LFW", "level": 3 },
       { "position": "LAM", "level": 2 },
       { "position": "CFW", "level": 3 },
-      { "position": "CAM", "level": 3 }
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 156,
@@ -32,29 +32,29 @@
         "longShots": 137,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 156,
+        "crossing": 137,
         "heading": 118,
         "tackling": 99,
         "sliding": 80
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 175,
         "balance": 175,
         "strength": 137,
-        "stamina": 175,
-        "elevation": 137,
+        "stamina": 156,
+        "elevation": 118,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
         "composure": 156,
-        "workRate": 194,
+        "workRate": 175,
         "leadership": 118,
         "flair": 156,
-        "determination": 175,
+        "determination": 156,
         "aggression": 137,
         "bravery": 137,
         "stability": 137,
@@ -64,7 +64,7 @@
       "tactical": {
         "positioning": 156,
         "marking": 99,
-        "offTheBall": 175,
+        "offTheBall": 156,
         "anticipation": 156,
         "vision": 156,
         "decisions": 156,
@@ -86,12 +86,12 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
