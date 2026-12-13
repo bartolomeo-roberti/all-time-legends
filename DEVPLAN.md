@@ -102,3 +102,11 @@ Asked by the user on 2026-12-13 (Živković shows seasons with no appearances or
 - [x] Queue of 5,697 players answered with `scripts/review.ts`; 21,242 of 54,412 seasons found, zero-appearance rows, more than 70 apps and goals above appearances dropped
 - [x] Result checked and shown to the user (counts, a sample, the rows left empty)
 - [x] Approved values written with `scripts/apply-career.ts`, build, validate, commit, push, release v0.5.3
+
+## ✅ M-WIDE-1 — wide midfielders
+
+Asked by the user on 2026-12-13 ("pochi esterni di centrocampo"): only 150 of 10,167 players (1.5%) have LMF or RMF as main position, against about one in ten in real football since 1990. Candidates (wingers, attacking midfielders and central midfielders with a wide slot, prime year 1950 or later) are checked with Sonar and Haiku: is he mostly described as a wide midfielder of a flat 4-4-2 rather than a winger or an interior. Changed players are rated again for the new position with `rate-player.ts`. The user sees the list before any write. Released as 0.5.4.
+
+- [x] 1,212 candidates answered with `scripts/review.ts`; only high-confidence changes kept (89), full-backs and medium confidence left out
+- [x] Applied on the user's instruction to proceed on his own
+- [x] Positions written (old main kept at level 3), 89 players rated again, release v0.5.4. Approved positions written (main position, role, other positions), the changed players rated again, build, validate, commit, push, release v0.5.4

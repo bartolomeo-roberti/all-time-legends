@@ -12,13 +12,14 @@
     "features": "He possesses a sturdy, muscular build that conveys a sense of resilience. His posture is upright and commanding, and he moves with a deliberate, powerful presence."
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "RFW",
+    "role": "midfielder",
+    "mainPosition": "LMF",
     "otherPositions": [
       { "position": "RMF", "level": 3 },
       { "position": "LAM", "level": 2 },
       { "position": "RAM", "level": 2 },
-      { "position": "CFW", "level": 3 }
+      { "position": "CFW", "level": 3 },
+      { "position": "RFW", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -28,50 +29,50 @@
       "technical": {
         "ballControl": 175,
         "dribbling": 194,
-        "finishing": 156,
+        "finishing": 118,
         "longShots": 137,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 175,
         "heading": 118,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 194,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
         "balance": 175,
         "strength": 156,
         "stamina": 213,
         "elevation": 137,
         "reactions": 175,
-        "flexibility": 175,
+        "flexibility": 156,
         "robustness": 175
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 232,
         "leadership": 156,
-        "flair": 175,
+        "flair": 137,
         "determination": 194,
         "aggression": 175,
         "bravery": 175,
-        "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 156,
         "marking": 137,
-        "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 175,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -89,13 +90,13 @@
         "naturalFitness": 194,
         "professionalism": 175,
         "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "A tenacious forward known for his relentless work rate and intelligent movement, he excels at creating chances and scoring from secondary striker or winger roles.",

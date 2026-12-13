@@ -12,10 +12,11 @@
     "features": "Agile and quick on his feet, he has a wiry build and a mischievous glint in his eye. His movements are fluid and unpredictable."
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "LFW",
+    "role": "midfielder",
+    "mainPosition": "LMF",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CFW", "level": 3 },
+      { "position": "LFW", "level": 3 }
     ],
     "foot": "left",
     "stature": 175,
@@ -23,52 +24,52 @@
     "mainClub": "s-l-benfica-1904",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 232,
-        "finishing": 175,
-        "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 99,
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 194,
-        "heading": 61,
-        "tackling": 61,
-        "sliding": 42
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 250,
-        "acceleration": 232,
-        "agility": 232,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
         "balance": 194,
-        "strength": 118,
-        "stamina": 175,
-        "elevation": 99,
-        "reactions": 194,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
         "flexibility": 175,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
-        "leadership": 99,
-        "flair": 194,
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
         "determination": 175,
-        "aggression": 99,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 61,
-        "offTheBall": 213,
-        "anticipation": 137,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 99,
-        "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -85,14 +86,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "Centre-forward known for his pace and dribbling; Cervi (1994, CFW, 1).",

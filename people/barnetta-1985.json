@@ -12,13 +12,14 @@
     "features": "A more slender build, he appears agile and quick on his feet. His posture is upright, and he carries himself with an air of confidence."
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "CAM",
+    "role": "midfielder",
+    "mainPosition": "LMF",
     "otherPositions": [
       { "position": "LFW", "level": 3 },
       { "position": "RAM", "level": 2 },
       { "position": "LAM", "level": 2 },
-      { "position": "RFW", "level": 3 }
+      { "position": "RFW", "level": 3 },
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -27,51 +28,51 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 175,
-        "longShots": 194,
-        "shortPassing": 213,
-        "longPassing": 232,
-        "crossing": 213,
-        "heading": 156,
-        "tackling": 118,
-        "sliding": 99
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 156,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 194,
-        "balance": 194,
-        "strength": 175,
+        "balance": 175,
+        "strength": 156,
         "stamina": 194,
-        "elevation": 175,
+        "elevation": 137,
         "reactions": 175,
-        "flexibility": 194,
+        "flexibility": 175,
         "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 213,
-        "leadership": 175,
-        "flair": 194,
-        "determination": 213,
-        "aggression": 137,
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 194,
-        "concentration": 213,
-        "thinkingSpeed": 232
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 156,
-        "offTheBall": 194,
-        "anticipation": 213,
-        "vision": 250,
-        "decisions": 232,
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
         "communication": 156,
-        "gameReading": 232,
-        "tacticalDiscipline": 213,
-        "gameManagement": 213
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -87,15 +88,15 @@
       },
       "intangibles": {
         "naturalFitness": 194,
-        "professionalism": 194,
-        "versatility": 194,
-        "adaptability": 213,
-        "injuryResistance": 137,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
         "sportsmanship": 175,
-        "roleLearning": 194,
-        "consistency": 194,
-        "ambition": 194,
-        "bigGameTemperament": 194
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "A creative winger known for excellent crossing and vision. He delivers dangerous balls and contributes to build-up play with his passing.",

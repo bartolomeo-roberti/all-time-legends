@@ -15,63 +15,64 @@
     "skinTone": "medium"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "LFW",
+    "role": "midfielder",
+    "mainPosition": "LMF",
     "otherPositions": [
-      { "position": "CDF", "level": 3 }
+      { "position": "CDF", "level": 3 },
+      { "position": "LFW", "level": 3 }
     ],
     "foot": "left",
-    "stature": 175,
+    "stature": 156,
     "primeYear": 2016,
     "mainClub": "libertad-2018",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 156,
         "dribbling": 156,
         "finishing": 118,
         "longShots": 137,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
-        "heading": 194,
-        "tackling": 213,
-        "sliding": 213
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
         "agility": 175,
-        "balance": 194,
-        "strength": 213,
-        "stamina": 194,
-        "elevation": 194,
-        "reactions": 194,
-        "flexibility": 175,
-        "robustness": 213
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 213,
-        "leadership": 175,
-        "flair": 137,
-        "determination": 194,
-        "aggression": 194,
-        "bravery": 194,
-        "stability": 194,
-        "concentration": 194,
-        "thinkingSpeed": 175
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 213,
+        "positioning": 156,
+        "marking": 118,
         "offTheBall": 156,
-        "anticipation": 194,
+        "anticipation": 156,
         "vision": 156,
-        "decisions": 175,
-        "communication": 175,
-        "gameReading": 194,
-        "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -86,16 +87,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 194,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "Defender known for his versatility and composure in 2010s Paraguayan Primera División.",

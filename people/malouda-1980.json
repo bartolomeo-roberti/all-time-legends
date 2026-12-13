@@ -12,41 +12,42 @@
     "features": "He has a strong, upright posture and a powerful physique that belies his age. His gait is purposeful and direct, reflecting his attacking intent."
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "LFW",
+    "role": "midfielder",
+    "mainPosition": "LMF",
     "otherPositions": [
       { "position": "RFW", "level": 3 },
       { "position": "LAM", "level": 3 },
-      { "position": "RAM", "level": 2 }
+      { "position": "RAM", "level": 2 },
+      { "position": "LFW", "level": 3 }
     ],
     "foot": "left",
-    "stature": 213,
+    "stature": 194,
     "primeYear": 2006,
     "mainClub": "lyon-1950",
     "attributes": {
       "technical": {
         "ballControl": 213,
         "dribbling": 213,
-        "finishing": 194,
+        "finishing": 175,
         "longShots": 194,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 194,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 213,
         "heading": 137,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 194,
         "balance": 194,
-        "strength": 194,
+        "strength": 175,
         "stamina": 213,
         "elevation": 156,
         "reactions": 194,
         "flexibility": 175,
-        "robustness": 194
+        "robustness": 175
       },
       "mental": {
         "composure": 194,
@@ -55,14 +56,14 @@
         "flair": 194,
         "determination": 194,
         "aggression": 175,
-        "bravery": 194,
+        "bravery": 175,
         "stability": 175,
         "concentration": 194,
         "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 194,
-        "marking": 137,
+        "marking": 156,
         "offTheBall": 194,
         "anticipation": 194,
         "vision": 194,
@@ -86,12 +87,12 @@
       },
       "intangibles": {
         "naturalFitness": 194,
-        "professionalism": 194,
+        "professionalism": 175,
         "versatility": 194,
-        "adaptability": 194,
-        "injuryResistance": 194,
-        "sportsmanship": 194,
-        "roleLearning": 194,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 194,
         "ambition": 194,
         "bigGameTemperament": 194

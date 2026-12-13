@@ -13,12 +13,12 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RAM",
+    "mainPosition": "RMF",
     "otherPositions": [
       { "position": "LFW", "level": 3 },
       { "position": "LAM", "level": 2 },
       { "position": "RFW", "level": 3 },
-      { "position": "RMF", "level": 3 }
+      { "position": "RAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 194,
@@ -26,52 +26,52 @@
     "mainClub": "bayern-munich-1900",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 213,
         "dribbling": 213,
-        "finishing": 175,
+        "finishing": 156,
         "longShots": 194,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 194,
-        "heading": 118,
-        "tackling": 118,
-        "sliding": 99
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 213,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 194,
         "acceleration": 194,
         "agility": 194,
         "balance": 194,
-        "strength": 156,
-        "stamina": 175,
-        "elevation": 137,
-        "reactions": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 194,
         "flexibility": 175,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
+        "composure": 194,
         "workRate": 194,
-        "leadership": 156,
+        "leadership": 175,
         "flair": 194,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
         "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "concentration": 194,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 118,
+        "positioning": 194,
+        "marking": 156,
         "offTheBall": 194,
-        "anticipation": 175,
+        "anticipation": 194,
         "vision": 194,
         "decisions": 194,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -86,16 +86,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 194,
+        "professionalism": 194,
         "versatility": 175,
         "adaptability": 175,
-        "injuryResistance": 137,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
       }
     },
     "playingStyle": "CFW known for creativity and versatility; a technically gifted forward for Germany in the mid-2000s.",

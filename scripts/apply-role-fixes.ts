@@ -4,7 +4,9 @@
 // positions, keeps the old main as a third-level alternative when the change stays in the same line, and deletes the list
 // if it ends empty. A full-back gains the slot at level 2 unless a wide position is already listed. Everything goes to the
 // canonical writer in one commit.
-// Usage: node scripts/apply-role-fixes.ts [--apply]   (without --apply it prints what it would write)
+// Usage: node scripts/apply-role-fixes.ts [--apply] [--roles <file>]   (without --apply it prints what it would write)
+// --roles <file> reads the position rows from <file> (absolute or relative to the cwd) instead of
+// scripts/out/open/roles-final.json, and skips the full-back part entirely.
 import fs from 'node:fs'
 import path from 'node:path'
 import { OUT, args, commit, readAlmanac, type Change, type Doc } from './lib/almanac.ts'
@@ -15,8 +17,16 @@ const label = apply ? 'WRITE' : 'WOULD WRITE'
 
 const almanac = readAlmanac()
 const open = path.join(OUT, 'open')
-const roleRows = JSON.parse(fs.readFileSync(path.join(open, 'roles-final.json'), 'utf8')) as { id: string; main: string; pos: string; kind: 'line' | 'slot'; why: string }[]
-const fullbackRows = JSON.parse(fs.readFileSync(path.join(open, 'fullbacks.json'), 'utf8')) as [string, string, string, string, number][]
+const rolesFlag = flags.get('roles')
+if (rolesFlag === true) {
+  console.error('--roles needs a file path')
+  process.exit(1)
+}
+const rolesPath = rolesFlag === undefined ? path.join(open, 'roles-final.json') : path.resolve(rolesFlag)
+const roleRows = JSON.parse(fs.readFileSync(rolesPath, 'utf8')) as { id: string; main: string; pos: string; kind: 'line' | 'slot'; why: string }[]
+const fullbackRows: [string, string, string, string, number][] = rolesFlag === undefined
+  ? JSON.parse(fs.readFileSync(path.join(open, 'fullbacks.json'), 'utf8'))
+  : []
 
 /** The line each position belongs to, as the role the format stores. */
 const LINE: Record<string, string> = {
