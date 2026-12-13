@@ -11,7 +11,10 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 175,
     "primeYear": 1992,
@@ -19,51 +22,51 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 213,
+        "dribbling": 194,
         "finishing": 194,
-        "longShots": 175,
+        "longShots": 156,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 156,
-        "heading": 175,
+        "crossing": 175,
+        "heading": 156,
         "tackling": 118,
-        "sliding": 118
+        "sliding": 99
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 213,
-        "balance": 194,
-        "strength": 156,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
         "stamina": 175,
         "elevation": 156,
-        "reactions": 194,
+        "reactions": 175,
         "flexibility": 175,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 175,
         "workRate": 194,
-        "leadership": 137,
-        "flair": 194,
+        "leadership": 156,
+        "flair": 175,
         "determination": 175,
         "aggression": 156,
-        "bravery": 175,
-        "stability": 156,
+        "bravery": 156,
+        "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 194,
         "marking": 118,
-        "offTheBall": 213,
-        "anticipation": 194,
+        "offTheBall": 194,
+        "anticipation": 175,
         "vision": 175,
         "decisions": 175,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,10 +81,10 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 175,
+        "versatility": 175,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,

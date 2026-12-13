@@ -13,62 +13,63 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LMF",
+    "mainPosition": "LAM",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "LDF", "level": 3 },
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "left",
-    "stature": 232,
+    "stature": 213,
     "primeYear": 1994,
     "mainClub": "milan-1899",
     "attributes": {
       "technical": {
         "ballControl": 232,
         "dribbling": 232,
-        "finishing": 194,
+        "finishing": 175,
         "longShots": 194,
-        "shortPassing": 232,
-        "longPassing": 213,
-        "crossing": 213,
-        "heading": 175,
-        "tackling": 156,
-        "sliding": 137
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 232,
         "balance": 213,
-        "strength": 194,
-        "stamina": 213,
-        "elevation": 175,
-        "reactions": 213,
-        "flexibility": 194,
-        "robustness": 194
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
-        "composure": 232,
-        "workRate": 213,
-        "leadership": 213,
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 156,
         "flair": 232,
-        "determination": 213,
-        "aggression": 175,
-        "bravery": 213,
-        "stability": 213,
-        "concentration": 213,
-        "thinkingSpeed": 232
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 232,
-        "marking": 156,
-        "offTheBall": 232,
-        "anticipation": 232,
-        "vision": 232,
-        "decisions": 232,
-        "communication": 213,
-        "gameReading": 232,
-        "tacticalDiscipline": 213,
-        "gameManagement": 213
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,16 +84,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 213,
-        "versatility": 213,
-        "adaptability": 232,
-        "injuryResistance": 213,
-        "sportsmanship": 213,
-        "roleLearning": 213,
-        "consistency": 232,
-        "ambition": 232,
-        "bigGameTemperament": 232
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 194
       }
     },
     "playingStyle": "An elegant, left-footed technician deployed primarily as left back or left midfielder, Leonardo was celebrated for superb ball control, vision, and refined crossing and delivery. He was an attacking force from the left flank, combining silky dribbling with incisive through balls ",

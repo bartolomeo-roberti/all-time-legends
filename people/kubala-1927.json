@@ -12,12 +12,12 @@
     "features": "Broad-shouldered and barrel-chested for a forward; notably powerful build that made him extremely difficult to dispossess while retaining remarkable agility and balance."
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "CFW",
+    "role": "midfielder",
+    "mainPosition": "CAM",
     "otherPositions": [
       { "position": "CMF", "level": 2 },
       { "position": "RFW", "level": 2 },
-      { "position": "CAM", "level": 3 }
+      { "position": "CFW", "level": 3 }
     ],
     "foot": "right",
     "stature": 232,
@@ -27,35 +27,35 @@
       "technical": {
         "ballControl": 232,
         "dribbling": 232,
-        "finishing": 232,
+        "finishing": 213,
         "longShots": 213,
         "shortPassing": 232,
         "longPassing": 213,
-        "crossing": 213,
-        "heading": 213,
+        "crossing": 194,
+        "heading": 194,
         "tackling": 118,
         "sliding": 99
       },
       "physical": {
-        "pace": 232,
-        "acceleration": 232,
+        "pace": 213,
+        "acceleration": 213,
         "agility": 232,
         "balance": 232,
-        "strength": 213,
-        "stamina": 232,
-        "elevation": 213,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 194,
         "reactions": 232,
         "flexibility": 213,
-        "robustness": 232
+        "robustness": 194
       },
       "mental": {
         "composure": 232,
-        "workRate": 232,
-        "leadership": 213,
+        "workRate": 213,
+        "leadership": 194,
         "flair": 232,
         "determination": 232,
-        "aggression": 194,
-        "bravery": 213,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 213,
         "concentration": 232,
         "thinkingSpeed": 232
@@ -85,13 +85,13 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 232,
-        "professionalism": 213,
+        "naturalFitness": 213,
+        "professionalism": 232,
         "versatility": 213,
-        "adaptability": 213,
+        "adaptability": 232,
         "injuryResistance": 213,
-        "sportsmanship": 213,
-        "roleLearning": 213,
+        "sportsmanship": 232,
+        "roleLearning": 232,
         "consistency": 232,
         "ambition": 232,
         "bigGameTemperament": 232

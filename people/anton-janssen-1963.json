@@ -11,62 +11,63 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LMF",
+    "mainPosition": "LAM",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 137,
+    "stature": 194,
     "primeYear": 1988,
     "mainClub": "psv-eindhoven-1913",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 137,
-        "longShots": 137,
-        "shortPassing": 194,
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 213,
         "longPassing": 175,
-        "crossing": 137,
+        "crossing": 194,
         "heading": 118,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
-        "balance": 137,
-        "strength": 156,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
         "stamina": 175,
-        "elevation": 118,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 175,
         "leadership": 137,
-        "flair": 118,
-        "determination": 156,
+        "flair": 194,
+        "determination": 175,
         "aggression": 137,
-        "bravery": 156,
-        "stability": 137,
+        "bravery": 137,
+        "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 175,
-        "decisions": 175,
-        "communication": 137,
-        "gameReading": 156,
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -81,16 +82,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "CMF known for his tactical intelligence and ball control in the late 1980s; a reliable midfielder for the Netherlands.",

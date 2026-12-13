@@ -13,12 +13,12 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "RFW",
     "otherPositions": [
       { "position": "LAM", "level": 3 },
       { "position": "RAM", "level": 3 },
       { "position": "LFW", "level": 2 },
-      { "position": "RFW", "level": 2 }
+      { "position": "CFW", "level": 3 }
     ],
     "foot": "right",
     "stature": 194,
@@ -26,47 +26,47 @@
     "mainClub": "ujpest-1885",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 175,
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 213,
         "longShots": 175,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 137,
+        "crossing": 175,
         "heading": 175,
-        "tackling": 137,
-        "sliding": 137
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
         "pace": 194,
         "acceleration": 194,
         "agility": 175,
         "balance": 175,
-        "strength": 213,
-        "stamina": 194,
-        "elevation": 213,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 194
+        "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 175,
-        "leadership": 156,
-        "flair": 156,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 175,
-        "stability": 175,
-        "concentration": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 137,
-        "offTheBall": 175,
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 156,
+        "vision": 175,
         "decisions": 175,
         "communication": 137,
         "gameReading": 175,
@@ -86,14 +86,14 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 175,
         "bigGameTemperament": 156
       }

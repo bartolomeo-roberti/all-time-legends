@@ -11,33 +11,34 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "LAM",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2018,
     "mainClub": "fk-partizan-1945",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 118,
-        "longShots": 137,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 156,
         "shortPassing": 194,
-        "longPassing": 175,
+        "longPassing": 156,
         "crossing": 137,
-        "heading": 99,
+        "heading": 118,
         "tackling": 99,
         "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
         "balance": 156,
-        "strength": 99,
+        "strength": 118,
         "stamina": 137,
         "elevation": 118,
         "reactions": 156,
@@ -46,27 +47,27 @@
       },
       "mental": {
         "composure": 156,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 118,
         "flair": 175,
         "determination": 137,
-        "aggression": 99,
-        "bravery": 118,
+        "aggression": 118,
+        "bravery": 99,
         "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 137,
         "marking": 99,
-        "offTheBall": 156,
+        "offTheBall": 175,
         "anticipation": 156,
-        "vision": 194,
-        "decisions": 175,
-        "communication": 137,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "vision": 175,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -82,15 +83,15 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "playingStyle": "Central midfielder known for his creativity and technical skill; a promising talent in Serbia's league during the mid-2010s.",

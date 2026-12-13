@@ -13,25 +13,25 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "RFW",
     "otherPositions": [
-      { "position": "RFW", "level": 3 },
-      { "position": "CAM", "level": 2 }
+      { "position": "CAM", "level": 2 },
+      { "position": "CFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 232,
+    "stature": 213,
     "primeYear": 1979,
     "mainClub": "nottingham-forest-1865",
     "attributes": {
       "technical": {
         "ballControl": 213,
-        "dribbling": 232,
+        "dribbling": 213,
         "finishing": 232,
         "longShots": 194,
         "shortPassing": 194,
         "longPassing": 175,
         "crossing": 175,
-        "heading": 194,
+        "heading": 175,
         "tackling": 99,
         "sliding": 80
       },
@@ -40,36 +40,36 @@
         "acceleration": 232,
         "agility": 213,
         "balance": 213,
-        "strength": 194,
-        "stamina": 213,
+        "strength": 175,
+        "stamina": 194,
         "elevation": 175,
         "reactions": 213,
         "flexibility": 194,
-        "robustness": 213
+        "robustness": 175
       },
       "mental": {
         "composure": 213,
-        "workRate": 232,
-        "leadership": 213,
-        "flair": 232,
-        "determination": 232,
-        "aggression": 194,
-        "bravery": 213,
-        "stability": 213,
-        "concentration": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
         "thinkingSpeed": 213
       },
       "tactical": {
         "positioning": 213,
         "marking": 99,
         "offTheBall": 232,
-        "anticipation": 232,
+        "anticipation": 213,
         "vision": 194,
-        "decisions": 213,
-        "communication": 213,
-        "gameReading": 213,
-        "tacticalDiscipline": 194,
-        "gameManagement": 194
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -84,15 +84,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 232,
-        "versatility": 194,
-        "adaptability": 213,
-        "injuryResistance": 194,
-        "sportsmanship": 213,
-        "roleLearning": 213,
-        "consistency": 213,
-        "ambition": 232,
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
         "bigGameTemperament": 213
       }
     },

@@ -11,9 +11,10 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
     "otherPositions": [
-      { "position": "RFW", "level": 3 }
+      { "position": "RFW", "level": 3 },
+      { "position": "CFW", "level": 3 }
     ],
     "foot": "right",
     "stature": 194,
@@ -21,14 +22,14 @@
     "mainClub": "columbus-crew-1994",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 213,
         "dribbling": 213,
         "finishing": 194,
-        "longShots": 156,
+        "longShots": 175,
         "shortPassing": 175,
-        "longPassing": 137,
+        "longPassing": 156,
         "crossing": 156,
-        "heading": 118,
+        "heading": 137,
         "tackling": 80,
         "sliding": 61
       },
@@ -39,7 +40,7 @@
         "balance": 194,
         "strength": 137,
         "stamina": 175,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 194,
         "flexibility": 175,
         "robustness": 156
@@ -47,13 +48,13 @@
       "mental": {
         "composure": 175,
         "workRate": 194,
-        "leadership": 118,
+        "leadership": 137,
         "flair": 194,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 137,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
@@ -81,8 +82,8 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 194,
+        "professionalism": 175,
         "versatility": 156,
         "adaptability": 175,
         "injuryResistance": 156,

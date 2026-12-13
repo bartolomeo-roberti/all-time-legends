@@ -9,10 +9,11 @@
   "nationality": "COL",
   "appearance": { "height": 163, "hairStyle": "crest", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
   "player": {
-    "role": "forward",
-    "mainPosition": "CAM",
+    "role": "midfielder",
+    "mainPosition": "LAM",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CFW", "level": 3 },
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 194,
@@ -20,52 +21,52 @@
     "mainClub": "santos-laguna-1982",
     "attributes": {
       "technical": {
-        "ballControl": 232,
-        "dribbling": 250,
-        "finishing": 213,
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 194,
         "longShots": 194,
-        "shortPassing": 194,
+        "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 137,
-        "heading": 137,
-        "tackling": 99,
-        "sliding": 80
+        "crossing": 175,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 232,
-        "acceleration": 250,
-        "agility": 232,
-        "balance": 213,
-        "strength": 156,
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 194,
+        "strength": 137,
         "stamina": 175,
-        "elevation": 156,
-        "reactions": 213,
+        "elevation": 137,
+        "reactions": 194,
         "flexibility": 175,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 194,
         "workRate": 175,
-        "leadership": 137,
-        "flair": 232,
+        "leadership": 156,
+        "flair": 213,
         "determination": 175,
         "aggression": 156,
         "bravery": 137,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 194,
         "marking": 80,
-        "offTheBall": 232,
-        "anticipation": 213,
-        "vision": 175,
-        "decisions": 194,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
         "communication": 137,
         "gameReading": 175,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -80,15 +81,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 175,
-        "ambition": 175,
+        "ambition": 194,
         "bigGameTemperament": 175
       }
     },

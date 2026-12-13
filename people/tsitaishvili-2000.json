@@ -11,62 +11,63 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "LFW",
+    "mainPosition": "RFW",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "LFW", "level": 3 }
     ],
     "foot": "left",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2026,
     "mainClub": "dynamo-kyiv-1927",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 194,
-        "finishing": 156,
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
         "longShots": 175,
-        "shortPassing": 213,
-        "longPassing": 175,
-        "crossing": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 175,
         "heading": 137,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 213,
-        "agility": 194,
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 213,
         "balance": 194,
-        "strength": 175,
-        "stamina": 194,
+        "strength": 156,
+        "stamina": 175,
         "elevation": 156,
-        "reactions": 194,
+        "reactions": 175,
         "flexibility": 175,
         "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 213,
-        "leadership": 156,
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
         "flair": 194,
-        "determination": 194,
+        "determination": 175,
         "aggression": 156,
-        "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 194
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 118,
+        "marking": 61,
         "offTheBall": 194,
-        "anticipation": 194,
-        "vision": 213,
-        "decisions": 194,
-        "communication": 156,
-        "gameReading": 194,
-        "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -81,16 +82,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 194,
-        "consistency": 175,
-        "ambition": 194,
-        "bigGameTemperament": 175
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "CMF known for creative dribbling and chance creation in the mid-2020s; Ukraine's technical midfield orchestrator.",

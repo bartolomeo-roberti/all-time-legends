@@ -18,12 +18,13 @@
     "features": "Strong angular jaw, intense dark eyes, broad-shouldered and physically imposing for a wide player. Composed, almost imperious presence on the ball despite directness of his play. Mediterranean complex"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "RFW",
+    "role": "midfielder",
+    "mainPosition": "RAM",
     "otherPositions": [
       { "position": "LFW", "level": 2 },
       { "position": "RMF", "level": 3 },
-      { "position": "CAM", "level": 3 }
+      { "position": "CAM", "level": 3 },
+      { "position": "RFW", "level": 3 }
     ],
     "foot": "right",
     "stature": 232,
@@ -35,12 +36,12 @@
         "dribbling": 232,
         "finishing": 194,
         "longShots": 194,
-        "shortPassing": 213,
+        "shortPassing": 232,
         "longPassing": 213,
         "crossing": 232,
         "heading": 156,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
@@ -49,34 +50,34 @@
         "balance": 213,
         "strength": 194,
         "stamina": 213,
-        "elevation": 156,
+        "elevation": 175,
         "reactions": 213,
         "flexibility": 194,
         "robustness": 194
       },
       "mental": {
-        "composure": 213,
+        "composure": 232,
         "workRate": 213,
-        "leadership": 213,
+        "leadership": 194,
         "flair": 232,
-        "determination": 232,
+        "determination": 213,
         "aggression": 175,
         "bravery": 194,
         "stability": 194,
         "concentration": 213,
-        "thinkingSpeed": 213
+        "thinkingSpeed": 232
       },
       "tactical": {
         "positioning": 213,
-        "marking": 118,
-        "offTheBall": 213,
-        "anticipation": 213,
+        "marking": 137,
+        "offTheBall": 232,
+        "anticipation": 232,
         "vision": 232,
-        "decisions": 213,
+        "decisions": 232,
         "communication": 194,
-        "gameReading": 213,
-        "tacticalDiscipline": 194,
-        "gameManagement": 194
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -96,9 +97,9 @@
         "versatility": 194,
         "adaptability": 213,
         "injuryResistance": 194,
-        "sportsmanship": 156,
-        "roleLearning": 194,
-        "consistency": 213,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 232,
         "ambition": 232,
         "bigGameTemperament": 232
       }

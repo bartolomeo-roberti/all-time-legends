@@ -11,30 +11,33 @@
     "skinTone": "medium"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "CFW",
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2022,
     "mainClub": "leeds-1919",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 175,
         "finishing": 156,
         "longShots": 137,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
-        "heading": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 118,
         "tackling": 99,
-        "sliding": 99
+        "sliding": 80
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
         "agility": 175,
-        "balance": 156,
+        "balance": 175,
         "strength": 137,
         "stamina": 156,
         "elevation": 137,
@@ -43,7 +46,7 @@
         "robustness": 137
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 175,
         "leadership": 118,
         "flair": 156,
@@ -51,20 +54,20 @@
         "aggression": 137,
         "bravery": 137,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
         "marking": 99,
         "offTheBall": 175,
         "anticipation": 156,
-        "vision": 137,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -79,12 +82,12 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 137,
         "ambition": 156,

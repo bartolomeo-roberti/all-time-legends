@@ -10,46 +10,49 @@
   "appearance": { "height": 170, "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1995,
     "mainClub": "sporting-cristal-1955",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 137,
-        "finishing": 194,
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 175,
         "longShots": 137,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 99,
-        "heading": 213,
-        "tackling": 61,
-        "sliding": 42
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
         "balance": 156,
-        "strength": 213,
-        "stamina": 175,
-        "elevation": 194,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 194
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
-        "workRate": 194,
-        "leadership": 137,
-        "flair": 118,
-        "determination": 175,
-        "aggression": 213,
-        "bravery": 194,
-        "stability": 156,
-        "concentration": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
@@ -57,11 +60,11 @@
         "marking": 61,
         "offTheBall": 175,
         "anticipation": 156,
-        "vision": 118,
+        "vision": 137,
         "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -77,7 +80,7 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 156,
@@ -86,7 +89,7 @@
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "Forward known for dribbling and flair; 1980s Peruvian winger.",

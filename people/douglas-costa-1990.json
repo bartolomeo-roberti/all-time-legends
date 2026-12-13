@@ -13,12 +13,12 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "RFW",
+    "mainPosition": "LFW",
     "otherPositions": [
       { "position": "RAM", "level": 3 },
       { "position": "LAM", "level": 3 },
       { "position": "CAM", "level": 2 },
-      { "position": "LFW", "level": 3 }
+      { "position": "RFW", "level": 3 }
     ],
     "foot": "left",
     "stature": 213,
@@ -29,7 +29,7 @@
         "ballControl": 232,
         "dribbling": 232,
         "finishing": 175,
-        "longShots": 194,
+        "longShots": 175,
         "shortPassing": 194,
         "longPassing": 175,
         "crossing": 194,
@@ -40,13 +40,13 @@
       "physical": {
         "pace": 232,
         "acceleration": 232,
-        "agility": 232,
-        "balance": 213,
-        "strength": 175,
+        "agility": 213,
+        "balance": 194,
+        "strength": 156,
         "stamina": 175,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 194,
-        "flexibility": 194,
+        "flexibility": 175,
         "robustness": 156
       },
       "mental": {
@@ -56,17 +56,17 @@
         "flair": 213,
         "determination": 175,
         "aggression": 156,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 99,
-        "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 175,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 194,
         "decisions": 175,
         "communication": 137,
         "gameReading": 175,
@@ -90,10 +90,10 @@
         "professionalism": 156,
         "versatility": 175,
         "adaptability": 175,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 175,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 175,
         "bigGameTemperament": 175
       }

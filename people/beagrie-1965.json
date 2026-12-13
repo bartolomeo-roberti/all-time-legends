@@ -5,12 +5,13 @@
   "appearance": { "height": 173, "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "CFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1993,
     "mainClub": "everton-1878",
     "attributes": {
@@ -18,22 +19,22 @@
         "ballControl": 156,
         "dribbling": 175,
         "finishing": 137,
-        "longShots": 156,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
         "crossing": 156,
-        "heading": 118,
-        "tackling": 118,
-        "sliding": 99
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
-        "agility": 175,
+        "agility": 156,
         "balance": 156,
         "strength": 137,
         "stamina": 156,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 137
@@ -42,25 +43,25 @@
         "composure": 137,
         "workRate": 175,
         "leadership": 118,
-        "flair": 175,
+        "flair": 156,
         "determination": 156,
         "aggression": 137,
         "bravery": 137,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 99,
         "offTheBall": 156,
         "anticipation": 156,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -77,12 +78,12 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 156,
-        "adaptability": 156,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
       }

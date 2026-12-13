@@ -10,60 +10,63 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "CFW",
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "left",
-    "stature": 232,
+    "stature": 213,
     "primeYear": 1992,
     "mainClub": "lazio-1900",
     "attributes": {
       "technical": {
-        "ballControl": 213,
+        "ballControl": 232,
         "dribbling": 232,
-        "finishing": 232,
-        "longShots": 213,
-        "shortPassing": 194,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 213,
         "longPassing": 175,
-        "crossing": 175,
-        "heading": 194,
-        "tackling": 99,
-        "sliding": 80
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 232,
-        "acceleration": 232,
+        "pace": 213,
+        "acceleration": 213,
         "agility": 213,
-        "balance": 213,
-        "strength": 194,
+        "balance": 194,
+        "strength": 175,
         "stamina": 194,
-        "elevation": 194,
+        "elevation": 156,
         "reactions": 213,
         "flexibility": 194,
-        "robustness": 194
+        "robustness": 175
       },
       "mental": {
-        "composure": 213,
-        "workRate": 213,
-        "leadership": 194,
-        "flair": 213,
-        "determination": 232,
-        "aggression": 194,
-        "bravery": 213,
-        "stability": 194,
-        "concentration": 213,
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
         "thinkingSpeed": 213
       },
       "tactical": {
         "positioning": 213,
-        "marking": 99,
-        "offTheBall": 232,
+        "marking": 137,
+        "offTheBall": 213,
         "anticipation": 213,
-        "vision": 194,
+        "vision": 213,
         "decisions": 213,
-        "communication": 194,
-        "gameReading": 213,
-        "tacticalDiscipline": 194,
-        "gameManagement": 194
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,16 +81,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 232,
+        "naturalFitness": 194,
+        "professionalism": 194,
         "versatility": 175,
-        "adaptability": 213,
-        "injuryResistance": 194,
-        "sportsmanship": 213,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
         "roleLearning": 194,
-        "consistency": 213,
-        "ambition": 232,
-        "bigGameTemperament": 213
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 194
       }
     },
     "playingStyle": "1990s attacking forward famed for explosive acceleration, dribbling, and clinical finishing.",

@@ -10,10 +10,11 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "CAM",
+    "role": "midfielder",
+    "mainPosition": "LAM",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CFW", "level": 3 },
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -21,28 +22,28 @@
     "mainClub": "deportivo-alaves-1921",
     "attributes": {
       "technical": {
-        "ballControl": 213,
+        "ballControl": 194,
         "dribbling": 213,
-        "finishing": 194,
-        "longShots": 194,
+        "finishing": 156,
+        "longShots": 175,
         "shortPassing": 194,
         "longPassing": 156,
         "crossing": 175,
-        "heading": 156,
+        "heading": 118,
         "tackling": 99,
         "sliding": 80
       },
       "physical": {
         "pace": 194,
         "acceleration": 194,
-        "agility": 194,
+        "agility": 175,
         "balance": 175,
-        "strength": 156,
+        "strength": 137,
         "stamina": 175,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
@@ -53,15 +54,15 @@
         "aggression": 156,
         "bravery": 137,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 175,
         "marking": 99,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
+        "vision": 194,
         "decisions": 175,
         "communication": 137,
         "gameReading": 175,
@@ -82,15 +83,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Versatile CF with creative link-up play; excels in drifting wide in modern systems.",

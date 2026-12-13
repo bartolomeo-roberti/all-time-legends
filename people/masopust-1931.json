@@ -13,21 +13,21 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LMF",
+    "mainPosition": "CMF",
     "otherPositions": [
-      { "position": "CMF", "level": 2 },
-      { "position": "LAM", "level": 2 }
+      { "position": "LAM", "level": 2 },
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 232,
+    "stature": 213,
     "primeYear": 1962,
     "mainClub": "dukla-prague-1948",
     "attributes": {
       "technical": {
-        "ballControl": 232,
-        "dribbling": 213,
-        "finishing": 175,
-        "longShots": 194,
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 175,
         "shortPassing": 232,
         "longPassing": 213,
         "crossing": 175,
@@ -36,39 +36,39 @@
         "sliding": 156
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 213,
-        "balance": 213,
-        "strength": 194,
-        "stamina": 232,
-        "elevation": 175,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
         "reactions": 213,
-        "flexibility": 194,
-        "robustness": 213
+        "flexibility": 175,
+        "robustness": 194
       },
       "mental": {
-        "composure": 232,
+        "composure": 213,
         "workRate": 232,
-        "leadership": 213,
+        "leadership": 194,
         "flair": 194,
-        "determination": 232,
+        "determination": 213,
         "aggression": 175,
-        "bravery": 213,
+        "bravery": 194,
         "stability": 213,
-        "concentration": 232,
+        "concentration": 213,
         "thinkingSpeed": 232
       },
       "tactical": {
         "positioning": 232,
         "marking": 175,
-        "offTheBall": 232,
+        "offTheBall": 213,
         "anticipation": 232,
         "vision": 232,
         "decisions": 232,
-        "communication": 213,
+        "communication": 194,
         "gameReading": 232,
-        "tacticalDiscipline": 213,
+        "tacticalDiscipline": 232,
         "gameManagement": 213
       },
       "goalkeeping": {
@@ -84,15 +84,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 232,
-        "versatility": 194,
-        "adaptability": 213,
-        "injuryResistance": 213,
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
         "sportsmanship": 213,
         "roleLearning": 213,
         "consistency": 232,
-        "ambition": 232,
+        "ambition": 213,
         "bigGameTemperament": 232
       }
     },

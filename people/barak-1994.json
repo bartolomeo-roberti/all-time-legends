@@ -13,62 +13,63 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "RAM",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "left",
-    "stature": 194,
+    "stature": 175,
     "primeYear": 2020,
     "mainClub": "hellas-verona-1903",
     "attributes": {
       "technical": {
-        "ballControl": 213,
+        "ballControl": 175,
         "dribbling": 175,
         "finishing": 175,
-        "longShots": 232,
-        "shortPassing": 250,
-        "longPassing": 232,
-        "crossing": 156,
-        "heading": 118,
-        "tackling": 156,
-        "sliding": 137
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 175,
-        "acceleration": 156,
+        "acceleration": 175,
         "agility": 175,
-        "balance": 194,
+        "balance": 175,
         "strength": 156,
-        "stamina": 194,
-        "elevation": 137,
-        "reactions": 213,
-        "flexibility": 175,
-        "robustness": 175
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
-        "composure": 213,
+        "composure": 175,
         "workRate": 194,
-        "leadership": 175,
-        "flair": 232,
-        "determination": 213,
-        "aggression": 137,
-        "bravery": 175,
-        "stability": 194,
-        "concentration": 194,
-        "thinkingSpeed": 232
+        "leadership": 137,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 175,
         "marking": 137,
-        "offTheBall": 194,
-        "anticipation": 213,
-        "vision": 250,
-        "decisions": 232,
-        "communication": 175,
-        "gameReading": 213,
-        "tacticalDiscipline": 194,
-        "gameManagement": 213
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,16 +84,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 213,
-        "versatility": 156,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 175,
         "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 194,
-        "roleLearning": 194,
-        "consistency": 175,
-        "ambition": 194,
-        "bigGameTemperament": 194
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "Central Midfielder known for his box-to-box energy and goal-scoring threat; 1994 era.",

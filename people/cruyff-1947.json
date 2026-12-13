@@ -12,11 +12,11 @@
     "features": "Wiry, slender frame that belied explosive pace and strength. Sharp angular features and a piercing, analytical gaze. The No. 14 shirt — unusual in an era of 1 to 11 — became inseparable from his ident"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "CFW",
+    "role": "midfielder",
+    "mainPosition": "CAM",
     "otherPositions": [
-      { "position": "CAM", "level": 3 },
-      { "position": "CMF", "level": 2 }
+      { "position": "CMF", "level": 2 },
+      { "position": "CFW", "level": 3 }
     ],
     "foot": "right",
     "stature": 250,
@@ -30,7 +30,7 @@
         "longShots": 213,
         "shortPassing": 250,
         "longPassing": 232,
-        "crossing": 194,
+        "crossing": 213,
         "heading": 175,
         "tackling": 137,
         "sliding": 99
@@ -40,7 +40,7 @@
         "acceleration": 232,
         "agility": 232,
         "balance": 232,
-        "strength": 194,
+        "strength": 175,
         "stamina": 213,
         "elevation": 175,
         "reactions": 232,
@@ -48,20 +48,20 @@
         "robustness": 194
       },
       "mental": {
-        "composure": 250,
+        "composure": 232,
         "workRate": 232,
         "leadership": 232,
         "flair": 250,
         "determination": 232,
-        "aggression": 175,
-        "bravery": 213,
-        "stability": 232,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 213,
         "concentration": 232,
         "thinkingSpeed": 250
       },
       "tactical": {
         "positioning": 232,
-        "marking": 137,
+        "marking": 156,
         "offTheBall": 250,
         "anticipation": 250,
         "vision": 250,
@@ -69,7 +69,7 @@
         "communication": 232,
         "gameReading": 250,
         "tacticalDiscipline": 232,
-        "gameManagement": 250
+        "gameManagement": 232
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -84,7 +84,7 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 213,
+        "naturalFitness": 232,
         "professionalism": 232,
         "versatility": 232,
         "adaptability": 232,
@@ -92,7 +92,7 @@
         "sportsmanship": 213,
         "roleLearning": 232,
         "consistency": 232,
-        "ambition": 250,
+        "ambition": 232,
         "bigGameTemperament": 250
       }
     },

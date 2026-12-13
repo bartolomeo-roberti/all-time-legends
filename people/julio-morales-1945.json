@@ -11,7 +11,10 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 194,
     "primeYear": 1971,
@@ -19,51 +22,51 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 175,
+        "dribbling": 213,
         "finishing": 213,
-        "longShots": 156,
+        "longShots": 175,
         "shortPassing": 156,
-        "longPassing": 118,
-        "crossing": 99,
+        "longPassing": 137,
+        "crossing": 175,
         "heading": 194,
-        "tackling": 80,
-        "sliding": 61
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 175,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
         "balance": 175,
         "strength": 175,
-        "stamina": 156,
+        "stamina": 194,
         "elevation": 175,
-        "reactions": 175,
-        "flexibility": 156,
+        "reactions": 194,
+        "flexibility": 175,
         "robustness": 175
       },
       "mental": {
-        "composure": 175,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 156,
-        "determination": 175,
-        "aggression": 156,
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 175,
         "bravery": 175,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 194,
-        "marking": 61,
-        "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 118,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -78,16 +81,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 156
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
       }
     },
     "playingStyle": "CFW known for clinical finishing and aerial dominance in the 1970s; Uruguay's prolific scorer.",

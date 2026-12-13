@@ -10,60 +10,61 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "CAM",
+    "role": "midfielder",
+    "mainPosition": "RAM",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CFW", "level": 3 },
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "right",
-    "stature": 175,
+    "stature": 194,
     "primeYear": 2006,
     "mainClub": "arsenal-1886",
     "attributes": {
       "technical": {
-        "ballControl": 232,
-        "dribbling": 232,
-        "finishing": 137,
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 156,
         "longShots": 156,
-        "shortPassing": 213,
+        "shortPassing": 194,
         "longPassing": 175,
         "crossing": 156,
-        "heading": 99,
-        "tackling": 80,
-        "sliding": 61
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 194,
-        "acceleration": 213,
-        "agility": 232,
-        "balance": 232,
-        "strength": 118,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 213,
+        "strength": 137,
         "stamina": 175,
         "elevation": 137,
         "reactions": 194,
-        "flexibility": 194,
-        "robustness": 137
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
-        "composure": 194,
+        "composure": 175,
         "workRate": 175,
-        "leadership": 118,
-        "flair": 232,
+        "leadership": 137,
+        "flair": 194,
         "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 175,
-        "marking": 80,
+        "marking": 99,
         "offTheBall": 194,
         "anticipation": 194,
-        "vision": 213,
+        "vision": 194,
         "decisions": 194,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 194,
         "tacticalDiscipline": 175,
         "gameManagement": 156
@@ -81,12 +82,12 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 175,
         "adaptability": 175,
-        "injuryResistance": 137,
-        "sportsmanship": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 175,
         "consistency": 175,
         "ambition": 175,

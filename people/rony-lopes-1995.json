@@ -12,63 +12,64 @@
     "features": "Carries himself with a relaxed, almost nonchalant air, but his quick footwork betrays his underlying athleticism. He has a thoughtful expression, often looking to create something out of nothing."
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "RFW",
+    "role": "midfielder",
+    "mainPosition": "RAM",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "RFW", "level": 3 }
     ],
     "foot": "left",
-    "stature": 194,
+    "stature": 175,
     "primeYear": 2021,
     "mainClub": "lille-osc-1944",
     "attributes": {
       "technical": {
-        "ballControl": 250,
-        "dribbling": 232,
+        "ballControl": 194,
+        "dribbling": 213,
         "finishing": 175,
-        "longShots": 194,
-        "shortPassing": 250,
-        "longPassing": 232,
-        "crossing": 194,
-        "heading": 99,
-        "tackling": 118,
-        "sliding": 99
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 194,
         "acceleration": 213,
-        "agility": 232,
-        "balance": 213,
+        "agility": 194,
+        "balance": 175,
         "strength": 137,
-        "stamina": 194,
+        "stamina": 156,
         "elevation": 137,
-        "reactions": 213,
-        "flexibility": 175,
-        "robustness": 156
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 213,
-        "workRate": 194,
-        "leadership": 156,
-        "flair": 213,
-        "determination": 194,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 194,
-        "concentration": 213,
-        "thinkingSpeed": 232
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 118,
-        "offTheBall": 213,
-        "anticipation": 213,
-        "vision": 250,
-        "decisions": 232,
-        "communication": 156,
-        "gameReading": 232,
-        "tacticalDiscipline": 194,
-        "gameManagement": 194
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,16 +84,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 213,
-        "versatility": 213,
-        "adaptability": 194,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 213,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "Central midfielder known for his technical skill and vision; 2010s, Central Midfielder.",

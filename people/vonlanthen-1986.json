@@ -18,12 +18,12 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
     "otherPositions": [
-      { "position": "LFW", "level": 3 },
       { "position": "RFW", "level": 3 },
       { "position": "LAM", "level": 2 },
-      { "position": "RAM", "level": 2 }
+      { "position": "RAM", "level": 2 },
+      { "position": "CFW", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -31,52 +31,52 @@
     "mainClub": "rb-salzburg-1933",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 232,
+        "ballControl": 194,
+        "dribbling": 194,
         "finishing": 194,
         "longShots": 175,
-        "shortPassing": 194,
-        "longPassing": 156,
-        "crossing": 175,
-        "heading": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 137,
         "tackling": 99,
-        "sliding": 99
+        "sliding": 80
       },
       "physical": {
-        "pace": 232,
-        "acceleration": 232,
-        "agility": 213,
-        "balance": 194,
-        "strength": 175,
-        "stamina": 194,
-        "elevation": 175,
-        "reactions": 194,
-        "flexibility": 194,
-        "robustness": 156
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
-        "workRate": 194,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 213,
-        "determination": 213,
-        "aggression": 156,
-        "bravery": 175,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 194
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
         "marking": 99,
-        "offTheBall": 213,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
-        "decisions": 175,
-        "communication": 118,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 137,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -93,13 +93,13 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 194,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 175,
+        "ambition": 156,
         "bigGameTemperament": 156
       }
     },

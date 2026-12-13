@@ -10,60 +10,61 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "RFW",
+    "role": "midfielder",
+    "mainPosition": "RAM",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "RFW", "level": 3 }
     ],
     "foot": "left",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 2007,
     "mainClub": "torino-2005",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 232,
+        "ballControl": 194,
+        "dribbling": 213,
         "finishing": 175,
-        "longShots": 194,
+        "longShots": 175,
         "shortPassing": 194,
         "longPassing": 175,
         "crossing": 175,
-        "heading": 99,
+        "heading": 137,
         "tackling": 118,
         "sliding": 99
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 232,
-        "agility": 232,
-        "balance": 213,
-        "strength": 118,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
         "stamina": 175,
-        "elevation": 137,
-        "reactions": 194,
+        "elevation": 156,
+        "reactions": 175,
         "flexibility": 175,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 175,
         "workRate": 175,
-        "leadership": 118,
-        "flair": 213,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 137,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 99,
+        "marking": 118,
         "offTheBall": 194,
-        "anticipation": 194,
+        "anticipation": 175,
         "vision": 194,
         "decisions": 175,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 156,
         "gameManagement": 156
@@ -82,15 +83,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 137,
+        "professionalism": 156,
         "versatility": 156,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "CMF known for creative flair and set-piece mastery; Torino’s talisman in mid-2000s.",

@@ -11,37 +11,38 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LMF",
+    "mainPosition": "LAM",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "left",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2026,
     "mainClub": "sk-slavia-prague-1892",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 156,
         "dribbling": 156,
-        "finishing": 118,
+        "finishing": 137,
         "longShots": 137,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
         "heading": 99,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 156,
         "balance": 137,
         "strength": 118,
-        "stamina": 156,
+        "stamina": 137,
         "elevation": 118,
         "reactions": 137,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 118
       },
       "mental": {
@@ -57,11 +58,11 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 99,
-        "offTheBall": 137,
+        "offTheBall": 156,
         "anticipation": 137,
-        "vision": 156,
+        "vision": 137,
         "decisions": 137,
         "communication": 118,
         "gameReading": 137,
@@ -82,14 +83,14 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 118,
+        "professionalism": 137,
         "versatility": 137,
-        "adaptability": 118,
-        "injuryResistance": 118,
-        "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },

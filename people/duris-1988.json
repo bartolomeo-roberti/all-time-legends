@@ -11,54 +11,57 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2013,
     "mainClub": "viktoria-plzen-1911",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 156,
+        "dribbling": 175,
         "finishing": 194,
         "longShots": 156,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 118,
-        "heading": 194,
+        "crossing": 156,
+        "heading": 175,
         "tackling": 80,
-        "sliding": 80
+        "sliding": 61
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 156,
-        "balance": 156,
-        "strength": 194,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
         "stamina": 175,
-        "elevation": 194,
+        "elevation": 156,
         "reactions": 175,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
-        "leadership": 118,
-        "flair": 137,
-        "determination": 156,
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
         "aggression": 156,
-        "bravery": 175,
-        "stability": 137,
+        "bravery": 156,
+        "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
         "marking": 80,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 137,
+        "vision": 156,
         "decisions": 156,
         "communication": 137,
         "gameReading": 156,
@@ -86,8 +89,8 @@
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Center-forward known for his physicality and goal-scoring ability; a powerful striker in 2010s Slovak football.",

@@ -5,7 +5,10 @@
   "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 137,
     "primeYear": 1998,
@@ -13,20 +16,20 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 175,
-        "longShots": 137,
-        "shortPassing": 118,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 137,
         "longPassing": 99,
-        "crossing": 80,
-        "heading": 137,
+        "crossing": 137,
+        "heading": 118,
         "tackling": 61,
         "sliding": 42
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
         "balance": 137,
         "strength": 118,
         "stamina": 137,
@@ -36,23 +39,23 @@
         "robustness": 118
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
+        "composure": 118,
+        "workRate": 137,
         "leadership": 99,
-        "flair": 118,
-        "determination": 137,
+        "flair": 137,
+        "determination": 118,
         "aggression": 118,
         "bravery": 99,
-        "stability": 118,
+        "stability": 99,
         "concentration": 118,
         "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 137,
-        "marking": 61,
-        "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 99,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 118,
         "decisions": 118,
         "communication": 99,
         "gameReading": 118,
@@ -74,7 +77,7 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 118,
-        "versatility": 99,
+        "versatility": 118,
         "adaptability": 118,
         "injuryResistance": 118,
         "sportsmanship": 118,

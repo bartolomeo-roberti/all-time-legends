@@ -16,26 +16,27 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LMF",
+    "mainPosition": "LAM",
     "otherPositions": [
-      { "position": "RMF", "level": 3 }
+      { "position": "RMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 2006,
     "mainClub": "spartak-moscow-1922",
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 175,
+        "dribbling": 194,
         "finishing": 156,
         "longShots": 175,
         "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 156,
+        "crossing": 194,
         "heading": 137,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
         "pace": 194,
@@ -45,33 +46,33 @@
         "strength": 156,
         "stamina": 194,
         "elevation": 137,
-        "reactions": 175,
-        "flexibility": 156,
+        "reactions": 194,
+        "flexibility": 175,
         "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 194,
-        "leadership": 137,
-        "flair": 175,
-        "determination": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 194,
         "aggression": 156,
         "bravery": 156,
-        "stability": 156,
+        "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 137,
+        "positioning": 194,
+        "marking": 118,
         "offTheBall": 194,
-        "anticipation": 175,
+        "anticipation": 194,
         "vision": 194,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
         "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -86,16 +87,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "CMF known for explosive dribbling and long-range shots; dynamic winger in 2000s Ukrainian soccer.",

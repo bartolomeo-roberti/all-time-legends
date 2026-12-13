@@ -4,10 +4,11 @@
   "nationality": "SWE",
   "appearance": { "height": 184, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
-    "role": "forward",
-    "mainPosition": "CAM",
+    "role": "midfielder",
+    "mainPosition": "RAM",
     "otherPositions": [
-      { "position": "LFW", "level": 3 }
+      { "position": "LFW", "level": 3 },
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "left",
     "stature": 137,
@@ -15,52 +16,52 @@
     "mainClub": "bk-hacken-1940",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 194,
-        "finishing": 175,
-        "longShots": 156,
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 137,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 118,
-        "heading": 137,
-        "tackling": 61,
-        "sliding": 42
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 194,
-        "balance": 175,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
         "strength": 137,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
+        "composure": 137,
+        "workRate": 156,
         "leadership": 99,
-        "flair": 175,
-        "determination": 175,
+        "flair": 156,
+        "determination": 137,
         "aggression": 137,
-        "bravery": 137,
+        "bravery": 118,
         "stability": 118,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 61,
-        "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 137,
-        "decisions": 156,
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
         "communication": 99,
         "gameReading": 137,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,16 +76,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 175,
-        "roleLearning": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 137,
-        "ambition": 175,
-        "bigGameTemperament": 137
+        "ambition": 156,
+        "bigGameTemperament": 118
       }
     },
     "playingStyle": "Winger known for direct dribbling and crossing ability; emerging Swedish attacking talent.",

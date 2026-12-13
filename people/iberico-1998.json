@@ -12,9 +12,12 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2026,
     "mainClub": "cd-universidad-san-martin-2004",
     "attributes": {
@@ -22,36 +25,36 @@
         "ballControl": 175,
         "dribbling": 194,
         "finishing": 175,
-        "longShots": 137,
-        "shortPassing": 156,
+        "longShots": 156,
+        "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 99,
-        "heading": 156,
-        "tackling": 61,
-        "sliding": 42
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 194,
+        "pace": 213,
         "acceleration": 213,
-        "agility": 175,
+        "agility": 194,
         "balance": 175,
-        "strength": 156,
-        "stamina": 137,
+        "strength": 137,
+        "stamina": 156,
         "elevation": 137,
         "reactions": 175,
-        "flexibility": 118,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
         "composure": 156,
         "workRate": 175,
-        "leadership": 99,
-        "flair": 156,
-        "determination": 175,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
         "aggression": 137,
         "bravery": 118,
         "stability": 137,
-        "concentration": 156,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
@@ -60,10 +63,10 @@
         "offTheBall": 194,
         "anticipation": 175,
         "vision": 137,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 118,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -82,10 +85,10 @@
         "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 156,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 137

@@ -11,28 +11,31 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2026,
     "mainClub": "cs-universitatea-craiova-2013",
     "attributes": {
       "technical": {
         "ballControl": 156,
         "dribbling": 175,
-        "finishing": 194,
+        "finishing": 156,
         "longShots": 137,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 99,
-        "heading": 137,
+        "crossing": 156,
+        "heading": 118,
         "tackling": 80,
         "sliding": 61
       },
       "physical": {
         "pace": 175,
-        "acceleration": 194,
-        "agility": 175,
+        "acceleration": 175,
+        "agility": 156,
         "balance": 156,
         "strength": 137,
         "stamina": 156,
@@ -42,26 +45,26 @@
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 156,
         "leadership": 118,
-        "flair": 175,
+        "flair": 156,
         "determination": 156,
-        "aggression": 137,
+        "aggression": 118,
         "bravery": 137,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 156,
         "marking": 80,
-        "offTheBall": 194,
-        "anticipation": 175,
+        "offTheBall": 156,
+        "anticipation": 137,
         "vision": 137,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 118,
-        "gameReading": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
         "gameManagement": 118
       },
@@ -78,15 +81,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 156,
+        "roleLearning": 137,
         "consistency": 137,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },

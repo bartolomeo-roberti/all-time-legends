@@ -11,61 +11,62 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LMF",
+    "mainPosition": "RAM",
     "otherPositions": [
-      { "position": "LFW", "level": 3 }
+      { "position": "LFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2008,
     "mainClub": "valencia-1919",
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 194,
+        "dribbling": 194,
+        "finishing": 156,
         "longShots": 175,
         "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 175,
-        "heading": 156,
-        "tackling": 118,
-        "sliding": 118
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 194,
-        "balance": 194,
-        "strength": 175,
+        "balance": 175,
+        "strength": 137,
         "stamina": 175,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 194,
+        "composure": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 194,
+        "flair": 175,
         "determination": 175,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 118,
-        "offTheBall": 213,
-        "anticipation": 194,
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 175,
         "vision": 175,
-        "decisions": 175,
-        "communication": 137,
+        "decisions": 156,
+        "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -82,15 +83,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 175,
+        "professionalism": 175,
+        "versatility": 156,
         "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 175,
-        "roleLearning": 175,
+        "roleLearning": 156,
         "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "2000s CFW known for tricky left-wing dribbling; inverted winger with precise crosses.",

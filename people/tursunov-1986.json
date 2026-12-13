@@ -10,63 +10,64 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "RFW",
+    "role": "midfielder",
+    "mainPosition": "RAM",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "RFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 175,
+    "stature": 118,
     "primeYear": 2012,
     "mainClub": "fc-alania-vladikavkaz-1921",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 137,
         "dribbling": 156,
-        "finishing": 137,
-        "longShots": 175,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 156,
-        "heading": 137,
-        "tackling": 156,
-        "sliding": 137
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
         "agility": 156,
-        "balance": 156,
-        "strength": 175,
-        "stamina": 175,
-        "elevation": 137,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "balance": 137,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
-        "leadership": 137,
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 99,
         "flair": 137,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 175,
-        "decisions": 175,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -81,16 +82,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 156
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
       }
     },
     "playingStyle": "CMF known for his tireless work rate and passing range; a midfield engine in the 2010s Russian league.",

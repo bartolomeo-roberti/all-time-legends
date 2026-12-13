@@ -5,50 +5,53 @@
   "appearance": { "height": 170, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 1970,
     "mainClub": "botev-plovdiv-1912",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 175,
+        "ballControl": 175,
+        "dribbling": 194,
         "finishing": 194,
         "longShots": 156,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 137,
-        "heading": 156,
+        "crossing": 156,
+        "heading": 175,
         "tackling": 99,
         "sliding": 80
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
-        "agility": 175,
+        "agility": 156,
         "balance": 156,
         "strength": 156,
         "stamina": 156,
         "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
         "workRate": 175,
         "leadership": 137,
-        "flair": 175,
+        "flair": 156,
         "determination": 175,
-        "aggression": 156,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 99,
         "offTheBall": 175,
         "anticipation": 156,
@@ -77,9 +80,9 @@
         "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 137
       }

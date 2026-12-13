@@ -10,63 +10,64 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LMF",
+    "role": "forward",
+    "mainPosition": "LFW",
     "otherPositions": [
-      { "position": "RFW", "level": 3 }
+      { "position": "RFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1998,
     "mainClub": "porto-1893",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 137,
-        "longShots": 156,
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 175,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 194,
-        "heading": 137,
-        "tackling": 156,
-        "sliding": 137
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 175,
-        "balance": 175,
-        "strength": 156,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 175,
         "stamina": 175,
-        "elevation": 137,
-        "reactions": 156,
-        "flexibility": 156,
-        "robustness": 156
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
-        "leadership": 137,
-        "flair": 156,
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 194,
         "determination": 175,
         "aggression": 156,
         "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -81,16 +82,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 194
       }
     },
     "playingStyle": "Creative forward/winger known for dribbling and playmaking; flair-driven attacker in 1990s Portuguese football.",

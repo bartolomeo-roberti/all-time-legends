@@ -13,12 +13,12 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "LAM",
     "otherPositions": [
-      { "position": "LAM", "level": 2 },
       { "position": "RAM", "level": 2 },
       { "position": "LMF", "level": 1 },
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 194,
@@ -27,51 +27,51 @@
     "attributes": {
       "technical": {
         "ballControl": 213,
-        "dribbling": 194,
-        "finishing": 213,
-        "longShots": 175,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 194,
         "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 156,
-        "heading": 156,
-        "tackling": 137,
-        "sliding": 118
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 194,
+        "agility": 213,
         "balance": 194,
-        "strength": 175,
-        "stamina": 213,
+        "strength": 156,
+        "stamina": 194,
         "elevation": 156,
         "reactions": 194,
         "flexibility": 175,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 194,
-        "workRate": 232,
-        "leadership": 175,
-        "flair": 194,
-        "determination": 213,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 194,
         "aggression": 156,
-        "bravery": 175,
+        "bravery": 137,
         "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 137,
+        "positioning": 194,
+        "marking": 99,
         "offTheBall": 213,
-        "anticipation": 175,
-        "vision": 175,
+        "anticipation": 194,
+        "vision": 194,
         "decisions": 194,
-        "communication": 156,
-        "gameReading": 175,
+        "communication": 175,
+        "gameReading": 194,
         "tacticalDiscipline": 175,
-        "gameManagement": 175
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -86,16 +86,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 194,
-        "versatility": 213,
-        "adaptability": 194,
-        "injuryResistance": 156,
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 175,
-        "consistency": 175,
+        "consistency": 194,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 194
       }
     },
     "playingStyle": "Central midfielder known for skillful dribbling and creative attacking runs; an offensive midfielder from the 2000s.",

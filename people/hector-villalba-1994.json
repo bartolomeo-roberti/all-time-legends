@@ -11,42 +11,45 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "left",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2017,
     "mainClub": "atlanta-united-fc-2014",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 175,
-        "longShots": 156,
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 137,
         "shortPassing": 156,
-        "longPassing": 118,
-        "crossing": 137,
+        "longPassing": 137,
+        "crossing": 156,
         "heading": 118,
-        "tackling": 61,
-        "sliding": 42
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 232,
-        "acceleration": 232,
-        "agility": 213,
-        "balance": 175,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
         "strength": 137,
         "stamina": 156,
         "elevation": 137,
-        "reactions": 194,
-        "flexibility": 137,
-        "robustness": 156
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 175,
-        "leadership": 99,
-        "flair": 194,
-        "determination": 175,
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
         "aggression": 137,
         "bravery": 137,
         "stability": 137,
@@ -55,15 +58,15 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 42,
-        "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 137,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 156,
         "decisions": 156,
-        "communication": 118,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,15 +81,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 175,
+        "ambition": 156,
         "bigGameTemperament": 156
       }
     },

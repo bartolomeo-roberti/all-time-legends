@@ -13,13 +13,14 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "RFW",
+    "mainPosition": "LFW",
     "otherPositions": [
       { "position": "CDM", "level": 3 },
       { "position": "LDM", "level": 2 },
       { "position": "RDM", "level": 2 },
       { "position": "CAM", "level": 2 },
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "RFW", "level": 3 }
     ],
     "foot": "right",
     "stature": 194,
@@ -27,52 +28,52 @@
     "mainClub": "marseille-1899",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 194,
-        "finishing": 156,
-        "longShots": 175,
-        "shortPassing": 232,
-        "longPassing": 213,
-        "crossing": 175,
-        "heading": 118,
-        "tackling": 213,
-        "sliding": 194
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 232,
-        "acceleration": 250,
-        "agility": 213,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
         "balance": 194,
         "strength": 175,
-        "stamina": 213,
-        "elevation": 99,
-        "reactions": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
         "flexibility": 175,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 213,
-        "workRate": 232,
-        "leadership": 156,
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
         "flair": 194,
-        "determination": 232,
-        "aggression": 175,
-        "bravery": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
         "stability": 156,
-        "concentration": 194,
-        "thinkingSpeed": 213
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 156,
+        "positioning": 175,
+        "marking": 99,
         "offTheBall": 194,
-        "anticipation": 213,
-        "vision": 232,
-        "decisions": 213,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 213,
-        "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -87,15 +88,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 194,
-        "versatility": 175,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 194,
-        "sportsmanship": 175,
-        "roleLearning": 194,
-        "consistency": 194,
-        "ambition": 213,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
         "bigGameTemperament": 156
       }
     },

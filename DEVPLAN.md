@@ -110,3 +110,13 @@ Asked by the user on 2026-12-13 ("pochi esterni di centrocampo"): only 150 of 10
 - [x] 1,212 candidates answered with `scripts/review.ts`; only high-confidence changes kept (89), full-backs and medium confidence left out
 - [x] Applied on the user's instruction to proceed on his own
 - [x] Positions written (old main kept at level 3), 89 players rated again, release v0.5.4. Approved positions written (main position, role, other positions), the changed players rated again, build, validate, commit, push, release v0.5.4
+
+## ✅ M-ROLE-1 — role criteria and a revision of the forwards, wide players and full-backs
+
+Asked by the user on 2026-12-13 after the comparison with the current Serie A (centre-forwards 22.4% against 12.6%, wingers and full-backs below, Candreva stored as RMF, Cafu and Maicon with a wide slot at level 2, Serginho 1971 stored as a central midfielder). The criteria below were approved ("ok") and the user asked for somewhat more right and left sided players than today. Delivered as 0.5.5.
+
+Criteria: RFW/LFW winger of a front three who finishes, little defending (Robben, Salah). RAM/LAM wide attacking midfielder who cuts inside and creates (Candreva, Mahrez). RMF/LMF flank of a flat midfield four with defensive duty (Anderton, Giggs). RDF/LDF full-back; one who attacks like a winger (Cafu, Maicon, Serginho) gets RMF/LMF at level 3 or 4. CFW only a true centre-forward; second strikers go to CAM or a flank. When the evidence is split between the centre and a flank, the flank wins.
+
+- [x] Sample of 31 well-known players run with the criteria and shown to the user; two criteria corrected (wide slot only for attacking full-backs, winger who cuts inside is RAM/LAM)
+- [x] Full run over 4,340 players; 704 main positions changed (high confidence only) and 332 full-back wide slots added or raised, on the user's instruction to apply without a second look
+- [x] Changes written, changed players rated again, build, validate, commit, push, release v0.5.5

@@ -13,11 +13,11 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "RAM",
     "otherPositions": [
       { "position": "LAM", "level": 2 },
-      { "position": "RAM", "level": 2 },
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -25,52 +25,52 @@
     "mainClub": "montpellier-1919",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 232,
-        "finishing": 175,
-        "longShots": 194,
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 175,
         "shortPassing": 194,
         "longPassing": 156,
         "crossing": 175,
-        "heading": 99,
-        "tackling": 80,
-        "sliding": 61
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 194,
-        "acceleration": 213,
-        "agility": 232,
-        "balance": 213,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
         "strength": 137,
         "stamina": 175,
-        "elevation": 156,
-        "reactions": 194,
-        "flexibility": 175,
-        "robustness": 137
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
-        "composure": 194,
+        "composure": 156,
         "workRate": 175,
-        "leadership": 137,
-        "flair": 250,
-        "determination": 194,
-        "aggression": 99,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 137,
         "bravery": 137,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 213
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 80,
-        "offTheBall": 213,
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 213,
-        "decisions": 194,
-        "communication": 118,
-        "gameReading": 175,
-        "tacticalDiscipline": 137,
-        "gameManagement": 156
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -87,14 +87,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 175,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
-        "roleLearning": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
         "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "CMF known for vision and set-piece delivery; a creative hub for France in the mid-2010s.",

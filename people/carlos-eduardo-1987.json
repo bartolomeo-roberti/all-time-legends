@@ -17,61 +17,62 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "LAM",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "left",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 2015,
     "mainClub": "rubin-kazan-1958",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 137,
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 175,
         "longShots": 175,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
-        "heading": 118,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 137,
         "tackling": 137,
         "sliding": 118
       },
       "physical": {
         "pace": 194,
         "acceleration": 194,
-        "agility": 175,
-        "balance": 156,
-        "strength": 137,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
         "stamina": 175,
-        "elevation": 118,
-        "reactions": 156,
-        "flexibility": 156,
-        "robustness": 137
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
+        "composure": 175,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 156,
-        "determination": 156,
-        "aggression": 118,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
         "bravery": 156,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 118,
-        "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 175,
-        "decisions": 156,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -87,16 +88,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 156,
+        "versatility": 175,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "Central midfielder known for precise passing and tactical intelligence; a key playmaker in the mid-2010s Brazilian football scene.",

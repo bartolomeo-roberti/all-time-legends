@@ -18,62 +18,63 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "RFW",
     "otherPositions": [
-      { "position": "LFW", "level": 2 }
+      { "position": "LFW", "level": 2 },
+      { "position": "CFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 232,
+    "stature": 194,
     "primeYear": 1952,
     "mainClub": "nacional-1899",
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 194,
-        "finishing": 213,
+        "dribbling": 213,
+        "finishing": 232,
         "longShots": 175,
-        "shortPassing": 175,
-        "longPassing": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 156,
-        "heading": 194,
-        "tackling": 118,
-        "sliding": 99
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 194,
-        "acceleration": 194,
-        "agility": 175,
-        "balance": 175,
-        "strength": 194,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
         "stamina": 175,
         "elevation": 175,
         "reactions": 194,
         "flexibility": 175,
-        "robustness": 194
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
+        "composure": 194,
         "workRate": 194,
-        "leadership": 175,
-        "flair": 156,
+        "leadership": 156,
+        "flair": 213,
         "determination": 194,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 137,
-        "offTheBall": 194,
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 213,
         "anticipation": 194,
         "vision": 175,
-        "decisions": 175,
-        "communication": 175,
-        "gameReading": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
         "tacticalDiscipline": 175,
-        "gameManagement": 175
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -88,16 +89,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
         "versatility": 156,
         "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
+        "roleLearning": 156,
+        "consistency": 194,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 194
       }
     },
     "playingStyle": "Compact and combative Uruguayan centre-forward with excellent ball control and finishing. Quick off the mark and physical, he embodies the direct attacking style of Río de la Plata football, combining intelligent movement with finishing instinct.",

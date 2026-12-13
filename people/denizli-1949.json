@@ -5,7 +5,10 @@
   "appearance": { "height": 178, "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "left",
     "stature": 194,
     "primeYear": 1975,
@@ -13,51 +16,51 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 232,
+        "dribbling": 194,
+        "finishing": 213,
         "longShots": 175,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 156,
-        "heading": 194,
-        "tackling": 99,
-        "sliding": 80
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 175,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
         "balance": 175,
-        "strength": 175,
-        "stamina": 156,
-        "elevation": 175,
-        "reactions": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
         "flexibility": 156,
         "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 175,
-        "leadership": 175,
-        "flair": 213,
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
         "determination": 194,
         "aggression": 156,
-        "bravery": 175,
-        "stability": 156,
+        "bravery": 156,
+        "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 99,
-        "offTheBall": 232,
-        "anticipation": 213,
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 175,
         "vision": 175,
         "decisions": 175,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -74,10 +77,10 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 156,
+        "versatility": 175,
         "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
         "roleLearning": 175,
         "consistency": 175,
         "ambition": 175,

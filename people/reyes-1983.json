@@ -13,11 +13,11 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "RFW",
+    "mainPosition": "LFW",
     "otherPositions": [
       { "position": "RAM", "level": 3 },
       { "position": "LAM", "level": 3 },
-      { "position": "LFW", "level": 3 }
+      { "position": "RFW", "level": 3 }
     ],
     "foot": "left",
     "stature": 194,
@@ -25,51 +25,51 @@
     "mainClub": "s-l-benfica-1904",
     "attributes": {
       "technical": {
-        "ballControl": 250,
-        "dribbling": 250,
-        "finishing": 232,
-        "longShots": 213,
-        "shortPassing": 232,
-        "longPassing": 194,
-        "crossing": 213,
-        "heading": 137,
-        "tackling": 80,
-        "sliding": 80
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 250,
-        "acceleration": 250,
-        "agility": 250,
-        "balance": 232,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
         "strength": 175,
         "stamina": 194,
         "elevation": 156,
-        "reactions": 213,
-        "flexibility": 213,
-        "robustness": 156
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
       },
       "mental": {
-        "composure": 213,
+        "composure": 194,
         "workRate": 194,
-        "leadership": 175,
-        "flair": 250,
-        "determination": 213,
-        "aggression": 156,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 175,
         "bravery": 175,
-        "stability": 156,
+        "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 213
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 194,
-        "marking": 80,
-        "offTheBall": 232,
+        "marking": 118,
+        "offTheBall": 194,
         "anticipation": 194,
-        "vision": 213,
+        "vision": 194,
         "decisions": 194,
-        "communication": 118,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -86,14 +86,14 @@
       },
       "intangibles": {
         "naturalFitness": 194,
-        "professionalism": 213,
-        "versatility": 213,
-        "adaptability": 194,
-        "injuryResistance": 137,
-        "sportsmanship": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
         "roleLearning": 175,
-        "consistency": 194,
-        "ambition": 213,
+        "consistency": 175,
+        "ambition": 175,
         "bigGameTemperament": 175
       }
     },

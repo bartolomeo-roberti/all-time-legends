@@ -10,31 +10,32 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "LFW",
+    "role": "midfielder",
+    "mainPosition": "LAM",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "LFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 2026,
     "mainClub": "bordeaux-1881",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 194,
-        "finishing": 175,
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
         "longShots": 156,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 137,
+        "crossing": 156,
         "heading": 118,
         "tackling": 99,
         "sliding": 80
       },
       "physical": {
         "pace": 194,
-        "acceleration": 194,
+        "acceleration": 213,
         "agility": 194,
         "balance": 175,
         "strength": 137,
@@ -48,25 +49,25 @@
         "composure": 156,
         "workRate": 175,
         "leadership": 118,
-        "flair": 175,
+        "flair": 194,
         "determination": 156,
         "aggression": 137,
-        "bravery": 137,
+        "bravery": 118,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "concentration": 137,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 156,
         "marking": 99,
-        "offTheBall": 175,
-        "anticipation": 156,
+        "offTheBall": 194,
+        "anticipation": 175,
         "vision": 175,
         "decisions": 156,
-        "communication": 118,
+        "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,14 +84,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 137,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "Georgian modern attacking mid; dribbling flair and final-third creativity.",

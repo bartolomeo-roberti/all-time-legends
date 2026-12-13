@@ -5,59 +5,62 @@
   "appearance": { "height": 167, "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2026,
     "mainClub": "bnei-sakhnin-1996",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 194,
-        "finishing": 213,
-        "longShots": 156,
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 137,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 99,
+        "crossing": 137,
         "heading": 137,
         "tackling": 61,
         "sliding": 42
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 232,
-        "agility": 194,
-        "balance": 175,
-        "strength": 156,
-        "stamina": 137,
-        "elevation": 156,
-        "reactions": 175,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
-        "leadership": 99,
-        "flair": 194,
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 156,
         "determination": 156,
         "aggression": 137,
         "bravery": 118,
-        "stability": 99,
+        "stability": 118,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 61,
-        "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 99,
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
         "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,15 +75,15 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 175,
+        "consistency": 137,
+        "ambition": 156,
         "bigGameTemperament": 137
       }
     },

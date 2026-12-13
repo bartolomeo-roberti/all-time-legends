@@ -16,21 +16,24 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "left",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2005,
     "mainClub": "toluca-fc-1917",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 213,
-        "finishing": 194,
-        "longShots": 175,
-        "shortPassing": 175,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 156,
         "longPassing": 137,
         "crossing": 156,
-        "heading": 137,
+        "heading": 118,
         "tackling": 80,
         "sliding": 61
       },
@@ -40,10 +43,10 @@
         "agility": 213,
         "balance": 194,
         "strength": 137,
-        "stamina": 175,
-        "elevation": 137,
-        "reactions": 194,
-        "flexibility": 175,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
@@ -53,22 +56,22 @@
         "flair": 194,
         "determination": 156,
         "aggression": 137,
-        "bravery": 137,
-        "stability": 156,
-        "concentration": 175,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
         "marking": 61,
-        "offTheBall": 213,
-        "anticipation": 194,
+        "offTheBall": 194,
+        "anticipation": 175,
         "vision": 156,
-        "decisions": 175,
-        "communication": 137,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,15 +86,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
         "bigGameTemperament": 156
       }
     },

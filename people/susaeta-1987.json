@@ -10,10 +10,13 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "RFW",
+    "role": "midfielder",
+    "mainPosition": "RAM",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 194,
     "primeYear": 2013,
     "mainClub": "athletic-bilbao-1898",
     "attributes": {
@@ -21,45 +24,45 @@
         "ballControl": 194,
         "dribbling": 194,
         "finishing": 156,
-        "longShots": 156,
+        "longShots": 175,
         "shortPassing": 194,
         "longPassing": 175,
         "crossing": 194,
         "heading": 137,
-        "tackling": 99,
-        "sliding": 80
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 194,
         "balance": 175,
-        "strength": 137,
+        "strength": 156,
         "stamina": 194,
         "elevation": 156,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 213,
+        "workRate": 194,
         "leadership": 156,
         "flair": 175,
         "determination": 175,
         "aggression": 137,
-        "bravery": 137,
+        "bravery": 156,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 99,
+        "positioning": 194,
+        "marking": 118,
         "offTheBall": 194,
         "anticipation": 175,
         "vision": 194,
-        "decisions": 194,
+        "decisions": 175,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
@@ -78,14 +81,14 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 194,
+        "naturalFitness": 194,
+        "professionalism": 175,
         "versatility": 175,
         "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 175,
-        "consistency": 194,
+        "consistency": 175,
         "ambition": 175,
         "bigGameTemperament": 175
       }

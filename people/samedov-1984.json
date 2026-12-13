@@ -13,11 +13,11 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RMF",
+    "mainPosition": "RAM",
     "otherPositions": [
       { "position": "LMF", "level": 2 },
-      { "position": "RAM", "level": 2 },
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -29,12 +29,12 @@
         "dribbling": 194,
         "finishing": 156,
         "longShots": 156,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 213,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 194,
         "heading": 137,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
         "pace": 194,
@@ -50,11 +50,11 @@
       },
       "mental": {
         "composure": 175,
-        "workRate": 213,
-        "leadership": 156,
+        "workRate": 194,
+        "leadership": 137,
         "flair": 156,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 156,
         "stability": 156,
         "concentration": 175,
@@ -62,11 +62,11 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 137,
+        "marking": 118,
         "offTheBall": 175,
         "anticipation": 175,
-        "vision": 194,
-        "decisions": 194,
+        "vision": 175,
+        "decisions": 175,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
@@ -89,7 +89,7 @@
         "professionalism": 175,
         "versatility": 175,
         "adaptability": 175,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 175,
         "consistency": 175,

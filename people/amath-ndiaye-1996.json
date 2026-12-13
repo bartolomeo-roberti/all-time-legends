@@ -5,9 +5,10 @@
   "appearance": { "height": 173, "hairColour": "black", "beardStyle": "none", "skinTone": "very-dark" },
   "player": {
     "role": "forward",
-    "mainPosition": "RFW",
+    "mainPosition": "LFW",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CFW", "level": 3 },
+      { "position": "RFW", "level": 3 }
     ],
     "foot": "right",
     "stature": 156,
@@ -15,52 +16,52 @@
     "mainClub": "getafe-cf-1983",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 194,
-        "longShots": 156,
-        "shortPassing": 175,
-        "longPassing": 156,
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
         "crossing": 137,
-        "heading": 175,
-        "tackling": 99,
-        "sliding": 80
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 232,
-        "acceleration": 232,
-        "agility": 213,
-        "balance": 194,
-        "strength": 175,
-        "stamina": 194,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 175,
         "elevation": 156,
-        "reactions": 194,
-        "flexibility": 175,
-        "robustness": 156
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 194,
-        "leadership": 137,
-        "flair": 194,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 194
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 99,
-        "offTheBall": 213,
-        "anticipation": 194,
-        "vision": 156,
-        "decisions": 175,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,16 +76,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 175,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "CFW known for his agility and dribbling in tight spaces; a modern Senegalese forward with flair and pace.",

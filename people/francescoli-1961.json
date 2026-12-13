@@ -12,16 +12,16 @@
     "features": "Possessed a graceful, almost balletic style of play, with a lean physique that allowed for fluid movement. His distinctive long hair often flowed as he weaved through defenses."
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "CFW",
+    "role": "midfielder",
+    "mainPosition": "CAM",
     "otherPositions": [
-      { "position": "CAM", "level": 4 },
       { "position": "LAM", "level": 3 },
       { "position": "RAM", "level": 3 },
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "CFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 232,
+    "stature": 213,
     "primeYear": 1987,
     "mainClub": "racing-club-1903",
     "attributes": {
@@ -34,41 +34,41 @@
         "longPassing": 213,
         "crossing": 194,
         "heading": 175,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 213,
-        "acceleration": 232,
-        "agility": 232,
-        "balance": 232,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
         "strength": 194,
         "stamina": 213,
         "elevation": 175,
-        "reactions": 232,
-        "flexibility": 213,
+        "reactions": 213,
+        "flexibility": 194,
         "robustness": 194
       },
       "mental": {
-        "composure": 232,
+        "composure": 213,
         "workRate": 213,
-        "leadership": 232,
+        "leadership": 194,
         "flair": 232,
-        "determination": 232,
-        "aggression": 175,
-        "bravery": 213,
-        "stability": 213,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
         "concentration": 213,
-        "thinkingSpeed": 232
+        "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 232,
-        "marking": 137,
+        "positioning": 213,
+        "marking": 156,
         "offTheBall": 232,
         "anticipation": 232,
         "vision": 232,
         "decisions": 232,
-        "communication": 213,
+        "communication": 194,
         "gameReading": 232,
         "tacticalDiscipline": 213,
         "gameManagement": 213
@@ -87,15 +87,15 @@
       },
       "intangibles": {
         "naturalFitness": 213,
-        "professionalism": 232,
+        "professionalism": 213,
         "versatility": 213,
-        "adaptability": 232,
-        "injuryResistance": 213,
-        "sportsmanship": 232,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
         "roleLearning": 213,
-        "consistency": 232,
-        "ambition": 232,
-        "bigGameTemperament": 232
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
       }
     },
     "playingStyle": "An elegant midfielder, excelling in dribbling, passing, and vision, dictating the game's tempo with flair.",

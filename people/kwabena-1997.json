@@ -5,62 +5,63 @@
   "appearance": { "height": 182, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "dark" },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
     "otherPositions": [
-      { "position": "RFW", "level": 3 }
+      { "position": "RFW", "level": 3 },
+      { "position": "CFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 2026,
     "mainClub": "qarabag-fk-1951",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 194,
-        "longShots": 118,
-        "shortPassing": 118,
-        "longPassing": 80,
-        "crossing": 61,
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
         "heading": 137,
-        "tackling": 42,
-        "sliding": 23
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 232,
+        "pace": 213,
         "acceleration": 232,
-        "agility": 194,
-        "balance": 175,
-        "strength": 137,
+        "agility": 213,
+        "balance": 194,
+        "strength": 156,
         "stamina": 175,
-        "elevation": 137,
-        "reactions": 194,
+        "elevation": 156,
+        "reactions": 175,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
         "composure": 156,
         "workRate": 175,
-        "leadership": 80,
-        "flair": 99,
-        "determination": 156,
-        "aggression": 175,
-        "bravery": 156,
-        "stability": 118,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 42,
-        "offTheBall": 213,
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 99,
-        "decisions": 137,
-        "communication": 99,
-        "gameReading": 137,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
         "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,16 +76,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 137,
-        "versatility": 118,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Forward known for pace and direct dribbling in transition; modern Ghanaian counterattacking winger.",

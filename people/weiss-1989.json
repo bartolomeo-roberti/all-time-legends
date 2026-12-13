@@ -10,63 +10,64 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "LFW",
+    "role": "midfielder",
+    "mainPosition": "LAM",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CFW", "level": 3 },
+      { "position": "LFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2016,
     "mainClub": "sk-slovan-bratislava-1919",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 194,
+        "dribbling": 175,
         "finishing": 137,
-        "longShots": 156,
-        "shortPassing": 156,
-        "longPassing": 118,
-        "crossing": 137,
-        "heading": 99,
-        "tackling": 61,
-        "sliding": 42
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 194,
-        "balance": 175,
-        "strength": 99,
-        "stamina": 137,
-        "elevation": 118,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 99
+        "robustness": 137
       },
       "mental": {
-        "composure": 118,
+        "composure": 156,
         "workRate": 156,
-        "leadership": 80,
-        "flair": 175,
-        "determination": 118,
-        "aggression": 99,
-        "bravery": 99,
-        "stability": 99,
-        "concentration": 118,
-        "thinkingSpeed": 137
+        "leadership": 118,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 42,
-        "offTheBall": 175,
+        "marking": 99,
+        "offTheBall": 156,
         "anticipation": 156,
-        "vision": 137,
-        "decisions": 118,
-        "communication": 99,
-        "gameReading": 118,
-        "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -82,15 +83,15 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 118,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 118,
+        "sportsmanship": 137,
         "roleLearning": 118,
-        "consistency": 99,
-        "ambition": 118,
-        "bigGameTemperament": 99
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "CFW known for creative flair and dribbling in tight spaces; Slovak league playmaking forward (2010s).",

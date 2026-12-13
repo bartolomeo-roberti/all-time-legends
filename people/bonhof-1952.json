@@ -13,12 +13,12 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RMF",
+    "mainPosition": "CMF",
     "otherPositions": [
       { "position": "CAM", "level": 4 },
       { "position": "LAM", "level": 2 },
       { "position": "RAM", "level": 2 },
-      { "position": "CMF", "level": 3 }
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 213,
@@ -29,17 +29,17 @@
         "ballControl": 194,
         "dribbling": 175,
         "finishing": 156,
-        "longShots": 213,
+        "longShots": 194,
         "shortPassing": 213,
-        "longPassing": 232,
+        "longPassing": 213,
         "crossing": 194,
-        "heading": 156,
+        "heading": 175,
         "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 175,
         "balance": 194,
         "strength": 213,
@@ -86,16 +86,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 213,
+        "naturalFitness": 194,
         "professionalism": 194,
-        "versatility": 194,
-        "adaptability": 194,
+        "versatility": 175,
+        "adaptability": 175,
         "injuryResistance": 194,
-        "sportsmanship": 194,
+        "sportsmanship": 175,
         "roleLearning": 194,
-        "consistency": 213,
+        "consistency": 194,
         "ambition": 194,
-        "bigGameTemperament": 213
+        "bigGameTemperament": 194
       }
     },
     "playingStyle": "A dynamic midfielder known for exceptional crossing and a powerful long shot. He was a key playmaker with good vision and work rate.",

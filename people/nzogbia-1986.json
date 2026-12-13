@@ -12,10 +12,11 @@
     "features": "Possessed a lithe and athletic build, often seen with a focused expression. His movement was fluid and dynamic, reflecting his dribbling ability."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RMF",
+    "role": "forward",
+    "mainPosition": "RFW",
     "otherPositions": [
-      { "position": "LMF", "level": 3 }
+      { "position": "LMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "left",
     "stature": 175,
@@ -25,22 +26,22 @@
       "technical": {
         "ballControl": 194,
         "dribbling": 213,
-        "finishing": 156,
-        "longShots": 175,
+        "finishing": 175,
+        "longShots": 194,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 194,
         "heading": 137,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 194,
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
         "balance": 194,
         "strength": 175,
-        "stamina": 175,
+        "stamina": 194,
         "elevation": 156,
         "reactions": 175,
         "flexibility": 175,
@@ -50,25 +51,25 @@
         "composure": 175,
         "workRate": 194,
         "leadership": 137,
-        "flair": 194,
+        "flair": 213,
         "determination": 175,
-        "aggression": 156,
+        "aggression": 175,
         "bravery": 156,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 137,
-        "offTheBall": 175,
+        "marking": 118,
+        "offTheBall": 194,
         "anticipation": 175,
         "vision": 175,
         "decisions": 175,
         "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,12 +84,12 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
         "versatility": 175,
         "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 175,
         "consistency": 175,
         "ambition": 175,

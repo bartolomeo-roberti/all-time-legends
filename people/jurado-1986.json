@@ -11,10 +11,11 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LMF",
+    "mainPosition": "LAM",
     "otherPositions": [
       { "position": "CMF", "level": 3 },
-      { "position": "CAM", "level": 3 }
+      { "position": "CAM", "level": 3 },
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -22,52 +23,52 @@
     "mainClub": "atletico-madrid-1903",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 194,
         "dribbling": 175,
-        "finishing": 137,
-        "longShots": 156,
-        "shortPassing": 175,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 194,
         "longPassing": 175,
         "crossing": 175,
-        "heading": 137,
-        "tackling": 137,
-        "sliding": 118
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 175,
-        "balance": 175,
-        "strength": 175,
-        "stamina": 175,
-        "elevation": 156,
-        "reactions": 175,
-        "flexibility": 175,
-        "robustness": 175
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 175,
-        "leadership": 137,
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
         "flair": 175,
-        "determination": 175,
+        "determination": 156,
         "aggression": 137,
-        "bravery": 175,
-        "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 137,
+        "marking": 99,
         "offTheBall": 175,
-        "anticipation": 175,
+        "anticipation": 156,
         "vision": 175,
         "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -82,16 +83,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Central midfielder known for precise passing and tactical intelligence; a key playmaker in Spanish lower leagues during the 2010s.",

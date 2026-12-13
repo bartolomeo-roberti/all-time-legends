@@ -10,32 +10,35 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "CFW",
+    "role": "midfielder",
+    "mainPosition": "RAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 194,
     "primeYear": 1958,
     "mainClub": "bologna-1909",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 175,
-        "finishing": 213,
-        "longShots": 156,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
-        "heading": 175,
-        "tackling": 99,
-        "sliding": 80
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 175,
         "balance": 175,
         "strength": 156,
-        "stamina": 175,
+        "stamina": 194,
         "elevation": 156,
         "reactions": 194,
         "flexibility": 156,
@@ -43,27 +46,27 @@
       },
       "mental": {
         "composure": 194,
-        "workRate": 194,
-        "leadership": 156,
-        "flair": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 175,
         "determination": 194,
         "aggression": 156,
         "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 99,
-        "offTheBall": 213,
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 194,
         "anticipation": 194,
-        "vision": 175,
-        "decisions": 194,
-        "communication": 156,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
         "gameReading": 194,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -78,15 +81,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 175,
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
         "consistency": 194,
-        "ambition": 175,
+        "ambition": 194,
         "bigGameTemperament": 194
       }
     },

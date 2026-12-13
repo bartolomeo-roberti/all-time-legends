@@ -13,15 +13,15 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
     "otherPositions": [
-      { "position": "LFW", "level": 4 },
       { "position": "RFW", "level": 4 },
       { "position": "LAM", "level": 3 },
-      { "position": "RAM", "level": 3 }
+      { "position": "RAM", "level": 3 },
+      { "position": "CFW", "level": 3 }
     ],
     "foot": "left",
-    "stature": 213,
+    "stature": 194,
     "primeYear": 2023,
     "mainClub": "real-sociedad-1909",
     "attributes": {
@@ -29,49 +29,49 @@
         "ballControl": 213,
         "dribbling": 194,
         "finishing": 213,
-        "longShots": 194,
+        "longShots": 175,
         "shortPassing": 194,
-        "longPassing": 175,
+        "longPassing": 156,
         "crossing": 175,
-        "heading": 175,
-        "tackling": 118,
-        "sliding": 99
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
         "pace": 194,
         "acceleration": 194,
         "agility": 194,
         "balance": 194,
-        "strength": 175,
-        "stamina": 194,
-        "elevation": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
         "reactions": 194,
         "flexibility": 175,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 194,
         "workRate": 194,
-        "leadership": 175,
-        "flair": 175,
+        "leadership": 156,
+        "flair": 194,
         "determination": 194,
-        "aggression": 175,
-        "bravery": 175,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 175,
-        "concentration": 194,
+        "concentration": 175,
         "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 194,
-        "marking": 118,
-        "offTheBall": 194,
+        "marking": 80,
+        "offTheBall": 213,
         "anticipation": 194,
         "vision": 175,
         "decisions": 194,
-        "communication": 175,
+        "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 175
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -89,7 +89,7 @@
         "naturalFitness": 194,
         "professionalism": 194,
         "versatility": 175,
-        "adaptability": 194,
+        "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 175,

@@ -11,59 +11,62 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2015,
     "mainClub": "cska-sofia-1948",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 194,
-        "finishing": 213,
+        "dribbling": 175,
+        "finishing": 175,
         "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
         "heading": 156,
-        "tackling": 61,
-        "sliding": 42
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 194,
+        "pace": 175,
         "acceleration": 175,
         "agility": 175,
         "balance": 156,
-        "strength": 137,
+        "strength": 156,
         "stamina": 156,
-        "elevation": 137,
-        "reactions": 175,
-        "flexibility": 118,
-        "robustness": 137
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
-        "composure": 175,
-        "workRate": 194,
-        "leadership": 118,
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
         "flair": 156,
-        "determination": 175,
-        "aggression": 137,
+        "determination": 156,
+        "aggression": 156,
         "bravery": 156,
         "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 80,
-        "offTheBall": 213,
-        "anticipation": 194,
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 156,
         "vision": 137,
         "decisions": 156,
-        "communication": 118,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,16 +81,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 156,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Forward known for his speed and clinical finishing; a prolific scorer in Bulgarian football during the 2010s.",

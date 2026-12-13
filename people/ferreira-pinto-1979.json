@@ -15,63 +15,64 @@
     "skinTone": "dark"
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RMF",
+    "role": "forward",
+    "mainPosition": "RFW",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2006,
     "mainClub": "atalanta-1907",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 137,
-        "longShots": 137,
-        "shortPassing": 156,
-        "longPassing": 156,
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
         "crossing": 175,
-        "heading": 137,
-        "tackling": 137,
-        "sliding": 118
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 175,
-        "balance": 156,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
         "strength": 156,
         "stamina": 175,
-        "elevation": 137,
-        "reactions": 156,
+        "elevation": 156,
+        "reactions": 175,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
+        "composure": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 156,
-        "determination": 156,
+        "flair": 194,
+        "determination": 175,
         "aggression": 156,
-        "bravery": 156,
-        "stability": 137,
+        "bravery": 137,
+        "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 156,
-        "anticipation": 156,
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 194,
         "vision": 156,
-        "decisions": 156,
+        "decisions": 175,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -86,16 +87,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "CMF known for energetic midfield workrate in the mid-2000s; box-to-box disruptor with simple passing.",

@@ -13,9 +13,10 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RMF",
+    "mainPosition": "RAM",
     "otherPositions": [
-      { "position": "RFW", "level": 3 }
+      { "position": "RFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 194,
@@ -24,51 +25,51 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 213,
+        "dribbling": 194,
         "finishing": 156,
         "longShots": 175,
-        "shortPassing": 175,
-        "longPassing": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 194,
-        "heading": 118,
+        "heading": 137,
         "tackling": 118,
         "sliding": 99
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 194,
         "balance": 175,
-        "strength": 137,
+        "strength": 156,
         "stamina": 175,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 175,
         "flexibility": 156,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
+        "composure": 175,
+        "workRate": 194,
         "leadership": 137,
         "flair": 194,
         "determination": 175,
         "aggression": 156,
         "bravery": 156,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 118,
-        "offTheBall": 175,
+        "offTheBall": 194,
         "anticipation": 175,
         "vision": 194,
         "decisions": 175,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -84,15 +85,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 156,
-        "adaptability": 156,
+        "adaptability": 175,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "Industrious right winger of dazzling technical ability and clever movement. Known for inventive dribbling, willingness to cut inside, and moments of breathtaking improvisation — most famously the audacious chip at Euro 1996. Worked tirelessly off the ball and could drop into a wi",

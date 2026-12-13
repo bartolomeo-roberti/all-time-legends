@@ -13,64 +13,65 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "RAM",
     "otherPositions": [
       { "position": "LAM", "level": 2 },
       { "position": "RMF", "level": 2 },
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "right",
-    "stature": 194,
+    "stature": 175,
     "primeYear": 2010,
     "mainClub": "hamburger-sv-1887",
     "attributes": {
       "technical": {
         "ballControl": 175,
         "dribbling": 175,
-        "finishing": 175,
+        "finishing": 137,
         "longShots": 175,
-        "shortPassing": 175,
+        "shortPassing": 194,
         "longPassing": 175,
         "crossing": 175,
-        "heading": 156,
-        "tackling": 156,
-        "sliding": 137
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 194,
+        "pace": 175,
         "acceleration": 194,
         "agility": 194,
-        "balance": 194,
-        "strength": 175,
-        "stamina": 194,
-        "elevation": 137,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
         "reactions": 175,
-        "flexibility": 137,
-        "robustness": 156
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 213,
-        "workRate": 213,
-        "leadership": 175,
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
         "flair": 175,
-        "determination": 213,
-        "aggression": 156,
+        "determination": 175,
+        "aggression": 137,
         "bravery": 156,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 137,
-        "offTheBall": 175,
+        "marking": 118,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
+        "vision": 194,
         "decisions": 175,
-        "communication": 175,
+        "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 175
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -85,16 +86,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 118,
-        "versatility": 80,
-        "adaptability": 80,
-        "injuryResistance": 99,
-        "sportsmanship": 118,
-        "roleLearning": 80,
-        "consistency": 99,
-        "ambition": 99,
-        "bigGameTemperament": 99
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "Central midfielder known for his work rate and passing range; 8.",

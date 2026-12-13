@@ -12,9 +12,12 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2011,
     "mainClub": "sk-brann-1908",
     "attributes": {
@@ -23,23 +26,23 @@
         "dribbling": 194,
         "finishing": 175,
         "longShots": 156,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
         "heading": 137,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 194,
-        "balance": 194,
+        "balance": 175,
         "strength": 156,
-        "stamina": 194,
-        "elevation": 156,
+        "stamina": 175,
+        "elevation": 137,
         "reactions": 175,
-        "flexibility": 175,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
@@ -49,20 +52,20 @@
         "flair": 175,
         "determination": 175,
         "aggression": 156,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 118,
+        "marking": 99,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 137
       },
@@ -81,12 +84,12 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 194,
-        "adaptability": 175,
-        "injuryResistance": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 156
       }

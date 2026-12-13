@@ -12,13 +12,13 @@
     "features": "Possesses a quick, agile build that hints at his speed and dribbling ability. He often has a lively, energetic demeanor on the pitch."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LMF",
+    "role": "forward",
+    "mainPosition": "LFW",
     "otherPositions": [
       { "position": "RFW", "level": 4 },
       { "position": "LAM", "level": 3 },
       { "position": "RAM", "level": 3 },
-      { "position": "LFW", "level": 3 }
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "left",
     "stature": 175,
@@ -28,14 +28,14 @@
       "technical": {
         "ballControl": 194,
         "dribbling": 194,
-        "finishing": 156,
+        "finishing": 175,
         "longShots": 175,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 194,
+        "crossing": 175,
         "heading": 137,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 194,
@@ -44,7 +44,7 @@
         "balance": 175,
         "strength": 156,
         "stamina": 175,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 175,
         "flexibility": 156,
         "robustness": 156
@@ -52,25 +52,25 @@
       "mental": {
         "composure": 175,
         "workRate": 175,
-        "leadership": 156,
-        "flair": 175,
+        "leadership": 137,
+        "flair": 194,
         "determination": 175,
         "aggression": 156,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 137,
-        "offTheBall": 175,
+        "marking": 99,
+        "offTheBall": 194,
         "anticipation": 175,
         "vision": 175,
         "decisions": 175,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -89,13 +89,13 @@
         "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 156,
-        "adaptability": 156,
+        "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 175,
         "roleLearning": 175,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "A dynamic winger with explosive pace and flair, Cheryshev excels at taking on defenders and creating chances with his dribbling. He possesses a good shot and can be a tricky customer for opposing full-backs.",

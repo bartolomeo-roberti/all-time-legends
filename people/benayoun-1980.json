@@ -10,61 +10,62 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "RFW",
+    "role": "midfielder",
+    "mainPosition": "RAM",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "RFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 2010,
     "mainClub": "maccabi-haifa-1913",
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 137,
-        "longShots": 156,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 175,
         "shortPassing": 194,
         "longPassing": 175,
         "crossing": 175,
         "heading": 118,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 175,
-        "acceleration": 175,
+        "acceleration": 194,
         "agility": 194,
-        "balance": 194,
+        "balance": 175,
         "strength": 137,
         "stamina": 175,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 175,
-        "flexibility": 175,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
         "composure": 175,
         "workRate": 194,
-        "leadership": 137,
+        "leadership": 156,
         "flair": 194,
         "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 118,
+        "marking": 99,
         "offTheBall": 194,
-        "anticipation": 194,
-        "vision": 213,
-        "decisions": 194,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
         "communication": 156,
-        "gameReading": 194,
+        "gameReading": 175,
         "tacticalDiscipline": 175,
         "gameManagement": 156
       },
@@ -83,14 +84,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 194,
-        "adaptability": 194,
-        "injuryResistance": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
         "sportsmanship": 175,
         "roleLearning": 175,
         "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "CMF known for creative dribbling and clever link-up play in early-2010s Premier League; a technically gifted playmaker.",

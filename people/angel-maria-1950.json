@@ -15,60 +15,63 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "RFW",
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1975,
     "mainClub": "athletic-bilbao-1898",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 194,
-        "finishing": 194,
-        "longShots": 156,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 175,
         "crossing": 137,
-        "heading": 156,
-        "tackling": 80,
-        "sliding": 61
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 194,
-        "balance": 175,
-        "strength": 156,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
         "stamina": 175,
-        "elevation": 156,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 137
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
-        "workRate": 175,
-        "leadership": 137,
-        "flair": 194,
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
         "determination": 175,
         "aggression": 156,
         "bravery": 175,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 80,
-        "offTheBall": 194,
+        "marking": 194,
+        "offTheBall": 137,
         "anticipation": 175,
         "vision": 156,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,16 +86,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 175,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "CFW known for his agility and clinical finishing during the mid-1970s Spanish football era; a dynamic forward.",

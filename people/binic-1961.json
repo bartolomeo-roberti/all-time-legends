@@ -11,56 +11,59 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 175,
+    "stature": 194,
     "primeYear": 1991,
     "mainClub": "crvena-zvezda-1945",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
+        "ballControl": 194,
+        "dribbling": 194,
         "finishing": 213,
         "longShots": 175,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 137,
-        "heading": 232,
+        "crossing": 156,
+        "heading": 194,
         "tackling": 99,
-        "sliding": 99
+        "sliding": 80
       },
       "physical": {
         "pace": 194,
-        "acceleration": 175,
-        "agility": 156,
+        "acceleration": 194,
+        "agility": 175,
         "balance": 175,
-        "strength": 213,
+        "strength": 194,
         "stamina": 175,
-        "elevation": 213,
-        "reactions": 175,
+        "elevation": 175,
+        "reactions": 194,
         "flexibility": 156,
-        "robustness": 194
+        "robustness": 175
       },
       "mental": {
         "composure": 175,
         "workRate": 194,
-        "leadership": 156,
-        "flair": 137,
-        "determination": 194,
-        "aggression": 194,
-        "bravery": 194,
-        "stability": 175,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 194,
-        "marking": 118,
+        "marking": 80,
         "offTheBall": 194,
         "anticipation": 175,
         "vision": 156,
-        "decisions": 156,
-        "communication": 156,
+        "decisions": 175,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 137
@@ -79,14 +82,14 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 175,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
         "consistency": 175,
-        "ambition": 175,
+        "ambition": 156,
         "bigGameTemperament": 175
       }
     },

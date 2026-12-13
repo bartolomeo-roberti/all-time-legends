@@ -5,54 +5,57 @@
   "appearance": { "height": 178, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1958,
     "mainClub": "grimsby-town-f-c-1878",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
+        "ballControl": 156,
+        "dribbling": 156,
         "finishing": 175,
-        "longShots": 99,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 80,
-        "heading": 175,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 156,
         "tackling": 61,
-        "sliding": 61
+        "sliding": 42
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
         "balance": 156,
-        "strength": 194,
-        "stamina": 156,
-        "elevation": 156,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 137,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 175
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 175,
+        "composure": 156,
+        "workRate": 156,
         "leadership": 118,
-        "flair": 99,
+        "flair": 137,
         "determination": 156,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 156,
         "marking": 61,
-        "offTheBall": 175,
-        "anticipation": 156,
-        "vision": 118,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
         "decisions": 137,
         "communication": 118,
         "gameReading": 137,
@@ -72,7 +75,7 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 118,
         "adaptability": 137,
@@ -81,7 +84,7 @@
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "CFW known for blistering pace and direct wing play in 1950s N. Irish football; old-school flying winger.",
