@@ -206,3 +206,10 @@ Read the kit colours and patterns from the Wikipedia kit templates of each club 
 
 - [x] Parse the kit template of each club page, compare with the stored home shirt, list the differences
 - [x] Apply the differences, build, validate, commit, push, release v0.5.16. Readable kits: about 400 home and 360 away; 95% already matched; 21 corrected. About 1,100 clubs use a custom pattern image that cannot be read as data and were not checked
+
+## ✅ M-FIX-7
+
+Seven club names carried a bracket (a disambiguation tag from Wikipedia, like Iraklis (men's association football)). Name them plainly. Release v0.5.17.
+
+- [x] Seven club names without brackets
+- [x] Build, validate, commit, push, release v0.5.17
