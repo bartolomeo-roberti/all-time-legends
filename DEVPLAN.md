@@ -157,3 +157,10 @@ Antonio Cassano is a forward (second striker); the era pass of v0.5.6 had moved 
 
 - [x] Cassano back to CFW with CAM kept at level 3, values rated again
 - [x] Build, validate, commit, push, release v0.5.9
+
+## ✅ M-FIX-3
+
+Thirteen second strikers moved from CFW to CAM by the Transfermarkt pass of v0.5.6 (its mapping read Second Striker as CAM; in this almanac second strikers are forwards). Back to CFW with CAM at level 3: Obinna, Giovani dos Santos, Jamelli, Edmundo, Félix, Raspadori, Blanco, Scarone, Mehmedi, Bojan, Usami, Kokorin, Griezmann. Recoba, Yovov, Elivélton and Joaquim Santana stay CAM (trequartistas in the sources). Release v0.5.10.
+
+- [x] Thirteen players back to CFW, values rated again
+- [x] Build, validate, commit, push, release v0.5.10

@@ -17,14 +17,14 @@
     "features": "He has a slender and agile frame, with a graceful and fluid gait. His features are often sharp, and he carries himself with a flair that matches his skillful play."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "CFW",
     "otherPositions": [
       { "position": "LAM", "level": 3 },
       { "position": "RAM", "level": 3 },
       { "position": "LFW", "level": 2 },
       { "position": "CMF", "level": 3 },
-      { "position": "CFW", "level": 3 }
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "left",
     "stature": 175,
@@ -32,27 +32,27 @@
     "mainClub": "la-galaxy-1995",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 232,
-        "finishing": 194,
-        "longShots": 175,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 156,
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
         "heading": 118,
         "tackling": 80,
         "sliding": 61
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 232,
+        "pace": 194,
+        "acceleration": 213,
         "agility": 213,
         "balance": 194,
         "strength": 137,
         "stamina": 156,
         "elevation": 137,
         "reactions": 175,
-        "flexibility": 175,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
@@ -64,20 +64,20 @@
         "aggression": 118,
         "bravery": 99,
         "stability": 137,
-        "concentration": 156,
+        "concentration": 137,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 80,
+        "marking": 61,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 194,
-        "decisions": 175,
-        "communication": 137,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "vision": 175,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -95,13 +95,13 @@
         "naturalFitness": 175,
         "professionalism": 137,
         "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "A technically gifted attacking midfielder known for exceptional dribbling and flair, capable of unlocking defenses with moments of magic but often lacking defensive contribution and consistent physical output.",

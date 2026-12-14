@@ -12,14 +12,14 @@
     "features": "He possesses a balanced physique, neither overly muscular nor slight. His movement is fluid and purposeful, indicative of a player who understands positioning."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "CFW",
     "otherPositions": [
       { "position": "RFW", "level": 1 },
       { "position": "LFW", "level": 2 },
       { "position": "RAM", "level": 2 },
       { "position": "LAM", "level": 2 },
-      { "position": "CFW", "level": 3 }
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -27,21 +27,21 @@
     "mainClub": "bayer-leverkusen-1904",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 194,
+        "ballControl": 175,
+        "dribbling": 175,
         "finishing": 175,
-        "longShots": 175,
-        "shortPassing": 194,
-        "longPassing": 156,
-        "crossing": 175,
-        "heading": 137,
-        "tackling": 118,
-        "sliding": 99
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 194,
+        "pace": 175,
         "acceleration": 194,
-        "agility": 194,
+        "agility": 175,
         "balance": 175,
         "strength": 156,
         "stamina": 175,
@@ -52,27 +52,27 @@
       },
       "mental": {
         "composure": 175,
-        "workRate": 194,
-        "leadership": 137,
-        "flair": 175,
-        "determination": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
         "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 118,
-        "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 175,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -87,16 +87,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "playingStyle": "A versatile forward who can operate as a striker or on the wing, known for his intelligent movement and ability to score from distance. He is a solid contributor with good finishing and a decent work rate.",
