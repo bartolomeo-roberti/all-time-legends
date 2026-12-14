@@ -171,3 +171,10 @@ Edmundo stature back to 6 stars and Blanco to 5.5 stars (the rating after v0.5.1
 
 - [x] Edmundo and Blanco stature restored; Recoba CFW with CAM 4, values rated again
 - [x] Build, validate, commit, push, release v0.5.11
+
+## ✅ M-FIX-5
+
+Two players carried a club in brackets in their known name (Ivan Stoyanov, Moussa N'Diaye); no other player does. Release v0.5.12.
+
+- [x] Brackets removed from both known names
+- [x] Build, validate, commit, push, release v0.5.12
