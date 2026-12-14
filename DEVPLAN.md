@@ -200,9 +200,9 @@ Genoa's home shirt does not read as red and blue (dark red with a near-black hal
 - [x] Sonar pass on the home shirt of the 1,787 clubs with a kit
 - [x] Genoa red and blue; build, validate, commit, push, release v0.5.15. The 500 corrections of the pass were not applied: two searches agreeing was right for about 12 of 22 sampled clubs and wrong for most of the rest
 
-## M-KIT-2
+## ✅ M-KIT-2
 
 Read the kit colours and patterns from the Wikipedia kit templates of each club (the almanac already stores the page it read for every kit), which state body, sleeves, shorts, socks and pattern as data, instead of asking a search model.
 
-- [ ] Parse the kit template of each club page, compare with the stored home shirt, list the differences
-- [ ] Apply the differences, build, validate, commit, push, release
+- [x] Parse the kit template of each club page, compare with the stored home shirt, list the differences
+- [x] Apply the differences, build, validate, commit, push, release v0.5.16. Readable kits: about 400 home and 360 away; 95% already matched; 21 corrected. About 1,100 clubs use a custom pattern image that cannot be read as data and were not checked
