@@ -18,13 +18,13 @@
     "features": "Cassano often had a slightly stocky build, even when fit, with expressive eyes and a tendency to carry himself with a confident, almost swaggering posture on the pitch. His movements could be deceptiv"
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "CFW",
     "otherPositions": [
       { "position": "LFW", "level": 2 },
       { "position": "RFW", "level": 2 },
-      { "position": "CFW", "level": 3 },
-      { "position": "RAM", "level": 3 }
+      { "position": "RAM", "level": 3 },
+      { "position": "CAM", "level": 3 }
     ],
     "foot": "right",
     "stature": 194,
@@ -34,47 +34,47 @@
       "technical": {
         "ballControl": 232,
         "dribbling": 232,
-        "finishing": 194,
+        "finishing": 213,
         "longShots": 175,
-        "shortPassing": 213,
-        "longPassing": 175,
-        "crossing": 156,
-        "heading": 118,
-        "tackling": 80,
-        "sliding": 61
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 42
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 194,
+        "pace": 194,
+        "acceleration": 213,
         "agility": 213,
-        "balance": 213,
-        "strength": 137,
+        "balance": 194,
+        "strength": 156,
         "stamina": 137,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 194,
         "flexibility": 175,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
         "workRate": 137,
-        "leadership": 118,
+        "leadership": 99,
         "flair": 232,
         "determination": 137,
         "aggression": 156,
-        "bravery": 137,
+        "bravery": 118,
         "stability": 118,
         "concentration": 137,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 194,
-        "marking": 80,
+        "marking": 61,
         "offTheBall": 213,
         "anticipation": 194,
-        "vision": 213,
+        "vision": 194,
         "decisions": 175,
-        "communication": 137,
+        "communication": 118,
         "gameReading": 175,
         "tacticalDiscipline": 137,
         "gameManagement": 137
@@ -93,11 +93,11 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 118,
+        "professionalism": 99,
         "versatility": 156,
         "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,

@@ -150,3 +150,10 @@ Winger slots above CM 01/02 (RFW 10.5%, LFW 9.7% against 7.6% and 5.0%). Main wi
 
 - [x] Sonar pass on the 845 players with a winger slot at level 3 or 4 who are not main wingers: how often did they start wide
 - [x] Slots the evidence does not support lowered to level 2 (kept as an alternative, not removed); build, validate, commit, push, release v0.5.8. 713 winger slots in 437 people lowered; RFW 6.8% and LFW 6.7% against 7.6% and 5.0% in CM
+
+## ✅ M-FIX-2
+
+Antonio Cassano is a forward (second striker); the era pass of v0.5.6 had moved him from CFW to CAM. Release v0.5.9.
+
+- [x] Cassano back to CFW with CAM kept at level 3, values rated again
+- [x] Build, validate, commit, push, release v0.5.9
