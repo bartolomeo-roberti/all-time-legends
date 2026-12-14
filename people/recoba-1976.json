@@ -18,11 +18,11 @@
     "features": "Distinctive almond-shaped eyes that earned him the nickname El Chino; slight and graceful frame; soft South American features; appeared younger than his years"
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "CFW",
     "otherPositions": [
-      { "position": "CFW", "level": 2 },
-      { "position": "LFW", "level": 2 }
+      { "position": "LFW", "level": 2 },
+      { "position": "CAM", "level": 4 }
     ],
     "foot": "left",
     "stature": 213,
@@ -34,48 +34,48 @@
         "dribbling": 232,
         "finishing": 213,
         "longShots": 232,
-        "shortPassing": 213,
-        "longPassing": 213,
-        "crossing": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 175,
         "heading": 137,
-        "tackling": 99,
-        "sliding": 80
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
         "pace": 194,
         "acceleration": 213,
         "agility": 213,
         "balance": 213,
-        "strength": 156,
-        "stamina": 175,
-        "elevation": 156,
-        "reactions": 213,
-        "flexibility": 194,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 175,
         "robustness": 156
       },
       "mental": {
-        "composure": 213,
-        "workRate": 175,
-        "leadership": 156,
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 137,
         "flair": 232,
         "determination": 175,
         "aggression": 137,
         "bravery": 156,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 213
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 194,
-        "marking": 99,
+        "marking": 61,
         "offTheBall": 213,
-        "anticipation": 213,
-        "vision": 232,
-        "decisions": 213,
-        "communication": 175,
-        "gameReading": 213,
-        "tacticalDiscipline": 175,
-        "gameManagement": 194
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -91,13 +91,13 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 156,
         "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
         "roleLearning": 175,
-        "consistency": 194,
+        "consistency": 175,
         "ambition": 175,
         "bigGameTemperament": 194
       }

@@ -164,3 +164,10 @@ Thirteen second strikers moved from CFW to CAM by the Transfermarkt pass of v0.5
 
 - [x] Thirteen players back to CFW, values rated again
 - [x] Build, validate, commit, push, release v0.5.10
+
+## ✅ M-FIX-4
+
+Edmundo stature back to 6 stars and Blanco to 5.5 stars (the rating after v0.5.10 lowered them, the user knows both); Recoba a forward with attacking midfield at level 4. Release v0.5.11.
+
+- [x] Edmundo and Blanco stature restored; Recoba CFW with CAM 4, values rated again
+- [x] Build, validate, commit, push, release v0.5.11
