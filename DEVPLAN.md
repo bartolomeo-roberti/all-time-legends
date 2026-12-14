@@ -192,3 +192,17 @@ Central roles: Hamšík had attacking midfield at level 2 although he played it 
 
 - [x] Sonar pass on central midfielders, attacking midfielders and defensive midfielders since 1950: how often each of the three central roles
 - [x] Roles raised to level 3 where the sources say so (raised only; none lowered); build, validate, commit, push, release v0.5.14. 984 slots at level 3: 566 CDM, 374 CAM, 44 CMF
+
+## ✅ M-KIT-1
+
+Genoa's home shirt does not read as red and blue (dark red with a near-black half). Check every club's home shirt (1,787) against the real traditional shirt: colours, pattern (plain, stripes, hoops, halves), description. Release v0.5.15.
+
+- [x] Sonar pass on the home shirt of the 1,787 clubs with a kit
+- [x] Genoa red and blue; build, validate, commit, push, release v0.5.15. The 500 corrections of the pass were not applied: two searches agreeing was right for about 12 of 22 sampled clubs and wrong for most of the rest
+
+## M-KIT-2
+
+Read the kit colours and patterns from the Wikipedia kit templates of each club (the almanac already stores the page it read for every kit), which state body, sleeves, shorts, socks and pattern as data, instead of asking a search model.
+
+- [ ] Parse the kit template of each club page, compare with the stored home shirt, list the differences
+- [ ] Apply the differences, build, validate, commit, push, release
