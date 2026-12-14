@@ -178,3 +178,10 @@ Two players carried a club in brackets in their known name (Ivan Stoyanov, Mouss
 
 - [x] Brackets removed from both known names
 - [x] Build, validate, commit, push, release v0.5.12
+
+## ✅ M-FIX-6
+
+Marek Hamšík: attacking midfield from level 2 to level 3 (trequartista at Brescia and Napoli, Transfermarkt secondary position). Release v0.5.13.
+
+- [x] Hamšík CAM at level 3
+- [x] Build, validate, commit, push, release v0.5.13
