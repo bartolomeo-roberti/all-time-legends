@@ -185,3 +185,10 @@ Marek Hamšík: attacking midfield from level 2 to level 3 (trequartista at Bres
 
 - [x] Hamšík CAM at level 3
 - [x] Build, validate, commit, push, release v0.5.13
+
+## ✅ M-ROLE-5
+
+Central roles: Hamšík had attacking midfield at level 2 although he played it regularly. Only 159 of 1,893 central midfielders have attacking midfield at level 3 or more, and the earlier passes never asked about CAM, CMF or CDM. Release v0.5.14.
+
+- [x] Sonar pass on central midfielders, attacking midfielders and defensive midfielders since 1950: how often each of the three central roles
+- [x] Roles raised to level 3 where the sources say so (raised only; none lowered); build, validate, commit, push, release v0.5.14. 984 slots at level 3: 566 CDM, 374 CAM, 44 CMF
