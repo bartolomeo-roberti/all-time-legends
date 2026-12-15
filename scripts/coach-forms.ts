@@ -6,6 +6,7 @@
 //   spellqueue <queue.jsonl>     one query per club and spell of each coach with fewer than 2 formations: the line-ups of the team's significant matches in those years
 //   spellapply <out.jsonl>       appends the formations found per spell, weighted by the years of the spell
 //   traits <out.jsonl> [--apply] [--force] writes the characteristics a judge found stated in the evidence ({characteristics:{kind:{value,quote}}}), for coaches that have none of that kind
+//   era [--apply]                coaches with no formation at all get the typical shapes of the years of their spells, weighted by years (an estimate)
 //   apply <out.jsonl> [--apply]  appends the answered formations (format list only) after the coach's current ones
 import fs from 'node:fs'
 import { execFileSync } from 'node:child_process'
@@ -108,6 +109,24 @@ if (mode === 'merge') {
     }
     if (JSON.stringify(ch) === JSON.stringify(p.coach.characteristics ?? {})) continue
     doc.coach.characteristics = ch
+    changes.push({ kind: 'person', id, doc })
+  }
+  finish(changes)
+} else if (mode === 'era') {
+  const ERAS: [number, string[]][] = [[1930, ['2-3-5']], [1955, ['3-2-2-3', '2-3-5']], [1963, ['4-2-4', '3-2-2-3', '4-3-3']], [1972, ['4-3-3', '4-4-2', '4-2-4']], [1982, ['4-4-2', '4-3-3']], [9999, ['4-4-2', '3-5-2', '4-3-3', '5-3-2']]]
+  const changes: Change[] = []
+  for (const [id, p] of almanac.people) {
+    if (!p.coach || list(p.coach).length) continue
+    const score = new Map<string, number>()
+    for (const sp of p.coach.spells ?? []) {
+      if (!sp.from) continue
+      const years = Math.max(1, (sp.to ?? sp.from) - sp.from)
+      ERAS.find(([end]) => sp.from <= end)![1].forEach((f, r) => score.set(f, (score.get(f) ?? 0) + years / (1 + r)))
+    }
+    const merged = [...score].sort((a, b) => b[1] - a[1]).map(([f]) => f).slice(0, 3)
+    if (!merged.length) continue
+    const doc = structuredClone(p); setList(doc.coach, merged)
+    console.log(`${id}: ${merged.join(', ')}`)
     changes.push({ kind: 'person', id, doc })
   }
   finish(changes)

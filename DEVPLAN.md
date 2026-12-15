@@ -284,3 +284,9 @@ Five coach-only people with minor careers and no formations are removed on the o
 
 - [x] Queue (`coach-forms.ts spellqueue --variant team`), Sonar Pro pass, write: 508 queries, 34 coaches gained formations; 7 left at 0 and 42 at 1
 - [x] Build, validate, commit, push, release v0.5.30
+
+## ✅ M-COACH-10
+
+The 7 coaches still without any formation get the typical shapes of the years of their spells (estimate, on the owner's word): up to 1930 the pyramid 2-3-5; 1931-55 the WM 3-2-2-3 and 2-3-5; 1956-63 4-2-4, 3-2-2-3, 4-3-3; 1964-72 4-3-3, 4-4-2, 4-2-4; 1973-82 4-4-2, 4-3-3; from 1983 4-4-2, 3-5-2, 4-3-3, 5-3-2. Weighted by the years of each spell, the three most weighted kept. Release v0.5.31.
+
+- [x] `coach-forms.ts era`, build, validate, commit, push, release v0.5.31
