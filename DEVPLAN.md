@@ -265,3 +265,9 @@ Seven coach-only people who do not belong in an all-time almanac are removed (Be
 Franco Scoglio has no characteristics. Sonar Pro on his style of play and personality, a Haiku judge keeps a characteristic only when the evidence states it (the format's rule), with its quote; written with `coach-forms.ts traits`. Release v0.5.27.
 
 - [x] Sonar Pro query and judge, write the characteristics, build, validate, commit, push, release v0.5.27: of three values offered (pressing 4, motivating 1, discipline 1) only motivating 1 is stated by the evidence; the other two came from a paraphrase and from a nickname
+
+## ✅ M-COACH-7
+
+Franco Scoglio's motivating and reading set by the almanac's owner: motivating +2 (very high), reading +2 (very good for his level). Release v0.5.28.
+
+- [x] Write with `coach-forms.ts traits --force`, build, validate, commit, push, release v0.5.28
