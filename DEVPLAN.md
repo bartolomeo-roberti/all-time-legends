@@ -242,3 +242,11 @@ Seasons without appearances in players who already have some figures (about 25,0
 
 - [x] Build the queue (`scripts/career-queue.ts`), run Sonar Pro on it (4,072 queries, 2 failed; 7,351 rows offered, 1,626 with 0 apps dropped as unreliable)
 - [x] Write the rows (apps, goals) with `apply-career.ts`, build, validate, commit, push, release v0.5.23: 5,725 rows of 1,754 players
+
+## ✅ M-COACH-4
+
+Coach formations: 54 coaches lost formations in v0.5.20 (Ancelotti 8 to 4) and 475 coaches still have 0 or 1. Merge the v0.5.18 list (commit ae2f264a) with the current one, new order first, then a Sonar Pro query per coach with fewer than 2 formations asking every formation used over the career. Release v0.5.24.
+
+- [x] Merge old and current formations (`scripts/coach-forms.ts merge`): 73 coaches got back formations lost in v0.5.20
+- [x] Sonar Pro pass over coaches with 0 or 1 formation, write (450 queries, 243 coaches gained formations; 85 left at 0, 170 at 1)
+- [x] Coaches still at 0: deduce from the formations of the teams they coached (other coaches' formations at that club in the same years) and from the era (the formations most used by coaches of that decade); never leave 0. Coaches at 1: add what the same two sources support. Build, validate, commit, push, release v0.5.24: 255 coaches deduced, none left below 2 formations

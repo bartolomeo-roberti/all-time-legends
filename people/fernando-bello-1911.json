@@ -3,7 +3,11 @@
   "born": "1911",
   "nationality": "ARG",
   "appearance": { "beardStyle": "none", "skinTone": "light" },
-  "coach": { "stature": 61 },
+  "coach": {
+    "stature": 61,
+    "formation": "4-2-4",
+    "otherFormations": ["4-4-2", "3-2-2-3"]
+  },
   "sources": [
     { "type": "wikidata", "reference": "Q9259127" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Fernando_Bello_(footballer)" }
