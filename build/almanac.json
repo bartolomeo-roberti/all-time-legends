@@ -1,6 +1,6 @@
 {
   "formatVersion": "1.0",
-  "fingerprint": "sha256:3e4838c3706e23387c680e8e54d2453b044487134392a46188d04297fd3bedaf",
+  "fingerprint": "sha256:d7ba6353a766aeab63d4adb586c3ae7f70158aad25a89254758e5468aa905fc0",
   "manifest": {
     "formatVersion": "1.0",
     "kind": "almanac",
@@ -22,6 +22,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "blond", "beardStyle": "none", "skinTone": "very-light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "team": "afc-ajax-1900", "from": 1981, "to": 1981, "caretaker": true },
           { "team": "afc-ajax-1900", "from": 1982, "to": 1985 },
@@ -4338,6 +4340,7 @@
       "appearance": { "skinTone": "medium" },
       "coach": {
         "stature": 118,
+        "formation": "4-2-3-1",
         "characteristics": { "reading": 2 },
         "spells": [
           { "team": "istanbulspor-a-s-1926", "from": 2002, "to": 2003 },
@@ -5665,6 +5668,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 1, "reading": 1, "developing": 0, "motivating": 2 },
         "spells": [
           { "teamName": "Sporting CP (juniors)", "from": 2011, "to": 2013 },
@@ -22484,6 +22488,8 @@
       "nationality": "TUR",
       "coach": {
         "stature": 156,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "discipline": 1, "reading": 0, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "trabzonspor-1967", "from": 1973, "to": 1978 },
@@ -23379,6 +23385,7 @@
       "nationality": "BEL",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "k-s-c-lokeren-oost-vlaanderen-1923", "from": 1985, "to": 1987 },
           { "team": "royal-charleroi-s-c-1904", "from": 1987, "to": 1988 },
@@ -26134,6 +26141,8 @@
       "appearance": { "skinTone": "medium" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "teamName": "Japan U20", "from": 1991, "to": 1992 },
           { "teamName": "Japan U23", "from": 1994, "to": 1996 },
@@ -31412,6 +31421,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 213,
+        "formation": "3-2-2-3",
+        "otherFormations": ["4-2-4", "4-4-2"],
         "characteristics": { "discipline": -1, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "reims-1931", "from": 1950, "to": 1963 },
@@ -32753,6 +32764,8 @@
       "nationality": "ARG",
       "coach": {
         "stature": 61,
+        "formation": "4-3-2-1",
+        "otherFormations": ["4-3-1-2"],
         "spells": [
           { "team": "racing-club-1903", "from": 2000, "to": 2000 },
           { "team": "toluca-fc-1917", "from": 2002, "to": 2003 },
@@ -32774,6 +32787,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2"],
         "characteristics": { "pressing": 4, "lineHeight": 5 },
         "spells": [
           { "team": "ac-chievoverona-1929", "from": 1987, "to": 1991 },
@@ -33070,6 +33085,8 @@
       "nationality": "ESP",
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "team": "real-sociedad-1909", "from": 1978, "to": 1985 },
           { "team": "hercules-cf-1922", "from": 1986, "to": 1986 }
@@ -33227,6 +33244,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "3-4-3",
+        "otherFormations": ["3-4-1-2"],
         "characteristics": { "width": 5, "pressing": 5, "passingStyle": 5 },
         "spells": [
           { "teamName": "Cesenatico", "from": 1983, "to": 1985 },
@@ -36906,6 +36925,7 @@
       "nationality": "YUG",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "crvena-zvezda-1945", "from": 1948, "to": 1950 },
           { "team": "fk-sarajevo-1946", "from": 1953, "to": 1953 },
@@ -36934,6 +36954,8 @@
       "nationality": "SRB",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "team": "legia-warsaw-1916", "from": 2016, "to": 2016, "caretaker": true },
           { "team": "legia-warsaw-1916", "from": 2018, "to": 2018, "caretaker": true },
@@ -39635,7 +39657,7 @@
       "coach": {
         "stature": 250,
         "formation": "4-4-2",
-        "otherFormations": ["4-2-3-1", "4-3-3"],
+        "otherFormations": ["4-3-3", "4-5-1", "4-2-3-1"],
         "characteristics": { "tempo": 5, "width": 5, "discipline": 2, "reading": 0, "developing": 2, "motivating": 1 },
         "spells": [
           { "teamName": "East Stirlingshire", "from": 1974, "to": 1974 },
@@ -42936,7 +42958,8 @@
       },
       "coach": {
         "stature": 213,
-        "otherFormations": ["4-3-3", "4-3-1-2"],
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "width": 1, "discipline": 0, "reading": 2, "developing": 0, "motivating": 1 },
         "spells": [
           { "team": "ipswich-1878", "from": 1955, "to": 1963 },
@@ -44459,6 +44482,7 @@
       },
       "coach": {
         "stature": 156,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2, "reading": 1, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "venezia-1907", "from": 1947, "to": 1948 },
@@ -45672,6 +45696,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1", "4-1-4-1"],
         "spells": [
           { "team": "SEN", "from": 2012, "to": 2012, "caretaker": true },
           { "teamName": "Senegal U23", "from": 2013, "to": 2015 },
@@ -48371,6 +48397,8 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "characteristics": { "pressing": 5 },
         "spells": [
           { "team": "river-plate-1901", "from": 2011, "to": 2012 },
@@ -49487,8 +49515,8 @@
       },
       "coach": {
         "stature": 137,
-        "formation": "4-3-3",
-        "otherFormations": ["4-2-3-1", "3-4-3", "3-4-2-1", "3-5-2"],
+        "formation": "4-2-3-1",
+        "otherFormations": ["3-4-2-1", "4-3-3"],
         "characteristics": { "width": 5, "pressing": 5, "passingStyle": 1, "reading": 1, "motivating": 1 },
         "spells": [
           { "teamName": "Real Sociedad B", "from": 2019, "to": 2022 },
@@ -51866,6 +51894,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "teamName": "Atenas", "from": 2005, "to": 2005 },
           { "team": "rampla-juniors-football-club-1914", "from": 2006, "to": 2006 },
@@ -57053,6 +57083,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "medium" },
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "teamName": "Keshavarz", "from": 1999, "to": 2000 },
           { "teamName": "Bargh Tehran", "from": 2001, "to": 2002 },
@@ -57962,6 +57994,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "3-4-3",
+        "otherFormations": ["3-4-2-1"],
         "characteristics": { "width": 5, "pressing": 5, "reading": 1, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "Casa Pia", "from": 2018, "to": 2019 },
@@ -62561,6 +62595,7 @@
       "nationality": "FRA",
       "coach": {
         "stature": 137,
+        "formation": "3-2-2-3",
         "spells": [
           { "team": "bordeaux-1881", "from": 1947, "to": 1957 },
           { "teamName": "Nancy", "from": 1957, "to": 1959 },
@@ -63462,6 +63497,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "full", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "spells": [
           { "teamName": "Académica", "from": 2009, "to": 2010 },
           { "team": "porto-1893", "from": 2010, "to": 2011 },
@@ -67324,6 +67360,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "characteristics": { "reading": 1 },
         "spells": [
           { "teamName": "Western Suburbs", "from": 1994, "to": 1994 },
@@ -68005,6 +68042,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "spells": [
           { "team": "river-plate-1901", "from": 1968, "to": 1970 },
           { "teamName": "Rosario Central", "from": 1971, "to": 1972 },
@@ -73897,6 +73935,7 @@
       "nationality": "TCH",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fc-spartak-trnava-1923", "from": 1956, "to": 1960 },
           { "team": "fc-spartak-trnava-1923", "from": 1963, "to": 1968 },
@@ -75470,7 +75509,7 @@
       "coach": {
         "stature": 213,
         "formation": "3-5-2",
-        "otherFormations": ["4-2-4", "4-1-4-1", "4-3-3", "5-3-2", "3-4-2-1", "3-4-3", "3-4-1-2"],
+        "otherFormations": ["3-4-2-1", "4-2-4"],
         "characteristics": {
           "pressing": 5,
           "passingStyle": 4,
@@ -75786,6 +75825,8 @@
       "nationality": "ESP",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-4"],
         "spells": [
           { "teamName": "Wifsta/Östrand", "from": 1955, "to": 1955 },
           { "teamName": "Sandvikens IF", "from": 1958, "to": 1960 },
@@ -76099,6 +76140,8 @@
       "nationality": "BRA",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-1-2"],
         "spells": [
           { "team": "olaria-atletico-clube-1915", "from": 1980, "to": 1980 },
           { "team": "america-football-club-1904", "from": 1981, "to": 1981 },
@@ -76479,6 +76522,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2", "4-2-3-1", "5-3-2"],
         "characteristics": { "discipline": 1 },
         "spells": [
           { "teamName": "Zacatepec", "from": 2003, "to": 2004 },
@@ -83369,6 +83414,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Rubio Ñu", "from": 2007, "to": 2011 },
           { "team": "PAR", "from": 2011, "to": 2012 },
@@ -86011,6 +86057,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "antwerp-1880", "from": 1984, "to": 1985 },
           { "team": "r-s-c-anderlecht-1908", "from": 1986, "to": 1987 },
@@ -86947,6 +86994,7 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 1, "reading": 0, "developing": -2, "motivating": 2 },
         "spells": [
           { "team": "inter-1908", "from": 1936, "to": 1938 }
@@ -87717,6 +87765,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2"],
         "spells": [
           { "team": "fc-augsburg-1907", "from": 1990, "to": 1995 },
           { "team": "spvgg-greuther-furth-1903", "from": 1996, "to": 1997 },
@@ -89946,6 +89996,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-4-1-1", "4-3-3"],
         "spells": [
           { "team": "club-atletico-tigre-1902", "from": 2011, "to": 2012 },
           { "team": "nacional-1899", "from": 2013, "to": 2014 },
@@ -89979,7 +90031,7 @@
       "coach": {
         "stature": 213,
         "formation": "4-4-2",
-        "otherFormations": ["4-3-3", "3-5-2", "4-1-4-1", "4-2-3-1", "3-4-3"],
+        "otherFormations": ["3-5-2", "4-3-3"],
         "characteristics": { "passingStyle": 1, "discipline": -1, "reading": 0, "developing": 2, "motivating": 1 },
         "spells": [
           { "team": "a-s-nancy-lorraine-1910", "from": 1984, "to": 1987 },
@@ -91031,6 +91083,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["4-2-3-1", "4-4-2"],
         "characteristics": { "width": 5, "passingStyle": 1, "reading": 0 },
         "spells": [
           { "team": "arsenal-1886", "from": 2019 }
@@ -96533,6 +96587,8 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
+        "otherFormations": ["3-4-1-2", "4-3-1-2"],
         "spells": [
           { "team": "river-plate-1901", "from": 2004, "to": 2005 },
           { "teamName": "Rosario Central", "from": 2006, "to": 2006 },
@@ -98465,6 +98521,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Baja", "from": 1994, "to": 1994 },
           { "teamName": "Sárvár", "from": 1997, "to": 1999 },
@@ -98501,6 +98558,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "medium" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Soproni FAC", "from": 1996, "to": 1996 },
           { "teamName": "Soproni FAC", "from": 1997, "to": 1998 },
@@ -103838,6 +103896,7 @@
       "nationality": "BRA",
       "coach": {
         "stature": 213,
+        "formation": "4-3-3",
         "characteristics": { "discipline": 0, "reading": 2, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "olaria-atletico-clube-1915", "from": 1948, "to": 1949 },
@@ -119997,6 +120056,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "teamName": "Ironi Kiryat Shmona", "from": 2012, "to": 2015 },
           { "team": "hapoel-beer-sheva-f-c-1949", "from": 2015, "to": 2020 },
@@ -124997,6 +125058,8 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "team": "club-atletico-lanus-1915", "from": 2012, "to": 2015 },
           { "team": "palermo-1900", "from": 2016, "to": 2016 },
@@ -127537,6 +127600,8 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-1-2"],
         "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "teamName": "Chacarita Juniors", "from": 1975, "to": 1976 },
@@ -134799,7 +134864,7 @@
       "coach": {
         "stature": 213,
         "formation": "4-3-3",
-        "otherFormations": ["4-4-2", "5-3-2", "3-5-2"],
+        "otherFormations": ["4-4-2", "3-5-2"],
         "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "torino-2005", "from": 1964, "to": 1967 },
@@ -136591,6 +136656,8 @@
       },
       "coach": {
         "stature": 213,
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2", "5-3-2"],
         "characteristics": { "discipline": 1, "reading": 2, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "FRG", "from": 1984, "to": 1990 },
@@ -137942,6 +138009,8 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "discipline": 1, "reading": -1, "developing": 1, "motivating": 2 },
         "spells": [
           { "teamName": "Epe", "from": 1965, "to": 1967 },
@@ -139415,7 +139484,6 @@
       "coach": {
         "stature": 213,
         "formation": "4-2-4",
-        "otherFormations": ["3-2-2-3"],
         "characteristics": { "tempo": 5, "discipline": 0, "reading": 2, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "Hakoah Wien", "from": 1933, "to": 1935 },
@@ -153542,6 +153610,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-3-1-2",
         "spells": [
           { "teamName": "Saint-Imier", "from": 1978, "to": 1982 },
           { "teamName": "Le Locle", "from": 1982, "to": 1985 },
@@ -154821,6 +154890,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "characteristics": { "tempo": 5 },
         "spells": [
           { "team": "koln-1948", "from": 1997, "to": 1999 },
@@ -156373,6 +156444,8 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "3-5-2",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "discipline": 1, "reading": -1, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "West Germany U21", "from": 1979, "to": 1990 },
@@ -156548,6 +156621,7 @@
       "nationality": "ENG",
       "coach": {
         "stature": 156,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 0, "reading": -2, "developing": 2, "motivating": 1 },
         "spells": [
           { "team": "arsenal-1886", "from": 1966, "to": 1976 }
@@ -159512,8 +159586,8 @@
       },
       "coach": {
         "stature": 213,
-        "formation": "4-3-1-2",
-        "otherFormations": ["4-4-2", "3-5-2", "4-3-3", "4-4-1-1"],
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-1-2"],
         "characteristics": { "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "reims-1931", "from": 1985, "to": 1988 },
@@ -161303,6 +161377,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["3-4-1-2"],
         "spells": [
           { "team": "as-reggina-1914-1914", "from": 1986, "to": 1987 },
           { "teamName": "Cesena", "from": 1987, "to": 1989 },
@@ -162054,7 +162130,6 @@
       "coach": {
         "stature": 213,
         "formation": "3-5-2",
-        "otherFormations": ["5-3-2"],
         "characteristics": { "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "estudiantes-1905", "from": 1971, "to": 1971 },
@@ -162516,6 +162591,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 0, "reading": -1, "developing": 1, "motivating": 2 },
         "spells": [
           { "team": "tottenham-1882", "from": 1958, "to": 1974 }
@@ -162566,6 +162642,7 @@
       "nationality": "SCO",
       "coach": {
         "stature": 213,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2, "reading": -1, "developing": 1, "motivating": 2 },
         "spells": [
           { "team": "carlisle-united-f-c-1904", "from": 1949, "to": 1951 },
@@ -166132,6 +166209,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 61,
+        "formation": "4-3-3",
         "spells": [
           { "teamName": "Randaberg", "from": 2009, "to": 2010 },
           { "teamName": "Hundvåg", "from": 2012, "to": 2013 },
@@ -167795,6 +167873,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3", "4-4-2"],
         "spells": [
           { "team": "bordeaux-1881", "from": 2007, "to": 2010 },
           { "team": "FRA", "from": 2010, "to": 2012 },
@@ -169865,6 +169945,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "characteristics": { "pressing": 5, "lineHeight": 5, "passingStyle": 5 },
         "spells": [
           { "teamName": "Hastings United", "from": 1970, "to": 1971 },
@@ -169912,7 +169993,7 @@
       "coach": {
         "stature": 250,
         "formation": "4-4-2",
-        "otherFormations": ["4-3-3"],
+        "otherFormations": ["4-4-1-1", "4-3-3"],
         "characteristics": { "discipline": 0, "reading": 2, "developing": 1, "motivating": 1 },
         "spells": [
           { "team": "liverpool-1892", "from": 1974, "to": 1983 }
@@ -170509,7 +170590,6 @@
       "coach": {
         "stature": 194,
         "formation": "4-4-2",
-        "otherFormations": ["5-3-2", "4-1-2-1-2", "3-5-2"],
         "characteristics": { "width": 1, "discipline": 2, "reading": 0, "developing": 1, "motivating": 2 },
         "spells": [
           { "teamName": "Vancouver Royal Canadians", "from": 1967, "to": 1967 },
@@ -176536,6 +176616,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "team": "a-s-nancy-lorraine-1910", "from": 1994, "to": 2000 },
           { "team": "ROU", "from": 2000, "to": 2001 },
@@ -178260,6 +178342,7 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "spells": [
           { "team": "lokomotiv-plovdiv-1926", "from": 1983, "to": 1985 },
           { "team": "lokomotiv-plovdiv-1926", "from": 1987, "to": 1988 },
@@ -181406,6 +181489,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 175,
+        "formation": "3-2-2-3",
         "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 1 },
         "spells": [
           { "teamName": "Metallurg Moscow", "from": 1937, "to": 1939 },
@@ -184615,6 +184699,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "racing-white-daring-molenbeek-1909", "from": 1981, "to": 1981 },
           { "team": "lierse-s-k-1906", "from": 1984, "to": 1987 },
@@ -185915,6 +186000,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "pressing": 5, "passingStyle": 1 },
         "spells": [
           { "team": "agovv-apeldoorn-1913", "from": 2000, "to": 2002 },
@@ -195137,6 +195224,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fk-zeljeznicar-sarajevo-1921", "from": 1960, "to": 1960 },
           { "team": "nk-olimpija-ljubljana-1911", "from": 1963, "to": 1964 },
@@ -197554,6 +197642,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["4-1-4-1", "4-2-3-1", "4-4-2"],
         "characteristics": { "pressing": 5, "passingStyle": 1 },
         "spells": [
           { "teamName": "Chelsea Reserves", "from": 2006, "to": 2008 },
@@ -198681,6 +198771,7 @@
       },
       "coach": {
         "stature": 232,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2, "reading": 1, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "hartlepool-united-f-c-1908", "from": 1965, "to": 1967 },
@@ -202111,6 +202202,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Puget Sound Loggers", "from": 1976, "to": 1976 },
           { "teamName": "Virginia Cavaliers (soccer)", "from": 1978, "to": 1995 },
@@ -205514,6 +205606,8 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-2-1"],
         "spells": [
           { "teamName": "Urawa Red Diamonds", "from": 2004, "to": 2006 },
           { "team": "alemannia-aachen-1900", "from": 2007, "to": 2007 },
@@ -210754,8 +210848,8 @@
       },
       "coach": {
         "stature": 137,
-        "formation": "4-2-3-1",
-        "otherFormations": ["4-4-2", "4-4-1-1", "4-3-3"],
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "characteristics": { "tempo": 5, "pressing": 5 },
         "spells": [
           { "teamName": "Elazığspor", "from": 2013, "to": 2014 },
@@ -227821,6 +227915,7 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 1, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "cruz-azul-1927", "from": 1966, "to": 1975 },
@@ -229727,8 +229822,8 @@
       },
       "coach": {
         "stature": 250,
-        "formation": "4-4-2",
-        "otherFormations": ["4-3-1-2", "4-1-2-1-2", "4-3-2-1", "4-3-3", "3-4-1-2", "4-4-1-1", "4-2-3-1"],
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2", "4-3-2-1", "4-3-1-2"],
         "characteristics": { "passingStyle": 1, "discipline": -1, "reading": 2, "developing": 1, "motivating": 2 },
         "spells": [
           { "team": "a-c-reggiana-1919-1919", "from": 1995, "to": 1996 },
@@ -229790,6 +229885,7 @@
       "appearance": { "beardStyle": "moustache", "beardColour": "dark-brown", "skinTone": "very-light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "team": "juventus-1897", "from": 1934, "to": 1935 }
         ],
@@ -229809,6 +229905,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 175,
+        "formation": "2-3-2-3",
         "characteristics": { "discipline": 2, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "ssc-napoli-1926", "from": 1925, "to": 1926 },
@@ -229999,6 +230096,8 @@
       "appearance": { "hairStyle": "bald", "beardStyle": "none" },
       "coach": {
         "stature": 99,
+        "formation": "3-5-2",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "team": "ascoli-calcio-1898-fc-1898", "from": 1968, "to": 1975 },
           { "team": "acf-fiorentina-1926", "from": 1975, "to": 1977 },
@@ -233970,6 +234069,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "characteristics": { "pressing": 5, "passingStyle": 1 },
         "spells": [
           { "teamName": "Rosario Central", "from": 1971, "to": 1971 },
@@ -235057,6 +235157,8 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2", "4-1-4-1"],
         "characteristics": { "discipline": -1, "reading": 0, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "flamengo-1895", "from": 1981, "to": 1983 },
@@ -250013,6 +250115,7 @@
       "nationality": "CHI",
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "San Antonio Unido", "from": 1983, "to": 1983 },
           { "teamName": "San Antonio Unido", "from": 1984, "to": 1984 },
@@ -250187,6 +250290,7 @@
       "nationality": "CZE",
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "palermo-1900", "from": 1958, "to": 1960 },
@@ -251058,6 +251162,8 @@
       "nationality": "KOR",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2", "3-4-3", "4-3-3"],
         "spells": [
           { "teamName": "Incheon National University", "from": 1983, "to": 1985 },
           { "teamName": "Kyung Hee University", "from": 1986, "to": 1990 },
@@ -253937,6 +254043,7 @@
       "nationality": "WAL",
       "coach": {
         "stature": 137,
+        "formation": "2-3-5",
         "spells": [
           { "team": "bolton-1874", "from": 1919, "to": 1944 }
         ]
@@ -253962,6 +254069,7 @@
       "nationality": "GHA",
       "coach": {
         "stature": 175,
+        "formation": "4-2-4",
         "characteristics": { "discipline": 2, "reading": 0, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "GHA", "from": 1963, "to": 1965 },
@@ -256928,6 +257036,7 @@
       "nationality": "CHN",
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2 },
         "spells": [
           { "teamName": "Dalian Wanda", "from": 1995, "to": 1997 },
@@ -260453,6 +260562,8 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "3-4-3",
+        "otherFormations": ["4-4-2", "4-2-3-1"],
         "characteristics": { "passingStyle": 1 },
         "spells": [
           { "team": "busan-ipark-fc-1979", "from": 1992, "to": 1994 },
@@ -262484,6 +262595,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "3-5-2",
         "spells": [
           { "team": "fc-seoul-1983", "from": 2011, "to": 2016 },
           { "teamName": "Jiangsu Suning", "from": 2016, "to": 2017 },
@@ -266358,6 +266470,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "koln-1948", "from": 1986, "to": 1990 },
           { "team": "vfb-stuttgart-1893", "from": 1990, "to": 1993 },
@@ -266398,6 +266511,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "pressing": 5, "passingStyle": 5 },
         "spells": [
           { "team": "saint-etienne-1919", "from": 2009, "to": 2017 },
@@ -272361,6 +272476,7 @@
       "appearance": { "hairStyle": "long", "hairColour": "blond", "beardStyle": "full", "skinTone": "very-light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "amiens-sc-1901", "from": 1980, "to": 1983 },
           { "teamName": "Grenoble", "from": 1983, "to": 1985 },
@@ -272398,6 +272514,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 118,
+        "formation": "4-3-1-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "team": "monaco-1924", "from": 1999, "to": 2001 },
           { "team": "lille-osc-1944", "from": 2002, "to": 2008 },
@@ -273026,7 +273144,7 @@
       "coach": {
         "stature": 175,
         "formation": "4-4-2",
-        "otherFormations": ["5-3-2", "5-4-1", "4-3-1-2", "3-4-3", "3-4-1-2", "4-3-3", "4-2-4"],
+        "otherFormations": ["4-3-3"],
         "characteristics": { "pressing": 5, "discipline": -1, "reading": 1, "developing": 1, "motivating": 2 },
         "spells": [
           { "teamName": "Vigor Lamezia", "from": 1986, "to": 1987 },
@@ -274227,6 +274345,7 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-2-3-1",
         "spells": [
           { "team": "club-brugge-k-v-1891", "from": 2012, "to": 2012, "caretaker": true },
           { "team": "club-brugge-k-v-1891", "from": 2013, "to": 2013, "caretaker": true },
@@ -275989,6 +276108,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "team": "pec-zwolle-1910", "from": 1984, "to": 1988 },
           { "teamName": "FC Den Haag", "from": 1988, "to": 1992 },
@@ -276758,6 +276879,8 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "team": "psv-eindhoven-1913", "from": 2012, "to": 2012, "caretaker": true },
           { "team": "psv-eindhoven-1913", "from": 2013, "to": 2018 },
@@ -286025,6 +286148,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fc-dinamo-bucharest-1948", "from": 1984, "to": 1985 },
           { "teamName": "CS Târgoviște", "from": 1985, "to": 1987 },
@@ -293745,6 +293869,8 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "3-5-2",
+        "otherFormations": ["3-4-2-1", "3-4-1-2"],
         "characteristics": { "discipline": 0, "reading": 0, "developing": 1, "motivating": -1 },
         "spells": [
           { "team": "inter-1908", "from": 2018, "to": 2024 },
@@ -297419,6 +297545,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
         "spells": [
           { "teamName": "Uberlândia", "from": 1998, "to": 1998 },
           { "teamName": "Brasil de Pelotas", "from": 1999, "to": 1999 },
@@ -303431,6 +303558,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "teamName": "Renato Cesarini", "from": 1996, "to": 1996 },
           { "teamName": "Guabirá", "from": 1997, "to": 1997 },
@@ -312122,6 +312251,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Polonia Warsaw", "from": 1998, "to": 2000 },
           { "teamName": "Wisła Płock", "from": 2000, "to": 2001 },
@@ -312868,6 +312998,7 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "SVK", "from": 1942, "to": 1944 },
@@ -313224,6 +313355,8 @@
       "nationality": "ENG",
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["3-4-3"],
         "spells": [
           { "teamName": "Leyton Orient", "from": 1965, "to": 1965 },
           { "team": "chelsea-1905", "from": 1967, "to": 1974 },
@@ -314555,6 +314688,8 @@
       "appearance": { "skinTone": "very-light" },
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-4-1-1", "4-4-2"],
         "characteristics": { "discipline": 2 },
         "spells": [
           { "teamName": "Preston North End", "from": 1998, "to": 2002 },
@@ -320004,8 +320139,8 @@
       },
       "coach": {
         "stature": 213,
-        "formation": "4-3-3",
-        "otherFormations": ["4-4-2", "4-2-3-1"],
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3"],
         "characteristics": {
           "width": 4,
           "passingStyle": 1,
@@ -326433,6 +326568,8 @@
       },
       "coach": {
         "stature": 232,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "passingStyle": 1, "discipline": 0, "reading": 1, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "real-madrid-1902", "from": 1987, "to": 1990 },
@@ -331521,6 +331658,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "CSK ZSU Kyiv", "from": 1993, "to": 1993 },
           { "teamName": "Borysfen Boryspil (coach)", "from": 1993, "to": 1993 },
@@ -333167,6 +333305,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "galatasaray-s-k-1905", "from": 1987, "to": 1989 },
           { "team": "alemannia-aachen-1900", "from": 1989, "to": 1990 },
@@ -335517,7 +335656,8 @@
       },
       "coach": {
         "stature": 213,
-        "otherFormations": ["4-2-3-1", "4-4-2", "4-3-3"],
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1", "4-4-1-1"],
         "characteristics": { "discipline": 1, "reading": 0, "developing": -1, "motivating": 1 },
         "spells": [
           { "team": "monaco-1924", "from": 2001, "to": 2005 },
@@ -336520,6 +336660,7 @@
       "appearance": { "hairStyle": "bald", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Japan (technical advisor)", "from": 1960, "to": 1963 },
           { "team": "EGY", "from": 1971, "to": 1974 },
@@ -339542,6 +339683,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "5-4-1",
         "spells": [
           { "team": "elche-1923", "from": 1967, "to": 1968 },
           { "team": "boca-juniors-1905", "from": 1969, "to": 1970 },
@@ -342819,7 +342961,7 @@
       "coach": {
         "stature": 175,
         "formation": "4-3-3",
-        "otherFormations": ["4-4-2", "4-2-3-1", "3-5-2"],
+        "otherFormations": ["4-4-2"],
         "characteristics": { "discipline": 1, "reading": 1, "developing": 0, "motivating": 2 },
         "spells": [
           { "teamName": "DSVP", "from": 1980, "to": 1984 },
@@ -344815,6 +344957,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "3-5-2",
+        "otherFormations": ["4-3-3", "4-1-4-1"],
         "spells": [
           { "team": "santos-laguna-1982", "from": 2005, "to": 2011 },
           { "teamName": "C.A.I.", "from": 2007, "to": 2008 },
@@ -346922,6 +347066,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "teamName": "SC Verl", "from": 2000, "to": 2001 },
           { "teamName": "VfB Lübeck", "from": 2001, "to": 2004 },
@@ -353110,6 +353256,7 @@
       "appearance": { "hairStyle": "bald", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "medium" },
       "coach": {
         "stature": 156,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "al-duhail-sc-2009", "from": 2010, "to": 2012 },
@@ -358758,6 +358905,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "gimnastic-de-tarragona-1886", "from": 1949, "to": 1952 },
           { "team": "girona-fc-1930", "from": 1952, "to": 1952 },
@@ -361024,6 +361172,7 @@
       "nationality": "ENG",
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "tempo": 5, "discipline": 1, "reading": -1, "developing": 2, "motivating": 0 },
         "spells": [
           { "team": "leeds-1919", "from": 1961, "to": 1974 },
@@ -366559,6 +366708,7 @@
       "nationality": "BIH",
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Travnik", "from": 2005, "to": 2006 },
           { "teamName": "Posušje", "from": 2006, "to": 2007 },
@@ -369654,6 +369804,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "hapoel-kfar-saba-f-c-1928", "from": 1977, "to": 1977 },
           { "teamName": "Hapoel Kiryat Ono", "from": 1977, "to": 1978 },
@@ -374019,6 +374170,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "ICSIM București", "from": 1976, "to": 1977 },
           { "teamName": "Rapid Fetești", "from": 1977, "to": 1978 },
@@ -374646,6 +374798,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-4-2", "4-3-3"],
         "characteristics": { "width": 4, "pressing": 4, "passingStyle": 4, "discipline": 2 },
         "spells": [
           { "team": "BRA", "from": 2006, "to": 2010 },
@@ -376660,6 +376814,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 156,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "teamName": "Velež Mostar", "from": 1983, "to": 1987 },
@@ -376735,6 +376890,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 61,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "ATUS Ferlach", "from": 2006, "to": 2009 },
           { "teamName": "Olimpija Ljubljana", "from": 2010, "to": 2011 },
@@ -376884,6 +377040,8 @@
       "nationality": "TCH",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["5-4-1", "4-5-1"],
         "spells": [
           { "team": "ac-sparta-prague-1893", "from": 1976, "to": 1976 },
           { "teamName": "CR Belouizdad", "from": 1977, "to": 1978 },
@@ -380135,6 +380293,8 @@
       "nationality": "DEN",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "pressing": 5 },
         "spells": [
           { "team": "brondby-if-1964", "from": 1977, "to": 1977 },
@@ -383058,6 +383218,8 @@
       "appearance": { "hairStyle": "curls", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "3-5-2",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "teamName": "Rosario Central", "from": 1999, "to": 2001 },
           { "team": "velez-sarsfield-1910", "from": 2001, "to": 2002 },
@@ -386062,6 +386224,7 @@
       },
       "coach": {
         "stature": 156,
+        "formation": "4-3-3",
         "characteristics": { "tempo": 5, "discipline": -1, "reading": 2, "developing": 1, "motivating": 1 },
         "spells": [
           { "team": "rosenborg-bk-1917", "from": 1971, "to": 1972 },
@@ -395666,6 +395829,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "black", "beardStyle": "full", "skinTone": "medium" },
       "coach": {
         "stature": 61,
+        "formation": "4-2-3-1",
         "spells": [
           { "teamName": "AEK Larnaca", "from": 2019, "to": 2020, "caretaker": true },
           { "teamName": "Ethnikos Achna", "from": 2020, "to": 2021 },
@@ -400074,6 +400238,8 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "discipline": 0, "reading": 1, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "fcsb-1947", "from": 1971, "to": 1972 },
@@ -404439,6 +404605,7 @@
       "nationality": "BRA",
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "spells": [
           { "teamName": "Náutico", "from": 1975, "to": 1975 },
           { "teamName": "Esportivo", "from": 1976, "to": 1976 },
@@ -405670,6 +405837,8 @@
       "appearance": { "hairStyle": "bald", "beardStyle": "none" },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
+        "otherFormations": ["2-3-5", "3-2-2-3"],
         "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "nacional-1899", "from": 1946, "to": 1946 },
@@ -409251,6 +409420,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "RFC Liège", "from": 1992, "to": 1994 },
           { "team": "lierse-s-k-1906", "from": 1994, "to": 1997 },
@@ -409672,6 +409842,7 @@
       "appearance": { "hairStyle": "curls", "beardStyle": "none" },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2 },
         "spells": [
           { "team": "rot-weiss-essen-1907", "from": 1967, "to": 1968 },
@@ -410305,6 +410476,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "teamName": "Go Ahead Eagles", "from": 2012, "to": 2013 },
           { "teamName": "Bayern Munich II", "from": 2013, "to": 2015 },
@@ -410746,7 +410919,6 @@
       "coach": {
         "stature": 194,
         "formation": "4-4-2",
-        "otherFormations": ["4-5-1"],
         "characteristics": {
           "width": 4,
           "pressing": 5,
@@ -411476,6 +411648,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "light" },
       "coach": {
         "stature": 61,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Træff", "from": 1999, "to": 2002 },
           { "teamName": "Kristiansund", "from": 2011, "to": 2011 },
@@ -411646,6 +411819,7 @@
       "appearance": { "beardStyle": "moustache" },
       "coach": {
         "stature": 137,
+        "formation": "2-3-5",
         "spells": [
           { "team": "burnley-f-c-1882", "from": 1900, "to": 1903 },
           { "team": "manchester-united-1878", "from": 1903, "to": 1912 },
@@ -412260,6 +412434,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "3-2-2-3",
         "characteristics": { "tempo": 5 },
         "spells": [
           { "team": "ssc-bari-1908", "from": 1928, "to": 1929 },
@@ -412440,6 +412615,8 @@
       },
       "coach": {
         "stature": 232,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "pressing": 5, "discipline": 0, "reading": 2, "developing": 0, "motivating": 2 },
         "spells": [
           { "teamName": "ADO Den Haag", "from": 1962, "to": 1969 },
@@ -413466,6 +413643,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 118,
+        "formation": "4-2-3-1",
+        "otherFormations": ["3-5-2"],
         "spells": [
           { "team": "denizlispor-1966", "from": 1996, "to": 1996 },
           { "teamName": "Yeni Salihlispor", "from": 1997, "to": 1998 },
@@ -419009,6 +419188,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "team": "roda-jc-kerkrade-1962", "from": 1984, "to": 1984, "caretaker": true },
           { "team": "ofi-crete-f-c-1925", "from": 1985, "to": 2000 },
@@ -419033,6 +419213,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2 },
         "spells": [
           { "team": "lecce-1908", "from": 1969, "to": 1971 },
@@ -424399,7 +424580,7 @@
       "coach": {
         "stature": 232,
         "formation": "4-4-2",
-        "otherFormations": ["3-4-1-2", "4-3-3", "4-1-4-1", "4-3-2-1", "3-5-2", "4-2-3-1"],
+        "otherFormations": ["4-3-3"],
         "characteristics": {
           "tempo": 5,
           "pressing": 5,
@@ -424450,6 +424631,8 @@
       "appearance": { "skinTone": "medium" },
       "coach": {
         "stature": 99,
+        "formation": "4-1-4-1",
+        "otherFormations": ["4-4-2", "4-2-3-1"],
         "spells": [
           { "teamName": "Grêmio Barueri", "from": 2007, "to": 2007, "caretaker": true },
           { "teamName": "Grêmio Barueri", "from": 2008, "to": 2008 },
@@ -426617,6 +426800,7 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-3-3",
         "spells": [
           { "team": "clermont-foot-63-1984", "from": 2021, "to": 2022 },
           { "teamName": "Ivory Coast U23", "from": 2022, "to": 2024 },
@@ -428015,6 +428199,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-1-4-1", "4-3-1-2"],
         "spells": [
           { "team": "velez-sarsfield-1910", "from": 1997, "to": 2000 },
           { "teamName": "Olimpo", "from": 2002, "to": 2003 },
@@ -429095,6 +429281,8 @@
       "appearance": { "skinTone": "medium" },
       "coach": {
         "stature": 118,
+        "formation": "4-3-3",
+        "otherFormations": ["4-2-3-1"],
         "characteristics": { "pressing": 5, "discipline": 2 },
         "spells": [
           { "teamName": "US Monastir", "from": 1979, "to": 1982 },
@@ -430011,6 +430199,8 @@
       "nationality": "TUN",
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-1-4-1"],
         "spells": [
           { "teamName": "Sdoos", "from": 2001, "to": 2002 },
           { "teamName": "Al-Najma", "from": 2002, "to": 2002 },
@@ -430392,8 +430582,8 @@
       },
       "coach": {
         "stature": 175,
-        "formation": "4-1-4-1",
-        "otherFormations": ["4-2-3-1", "4-3-1-2"],
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "width": 1, "discipline": -1, "reading": 0, "developing": 1, "motivating": 1 },
         "spells": [
           { "team": "mke-ankaragucu-1910", "from": 1987, "to": 1989 },
@@ -431376,6 +431566,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 61,
+        "formation": "4-1-4-1",
+        "otherFormations": ["4-4-2", "4-2-3-1"],
         "spells": [
           { "teamName": "Pilar FC", "from": 2011, "to": 2012 },
           { "teamName": "Fénix", "from": 2013, "to": 2014 },
@@ -431537,6 +431729,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1", "4-1-4-1", "4-3-3"],
         "characteristics": { "reading": 2 },
         "spells": [
           { "teamName": "Echallens", "from": 1993, "to": 1995 },
@@ -435772,6 +435966,8 @@
       },
       "coach": {
         "stature": 156,
+        "formation": "4-4-2",
+        "otherFormations": ["4-1-2-1-2"],
         "characteristics": { "discipline": 2, "reading": 0, "developing": 1, "motivating": 1 },
         "spells": [
           { "team": "hamburger-sv-1887", "from": 1995, "to": 1997 },
@@ -438165,6 +438361,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-2-1",
+        "otherFormations": ["4-2-3-1", "4-3-3"],
         "spells": [
           { "teamName": "Deportes Quindío", "from": 1987, "to": 1987 },
           { "teamName": "Deportes Quindío", "from": 1989, "to": 1989 },
@@ -438915,7 +439113,6 @@
       "coach": {
         "stature": 194,
         "formation": "4-4-2",
-        "otherFormations": ["4-1-2-1-2"],
         "characteristics": { "discipline": 2, "reading": 2, "developing": -1, "motivating": 1 },
         "spells": [
           { "teamName": "Estoril", "from": 1988, "to": 1994 },
@@ -441510,6 +441707,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "lineHeight": 1, "discipline": 2, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "teamName": "Piombino", "from": 1952, "to": 1954 },
@@ -447236,6 +447434,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "moustache" },
       "coach": {
         "stature": 175,
+        "formation": "2-3-5",
         "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "flamengo-1895", "from": 1934, "to": 1937 },
@@ -448171,7 +448370,7 @@
       "coach": {
         "stature": 194,
         "formation": "4-2-3-1",
-        "otherFormations": ["3-4-3"],
+        "otherFormations": ["4-3-3"],
         "characteristics": {
           "pressing": 5,
           "lineHeight": 5,
@@ -449851,6 +450050,7 @@
       "appearance": { "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2 },
         "spells": [
           { "team": "fc-arges-1953", "from": 1970, "to": 1973 },
@@ -455960,6 +456160,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "full", "skinTone": "light" },
       "coach": {
         "stature": 61,
+        "formation": "3-4-3",
+        "otherFormations": ["4-3-3", "3-4-2-1"],
         "characteristics": { "tempo": 1, "pressing": 5, "lineHeight": 5, "passingStyle": 1 },
         "spells": [
           { "teamName": "Fatih Karagümrük", "from": 2021, "to": 2021 },
@@ -457569,7 +457771,8 @@
       "appearance": { "skinTone": "dark" },
       "coach": {
         "stature": 175,
-        "otherFormations": ["4-2-2-2"],
+        "formation": "4-2-2-2",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "discipline": -1, "reading": 0, "developing": 1, "motivating": 1 },
         "spells": [
           { "team": "once-caldas-1947", "from": 1986, "to": 1986 },
@@ -460438,6 +460641,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Drnovice", "from": 1986, "to": 1988 },
           { "teamName": "Slavia Kroměříž", "from": 1994, "to": 1995 },
@@ -463475,6 +463679,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "spells": [
           { "team": "zurich-1896", "from": 1971, "to": 1978 },
           { "team": "young-boys-1898", "from": 1978, "to": 1980 },
@@ -467239,6 +467444,7 @@
       "nationality": "ITA",
       "coach": {
         "stature": 156,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "roma-1927", "from": 1949, "to": 1950 },
@@ -471549,6 +471755,8 @@
       "appearance": { "skinTone": "medium" },
       "coach": {
         "stature": 175,
+        "formation": "4-2-4",
+        "otherFormations": ["2-3-5"],
         "characteristics": { "discipline": 2, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "millonarios-1946", "from": 1958, "to": 1960 },
@@ -476402,6 +476610,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "river-plate-1901", "from": 1994, "to": 1994 },
           { "team": "river-plate-1901", "from": 2000, "to": 2001 },
@@ -480399,6 +480608,7 @@
       },
       "coach": {
         "stature": 156,
+        "formation": "4-2-3-1",
         "characteristics": { "discipline": 0, "reading": 1, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "San Martín", "from": 1995, "to": 1995 },
@@ -484036,6 +484246,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fluminense-1902", "from": 1996, "to": 1996, "caretaker": true },
           { "teamName": "Madureira", "from": 2001, "to": 2001 },
@@ -484500,6 +484711,7 @@
       "nationality": "RSA",
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "spells": [
           { "teamName": "Seven Stars", "from": 1995, "to": 1998 },
           { "team": "hellenic-f-c-1958", "from": 1998, "to": 2001 },
@@ -484981,6 +485193,7 @@
       "nationality": "URS",
       "coach": {
         "stature": 194,
+        "formation": "4-2-4",
         "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "teamName": "Trudovye Rezervy Moscow", "from": 1945, "to": 1948 },
@@ -489548,6 +489761,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "3-4-1-2",
+        "otherFormations": ["3-5-2", "5-3-2"],
         "spells": [
           { "team": "NED", "from": 1966, "to": 1970 },
           { "team": "sparta-rotterdam-1888", "from": 1970, "to": 1971 },
@@ -489907,6 +490122,7 @@
       "nationality": "ENG",
       "coach": {
         "stature": 137,
+        "formation": "3-2-2-3",
         "characteristics": { "discipline": -2 },
         "spells": [
           { "team": "arsenal-1886", "from": 1934, "to": 1947 }
@@ -490074,7 +490290,7 @@
       "coach": {
         "stature": 175,
         "formation": "4-4-2",
-        "otherFormations": ["5-3-2"],
+        "otherFormations": ["4-3-3"],
         "characteristics": { "discipline": 2, "reading": 0, "developing": 1, "motivating": 1 },
         "spells": [
           { "team": "millwall-1885", "from": 1982, "to": 1986 },
@@ -490107,6 +490323,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "2-3-5",
         "spells": [
           { "team": "luton-town-f-c-1885", "from": 1929, "to": 1931 },
           { "team": "southampton-f-c-1885", "from": 1931, "to": 1936 },
@@ -490127,6 +490344,7 @@
       "nationality": "SCO",
       "coach": {
         "stature": 213,
+        "formation": "4-4-2",
         "characteristics": { "passingStyle": 1, "discipline": 1, "reading": 2, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "aston-villa-1874", "from": 1886, "to": 1926 }
@@ -490151,6 +490369,8 @@
       "nationality": "ENG",
       "coach": {
         "stature": 194,
+        "formation": "4-2-4",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "teamName": "Iraq XI", "from": 1943, "to": 1945 },
@@ -492692,6 +492912,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["4-3-1-2", "4-4-2"],
         "spells": [
           { "team": "marseille-1899", "from": 1988, "to": 1990 },
           { "team": "bordeaux-1881", "from": 1990, "to": 1991 },
@@ -492725,6 +492947,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-5-1"],
         "characteristics": { "discipline": 2 },
         "spells": [
           { "teamName": "Le Touquet", "from": 1973, "to": 1976 },
@@ -493174,6 +493398,8 @@
       },
       "coach": {
         "stature": 156,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "characteristics": {
           "pressing": 5,
           "passingStyle": 1,
@@ -493325,6 +493551,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "team": "fc-luzern-1901", "from": 2013, "to": 2013 },
           { "team": "fc-luzern-1901", "from": 2014, "to": 2018 },
@@ -497820,8 +498048,8 @@
       },
       "coach": {
         "stature": 175,
-        "formation": "3-4-3",
-        "otherFormations": ["4-3-3", "4-2-3-1", "3-4-2-1", "3-4-1-2", "3-5-2"],
+        "formation": "3-4-2-1",
+        "otherFormations": ["3-4-3", "3-4-1-2"],
         "characteristics": {
           "width": 5,
           "pressing": 5,
@@ -501494,6 +501722,8 @@
       "appearance": { "skinTone": "very-light" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2", "3-4-3"],
         "spells": [
           { "team": "neuchatel-xamax-fcs-1912", "from": 1975, "to": 1977 },
           { "team": "rc-strasbourg-alsace-1906", "from": 1977, "to": 1980 },
@@ -505273,7 +505503,6 @@
       "coach": {
         "stature": 232,
         "formation": "4-4-2",
-        "otherFormations": ["4-3-1-2", "4-2-3-1", "3-4-1-2", "3-5-2"],
         "characteristics": {
           "width": 1,
           "passingStyle": 5,
@@ -505676,6 +505905,8 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "characteristics": { "discipline": 0, "reading": -1, "developing": 1, "motivating": 1 },
         "spells": [
           { "team": "nimes-olympique-1937", "from": 1991, "to": 1994 },
@@ -507098,6 +507329,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "1-3-3-3",
         "characteristics": { "width": 5, "pressing": 1, "lineHeight": 1 },
         "spells": [
           { "team": "benevento-calcio-1929", "from": 1945, "to": 1946 },
@@ -507838,6 +508070,7 @@
       "nationality": "DEN",
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Ikast fS (youth)", "from": 1995, "to": 1999 },
           { "team": "fc-midtjylland-1999", "from": 1999, "to": 2006 },
@@ -510640,6 +510873,7 @@
       "nationality": "SRB",
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Voždovački", "from": 1965, "to": 1966 },
           { "teamName": "Borac Čačak", "from": 1966, "to": 1968 },
@@ -516434,6 +516668,8 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "discipline": -1, "reading": 1, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "Marymont Warsaw", "from": 1954, "to": 1954 },
@@ -526175,6 +526411,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "teamName": "Wil", "from": 1988, "to": 1993 },
           { "team": "grasshopper-1886", "from": 1993, "to": 1997 },
@@ -528927,7 +529165,7 @@
       "coach": {
         "stature": 250,
         "formation": "4-3-3",
-        "otherFormations": ["3-4-3", "3-2-2-3"],
+        "otherFormations": ["4-2-3-1", "4-1-4-1"],
         "characteristics": {
           "width": 5,
           "pressing": 5,
@@ -532019,6 +532257,7 @@
       "appearance": { "hairStyle": "bald", "beardStyle": "none" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Pro Vercelli", "from": 1919, "to": 1926 },
           { "team": "como-1907", "from": 1927, "to": 1929 },
@@ -532731,6 +532970,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "characteristics": { "developing": 1 },
         "spells": [
           { "teamName": "Progreso", "from": 2008, "to": 2008 },
@@ -533423,6 +533663,7 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 1, "reading": 0, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "genoa-cfc-1893", "from": 1931, "to": 1932 },
@@ -533765,6 +534006,7 @@
       "appearance": { "hairStyle": "bald", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "medium" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "team": "pumas-unam-1954", "from": 2006, "to": 2006, "caretaker": true },
           { "team": "pumas-unam-1954", "from": 2010, "to": 2012 },
@@ -535560,6 +535802,7 @@
       "nationality": "SWE",
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "team": "ifk-goteborg-1904", "from": 1982, "to": 1982 },
           { "team": "valerenga-fotball-1913", "from": 1983, "to": 1984 },
@@ -535747,7 +535990,6 @@
       "coach": {
         "stature": 175,
         "formation": "4-2-3-1",
-        "otherFormations": ["4-4-2", "4-3-3", "3-5-2"],
         "characteristics": { "discipline": 0, "reading": 0, "developing": 1, "motivating": 1 },
         "spells": [
           { "team": "trabzonspor-1967", "from": 1988, "to": 1989 },
@@ -538190,6 +538432,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "teamName": "Rafaela", "from": 1992, "to": 1995 },
           { "teamName": "Patronato", "from": 1995, "to": 1996 },
@@ -538716,6 +538960,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Villa Española", "from": 2002, "to": 2003 },
           { "teamName": "Plaza Colonia", "from": 2004, "to": 2004 },
@@ -539556,7 +539801,7 @@
       "nationality": "HUN",
       "coach": {
         "stature": 213,
-        "formation": "4-2-4",
+        "formation": "3-2-2-3",
         "characteristics": { "discipline": -1, "reading": 2, "developing": -1, "motivating": 1 },
         "spells": [
           { "teamName": "Szentlőrinci AC", "from": 1940, "to": 1942 },
@@ -540271,6 +540516,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "team": "aj-auxerre-1905", "from": 1961, "to": 1962 },
           { "team": "aj-auxerre-1905", "from": 1964, "to": 2000 },
@@ -541565,6 +541812,7 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 1, "reading": 0, "developing": 1, "motivating": 2 },
         "spells": [
           { "team": "ssc-bari-1908", "from": 1948, "to": 1950 },
@@ -544456,6 +544704,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "spells": [
           { "team": "ROU", "from": 2001, "to": 2001 },
           { "team": "bursaspor-1963", "from": 2003, "to": 2003 },
@@ -546545,6 +546794,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "characteristics": { "tempo": 5, "passingStyle": 5, "reading": 2 },
         "spells": [
           { "teamName": "Beauvais", "from": 1993, "to": 1994 },
@@ -550741,6 +550991,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "spells": [
           { "teamName": "DWS", "from": 1957, "to": 1959 },
           { "teamName": "SVV", "from": 1959, "to": 1964 },
@@ -554269,6 +554520,7 @@
       "nationality": "ENG",
       "coach": {
         "stature": 156,
+        "formation": "4-3-3",
         "characteristics": { "discipline": 2, "reading": -1, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "Crewe Alexandra", "from": 1951, "to": 1953 },
@@ -554301,6 +554553,7 @@
       "nationality": "ENG",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Shrewsbury Town", "from": 1957, "to": 1958 },
           { "team": "burnley-f-c-1882", "from": 1958, "to": 1970 },
@@ -555922,6 +556175,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["3-4-2-1"],
         "spells": [
           { "team": "shimizu-s-pulse-1991", "from": 2005, "to": 2010 },
           { "team": "gamba-osaka-1980", "from": 2013, "to": 2017 },
@@ -556103,6 +556358,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "team": "ac-sparta-prague-1893", "from": 1999, "to": 2001 },
           { "team": "rc-strasbourg-alsace-1906", "from": 2001, "to": 2003 },
@@ -559477,6 +559733,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Motherwell", "from": 1981, "to": 1982 },
           { "team": "celtic-1887", "from": 1983, "to": 1987 },
@@ -560506,6 +560763,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "huracan-1908", "from": 1993, "to": 1995 },
           { "team": "club-atletico-lanus-1915", "from": 1995, "to": 1997 },
@@ -561201,6 +561459,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Calvo Sotelo", "from": 1971, "to": 1971 },
           { "team": "c-d-tenerife-1922", "from": 1972, "to": 1973 },
@@ -562986,6 +563245,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2"],
         "spells": [
           { "teamName": "SWI Harelbeke", "from": 2003, "to": 2003 },
           { "teamName": "White Star Lauwe", "from": 2003, "to": 2006 },
@@ -565350,6 +565611,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fc-basel-1893", "from": 1965, "to": 1982 },
           { "team": "vfb-stuttgart-1893", "from": 1982, "to": 1985 },
@@ -565835,7 +566097,7 @@
       },
       "coach": {
         "stature": 232,
-        "otherFormations": ["4-2-4"],
+        "formation": "4-3-3",
         "characteristics": { "discipline": -1, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "teamName": "SG Dresden-Friedrichstadt", "from": 1946, "to": 1950 },
@@ -567378,6 +567640,8 @@
       "nationality": "GER",
       "coach": {
         "stature": 175,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "discipline": -1, "reading": 0, "developing": 2, "motivating": 1 },
         "spells": [
           { "team": "koln-1948", "from": 1949, "to": 1952 },
@@ -568519,6 +568783,8 @@
       "appearance": { "hairStyle": "bald", "hairColour": "blond", "beardStyle": "none", "skinTone": "very-light" },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "teamName": "Kalmar FF", "from": 2018, "to": 2018, "caretaker": true },
           { "teamName": "IK Sirius", "from": 2019, "to": 2020 },
@@ -569360,6 +569626,7 @@
       "nationality": "POL",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Pogoń Siedlce", "from": 1974, "to": 1977 },
           { "teamName": "Poland U18", "from": 1977, "to": 1981 },
@@ -569525,7 +569792,7 @@
       "nationality": "ENG",
       "coach": {
         "stature": 213,
-        "otherFormations": ["3-4-3"],
+        "formation": "3-2-2-3",
         "characteristics": {
           "tempo": 5,
           "width": 2,
@@ -569718,6 +569985,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "moustache" },
       "coach": {
         "stature": 61,
+        "formation": "2-3-5",
         "spells": [
           { "team": "milan-1899", "from": 1899, "to": 1906 }
         ],
@@ -570597,6 +570865,7 @@
       "nationality": "AUT",
       "coach": {
         "stature": 137,
+        "formation": "2-3-5",
         "characteristics": { "discipline": 2 },
         "spells": [
           { "team": "bologna-1909", "from": 1920, "to": 1931 },
@@ -572383,6 +572652,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 175,
+        "formation": "4-3-3",
         "characteristics": {
           "tempo": 2,
           "pressing": 5,
@@ -573860,7 +574130,7 @@
       "coach": {
         "stature": 194,
         "formation": "4-4-2",
-        "otherFormations": ["5-3-2", "3-4-3", "3-5-2", "4-3-3"],
+        "otherFormations": ["4-3-3", "3-4-3"],
         "characteristics": { "width": 5, "discipline": 0, "reading": 1, "developing": -1, "motivating": 1 },
         "spells": [
           { "team": "psv-eindhoven-1913", "from": 1987, "to": 1990 },
@@ -574060,8 +574330,7 @@
       },
       "coach": {
         "stature": 175,
-        "formation": "5-3-2",
-        "otherFormations": ["4-3-3"],
+        "formation": "4-4-2",
         "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "mtk-budapest-1888", "from": 1959, "to": 1960 },
@@ -579652,6 +579921,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-4-1-1"],
         "characteristics": { "pressing": 5, "lineHeight": 5, "passingStyle": 5 },
         "spells": [
           { "team": "halmstads-bk-1914", "from": 1976, "to": 1980 },
@@ -584348,6 +584619,7 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-2-3-1",
         "characteristics": { "reading": -2 },
         "spells": [
           { "teamName": "South Korea U20", "from": 2009, "to": 2009 },
@@ -589033,7 +589305,6 @@
       "coach": {
         "stature": 175,
         "formation": "4-4-2",
-        "otherFormations": ["4-4-1-1"],
         "characteristics": { "discipline": 0, "reading": 0, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "blackburn-1875", "from": 1979, "to": 1981 },
@@ -589079,6 +589350,8 @@
       "nationality": "ENG",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["3-4-3"],
         "characteristics": { "discipline": 2 },
         "spells": [
           { "teamName": "Boston United", "from": 1975, "to": 1976 },
@@ -593559,6 +593832,7 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 0, "reading": 0, "developing": 1, "motivating": 1 },
         "spells": [
           { "team": "racing-white-daring-molenbeek-1909", "from": 1988, "to": 1991 },
@@ -596356,6 +596630,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-1-4-1",
         "spells": [
           { "teamName": "Đerzelez", "from": 1999, "to": 2000 },
           { "team": "fk-sarajevo-1946", "from": 2001, "to": 2001 },
@@ -596549,6 +596824,7 @@
       "appearance": { "hairStyle": "curls", "hairColour": "black", "beardStyle": "stubble", "skinTone": "medium" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "IZ Khemisset", "from": 2003, "to": 2003 },
           { "teamName": "IZ Khemisset", "from": 2005, "to": 2008 },
@@ -597297,6 +597573,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1", "4-1-4-1"],
         "spells": [
           { "team": "psv-eindhoven-1913", "from": 1986, "to": 1993 },
           { "team": "roda-jc-kerkrade-1962", "from": 1993, "to": 1996 },
@@ -606792,6 +607070,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fc-ploiesti-1924", "from": 1952, "to": 1964 },
           { "team": "ROU", "from": 1965, "to": 1967 },
@@ -609832,6 +610111,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Ranheim", "from": 2006, "to": 2007 },
           { "team": "fk-bodo-glimt-1916", "from": 2008, "to": 2011 },
@@ -612701,6 +612981,8 @@
       },
       "coach": {
         "stature": 156,
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2"],
         "characteristics": { "discipline": 1, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "fcsb-1947", "from": 1984, "to": 1990 },
@@ -614517,6 +614799,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "teamName": "Sestao", "from": 1984, "to": 1988 },
           { "teamName": "Logroñés", "from": 1988, "to": 1989 },
@@ -620942,6 +621226,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "stubble", "skinTone": "light" },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Niki Volos", "from": 2001, "to": 2002 },
           { "team": "g-s-iraklis-thessalonikis-mens-association-football-1908", "from": 2002, "to": 2003 },
@@ -624172,6 +624457,7 @@
       "nationality": "CRO",
       "coach": {
         "stature": 99,
+        "formation": "4-2-3-1",
         "spells": [
           { "teamName": "Dinamo Vinkovci", "from": 1988, "to": 1989 },
           { "team": "n-k-zagreb-1903", "from": 1989, "to": 1992 },
@@ -626092,6 +626378,7 @@
       "coach": {
         "stature": 137,
         "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "pressing": 5, "passingStyle": 5 },
         "spells": [
           { "team": "middlesbrough-1876", "from": 1973, "to": 1977 },
@@ -626793,6 +627080,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "blond", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2", "4-2-3-1"],
         "spells": [
           { "team": "f-c-copenhagen-1992", "from": 2013, "to": 2018 },
           { "team": "viborg-ff-1896", "from": 2019, "to": 2020 },
@@ -627265,6 +627554,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Lisieux (fr)", "from": 1983, "to": 1985 },
           { "team": "toulouse-fc-1970", "from": 1985, "to": 1989 },
@@ -627429,7 +627719,7 @@
       },
       "coach": {
         "stature": 213,
-        "otherFormations": ["4-4-2"],
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2, "reading": 2, "developing": 0, "motivating": 1 },
         "spells": [
           { "team": "lyon-1950", "from": 1976, "to": 1980 },
@@ -629819,6 +630109,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "blond", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 61,
+        "formation": "4-3-3",
+        "otherFormations": ["3-4-3", "4-2-3-1"],
         "spells": [
           { "team": "viborg-ff-1896", "from": 2023, "to": 2025 },
           { "team": "aarhus-gymnastikforening-1880", "from": 2025 }
@@ -633669,6 +633961,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "team": "psv-eindhoven-1913", "from": 1980, "to": 1980, "caretaker": true },
           { "team": "psv-eindhoven-1913", "from": 1983, "to": 1986 },
@@ -638638,6 +638932,7 @@
       "nationality": "CZE",
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2, "reading": -1, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "FC Vítkovice", "from": 1954, "to": 1958 },
@@ -640487,6 +640782,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2"],
         "characteristics": { "discipline": 2 },
         "spells": [
           { "teamName": "Arenas Getxo", "from": 1975, "to": 1976 },
@@ -640531,6 +640828,7 @@
       "nationality": "MEX",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "c-d-guadalajara-1906", "from": 1955, "to": 1957 },
           { "team": "c-d-guadalajara-1906", "from": 1960, "to": 1972 },
@@ -642027,6 +642325,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "nantes-1943", "from": 1982, "to": 1988 },
           { "team": "nantes-1943", "from": 1991, "to": 1997 }
@@ -642522,6 +642821,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 118,
+        "formation": "4-2-4",
         "spells": [
           { "team": "caen-1913", "from": 1952, "to": 1953 },
           { "teamName": "AS Aix", "from": 1953, "to": 1954 },
@@ -642554,6 +642854,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-4"],
         "spells": [
           { "team": "f-c-lorient-1926", "from": 1946, "to": 1948 },
           { "team": "saint-etienne-1919", "from": 1948, "to": 1959 },
@@ -642744,6 +643046,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "lyon-1950", "from": 1993, "to": 1995 },
           { "team": "monaco-1924", "from": 1995, "to": 1999 },
@@ -648611,6 +648914,8 @@
       "nationality": "SCO",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-5-1", "4-3-3", "4-2-4"],
         "characteristics": { "pressing": 4 },
         "spells": [
           { "team": "dundee-united-f-c-1909", "from": 1971, "to": 1993 }
@@ -649133,6 +649438,7 @@
       "nationality": "ENG",
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2, "reading": 0, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "peterborough-united-f-c-1934", "from": 1958, "to": 1962 },
@@ -649345,6 +649651,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "3-4-3",
+        "otherFormations": ["4-2-3-1", "3-5-2"],
         "spells": [
           { "teamName": "Horní Měcholupy", "from": 2011, "to": 2013 },
           { "teamName": "Viktoria Žižkov", "from": 2013, "to": 2015 },
@@ -650152,7 +650460,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 213,
-        "otherFormations": ["4-4-2", "4-2-3-1"],
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "tempo": 4, "discipline": 0, "reading": 2, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "FC Winterthur (youth)", "from": 1992, "to": 1994 },
@@ -650314,6 +650623,7 @@
       "nationality": "ESP",
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "team": "girona-fc-1930", "from": 2006, "to": 2007 },
           { "team": "fehervar-fc-1941", "from": 2014, "to": 2015 },
@@ -652340,6 +652650,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 213,
+        "formation": "4-2-4",
         "characteristics": { "passingStyle": 1, "discipline": -1, "reading": 1, "developing": 1, "motivating": 2 },
         "spells": [
           { "teamName": "Dunfermline Athletic", "from": 1960, "to": 1964 },
@@ -652395,6 +652706,7 @@
       "nationality": "SCO",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2 },
         "spells": [
           { "team": "rangers-f-c-1872", "from": 1966, "to": 1969 },
@@ -652878,7 +653190,7 @@
       "coach": {
         "stature": 213,
         "formation": "4-4-2",
-        "otherFormations": ["4-3-2-1"],
+        "otherFormations": ["4-3-3"],
         "characteristics": { "discipline": 0, "reading": 1, "developing": 2, "motivating": 2 },
         "spells": [
           { "teamName": "Nelson", "from": 1951, "to": 1953 },
@@ -653049,6 +653361,7 @@
       "nationality": "ENG",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "sheffield-united-f-c-1889", "from": 1955, "to": 1958 },
           { "team": "aston-villa-1874", "from": 1958, "to": 1964 },
@@ -653403,6 +653716,7 @@
       "nationality": "SUI",
       "coach": {
         "stature": 61,
+        "formation": "4-4-2",
         "spells": [
           { "team": "young-boys-1898", "from": 2008, "to": 2019 },
           { "team": "neuchatel-xamax-fcs-1912", "from": 2019, "to": 2020 },
@@ -656336,6 +656650,8 @@
       "nationality": "ENG",
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "team": "west-ham-1895", "from": 1974, "to": 1989 },
           { "team": "ipswich-1878", "from": 1990, "to": 1994 }
@@ -656648,6 +656964,7 @@
       "nationality": "ENG",
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "spells": [
           { "teamName": "Ethnikos Piraeus", "from": 1971, "to": 1972 },
           { "team": "portsmouth-f-c-1898", "from": 1973, "to": 1974 },
@@ -656959,6 +657276,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "swansea-city-a-f-c-1912", "from": 1978, "to": 1984 },
           { "team": "sporting-cp-1906", "from": 1984, "to": 1985 },
@@ -657434,6 +657752,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "moustache" },
       "coach": {
         "stature": 137,
+        "formation": "2-3-5",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "team": "sk-slavia-prague-1892", "from": 1905, "to": 1930 },
           { "teamName": "Bohemia", "from": 1911, "to": 1911 },
@@ -662789,6 +663109,7 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 1, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "vitoria-s-c-1922", "from": 1980, "to": 1981 },
@@ -662971,6 +663292,8 @@
       "appearance": { "skinTone": "medium" },
       "coach": {
         "stature": 118,
+        "formation": "4-3-3",
+        "otherFormations": ["3-4-1-2", "4-2-3-1"],
         "spells": [
           { "team": "dorados-de-sinaloa-2003", "from": 2008, "to": 2009 },
           { "team": "defensa-y-justicia-1935", "from": 2009, "to": 2010 },
@@ -664018,6 +664341,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-1-2"],
         "spells": [
           { "teamName": "Uruguay (youth)", "from": 2000, "to": 2004 },
           { "team": "defensor-sporting-club-1913", "from": 2007, "to": 2009 },
@@ -664188,7 +664513,6 @@
       "coach": {
         "stature": 175,
         "formation": "4-4-2",
-        "otherFormations": ["4-2-3-1", "4-3-3"],
         "characteristics": { "tempo": 5, "discipline": 2, "reading": 1, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "Amora", "from": 1990, "to": 1993 },
@@ -664818,6 +665142,7 @@
       "nationality": "CHI",
       "coach": {
         "stature": 61,
+        "formation": "4-4-2",
         "spells": [
           { "team": "universidad-catolica-1937", "from": 2004, "to": 2006 },
           { "teamName": "UA Maracaibo", "from": 2007, "to": 2008 },
@@ -665218,6 +665543,8 @@
       "appearance": { "skinTone": "medium" },
       "coach": {
         "stature": 175,
+        "formation": "3-4-3",
+        "otherFormations": ["4-3-3", "3-4-1-2", "4-3-1-2"],
         "characteristics": { "pressing": 5, "discipline": 1, "reading": 1, "developing": 1, "motivating": 2 },
         "spells": [
           { "teamName": "Alumni de Casilda", "from": 1991, "to": 1991, "caretaker": true },
@@ -667345,6 +667672,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-2-4",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "lineHeight": 5, "passingStyle": 5 },
         "spells": [
           { "teamName": "Saint-Malo", "from": 1952, "to": 1954 },
@@ -668786,6 +669115,7 @@
       "nationality": "MEX",
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "team": "atlante-1916", "from": 2004, "to": 2010 },
           { "team": "chiapas-f-c-2002", "from": 2010, "to": 2013 },
@@ -669699,6 +670029,8 @@
       "nationality": "MEX",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "team": "c-d-guadalajara-1906", "from": 2005, "to": 2007 },
           { "team": "toluca-fc-1917", "from": 2008, "to": 2010 },
@@ -669901,6 +670233,7 @@
       "nationality": "VEN",
       "coach": {
         "stature": 61,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Deportivo Lara", "from": 2010, "to": 2015 },
           { "teamName": "Estudiantes de Caracas", "from": 2018, "to": 2018 },
@@ -670217,7 +670550,7 @@
       "coach": {
         "stature": 232,
         "formation": "4-2-3-1",
-        "otherFormations": ["4-3-1-2", "4-3-3", "4-1-2-1-2", "4-4-2", "3-4-1-2"],
+        "otherFormations": ["4-3-3"],
         "characteristics": {
           "tempo": 5,
           "pressing": 5,
@@ -670997,6 +671330,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 175,
+        "formation": "4-2-2-2",
+        "otherFormations": ["4-2-3-1", "4-4-2", "4-3-3"],
         "characteristics": {
           "width": 5,
           "pressing": 1,
@@ -672507,6 +672842,8 @@
       "nationality": "ESP",
       "coach": {
         "stature": 175,
+        "formation": "3-2-2-3",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "real-madrid-1902", "from": 1954, "to": 1957 },
@@ -672526,6 +672863,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "spells": [
           { "teamName": "Altos Hornos Zapla", "from": 1972, "to": 1976 },
           { "team": "club-atletico-colon-1905", "from": 1976, "to": 1976 },
@@ -673029,6 +673367,7 @@
       "nationality": "CZE",
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Příbram", "from": 1989, "to": 1998 },
           { "teamName": "Příbram", "from": 2000, "to": 2001 },
@@ -673666,6 +674005,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 99,
+        "formation": "2-3-5",
         "spells": [
           { "team": "atletico-madrid-1903", "from": 1936, "to": 1936 },
           { "team": "nice-1904", "from": 1942, "to": 1942 },
@@ -676705,6 +677045,7 @@
       "nationality": "SVK",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Slovan Giraltovce", "from": 1985, "to": 1988 },
           { "teamName": "JAS Bardejov", "from": 1992, "to": 1996 },
@@ -678497,6 +678838,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-1-2"],
         "characteristics": { "tempo": 5 },
         "spells": [
           { "team": "club-atletico-colon-1905", "from": 2005, "to": 2005 },
@@ -679683,6 +680026,7 @@
       "nationality": "URU",
       "coach": {
         "stature": 194,
+        "formation": "3-4-2-1",
         "characteristics": { "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "URU", "from": 1946, "to": 1955 },
@@ -680784,6 +681128,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Paniliakos", "from": 1989, "to": 1990 },
           { "teamName": "Ilisiakos", "from": 1990, "to": 1991 },
@@ -681431,6 +681776,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-4-2", "5-4-1"],
         "characteristics": { "discipline": 2 },
         "spells": [
           { "team": "elche-1923", "from": 1989, "to": 1992 },
@@ -682496,6 +682843,8 @@
       "nationality": "POR",
       "coach": {
         "stature": 137,
+        "formation": "4-2-4",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "team": "sporting-cp-1906", "from": 1961, "to": 1963 },
           { "team": "sporting-cp-1906", "from": 1964, "to": 1965 },
@@ -683827,6 +684176,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "brown", "beardStyle": "full", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
+        "otherFormations": ["3-4-2-1", "3-5-2"],
         "characteristics": { "pressing": 5, "passingStyle": 1 },
         "spells": [
           { "team": "tsg-1899-hoffenheim-1899", "from": 2016, "to": 2019 },
@@ -684976,6 +685327,8 @@
       "appearance": { "skinTone": "very-light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1", "4-3-3", "4-1-4-1"],
         "spells": [
           { "team": "deportivo-independiente-medellin-1913", "from": 1982, "to": 1986 },
           { "team": "deportivo-cali-1912", "from": 1987, "to": 1987 },
@@ -688044,6 +688397,8 @@
       },
       "coach": {
         "stature": 213,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "characteristics": { "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "borussia-monchengladbach-1900", "from": 1979, "to": 1987 },
@@ -688959,8 +689314,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 213,
-        "formation": "4-3-3",
-        "otherFormations": ["4-2-3-1"],
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3"],
         "characteristics": {
           "tempo": 5,
           "pressing": 5,
@@ -691870,6 +692225,8 @@
       "nationality": "NGA",
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "teamName": "Mohammedan", "from": 1995, "to": 1995 },
           { "teamName": "Enyimba", "from": 2003, "to": 2003 },
@@ -705070,6 +705427,7 @@
       "nationality": "CZE",
       "coach": {
         "stature": 61,
+        "formation": "4-4-2",
         "spells": [
           { "team": "viktoria-plzen-1911", "from": 2008, "to": 2008 },
           { "team": "viktoria-plzen-1911", "from": 2015, "to": 2016 },
@@ -705093,6 +705451,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 194,
+        "formation": "4-3-3",
         "characteristics": { "discipline": 1, "reading": 2, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "TCH" }
@@ -706519,6 +706878,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2"],
         "characteristics": { "discipline": 2 },
         "spells": [
           { "teamName": "Wattenscheid", "from": 1972, "to": 1975 },
@@ -709164,6 +709525,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fc-metz-1932", "from": 1979, "to": 1984 },
           { "team": "saint-etienne-1919", "from": 1984, "to": 1987 },
@@ -709610,6 +709972,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "5-3-2",
         "spells": [
           { "team": "hajduk-split-1911", "from": 1993, "to": 1995 },
           { "team": "nk-osijek-1947", "from": 1996, "to": 1996 },
@@ -714078,6 +714441,7 @@
       "nationality": "ENG",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Workington", "from": 1964, "to": 1965 },
           { "teamName": "Scunthorpe United", "from": 1966, "to": 1967, "caretaker": true },
@@ -717049,6 +717413,8 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
+        "otherFormations": ["4-4-1-1"],
         "characteristics": { "discipline": -1, "reading": 0, "developing": 1, "motivating": 2 },
         "spells": [
           { "team": "liverpool-1892", "from": 1985, "to": 1991 },
@@ -717602,6 +717968,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Horsens", "from": 2001, "to": 2008 },
           { "team": "brondby-if-1964", "from": 2009, "to": 2010 },
@@ -719174,6 +719541,7 @@
       },
       "coach": {
         "stature": 156,
+        "formation": "4-4-2",
         "characteristics": { "discipline": -1, "reading": 0, "developing": 0, "motivating": 2 },
         "spells": [
           { "teamName": "Togo", "from": 2004, "to": 2006 },
@@ -719500,6 +719868,8 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2", "4-5-1"],
         "spells": [
           { "team": "anorthosis-famagusta-1911", "from": 2004, "to": 2009 },
           { "team": "olympiacos-f-c-1925", "from": 2009, "to": 2009 },
@@ -719858,6 +720228,7 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "spells": [
           { "team": "newcastle-united-f-c-1892", "from": 1992, "to": 1997 },
           { "team": "fulham-1879", "from": 1997, "to": 1999 },
@@ -721145,6 +721516,8 @@
       "appearance": { "skinTone": "medium" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1", "4-3-3"],
         "spells": [
           { "teamName": "ES Zarzis", "from": 1995, "to": 1996 },
           { "teamName": "Espérance de Tunis", "from": 1996, "to": 1997 },
@@ -721190,6 +721563,7 @@
       "nationality": "KSA",
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
         "spells": [
           { "teamName": "Al-Ittifaq", "from": 1976, "to": 1983 },
           { "team": "KSA", "from": 1984, "to": 1986 },
@@ -721663,6 +722037,7 @@
       "nationality": "ALG",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "WR M'Sila", "from": 2011, "to": 2011 },
           { "teamName": "ES Sétif", "from": 2013, "to": 2015 },
@@ -725218,6 +725593,8 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-4-2", "4-3-3", "4-1-4-1"],
         "spells": [
           { "teamName": "Incheon United", "from": 2015, "to": 2016 },
           { "team": "ulsan-hd-fc-1983", "from": 2016, "to": 2020 },
@@ -725960,6 +726337,8 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2"],
         "characteristics": { "lineHeight": 1 },
         "spells": [
           { "teamName": "Yonsei University", "from": 1993, "to": 1999 },
@@ -730855,6 +731234,7 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fc-dinamo-tbilisi-1925", "from": 1984, "to": 1985 },
           { "team": "fc-dinamo-tbilisi-1925", "from": 1988, "to": 1988 },
@@ -734700,6 +735080,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "teamName": "Brommapojkarna", "from": 1995, "to": 1995 },
           { "teamName": "Sirius", "from": 1998, "to": 1998 },
@@ -734729,6 +735111,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "spells": [
           { "teamName": "Hovding", "from": 1995, "to": 2004 },
           { "teamName": "Fyllingsdalen", "from": 2009, "to": 2013 },
@@ -740051,6 +740434,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "team": "istanbulspor-a-s-1926", "from": 2000, "to": 2004 },
           { "teamName": "Malatyaspor", "from": 2004, "to": 2005 },
@@ -740895,7 +741280,8 @@
       },
       "coach": {
         "stature": 137,
-        "otherFormations": ["4-3-3", "4-2-3-1"],
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "discipline": 2 },
         "spells": [
           { "team": "sbv-vitesse-1892", "from": 2000, "to": 2001 },
@@ -745587,6 +745973,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1", "4-3-3"],
         "characteristics": { "passingStyle": 1 },
         "spells": [
           { "team": "r-s-c-anderlecht-1908", "from": 2019, "to": 2019 },
@@ -747530,6 +747918,7 @@
       "nationality": "URS",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fc-torpedo-moscow-1924", "from": 1956, "to": 1956 },
           { "team": "pfc-cska-moscow-1911", "from": 1961, "to": 1962 },
@@ -758435,6 +758824,8 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "3-4-2-1",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "teamName": "Austria Klagenfurt", "from": 1991, "to": 1992 },
           { "teamName": "Segesta", "from": 1992, "to": 1994 },
@@ -766953,6 +767344,7 @@
       "nationality": "GER",
       "coach": {
         "stature": 118,
+        "formation": "4-3-3",
         "spells": [
           { "team": "fortuna-dusseldorf-1895", "from": 1953, "to": 1957 },
           { "team": "hannover-96-1896", "from": 1957, "to": 1958 },
@@ -768765,6 +769157,8 @@
       "appearance": { "beardStyle": "none" },
       "coach": {
         "stature": 99,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "team": "lausanne-sport-2003", "from": 1965, "to": 1966 },
           { "teamName": "XerxesDZB", "from": 1966, "to": 1968 },
@@ -776953,6 +777347,7 @@
       "nationality": "HUN",
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 1, "reading": 0, "developing": 0, "motivating": 2 },
         "spells": [
           { "teamName": "ŁKS", "from": 1923, "to": 1926 },
@@ -779136,6 +779531,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fc-mulhouse-1893", "from": 1998, "to": 1998 },
           { "teamName": "Coton Sport", "from": 2000, "to": 2006 },
@@ -785710,6 +786106,8 @@
       },
       "coach": {
         "stature": 213,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "discipline": 0, "reading": 0, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "bayern-munich-1900", "from": 1970, "to": 1975 },
@@ -787355,6 +787753,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-2-3-1",
         "spells": [
           { "team": "ac-sparta-prague-1893", "from": 2002, "to": 2002 },
           { "teamName": "Viktoria Žižkov", "from": 2002, "to": 2003 },
@@ -789639,6 +790038,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "team": "stade-rennais-f-c-1901", "from": 1998, "to": 2001 },
           { "team": "lyon-1950", "from": 2002, "to": 2005 },
@@ -798630,6 +799031,8 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "characteristics": { "discipline": 2, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "red-star-f-c-1897", "from": 1975, "to": 1978 },
@@ -801267,6 +801670,8 @@
       "appearance": { "hairStyle": "shaved", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "teamName": "Santacruzense (youth)", "from": 1996, "to": 1997 },
           { "teamName": "Camacha", "from": 2003, "to": 2008 },
@@ -802006,6 +802411,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "team": "deportivo-independiente-medellin-1913", "from": 2009, "to": 2010 },
           { "team": "COL", "from": 2011, "to": 2011 },
@@ -802357,6 +802763,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-4-2", "4-3-3"],
         "spells": [
           { "teamName": "Ataka-Aura Minsk (director)", "from": 1995, "to": 1995 },
           { "team": "fc-dinamo-minsk-1927", "from": 1998, "to": 1998 },
@@ -803754,6 +804162,7 @@
       "nationality": "ENG",
       "coach": {
         "stature": 175,
+        "formation": "3-2-2-3",
         "characteristics": { "discipline": 2, "reading": 0, "developing": 0, "motivating": 2 },
         "spells": [
           { "teamName": "Heracles Almelo", "from": 1945, "to": 1946 },
@@ -807300,7 +807709,7 @@
       },
       "coach": {
         "stature": 156,
-        "otherFormations": ["1-3-3-3"],
+        "formation": "4-4-2",
         "characteristics": {
           "tempo": 1,
           "passingStyle": 1,
@@ -820062,7 +820471,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 213,
-        "otherFormations": ["3-5-2", "4-3-3", "3-3-1-3", "2-3-2-3", "4-4-2", "4-2-3-1", "5-3-2", "3-4-1-2"],
+        "formation": "3-4-3",
+        "otherFormations": ["4-3-3"],
         "characteristics": {
           "pressing": 5,
           "lineHeight": 5,
@@ -823015,7 +823425,7 @@
       "coach": {
         "stature": 175,
         "formation": "4-2-3-1",
-        "otherFormations": ["4-6-0", "4-3-3", "3-4-2-1", "4-4-2"],
+        "otherFormations": ["4-3-3"],
         "characteristics": {
           "tempo": 4,
           "passingStyle": 1,
@@ -824954,8 +825364,7 @@
       },
       "coach": {
         "stature": 175,
-        "formation": "4-4-2",
-        "otherFormations": ["4-2-3-1", "3-4-3"],
+        "formation": "4-2-3-1",
         "characteristics": { "discipline": -1, "reading": 1, "developing": 1, "motivating": 1 },
         "spells": [
           { "team": "flamengo-1895", "from": 2024, "to": 2026 },
@@ -825391,6 +825800,7 @@
       "appearance": { "skinTone": "very-light" },
       "coach": {
         "stature": 194,
+        "formation": "4-4-2",
         "characteristics": { "passingStyle": 1, "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "atletico-madrid-1903", "from": 1974, "to": 1978 },
@@ -825568,6 +825978,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 194,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 1, "reading": 2, "developing": -2, "motivating": 2 },
         "spells": [
           { "team": "nice-1904", "from": 1955, "to": 1957 },
@@ -826029,7 +826440,6 @@
       "coach": {
         "stature": 213,
         "formation": "4-3-3",
-        "otherFormations": ["3-4-3", "4-1-2-1-2"],
         "characteristics": {
           "width": 5,
           "pressing": 5,
@@ -826520,6 +826930,8 @@
       "nationality": "COL",
       "coach": {
         "stature": 175,
+        "formation": "4-3-2-1",
+        "otherFormations": ["4-3-1-2"],
         "characteristics": { "discipline": -1, "reading": 1, "developing": 0, "motivating": 2 },
         "spells": [
           { "teamName": "Colombia U20", "from": 1995, "to": 1995 },
@@ -829487,6 +829899,8 @@
       "nationality": "CHI",
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3", "4-2-4"],
         "spells": [
           { "teamName": "Antofagasta Portuario", "from": 1966, "to": 1966 },
           { "teamName": "Trasandino", "from": 1968, "to": 1968 },
@@ -829631,6 +830045,7 @@
       "appearance": { "hairStyle": "long", "hairColour": "brown", "beardStyle": "stubble", "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "team": "club-atletico-lanus-1915", "from": 2008, "to": 2010 },
           { "teamName": "Barcelona SC", "from": 2011, "to": 2012 },
@@ -830816,7 +831231,7 @@
       "coach": {
         "stature": 213,
         "formation": "4-4-2",
-        "otherFormations": ["4-3-2-1", "3-4-1-2", "4-3-3", "3-5-2", "3-4-2-1", "4-2-3-1"],
+        "otherFormations": ["3-5-2", "4-2-3-1"],
         "characteristics": { "discipline": 2, "reading": 0, "developing": -1, "motivating": 2 },
         "spells": [
           { "teamName": "CSA", "from": 1982, "to": 1982 },
@@ -837851,6 +838266,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
         "spells": [
           { "team": "legia-warsaw-1916", "from": 1994, "to": 1998 },
           { "teamName": "SMS Piaseczno", "from": 1998, "to": 1999 },
@@ -842036,6 +842452,7 @@
       "appearance": { "hairStyle": "bald", "hairColour": "brown", "beardStyle": "stubble", "skinTone": "very-light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Stafsinge IF", "from": 1998, "to": 1999 },
           { "teamName": "Laholms FK", "from": 2000, "to": 2003 },
@@ -843482,6 +843899,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 1, "reading": 0, "developing": 0, "motivating": 1 },
         "spells": [
           { "team": "al-ittihad-fc-1927", "from": 1981, "to": 1982 },
@@ -853495,6 +853913,7 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-2-3-1",
         "spells": [
           { "team": "dinamo-zagreb-1911", "from": 2013, "to": 2016 },
           { "team": "al-nassr-1955", "from": 2016, "to": 2017 },
@@ -854098,8 +854517,8 @@
       },
       "coach": {
         "stature": 194,
-        "formation": "4-3-3",
-        "otherFormations": ["4-2-3-1", "3-5-2"],
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1", "4-3-3", "4-3-1-2"],
         "characteristics": {
           "pressing": 5,
           "passingStyle": 1,
@@ -857798,6 +858217,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Cherno More Varna", "from": 1962, "to": 1963 },
           { "team": "pfc-beroe-stara-zagora-1916", "from": 1965, "to": 1966 },
@@ -860077,6 +860497,8 @@
       "appearance": { "hairStyle": "bald", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 194,
+        "formation": "2-3-2-3",
+        "otherFormations": ["4-2-4"],
         "characteristics": { "discipline": 2, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "huracan-1908", "from": 1963, "to": 1963 },
@@ -860227,8 +860649,8 @@
       "nationality": "POR",
       "coach": {
         "stature": 175,
-        "formation": "3-5-2",
-        "otherFormations": ["4-4-2", "3-4-3"],
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2"],
         "characteristics": { "discipline": 1, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "teamName": "Sporting Espinho", "from": 1978, "to": 1982 },
@@ -860378,6 +860800,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2"],
         "spells": [
           { "team": "puebla-f-c-1944", "from": 1978, "to": 1984 },
           { "team": "tigres-uanl-1960", "from": 1984, "to": 1986 },
@@ -863591,6 +864015,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "spells": [
           { "team": "rcd-espanyol-de-barcelona-1900", "from": 1958, "to": 1959 },
           { "team": "ud-las-palmas-1949", "from": 1959, "to": 1960 },
@@ -863786,6 +864211,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "teamName": "FC Wil", "from": 1997, "to": 1998 },
           { "team": "fc-st-gallen-1879", "from": 1999, "to": 2002 },
@@ -864211,7 +864638,8 @@
       },
       "coach": {
         "stature": 232,
-        "otherFormations": ["4-2-3-1", "4-3-3", "4-4-2", "4-3-1-2", "3-4-1-2", "3-3-1-3"],
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "characteristics": {
           "pressing": 5,
           "lineHeight": 5,
@@ -864487,8 +864915,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 175,
-        "formation": "3-4-2-1",
-        "otherFormations": ["4-3-3", "4-1-4-1", "3-3-1-3"],
+        "formation": "4-1-4-1",
+        "otherFormations": ["3-3-1-3"],
         "characteristics": {
           "tempo": 5,
           "pressing": 5,
@@ -865156,8 +865584,8 @@
       },
       "coach": {
         "stature": 175,
-        "formation": "4-3-3",
-        "otherFormations": ["4-2-3-1", "3-4-3"],
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-1-2", "4-3-3"],
         "characteristics": {
           "width": 5,
           "pressing": 5,
@@ -865339,6 +865767,7 @@
       "nationality": "BRA",
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
         "spells": [
           { "team": "atletico-mineiro-1908", "from": 2003, "to": 2007 },
           { "teamName": "CRB", "from": 2007, "to": 2007 },
@@ -868170,6 +868599,8 @@
       "appearance": { "hairStyle": "curls", "hairColour": "black", "beardStyle": "moustache", "skinTone": "medium" },
       "coach": {
         "stature": 156,
+        "formation": "4-2-4",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "discipline": 1, "reading": 0, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "sport-boys-1927", "from": 1958, "to": 1962 },
@@ -872807,6 +873238,7 @@
       "nationality": "MEX",
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "team": "puebla-f-c-1944", "from": 1999, "to": 2001 },
           { "team": "club-america-1916", "from": 2002, "to": 2002 },
@@ -873305,6 +873737,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "3-2-2-3",
         "spells": [
           { "team": "boca-juniors-1905", "from": 1930, "to": 1936 },
           { "team": "ferro-carril-oeste-1904", "from": 1937, "to": 1937 },
@@ -874551,6 +874984,7 @@
       "nationality": "BRA",
       "coach": {
         "stature": 137,
+        "formation": "4-2-4",
         "spells": [
           { "team": "palmeiras-1914", "from": 1963, "to": 1971 },
           { "team": "vasco-da-gama-1898", "from": 1972, "to": 1975 },
@@ -876261,6 +876695,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Rad", "from": 2008, "to": 2011 },
           { "teamName": "Rad", "from": 2012, "to": 2013 },
@@ -880310,6 +880745,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1", "4-3-3"],
         "spells": [
           { "team": "rampla-juniors-football-club-1914", "from": 1996, "to": 1997 },
           { "team": "c-a-rentistas-1933", "from": 1998, "to": 1999 },
@@ -880533,6 +880970,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Grantham Town", "from": 1987, "to": 1989 },
           { "teamName": "Shepshed Charterhouse", "from": 1989, "to": 1989 },
@@ -882522,6 +882960,8 @@
       "nationality": "JPN",
       "coach": {
         "stature": 61,
+        "formation": "3-5-2",
+        "otherFormations": ["3-4-2-1"],
         "spells": [
           { "teamName": "Júbilo Iwata", "from": 2000, "to": 2002 },
           { "teamName": "Júbilo Iwata", "from": 2004, "to": 2004 },
@@ -882541,6 +882981,7 @@
       "nationality": "JPN",
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "characteristics": { "width": 1, "pressing": 5 },
         "spells": [
           { "team": "kashima-antlers-1947", "from": 2002, "to": 2012 },
@@ -884720,8 +885161,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 194,
-        "formation": "4-3-3",
-        "otherFormations": ["4-3-1-2", "4-3-2-1", "3-5-2", "4-4-2"],
+        "formation": "3-5-2",
+        "otherFormations": ["4-2-3-1"],
         "characteristics": {
           "tempo": 1,
           "passingStyle": 1,
@@ -888844,6 +889285,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "teamName": "Maribor", "from": 2000, "to": 2000 },
           { "teamName": "Maribor", "from": 2001, "to": 2001, "caretaker": true },
@@ -889793,8 +890236,8 @@
       "nationality": "SCO",
       "coach": {
         "stature": 232,
-        "formation": "2-3-5",
-        "otherFormations": ["3-2-2-3"],
+        "formation": "4-2-4",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "discipline": -1, "reading": -1, "developing": 2, "motivating": 1 },
         "spells": [
           { "team": "manchester-united-1878", "from": 1945, "to": 1969 },
@@ -892977,7 +893420,6 @@
       "coach": {
         "stature": 137,
         "formation": "4-3-3",
-        "otherFormations": ["4-3-1-2", "4-2-3-1"],
         "characteristics": {
           "width": 5,
           "pressing": 5,
@@ -904198,6 +904640,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Motherwell", "from": 1994, "to": 1998 },
           { "teamName": "Hibernian", "from": 1998, "to": 2001 },
@@ -918234,6 +918677,8 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "3-4-3",
+        "otherFormations": ["4-2-3-1"],
         "characteristics": { "pressing": 5, "passingStyle": 1 },
         "spells": [
           { "team": "brondby-if-1964", "from": 2002, "to": 2006 },
@@ -919350,6 +919795,8 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "3-4-1-2",
+        "otherFormations": ["3-5-2"],
         "spells": [
           { "team": "rayo-vallecano-1924", "from": 2005, "to": 2006 },
           { "teamName": "Real Madrid B", "from": 2006, "to": 2007 },
@@ -922679,6 +923126,8 @@
       "appearance": { "hairStyle": "curls", "hairColour": "black", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1", "4-3-3", "4-3-1-2"],
         "spells": [
           { "team": "club-atletico-lanus-1915", "from": 1989, "to": 1994 },
           { "team": "estudiantes-1905", "from": 1994, "to": 1995 },
@@ -922986,6 +923435,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "5-3-2",
+        "otherFormations": ["3-5-2"],
         "characteristics": { "passingStyle": 5 },
         "spells": [
           { "team": "atlante-1916", "from": 2002, "to": 2004 },
@@ -923170,6 +923621,8 @@
       "nationality": "MEX",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2"],
         "spells": [
           { "team": "pumas-unam-1954", "from": 1988, "to": 2002 },
           { "team": "monterrey-1945", "from": 1991, "to": 1992 },
@@ -923329,8 +923782,8 @@
       },
       "coach": {
         "stature": 232,
-        "formation": "4-4-2",
-        "otherFormations": ["4-2-4"],
+        "formation": "4-2-4",
+        "otherFormations": ["4-4-2", "4-3-3"],
         "characteristics": { "discipline": 0, "reading": 0, "developing": 1, "motivating": 1 },
         "spells": [
           { "team": "real-madrid-1902", "from": 1959, "to": 1959 },
@@ -929465,6 +929918,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "width": 5, "discipline": 2, "reading": -1, "developing": 0, "motivating": 1 },
         "spells": [
           { "team": "YUG", "from": 1965, "to": 1966 },
@@ -931504,6 +931958,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "characteristics": { "reading": 2 },
         "spells": [
           { "team": "pumas-unam-1954", "from": 1977, "to": 1983 },
@@ -934087,6 +934542,7 @@
       },
       "coach": {
         "stature": 194,
+        "formation": "4-4-2",
         "characteristics": { "discipline": -1, "reading": 1, "developing": 1, "motivating": 0 },
         "spells": [
           { "team": "fc-corvinul-hunedoara-1921", "from": 1978, "to": 1982 },
@@ -934590,7 +935046,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 175,
-        "otherFormations": ["3-5-2"],
+        "formation": "3-5-2",
         "characteristics": { "discipline": -1, "reading": 0, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "Vevey", "from": 1968, "to": 1971 },
@@ -944379,6 +944835,7 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-3-3",
         "characteristics": { "discipline": -1, "reading": 1, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "ud-las-palmas-1949", "from": 1958, "to": 1958 },
@@ -953122,6 +953579,7 @@
       "nationality": "NOR",
       "coach": {
         "stature": 61,
+        "formation": "4-3-3",
         "spells": [
           { "teamName": "Havørn", "from": 2013, "to": 2016 },
           { "teamName": "Vidar", "from": 2017, "to": 2017 },
@@ -953308,6 +953766,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2", "4-2-3-1"],
         "characteristics": { "discipline": 2 },
         "spells": [
           { "team": "brondby-if-1964", "from": 1990, "to": 1992 },
@@ -955456,6 +955916,7 @@
       "appearance": { "hairStyle": "bald", "hairColour": "dark-brown", "beardStyle": "full", "skinTone": "medium" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "CS Hammam-Lif", "from": 2015, "to": 2016 },
           { "teamName": "Espérance de Tunis", "from": 2018, "to": 2021 },
@@ -963913,6 +964374,7 @@
       "appearance": { "skinTone": "medium" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "puebla-f-c-1944", "from": 1993, "to": 1993 },
           { "team": "sao-paulo-1930", "from": 1994, "to": 1996 },
@@ -965696,6 +966158,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "3-4-2-1",
+        "otherFormations": ["3-4-3"],
         "spells": [
           { "team": "stade-brestois-29-1950", "from": 1989, "to": 1991 },
           { "teamName": "Pau", "from": 1992, "to": 1995 },
@@ -968761,6 +969225,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-5-1"],
         "characteristics": { "tempo": 5 },
         "spells": [
           { "team": "dynamo-kyiv-1927", "from": 2002, "to": 2004 },
@@ -969968,6 +970434,7 @@
       "appearance": { "beardStyle": "moustache" },
       "coach": {
         "stature": 175,
+        "formation": "5-3-2",
         "characteristics": { "discipline": 1, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "teamName": "Zacatepec", "from": 1950, "to": 1951 },
@@ -973968,6 +974435,8 @@
       "appearance": { "skinTone": "very-light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "teamName": "Traryds IF", "from": 1984, "to": 1984 },
           { "teamName": "Markaryds IF", "from": 1985, "to": 1991 },
@@ -981531,6 +982000,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "celtic-1887", "from": 2009, "to": 2014 },
           { "team": "bolton-1874", "from": 2014, "to": 2016 },
@@ -984684,7 +985154,7 @@
       "nationality": "ITA",
       "coach": {
         "stature": 213,
-        "otherFormations": ["1-3-3-3"],
+        "formation": "1-3-3-3",
         "characteristics": {
           "lineHeight": 1,
           "passingStyle": 5,
@@ -991867,6 +992337,8 @@
       "nationality": "ROU",
       "coach": {
         "stature": 61,
+        "formation": "4-5-1",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "teamName": "Drobeta-Turnu Severin", "from": 1991, "to": 1992 },
           { "teamName": "Unirea Dej", "from": 1992, "to": 1996 },
@@ -993654,6 +994126,8 @@
       "appearance": { "skinTone": "very-light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
+        "otherFormations": ["3-4-3"],
         "spells": [
           { "teamName": "Lyngby", "from": 2009, "to": 2013 },
           { "team": "esbjerg-fb-1924", "from": 2013, "to": 2015 },
@@ -994586,6 +995060,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3", "3-5-2"],
         "characteristics": { "width": 5, "pressing": 4 },
         "spells": [
           { "teamName": "Croatia U21", "from": 2012, "to": 2013 },
@@ -998384,6 +998860,7 @@
       },
       "coach": {
         "stature": 61,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Greece U19", "from": 2005, "to": 2007 },
           { "teamName": "Greece U21", "from": 2007, "to": 2009 },
@@ -1001003,6 +1001480,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 175,
+        "formation": "4-3-3",
         "characteristics": { "discipline": 0, "reading": 0, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "Lokomotivi Tbilisi", "from": 1967, "to": 1970 },
@@ -1001156,6 +1001634,8 @@
       "appearance": { "hairStyle": "shaved", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-5-1", "4-2-3-1", "4-4-1-1"],
         "spells": [
           { "team": "caracas-futbol-club-1967", "from": 2002, "to": 2010 },
           { "teamName": "Real Esppor", "from": 2010, "to": 2011 },
@@ -1005567,6 +1006047,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "FC Antibes", "from": 1945, "to": 1946 },
           { "team": "nice-1904", "from": 1950, "to": 1952 },
@@ -1010697,6 +1011178,7 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "spells": [
           { "team": "universitario-1924", "from": 1987, "to": 1990 },
           { "team": "sporting-cristal-1955", "from": 1990, "to": 1995 },
@@ -1015322,6 +1015804,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "spells": [
           { "teamName": "Vrbas", "from": 1977, "to": 1978 },
           { "team": "CMR", "from": 1982, "to": 1984 },
@@ -1022537,6 +1023020,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "passingStyle": 1, "discipline": 2, "reading": 1, "developing": 0, "motivating": 2 },
         "spells": [
           { "teamName": "Krasnaya Presnya Moscow", "from": 1984, "to": 1987 },
@@ -1023950,6 +1024434,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "brown", "beardStyle": "stubble", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "3-4-2-1",
+        "otherFormations": ["3-4-3"],
         "spells": [
           { "teamName": "SV Ried", "from": 2014, "to": 2015 },
           { "team": "lask-linz-1908", "from": 2015, "to": 2019 },
@@ -1027417,6 +1027903,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-2-4",
         "spells": [
           { "teamName": "Cerro Largo Selection", "from": 1928, "to": 1928 },
           { "team": "nacional-1899", "from": 1930, "to": 1933 },
@@ -1035463,6 +1035950,7 @@
       "appearance": { "skinTone": "very-light" },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fc-sion-1909", "from": 1980, "to": 1981 },
           { "team": "asec-mimosas-1948", "from": 1998, "to": 1998 },
@@ -1035500,6 +1035988,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 1 },
         "spells": [
           { "team": "barcelona-1899", "from": 2010, "to": 2012 },
@@ -1036312,8 +1036801,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 175,
-        "formation": "4-3-3",
-        "otherFormations": ["4-4-2", "3-5-2", "3-4-1-2"],
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "discipline": 0, "reading": -1, "developing": 2, "motivating": 0 },
         "spells": [
           { "team": "c-a-bella-vista-1920", "from": 1980, "to": 1983 },
@@ -1037179,6 +1037668,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fk-zeljeznicar-sarajevo-1921", "from": 1978, "to": 1986 },
           { "team": "YUG", "from": 1986, "to": 1992 },
@@ -1039215,6 +1039705,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "characteristics": { "pressing": 4, "motivating": 1 },
         "spells": [
           { "teamName": "Solbiatese", "from": 1973, "to": 1974 },
@@ -1039243,6 +1039734,8 @@
       "nationality": "BRA",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "discipline": 2, "reading": -1 },
         "spells": [
           { "team": "palmeiras-1914", "from": 1945, "to": 1945 },
@@ -1039560,6 +1040053,8 @@
       "nationality": "BRA",
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "team": "corinthians-1910", "from": 1999, "to": 2000 },
           { "team": "vasco-da-gama-1898", "from": 2000, "to": 2000 },
@@ -1040833,6 +1041328,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "medium" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-1-2"],
         "characteristics": { "pressing": 1, "lineHeight": 1 },
         "spells": [
           { "team": "spal-1907", "from": 1976, "to": 1977 },
@@ -1041008,8 +1041505,8 @@
       },
       "coach": {
         "stature": 213,
-        "formation": "3-4-3",
-        "otherFormations": ["4-4-2", "4-2-3-1", "3-5-2", "4-3-3"],
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2"],
         "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 1 },
         "spells": [
           { "teamName": "SC Zug", "from": 1983, "to": 1984 },
@@ -1041191,6 +1041688,8 @@
       "nationality": "AUT",
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
+        "otherFormations": ["4-5-1", "3-5-2"],
         "spells": [
           { "teamName": "Lokomotiva Zagreb", "from": 1964, "to": 1967 },
           { "teamName": "Opel Rüsselsheim", "from": 1967, "to": 1969 },
@@ -1041244,6 +1041743,8 @@
       "nationality": "BRA",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-4"],
         "spells": [
           { "team": "vasco-da-gama-1898", "from": 1951, "to": 1951 },
           { "team": "s-l-benfica-1904", "from": 1954, "to": 1959 },
@@ -1041409,6 +1041910,8 @@
       },
       "coach": {
         "stature": 194,
+        "formation": "4-5-1",
+        "otherFormations": ["4-4-2"],
         "characteristics": {
           "width": 5,
           "lineHeight": 1,
@@ -1046636,6 +1047139,7 @@
       "nationality": "ESP",
       "coach": {
         "stature": 61,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Santa Eugenia", "from": 2010, "to": 2012 },
           { "teamName": "Illescas", "from": 2012, "to": 2013 },
@@ -1047874,6 +1048378,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "characteristics": { "tempo": 5, "pressing": 5 },
         "spells": [
           { "teamName": "Paços Ferreira", "from": 1993, "to": 1993 },
@@ -1048935,6 +1049441,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "tsv-1860-munchen-1860", "from": 2001, "to": 2003 },
           { "teamName": "FC Kärnten", "from": 2004, "to": 2005 },
@@ -1051488,6 +1051995,7 @@
       },
       "coach": {
         "stature": 61,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Godoy Cruz", "from": 2012, "to": 2013 },
           { "teamName": "Arsenal de Sarandí", "from": 2014, "to": 2015 },
@@ -1052654,6 +1053162,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "medium" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
+        "otherFormations": ["4-5-1"],
         "characteristics": { "pressing": 5 },
         "spells": [
           { "teamName": "Doxa Katokopias", "from": 2006, "to": 2010 },
@@ -1060936,6 +1061446,7 @@
       "nationality": "KOR",
       "coach": {
         "stature": 137,
+        "formation": "3-5-2",
         "characteristics": { "discipline": 2 },
         "spells": [
           { "teamName": "Seoul City", "from": 1976, "to": 1988 },
@@ -1063319,7 +1063830,8 @@
       },
       "coach": {
         "stature": 213,
-        "otherFormations": ["4-4-2"],
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-2-2"],
         "characteristics": { "passingStyle": 1, "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "GHA", "from": 1967, "to": 1968 },
@@ -1065171,6 +1065683,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "river-plate-1901", "from": 1989, "to": 1994 },
           { "team": "ARG", "from": 1994, "to": 1998 },
@@ -1071393,6 +1071906,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
         "characteristics": { "lineHeight": 5, "passingStyle": 1 },
         "spells": [
           { "team": "c-f-estrela-da-amadora-1932", "from": 2005, "to": 2007 },
@@ -1071885,6 +1072399,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "teamName": "FK Přerov", "from": 1994, "to": 1996 },
           { "team": "fc-banik-ostrava-1922", "from": 2003, "to": 2003 },
@@ -1076855,6 +1077371,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 156,
+        "formation": "4-3-3",
         "characteristics": { "discipline": 2, "reading": 1, "developing": -2, "motivating": 2 },
         "spells": [
           { "team": "club-atletico-lanus-1915", "from": 1960, "to": 1960 },
@@ -1077421,6 +1077938,7 @@
       "nationality": "POR",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "União Lamas", "from": 2006, "to": 2007 },
           { "teamName": "Lusitânia", "from": 2007, "to": 2009 },
@@ -1078958,6 +1079476,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Godoy Cruz", "from": 2004, "to": 2005 },
           { "teamName": "Gimnasia La Plata", "from": 2005, "to": 2007 },
@@ -1081300,8 +1081819,8 @@
       },
       "coach": {
         "stature": 175,
-        "formation": "4-4-2",
-        "otherFormations": ["4-2-2-2", "4-2-3-1", "4-1-4-1", "4-4-1-1"],
+        "formation": "4-2-2-2",
+        "otherFormations": ["4-2-3-1", "4-4-2"],
         "characteristics": { "passingStyle": 1, "discipline": -1, "reading": 1, "developing": 1, "motivating": 2 },
         "spells": [
           { "team": "universidad-de-chile-1927", "from": 1988, "to": 1989 },
@@ -1089983,6 +1090502,7 @@
       "nationality": "SCO",
       "coach": {
         "stature": 118,
+        "formation": "2-3-5",
         "characteristics": { "passingStyle": 1 },
         "spells": [
           { "team": "tottenham-1882", "from": 1912, "to": 1927 },
@@ -1092036,6 +1092556,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "team": "fc-sportul-studentesc-bucuresti-1916", "from": 2003, "to": 2003 },
           { "team": "rapid-bucuresti-1923", "from": 2003, "to": 2004 },
@@ -1092661,6 +1093183,8 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-1-4-1",
+        "otherFormations": ["4-4-2", "3-4-3", "3-5-2"],
         "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "nk-osijek-1947", "from": 1982, "to": 1984 },
@@ -1096186,6 +1096710,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "3-4-2-1",
         "spells": [
           { "teamName": "Corbeil-Essonnes", "from": 1982, "to": 1983 },
           { "teamName": "Almirante Brown", "from": 1990, "to": 1991 },
@@ -1097397,6 +1097922,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-2-4",
         "spells": [
           { "teamName": "Perpignan", "from": 1956, "to": 1959 },
           { "team": "LUX", "from": 1959, "to": 1960 },
@@ -1100533,6 +1101059,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "width": 4 },
         "spells": [
           { "team": "bologna-1909", "from": 1999, "to": 2002 },
@@ -1102913,8 +1103441,7 @@
       "appearance": { "skinTone": "dark" },
       "coach": {
         "stature": 175,
-        "formation": "4-2-3-1",
-        "otherFormations": ["4-3-3", "4-4-2"],
+        "formation": "4-4-2",
         "characteristics": { "passingStyle": 1, "discipline": 0, "reading": 1, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "Supersport United", "from": 2001, "to": 2006 },
@@ -1107203,7 +1107730,7 @@
       "coach": {
         "stature": 137,
         "formation": "4-2-3-1",
-        "otherFormations": ["3-4-2-1", "4-1-4-1", "4-4-2", "4-1-2-1-2"],
+        "otherFormations": ["4-3-3", "4-4-2"],
         "characteristics": {
           "width": 5,
           "pressing": 5,
@@ -1115582,6 +1116109,8 @@
       },
       "coach": {
         "stature": 156,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1", "4-5-1", "3-5-2"],
         "characteristics": { "passingStyle": 1, "discipline": 2, "reading": 1, "developing": 1, "motivating": 0 },
         "spells": [
           { "team": "atalanta-1907", "from": 1990, "to": 1994 },
@@ -1117526,6 +1118055,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "team": "standard-liege-1898", "from": 2000, "to": 2002 },
           { "team": "standard-liege-1898", "from": 2006, "to": 2008 },
@@ -1118525,6 +1119056,8 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "3-4-3",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "team": "fc-midtjylland-1999", "from": 2019, "to": 2021 },
           { "team": "antwerp-1880", "from": 2021, "to": 2022 },
@@ -1119549,6 +1120082,7 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "spells": [
           { "team": "austria-wien-1911", "from": 1990, "to": 1992 },
           { "team": "AUT", "from": 1993, "to": 1999 },
@@ -1123785,6 +1124319,7 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "spells": [
           { "team": "union-de-santa-fe-1907", "from": 1999, "to": 2001 },
           { "team": "olimpia-1902", "from": 2001, "to": 2003 },
@@ -1130110,6 +1130645,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "pressing": 5 },
         "spells": [
           { "teamName": "Monza", "from": 1966, "to": 1968 },
@@ -1130607,6 +1131144,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fk-partizan-1945", "from": 1985, "to": 1988 },
           { "team": "zaragoza-1932", "from": 1988, "to": 1990 },
@@ -1130638,6 +1131176,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "stubble", "skinTone": "light" },
       "coach": {
         "stature": 61,
+        "formation": "4-4-2",
         "spells": [
           { "team": "hnk-rijeka-1946", "from": 2024, "to": 2025 },
           { "teamName": "Maribor", "from": 2025, "to": 2025 },
@@ -1132235,7 +1132774,7 @@
       "coach": {
         "stature": 194,
         "formation": "4-2-3-1",
-        "otherFormations": ["4-4-2"],
+        "otherFormations": ["4-4-1-1"],
         "characteristics": {
           "width": 5,
           "pressing": 5,
@@ -1137385,7 +1137924,7 @@
       },
       "coach": {
         "stature": 175,
-        "otherFormations": ["4-3-1-2", "3-4-1-2"],
+        "formation": "4-4-2",
         "characteristics": { "discipline": 0, "reading": 0, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "river-plate-1901", "from": 1995, "to": 2000 },
@@ -1144004,6 +1144543,8 @@
       },
       "coach": {
         "stature": 194,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "teamName": "RFC Hannutois", "from": 1957, "to": 1958 },
@@ -1144155,6 +1144696,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "nantes-1943", "from": 1982, "to": 2001 },
           { "team": "real-sociedad-1909", "from": 2002, "to": 2004 }
@@ -1144597,6 +1145139,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 156,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 1 },
         "spells": [
           { "teamName": "Brașov", "from": 2004, "to": 2004 },
@@ -1145417,6 +1145961,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "dynamo-kyiv-1927", "from": 2014, "to": 2017 },
           { "team": "al-ahli-sc-1937", "from": 2017, "to": 2018 },
@@ -1146248,6 +1146793,8 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "team": "rapid-bucuresti-1923", "from": 1998, "to": 1998, "caretaker": true },
           { "team": "rapid-bucuresti-1923", "from": 2000, "to": 2001 },
@@ -1147166,6 +1147713,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-2-3-1",
         "spells": [
           { "teamName": "FC Snagov", "from": 2009, "to": 2011 },
           { "team": "fc-u-craiova-1948-1991", "from": 2010, "to": 2010 },
@@ -1148817,6 +1149365,8 @@
       "appearance": { "hairStyle": "long", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "3-5-2",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "teamName": "Los Andes", "from": 1986, "to": 1987 },
           { "team": "river-plate-1901", "from": 1989, "to": 1990 },
@@ -1148856,6 +1149406,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "teamName": "Cortuluá", "from": 1994, "to": 1997 },
           { "team": "deportivo-cali-1912", "from": 1997, "to": 1998 },
@@ -1155718,7 +1156270,7 @@
       "coach": {
         "stature": 137,
         "formation": "4-4-2",
-        "otherFormations": ["4-4-1-1", "4-3-3", "4-2-3-1"],
+        "otherFormations": ["4-2-3-1", "4-4-1-1"],
         "spells": [
           { "team": "pumas-unam-1954", "from": 1991, "to": 1996 },
           { "team": "MEX", "from": 1993, "to": 1993, "caretaker": true },
@@ -1156881,6 +1157433,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "nice-1904", "from": 1937, "to": 1938 },
           { "team": "atletico-madrid-1903", "from": 1939, "to": 1946 },
@@ -1156912,6 +1157465,7 @@
       "nationality": "ARG",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Ituzaingó", "from": 1994, "to": 1995 },
           { "team": "club-atletico-atlanta-1904", "from": 1997, "to": 1998 },
@@ -1157358,6 +1157912,8 @@
       },
       "coach": {
         "stature": 194,
+        "formation": "3-5-2",
+        "otherFormations": ["5-3-2"],
         "characteristics": { "discipline": 2, "reading": 0, "developing": -1, "motivating": 2 },
         "spells": [
           { "teamName": "Brobyværk IF", "from": 1962, "to": 1964 },
@@ -1161395,8 +1161951,8 @@
       },
       "coach": {
         "stature": 194,
-        "formation": "4-3-3",
-        "otherFormations": ["4-2-3-1"],
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3", "4-2-3-1"],
         "characteristics": {
           "pressing": 5,
           "passingStyle": 1,
@@ -1162312,7 +1162868,6 @@
       "coach": {
         "stature": 250,
         "formation": "4-3-3",
-        "otherFormations": ["4-2-4"],
         "characteristics": {
           "pressing": 5,
           "lineHeight": 5,
@@ -1166252,6 +1166807,7 @@
       "nationality": "BEL",
       "coach": {
         "stature": 99,
+        "formation": "2-3-5",
         "spells": [
           { "team": "lille-osc-1944", "from": 1932, "to": 1934 },
           { "team": "lens-1906", "from": 1934, "to": 1935 },
@@ -1166271,6 +1166827,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "spells": [
           { "team": "racing-de-santander-1913", "from": 1930, "to": 1932 },
           { "team": "real-madrid-1902", "from": 1932, "to": 1934 }
@@ -1166453,6 +1167010,7 @@
       "nationality": "AUT",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "rapid-wien-1899", "from": 1958, "to": 1966 },
           { "teamName": "Waldhof Mannheim", "from": 1966, "to": 1967 },
@@ -1167638,6 +1168196,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Defensor Lima", "from": 1975, "to": 1975 },
           { "teamName": "CNI", "from": 1981, "to": 1981 },
@@ -1167961,6 +1168520,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "black", "beardStyle": "full", "skinTone": "light" },
       "coach": {
         "stature": 80,
+        "formation": "4-2-3-1",
+        "otherFormations": ["3-4-3"],
         "characteristics": { "pressing": 5, "passingStyle": 1 },
         "spells": [
           { "teamName": "Darfo Boario", "from": 2013, "to": 2014 },
@@ -1168562,6 +1169123,8 @@
       "appearance": { "hairStyle": "curls", "hairColour": "black", "beardStyle": "none", "skinTone": "medium" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3", "4-2-3-1"],
         "spells": [
           { "teamName": "Unión Huaral", "from": 1995, "to": 1995 },
           { "teamName": "Alcides Vigo", "from": 1998, "to": 1999 },
@@ -1169035,6 +1169598,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-2-4",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "teamName": "Gimnasia y Esgrima LP", "from": 1948, "to": 1951 },
           { "team": "deportivo-cali-1912", "from": 1952, "to": 1953 },
@@ -1178464,6 +1179029,8 @@
       "appearance": { "hairStyle": "shaved", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "teamName": "Dinaburg", "from": 2000, "to": 2005 },
           { "teamName": "Ventspils", "from": 2005, "to": 2009 },
@@ -1178489,6 +1179056,7 @@
       "nationality": "POL",
       "coach": {
         "stature": 61,
+        "formation": "4-4-2",
         "spells": [
           { "team": "lech-poznan-1922", "from": 1993, "to": 1993 }
         ],
@@ -1180771,6 +1181339,7 @@
       "nationality": "ENG",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "west-ham-1895", "from": 1961, "to": 1974 },
           { "team": "ENG", "from": 1977, "to": 1982 },
@@ -1180793,6 +1181362,8 @@
       "nationality": "ENG",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "team": "yeovil-town-f-c-1895", "from": 1967, "to": 1969 },
           { "team": "oxford-1893", "from": 1969, "to": 1969 },
@@ -1187439,6 +1188010,7 @@
       "appearance": { "hairStyle": "bald", "beardStyle": "moustache" },
       "coach": {
         "stature": 99,
+        "formation": "4-3-3",
         "spells": [
           { "teamName": "América (SP)", "from": 1963, "to": 1965 },
           { "teamName": "América (SP)", "from": 1966, "to": 1966 },
@@ -1188324,6 +1188896,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "characteristics": { "pressing": 5 },
         "spells": [
           { "teamName": "Corbeil-Essonnes", "from": 1994, "to": 1998 },
@@ -1188575,6 +1189148,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "vasas-fc-1911", "from": 1957, "to": 1963 },
           { "team": "vasas-fc-1911", "from": 1965, "to": 1965 },
@@ -1190043,6 +1190617,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "full", "skinTone": "light" },
       "coach": {
         "stature": 175,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-4-2", "4-3-3"],
         "characteristics": { "discipline": 0, "reading": 0, "developing": 0, "motivating": 2 },
         "spells": [
           { "teamName": "Mirandela", "from": 2017, "to": 2019 },
@@ -1194319,6 +1194895,7 @@
       "nationality": "POL",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Lechia Gdańsk", "from": 1949, "to": 1949 },
           { "teamName": "Ruch Chorzów", "from": 1950, "to": 1952 },
@@ -1195743,7 +1196320,7 @@
       "coach": {
         "stature": 175,
         "formation": "4-3-3",
-        "otherFormations": ["4-4-2", "5-3-2", "4-2-3-1"],
+        "otherFormations": ["3-5-2", "4-4-2"],
         "characteristics": { "discipline": 1, "reading": 1, "developing": 0, "motivating": 1 },
         "spells": [
           { "teamName": "Qatar U20", "from": 1995, "to": 1995 },
@@ -1196468,6 +1197045,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fc-zorya-luhansk-1923", "from": 1977, "to": 1977 },
           { "teamName": "CSKA Kyiv", "from": 1978, "to": 1978 },
@@ -1197873,6 +1198451,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "5-3-2",
         "spells": [
           { "team": "fc-zenit-saint-petersburg-1925", "from": 1983, "to": 1987 },
           { "teamName": "FC Kristall Kherson", "from": 1988, "to": 1988 },
@@ -1199432,6 +1200011,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-5-1"],
         "spells": [
           { "team": "samsunspor-fc-1965", "from": 2004, "to": 2005 },
           { "team": "kayserispor-1966", "from": 2005, "to": 2007 },
@@ -1222147,7 +1222728,7 @@
       "coach": {
         "stature": 232,
         "formation": "4-4-2",
-        "otherFormations": ["4-3-3", "3-5-2", "5-3-2", "4-2-2-2"],
+        "otherFormations": ["4-3-3", "3-5-2", "4-2-3-1", "4-1-4-1"],
         "characteristics": { "discipline": 0, "reading": 2, "developing": 1, "motivating": 2 },
         "spells": [
           { "teamName": "Argentina U20", "from": 2018, "to": 2018 },
@@ -1223341,6 +1223922,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "FC Zeltweg", "from": 1999, "to": 2000 },
           { "teamName": "FC Kärnten", "from": 2000, "to": 2002 },
@@ -1232555,6 +1233137,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "3-4-3",
+        "otherFormations": ["4-4-2"],
         "spells": [
           { "team": "belenenses-1919", "from": 1939, "to": 1941 },
           { "team": "universidad-de-chile-1927", "from": 1941, "to": 1945 },
@@ -1235384,6 +1235968,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "spells": [
           { "teamName": "VVV-Venlo", "from": 1978, "to": 1989 },
           { "team": "mvv-maastricht-1902", "from": 1989, "to": 1998 },
@@ -1238577,6 +1239162,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "fc-zenit-saint-petersburg-1925", "from": 2014, "to": 2014, "caretaker": true },
           { "teamName": "Ufa", "from": 2017, "to": 2018 },
@@ -1242180,6 +1242766,7 @@
       "nationality": "GER",
       "coach": {
         "stature": 213,
+        "formation": "3-2-2-3",
         "characteristics": { "discipline": 2, "reading": 2, "developing": -1, "motivating": 1 },
         "spells": [
           { "teamName": "SV Nowawes 03", "from": 1928, "to": 1929 },
@@ -1242205,6 +1242792,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "3-5-2",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "discipline": 2 },
         "spells": [
           { "team": "werder-bremen-1899", "from": 1971, "to": 1975 },
@@ -1244390,8 +1244979,8 @@
       },
       "coach": {
         "stature": 156,
-        "formation": "4-3-2-1",
-        "otherFormations": ["4-4-2"],
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1", "4-3-3"],
         "characteristics": { "passingStyle": 1, "discipline": 1, "reading": -1, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "s-c-olhanense-1912", "from": 2012, "to": 2013 },
@@ -1250209,7 +1250798,7 @@
       "coach": {
         "stature": 194,
         "formation": "3-5-2",
-        "otherFormations": ["4-4-2"],
+        "otherFormations": ["4-4-2", "4-2-3-1", "3-4-3"],
         "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "zamalek-1911", "from": 1983, "to": 1985 },
@@ -1253489,6 +1254078,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "spells": [
           { "team": "hapoel-kfar-saba-f-c-1928", "from": 1974, "to": 1976 },
           { "teamName": "Hapoel Yehud", "from": 1976, "to": 1978 },
@@ -1254703,6 +1255293,8 @@
       },
       "coach": {
         "stature": 61,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "team": "dynamo-kyiv-1927", "from": 2023, "to": 2025 }
         ],
@@ -1255964,6 +1256556,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "3-2-2-3",
         "characteristics": { "discipline": 2 },
         "spells": [
           { "teamName": "DFC Prague", "from": 1921, "to": 1921 },
@@ -1260679,7 +1261272,7 @@
       "coach": {
         "stature": 213,
         "formation": "4-4-2",
-        "otherFormations": ["3-3-1-3", "4-2-3-1", "4-3-1-2", "5-3-2", "3-5-2"],
+        "otherFormations": ["3-5-2", "3-4-3"],
         "characteristics": {
           "width": 1,
           "lineHeight": 1,
@@ -1262459,7 +1263052,6 @@
       "coach": {
         "stature": 156,
         "formation": "3-5-2",
-        "otherFormations": ["4-3-3"],
         "characteristics": { "width": 4, "discipline": 0, "reading": 2, "developing": 1, "motivating": 1 },
         "spells": [
           { "team": "lazio-1900", "from": 2016, "to": 2021 },
@@ -1269650,6 +1270242,7 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Livar", "from": 2001, "to": 2002 },
           { "team": "nk-domzale-1921", "from": 2002, "to": 2008 },
@@ -1270679,8 +1271272,8 @@
       },
       "coach": {
         "stature": 175,
-        "formation": "4-2-3-1",
-        "otherFormations": ["4-3-3", "4-4-2", "4-4-1-1"],
+        "formation": "4-3-3",
+        "otherFormations": ["4-2-3-1"],
         "characteristics": { "discipline": -1, "reading": 1, "developing": 2, "motivating": 0 },
         "spells": [
           { "teamName": "Cambuur", "from": 2016, "to": 2017 },
@@ -1271114,6 +1271707,8 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3", "4-5-1"],
         "spells": [
           { "teamName": "Olimpia Volgograd", "from": 1998, "to": 2000 },
           { "teamName": "Uralan Elista", "from": 2003, "to": 2004 },
@@ -1276338,6 +1276933,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "teamName": "Hamarkameratene", "from": 2002, "to": 2005 },
           { "team": "f-c-copenhagen-1992", "from": 2006, "to": 2011 },
@@ -1277482,6 +1278079,7 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-3-3",
         "characteristics": { "width": 5, "reading": -2 },
         "spells": [
           { "team": "fk-bodo-glimt-1916", "from": 1992, "to": 1996 },
@@ -1283833,6 +1284431,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2 },
         "spells": [
           { "team": "rangers-f-c-1872", "from": 1986, "to": 1991 },
@@ -1284509,7 +1285108,8 @@
       },
       "coach": {
         "stature": 156,
-        "otherFormations": ["4-3-3", "4-2-3-1", "3-4-3", "3-5-2"],
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3", "4-4-2"],
         "characteristics": { "discipline": 0, "reading": -1, "developing": 1, "motivating": 0 },
         "spells": [
           { "team": "middlesbrough-1876", "from": 2006, "to": 2009 },
@@ -1288612,6 +1289212,8 @@
       "nationality": "ENG",
       "coach": {
         "stature": 175,
+        "formation": "2-3-5",
+        "otherFormations": ["4-2-4"],
         "characteristics": { "discipline": 2, "reading": 0, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "wolves-1877", "from": 1948, "to": 1964 },
@@ -1290237,6 +1290839,8 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-3-3",
+        "otherFormations": ["4-2-3-1", "4-1-4-1"],
         "spells": [
           { "team": "crvena-zvezda-1945", "from": 2019, "to": 2022 },
           { "team": "u-c-sampdoria-1946", "from": 2022, "to": 2023 },
@@ -1292027,6 +1292631,7 @@
       "nationality": "ROU",
       "coach": {
         "stature": 213,
+        "formation": "4-3-3",
         "characteristics": { "discipline": -2, "reading": 2, "developing": 1, "motivating": 2 },
         "spells": [
           { "teamName": "Universitatea Cluj", "from": 1952, "to": 1953 },
@@ -1299712,6 +1300317,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
         "spells": [
           { "team": "legia-warsaw-1916", "from": 1959, "to": 1959 },
           { "team": "fk-partizan-1945", "from": 1960, "to": 1963 },
@@ -1300760,6 +1301366,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["3-4-1-2", "4-2-3-1"],
         "characteristics": { "discipline": 2 },
         "spells": [
           { "team": "levski-sofia-1914", "from": 2004, "to": 2008 },
@@ -1303453,6 +1304061,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "stubble", "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Bulgaria U17", "from": 2000, "to": 2000 },
           { "teamName": "Akademik Svishtov", "from": 2001, "to": 2003 },
@@ -1303795,6 +1304404,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2 },
         "spells": [
           { "team": "coventry-city-f-c-1883", "from": 1996, "to": 2001 },
@@ -1311953,6 +1312563,7 @@
       },
       "coach": {
         "stature": 213,
+        "formation": "2-3-5",
         "characteristics": { "discipline": 2, "reading": 1, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "URU", "from": 1928, "to": 1932 },
@@ -1325336,6 +1325947,7 @@
       "nationality": "JPN",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Vissel Kobe", "from": 2017, "to": 2018 },
           { "teamName": "Vissel Kobe", "from": 2019, "to": 2019 },
@@ -1325759,6 +1326371,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["5-3-2"],
         "characteristics": { "discipline": 1 },
         "spells": [
           { "teamName": "Asteras Zografou", "from": 1996, "to": 2000 },
@@ -1333756,6 +1334370,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "2-3-5",
         "characteristics": { "discipline": 1 },
         "spells": [
           { "teamName": "Hendon", "from": 1946, "to": 1947 },
@@ -1335182,6 +1335797,8 @@
       "appearance": { "skinTone": "medium" },
       "coach": {
         "stature": 213,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-2-2"],
         "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 1 },
         "spells": [
           { "team": "fluminense-1902", "from": 1969, "to": 1970 },
@@ -1337892,6 +1338509,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-2-1"],
         "characteristics": { "reading": 2 },
         "spells": [
           { "team": "crystal-palace-1905", "from": 1976, "to": 1980 },
@@ -1342604,6 +1343223,7 @@
       "nationality": "SWE",
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Väsby United", "from": 2008, "to": 2011 },
           { "teamName": "IK Sirius", "from": 2012, "to": 2018 },
@@ -1343143,6 +1343763,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3", "4-1-4-1"],
         "spells": [
           { "team": "werder-bremen-1899", "from": 1995, "to": 2013 },
           { "team": "eintracht-frankfurt-1899", "from": 2014, "to": 2015 },
@@ -1343170,8 +1343792,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 213,
-        "formation": "3-4-2-1",
-        "otherFormations": ["4-1-4-1", "4-2-3-1", "4-3-3", "3-5-2"],
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3"],
         "characteristics": {
           "tempo": 1,
           "width": 5,
@@ -1345127,6 +1345749,7 @@
       },
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 1, "reading": 1, "developing": 0, "motivating": 2 },
         "spells": [
           { "team": "cercle-brugge-k-s-v-1899", "from": 1954, "to": 1958 },
@@ -1349289,6 +1349912,8 @@
       "appearance": { "skinTone": "medium" },
       "coach": {
         "stature": 175,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3", "4-4-2", "4-1-4-1"],
         "characteristics": { "discipline": 0, "reading": 2, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "Guarany de Garibaldi", "from": 1990, "to": 1991 },
@@ -1353089,6 +1353714,7 @@
       "nationality": "SWE",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Onslunda IF", "from": 1972, "to": 1975 },
           { "teamName": "IFK Trelleborg", "from": 1976, "to": 1976 },
@@ -1354509,6 +1355135,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 194,
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2"],
         "characteristics": { "pressing": 5, "discipline": 1, "reading": 1, "developing": 1, "motivating": 0 },
         "spells": [
           { "team": "rnk-split-1912", "from": 1967, "to": 1968 },
@@ -1355001,8 +1355629,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "grey", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 175,
-        "formation": "4-3-3",
-        "otherFormations": ["4-4-2"],
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "discipline": 0, "reading": 0, "developing": 1, "motivating": 2 },
         "spells": [
           { "team": "ssc-bari-1908", "from": 1963, "to": 1964 },
@@ -1355026,6 +1355654,8 @@
       "nationality": "SCO",
       "coach": {
         "stature": 99,
+        "formation": "3-5-2",
+        "otherFormations": ["4-4-2", "4-5-1"],
         "spells": [
           { "teamName": "Kilmarnock", "from": 1992, "to": 1994 },
           { "team": "celtic-1887", "from": 1994, "to": 1997 },
@@ -1356143,6 +1356773,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "team": "s-l-benfica-1904", "from": 1987, "to": 1989 },
           { "team": "s-l-benfica-1904", "from": 1992, "to": 1994 },
@@ -1357036,6 +1357668,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "team": "e-c-vitoria-1899", "from": 1999, "to": 1999 },
           { "team": "kashima-antlers-1947", "from": 2000, "to": 2005 },
@@ -1357215,6 +1357848,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "aston-villa-1874", "from": 1982, "to": 1984 },
           { "teamName": "Northampton Town", "from": 1984, "to": 1985 },
@@ -1357465,6 +1358099,7 @@
       "nationality": "ENG",
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "team": "stoke-city-f-c-1863", "from": 1960, "to": 1977 },
           { "teamName": "Cleveland Stokers (USA)", "from": 1967, "to": 1967 },
@@ -1358385,6 +1359020,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Norway U-18/U-19", "from": 2005, "to": 2007 },
           { "teamName": "Norway U21", "from": 2010, "to": 2010, "caretaker": true },
@@ -1361164,6 +1361800,8 @@
       "nationality": "JPN",
       "coach": {
         "stature": 137,
+        "formation": "4-3-3",
+        "otherFormations": ["4-2-3-1", "4-4-2"],
         "spells": [
           { "teamName": "Kawasaki Frontale", "from": 2017, "to": 2024 },
           { "team": "kashima-antlers-1947", "from": 2025 }
@@ -1378835,7 +1379473,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "black", "beardStyle": "stubble", "skinTone": "light" },
       "coach": {
         "stature": 194,
-        "otherFormations": ["4-2-3-1", "4-4-2"],
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 1 },
         "spells": [
           { "teamName": "Lorca Deportiva", "from": 2004, "to": 2006 },
@@ -1382014,6 +1382653,8 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2"],
         "spells": [
           { "team": "zurich-1896", "from": 2010, "to": 2012 },
           { "teamName": "Thun", "from": 2013, "to": 2015 },
@@ -1384210,6 +1384851,7 @@
       "nationality": "TCH",
       "coach": {
         "stature": 194,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "ac-sparta-prague-1893", "from": 1963, "to": 1969 },
@@ -1385009,6 +1385651,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Taraz", "from": 1990, "to": 1991 },
           { "teamName": "Taraz", "from": 1992, "to": 1992 },
@@ -1385497,6 +1386140,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "real-madrid-1902", "from": 1991, "to": 1992 },
           { "team": "c-d-tenerife-1922", "from": 1992, "to": 1994 },
@@ -1387994,7 +1388638,6 @@
       "coach": {
         "stature": 213,
         "formation": "4-4-2",
-        "otherFormations": ["4-3-3"],
         "characteristics": {
           "tempo": 5,
           "pressing": 5,
@@ -1389374,7 +1390017,7 @@
       "coach": {
         "stature": 175,
         "formation": "4-2-3-1",
-        "otherFormations": ["4-3-3", "4-4-2"],
+        "otherFormations": ["4-3-3"],
         "characteristics": { "discipline": 1, "reading": -1, "developing": 1, "motivating": 0 },
         "spells": [
           { "team": "athletic-bilbao-1898", "from": 2002, "to": 2005 },
@@ -1390696,6 +1391339,8 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "team": "psv-eindhoven-1913", "from": 2018, "to": 2019 },
           { "team": "vfl-wolfsburg-1945", "from": 2021, "to": 2021 },
@@ -1393904,6 +1394549,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Holland", "from": 1990, "to": 1992 },
           { "team": "feyenoord-1908", "from": 1992, "to": 1995 },
@@ -1394499,6 +1395145,7 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-4-2",
         "spells": [
           { "team": "r-s-c-anderlecht-1908", "from": 1983, "to": 1986 },
           { "team": "racing-white-daring-molenbeek-1909", "from": 1987, "to": 1988 },
@@ -1398090,6 +1398737,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-2-2"],
         "spells": [
           { "teamName": "Campo Grande", "from": 1983, "to": 1983 },
           { "teamName": "Rio Branco-ES", "from": 1983, "to": 1983 },
@@ -1406261,6 +1406910,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "C.S. Braine (youth)", "from": 1993, "to": 1994 },
           { "team": "kv-mechelen-1904", "from": 1994, "to": 1998 },
@@ -1410748,6 +1411398,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 213,
+        "formation": "4-2-4",
         "characteristics": { "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "sao-paulo-1930", "from": 1937, "to": 1938 },
@@ -1411203,6 +1411854,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Potros Neza", "from": 1988, "to": 1989 },
           { "team": "leon-1944", "from": 1990, "to": 1993 },
@@ -1418732,6 +1419384,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "stubble", "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "teamName": "Kozara Gradiška", "from": 2010, "to": 2011 },
           { "teamName": "Kolubara", "from": 2012, "to": 2012 },
@@ -1420567,6 +1421221,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "full", "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-3-3",
+        "otherFormations": ["3-4-2-1"],
         "characteristics": { "reading": 2 },
         "spells": [
           { "teamName": "Padroense (juniors)", "from": 2002, "to": 2003 },
@@ -1422200,6 +1422856,7 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "crvena-zvezda-1945", "from": 2010, "to": 2011 },
           { "teamName": "Javor Ivanjica", "from": 2011, "to": 2011 },
@@ -1429192,7 +1429849,6 @@
       "coach": {
         "stature": 175,
         "formation": "4-4-2",
-        "otherFormations": ["3-5-2", "5-3-2"],
         "characteristics": { "discipline": -1, "reading": 1, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "Young Fellows Zürich", "from": 1962, "to": 1964 },
@@ -1431995,6 +1432651,8 @@
       "appearance": { "hairStyle": "crop", "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "teamName": "Polonia Bytom", "from": 1996, "to": 1996 },
           { "team": "gornik-zabrze-1948", "from": 2001, "to": 2001 },
@@ -1432837,8 +1433495,8 @@
       "appearance": { "hairStyle": "bald", "hairColour": "black", "beardStyle": "stubble", "skinTone": "medium" },
       "coach": {
         "stature": 137,
-        "formation": "4-3-3",
-        "otherFormations": ["4-1-4-1"],
+        "formation": "4-1-4-1",
+        "otherFormations": ["4-3-3", "5-4-1"],
         "spells": [
           { "teamName": "FUS", "from": 2014, "to": 2020 },
           { "team": "al-duhail-sc-2009", "from": 2020, "to": 2020 },
@@ -1433681,6 +1434339,8 @@
       "appearance": { "skinTone": "medium" },
       "coach": {
         "stature": 137,
+        "formation": "3-5-2",
+        "otherFormations": ["3-4-3"],
         "characteristics": { "width": 5, "reading": 1 },
         "spells": [
           { "teamName": "Acireale", "from": 2001, "to": 2002 },
@@ -1434206,7 +1434866,7 @@
       "appearance": { "skinTone": "very-light" },
       "coach": {
         "stature": 156,
-        "otherFormations": ["4-1-4-1"],
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2, "reading": -1, "developing": 1, "motivating": 1 },
         "spells": [
           { "teamName": "Scotland U18", "from": 1978, "to": 1982 },
@@ -1436796,6 +1437456,7 @@
       "nationality": "URU",
       "coach": {
         "stature": 175,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "URU", "from": 1963, "to": 1963 },
@@ -1444168,6 +1444829,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Thun (youth)", "from": 2009, "to": 2010 },
           { "team": "servette-1890", "from": 2010, "to": 2013 },
@@ -1445683,6 +1446345,7 @@
       "nationality": "ENG",
       "coach": {
         "stature": 99,
+        "formation": "2-3-5",
         "spells": [
           { "team": "manchester-city-1894", "from": 1932, "to": 1946 },
           { "team": "manchester-city-1894", "from": 1947, "to": 1947, "caretaker": true }
@@ -1446154,6 +1446817,7 @@
       "nationality": "GER",
       "coach": {
         "stature": 99,
+        "formation": "4-2-4",
         "spells": [
           { "teamName": "Preußen Münster", "from": 1949, "to": 1950 },
           { "team": "msv-duisburg-1902", "from": 1950, "to": 1951 },
@@ -1446516,6 +1447180,7 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 137,
+        "formation": "2-3-5",
         "characteristics": { "discipline": 2 },
         "spells": [
           { "team": "genoa-cfc-1893", "from": 1912, "to": 1927 },
@@ -1447146,6 +1447811,8 @@
       "nationality": "SCO",
       "coach": {
         "stature": 137,
+        "formation": "4-2-4",
+        "otherFormations": ["5-3-2"],
         "spells": [
           { "teamName": "Kilmarnock", "from": 1957, "to": 1965 },
           { "team": "rangers-f-c-1872", "from": 1969, "to": 1972 }
@@ -1449687,6 +1450354,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "Borussia Mönchengladbach II", "from": 1982, "to": 1985 },
           { "team": "karlsruher-sc-1894", "from": 1986, "to": 1998 },
@@ -1451912,6 +1452580,8 @@
       "appearance": { "hairStyle": "crop", "beardStyle": "none" },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
+        "otherFormations": ["4-5-1"],
         "spells": [
           { "teamName": "MRKS Gdańsk", "from": 1971, "to": 1974 },
           { "teamName": "Lechia Gdańsk", "from": 1974, "to": 1975 },
@@ -1456646,6 +1457316,8 @@
       },
       "coach": {
         "stature": 118,
+        "formation": "4-3-3",
+        "otherFormations": ["4-2-3-1", "3-4-3"],
         "characteristics": { "discipline": 2 },
         "spells": [
           { "teamName": "Al Sadd", "from": 2019, "to": 2021 },
@@ -1459045,6 +1459717,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-2-3-1"],
         "spells": [
           { "teamName": "Gaziantepspor", "from": 2013, "to": 2014 },
           { "team": "sivasspor-1967", "from": 2014, "to": 2015 },
@@ -1474135,8 +1474809,8 @@
       },
       "coach": {
         "stature": 213,
-        "formation": "4-2-3-1",
-        "otherFormations": ["4-2-2-2"],
+        "formation": "4-3-3",
+        "otherFormations": ["4-2-2-2", "4-2-4"],
         "characteristics": { "passingStyle": 1, "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "botafogo-f-r-1904", "from": 1966, "to": 1970 },
@@ -1479124,6 +1479798,8 @@
       "nationality": "SRB",
       "coach": {
         "stature": 99,
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2", "4-2-3-1"],
         "spells": [
           { "teamName": "Srem Jakovo", "from": 2014, "to": 2014 },
           { "teamName": "Partizan (youth)", "from": 2016, "to": 2018 },
@@ -1481867,6 +1482543,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "characteristics": { "discipline": 2 },
         "spells": [
           { "team": "dinamo-zagreb-1911", "from": 1966, "to": 1967 },
@@ -1483925,6 +1484602,7 @@
       },
       "coach": {
         "stature": 99,
+        "formation": "4-4-2",
         "spells": [
           { "teamName": "New England Revolution (player/coach)", "from": 1998, "to": 1999 },
           { "teamName": "Brera", "from": 2000, "to": 2001 },
@@ -1486661,6 +1487339,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 99,
+        "formation": "3-5-2",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "pressing": 1, "lineHeight": 1 },
         "spells": [
           { "teamName": "Shanghai junior youth team", "from": 1980, "to": 1984 },
@@ -1487077,6 +1487757,8 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["3-5-2"],
         "characteristics": { "passingStyle": 1 },
         "spells": [
           { "team": "kashima-antlers-1947", "from": 1999, "to": 2000 },
@@ -1487538,7 +1488220,8 @@
       },
       "coach": {
         "stature": 213,
-        "otherFormations": ["4-1-2-1-2", "4-3-3", "4-2-3-1", "4-4-2", "3-5-2"],
+        "formation": "4-3-3",
+        "otherFormations": ["4-4-2"],
         "characteristics": { "width": 5, "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
         "spells": [
           { "team": "real-madrid-1902", "from": 2014, "to": 2018 },
@@ -1491838,6 +1492521,7 @@
       },
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
         "spells": [
           { "team": "koln-1948", "from": 1961, "to": 1963 },
           { "team": "bayern-munich-1900", "from": 1963, "to": 1968 },
@@ -1491875,6 +1492559,8 @@
       "appearance": { "skinTone": "light" },
       "coach": {
         "stature": 175,
+        "formation": "4-2-3-1",
+        "otherFormations": ["4-3-3"],
         "characteristics": { "discipline": 0, "reading": 2, "developing": 0, "motivating": 2 },
         "spells": [
           { "teamName": "Varteks", "from": 2004, "to": 2004, "caretaker": true },
@@ -1493248,7 +1493934,6 @@
       "coach": {
         "stature": 137,
         "formation": "4-4-2",
-        "otherFormations": ["3-5-2"],
         "characteristics": { "reading": 1, "motivating": 1 },
         "spells": [
           { "team": "juventus-1897", "from": 1988, "to": 1990 },
@@ -1494302,6 +1494987,8 @@
       "nationality": "SWE",
       "coach": {
         "stature": 137,
+        "formation": "4-4-2",
+        "otherFormations": ["4-3-3"],
         "spells": [
           { "teamName": "Djurgårdens IF Ungdom", "from": 1993, "to": 1998 },
           { "teamName": "Nykvarns SK", "from": 1998, "to": 1999 },
@@ -1494336,6 +1495023,7 @@
       "nationality": "SRB",
       "coach": {
         "stature": 61,
+        "formation": "4-2-3-1",
         "spells": [
           { "teamName": "Obilić", "from": 2004, "to": 2004 },
           { "teamName": "BSK Borča", "from": 2005, "to": 2008 },
