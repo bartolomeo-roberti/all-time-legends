@@ -25,7 +25,7 @@ function usage(): void {
 /** Sonar's answer, retried once, or null when both calls fail. */
 async function sonarEvidence(prompt: string): Promise<{ text: string; sources: string[] } | null> {
   for (let attempt = 0; attempt < 2; attempt++) {
-    const got = await askSonar(prompt)
+    const got = await askSonar(prompt, process.env.SONAR_MODEL ? { model: process.env.SONAR_MODEL } : {})
     if (got) return got
     if (attempt === 0) await sleep(1500)
   }

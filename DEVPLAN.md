@@ -213,3 +213,10 @@ Seven club names carried a bracket (a disambiguation tag from Wikipedia, like Ir
 
 - [x] Seven club names without brackets
 - [x] Build, validate, commit, push, release v0.5.17
+
+## ✅ M-COACH-2
+
+Coaches with one formation: 55 (654 have none). Ask Sonar Pro which other formations the 55 used, add the ones the evidence names, release v0.5.18.
+
+- [x] Sonar Pro pass over the 55 coaches with one formation
+- [x] Apply the formations the evidence supports, build, validate, commit, push, release v0.5.18
