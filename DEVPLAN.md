@@ -277,3 +277,10 @@ Franco Scoglio's motivating and reading set by the almanac's owner: motivating +
 Five coach-only people with minor careers and no formations are removed on the owner's word (Hadžiahmetović, Moldoveanu, Stevović, Polcheewin, Żmuda 1939; 2 to 6 Wikipedia editions, no or national-cup honours only). The other 11 coaches without formations stay. Release v0.5.29.
 
 - [x] Remove the five with `scripts/remove-person.ts`, build, validate, commit, push, release v0.5.29
+
+## ✅ M-COACH-9
+
+11 coaches have no formation and 70 have one. A second Sonar Pro pass per club and spell, phrased on the team and its system of play in those years (not the coach's name), with the historical systems named in the format's terms (pyramid 2-3-5, WM 3-2-2-3). Written weighted by years. Release v0.5.30.
+
+- [x] Queue (`coach-forms.ts spellqueue --variant team`), Sonar Pro pass, write: 508 queries, 34 coaches gained formations; 7 left at 0 and 42 at 1
+- [x] Build, validate, commit, push, release v0.5.30

@@ -58,6 +58,15 @@ if (mode === 'merge') {
     ;(p.coach.spells ?? []).forEach((sp: Doc, i: number) => {
       const team = sp.team ? (almanac.clubs.get(sp.team)?.name ?? sp.team) : sp.teamName
       const years = sp.to && sp.to !== sp.from ? `${sp.from} to ${sp.to}` : `${sp.from}`
+      if (flags.get('variant') === 'team') {
+        const q = `How did the football team ${team} play between ${years}: its system of play and the formation(s) it lined up in (match reports, season pages, club histories, books; for old teams the system such as the pyramid 2-3-5 or the WM 3-2-2-3, for modern ones numbers such as 4-4-2)? Cite sources.`
+        lines.push(JSON.stringify({
+          key: `forms3:${id}:${i}`,
+          search: q,
+          judge: `From the evidence, list the formations of the football team ${team} between ${years}, most used first. Translate systems to these exact names only: pyramid or 2-3-5 is 2-3-5; WM or W-M is 3-2-2-3; WW is 3-2-2-3; 4-2-4, 4-3-3, 4-4-2 and so on stay as they are. Use only: ${[...VALID].join(', ')}. Only what the evidence says about the team in those years; never guess. Reply only JSON: {"formations":["4-4-2", ...]} with an empty list if the evidence gives none.`,
+        }))
+        return
+      }
       lines.push(JSON.stringify({
         key: `forms3:${id}:${i}`,
         search: `Tactical formations of the football team ${team} between ${years}, under its coach ${who}: take its significant matches in those years (league games, cup finals, derbies, European or international ties) and the line-ups reported in match reports, Wikipedia season or match pages, Transfermarkt, FBref or club sites: which formations did the team line up in, most used first? Cite sources.`,
