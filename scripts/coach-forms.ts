@@ -50,8 +50,9 @@ if (mode === 'merge') {
   finish(changes)
 } else if (mode === 'spellqueue') {
   const lines: string[] = []
+  const only = flags.get('only')
   for (const [id, p] of almanac.people) {
-    if (!p.coach || list(p.coach).length >= 2) continue
+    if (!p.coach || list(p.coach).length >= 2 || (only && id !== only)) continue
     const who = p.name?.full ?? id
     ;(p.coach.spells ?? []).forEach((sp: Doc, i: number) => {
       const team = sp.team ? (almanac.clubs.get(sp.team)?.name ?? sp.team) : sp.teamName

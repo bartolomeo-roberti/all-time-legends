@@ -252,3 +252,10 @@ Coach formations: 54 coaches lost formations in v0.5.20 (Ancelotti 8 to 4) and 4
 - [x] Coaches still at 0: deduce from the formations of the teams they coached (other coaches' formations at that club in the same years) and from the era (the formations most used by coaches of that decade); never leave 0. Coaches at 1: add what the same two sources support. Build, validate, commit, push, release v0.5.24: 255 coaches deduced, none left below 2 formations
 - [x] Remove the formations deduced from other coaches (they are other people's choices); coaches go back to the list after the Sonar Pro pass
 - [x] Sonar Pro per spell: the formations in the line-ups of the team's significant matches in those years (one query per club and spell of each coach with fewer than 2 formations), write weighted by years, build, validate, commit, push, release v0.5.25: 2,324 queries, 193 coaches gained formations; 23 left at 0 and 70 at 1
+
+## ✅ M-COACH-5
+
+Seven coach-only people who do not belong in an all-time almanac are removed (Bello, Walford, Malczyk, Poliakov, Gonçalves, Breglia, Potter: stature 61 or no spells with years, no playing career). Franco Scoglio is added as a coach (Malesani and Zaccheroni are already in). Release v0.5.26.
+
+- [x] Remove the seven (`scripts/remove-person.ts`), build, validate
+- [x] Add Franco Scoglio as a coach (`scripts/add-coach.ts`: stature 99, 26 spells from Wikidata, formations from the per-spell Sonar Pro pass; no characteristics), build, validate, commit, push, release v0.5.26
