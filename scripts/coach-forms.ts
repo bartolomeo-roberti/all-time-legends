@@ -2,6 +2,9 @@
 //   merge <commit> [--apply]     adds to each coach the formations he had at <commit> and has lost since (kept after the current ones)
 //   queue <queue.jsonl>          a review queue for coaches with fewer than 2 formations: every formation used over the career
 //   deduce [--apply]             coaches with fewer than 2 formations are brought to 3, deduced from the formations of other coaches at the same club in nearby years, else of the same decade
+//   undo <fixes.json> [--apply]  puts back the listed coaches' formation lists ({id: [formations]})
+//   spellqueue <queue.jsonl>     one query per club and spell of each coach with fewer than 2 formations: the line-ups of the team's significant matches in those years
+//   spellapply <out.jsonl>       appends the formations found per spell, weighted by the years of the spell
 //   apply <out.jsonl> [--apply]  appends the answered formations (format list only) after the coach's current ones
 import fs from 'node:fs'
 import { execFileSync } from 'node:child_process'
@@ -30,6 +33,50 @@ if (mode === 'merge') {
     if (!old) continue
     const cur = list(p.coach)
     const merged = [...cur, ...list(old).filter(f => !cur.includes(f) && VALID.has(f))]
+    if (merged.length === cur.length) continue
+    const doc = structuredClone(p); setList(doc.coach, merged)
+    changes.push({ kind: 'person', id, doc })
+  }
+  finish(changes)
+} else if (mode === 'undo') {
+  const fix = JSON.parse(fs.readFileSync(arg, 'utf8')) as Record<string, string[]>
+  const changes: Change[] = []
+  for (const [id, l] of Object.entries(fix)) {
+    const p = almanac.people.get(id); if (!p?.coach) continue
+    const doc = structuredClone(p); setList(doc.coach, l)
+    if (!l.length) { delete doc.coach.formation }
+    changes.push({ kind: 'person', id, doc })
+  }
+  finish(changes)
+} else if (mode === 'spellqueue') {
+  const lines: string[] = []
+  for (const [id, p] of almanac.people) {
+    if (!p.coach || list(p.coach).length >= 2) continue
+    const who = p.name?.full ?? id
+    ;(p.coach.spells ?? []).forEach((sp: Doc, i: number) => {
+      const team = sp.team ? (almanac.clubs.get(sp.team)?.name ?? sp.team) : sp.teamName
+      const years = sp.to && sp.to !== sp.from ? `${sp.from} to ${sp.to}` : `${sp.from}`
+      lines.push(JSON.stringify({
+        key: `forms3:${id}:${i}`,
+        search: `Tactical formations of the football team ${team} between ${years}, under its coach ${who}: take its significant matches in those years (league games, cup finals, derbies, European or international ties) and the line-ups reported in match reports, Wikipedia season or match pages, Transfermarkt, FBref or club sites: which formations did the team line up in, most used first? Cite sources.`,
+        judge: `From the evidence, list the formations in which the football team ${team} lined up between ${years} (coach ${who}), most used first. Only formations that the evidence gives for the team's matches or season in those years; never guess. Use only these exact names: ${[...VALID].join(', ')}. Reply only JSON: {"formations":["4-4-2", ...]} with an empty list if the evidence gives none.`,
+      }))
+    })
+  }
+  fs.writeFileSync(arg, lines.join('\n') + '\n'); console.log(`${lines.length} queries`)
+} else if (mode === 'spellapply') {
+  const score = new Map<string, Map<string, number>>()
+  for (const l of readJsonl(arg) as { key: string; answer?: { formations?: unknown } }[]) {
+    const [, id, i] = l.key.split(':'); const p = almanac.people.get(id); const sp = p?.coach?.spells?.[Number(i)]
+    if (!sp || !Array.isArray(l.answer?.formations)) continue
+    const years = Math.max(1, (sp.to ?? sp.from) - sp.from)
+    const m = score.get(id) ?? new Map<string, number>(); score.set(id, m)
+    ;(l.answer.formations as string[]).filter(f => VALID.has(f)).forEach((f, r) => m.set(f, (m.get(f) ?? 0) + years / (1 + r)))
+  }
+  const changes: Change[] = []
+  for (const [id, m] of score) {
+    const p = almanac.people.get(id)!; const cur = list(p.coach)
+    const merged = [...cur, ...[...m].sort((a, b) => b[1] - a[1]).map(([f]) => f).filter(f => !cur.includes(f))].slice(0, 5)
     if (merged.length === cur.length) continue
     const doc = structuredClone(p); setList(doc.coach, merged)
     changes.push({ kind: 'person', id, doc })
