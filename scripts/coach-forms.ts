@@ -5,6 +5,7 @@
 //   undo <fixes.json> [--apply]  puts back the listed coaches' formation lists ({id: [formations]})
 //   spellqueue <queue.jsonl>     one query per club and spell of each coach with fewer than 2 formations: the line-ups of the team's significant matches in those years
 //   spellapply <out.jsonl>       appends the formations found per spell, weighted by the years of the spell
+//   traits <out.jsonl> [--apply] writes the characteristics a judge found stated in the evidence ({characteristics:{kind:{value,quote}}}), for coaches that have none of that kind
 //   apply <out.jsonl> [--apply]  appends the answered formations (format list only) after the coach's current ones
 import fs from 'node:fs'
 import { execFileSync } from 'node:child_process'
@@ -80,6 +81,24 @@ if (mode === 'merge') {
     const merged = [...cur, ...[...m].sort((a, b) => b[1] - a[1]).map(([f]) => f).filter(f => !cur.includes(f))].slice(0, 5)
     if (merged.length === cur.length) continue
     const doc = structuredClone(p); setList(doc.coach, merged)
+    changes.push({ kind: 'person', id, doc })
+  }
+  finish(changes)
+} else if (mode === 'traits') {
+  const RANGE: Record<string, [number, number]> = { tempo: [1, 5], width: [1, 5], pressing: [1, 5], lineHeight: [1, 5], passingStyle: [1, 5], discipline: [-2, 2], reading: [-2, 2], developing: [-2, 2], motivating: [-2, 2] }
+  const changes: Change[] = []
+  for (const l of readJsonl(arg) as { key: string; answer?: { characteristics?: Record<string, { value: unknown; quote?: string }> } }[]) {
+    const id = l.key.split(':')[1]; const p = almanac.people.get(id)
+    if (!p?.coach) continue
+    const doc = structuredClone(p); const ch = { ...(doc.coach.characteristics ?? {}) }
+    for (const [k, v] of Object.entries(l.answer?.characteristics ?? {})) {
+      const r = RANGE[k]
+      if (!r || ch[k] !== undefined || !Number.isInteger(v?.value) || !v.quote) continue
+      const n = v.value as number
+      if (n >= r[0] && n <= r[1]) { ch[k] = n; console.log(`${id} ${k} ${n}: ${v.quote}`) }
+    }
+    if (JSON.stringify(ch) === JSON.stringify(p.coach.characteristics ?? {})) continue
+    doc.coach.characteristics = ch
     changes.push({ kind: 'person', id, doc })
   }
   finish(changes)
