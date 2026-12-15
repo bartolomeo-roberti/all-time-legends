@@ -271,3 +271,9 @@ Franco Scoglio has no characteristics. Sonar Pro on his style of play and person
 Franco Scoglio's motivating and reading set by the almanac's owner: motivating +2 (very high), reading +2 (very good for his level). Release v0.5.28.
 
 - [x] Write with `coach-forms.ts traits --force`, build, validate, commit, push, release v0.5.28
+
+## ✅ M-COACH-8
+
+Five coach-only people with minor careers and no formations are removed on the owner's word (Hadžiahmetović, Moldoveanu, Stevović, Polcheewin, Żmuda 1939; 2 to 6 Wikipedia editions, no or national-cup honours only). The other 11 coaches without formations stay. Release v0.5.29.
+
+- [x] Remove the five with `scripts/remove-person.ts`, build, validate, commit, push, release v0.5.29
