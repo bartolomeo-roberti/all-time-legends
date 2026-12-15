@@ -220,3 +220,18 @@ Coaches with one formation: 55 (654 have none). Ask Sonar Pro which other format
 
 - [x] Sonar Pro pass over the 55 coaches with one formation
 - [x] Apply the formations the evidence supports, build, validate, commit, push, release v0.5.18
+
+## ✅ M-COACH-3
+
+A coach's formations should be those his teams played during his spells. One Sonar Pro query per coach listing every spell (club and years), a judge reads the formation per spell, the coach's formation is the one most used across his spells, the others follow by use. Release v0.5.19.
+
+- [x] Sonar Pro pass over every coach with spells
+- [x] Rank by years of use, write formation and otherFormations, build, validate, commit, push, release v0.5.19
+
+## 🔄 M-CAREER-2
+
+Seasons without appearances: 33,170 career rows of 4,568 players. Read the Wikipedia page of each player (via its Wikidata id): the season-by-season statistics table where it exists, the infobox club totals only where a spell is one season. Then Sonar Pro on what is left. Release v0.5.20.
+
+- [~] Fetch and parse the Wikipedia pages, list the rows they give
+- [ ] Write the rows (apps, goals) on exact club and season matches, build, validate, commit, push, release
+- [ ] Sonar Pro on the rows still empty, starting with players with no figure at all
