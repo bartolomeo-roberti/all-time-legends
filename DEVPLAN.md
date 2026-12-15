@@ -228,10 +228,10 @@ A coach's formations should be those his teams played during his spells. One Son
 - [x] Sonar Pro pass over every coach with spells
 - [x] Rank by years of use, write formation and otherFormations, build, validate, commit, push, release v0.5.19
 
-## 🔄 M-CAREER-2
+## ✅ M-CAREER-2
 
-Seasons without appearances: 33,170 career rows of 4,568 players. Read the Wikipedia page of each player (via its Wikidata id): the season-by-season statistics table where it exists, the infobox club totals only where a spell is one season. Then Sonar Pro on what is left. Release v0.5.21.
+Seasons without appearances: 33,170 career rows of 4,568 players. Read the Wikipedia page of each player (via its Wikidata id): the season-by-season statistics table where it exists, the infobox club totals only where a spell is one season. Then Sonar Pro on what is left. Releases v0.5.21 and v0.5.22.
 
 - [x] Fetch and parse the Wikipedia pages, list the rows they give
 - [x] Write the rows (apps, goals) on exact club and season matches, build, validate, commit, push, release v0.5.21. 3,555 pages read; 235 rows offered, 117 of 34 players confirmed against the table row and written. Most pages give only infobox totals over several seasons, which are not split
-- [ ] Sonar Pro on the rows still empty, starting with players with no figure at all
+- [x] Sonar Pro on the rows still empty, starting with players with no figure at all (486 players, 6,968 rows: 637 rows of 145 players found, released v0.5.22)
