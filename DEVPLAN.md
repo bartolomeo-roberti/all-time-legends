@@ -235,3 +235,10 @@ Seasons without appearances: 33,170 career rows of 4,568 players. Read the Wikip
 - [x] Fetch and parse the Wikipedia pages, list the rows they give
 - [x] Write the rows (apps, goals) on exact club and season matches, build, validate, commit, push, release v0.5.21. 3,555 pages read; 235 rows offered, 117 of 34 players confirmed against the table row and written. Most pages give only infobox totals over several seasons, which are not split
 - [x] Sonar Pro on the rows still empty, starting with players with no figure at all (486 players, 6,968 rows: 637 rows of 145 players found, released v0.5.22)
+
+## ✅ M-CAREER-3
+
+Seasons without appearances in players who already have some figures (about 25,000 rows of about 4,100 players). Same method as M-CAREER-2: one Sonar Pro query per player (rows in chunks of 40), a Haiku judge reads league apps and goals per row only where the evidence states them. Release v0.5.23.
+
+- [x] Build the queue (`scripts/career-queue.ts`), run Sonar Pro on it (4,072 queries, 2 failed; 7,351 rows offered, 1,626 with 0 apps dropped as unreliable)
+- [x] Write the rows (apps, goals) with `apply-career.ts`, build, validate, commit, push, release v0.5.23: 5,725 rows of 1,754 players
