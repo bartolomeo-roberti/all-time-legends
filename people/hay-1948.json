@@ -143,6 +143,7 @@
     "stature": 99,
     "formation": "4-4-2",
     "otherFormations": ["4-3-3", "4-4-1-1", "5-3-2", "4-5-1"],
+    "characteristics": { "mentality": 2 },
     "spells": [
       { "teamName": "Motherwell", "from": 1981, "to": 1982 },
       { "team": "celtic-1887", "from": 1983, "to": 1987 },
@@ -164,6 +165,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "Initially signed as a direct replacement for Alan Hudson in midfield, he adopted a more defensive role in the young Chelsea side that emerged following their relegation a year later.",
+            "source": "https://en.wikipedia.org/wiki/David_Hay"
+          }
+        ],
         "id": 342,
         "sources": [
           { "reference": "Q2419390", "type": "wikidata" },

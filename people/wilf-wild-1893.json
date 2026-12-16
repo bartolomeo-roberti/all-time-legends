@@ -6,6 +6,7 @@
     "stature": 99,
     "formation": "2-3-5",
     "otherFormations": ["3-2-2-3"],
+    "characteristics": { "mentality": 5 },
     "spells": [
       { "team": "manchester-city-1894", "from": 1932, "to": 1946 },
       { "team": "manchester-city-1894", "from": 1947, "to": 1947, "caretaker": true }
@@ -23,6 +24,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "Despite playing an attacking style of football which resulted in City scoring more goals than any other club in the division, the season ended in relegation, the only time the reigning English champions have been relegated.",
+            "source": "https://en.wikipedia.org/wiki/Wilf_Wild"
+          }
+        ],
         "id": 705,
         "sources": [
           { "reference": "Q8001695", "type": "wikidata" },

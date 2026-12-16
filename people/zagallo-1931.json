@@ -164,7 +164,14 @@
     "stature": 213,
     "formation": "4-3-3",
     "otherFormations": ["4-2-2-2", "4-2-4", "4-2-3-1"],
-    "characteristics": { "passingStyle": 1, "discipline": 0, "reading": 2, "developing": -1, "motivating": 2 },
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 5,
+      "discipline": 0,
+      "reading": 2,
+      "developing": -1,
+      "motivating": 2
+    },
     "spells": [
       { "team": "botafogo-f-r-1904", "from": 1966, "to": 1970 },
       { "team": "BRA", "from": 1967, "to": 1968 },
@@ -236,6 +243,11 @@
             "kind": "motivating",
             "quote": "He led Brazil to the 1970 World Cup and later reached the 1998 World Cup final, showing repeated ability to inspire elite squads to major tournament runs.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "The team were known for their exciting attacking play, based on possession, passing, off-the-ball movement, and the technical skills and flair of their players, which became synonymous with the aesthetically pleasing style of play known in Brazilian football as joga bonito",
+            "source": "https://en.wikipedia.org/wiki/Mário_Zagallo"
           }
         ],
         "formationQuote": "During his first stints as Brazil's head coach in the 1960s and 70s, Zagallo implemented a new system, and mainly adopted a fluid 4–2–3–1 formation.",

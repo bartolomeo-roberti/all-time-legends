@@ -7,7 +7,14 @@
     "stature": 175,
     "formation": "4-4-2",
     "otherFormations": ["4-1-4-1"],
-    "characteristics": { "passingStyle": 1, "discipline": 2, "reading": 1, "developing": 0, "motivating": 2 },
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 4,
+      "discipline": 2,
+      "reading": 1,
+      "developing": 0,
+      "motivating": 2
+    },
     "spells": [
       { "teamName": "Krasnaya Presnya Moscow", "from": 1984, "to": 1987 },
       { "teamName": "Spartak Ordzhonikidze", "from": 1988, "to": 1988 },
@@ -73,6 +80,11 @@
             "kind": "motivating",
             "quote": "He won one Soviet title and eight Russian league titles with Spartak, repeatedly sustaining dominance over long periods rather than just short bursts.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "Under Romantsev, Spartak pioneered a style of football that was based on \"short passing and quick thinking\".",
+            "source": "https://en.wikipedia.org/wiki/Oleg_Romantsev"
           }
         ],
         "id": 149,

@@ -7,6 +7,7 @@
     "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["4-2-3-1"],
+    "characteristics": { "mentality": 4 },
     "spells": [
       { "teamName": "Santacruzense (youth)", "from": 1996, "to": 1997 },
       { "teamName": "Camacha", "from": 2003, "to": 2008 },
@@ -42,6 +43,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "In the 2016–17 campaign, displaying attacking football, particularly by several young players, Monaco won its first national championship in 17 years under Jardim, who also won his first top-flight league title as a manager.",
+            "source": "https://en.wikipedia.org/wiki/Leonardo_Jardim"
+          }
+        ],
         "id": 321,
         "sources": [
           { "reference": "Q2162382", "type": "wikidata" },

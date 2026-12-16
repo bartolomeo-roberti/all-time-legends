@@ -6,7 +6,7 @@
     "stature": 137,
     "formation": "2-3-5",
     "otherFormations": ["3-5-2"],
-    "characteristics": { "passingStyle": 1 },
+    "characteristics": { "passingStyle": 1, "mentality": 4 },
     "spells": [
       { "team": "barcelona-1899", "from": 1913, "to": 1923 },
       { "teamName": "UE Sants", "from": 1923, "to": 1926 },
@@ -42,6 +42,11 @@
         "characteristics": [
           {
             "kind": "passingStyle",
+            "quote": "At Barcelona, Greenwell was noted for his innovative approach to tactics, focussing on developing a passing game and building attacks from the back rather than concentrating on dribbling past opponents.",
+            "source": "https://en.wikipedia.org/wiki/Jack_Greenwell"
+          },
+          {
+            "kind": "mentality",
             "quote": "At Barcelona, Greenwell was noted for his innovative approach to tactics, focussing on developing a passing game and building attacks from the back rather than concentrating on dribbling past opponents.",
             "source": "https://en.wikipedia.org/wiki/Jack_Greenwell"
           }

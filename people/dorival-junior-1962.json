@@ -7,6 +7,7 @@
     "stature": 137,
     "formation": "4-2-3-1",
     "otherFormations": ["4-3-3", "4-3-1-2", "4-4-2"],
+    "characteristics": { "mentality": 5 },
     "spells": [
       { "teamName": "Ferroviária", "from": 2002, "to": 2002 },
       { "team": "figueirense-futebol-clube-1921", "from": 2003, "to": 2004 },
@@ -60,6 +61,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "He led the club to the 2010 Campeonato Paulista and 2010 Copa do Brasil titles (with an historical 10–0 win over Naviraiense in the latter tournament) with an extremely offensive football, with Neymar, Paulo Henrique Ganso and Robinho as its key units.",
+            "source": "https://en.wikipedia.org/wiki/Dorival_Júnior"
+          }
+        ],
         "id": 254,
         "sources": [
           { "reference": "Q1608978", "type": "wikidata" },

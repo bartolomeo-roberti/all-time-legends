@@ -6,6 +6,7 @@
     "stature": 99,
     "formation": "3-5-2",
     "otherFormations": ["4-4-2", "4-5-1"],
+    "characteristics": { "mentality": 4 },
     "spells": [
       { "teamName": "Kilmarnock", "from": 1992, "to": 1994 },
       { "team": "celtic-1887", "from": 1994, "to": 1997 },
@@ -24,6 +25,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "At Celtic, his team grew a reputation for playing attractive and attacking football and they won the Scottish Cup in 1995; but Celtic proved unable to break the domination of Old Firm rivals Rangers.",
+            "source": "https://en.wikipedia.org/wiki/Tommy_Burns_(footballer)"
+          }
+        ],
         "id": 613,
         "sources": [
           { "reference": "Q603273", "type": "wikidata" },

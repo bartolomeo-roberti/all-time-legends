@@ -144,7 +144,7 @@
     "stature": 99,
     "formation": "3-4-3",
     "otherFormations": ["4-4-2", "4-2-3-1"],
-    "characteristics": { "passingStyle": 1 },
+    "characteristics": { "passingStyle": 1, "mentality": 5 },
     "spells": [
       { "team": "busan-ipark-fc-1979", "from": 1992, "to": 1994 },
       { "team": "fc-seoul-1983", "from": 1998, "to": 2004 },
@@ -162,6 +162,11 @@
         "characteristics": [
           {
             "kind": "passingStyle",
+            "quote": "He tried to implement a tiki-taka-esque style of play on the Korean squad, which backfired badly.",
+            "source": "https://en.wikipedia.org/wiki/Cho_Kwang-rae"
+          },
+          {
+            "kind": "mentality",
             "quote": "He tried to implement a tiki-taka-esque style of play on the Korean squad, which backfired badly.",
             "source": "https://en.wikipedia.org/wiki/Cho_Kwang-rae"
           }

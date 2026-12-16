@@ -7,7 +7,15 @@
     "stature": 137,
     "formation": "4-3-3",
     "otherFormations": ["4-3-1-2", "4-2-3-1"],
-    "characteristics": { "width": 5, "pressing": 5, "lineHeight": 5, "passingStyle": 1, "discipline": 1, "reading": 1 },
+    "characteristics": {
+      "width": 5,
+      "pressing": 5,
+      "lineHeight": 5,
+      "passingStyle": 1,
+      "mentality": 5,
+      "discipline": 1,
+      "reading": 1
+    },
     "spells": [
       { "teamName": "Stia", "from": 1990, "to": 1991 },
       { "teamName": "Faellese", "from": 1991, "to": 1993 },
@@ -74,6 +82,11 @@
           {
             "kind": "reading",
             "quote": "Aside from his tactical prowess, Sarri is known for his outspokenness as a manager.",
+            "source": "https://en.wikipedia.org/wiki/Maurizio_Sarri"
+          },
+          {
+            "kind": "mentality",
+            "quote": "On the ball, Sarri's teams are known for playing an attractive, exciting, and attacking-minded brand of football, based on retaining possession, movement off the ball, and many quick, short passes on the ground; this style has come to be known as \"Sarri-ball\" or \"liquid football\" in the media, while L'Équipe has described it as \"vertical tiki-taka\".",
             "source": "https://en.wikipedia.org/wiki/Maurizio_Sarri"
           }
         ],

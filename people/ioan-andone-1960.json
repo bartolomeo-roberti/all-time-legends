@@ -135,6 +135,7 @@
     "stature": 137,
     "formation": "4-3-3",
     "otherFormations": ["4-4-2", "4-4-1-1"],
+    "characteristics": { "mentality": 4 },
     "spells": [
       { "team": "fc-sportul-studentesc-bucuresti-1916", "from": 1993, "to": 1994 },
       { "teamName": "Universitatea Cluj", "from": 1994, "to": 1995 },
@@ -180,6 +181,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "The first one was the 2002–03 Cupa României, following a 1–0 victory against Național București in the final, courtesy of a goal scored by Iulian Tameș. Subsequently, he led the team to win The Double in the 2003–04 season by having the championship's best offence with 71 goals scored of which 37 were netted by the prolific \"N&D\" striking duo composed of Claudiu Niculescu and Ionel Dănciulescu.",
+            "source": "https://en.wikipedia.org/wiki/Ioan_Andone"
+          }
+        ],
         "id": 677,
         "sources": [
           { "reference": "Q720131", "type": "wikidata" },

@@ -7,6 +7,7 @@
     "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["4-3-3"],
+    "characteristics": { "mentality": 4 },
     "spells": [
       { "team": "pec-zwolle-1910", "from": 1984, "to": 1988 },
       { "teamName": "FC Den Haag", "from": 1988, "to": 1992 },
@@ -35,6 +36,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "The team frequently employed an attacking style of play, an approach Adriaanse continued to utilise later during his managerial career.",
+            "source": "https://en.wikipedia.org/wiki/Co_Adriaanse"
+          }
+        ],
         "id": 532,
         "sources": [
           { "reference": "Q469750", "type": "wikidata" },

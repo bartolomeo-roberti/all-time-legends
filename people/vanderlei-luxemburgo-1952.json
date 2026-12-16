@@ -137,6 +137,7 @@
     "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["4-2-2-2"],
+    "characteristics": { "mentality": 4 },
     "spells": [
       { "teamName": "Campo Grande", "from": 1983, "to": 1983 },
       { "teamName": "Rio Branco-ES", "from": 1983, "to": 1983 },
@@ -206,6 +207,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "He said that the Cameroon match inspired him to create a device in order to tell his players where and when to attack.",
+            "source": "https://en.wikipedia.org/wiki/Vanderlei_Luxemburgo"
+          }
+        ],
         "id": 426,
         "sources": [
           { "reference": "Q314281", "type": "wikidata" },

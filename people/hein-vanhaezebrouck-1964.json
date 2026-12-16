@@ -7,6 +7,7 @@
     "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["3-5-2"],
+    "characteristics": { "mentality": 5 },
     "spells": [
       { "teamName": "SWI Harelbeke", "from": 2003, "to": 2003 },
       { "teamName": "White Star Lauwe", "from": 2003, "to": 2006 },
@@ -30,6 +31,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "He has a reputation of preferring an offensive style of play.",
+            "source": "https://en.wikipedia.org/wiki/Hein_Vanhaezebrouck"
+          }
+        ],
         "id": 330,
         "sources": [
           { "reference": "Q2222953", "type": "wikidata" },

@@ -7,7 +7,14 @@
     "stature": 194,
     "formation": "4-4-2",
     "otherFormations": ["4-3-3", "4-1-4-1"],
-    "characteristics": { "passingStyle": 1, "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 4,
+      "discipline": 1,
+      "reading": 2,
+      "developing": -1,
+      "motivating": 2
+    },
     "spells": [
       { "team": "atletico-madrid-1903", "from": 1974, "to": 1978 },
       { "team": "atletico-madrid-1903", "from": 1979, "to": 1980 },
@@ -71,6 +78,11 @@
             "kind": "motivating",
             "quote": "He led Spain to Euro 2008 and won league titles with Atlético Madrid in a long, demanding career, showing strong ability to lift squads and create belief.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "Realizing the physical weakness of Spanish players, he employed tiki-taka, a system of short passing which subsequently would also be identified with the playing style of Barcelona, and became the biggest football revolution in the history of Spanish football.",
+            "source": "https://en.wikipedia.org/wiki/Luis_Aragonés"
           }
         ],
         "id": 79,

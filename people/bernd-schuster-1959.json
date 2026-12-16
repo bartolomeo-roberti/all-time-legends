@@ -174,7 +174,7 @@
     "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["4-2-3-1"],
-    "characteristics": { "tempo": 5 },
+    "characteristics": { "tempo": 5, "mentality": 5 },
     "spells": [
       { "team": "koln-1948", "from": 1997, "to": 1999 },
       { "teamName": "Xerez", "from": 2001, "to": 2003 },
@@ -202,6 +202,11 @@
           {
             "kind": "tempo",
             "quote": "He changed Real Madrid's style of play, switching from the defensive football during the reign of Fabio Capello to fast-paced, attacking football.",
+            "source": "https://en.wikipedia.org/wiki/Bernd_Schuster"
+          },
+          {
+            "kind": "mentality",
+            "quote": "Attacking football returned again to the Santiago Bernabéu stadium with Madrid having the strongest offence, not beaten at home from the start of the league and defeating their arch rival Barcelona at their home ground Camp Nou, increasing their lead to seven points between them and second place (Barcelona).",
             "source": "https://en.wikipedia.org/wiki/Bernd_Schuster"
           }
         ],

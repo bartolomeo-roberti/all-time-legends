@@ -332,19 +332,19 @@ The 3,907 players with appearances on some career rows only, read from Transferm
 - [x] `scripts/tm-career.ts ids|fetch`: 3,914 of 3,933 players have a Transfermarkt id (Wikidata P2446); games condensed per season, club and competition, one request every 1.5 s, stops at the first 403 or 429
 - [x] Crawl of 3,914 players (no block), `scripts/tm-match.ts`: a row is matched on club (Transfermarkt team id from Wikidata P7223, else folded name) and season, from league games played, only when Transfermarkt lists the club's whole fixture list for that season. 3,310 rows of 806 players written, release v0.5.34. Blind against rows that already have apps the figures are equal in 77% (Transfermarkt lower in most of the rest); 9,751 empty rows are for club-seasons Transfermarkt does not hold for that player
 
-## 🔄 M-COACH-11
+## ✅ M-COACH-11
 
 Football Reborn adds an optional coach characteristic `mentality` (offensive tendency, 1 very defensive to 5 very attacking, 3 when absent), carried by Open Football Almanac 1.1. We look it up ourselves: the Wikipedia page of each coach, Haiku reads it, a level is kept only when the page says it of the coach and the quote is in the page text. Extraction now into a staging file; writing waits for the 1.1 format (manifest `formatVersion` "1.1") and uses the same `extensions.footballReborn.coach.characteristics` line (`kind`, `source`, `quote`).
 
-- [~] `scripts/coach-mentality.ts extract`: Wikipedia text, Haiku, quote check, staging file
-- [ ] Format 1.1 published by the format's repository; then `apply`: write the level and its source line, set `formatVersion` 1.1, build, validate, commit, push, release
+- [x] `scripts/coach-mentality.ts extract`: Wikipedia text, Haiku, quote check, staging file
+- [x] Format 1.1 published (v1.1.0) by the format's repository; then `apply`: write the level and its source line, set `formatVersion` 1.1, build, validate, commit, push, release
 
-## 🔄 M-COACH-11
+## ✅ M-COACH-11
 
 Football Reborn adds an optional coach characteristic `mentality` (offensive tendency, 1 very defensive to 5 very attacking, 3 when absent), carried by Open Football Almanac 1.1. We look it up ourselves: the Wikipedia page of each coach, Haiku reads it, a level is kept only when the page says it of the coach and the quote is in the page text. Extraction now into a staging file; writing waits for the 1.1 format (manifest `formatVersion` "1.1") and uses the same `extensions.footballReborn.coach.characteristics` line (`kind`, `source`, `quote`).
 
-- [~] `scripts/coach-mentality.ts extract`: Wikipedia text, Haiku, quote check, staging file
-- [ ] Format 1.1 published by the format's repository; then `apply`: write the level and its source line, set `formatVersion` 1.1, build, validate, commit, push, release
+- [x] `scripts/coach-mentality.ts extract`: Wikipedia text, Haiku, quote check, staging file
+- [x] Format 1.1 published (v1.1.0) by the format's repository; then `apply`: write the level and its source line, set `formatVersion` 1.1, build, validate, commit, push, release
 
 ## 🔄 M-GK-1
 
@@ -356,19 +356,19 @@ Goalkeepers famous for their feet or their shooting, checked against the almanac
 
  Release v0.5.36. Careers from Transfermarkt's per-game data (Sonar rows checked against it; Campos 1995/96 Atlante row dropped, no source).
 
-## 🔄 M-COACH-11
+## ✅ M-COACH-11
 
 Football Reborn adds an optional coach characteristic `mentality` (offensive tendency, 1 very defensive to 5 very attacking, 3 when absent), carried by Open Football Almanac 1.1. We look it up ourselves: the Wikipedia page of each coach, Haiku reads it, a level is kept only when the page says it of the coach and the quote is in the page text. Extraction now into a staging file; writing waits for the 1.1 format (manifest `formatVersion` "1.1") and uses the same `extensions.footballReborn.coach.characteristics` line (`kind`, `source`, `quote`).
 
-- [~] `scripts/coach-mentality.ts extract`: Wikipedia text, Haiku, quote check, staging file
-- [ ] Format 1.1 published by the format's repository; then `apply`: write the level and its source line, set `formatVersion` 1.1, build, validate, commit, push, release
+- [x] `scripts/coach-mentality.ts extract`: Wikipedia text, Haiku, quote check, staging file
+- [x] Format 1.1 published (v1.1.0) by the format's repository; then `apply`: write the level and its source line, set `formatVersion` 1.1, build, validate, commit, push, release
 
-## 🔄 M-COACH-11
+## ✅ M-COACH-11
 
 Football Reborn adds an optional coach characteristic `mentality` (offensive tendency, 1 very defensive to 5 very attacking, 3 when absent), carried by Open Football Almanac 1.1. We look it up ourselves: the Wikipedia page of each coach, Haiku reads it, a level is kept only when the page says it of the coach and the quote is in the page text. Extraction now into a staging file; writing waits for the 1.1 format (manifest `formatVersion` "1.1") and uses the same `extensions.footballReborn.coach.characteristics` line (`kind`, `source`, `quote`).
 
-- [~] `scripts/coach-mentality.ts extract`: Wikipedia text, Haiku, quote check, staging file
-- [ ] Format 1.1 published by the format's repository; then `apply`: write the level and its source line, set `formatVersion` 1.1, build, validate, commit, push, release
+- [x] `scripts/coach-mentality.ts extract`: Wikipedia text, Haiku, quote check, staging file
+- [x] Format 1.1 published (v1.1.0) by the format's repository; then `apply`: write the level and its source line, set `formatVersion` 1.1, build, validate, commit, push, release
 
 ## 🔄 M-GK-1
 
@@ -389,3 +389,5 @@ The two goalkeepers added in M-GK-1 get a career from Wikipedia, and Vanja Milin
 Vanja Milinković-Savić takes few penalties and free kicks, but does take them: the style text no longer states it as a specialty, and his shooting values carry it (longShots 80, finishing 80, composure kept). Release v0.5.37.
 
 - [x] Edit values and style text, build, validate, commit, push, release
+
+Result, release v0.5.38: 745 coach pages read, 199 levels proposed, 150 kept after a second Haiku look at the quote alone (direction must agree; level is the second look's): 8 very defensive, 29 defensive, 3 balanced, 77 attacking, 33 very attacking. The other 595 coaches have no level. Manifest `formatVersion` 1.1. Scripts `coach-mentality.ts` and `coach-mentality-apply.ts`.

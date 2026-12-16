@@ -141,6 +141,7 @@
     "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["4-3-3"],
+    "characteristics": { "mentality": 2 },
     "spells": [
       { "team": "river-plate-1901", "from": 1994, "to": 1994 },
       { "team": "river-plate-1901", "from": 2000, "to": 2001 },
@@ -170,6 +171,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "Despite being overtly criticized by the media and his team's own fans for his defensive style and benching of established players in favor of younger, inexperienced players – his scheme paid off and Toluca won the Apertura 2005 championship in Mexico, and was named Best Coach of the championship.",
+            "source": "https://en.wikipedia.org/wiki/Américo_Gallego"
+          }
+        ],
         "id": 529,
         "sources": [
           { "reference": "Q465487", "type": "wikidata" },

@@ -173,7 +173,7 @@
     "stature": 137,
     "formation": "4-3-3",
     "otherFormations": ["4-4-2", "4-2-3-1"],
-    "characteristics": { "discipline": 2 },
+    "characteristics": { "mentality": 2, "discipline": 2 },
     "spells": [
       { "team": "sbv-vitesse-1892", "from": 2000, "to": 2001 },
       { "team": "afc-ajax-1900", "from": 2001, "to": 2005 },
@@ -211,6 +211,11 @@
           {
             "kind": "discipline",
             "quote": "Describing his coaching style when appointed as manager of Barcelona, he said: \"I’m a coach who likes his teams to be disciplined and well-organised team.",
+            "source": "https://en.wikipedia.org/wiki/Ronald_Koeman"
+          },
+          {
+            "kind": "mentality",
+            "quote": "Koeman most commonly organises his teams to have a defensive approach led by their method of attack, whether that be a 4–3–3, a 4–2–3–1 or an alternative, and to defend with minimal space between the lines.",
             "source": "https://en.wikipedia.org/wiki/Ronald_Koeman"
           }
         ],

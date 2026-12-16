@@ -136,7 +136,14 @@
     "stature": 156,
     "formation": "4-4-2",
     "otherFormations": ["4-2-3-1", "4-5-1", "3-5-2"],
-    "characteristics": { "passingStyle": 1, "discipline": 2, "reading": 1, "developing": 1, "motivating": 0 },
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 5,
+      "discipline": 2,
+      "reading": 1,
+      "developing": 1,
+      "motivating": 0
+    },
     "spells": [
       { "team": "atalanta-1907", "from": 1990, "to": 1994 },
       { "team": "lecce-1908", "from": 1997, "to": 1998 },
@@ -188,6 +195,11 @@
             "kind": "motivating",
             "quote": "Prandelli led Italy to the Euro 2012 final and guided them through qualification unbeaten, showing strong squad management and lift in major tournaments.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "During his time as manager of the Italy national football team, Prandelli was known for his offensive tactics and for implementing an attractive playing style based on passing and ball possession, which was likened to Spain's tiki-taka.",
+            "source": "https://en.wikipedia.org/wiki/Cesare_Prandelli"
           }
         ],
         "id": 323,

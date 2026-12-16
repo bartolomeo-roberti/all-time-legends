@@ -7,7 +7,15 @@
     "stature": 250,
     "formation": "4-4-2",
     "otherFormations": ["4-3-3", "4-5-1", "4-2-3-1"],
-    "characteristics": { "tempo": 5, "width": 5, "discipline": 2, "reading": 0, "developing": 2, "motivating": 1 },
+    "characteristics": {
+      "tempo": 5,
+      "width": 5,
+      "mentality": 5,
+      "discipline": 2,
+      "reading": 0,
+      "developing": 2,
+      "motivating": 1
+    },
     "spells": [
       { "teamName": "East Stirlingshire", "from": 1974, "to": 1974 },
       { "teamName": "St Mirren", "from": 1974, "to": 1978 },
@@ -104,6 +112,11 @@
             "kind": "motivating",
             "quote": "He repeatedly lifted squads beyond their paper strength, from Aberdeen’s disruption of Celtic and Rangers to Manchester United’s long title-winning reign, including the 1999 Treble.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "producing a remarkable transformation of a team in the lower half of the old Second Division watched by crowds of just over 1,000, to First Division champions in 1977, discovering talent like Billy Stark, Tony Fitzpatrick, Lex Richardson, Frank McGarvey, Bobby Reid and Peter Weir while playing superb attacking football.",
+            "source": "https://en.wikipedia.org/wiki/Alex_Ferguson"
           }
         ],
         "formationQuote": "During the 1990s, his Manchester United teams generally employed variations of the 4–4–2 formation, often resembling a 4–4–1–1 when one forward dropped deeper.",

@@ -7,7 +7,14 @@
     "stature": 175,
     "formation": "4-4-2",
     "otherFormations": ["4-3-3", "4-2-4", "3-5-2", "4-1-2-1-2"],
-    "characteristics": { "lineHeight": 1, "discipline": 2, "reading": 1, "developing": -1, "motivating": 2 },
+    "characteristics": {
+      "lineHeight": 1,
+      "mentality": 1,
+      "discipline": 2,
+      "reading": 1,
+      "developing": -1,
+      "motivating": 2
+    },
     "spells": [
       { "teamName": "Piombino", "from": 1952, "to": 1954 },
       { "teamName": "Prato", "from": 1954, "to": 1959 },
@@ -56,6 +63,11 @@
             "kind": "motivating",
             "quote": "He led Italy to the 1968 European Championship and the 1970 World Cup final, a major overachievement that shows strong squad management and winning mentality.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "With the Italy national team, Valcareggi's rigid tactics were largely inspired by the Italian catenaccio system that had been popularised by Inter manager Herrera during the 1960s, as demonstrated by his use of a sweeper behind two man–marking central defenders and a full-back, and his use of a strategy based on heavy defending and stability.",
+            "source": "https://en.wikipedia.org/wiki/Ferruccio_Valcareggi"
           }
         ],
         "id": 95,

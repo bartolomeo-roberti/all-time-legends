@@ -7,6 +7,7 @@
     "stature": 137,
     "formation": "4-3-3",
     "otherFormations": ["4-4-2", "4-2-4"],
+    "characteristics": { "mentality": 4 },
     "spells": [
       { "teamName": "Swindon Town", "from": 1971, "to": 1972 },
       { "team": "nottingham-forest-1865", "from": 1972, "to": 1973 },
@@ -34,6 +35,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "When he was a player at Derby County, Clough made Mackay play in a sweeping role and used his influence on the team to encourage them to turn defence into attack through a passing game.",
+            "source": "https://en.wikipedia.org/wiki/Dave_Mackay"
+          }
+        ],
         "id": 549,
         "sources": [
           { "reference": "Q500417", "type": "wikidata" },

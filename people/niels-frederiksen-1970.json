@@ -7,6 +7,7 @@
     "stature": 99,
     "formation": "4-4-2",
     "otherFormations": ["3-4-3"],
+    "characteristics": { "mentality": 3 },
     "spells": [
       { "teamName": "Lyngby", "from": 2009, "to": 2013 },
       { "team": "esbjerg-fb-1924", "from": 2013, "to": 2015 },
@@ -28,6 +29,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "This implies striking a balance between immediately attempting to win back possession high up the pitch, and falling back and regrouping in defence.",
+            "source": "https://en.wikipedia.org/wiki/Niels_Frederiksen"
+          }
+        ],
         "id": 182,
         "sources": [
           { "reference": "Q10513421", "type": "wikidata" },

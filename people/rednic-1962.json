@@ -147,6 +147,7 @@
     "stature": 99,
     "formation": "4-3-3",
     "otherFormations": ["4-4-2"],
+    "characteristics": { "mentality": 5 },
     "spells": [
       { "team": "rapid-bucuresti-1923", "from": 1998, "to": 1998, "caretaker": true },
       { "team": "rapid-bucuresti-1923", "from": 2000, "to": 2001 },
@@ -190,6 +191,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "When we lose the ball, everyone defends; when we have the ball, everyone attacks—including the goalkeeper, who should play in a more advanced position.",
+            "source": "https://en.wikipedia.org/wiki/Mircea_Rednic"
+          }
+        ],
         "id": 564,
         "sources": [
           { "reference": "Q515750", "type": "wikidata" },

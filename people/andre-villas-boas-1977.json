@@ -7,6 +7,7 @@
     "stature": 137,
     "formation": "4-3-3",
     "otherFormations": ["4-1-4-1", "4-2-3-1", "4-4-1-1", "4-4-2"],
+    "characteristics": { "mentality": 4 },
     "spells": [
       { "teamName": "Académica", "from": 2009, "to": 2010 },
       { "team": "porto-1893", "from": 2010, "to": 2011 },
@@ -33,6 +34,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "At the time of his appointment, Académica was at the bottom of the league and still without any wins, but the team's luck started to change as he introduced a new style, leading them to a safe 11th place, ten points clear of the relegation zone. In addition to that, Académica also reached the 2009–10 Portuguese League Cup semi-finals, losing against Porto at the Estádio do Dragão to a late goal from Mariano González. His impact at Académica was immediate, not only because of solid results, but also because of the attractive football displayed by the team, which led to intense media speculation linking him with the vacant jobs at Sporting CP and Porto in the summer of 2010.",
+            "source": "https://en.wikipedia.org/wiki/André_Villas-Boas"
+          }
+        ],
         "id": 317,
         "sources": [
           { "reference": "Q212914", "type": "wikidata" },

@@ -5,6 +5,7 @@
   "coach": {
     "stature": 99,
     "formation": "4-4-2",
+    "characteristics": { "mentality": 4 },
     "spells": [
       { "team": "stoke-city-f-c-1863", "from": 1960, "to": 1977 },
       { "teamName": "Cleveland Stokers (USA)", "from": 1967, "to": 1967 },
@@ -23,6 +24,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "by 1974–75 Stoke had become a successful side in the country playing an attacking style of football and nearly won their first English league title.",
+            "source": "https://en.wikipedia.org/wiki/Tony_Waddington"
+          }
+        ],
         "id": 497,
         "sources": [
           { "reference": "Q3993319", "type": "wikidata" },

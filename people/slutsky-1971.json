@@ -130,6 +130,7 @@
     "stature": 118,
     "formation": "4-2-3-1",
     "otherFormations": ["4-3-3", "4-5-1"],
+    "characteristics": { "mentality": 2 },
     "spells": [
       { "teamName": "Olimpia Volgograd", "from": 1998, "to": 2000 },
       { "teamName": "Uralan Elista", "from": 2003, "to": 2004 },
@@ -159,6 +160,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "Towards the 2012–13 season, Slutsky strengthened the team defense and re-organized the attack, which helped the team set a record of 15 games without being scored against, and to win all the games where the team scored first, resulting in a title.",
+            "source": "https://en.wikipedia.org/wiki/Leonid_Slutsky_(football_manager)"
+          }
+        ],
         "id": 519,
         "sources": [
           { "reference": "Q457624", "type": "wikidata" },

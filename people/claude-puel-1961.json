@@ -7,6 +7,7 @@
     "stature": 118,
     "formation": "4-3-1-2",
     "otherFormations": ["4-2-3-1"],
+    "characteristics": { "mentality": 1 },
     "spells": [
       { "team": "monaco-1924", "from": 1999, "to": 2001 },
       { "team": "lille-osc-1944", "from": 2002, "to": 2008 },
@@ -30,6 +31,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "Puel was particularly criticised for his defensive tactics, with Southampton's scoring record one of the poorest in the league.",
+            "source": "https://en.wikipedia.org/wiki/Claude_Puel"
+          }
+        ],
         "id": 214,
         "sources": [
           { "reference": "Q128898", "type": "wikidata" },

@@ -7,6 +7,7 @@
     "stature": 118,
     "formation": "4-2-3-1",
     "otherFormations": ["3-5-2"],
+    "characteristics": { "mentality": 5 },
     "spells": [
       { "team": "denizlispor-1966", "from": 1996, "to": 1996 },
       { "teamName": "Yeni Salihlispor", "from": 1997, "to": 1998 },
@@ -36,6 +37,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "His style has always been attacking football doubled up with tactics unprecedented in Turkish football.",
+            "source": "https://en.wikipedia.org/wiki/Ersun_Yanal"
+          }
+        ],
         "id": 230,
         "sources": [
           { "reference": "Q1362422", "type": "wikidata" },

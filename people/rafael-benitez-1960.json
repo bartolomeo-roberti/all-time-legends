@@ -7,7 +7,15 @@
     "stature": 194,
     "formation": "4-2-3-1",
     "otherFormations": ["4-4-1-1", "4-4-2"],
-    "characteristics": { "width": 5, "pressing": 5, "discipline": 0, "reading": 2, "developing": -1, "motivating": 1 },
+    "characteristics": {
+      "width": 5,
+      "pressing": 5,
+      "mentality": 4,
+      "discipline": 0,
+      "reading": 2,
+      "developing": -1,
+      "motivating": 1
+    },
     "spells": [
       { "team": "real-madrid-1902", "from": 1993, "to": 1995 },
       { "team": "real-valladolid-1928", "from": 1995, "to": 1996 },
@@ -79,6 +87,11 @@
             "kind": "motivating",
             "quote": "He led Valencia to two La Liga titles and Liverpool to the 2005 Champions League and 2006 FA Cup, including the Istanbul comeback that showed elite squad belief under pressure.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "Valencia fans also were soon won over by Benítez, after he introduced a more attacking style of play than his predecessor.",
+            "source": "https://en.wikipedia.org/wiki/Rafael_Benítez"
           }
         ],
         "formationQuote": "Benítez's preferred formation is a 4–2–3–1 which he adopted during his time at Valencia and Liverpool.",

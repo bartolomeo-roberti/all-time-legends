@@ -133,7 +133,7 @@
     "stature": 137,
     "formation": "5-3-2",
     "otherFormations": ["3-5-2"],
-    "characteristics": { "passingStyle": 5 },
+    "characteristics": { "passingStyle": 5, "mentality": 5 },
     "spells": [
       { "team": "atlante-1916", "from": 2002, "to": 2004 },
       { "team": "monterrey-1945", "from": 2004, "to": 2007 },
@@ -167,6 +167,11 @@
         "characteristics": [
           {
             "kind": "passingStyle",
+            "quote": "Herrera has been criticized for deploying a \"pyrotechnic\" style with offensive and direct game that sometimes leaves the defense vulnerable.",
+            "source": "https://en.wikipedia.org/wiki/Miguel_Herrera"
+          },
+          {
+            "kind": "mentality",
             "quote": "Herrera has been criticized for deploying a \"pyrotechnic\" style with offensive and direct game that sometimes leaves the defense vulnerable.",
             "source": "https://en.wikipedia.org/wiki/Miguel_Herrera"
           }

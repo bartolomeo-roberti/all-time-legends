@@ -7,6 +7,7 @@
     "stature": 137,
     "formation": "2-3-5",
     "otherFormations": ["3-2-2-3", "2-3-2-3"],
+    "characteristics": { "mentality": 5 },
     "spells": [
       { "teamName": "Germania Schwechat", "from": 1920, "to": 1921 },
       { "teamName": "VfL Köln", "from": 1921, "to": 1922 },
@@ -45,6 +46,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "In 1927 he went to coach in Italy, first at Torino where he won the 1927–28 title with the championship's best offense of 111 goals, as players Adolfo Baloncieri with 35 goals and Julio Libonatti with 31 were the league top-scorers.",
+            "source": "https://en.wikipedia.org/wiki/Tony_Cargnelli"
+          }
+        ],
         "id": 522,
         "sources": [
           { "reference": "Q458901", "type": "wikidata" },

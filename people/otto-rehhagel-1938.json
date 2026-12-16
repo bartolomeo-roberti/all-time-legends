@@ -138,7 +138,15 @@
     "stature": 194,
     "formation": "4-5-1",
     "otherFormations": ["4-4-2"],
-    "characteristics": { "width": 5, "lineHeight": 1, "discipline": 1, "reading": 0, "developing": -2, "motivating": 1 },
+    "characteristics": {
+      "width": 5,
+      "lineHeight": 1,
+      "mentality": 1,
+      "discipline": 1,
+      "reading": 0,
+      "developing": -2,
+      "motivating": 1
+    },
     "spells": [
       { "teamName": "FV Rockenhausen", "from": 1972, "to": 1972 },
       { "teamName": "1. FC Saarbrücken", "from": 1972, "to": 1973 },
@@ -205,6 +213,11 @@
             "kind": "motivating",
             "quote": "He turned Greece into Euro 2004 champions as major underdogs and also delivered two Bundesliga titles plus the 1992 Cup Winners' Cup with Werder Bremen, showing an exceptional ability to lift squads above their paper strength.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "Rehhagel adopted a defensive approach in playing his Greek side, using energetic midfielders to wear down the opponents and the policy of defending in numbers to numb the opposition's attacks.",
+            "source": "https://en.wikipedia.org/wiki/Otto_Rehhagel"
           }
         ],
         "id": 77,

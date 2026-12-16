@@ -7,6 +7,7 @@
     "stature": 99,
     "formation": "4-4-2",
     "otherFormations": ["4-2-3-1"],
+    "characteristics": { "mentality": 4 },
     "spells": [
       { "teamName": "Kozara Gradiška", "from": 2010, "to": 2011 },
       { "teamName": "Kolubara", "from": 2012, "to": 2012 },
@@ -29,6 +30,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "As the season went on, Marinović's team was credited with playing high-quality football that brought good results, including respective 5–1 and 3–0 home victories over rivals Sarajevo and Zrinjski.",
+            "source": "https://en.wikipedia.org/wiki/Vinko_Marinović"
+          }
+        ],
         "id": 701,
         "sources": [
           { "reference": "Q7932607", "type": "wikidata" },

@@ -7,6 +7,7 @@
     "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["3-5-2", "4-2-3-1"],
+    "characteristics": { "mentality": 2 },
     "spells": [
       { "team": "koln-1948", "from": 1986, "to": 1990 },
       { "team": "vfb-stuttgart-1893", "from": 1990, "to": 1993 },
@@ -42,6 +43,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "Starting from a good defensive organisation, Brugge won four domestic matches 1–0 under Daum",
+            "source": "https://en.wikipedia.org/wiki/Christoph_Daum"
+          }
+        ],
         "id": 695,
         "sources": [
           { "reference": "Q76651", "type": "wikidata" },

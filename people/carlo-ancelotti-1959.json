@@ -171,7 +171,14 @@
     "stature": 250,
     "formation": "4-3-3",
     "otherFormations": ["4-4-2", "4-3-2-1", "4-3-1-2", "4-1-2-1-2", "3-4-1-2", "4-4-1-1", "4-2-3-1"],
-    "characteristics": { "passingStyle": 1, "discipline": -1, "reading": 2, "developing": 1, "motivating": 2 },
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 4,
+      "discipline": -1,
+      "reading": 2,
+      "developing": 1,
+      "motivating": 2
+    },
     "spells": [
       { "team": "a-c-reggiana-1919-1919", "from": 1995, "to": 1996 },
       { "team": "parma-1913", "from": 1996, "to": 1998 },
@@ -252,6 +259,11 @@
             "kind": "motivating",
             "quote": "He repeatedly lifted already-strong squads to major titles, including Real Madrid’s 2021-22 Champions League run with late comebacks against PSG, Chelsea and Manchester City.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "Ancelotti – who was heavily criticised by club owner Silvio Berlusconi due to his supposedly defensive tactics – was able to adopt a creative play in Milan while making several changes to the team's squad.",
+            "source": "https://en.wikipedia.org/wiki/Carlo_Ancelotti"
           }
         ],
         "formationQuote": "Toward the beginning of his coaching career, and during his time with Parma, Ancelotti preferred to use a rigorous 4–4–2 formation, which made use of heavy pressing, and drew influence from that of his AC Milan and Italy coach Arrigo Sacchi, and which he believed to be the most successful system for his team; however, this system did not allow for more creative forwards, such as Gianfranco Zola, Hristo Stoichkov and Roberto Baggio, to play in their preferred positions, and ultimately led to Zola and Stoichkov's departure from the club, while Baggio's transfer to Parma in 1997 was impeded by Ancelotti.",

@@ -172,6 +172,7 @@
     "stature": 137,
     "formation": "4-2-3-1",
     "otherFormations": ["4-3-3", "4-4-2"],
+    "characteristics": { "mentality": 4 },
     "spells": [
       { "team": "bordeaux-1881", "from": 2007, "to": 2010 },
       { "team": "FRA", "from": 2010, "to": 2012 },
@@ -207,6 +208,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "We are very happy with his results this season, as well as the very attractive football the team has played.",
+            "source": "https://en.wikipedia.org/wiki/Laurent_Blanc"
+          }
+        ],
         "id": 105,
         "sources": [
           { "reference": "Q1839", "type": "wikidata" },

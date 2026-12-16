@@ -6,7 +6,7 @@
     "stature": 118,
     "formation": "4-4-2",
     "otherFormations": ["4-2-3-1"],
-    "characteristics": { "width": 1, "pressing": 5 },
+    "characteristics": { "width": 1, "pressing": 5, "mentality": 4 },
     "spells": [
       { "team": "kashima-antlers-1947", "from": 2002, "to": 2012 },
       { "team": "kashima-antlers-1947", "from": 2015, "to": 2017 },
@@ -41,6 +41,11 @@
           },
           {
             "kind": "pressing",
+            "quote": "Based on 4-4-2 formation, it is characterized by aggressive tactics that use high press and short counter to break through the center.",
+            "source": "https://en.wikipedia.org/wiki/Masatada_Ishii"
+          },
+          {
+            "kind": "mentality",
             "quote": "Based on 4-4-2 formation, it is characterized by aggressive tactics that use high press and short counter to break through the center.",
             "source": "https://en.wikipedia.org/wiki/Masatada_Ishii"
           }

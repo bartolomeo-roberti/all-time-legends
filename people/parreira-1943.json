@@ -121,7 +121,14 @@
     "stature": 213,
     "formation": "4-4-2",
     "otherFormations": ["4-2-2-2"],
-    "characteristics": { "passingStyle": 1, "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 2,
+      "discipline": 1,
+      "reading": 2,
+      "developing": -1,
+      "motivating": 2
+    },
     "spells": [
       { "team": "GHA", "from": 1967, "to": 1968 },
       { "team": "fluminense-1902", "from": 1974, "to": 1974 },
@@ -196,6 +203,11 @@
             "kind": "motivating",
             "quote": "He won the 1994 World Cup with Brazil and later added the 2004 Copa América and 2005 Confederations Cup, showing an elite ability to lift squads to major trophies.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "Parreira was instead known for his more pragmatic and physical attitude as a coach, with a focus on defensive stability.",
+            "source": "https://en.wikipedia.org/wiki/Carlos_Alberto_Parreira"
           }
         ],
         "id": 39,

@@ -7,7 +7,7 @@
     "stature": 137,
     "formation": "2-3-2-3",
     "otherFormations": ["2-3-5"],
-    "characteristics": { "passingStyle": 1 },
+    "characteristics": { "passingStyle": 1, "mentality": 4 },
     "spells": [
       { "teamName": "Germany Olympic", "from": 1914, "to": 1914 },
       { "teamName": "AS Strasbourg", "from": 1919, "to": 1919 },
@@ -42,6 +42,11 @@
           {
             "kind": "passingStyle",
             "quote": "He revolutionised the way Athletic Club played, favouring the short-passing game, and in 1923 he led the club to victory in the Copa del Rey.",
+            "source": "https://en.wikipedia.org/wiki/Fred_Pentland"
+          },
+          {
+            "kind": "mentality",
+            "quote": "He revolutionised the way Athletic Club played, favouring the short-passing game",
             "source": "https://en.wikipedia.org/wiki/Fred_Pentland"
           }
         ],

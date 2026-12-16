@@ -140,7 +140,7 @@
     "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["4-3-3"],
-    "characteristics": { "pressing": 5, "passingStyle": 1 },
+    "characteristics": { "pressing": 5, "passingStyle": 1, "mentality": 5 },
     "spells": [
       { "team": "agovv-apeldoorn-1913", "from": 2000, "to": 2002 },
       { "teamName": "De Graafschap", "from": 2002, "to": 2003 },
@@ -178,6 +178,11 @@
           },
           {
             "kind": "passingStyle",
+            "quote": "Bosz favours an attacking style of play, based on ball possession and aggressive pressing.",
+            "source": "https://en.wikipedia.org/wiki/Peter_Bosz"
+          },
+          {
+            "kind": "mentality",
             "quote": "Bosz favours an attacking style of play, based on ball possession and aggressive pressing.",
             "source": "https://en.wikipedia.org/wiki/Peter_Bosz"
           }

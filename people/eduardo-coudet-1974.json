@@ -6,6 +6,7 @@
     "stature": 99,
     "formation": "4-4-2",
     "otherFormations": ["4-2-3-1", "4-2-2-2", "4-1-2-1-2", "4-3-1-2"],
+    "characteristics": { "mentality": 4 },
     "spells": [
       { "teamName": "Rosario Central", "from": 2014, "to": 2016 },
       { "teamName": "Tijuana", "from": 2017, "to": 2017 },
@@ -34,6 +35,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "Coudet's team were the highest scorers over the 24 games (42) and conceded the fewest goals (15).",
+            "source": "https://en.wikipedia.org/wiki/Eduardo_Coudet"
+          }
+        ],
         "id": 361,
         "sources": [
           { "reference": "Q2547652", "type": "wikidata" },

@@ -7,7 +7,7 @@
     "stature": 137,
     "formation": "4-2-4",
     "otherFormations": ["2-3-5", "4-4-1-1", "4-4-2"],
-    "characteristics": { "tempo": 1, "passingStyle": 1 },
+    "characteristics": { "tempo": 1, "passingStyle": 1, "mentality": 3 },
     "spells": [
       { "team": "fc-dinamo-bucharest-1948", "from": 1952, "to": 1952 },
       { "team": "fc-dinamo-bucharest-1948", "from": 1953, "to": 1957 },
@@ -44,6 +44,11 @@
           {
             "kind": "passingStyle",
             "quote": "This strategy involved the team maintaining possession of the ball within its own half, with players exchanging numerous short passes across the field.",
+            "source": "https://en.wikipedia.org/wiki/Angelo_Niculescu"
+          },
+          {
+            "kind": "mentality",
+            "quote": "This strategy involved the team maintaining possession of the ball within its own half, with players exchanging numerous short passes across the field. The goal was to disrupt opponents' patience and force them to press high.",
             "source": "https://en.wikipedia.org/wiki/Angelo_Niculescu"
           }
         ],

@@ -172,7 +172,15 @@
     "stature": 232,
     "formation": "4-4-2",
     "otherFormations": ["4-3-3", "3-4-1-2", "4-1-4-1", "4-3-2-1", "3-5-2", "4-2-3-1"],
-    "characteristics": { "tempo": 5, "pressing": 5, "discipline": 2, "reading": 0, "developing": -1, "motivating": 1 },
+    "characteristics": {
+      "tempo": 5,
+      "pressing": 5,
+      "mentality": 2,
+      "discipline": 2,
+      "reading": 0,
+      "developing": -1,
+      "motivating": 1
+    },
     "spells": [
       { "team": "milan-1899", "from": 1982, "to": 1986 },
       { "team": "milan-1899", "from": 1987, "to": 1987 },
@@ -240,6 +248,11 @@
             "kind": "motivating",
             "quote": "He won five Serie A titles as a coach plus the 1993-94 Champions League with Milan, and also delivered league titles at Roma, Juventus and Real Madrid.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "In 2006, Capello took charge of a Real Madrid side suffering one of the longest spells without a trophy in their history. He quickly drew the disdain of Madrid's ardent supporters because of his defensive playing style.",
+            "source": "https://en.wikipedia.org/wiki/Fabio_Capello"
           }
         ],
         "formationQuote": "At Juventus, Capello rejected the club's board members' requests to field a three-man front line and once again reverted to his preferred 4–4–2 formation.",

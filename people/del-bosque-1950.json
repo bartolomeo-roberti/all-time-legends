@@ -182,7 +182,14 @@
     "stature": 232,
     "formation": "4-2-3-1",
     "otherFormations": ["4-3-3"],
-    "characteristics": { "passingStyle": 1, "discipline": 0, "reading": 1, "developing": 0, "motivating": 2 },
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 4,
+      "discipline": 0,
+      "reading": 1,
+      "developing": 0,
+      "motivating": 2
+    },
     "spells": [
       { "team": "real-madrid-1902", "from": 1987, "to": 1990 },
       { "team": "real-madrid-1902", "from": 1994, "to": 1994 },
@@ -236,6 +243,11 @@
             "kind": "motivating",
             "quote": "He won the 2002 Champions League and two La Liga titles with Real Madrid, then delivered Spain’s 2010 World Cup and Euro 2012, showing elite squad management across club and international football.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "A goal from Neymar and a brace from Fred saw a heavy burden landing on del Bosque and his type of football tactics he used, tiki-taka.",
+            "source": "https://en.wikipedia.org/wiki/Vicente_del_Bosque"
           }
         ],
         "id": 9,

@@ -5,7 +5,7 @@
   "coach": {
     "stature": 118,
     "formation": "2-3-5",
-    "characteristics": { "passingStyle": 1 },
+    "characteristics": { "passingStyle": 1, "mentality": 4 },
     "spells": [
       { "team": "tottenham-1882", "from": 1912, "to": 1927 },
       { "team": "middlesbrough-1876", "from": 1927, "to": 1934 },
@@ -29,6 +29,11 @@
           {
             "kind": "passingStyle",
             "quote": "Vic Buckingham, another player who started playing under McWilliam, was also influenced by McWilliam's ideas of a possession-based game and pass-and-move style and developed it further.",
+            "source": "https://en.wikipedia.org/wiki/Peter_McWilliam"
+          },
+          {
+            "kind": "mentality",
+            "quote": "McWilliam himself learnt the possession-based football from Robert Smyth McColl when he was at Newcastle, and this style of play can be traced further back to Scottish players of the 19th century.",
             "source": "https://en.wikipedia.org/wiki/Peter_McWilliam"
           }
         ],

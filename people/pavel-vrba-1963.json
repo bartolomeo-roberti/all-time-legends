@@ -7,6 +7,7 @@
     "stature": 137,
     "formation": "4-2-3-1",
     "otherFormations": ["4-4-2"],
+    "characteristics": { "mentality": 5 },
     "spells": [
       { "teamName": "FK Přerov", "from": 1994, "to": 1996 },
       { "team": "fc-banik-ostrava-1922", "from": 2003, "to": 2003 },
@@ -42,6 +43,13 @@
   "extensions": {
     "footballReborn": {
       "coach": {
+        "characteristics": [
+          {
+            "kind": "mentality",
+            "quote": "He is known for applying an offensive football philosophy in the teams he coaches.",
+            "source": "https://en.wikipedia.org/wiki/Pavel_Vrba"
+          }
+        ],
         "id": 733,
         "sources": [
           { "reference": "Q929118", "type": "wikidata" },

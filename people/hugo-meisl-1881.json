@@ -6,7 +6,14 @@
   "coach": {
     "stature": 175,
     "formation": "2-3-5",
-    "characteristics": { "passingStyle": 1, "discipline": -1, "reading": 2, "developing": 1, "motivating": 1 },
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 4,
+      "discipline": -1,
+      "reading": 2,
+      "developing": 1,
+      "motivating": 1
+    },
     "spells": [
       { "teamName": "Wiener Amateure", "from": 1912, "to": 1913 },
       { "teamName": "Austria-Hungary", "from": 1912, "to": 1914 },
@@ -47,6 +54,11 @@
             "kind": "motivating",
             "quote": "He turned Austria into one of the world’s outstanding sides in the early 1930s, leading a 14-match unbeaten run and a fourth-place finish at the 1934 World Cup despite not having the deepest squad.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "Another English coach, Jimmy Hogan, who worked in Vienna, helped Meisl develop a technique for dispensing with aerial passing and placing emphasis on groundwork.",
+            "source": "https://en.wikipedia.org/wiki/Hugo_Meisl"
           }
         ],
         "formationQuote": "Sur le papier, l'équipe d'Hugo Meisl évolue en un 2-3-5 assez classique pour l'époque, même si le WM (ou 3-2-5) est de plus en plus populaire.",

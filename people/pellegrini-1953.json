@@ -131,7 +131,14 @@
     "stature": 175,
     "formation": "4-2-2-2",
     "otherFormations": ["4-2-3-1", "4-4-2", "4-1-4-1", "4-4-1-1"],
-    "characteristics": { "passingStyle": 1, "discipline": -1, "reading": 1, "developing": 1, "motivating": 2 },
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 4,
+      "discipline": -1,
+      "reading": 1,
+      "developing": 1,
+      "motivating": 2
+    },
     "spells": [
       { "team": "universidad-de-chile-1927", "from": 1988, "to": 1989 },
       { "team": "c-d-palestino-1920", "from": 1990, "to": 1991 },
@@ -193,6 +200,11 @@
             "kind": "motivating",
             "quote": "Pellegrini has been roundly praised throughout his career for his attacking managerial style, calm demeanor and excellent man management.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "Pellegrini has been roundly praised throughout his career for his attacking managerial style, calm demeanor and excellent man management.",
+            "source": "https://en.wikipedia.org/wiki/Manuel_Pellegrini"
           }
         ],
         "formationQuote": "He increasingly favours a 4-4-2 system that evolves into a 4-2-3-1 when his teams attack, and one that features a passing game built from the back and geared towards retaining the ball for as long as possible.",

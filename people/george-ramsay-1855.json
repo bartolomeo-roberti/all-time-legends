@@ -6,7 +6,14 @@
     "stature": 213,
     "formation": "4-4-2",
     "otherFormations": ["2-3-5"],
-    "characteristics": { "passingStyle": 1, "discipline": 1, "reading": 2, "developing": 0, "motivating": 2 },
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 5,
+      "discipline": 1,
+      "reading": 2,
+      "developing": 0,
+      "motivating": 2
+    },
     "spells": [
       { "team": "aston-villa-1874", "from": 1886, "to": 1926 }
     ],
@@ -51,6 +58,11 @@
             "kind": "motivating",
             "quote": "George Ramsay led Aston Villa for 42 years and delivered six Football League titles and six FA Cups, a haul that ranks among the greatest reigns in football history.",
             "source": "editor"
+          },
+          {
+            "kind": "mentality",
+            "quote": "Villa's style of play under Ramsay consisted of high speed dribbling, short passes and powerful shooting.",
+            "source": "https://en.wikipedia.org/wiki/George_Ramsay_(footballer,_born_1855)"
           }
         ],
         "id": 30,
