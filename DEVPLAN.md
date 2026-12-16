@@ -383,3 +383,9 @@ Goalkeepers famous for their feet or their shooting, checked against the almanac
 The two goalkeepers added in M-GK-1 get a career from Wikipedia, and Vanja Milinković-Savić's penalty and free-kick duty shows in his shooting values and style text (Paolo's information).
 
 - [~] Career rows and the shot values of Vanja Milinković-Savić; career rows of Jorge Campos; write, build, validate, commit, push, release
+
+## ✅ M-GK-3
+
+Vanja Milinković-Savić takes few penalties and free kicks, but does take them: the style text no longer states it as a specialty, and his shooting values carry it (longShots 80, finishing 80, composure kept). Release v0.5.37.
+
+- [x] Edit values and style text, build, validate, commit, push, release
