@@ -331,3 +331,25 @@ The 3,907 players with appearances on some career rows only, read from Transferm
 - [x] Browser check: the page's season table is drawn by script from its own JSON (`tmapi.transfermarkt.technology/player/<id>/performance-game`, one record per game); the same JSON answers a plain request. Summed over league games played, Messi gives 520 apps and 474 goals in La Liga, the known totals
 - [x] `scripts/tm-career.ts ids|fetch`: 3,914 of 3,933 players have a Transfermarkt id (Wikidata P2446); games condensed per season, club and competition, one request every 1.5 s, stops at the first 403 or 429
 - [x] Crawl of 3,914 players (no block), `scripts/tm-match.ts`: a row is matched on club (Transfermarkt team id from Wikidata P7223, else folded name) and season, from league games played, only when Transfermarkt lists the club's whole fixture list for that season. 3,310 rows of 806 players written, release v0.5.34. Blind against rows that already have apps the figures are equal in 77% (Transfermarkt lower in most of the rest); 9,751 empty rows are for club-seasons Transfermarkt does not hold for that player
+
+## 🔄 M-COACH-11
+
+Football Reborn adds an optional coach characteristic `mentality` (offensive tendency, 1 very defensive to 5 very attacking, 3 when absent), carried by Open Football Almanac 1.1. We look it up ourselves: the Wikipedia page of each coach, Haiku reads it, a level is kept only when the page says it of the coach and the quote is in the page text. Extraction now into a staging file; writing waits for the 1.1 format (manifest `formatVersion` "1.1") and uses the same `extensions.footballReborn.coach.characteristics` line (`kind`, `source`, `quote`).
+
+- [~] `scripts/coach-mentality.ts extract`: Wikipedia text, Haiku, quote check, staging file
+- [ ] Format 1.1 published by the format's repository; then `apply`: write the level and its source line, set `formatVersion` 1.1, build, validate, commit, push, release
+
+## 🔄 M-COACH-11
+
+Football Reborn adds an optional coach characteristic `mentality` (offensive tendency, 1 very defensive to 5 very attacking, 3 when absent), carried by Open Football Almanac 1.1. We look it up ourselves: the Wikipedia page of each coach, Haiku reads it, a level is kept only when the page says it of the coach and the quote is in the page text. Extraction now into a staging file; writing waits for the 1.1 format (manifest `formatVersion` "1.1") and uses the same `extensions.footballReborn.coach.characteristics` line (`kind`, `source`, `quote`).
+
+- [~] `scripts/coach-mentality.ts extract`: Wikipedia text, Haiku, quote check, staging file
+- [ ] Format 1.1 published by the format's repository; then `apply`: write the level and its source line, set `formatVersion` 1.1, build, validate, commit, push, release
+
+## 🔄 M-GK-1
+
+Goalkeepers famous for their feet or their shooting, checked against the almanac: values that do not show the reputation are raised, values that show a reputation the player does not have are lowered, on the 14-level grid. Two goalkeepers missing from the almanac are added (Vanja Milinković-Savić, Jorge Campos).
+
+- [~] `scripts/gk-fixes.ts`: ceni and chilavert longShots 99; ederson longPassing 118, ballControl 99; bravo shortPassing 80; oblak shortPassing 61, longPassing 80, ballControl 61; ricardo-1976 longShots 23, shortPassing 61, longPassing 80, ballControl 42; longShots 23 for itandje-1982, marchetti-1983, sifakis-1984, gulacsi-1990, gabulov-1983, raul-rangel-2000; Ceni, Chilavert, Ederson and the other ball-playing keepers raised where the reputation is documented
+- [ ] Add Vanja Milinković-Savić and Jorge Campos with `add-person.ts` and `write-prose.ts`
+- [ ] Build, validate, commit, push, release
