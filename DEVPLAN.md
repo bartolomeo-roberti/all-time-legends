@@ -339,55 +339,24 @@ Football Reborn adds an optional coach characteristic `mentality` (offensive ten
 - [x] `scripts/coach-mentality.ts extract`: Wikipedia text, Haiku, quote check, staging file
 - [x] Format 1.1 published (v1.1.0) by the format's repository; then `apply`: write the level and its source line, set `formatVersion` 1.1, build, validate, commit, push, release
 
-## ✅ M-COACH-11
+Result, release v0.5.38: 745 coach pages read, 199 levels proposed, 150 kept after a second Haiku look at the quote alone (direction must agree; level is the second look's): 8 very defensive, 29 defensive, 3 balanced, 77 attacking, 33 very attacking. The other 595 coaches have no level. Manifest `formatVersion` 1.1. Scripts `coach-mentality.ts` and `coach-mentality-apply.ts`.
 
-Football Reborn adds an optional coach characteristic `mentality` (offensive tendency, 1 very defensive to 5 very attacking, 3 when absent), carried by Open Football Almanac 1.1. We look it up ourselves: the Wikipedia page of each coach, Haiku reads it, a level is kept only when the page says it of the coach and the quote is in the page text. Extraction now into a staging file; writing waits for the 1.1 format (manifest `formatVersion` "1.1") and uses the same `extensions.footballReborn.coach.characteristics` line (`kind`, `source`, `quote`).
-
-- [x] `scripts/coach-mentality.ts extract`: Wikipedia text, Haiku, quote check, staging file
-- [x] Format 1.1 published (v1.1.0) by the format's repository; then `apply`: write the level and its source line, set `formatVersion` 1.1, build, validate, commit, push, release
-
-## 🔄 M-GK-1
+## ✅ M-GK-1
 
 Goalkeepers famous for their feet or their shooting, checked against the almanac: values that do not show the reputation are raised, values that show a reputation the player does not have are lowered, on the 14-level grid. Two goalkeepers missing from the almanac are added (Vanja Milinković-Savić, Jorge Campos).
 
-- [~] `scripts/gk-fixes.ts`: ceni and chilavert longShots 99; ederson longPassing 118, ballControl 99; bravo shortPassing 80; oblak shortPassing 61, longPassing 80, ballControl 61; ricardo-1976 longShots 23, shortPassing 61, longPassing 80, ballControl 42; longShots 23 for itandje-1982, marchetti-1983, sifakis-1984, gulacsi-1990, gabulov-1983, raul-rangel-2000; Ceni, Chilavert, Ederson and the other ball-playing keepers raised where the reputation is documented
-- [ ] Add Vanja Milinković-Savić and Jorge Campos with `add-person.ts` and `write-prose.ts`
-- [ ] Build, validate, commit, push, release
+- [x] `scripts/gk-fixes.ts`: ceni and chilavert longShots 99; ederson longPassing 118, ballControl 99; bravo shortPassing 80; oblak shortPassing 61, longPassing 80, ballControl 61; ricardo-1976 longShots 23, shortPassing 61, longPassing 80, ballControl 42; longShots 23 for itandje-1982, marchetti-1983, sifakis-1984, gulacsi-1990, gabulov-1983, raul-rangel-2000; Ceni, Chilavert, Ederson and the other ball-playing keepers raised where the reputation is documented
+- [x] Add Vanja Milinković-Savić and Jorge Campos with `add-person.ts` and `write-prose.ts`
+- [x] Build, validate, commit, push, release Release v0.5.35.
 
- Release v0.5.36. Careers from Transfermarkt's per-game data (Sonar rows checked against it; Campos 1995/96 Atlante row dropped, no source).
-
-## ✅ M-COACH-11
-
-Football Reborn adds an optional coach characteristic `mentality` (offensive tendency, 1 very defensive to 5 very attacking, 3 when absent), carried by Open Football Almanac 1.1. We look it up ourselves: the Wikipedia page of each coach, Haiku reads it, a level is kept only when the page says it of the coach and the quote is in the page text. Extraction now into a staging file; writing waits for the 1.1 format (manifest `formatVersion` "1.1") and uses the same `extensions.footballReborn.coach.characteristics` line (`kind`, `source`, `quote`).
-
-- [x] `scripts/coach-mentality.ts extract`: Wikipedia text, Haiku, quote check, staging file
-- [x] Format 1.1 published (v1.1.0) by the format's repository; then `apply`: write the level and its source line, set `formatVersion` 1.1, build, validate, commit, push, release
-
-## ✅ M-COACH-11
-
-Football Reborn adds an optional coach characteristic `mentality` (offensive tendency, 1 very defensive to 5 very attacking, 3 when absent), carried by Open Football Almanac 1.1. We look it up ourselves: the Wikipedia page of each coach, Haiku reads it, a level is kept only when the page says it of the coach and the quote is in the page text. Extraction now into a staging file; writing waits for the 1.1 format (manifest `formatVersion` "1.1") and uses the same `extensions.footballReborn.coach.characteristics` line (`kind`, `source`, `quote`).
-
-- [x] `scripts/coach-mentality.ts extract`: Wikipedia text, Haiku, quote check, staging file
-- [x] Format 1.1 published (v1.1.0) by the format's repository; then `apply`: write the level and its source line, set `formatVersion` 1.1, build, validate, commit, push, release
-
-## 🔄 M-GK-1
-
-Goalkeepers famous for their feet or their shooting, checked against the almanac: values that do not show the reputation are raised, values that show a reputation the player does not have are lowered, on the 14-level grid. Two goalkeepers missing from the almanac are added (Vanja Milinković-Savić, Jorge Campos).
-
-- [~] `scripts/gk-fixes.ts`: ceni and chilavert longShots 99; ederson longPassing 118, ballControl 99; bravo shortPassing 80; oblak shortPassing 61, longPassing 80, ballControl 61; ricardo-1976 longShots 23, shortPassing 61, longPassing 80, ballControl 42; longShots 23 for itandje-1982, marchetti-1983, sifakis-1984, gulacsi-1990, gabulov-1983, raul-rangel-2000; Ceni, Chilavert, Ederson and the other ball-playing keepers raised where the reputation is documented
-- [ ] Add Vanja Milinković-Savić and Jorge Campos with `add-person.ts` and `write-prose.ts`
-- [ ] Build, validate, commit, push, release
-
-## 🔄 M-GK-2
+## ✅ M-GK-2
 
 The two goalkeepers added in M-GK-1 get a career from Wikipedia, and Vanja Milinković-Savić's penalty and free-kick duty shows in his shooting values and style text (Paolo's information).
 
-- [~] Career rows and the shot values of Vanja Milinković-Savić; career rows of Jorge Campos; write, build, validate, commit, push, release
+- [x] Career rows and the shot values of Vanja Milinković-Savić; career rows of Jorge Campos; write, build, validate, commit, push, release Release v0.5.36. Careers from Transfermarkt's per-game data (Sonar rows checked against it; Campos 1995/96 Atlante row dropped, no source).
 
 ## ✅ M-GK-3
 
 Vanja Milinković-Savić takes few penalties and free kicks, but does take them: the style text no longer states it as a specialty, and his shooting values carry it (longShots 80, finishing 80, composure kept). Release v0.5.37.
 
 - [x] Edit values and style text, build, validate, commit, push, release
-
-Result, release v0.5.38: 745 coach pages read, 199 levels proposed, 150 kept after a second Haiku look at the quote alone (direction must agree; level is the second look's): 8 very defensive, 29 defensive, 3 balanced, 77 attacking, 33 very attacking. The other 595 coaches have no level. Manifest `formatVersion` 1.1. Scripts `coach-mentality.ts` and `coach-mentality-apply.ts`.
