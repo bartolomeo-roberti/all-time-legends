@@ -368,3 +368,11 @@ The coaches at mentality 2 and 4 are read again against the whole Wikipedia page
 - [x] `scripts/coach-mentality-review.ts`: page, level, judge, proposals; then apply the moves, build, validate, commit, push, release
 
 Result, release v0.5.39: 106 coaches at 2 or 4 read against the whole page, 43 proposed for 3; 18 moved, the ones whose sentence is about his teams (the others quote his playing career or one side only). Levels now: 1: 8, 2: 23, 3: 21, 4: 65, 5: 33.
+
+## ✅ M-COACH-13
+
+The coaches at the extremes (mentality 5 and 1) are read again against the whole page: 5 stays only where the page describes attacking football as the defining trait of his teams, and moves to 4 or 3 otherwise; likewise 1 against 2 or 3. A move cites a sentence of the page about his teams.
+
+- [x] `scripts/coach-mentality-review.ts review --levels 1,5`, then apply the moves, build, validate, commit, push, release
+
+Result, release v0.5.40: 41 coaches at 5 or 1 read against the whole page; 7 proposed, 3 moved from 5 to 4 (Bearzot, Prandelli, Scala), where the sentence is about his teams; the 8 at level 1 all stay. Levels now: 1: 8, 2: 23, 3: 21, 4: 68, 5: 30.

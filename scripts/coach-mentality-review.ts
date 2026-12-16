@@ -24,8 +24,9 @@ async function page(url: string): Promise<string | null> {
 }
 if (mode === 'review') {
   requireKey()
+  const levels = String(flags.get('levels') ?? '2,4').split(',').map(Number)
   const done = new Set(fs.existsSync(file) ? readJsonl(file).map((r: any) => r.id) : [])
-  const todo = [...almanac.people].filter(([id, p]) => [2, 4].includes(p.coach?.characteristics?.mentality) && !done.has(id))
+  const todo = [...almanac.people].filter(([id, p]) => levels.includes(p.coach?.characteristics?.mentality) && !done.has(id))
   let next = 0
   async function worker() {
     while (next < todo.length) {
@@ -36,11 +37,12 @@ if (mode === 'review') {
       await sleep(400)
       let rec: any = { id, level, move: false }
       if (text) {
-        const prompt = `Wikipedia article text about the football coach ${p.name?.full ?? p.name?.known}:\n\n${text.slice(0, 24000)}\n\nHis attacking tendency is recorded as ${level} on a 1 to 5 scale (1 very defensive, 2 defensive, 3 balanced, 4 attacking, 5 very attacking). Read the whole article. Is 3 a better description than ${level}? Answer yes only when the article itself shows a balanced or adaptive approach (both attacking and defensive qualities stated, a change of style between clubs or periods, "pragmatic" or "flexible", teams that were solid and also scored freely), so that ${level} describes only one side of it. Answer no when the article's description is one-sided in the direction of ${level}. If yes, quote one sentence exactly as written in the article that shows the balance. Reply only JSON: {"balanced": true or false, "quote": "exact sentence" or null}.`
+        const prompt = `Wikipedia article text about the football coach ${p.name?.full ?? p.name?.known}:\n\n${text.slice(0, 24000)}\n\nHis attacking tendency is recorded as ${level} on a 1 to 5 scale (1 very defensive, 2 defensive, 3 balanced, 4 attacking, 5 very attacking). Read the whole article. Is ${level} too extreme? Answer yes unless the article describes his teams, as a defining and lasting trait, as ${level === 5 ? 'extremely attacking (all-out attack, total football, the most attacking teams of their time)' : 'extremely defensive (deep defence, very few men forward, ultra-defensive football)'}; a team that was attacking or defensive but also solid or pragmatic, or a style that changed, is not extreme. If yes, give the level (${level === 5 ? '4 or 3' : '2 or 3'}) the article supports and quote one sentence exactly as written in the article that is about his teams' approach. Reply only JSON: {"balanced": true or false, "level": n or null, "quote": "exact sentence" or null}.`
         const content = await ask(prompt, { model: 'anthropic/claude-haiku-4.5', temperature: 0, maxTokens: 400 })
         if (!content) { console.error(`${id}: no answer, not recorded`); continue }
         const a = parseJsonObject(content)
-        if (a?.balanced === true && typeof a.quote === 'string' && norm(text).includes(norm(a.quote))) rec = { ...rec, move: true, quote: norm(a.quote), page: url }
+        const to = Number.isInteger(a?.level) ? a.level : 3
+        if (a?.balanced === true && typeof a.quote === 'string' && norm(text).includes(norm(a.quote)) && Math.abs(to - level) >= 1 && Math.abs(to - 3) < Math.abs(level - 3)) rec = { ...rec, move: true, to, quote: norm(a.quote), page: url }
       }
       fs.appendFileSync(file, JSON.stringify(rec) + '\n')
     }
@@ -52,7 +54,7 @@ if (mode === 'review') {
   const changes: Change[] = []
   for (const r of readJsonl(file).filter((x: any) => x.move) as any[]) {
     const p = almanac.people.get(r.id)!
-    p.coach.characteristics.mentality = 3
+    p.coach.characteristics.mentality = r.to ?? 3
     const list = p.extensions.footballReborn.coach.characteristics as any[]
     const row = list.find((x) => x.kind === 'mentality')
     if (row) { row.quote = r.quote; row.source = r.page } else list.push({ kind: 'mentality', source: r.page, quote: r.quote })
