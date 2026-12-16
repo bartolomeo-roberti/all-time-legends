@@ -317,3 +317,9 @@ The 275 players with career rows and no appearances whose prime is before 1980 (
 Franco Scoglio is the only person without the `extensions.footballReborn` block. He gets one in the style of the others: person `id` (next free number), `dnaCode` (three capital letters from the name, unused), and a `coach` block with `id` (next free coach number), `sources` copied from his own, and a `starsReason`. No look fields (no photo). Release v0.5.33 together with the next career pass.
 
 - [x] Write the block with `scripts/footballreborn-ext.ts` (person id 11771, dnaCode CGF, coach id 757), build, validate, commit, push
+
+## ✅ M-CAREER-7
+
+3,907 players have appearances on some career rows and not on others (22,206 empty rows). No Perplexity calls: Wikipedia was already read in M-CAREER-2 (3,555 pages, mostly infobox totals), so the new source is Transfermarkt, reached through the player's Wikidata property P2446. Polite crawl (about one request a second), the season table read by a parser, a row written only when season and club match an existing empty row and the league appearances are stated.
+
+- [x] Feasibility check: Transfermarkt answers a plain request with a page that has no stats table (the table is not in the delivered HTML), its API routes return 404, FBref answers 403; reading the table would need a driven browser through the site's bot filter, which its terms forbid. No crawl run; the 3,907 players stay as they are. Wikipedia was already read in M-CAREER-2. Remaining route: a Sonar Pro pass, which needs the owner's word
