@@ -1,6 +1,7 @@
 // Builds a review queue for the career rows that still have no league appearances, and folds the answers back into
 // scripts/out/open/career-fixes.json (the file apply-career.ts reads).
 // Usage: node scripts/career-queue.ts queue <queue.jsonl> [--skip <earlier-queue.jsonl>]
+//        (queue also takes --only <file with one person id a line>)
 //        node scripts/career-queue.ts collect <out.jsonl>   (a figure is kept only when the judge gave a number)
 import fs from 'node:fs'
 import path from 'node:path'
@@ -17,9 +18,12 @@ if (mode === 'queue') {
   const skipIdx = process.argv.indexOf('--skip')
   const skipped = new Set<string>()
   if (skipIdx > 0) for (const l of readJsonl(process.argv[skipIdx + 1]) as { key: string }[]) skipped.add(l.key.split(':')[1])
+  const onlyIdx = process.argv.indexOf('--only')
+  const only = onlyIdx > 0 ? new Set(fs.readFileSync(process.argv[onlyIdx + 1], 'utf8').split('\n').map(s => s.trim()).filter(Boolean)) : undefined
   const lines: string[] = []
   for (const [id, p] of almanac.people) {
     if (skipped.has(id)) continue
+    if (only && !only.has(id)) continue
     const career: Doc[] | undefined = Array.isArray(p.player?.career) ? p.player.career : undefined
     if (!career) continue
     const empty = career.map((r, i) => ({ r, i })).filter(({ r }) => r.apps === undefined)

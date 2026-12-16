@@ -290,3 +290,17 @@ Five coach-only people with minor careers and no formations are removed on the o
 The 7 coaches still without any formation get the typical shapes of the years of their spells (estimate, on the owner's word): up to 1930 the pyramid 2-3-5; 1931-55 the WM 3-2-2-3 and 2-3-5; 1956-63 4-2-4, 3-2-2-3, 4-3-3; 1964-72 4-3-3, 4-4-2, 4-2-4; 1973-82 4-4-2, 4-3-3; from 1983 4-4-2, 3-5-2, 4-3-3, 5-3-2. Weighted by the years of each spell, the three most weighted kept. Release v0.5.31.
 
 - [x] `coach-forms.ts era`, build, validate, commit, push, release v0.5.31
+
+## ✅ M-CAREER-4
+
+341 players have career rows but no league appearances on any of them (list handed over by the Football Reborn session). The 66 whose prime is in 1980 or later are the likeliest to have published figures: one Sonar Pro query per player on the rows without apps, same rules as M-CAREER-3 (league only, a figure only when the evidence states it for that club and season, zero rows dropped). The other 275 are left for a later pass.
+
+- [x] Queue limited to the 66 (`career-queue.ts queue --only <ids>`), Sonar Pro pass, collect, drop zero rows, `apply-career.ts --apply`: 66 queries, 8 seasons of 5 players with appearances
+- [x] Build, validate, commit, push, release v0.5.32
+
+## ✅ M-CAREER-5
+
+55 players have no career rows at all (mostly early Asian, South American and European amateur-era legends). One Sonar Pro query per player for the club and season list with league appearances and goals when stated; rows are written with the club's almanac id when the club exists, else `clubName`, and only when the evidence names club and season. A player with no sourced row stays as is.
+
+- [x] `scripts/career-new.ts` (queue, apply), Sonar Pro pass, write: 55 queries, 16 players got 59 club and season rows (none with appearances); a player with only one season named is left as is, since that restates the prime club
+- [x] Build, validate, commit, push, release v0.5.32
