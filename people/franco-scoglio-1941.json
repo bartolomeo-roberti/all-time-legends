@@ -39,5 +39,19 @@
   "sources": [
     { "type": "wikidata", "reference": "Q980528" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Franco_Scoglio" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": {
+      "coach": {
+        "id": 757,
+        "sources": [
+          { "reference": "Q980528", "type": "wikidata" },
+          { "reference": "https://en.wikipedia.org/wiki/Franco_Scoglio", "type": "wikipedia" }
+        ],
+        "starsReason": "A long career in the Italian leagues, most of it with Genoa, Messina and Pisa, with a UEFA Cup run at Genoa but no major title."
+      },
+      "dnaCode": "CGF",
+      "id": 11771
+    }
+  }
 }
