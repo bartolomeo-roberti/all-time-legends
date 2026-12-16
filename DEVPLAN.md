@@ -305,12 +305,12 @@ The 7 coaches still without any formation get the typical shapes of the years of
 - [x] `scripts/career-new.ts` (queue, apply), Sonar Pro pass, write: 55 queries, 16 players got 59 club and season rows (none with appearances); a player with only one season named is left as is, since that restates the prime club
 - [x] Build, validate, commit, push, release v0.5.32
 
-## 🔄 M-CAREER-6
+## ✅ M-CAREER-6
 
 The 275 players with career rows and no appearances whose prime is before 1980 (112 in the 1930s). One Sonar Pro query per player on the rows without apps, same rules as M-CAREER-4 (league only, a figure only when the evidence states it for that club and season, zero rows dropped).
 
-- [~] Queue limited to the 275 (`career-queue.ts queue --only`), Sonar Pro pass, collect, drop zero rows, `apply-career.ts --apply`
-- [ ] Build, validate, commit, push, release
+- [x] Queue limited to the 275 (`career-queue.ts queue --only`), Sonar Pro pass, collect, drop zero rows, `apply-career.ts --apply`: 276 queries, 91 seasons of 27 players with appearances
+- [x] Build, validate, commit, push, release v0.5.33
 
 ## ✅ M-FR-1
 
