@@ -28,6 +28,8 @@ export function audit(almanac: Almanac = readAlmanac(), only?: Set<string>): Fin
   for (const [id, c] of clubs) { add(c.name, id); add(c.fullName, id) }
   const sorted = [...phrases.keys()].sort((a, b) => b.length - a.length)
   const natByCode = new Map(NATIONALITY_TABLE.map((e) => [e.code, e]))
+  // the almanac uses ISO codes where the table uses FIFA ones
+  const CODE_ALIAS: Record<string, string> = { NGA: 'NGR', NLD: 'NED', DEU: 'GER', CHE: 'SUI', PRT: 'POR', HRV: 'CRO', DNK: 'DEN', GRC: 'GRE', SVN: 'SLO', LVA: 'LAT', BGR: 'BUL', ZAF: 'RSA', ARE: 'UAE', DZA: 'ALG', IDN: 'IDN' }
   const findings: Finding[] = []
 
   for (const [id, d] of people) {
@@ -40,6 +42,11 @@ export function audit(almanac: Almanac = readAlmanac(), only?: Set<string>): Fin
     }
     addOwn(p.mainClub)
     for (const r of p.career ?? []) addOwn(r.club, r.clubName)
+    // a year that is part of one of his own clubs' names is not a date; nor is a club phrase that is his own name
+    const ownYears = new Set<string>(); for (const n of ownNames) for (const y of n.match(/\b\d{4}\b/g) ?? []) ownYears.add(y)
+    for (const cid of own) for (const y of cid.match(/\d{4}/g) ?? []) ownYears.add(y)
+    for (const r of p.career ?? []) { const y = String(r.season).slice(0, 4); ownYears.add(y); ownYears.add(String(Number(y) + 1)) }
+    const nameFold = fold(`${d.name.known} ${d.name.given ?? ''} ${d.name.family ?? ''}`)
     const born = Number(String(d.born).slice(0, 4))
     const firstSeason = Math.min(...((p.career ?? []).map((r: Doc) => Number(String(r.season).slice(0, 4))).filter(Number.isFinite)), 9999)
     const line = p.mainPosition === 'GK' ? 'GK' : /DF|CB|LIB/.test(p.mainPosition) ? 'D' : /FW/.test(p.mainPosition) ? 'F' : 'M'
@@ -56,15 +63,17 @@ export function audit(almanac: Almanac = readAlmanac(), only?: Set<string>): Fin
         const ids = phrases.get(ph)!
         if ([...ids].some((c) => own.has(c))) continue
         if (ownNames.some((n) => n === ph || n.includes(ph) || ph.includes(n) && n.length >= 5)) continue
-        if (seen.has(ph)) continue
+        if (seen.has(ph) || (' ' + nameFold + ' ').includes(' ' + ph + ' ')) continue
         seen.add(ph)
         findings.push({ id, field, kind: 'club', words: ph, contradicts: 'not among his career clubs' })
       }
-      // era
-      for (const m of text.matchAll(/\b(1[89]\d\d|20[0-3]\d)\b(?!\s*(?:-|–)\s*\d)/g)) {
+      // era: a year inside a club's name (1860 München, Lyn 1896) is not a date
+      const eraText = text.replace(/\b(1[89]\d\d)(?=\s+[A-ZÀ-Ý])/g, ' ').replace(/\b(?<=[A-ZÀ-Ý][\wÀ-ÿ]+\s)(1[89]\d\d)\b(?=\s+(?:FK|FC|SC|AC|IF|BK|SK))/g, ' ')
+      for (const m of eraText.matchAll(/\b(1[89]\d\d|20[0-3]\d)\b(?!\s*(?:-|–)\s*\d)/g)) {
         const y = Number(m[1])
+        if (ownYears.has(m[1])) continue
         if (Number.isFinite(born) && y < born + 12) findings.push({ id, field, kind: 'era', words: m[1], contradicts: `born ${born}` })
-        else if (firstSeason < 9999 && y < firstSeason - 3 && y >= born + 12 && !/born|b\.|since/.test(text.slice(Math.max(0, m.index! - 12), m.index!))) findings.push({ id, field, kind: 'era', words: m[1], contradicts: `first season ${firstSeason}` })
+        else if (firstSeason < 9999 && y < firstSeason - 3 && y >= born + 12 && !/born|b\.|since/.test(eraText.slice(Math.max(0, m.index! - 12), m.index!))) findings.push({ id, field, kind: 'era', words: m[1], contradicts: `first season ${firstSeason}` })
       }
       for (const m of text.matchAll(/\b(1[89]\d0|20[0-3]0)s\b/g)) {
         const y = Number(m[1])
@@ -72,7 +81,8 @@ export function audit(almanac: Almanac = readAlmanac(), only?: Set<string>): Fin
         else if (firstSeason < 9999 && y + 9 < firstSeason - 3) findings.push({ id, field, kind: 'era', words: m[0], contradicts: `first season ${firstSeason}` })
       }
       // nationality: a demonym that is not his, outside a club name
-      const mine = natByCode.get(d.nationality)
+      const natCode = CODE_ALIAS[d.nationality] ?? d.nationality
+      const mine = natByCode.get(natCode)
       const mineSet = new Set(mine ? [...mine.demonyms, ...mine.names].map(fold) : [])
       const ownCountryDemonyms = new Set<string>()
       for (const e of NATIONALITY_TABLE) if (e.code === d.nationality) continue
@@ -80,14 +90,14 @@ export function audit(almanac: Almanac = readAlmanac(), only?: Set<string>): Fin
       let clubless = stripped
       for (const ph of sorted) if (clubless.includes(' ' + ph + ' ')) clubless = clubless.split(' ' + ph + ' ').join('  ')
       for (const e of NATIONALITY_TABLE) {
-        if (e.code === d.nationality) continue
+        if (e.code === natCode) continue
         for (const dm of e.demonyms) {
           const fd = fold(dm)
           if (mineSet.has(fd) || !clubless.includes(' ' + fd + ' ')) continue
           // "Austrian league", "Dutch football" name a competition, not the player; the player is "a Dutch striker"
           const after = clubless.split(' ' + fd + ' ')[1]?.trim().split(' ')[0] ?? ''
           if (!PLAYER_NOUNS.has(after)) continue
-          if (['german', 'irish', 'british', 'dutch', 'soviet', 'yugoslav', 'czech', 'serbian', 'korean'].includes(fd)) { if (['GER', 'FRG', 'GDR', 'NIR', 'IRL', 'ENG', 'SCO', 'WAL', 'NED', 'URS', 'RUS', 'UKR', 'YUG', 'SRB', 'CRO', 'BIH', 'MNE', 'MKD', 'SLO', 'CZE', 'SVK', 'TCH', 'KOR', 'PRK'].includes(d.nationality)) continue }
+          if (['german', 'irish', 'british', 'dutch', 'soviet', 'yugoslav', 'czech', 'serbian', 'korean'].includes(fd)) { if (['GER', 'FRG', 'GDR', 'NIR', 'IRL', 'ENG', 'SCO', 'WAL', 'NED', 'URS', 'RUS', 'UKR', 'YUG', 'SRB', 'CRO', 'BIH', 'MNE', 'MKD', 'SLO', 'CZE', 'SVK', 'TCH', 'KOR', 'PRK'].includes(natCode)) continue }
           findings.push({ id, field, kind: 'nationality', words: dm, contradicts: `nationality ${d.nationality}` })
         }
       }

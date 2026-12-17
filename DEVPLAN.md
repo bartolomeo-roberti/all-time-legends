@@ -386,3 +386,12 @@ The `playingStyle` and `careerSummary` texts of the 10,169 players are checked a
 - [x] Read the rewrites, apply, audit again (before/after), build, validate, commit, push, release; send the counts to the football session
 
 Result, release v0.5.41: audit before 4,330 findings in 3,525 texts of 3,225 players (club 3,190, era 908, nationality 182, line 50); 3,391 texts of 3,105 players rewritten from the record (Haiku, machine check: length, one sentence, years of the record, no unsupported claim words, the audit's rules, then read in samples); after: 163 findings in 134 texts of 132 players, the texts the check refused three times and that keep their old wording (club 131, era 26, nationality 6).
+
+## ✅ M-PROSE-2
+
+The 134 texts the rewrite refused three times (163 audit findings left after M-PROSE-1) are looked at one by one: where the audit is right the text is rewritten with Haiku given the audit's reason; where the record is wrong or the audit mistakes a legitimate mention, the text is kept or the record corrected.
+
+- [x] Read the 134 cases with their findings; classify (text wrong, audit wrong, record incomplete)
+- [x] Rewrite the wrong ones with Haiku, the reason in the prompt; apply, audit, build, validate, commit, push, release
+
+Result, release v0.5.42: of the 134 texts, 14 were false alarms of the audit and the check (a year inside a club's name such as 1860 München or Lyn 1896, the player's own surname read as a club, the ISO code NGA read as another country, years of the youth rows of his own record, a Roman numeral read as a sentence end); with those fixed, 120 texts of 118 players were rewritten by Haiku and pass. Audit now: 0 findings in 0 texts.

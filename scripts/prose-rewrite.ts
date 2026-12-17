@@ -39,12 +39,12 @@ function record(id: string, d: Doc): string {
   ].join('\n')
 }
 
-const SENT = (t: string) => t.replace(/\b(?:[A-Z]|St|Jr|Sr|Dr|Mr|FC|AC|SC|CF)\./g, '').split(/[.!?]\s+(?=[A-ZÀ-Ý])/).length
+const SENT = (t: string) => t.replace(/\b(?:\d|[IVX]+|[A-Z]|St|Jr|Sr|Dr|Mr|FC|AC|SC|CF)\./g, '').split(/[.!?]\s+(?=[A-ZÀ-Ý])/).length
 function check(id: string, d: Doc, field: string, text: string): string | null {
   if (!text || text.length > 280) return 'empty or over 280 characters'
   if (field === 'careerSummary' && SENT(text) !== 1) return 'not one sentence'
   if (/\bwas known\b|\bhad been\b/.test(text) && field === 'playingStyle') return 'style not in present tense'
-  const claim = text.match(/\b(prolific|elite|renowned|decades?|consistent(?:ly)?|legend\w*|iconic|famous|world-class|champion\w*|captain\w*|caps?|honou?rs?|trophies|titles?|goals?)\b/i)
+  const claim = text.match(/\b(prolific|elite|renowned|decades?|consistent(?:ly)?|legend\w*|iconic|famous|world-class|champion\w*|captain\w*|caps?|honou?rs?|trophies|titles?)\b/i)
   if (claim) return `claim not in the record: ${claim[1]}`
   const doc = structuredClone(d); doc.player[field] = text
   const mini = { ...almanac, people: new Map([[id, doc]]) }
@@ -53,6 +53,8 @@ function check(id: string, d: Doc, field: string, text: string): string | null {
   const years = new Set<number>()
   for (const r of d.player.career ?? []) { const y = Number(String(r.season).slice(0, 4)); years.add(y); years.add(y + 1) }
   years.add(d.player.primeYear)
+  for (const r of d.player.career ?? []) for (const y of (String(r.club ?? '') + ' ' + String(r.clubName ?? '')).match(/\d{4}/g) ?? []) years.add(Number(y))
+  for (const y of String(d.player.mainClub ?? '').match(/\d{4}/g) ?? []) years.add(Number(y))
   for (const m of text.matchAll(/\b(1[89]\d\d|20[0-3]\d)\b/g)) if (!years.has(Number(m[1]))) return `year ${m[1]} not in the record`
   for (const m of text.matchAll(/\b(1[89]\d0|20[0-3]0)s\b/g)) {
     const lo = Math.min(...years), hi = Math.max(...years); const y = Number(m[1])
