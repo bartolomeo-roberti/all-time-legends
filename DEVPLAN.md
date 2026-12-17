@@ -395,3 +395,12 @@ The 134 texts the rewrite refused three times (163 audit findings left after M-P
 - [x] Rewrite the wrong ones with Haiku, the reason in the prompt; apply, audit, build, validate, commit, push, release
 
 Result, release v0.5.42: of the 134 texts, 14 were false alarms of the audit and the check (a year inside a club's name such as 1860 München or Lyn 1896, the player's own surname read as a club, the ISO code NGA read as another country, years of the youth rows of his own record, a Roman numeral read as a sentence end); with those fixed, 120 texts of 118 players were rewritten by Haiku and pass. Audit now: 0 findings in 0 texts.
+
+## 🔄 M-COACH-14
+
+The great coaches are checked against the almanac: everyone who won one of the five big leagues (England, Spain, Italy, Germany, France), played a final of the European Cup/Champions League, the UEFA Cup/Europa League, the Cup Winners' Cup or the Copa Libertadores, won three or more national titles anywhere, or won a World Cup, European Championship or Copa América. A list of iconic coaches outside these thresholds (Zeman, Cuper, Carlos Bianchi and the like) is proposed one by one with a reason and decided by the user. Missing coaches are added from Wikidata with `add-coach.ts`; formations are never deduced from other coaches.
+
+- [~] Eligibility list from Wikidata (winner and finalist of each competition season, coach of the club in that season), staged in `scripts/out/open/`
+- [ ] Compare with the almanac by name and birth year: who is missing, who is present with a stature too low for the titles
+- [ ] Propose the iconic coaches outside the thresholds with one line of reason each; user decides
+- [ ] Add the missing, raise the statures, build, validate, commit, push, release; send the counts
