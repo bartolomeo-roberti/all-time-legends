@@ -376,3 +376,11 @@ The coaches at the extremes (mentality 5 and 1) are read again against the whole
 - [x] `scripts/coach-mentality-review.ts review --levels 1,5`, then apply the moves, build, validate, commit, push, release
 
 Result, release v0.5.40: 41 coaches at 5 or 1 read against the whole page; 7 proposed, 3 moved from 5 to 4 (Bearzot, Prandelli, Scala), where the sentence is about his teams; the 8 at level 1 all stay. Levels now: 1: 8, 2: 23, 3: 21, 4: 68, 5: 30.
+
+## 🔄 M-PROSE-1
+
+The `playingStyle` and `careerSummary` texts of the 10,169 players are checked against each player's own record (Football Reborn found texts that describe another person: a club the player never played for, an era before his first season, a wrong nationality, a wrong line). Flagged texts are rewritten from the player's own record only and read before they are written.
+
+- [~] `scripts/prose-audit.ts`: read-only audit (clubs, era, nationality, line) over the almanac, findings to `scripts/out/open/prose-findings.jsonl`
+- [ ] `scripts/prose-rewrite.ts`: prompt from the player's record only, machine check (≤280 characters, present tense for style, one sentence for the career, only years of the record, the audit's rules), staging file
+- [ ] Read the rewrites, apply, audit again (before/after), build, validate, commit, push, release; send the counts to the football session
