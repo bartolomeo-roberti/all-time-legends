@@ -431,3 +431,12 @@ Diego Forlán is a centre-forward in the almanac (CFW) with right and left wing 
 - [x] Edit `diego-forlan-1979` positions and `playingStyle`; build, validate, commit, push, release
 
 Result, release v0.5.46: RFW and LFW at level 3, RAM and LAM removed, text reads "a striker above all".
+
+## ⏸ M-PROSE-3
+
+The football session's reading of its own rewritten texts added three rules the almanac's check lacks: the last club a career text names must be the club of the last career row; a return to a club ("returned", "rejoined", "back at") needs an earlier spell there; a prime spell (mainClub) at a club he left and came back to must say so. The three rules go into `scripts/prose-audit.ts`, the failing texts are counted and rewritten with Haiku from the record, then audited again.
+
+- [x] Add the three rules to the audit, run it, count the findings by rule
+
+Result: the three rules are in `scripts/prose-audit.ts` (kinds `last`, `return`, `prime`). First run: 5,367 findings in 4,609 texts (last 2,916, prime 2,423, return 28). A sample shows both big rules too loose: `prime` flags texts that already give split ranges ("2010-2014 and 2014-2018"), `last` flags careers whose later rows the text legitimately summarises. Only `return` (28) is precise enough to rewrite from. The rules need tightening before a rewrite.
+- [ ] Tighten `last` and `prime`, then rewrite the failing texts (Haiku, record only, machine check including the three rules), apply, audit, build, validate, commit, push, release; send the counts to the football session
