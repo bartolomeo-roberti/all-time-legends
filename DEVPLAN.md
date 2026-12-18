@@ -414,3 +414,12 @@ The user doubts Kevin-Prince Boateng can play right-back (Football Reborn shows 
 - [x] Remove RDF from `kevin-prince-boateng-1987`; build, validate, commit, push, release
 
 Result, release v0.5.44: RDF removed; his alternatives are RMF, RAM and CMF at level 3.
+
+## ✅ M-COACH-15
+
+The user asked to include every iconic coach proposed after M-COACH-14 (16 not in the almanac, 11 in it as players without a coach block) and to have a sub-agent judge the coaches without a career history (those in the almanac whose spells carry no years, and the 29 held back for lack of any club), keeping those that deserve a place and suppressing the others.
+
+- [x] Add the 27 proposed coaches with `scripts/add-coaches.ts`; build, validate, commit, push, release
+- [x] Sub-agent verdicts on the coaches without history (read-only); apply: keep or add with the verified spells, suppress the rest; commit, push, release
+
+Result, release v0.5.45: 27 proposed coaches added (stature 118 to 175: Fernando Santos 175; Roberto Martínez, Eddie Howe, Maslov, Cesare Maldini, Domenech 156; the rest 118 or 137). The sub-agent read the English Wikipedia page of each of the 39 coaches without history: 27 of the 29 held back are added with the spells and years the pages state (Weisz, Jozić, Mujica, Maschio, Ferreiro, Espinosa, Celso Roth and the others); Dalnoki (no honour found) and Biscay (assistant, interim in one final) are not added; of the 10 already in, 7 are kept and get their verified spells (Oßwald, Real, Petrů, Neill, Grant, Fernandez, Cantatore) and 3 are removed (Barinaga, Patricio Hernández, Peruchetti: no honour as a manager). 863 coaches now.

@@ -9,7 +9,7 @@ import { enwikiTitle, entities, pageName } from './lib/wikidata.ts'
 import { pageUrl } from './lib/wikipedia.ts'
 
 const { flags, rest } = args()
-const rows: { qid: string; stature: number; nationality?: string }[] = JSON.parse(fs.readFileSync(rest[0] ?? '', 'utf8'))
+const rows: { qid: string; stature: number; nationality?: string; born?: number; spells?: { team: string; from?: number; to?: number | null }[] }[] = JSON.parse(fs.readFileSync(rest[0] ?? '', 'utf8'))
 const almanac = readAlmanac(); const { codeOf } = countries()
 const holders = new Map([...almanac.people].map(([id, d]) => [qidOf(d), id] as const))
 const all = await entities(rows.map((r) => r.qid), 'claims|labels|sitelinks', 'people')
@@ -69,18 +69,26 @@ for (const r of rows) {
       }
     }
   }
+  // Spells checked by hand against a page (given in the row) replace the ones read from Wikidata and the infobox; a team named like a club or a country of the almanac becomes its id.
+  if (r.spells?.length) {
+    const fold = (x: string) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim()
+    const byName = new Map<string, string>(); for (const [id, d] of almanac.clubs) { for (const n of [d.name, d.fullName]) if (typeof n === 'string') byName.set(fold(n), id) }
+    spells = r.spells.map((x) => { const k = fold(x.team); const team = byName.get(k) ?? codeOf.get(k.replace(/ national (football )?team$/, ''))
+      return { ...(team ? { team } : { teamName: x.team }), ...(x.from ? { from: x.from } : {}), ...(x.to ? { to: x.to } : {}) } })
+  }
   // A year the almanac cannot hold (after 2026) or an end before the start is a typo of the page: the row loses that year.
   spells = spells.filter((x: Doc) => !(x.from > 2026)).map((x: Doc) => { const { to, ...rest } = x; return to && to <= 2026 && (!x.from || to >= x.from) ? x : rest })
   const minSpells = Number(flags.get('min-spells') ?? 0)
   if (spells.length < minSpells) { skipped.push(`${r.qid}: ${e.labels?.en?.value ?? ''} has ${spells.length} spells, held back`); continue }
   if (held) {
     const doc = almanac.people.get(held)!
+    if (doc.coach && flags.has('replace-spells')) { changes.push({ kind: 'person', id: held, doc: { ...doc, coach: { ...doc.coach, spells } } }); console.log(`~spells ${held}: ${spells.length}`); continue }
     if (doc.coach) { skipped.push(`${r.qid}: ${held} is already a coach`); continue }
     changes.push({ kind: 'person', id: held, doc: { ...doc, coach: { stature: r.stature, spells } } })
     console.log(`+coach block ${held} stature ${r.stature}, ${spells.length} spells`); continue
   }
   const title = enwikiTitle(e); const known = (title ? pageName(title) : e.labels?.en?.value)
-  const born = yearFromTime(e.claims?.P569?.[0]?.mainsnak?.datavalue?.value?.time)
+  const born = r.born ?? yearFromTime(e.claims?.P569?.[0]?.mainsnak?.datavalue?.value?.time)
   const nationality = r.nationality ?? mainIds(e, 'P27').map((q) => codeOf.get(labelOf(q).toLowerCase())).find(Boolean)
   if (!known || !born || !nationality) { skipped.push(`${r.qid}: ${known ?? 'no name'} missing ${!born ? 'birth year ' : ''}${!nationality ? 'citizenship of the format' : ''}`); continue }
   const id = newId(known, born, (x) => almanac.people.has(x) || changes.some((c) => c.id === x))
