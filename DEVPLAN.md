@@ -423,3 +423,11 @@ The user asked to include every iconic coach proposed after M-COACH-14 (16 not i
 - [x] Sub-agent verdicts on the coaches without history (read-only); apply: keep or add with the verified spells, suppress the rest; commit, push, release
 
 Result, release v0.5.45: 27 proposed coaches added (stature 118 to 175: Fernando Santos 175; Roberto Martínez, Eddie Howe, Maslov, Cesare Maldini, Domenech 156; the rest 118 or 137). The sub-agent read the English Wikipedia page of each of the 39 coaches without history: 27 of the 29 held back are added with the spells and years the pages state (Weisz, Jozić, Mujica, Maschio, Ferreiro, Espinosa, Celso Roth and the others); Dalnoki (no honour found) and Biscay (assistant, interim in one final) are not added; of the 10 already in, 7 are kept and get their verified spells (Oßwald, Real, Petrů, Neill, Grant, Fernandez, Cantatore) and 3 are removed (Barinaga, Patricio Hernández, Peruchetti: no honour as a manager). 863 coaches now.
+
+## ✅ M-POS-2
+
+Diego Forlán is a centre-forward in the almanac (CFW) with right and left wing forward at levels 1 and 2 and both attacking-midfield flanks at level 2; the sources describe a striker and second striker. The wide positions drop to level 3 (competent) for the two wing-forward slots and the two attacking-midfield flank slots are removed; the text no longer calls him a winger.
+
+- [x] Edit `diego-forlan-1979` positions and `playingStyle`; build, validate, commit, push, release
+
+Result, release v0.5.46: RFW and LFW at level 3, RAM and LAM removed, text reads "a striker above all".
