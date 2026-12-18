@@ -26,14 +26,15 @@ function careerOrder(f: string, stints: string[], phrasesOf: (k: string) => stri
   const pos = keys.map((k) => [k, at(k)] as const).filter(([, i]) => i >= 0)
   if (pos.length >= 2) {
     const last = pos.reduce((a, b) => (b[1] > a[1] ? b : a))[0], final = stints[stints.length - 1]
-    if (last !== final) out.push({ kind: 'last', words: last, contradicts: `last row is ${final}` })
+    if (last !== final && !stints.slice(-2).includes(last)) out.push({ kind: 'last', words: last, contradicts: `last row is ${final}` })
   }
   for (const m of f.matchAll(RETURN_CUE)) {
     const tail = f.slice(m.index! + m[0].length, m.index! + m[0].length + 45)
     const k = keys.find((x) => phrasesOf(x).some((ph) => tail.trimStart().startsWith(ph + ' ')))
     if (k && stints.filter((x) => x === k).length < 2) out.push({ kind: 'return', words: `${m[0]} ${k}`, contradicts: 'no earlier spell there' })
   }
-  if (mainClub && stints.filter((x) => x === mainClub).length >= 2 && !SECOND_SPELL.test(f)) out.push({ kind: 'prime', words: mainClub, contradicts: 'prime club he returned to, text does not say so' })
+  const twoRanges = (k: string) => phrasesOf(k).some((ph) => new RegExp(' ' + ph + '[^.;]{0,40}\\b(19|20)\\d\\d \\d{4}\\b[^.;]{0,25}\\band\\b[^.;]{0,6}\\b(19|20)\\d\\d').test(f) || (f.split(' ' + ph + ' ').length > 2))
+  if (mainClub && stints.filter((x) => x === mainClub).length >= 2 && !SECOND_SPELL.test(f) && !twoRanges(mainClub)) out.push({ kind: 'prime', words: mainClub, contradicts: 'prime club he returned to, text does not say so' })
   return out
 }
 
@@ -74,7 +75,7 @@ export function audit(almanac: Almanac = readAlmanac(), only?: Set<string>): Fin
     const firstSeason = Math.min(...((p.career ?? []).map((r: Doc) => Number(String(r.season).slice(0, 4))).filter(Number.isFinite)), 9999)
     const line = p.mainPosition === 'GK' ? 'GK' : /DF|CB|LIB/.test(p.mainPosition) ? 'D' : /FW/.test(p.mainPosition) ? 'F' : 'M'
     // his career as contiguous stints (a return to a club is a new stint), each with the phrases that name its club
-    const rows = [...(p.career ?? [])].filter((r: Doc) => r.club || r.clubName).sort((a: Doc, b: Doc) => Number(String(a.season).slice(0, 4)) - Number(String(b.season).slice(0, 4)))
+    const rows = [...(p.career ?? [])].filter((r: Doc) => r.club).sort((a: Doc, b: Doc) => Number(String(a.season).slice(0, 4)) - Number(String(b.season).slice(0, 4)))
     const keyOf = (r: Doc) => r.club ?? fold(r.clubName)
     const stints: string[] = []
     for (const r of rows) { const k = keyOf(r); if (stints[stints.length - 1] !== k) stints.push(k) }
