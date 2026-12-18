@@ -406,3 +406,11 @@ The great coaches are checked against the almanac: everyone who won one of the f
 - [x] `scripts/add-coaches.ts`: new people and coach blocks for existing people, spells from Wikidata or the Wikipedia infobox, a year after 2026 dropped; build, validate, commit, push, release
 
 Result, release v0.5.43: 67 coaches added (51 new people, 16 coach blocks on people already in the almanac as players), 812 coaches now; every winner of a big league, the European Cup or Champions League, a World Cup or a European Championship that the lists name was already in. Stature on the grid by the evidence: 156 for a UEFA Cup, Cup Winners' Cup or Libertadores winner, 137 for a big-league title, 118 for a finalist or a Scottish or Iranian multiple champion; Zeman 156. Held back for lack of any club row in Wikidata and the infobox (29): Weisz, Encinas, Ross, Vincent, Jozić, Mujica, Rajkov, Toppmöller, Riera, Kohn, Cahuzac, Rausch, Fernandez, Koch, Dalnoki, Tippenhauer, Meyer, Morais, Meeuws, González, Maschio, Ferreiro, Yustrich, Espinosa, Fleitas, Prieto, Batista, Roth, Biscay. Not in the almanac as coaches and awaiting the user's decision: Rangnick, Roberto Martínez, Fernando Santos, Eddie Howe, Marco Silva, Lagerbäck, Egil Olsen, Brückner, Giampaolo, Delneri, Galeone, Guidolin, Delio Rossi, Ventura, Čačić, Maslov; in the almanac as players without a coach block: Cesare Maldini, Stepanović, Di Francesco, Crespo, Osorio, Jol, Quique Sánchez Flores, Domenech, Atkinson, Bilić, Montella. Gaps of the sources: the list pages for the European Championship and the Copa América do not name every winning coach, and 28 final pages (mostly Libertadores 2019-2026) give no manager, so a finalist can still be missing.
+
+## ✅ M-POS-1
+
+The user doubts Kevin-Prince Boateng can play right-back (Football Reborn shows it as accomplished). His record has RDF at level 2, the only attacking midfielder with a full-back slot above level 3; the English Wikipedia profile lists midfield, second striker, false nine and winger, no full-back.
+
+- [x] Remove RDF from `kevin-prince-boateng-1987`; build, validate, commit, push, release
+
+Result, release v0.5.44: RDF removed; his alternatives are RMF, RAM and CMF at level 3.
