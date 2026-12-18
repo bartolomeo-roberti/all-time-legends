@@ -40,12 +40,13 @@ function record(id: string, d: Doc): string {
 }
 
 const SENT = (t: string) => t.replace(/\b(?:\d|[IVX]+|[A-Z]|St|Jr|Sr|Dr|Mr|FC|AC|SC|CF)\./g, '').split(/[.!?]\s+(?=[A-ZÀ-Ý])/).length
-function check(id: string, d: Doc, field: string, text: string): string | null {
-  if (!text || text.length > 280) return 'empty or over 280 characters'
-  if (field === 'careerSummary' && SENT(text) !== 1) return 'not one sentence'
+function check(id: string, d: Doc, field: string, text: string, minimal = false): string | null {
+  if (!text || text.length > (minimal ? Math.max(280, String(d.player[field]).length + 40) : 280)) return 'empty or over the length'
+  if (field === 'careerSummary' && !minimal && SENT(text) !== 1) return 'not one sentence'
+  if (minimal && text === d.player[field]) return 'unchanged'
   if (/\bwas known\b|\bhad been\b/.test(text) && field === 'playingStyle') return 'style not in present tense'
   const claim = text.match(/\b(prolific|elite|renowned|decades?|consistent(?:ly)?|legend\w*|iconic|famous|world-class|champion\w*|captain\w*|caps?|honou?rs?|trophies|titles?)\b/i)
-  if (claim) return `claim not in the record: ${claim[1]}`
+  if (claim && !(minimal && String(d.player[field]).toLowerCase().includes(claim[1].toLowerCase()))) return `claim not in the record: ${claim[1]}`
   const doc = structuredClone(d); doc.player[field] = text
   const mini = { ...almanac, people: new Map([[id, doc]]) }
   const bad = audit(mini, new Set([id])).filter((f) => f.field === field)
@@ -70,6 +71,8 @@ async function propose(): Promise<void> {
   const keep = flags.get('keep') ? readJsonl(String(flags.get('keep'))).filter((r) => r.text && r.field === 'playingStyle') : []
   for (const r of keep) { done.add(`${r.id}|${r.field}`); appendJsonl(out, r) }
   const todo = new Map<string, Set<string>>()
+  const why = new Map<string, string[]>()
+  for (const f of readJsonl(fin)) { why.set(f.id + '|' + f.field, [...(why.get(f.id + '|' + f.field) ?? []), `${f.kind}: ${f.words} (${f.contradicts})`]) }
   for (const f of readJsonl(fin)) { if (!todo.has(f.id)) todo.set(f.id, new Set()); todo.get(f.id)!.add(f.field) }
   let jobs = [...todo].flatMap(([id, fields]) => [...fields].map((field) => ({ id, field }))).filter((j) => !done.has(`${j.id}|${j.field}`))
   if (Number(flags.get('limit'))) jobs = jobs.slice(0, Number(flags.get('limit')))
@@ -80,7 +83,10 @@ async function propose(): Promise<void> {
     for (;;) {
       const j = jobs[i++]; if (!j) return
       const d = almanac.people.get(j.id)!
-      const ask = j.field === 'playingStyle'
+      const minimal = flags.has('minimal')
+      const ask = minimal
+        ? `The current ${j.field} is: "${d.player[j.field]}"\nThe record contradicts it here: ${(why.get(j.id + '|' + j.field) ?? []).join('; ')}.\nReturn the same text with ONLY the faulty part corrected so that it agrees with the record: keep every other word, the tense and the length. Do not add clubs, years or claims that the record does not show; if a return to a club is wrong, say what the record shows instead or drop that clause.`
+        : j.field === 'playingStyle'
         ? 'Write the playingStyle: one sentence of at most 240 characters, in the present tense, saying how this player plays (role and the traits his strongest attributes show). Name no club, no year, no country other than his own nationality.'
         : 'Write the careerSummary: exactly one sentence of at most 240 characters, past tense, on his career arc. Name at most three clubs, only from the list; years only from the list.'
       let reason = ''
@@ -88,7 +94,7 @@ async function propose(): Promise<void> {
         const prompt = `${ask}\nUse ONLY the record below. Add nothing you do not read there: no honours, no number of years, no caps, no vague time spans such as "over a decade".${reason ? `\nYour last answer was refused: ${reason}.` : ''}\n\n${record(j.id, d)}\n\nReturn JSON: {"text":"..."}. No markdown.`
         const a = await askObject(prompt, { model: MODEL, temperature: 0.3, maxTokens: 300 })
         const text = String(a?.text ?? '').trim()
-        const bad = a ? check(j.id, d, j.field, text) : 'no answer'
+        const bad = a ? check(j.id, d, j.field, text, minimal) : 'no answer'
         if (!bad) { appendJsonl(out, { id: j.id, field: j.field, before: d.player[j.field], text }); ok++; break }
         reason = bad
         if (attempt === 2) { appendJsonl(out, { id: j.id, field: j.field, before: d.player[j.field], text: null, refused: bad }); fail++ }

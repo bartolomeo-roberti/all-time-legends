@@ -442,3 +442,12 @@ Result: the three rules are in `scripts/prose-audit.ts` (kinds `last`, `return`,
 - [x] Tighten `last` and `prime`, then rewrite the failing texts (Haiku, record only, machine check including the three rules), apply, audit, build, validate, commit, push, release; send the counts to the football session
 
 Result: after tightening (reserve-team rows ignored, two ranges for one club accepted, `last` only when the club is absent from the last two stints) the audit finds 3,816 in 3,386 texts (prime 1,998, last 1,790, return 28). A pilot of 30 texts with Haiku: 10 passed the machine check. The 28 `return` texts: 15 passed, and reading them showed the passing ones drop clubs or invent summaries (Hoddle loses his second Tottenham spell, Miura reduced to five Japanese clubs, Djalminha loses the return to Flamengo). No rewrite was applied. The three rules stay in the audit as a measurement; fixing those texts needs a better source than a one-shot rewrite from the record. No release.
+
+## ✅ M-PROSE-4
+
+Fix the career texts whose return to a club the career does not confirm, then measure on a sample of the other flagged texts (last club, prime spell) whether touching them is worth it.
+
+- [x] `return` rule excludes "left-back at" and the like (28 findings fell to 15); `scripts/prose-rewrite.ts propose --minimal` added (current text plus the contradiction, change only that); the one-shot Haiku edits were refused or wrong on 19 of 28, so the 13 real cases were corrected by hand from each record and checked with the audit; Piqué and Saliba are right (their early rows are missing from the record), left as they are
+- [x] Read 16 flagged texts of the other two rules: `prime` (1,998) is mostly noise, the texts are correct; `last` (1,790) is real in about four in ten, and those texts are wrong in broader ways (Toda "emerged at Urawa", Lobos and Loayza with wrong years, Coulibaly and Ninis with shifted spells) that no single rule catches. Not applied: they need the career summaries regenerated from the stints, which is its own piece of work
+
+Result, release v0.5.47: 13 career texts corrected (Banega, Djalminha, Grosso, Hoddle, Jahanbakhsh, Kalas, Kaminski, Miura, Pizarro, Salcedo, Sissoko, Sotil, Vrsaljko).
