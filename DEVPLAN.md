@@ -451,3 +451,12 @@ Fix the career texts whose return to a club the career does not confirm, then me
 - [x] Read 16 flagged texts of the other two rules: `prime` (1,998) is mostly noise, the texts are correct; `last` (1,790) is real in about four in ten, and those texts are wrong in broader ways (Toda "emerged at Urawa", Lobos and Loayza with wrong years, Coulibaly and Ninis with shifted spells) that no single rule catches. Not applied: they need the career summaries regenerated from the stints, which is its own piece of work
 
 Result, release v0.5.47: 13 career texts corrected (Banega, Djalminha, Grosso, Hoddle, Jahanbakhsh, Kalas, Kaminski, Miura, Pizarro, Salcedo, Sissoko, Sotil, Vrsaljko).
+
+## ✅ M-PROSE-5
+
+The 1,790 career texts the `last` rule flags are wrong in broader ways than one rule catches (a club the career never shows, wrong or shifted years, the order of the spells). Regenerate them with the new DeepSeek Flash model straight from OpenRouter, giving it the player's full record as the only source and precise instructions, check each answer by machine against the record, read a sample, apply what passes.
+
+- [x] Pick the model id from OpenRouter's list; write `scripts/prose-career.ts` (record with every stint and years, strict instructions, machine check: clubs and years only from the record, spells in order, last club named is the last row's club, one sentence); pilot on 40 texts and read them
+- [x] Full run on the flagged texts, apply the ones that pass, audit again, build, validate, commit, push, release; list what the check refused
+
+Result, release v0.5.48: model `deepseek/deepseek-v4.1-flash-1214` straight on OpenRouter (the newest DeepSeek Flash listed), source only the player's record (stints with seasons, apps and goals, main club, prime year, final club, nationality, position); honours banned from the text after the pilot showed it inventing them. Machine check on every answer: clubs only from the list and spelled as listed, chronological order, at most five clubs, ends on the final club, years and numbers only from the record, a repeated club only with a return, no quality adjectives; 3 attempts each. 1,654 of 1,787 texts regenerated and applied; 133 stayed as they were (careers with several returns, which the check refused three times). Audit afterwards: `last` findings 1,787 to 360. Script: `scripts/prose-career.ts` (`propose`, `recheck`, `apply`).
