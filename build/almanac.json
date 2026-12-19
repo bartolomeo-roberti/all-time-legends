@@ -1,6 +1,6 @@
 {
   "formatVersion": "1.1",
-  "fingerprint": "sha256:cbe26c34a1f791a13a2f1cb871d7760eba13eced10865d9a015209362d5c24fe",
+  "fingerprint": "sha256:ec1f12a99d0b9233974b5a8400a26e5946d584cac67a3d004af8238ed23d50b3",
   "manifest": {
     "formatVersion": "1.1",
     "kind": "almanac",
@@ -90503,7 +90503,7 @@
         "skinTone": "light"
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "CFW", "level": 3 },
@@ -120674,10 +120674,10 @@
       },
       "player": {
         "role": "forward",
-        "mainPosition": "CAM",
+        "mainPosition": "CFW",
         "otherPositions": [
-          { "position": "CFW", "level": 3 },
-          { "position": "RAM", "level": 3 }
+          { "position": "RAM", "level": 3 },
+          { "position": "CAM", "level": 4 }
         ],
         "foot": "left",
         "stature": 194,
@@ -120685,52 +120685,52 @@
         "mainClub": "fc-utrecht-1970",
         "attributes": {
           "technical": {
-            "ballControl": 194,
+            "ballControl": 175,
             "dribbling": 194,
             "finishing": 175,
-            "longShots": 175,
-            "shortPassing": 175,
-            "longPassing": 156,
-            "crossing": 156,
-            "heading": 118,
-            "tackling": 80,
-            "sliding": 61
+            "longShots": 156,
+            "shortPassing": 156,
+            "longPassing": 137,
+            "crossing": 137,
+            "heading": 156,
+            "tackling": 99,
+            "sliding": 80
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
-            "agility": 194,
+            "pace": 175,
+            "acceleration": 175,
+            "agility": 175,
             "balance": 175,
-            "strength": 137,
+            "strength": 156,
             "stamina": 156,
             "elevation": 137,
-            "reactions": 175,
-            "flexibility": 156,
+            "reactions": 156,
+            "flexibility": 137,
             "robustness": 137
           },
           "mental": {
             "composure": 156,
             "workRate": 175,
             "leadership": 118,
-            "flair": 194,
+            "flair": 156,
             "determination": 156,
             "aggression": 137,
             "bravery": 137,
-            "stability": 156,
-            "concentration": 156,
-            "thinkingSpeed": 175
+            "stability": 137,
+            "concentration": 137,
+            "thinkingSpeed": 156
           },
           "tactical": {
-            "positioning": 175,
-            "marking": 80,
+            "positioning": 156,
+            "marking": 99,
             "offTheBall": 175,
-            "anticipation": 175,
-            "vision": 156,
+            "anticipation": 156,
+            "vision": 137,
             "decisions": 156,
             "communication": 118,
-            "gameReading": 156,
+            "gameReading": 137,
             "tacticalDiscipline": 137,
-            "gameManagement": 137
+            "gameManagement": 118
           },
           "goalkeeping": {
             "reflexes": 42,
@@ -120745,16 +120745,16 @@
             "penaltySaving": 7
           },
           "intangibles": {
-            "naturalFitness": 175,
-            "professionalism": 156,
-            "versatility": 156,
-            "adaptability": 156,
+            "naturalFitness": 156,
+            "professionalism": 137,
+            "versatility": 137,
+            "adaptability": 137,
             "injuryResistance": 137,
-            "sportsmanship": 156,
-            "roleLearning": 156,
-            "consistency": 156,
-            "ambition": 156,
-            "bigGameTemperament": 156
+            "sportsmanship": 137,
+            "roleLearning": 137,
+            "consistency": 137,
+            "ambition": 137,
+            "bigGameTemperament": 137
           }
         },
         "playingStyle": "2010s CFW known for technical versatility and link-up play in false-nine roles.",
@@ -246532,7 +246532,7 @@
       "nationality": "PER",
       "appearance": { "height": 172, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "CFW", "level": 3 },
@@ -246616,8 +246616,8 @@
             "bigGameTemperament": 137
           }
         },
-        "playingStyle": "Center forward known for his speed and ability to create chances; a dynamic attacker for Peru in the late 2010s.",
-        "careerSummary": "Cedrón played as a forward for Universidad César Vallejo, Alianza Lima, and Juan Aurich between 2011 and 2018, establishing himself as a creative midfielder during his prime year in 2018, back to Universidad César Vallejo and now at Asociación Deportiva Tarma.",
+        "playingStyle": "Attacking midfielder known for his speed and ability to create chances; a dynamic attacker for Peru in the late 2010s.",
+        "careerSummary": "Cedrón played as a winger for Universidad César Vallejo, Alianza Lima, and Juan Aurich between 2011 and 2018, establishing himself as a creative attacking midfielder during his prime year in 2018, back to Universidad César Vallejo and now at Asociación Deportiva Tarma.",
         "career": [
           { "season": "2011", "club": "universidad-cesar-vallejo-1996", "apps": 7, "goals": 0 },
           { "season": "2012", "club": "universidad-cesar-vallejo-1996", "apps": 31, "goals": 7 },
@@ -254414,12 +254414,12 @@
       },
       "player": {
         "role": "forward",
-        "mainPosition": "CAM",
+        "mainPosition": "CFW",
         "otherPositions": [
-          { "position": "CFW", "level": 3 },
           { "position": "RAM", "level": 3 },
           { "position": "LAM", "level": 3 },
-          { "position": "RFW", "level": 2 }
+          { "position": "RFW", "level": 2 },
+          { "position": "CAM", "level": 4 }
         ],
         "foot": "left",
         "stature": 213,
@@ -254428,19 +254428,19 @@
         "attributes": {
           "technical": {
             "ballControl": 213,
-            "dribbling": 194,
-            "finishing": 175,
+            "dribbling": 213,
+            "finishing": 194,
             "longShots": 175,
             "shortPassing": 194,
             "longPassing": 175,
-            "crossing": 175,
+            "crossing": 156,
             "heading": 175,
-            "tackling": 156,
-            "sliding": 137
+            "tackling": 118,
+            "sliding": 99
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 194,
+            "acceleration": 194,
             "agility": 194,
             "balance": 194,
             "strength": 175,
@@ -254451,26 +254451,26 @@
             "robustness": 175
           },
           "mental": {
-            "composure": 175,
+            "composure": 194,
             "workRate": 194,
-            "leadership": 156,
+            "leadership": 137,
             "flair": 194,
-            "determination": 194,
+            "determination": 175,
             "aggression": 156,
-            "bravery": 175,
-            "stability": 156,
+            "bravery": 156,
+            "stability": 175,
             "concentration": 175,
             "thinkingSpeed": 194
           },
           "tactical": {
             "positioning": 194,
-            "marking": 156,
+            "marking": 118,
             "offTheBall": 194,
             "anticipation": 194,
-            "vision": 194,
+            "vision": 175,
             "decisions": 194,
             "communication": 156,
-            "gameReading": 194,
+            "gameReading": 175,
             "tacticalDiscipline": 175,
             "gameManagement": 156
           },
@@ -254488,18 +254488,18 @@
           },
           "intangibles": {
             "naturalFitness": 175,
-            "professionalism": 194,
-            "versatility": 194,
+            "professionalism": 175,
+            "versatility": 175,
             "adaptability": 175,
             "injuryResistance": 175,
-            "sportsmanship": 194,
-            "roleLearning": 194,
+            "sportsmanship": 175,
+            "roleLearning": 175,
             "consistency": 175,
-            "ambition": 194,
+            "ambition": 175,
             "bigGameTemperament": 175
           }
         },
-        "playingStyle": "Tall, elegant attacking midfielder with excellent touch and vision. Combines physical presence with creative flair, capable of playing as a false nine or behind the striker.",
+        "playingStyle": "Tall, elegant forward who also plays as an attacking midfielder, with excellent touch and vision. Combines physical presence with creative flair, capable of playing as a false nine or behind the striker.",
         "careerSummary": "Club Brugge (2019-22), AC Milan (2022-24), Atalanta (2024-). Won UEFA Europa League 2023-24 with Atalanta. 3x Belgian Pro League winner with Club Brugge. Belgium international with over 15 caps.",
         "career": [
           { "season": "2019/20", "club": "club-brugge-k-v-1891", "apps": 13, "goals": 1 },
@@ -256715,7 +256715,7 @@
         "features": "He has a slender physique and a quick, darting movement style. His sharp, intelligent eyes are a prominent feature."
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "LAM", "level": 4 },
@@ -256801,8 +256801,8 @@
             "bigGameTemperament": 194
           }
         },
-        "playingStyle": "A creative and technical forward with exceptional dribbling and flair. Excels at unlocking defenses with unpredictable runs and passes, but can lack defensive discipline.",
-        "careerSummary": "Broke through at Lyon, becoming a dynamic forward. Now at Manchester City, he showcases his prodigious talent and potential in his prime years.",
+        "playingStyle": "A creative and technical attacking midfielder with exceptional dribbling and flair. Excels at unlocking defenses with unpredictable runs and passes, but can lack defensive discipline.",
+        "careerSummary": "Broke through at Lyon, becoming a dynamic attacking midfielder. Now at Manchester City, he showcases his prodigious talent and potential in his prime years.",
         "career": [
           { "season": "2019/20", "clubName": "Olympique Lyonnais Reserves and Academy", "apps": 10, "goals": 5 },
           { "season": "2019/20", "club": "lyon-1950", "apps": 6, "goals": 0 },
@@ -263394,7 +263394,7 @@
         "features": "He has a wiry, agile physique that allows for quick changes of direction. His movements are sharp and economical, reflecting his pace."
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "RFW", "level": 3 },
@@ -299193,7 +299193,7 @@
         "features": "Cueva has a slighter frame, emphasizing his agility and quick feet. He often displays a relaxed posture, but his eyes are always scanning the field."
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "LAM", "level": 3 },
@@ -299279,7 +299279,7 @@
             "bigGameTemperament": 175
           }
         },
-        "playingStyle": "Agile forward excelling in dribbling and playmaking from wide areas; quick with excellent balance and stamina.",
+        "playingStyle": "Agile attacking midfielder excelling in dribbling and playmaking from wide areas; quick with excellent balance and stamina.",
         "careerSummary": "Emerged at Universidad San Martín before spells at Toluca and São Paulo, reaching his prime around 2017 as a creative playmaker in Brazil. He later played in Russia with Krasnodar and continued his career across South America, an inconsistent but gifted talent.",
         "career": [
           { "season": "2008", "club": "cd-universidad-san-martin-2004", "apps": 18, "goals": 2 },
@@ -318275,7 +318275,7 @@
         "features": "Possesses a lithe frame and an intense gaze, moving with a fluid grace that hints at his creative flair and deceptive speed."
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "LAM", "level": 3 },
@@ -347090,7 +347090,7 @@
         "skinTone": "medium"
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "CFW", "level": 3 },
@@ -404032,7 +404032,7 @@
         "skinTone": "light"
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "CFW", "level": 3 },
@@ -425615,7 +425615,7 @@
         "features": "Carvalho has an energetic presence on the pitch, often seen with a determined expression. His quick movements and low center of gravity are evident in his agile dribbling style."
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "LAM", "level": 3 },
@@ -425702,7 +425702,7 @@
           }
         },
         "playingStyle": "Portuguese attacking midfielder who orchestrates play through exceptional ball control and dribbling, using his pace to drive forward and create opportunities from advanced positions.",
-        "careerSummary": "Began at Fulham; Portuguese forward at Liverpool in 2022/23; now at Brentford after a spell at Hull.",
+        "careerSummary": "Began at Fulham; Portuguese attacking midfielder at Liverpool in 2022/23; now at Brentford after a spell at Hull.",
         "career": [
           { "season": "2018/19", "club": "fulham-1879", "apps": 10, "goals": 0 },
           { "season": "2019/20", "club": "fulham-1879", "apps": 16, "goals": 5 },
@@ -451133,10 +451133,10 @@
       },
       "player": {
         "role": "forward",
-        "mainPosition": "CAM",
+        "mainPosition": "CFW",
         "otherPositions": [
-          { "position": "CFW", "level": 3 },
-          { "position": "RAM", "level": 3 }
+          { "position": "RAM", "level": 3 },
+          { "position": "CAM", "level": 4 }
         ],
         "foot": "right",
         "stature": 175,
@@ -451145,51 +451145,51 @@
         "attributes": {
           "technical": {
             "ballControl": 194,
-            "dribbling": 213,
-            "finishing": 194,
-            "longShots": 175,
-            "shortPassing": 175,
-            "longPassing": 156,
+            "dribbling": 194,
+            "finishing": 175,
+            "longShots": 156,
+            "shortPassing": 156,
+            "longPassing": 137,
             "crossing": 137,
-            "heading": 137,
+            "heading": 156,
             "tackling": 99,
             "sliding": 80
           },
           "physical": {
             "pace": 175,
-            "acceleration": 194,
-            "agility": 194,
+            "acceleration": 175,
+            "agility": 175,
             "balance": 175,
-            "strength": 137,
-            "stamina": 175,
+            "strength": 156,
+            "stamina": 156,
             "elevation": 137,
-            "reactions": 175,
-            "flexibility": 156,
+            "reactions": 156,
+            "flexibility": 137,
             "robustness": 137
           },
           "mental": {
-            "composure": 175,
+            "composure": 156,
             "workRate": 175,
-            "leadership": 137,
-            "flair": 213,
-            "determination": 175,
+            "leadership": 118,
+            "flair": 156,
+            "determination": 156,
             "aggression": 137,
-            "bravery": 156,
-            "stability": 156,
-            "concentration": 156,
-            "thinkingSpeed": 175
+            "bravery": 137,
+            "stability": 137,
+            "concentration": 137,
+            "thinkingSpeed": 156
           },
           "tactical": {
-            "positioning": 194,
+            "positioning": 156,
             "marking": 99,
-            "offTheBall": 194,
-            "anticipation": 175,
-            "vision": 175,
-            "decisions": 175,
-            "communication": 137,
-            "gameReading": 175,
-            "tacticalDiscipline": 156,
-            "gameManagement": 137
+            "offTheBall": 175,
+            "anticipation": 156,
+            "vision": 137,
+            "decisions": 156,
+            "communication": 118,
+            "gameReading": 137,
+            "tacticalDiscipline": 137,
+            "gameManagement": 118
           },
           "goalkeeping": {
             "reflexes": 23,
@@ -451204,16 +451204,16 @@
             "penaltySaving": 7
           },
           "intangibles": {
-            "naturalFitness": 175,
-            "professionalism": 156,
-            "versatility": 156,
-            "adaptability": 156,
-            "injuryResistance": 156,
-            "sportsmanship": 156,
-            "roleLearning": 175,
-            "consistency": 156,
-            "ambition": 175,
-            "bigGameTemperament": 156
+            "naturalFitness": 156,
+            "professionalism": 137,
+            "versatility": 137,
+            "adaptability": 137,
+            "injuryResistance": 137,
+            "sportsmanship": 137,
+            "roleLearning": 137,
+            "consistency": 137,
+            "ambition": 137,
+            "bigGameTemperament": 137
           }
         },
         "playingStyle": "Skilled CFW known for flair and creative link-up play; 2010s Romanian league playmaker-forward.",
@@ -545824,7 +545824,7 @@
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "LAM", "level": 3 },
-          { "position": "CMF", "level": 2 },
+          { "position": "CMF", "level": 3 },
           { "position": "LMF", "level": 3 },
           { "position": "RAM", "level": 3 }
         ],
@@ -545906,7 +545906,7 @@
             "bigGameTemperament": 232
           }
         },
-        "playingStyle": "A creative attacking midfielder known for his precise long shots and visionary passing. Hagi controlled the game with his dribbling and flair, often creating moments of brilliance.",
+        "playingStyle": "A creative attacking midfielder known for his precise long shots and visionary passing. Hagi controlled the game with his dribbling and flair, often creating moments of brilliance. He could also drop deeper and run the game as a regista.",
         "careerSummary": "Hagi rose to prominence in Romania before starring for Steaua București, Real Madrid, and Barcelona. He became a legend at Galatasaray, where he concluded his distinguished playing career.",
         "career": [
           { "season": "1982/83", "clubName": "SSC Farul Constanța", "apps": 18, "goals": 7 },
@@ -676920,11 +676920,11 @@
       },
       "player": {
         "role": "forward",
-        "mainPosition": "CAM",
+        "mainPosition": "CFW",
         "otherPositions": [
           { "position": "RAM", "level": 3 },
           { "position": "LAM", "level": 3 },
-          { "position": "CFW", "level": 3 }
+          { "position": "CAM", "level": 4 }
         ],
         "foot": "left",
         "stature": 232,
@@ -676933,51 +676933,51 @@
         "attributes": {
           "technical": {
             "ballControl": 232,
-            "dribbling": 213,
-            "finishing": 232,
-            "longShots": 232,
+            "dribbling": 232,
+            "finishing": 213,
+            "longShots": 213,
             "shortPassing": 213,
             "longPassing": 194,
             "crossing": 175,
-            "heading": 175,
-            "tackling": 99,
-            "sliding": 80
+            "heading": 194,
+            "tackling": 118,
+            "sliding": 99
           },
           "physical": {
-            "pace": 175,
+            "pace": 194,
             "acceleration": 194,
             "agility": 194,
             "balance": 194,
             "strength": 175,
             "stamina": 175,
             "elevation": 175,
-            "reactions": 213,
+            "reactions": 194,
             "flexibility": 175,
             "robustness": 175
           },
           "mental": {
-            "composure": 232,
+            "composure": 194,
             "workRate": 194,
-            "leadership": 175,
-            "flair": 232,
-            "determination": 194,
+            "leadership": 137,
+            "flair": 213,
+            "determination": 175,
             "aggression": 156,
-            "bravery": 175,
+            "bravery": 156,
             "stability": 175,
-            "concentration": 194,
-            "thinkingSpeed": 213
+            "concentration": 175,
+            "thinkingSpeed": 194
           },
           "tactical": {
-            "positioning": 213,
-            "marking": 99,
-            "offTheBall": 213,
-            "anticipation": 213,
-            "vision": 213,
-            "decisions": 213,
-            "communication": 175,
-            "gameReading": 194,
+            "positioning": 194,
+            "marking": 118,
+            "offTheBall": 194,
+            "anticipation": 194,
+            "vision": 194,
+            "decisions": 194,
+            "communication": 156,
+            "gameReading": 175,
             "tacticalDiscipline": 175,
-            "gameManagement": 194
+            "gameManagement": 156
           },
           "goalkeeping": {
             "reflexes": 23,
@@ -676993,15 +676993,15 @@
           },
           "intangibles": {
             "naturalFitness": 175,
-            "professionalism": 194,
-            "versatility": 194,
-            "adaptability": 194,
+            "professionalism": 175,
+            "versatility": 175,
+            "adaptability": 175,
             "injuryResistance": 175,
             "sportsmanship": 175,
-            "roleLearning": 194,
-            "consistency": 194,
-            "ambition": 194,
-            "bigGameTemperament": 213
+            "roleLearning": 175,
+            "consistency": 175,
+            "ambition": 175,
+            "bigGameTemperament": 175
           }
         },
         "playingStyle": "Tall, elegant left-footed forward with superb technique and long-range shooting. Combines physical presence with creative flair and set-piece expertise.",
@@ -812311,7 +812311,7 @@
         "skinTone": "light"
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "CFW", "level": 3 }
@@ -812394,7 +812394,7 @@
             "bigGameTemperament": 137
           }
         },
-        "playingStyle": "CFW known for his clinical finishing and movement; an emerging forward in modern Czech football.",
+        "playingStyle": "Attacking midfielder known for his clinical finishing and movement; an emerging attacker in modern Czech football.",
         "careerSummary": "Emerged at Slavia Prague; breakout at Feyenoord (2022-); Czech NT hopeful.",
         "career": [
           { "season": "2016/17", "club": "mfk-karvina-2003", "apps": 2, "goals": 0 },
@@ -862651,7 +862651,7 @@
         "features": "Possesses a wiry, agile frame that allows for quick turns and precise movements. His posture is often upright, suggesting a keen awareness of his surroundings and the game unfolding."
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "RAM", "level": 3 },
@@ -862738,8 +862738,8 @@
             "bigGameTemperament": 175
           }
         },
-        "playingStyle": "Center Forward known for his versatility and intelligent movement; 2000s.",
-        "careerSummary": "Manuel Fernandes played as a forward for S.L. Benfica from 2003 to 2006, Valencia from 2007 to 2011, and Beşiktaş J.K. from 2010 to 2014. He later played for Lokomotiv Moscow before Sepahan.",
+        "playingStyle": "Attacking midfielder known for his versatility and intelligent movement; 2000s.",
+        "careerSummary": "Manuel Fernandes played as a midfielder for S.L. Benfica from 2003 to 2006, Valencia from 2007 to 2011, and Beşiktaş J.K. from 2010 to 2014. He later played for Lokomotiv Moscow before Sepahan.",
         "career": [
           { "season": "2003/04", "club": "s-l-benfica-1904", "apps": 10, "goals": 1 },
           { "season": "2004/05", "club": "s-l-benfica-1904", "apps": 29, "goals": 1 },
@@ -864722,7 +864722,7 @@
         "features": "Notably short with extremely powerful, muscular legs; wide shoulders relative to height; wide dark eyes; extraordinarily low centre of gravity giving unique balance and explosive change of direction"
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "LAM", "level": 3 },
@@ -895148,7 +895148,7 @@
         "skinTone": "light"
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "CFW", "level": 3 }
@@ -975805,7 +975805,7 @@
         "skinTone": "light"
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "CFW", "level": 3 }
@@ -975888,7 +975888,7 @@
             "bigGameTemperament": 156
           }
         },
-        "playingStyle": "Central forward known for his speed and goal-scoring instincts; a consistent threat for South Korea in the late 2010s.",
+        "playingStyle": "Attacking midfielder known for his speed and goal-scoring instincts; a consistent threat for South Korea in the late 2010s.",
         "careerSummary": "Emerged at Suwon Samsung Bluewings; peak at Al-Duhail (2015-19); prolific scorer in Asia.",
         "career": [
           { "season": "2009/10", "club": "valenciennes-f-c-1913", "apps": 6, "goals": 0 },
@@ -1058507,7 +1058507,7 @@
         "skinTone": "light"
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "CFW", "level": 3 }
@@ -1068616,7 +1068616,7 @@
         "features": "Pastore had a lithe and elegant frame, with a distinctive long stride. He moved with a fluid grace, often appearing to glide across the pitch, and had a thoughtful, sometimes pensive, expression."
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "LAM", "level": 3 },
@@ -1081535,7 +1081535,7 @@
         "features": "Tall for a South American playmaker of his era; powerful yet graceful build; intense playing expression befitting his 'el Verdugo' (the Executioner) nickname."
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "CFW", "level": 2 },
@@ -1102020,7 +1102020,7 @@
         "skinTone": "medium"
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "CFW", "level": 3 },
@@ -1102104,8 +1102104,8 @@
             "bigGameTemperament": 175
           }
         },
-        "playingStyle": "Central forward recognized for his dribbling skills and creativity in the 2010s Chilean football league.",
-        "careerSummary": "Pinares progressed through Italian football with AC ChievoVerona and US Triestina Calcio before establishing himself as a creative forward at Deportes Iquique and Unión Española between 2013 and 2017, later playing for Universidad Católica and Altay S.K.",
+        "playingStyle": "Attacking midfielder recognized for his dribbling skills and creativity in the 2010s Chilean football league.",
+        "careerSummary": "Pinares progressed through Italian football with AC ChievoVerona and US Triestina Calcio before establishing himself as a creative attacking midfielder at Deportes Iquique and Unión Española between 2013 and 2017, later playing for Universidad Católica and Altay S.K.",
         "career": [
           { "season": "2009", "club": "club-social-y-deportivo-colo-colo-1925" },
           { "season": "2009/10", "club": "ac-chievoverona-1929", "apps": 13, "goals": 1 },
@@ -1114881,7 +1114881,7 @@
         "skinTone": "light"
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "RFW", "level": 1 },
@@ -1114965,8 +1114965,8 @@
             "bigGameTemperament": 194
           }
         },
-        "playingStyle": "Modern CFW known for dribbling creativity and versatility in attack; inverted winger.",
-        "careerSummary": "Emerged at Litex Lovech; peak at Kuban Krasnodar (2012-15); Bulgarian forward with a strong domestic career.",
+        "playingStyle": "Modern attacking midfielder known for dribbling creativity and versatility in attack; inverted winger.",
+        "careerSummary": "Emerged at Litex Lovech; peak at Kuban Krasnodar (2012-15); Bulgarian attacking midfielder with a strong domestic career.",
         "career": [
           { "season": "2005/06", "club": "fc-lovech-1921", "apps": 9, "goals": 5 },
           { "season": "2006/07", "club": "fc-lovech-1921", "apps": 19, "goals": 1 },
@@ -1285514,7 +1285514,7 @@
         "features": "Lean and muscular physique, with a powerful stride. Tends to hold his head high, scanning the field with sharp eyes."
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "RFW", "level": 2 },
@@ -1343676,7 +1343676,7 @@
         "features": "Compact and nimble frame typical of Argentine attacking players; light complexion; quick on the ball with natural balance and expressive movement."
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "LFW", "level": 2 },
@@ -1350684,7 +1350684,7 @@
         "skinTone": "light"
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "CFW", "level": 3 },
@@ -1350768,8 +1350768,8 @@
             "bigGameTemperament": 194
           }
         },
-        "playingStyle": "Forward known for speed and goal-scoring instincts; emerging as a dynamic attacker in the 2020s.",
-        "careerSummary": "Emerged at Bayern Munich; promising loan at Rangers (2023); developing as versatile forward at PSV (2024-).",
+        "playingStyle": "Attacking midfielder known for speed and goal-scoring instincts; emerging as a dynamic attacker in the 2020s.",
+        "careerSummary": "Emerged at Bayern Munich; promising loan at Rangers (2023); developing as a versatile attacking midfielder at PSV (2024-).",
         "career": [
           { "season": "2019/20", "clubName": "FC Bayern Munich II", "apps": 8, "goals": 5 },
           { "season": "2020/21", "clubName": "FC Bayern Munich II", "apps": 2, "goals": 0 },
@@ -1390445,7 +1390445,7 @@
         "features": "slight build; limited visual documentation available"
       },
       "player": {
-        "role": "forward",
+        "role": "midfielder",
         "mainPosition": "CAM",
         "otherPositions": [
           { "position": "RAM", "level": 4 },
@@ -1390532,7 +1390532,7 @@
           }
         },
         "playingStyle": "A dynamic attacking midfielder known for his dribbling, ball control, and good pace. He's a threat in possession with intelligent off-ball movement.",
-        "careerSummary": "Valencia played as a forward for Talleres de Córdoba from 1975 to 1988, also featuring for LDU Quito and C.D. Jorge Wilstermann during his career.",
+        "careerSummary": "Valencia played as an attacking midfielder for Talleres de Córdoba from 1975 to 1988, also featuring for LDU Quito and C.D. Jorge Wilstermann during his career.",
         "career": [
           { "season": "1973", "clubName": "Gimnasia y Esgrima de Jujuy", "apps": 5, "goals": 1 },
           { "season": "1974", "clubName": "Gimnasia y Esgrima de Jujuy" },
