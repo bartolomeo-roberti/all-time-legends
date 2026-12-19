@@ -6,10 +6,6 @@ import { args, commit, readAlmanac, type Change } from './lib/almanac.ts'
 
 const FLOOR = 213
 
-// From rank 15 down, a player at 4.0 stars overall (137) is left out: that deep a list names too many who are not the best at the skill.
-const DEEP_RANK = 15
-const DEEP_STATURE = 137
-
 // Reviewed one by one after the floor was proposed (2026-12-19). Left out where the reason Sonar gave is not the skill, or too thin to rest on.
 const SKIP: Record<string, string> = {
   'carles-rexach-1947:sliding': 'named for reading danger, not for sliding tackles',
@@ -38,6 +34,7 @@ const SKIP: Record<string, string> = {
   'friedel-1971:oneOnOnes': 'generic reactions, no one-on-one evidence',
   'robert-green-1980:penaltySaving': 'nine Premier League saves, the weakest of the list',
   'mignolet-1988:penaltySaving': 'eight Premier League saves, the weakest of the list',
+  'grobbelaar-1957:aerialCommand': 'the reason is athleticism and style, no evidence on crosses',
   'ramos-1986:finishing': 'a defender who takes penalties: finishing as a whole is already 5.5 stars',
   'keane-1971:longPassing': 'chiefly an all-round midfielder; long passing is one part',
 }
@@ -51,6 +48,7 @@ const SET: Record<string, [number, string]> = {
   'kuyt-1980:workRate': [232, 'third on the list, and his whole reputation is tireless running and pressing'],
   'jimmy-johnstone-1944:crossing': [175, 'famed for dribbling; the deliveries are part of it: one step up'],
   'pirlo-1979:finishing': [175, 'his penalty is the Panenka of Euro 2012, but his goal skill is the free kick: one step up'],
+  'hutton-1984:longShots': [137, 'one long-range goal, its speed not documented: one step up'],
   'panenka-1948:finishing': [194, 'a midfielder famous for one kind of penalty: one step up'],
   'young-1985:versatility': [194, 'winger, wide midfielder and full-back on both sides: one step up'],
 }
@@ -153,7 +151,6 @@ for (const { skill, any, raise, ids } of LISTS) {
   for (const [id, rank] of ids) {
     const doc = docs.get(id) ?? structuredClone(almanac.people.get(id))
     if (!doc?.player) { console.error(`missing: ${id}`); continue }
-    if (rank >= DEEP_RANK && doc.player.stature <= DEEP_STATURE) { console.log(`skip ${id} #${rank} ${skill}: deep in the list, 4.0 stars overall`); continue }
     if (any.some((a) => (valueOf(doc, a) ?? 0) >= FLOOR)) continue
     for (const attr of raise.map(bare)) {
       const group = ['technical', 'physical', 'mental', 'tactical', 'goalkeeping', 'intangibles'].find((g) => attr in doc.player.attributes[g])!

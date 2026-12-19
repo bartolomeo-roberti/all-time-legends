@@ -539,3 +539,11 @@ Decided by the operator on 2026-12-19: a player named among the 25 best in histo
 Of the 952 entries, 94 sat under 6.0 stars in the mapped attribute. Each was reviewed against the reason Sonar gave: 59 raises on 55 players went in (50 to 6.0 stars, 3 to 6.5 stars: Bedoya's aggression as football's most red-carded player, En-Nesyri's jump and Kuyt's work rate as third of the list; 6 one step up, where the reason named a neighbouring skill), 28 were left out because the reason was not the skill (reading of the game for sliding, speed for jumping, balance for strength, longevity for consistency, an anecdote for bravery), and 10 were left out because they sat from rank 15 down for a player at 4.0 stars overall. Goalkeepers' feet lift distribution and sweeping together, penalties lift finishing, interceptions lift anticipation, assists lift vision. Skills with no matching attribute (goalkeepers who score) are not applied. Released as v0.6.7.
 
 - [x] `scripts/best-at-skill.ts` with the 42 lists and the floor; apply, build, validate, commit, push, release v0.6.7
+
+## ✅ M-GK-6 The floor for a top-25 place has no cut by rank and overall level
+
+Requested by the operator on 2026-12-19: the 10 entries left out of M-GK-5 (rank 15 or lower, player at 4.0 stars overall) get the same floor as the others, each reviewed against the reason Sonar gave. The cut is gone from `scripts/best-at-skill.ts`.
+
+Of the 10, 3 were already at 6.0 stars or more (Davies acceleration, Gregg reflexes, Ferguson heading) and 6 raises on 5 players went in: Pablo Alfaro's aggression (27 red cards), Spencer's big-game temperament (hat-tricks in two Copa Libertadores finals), Vozinha's natural fitness (international goalkeeper into his 40s) and aerial command, Lammens's aerial command, all to 6.0 stars; Hutton's long shots one step up, to 4.0 stars, because the reason is one goal whose speed is not documented. Grobbelaar's aerial command is left out: the reason is athleticism and style, with nothing on crosses. Released as v0.6.8.
+
+- [x] remove the cut from `scripts/best-at-skill.ts`, review the ten, apply, build, validate, commit, push, release v0.6.8
