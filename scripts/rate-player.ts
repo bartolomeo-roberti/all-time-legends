@@ -2,7 +2,7 @@
 // lib/anchors.ts. A keeper's ten goalkeeping attributes are set on the level his stature supports; an outfielder's come
 // from the seeded draw of lib/evidence-rating.ts, keyed by his id.
 // The categories are left out, so the format reads each as the mean of its ten. An answer that fails a check (an attribute
-// missing or off the scale, a keeper's technical attribute over 3 stars, a flat category) is not written and goes to
+// missing or off the scale, a flat category) is not written and goes to
 // scripts/out/rate-rejects.jsonl. The model's prime year is printed beside the file's and never written: the prime is
 // a season of the career, which the model does not see.
 // Needs OPENROUTER_API_KEY (your own key); LLM_MODEL, deepseek/deepseek-chat by default.

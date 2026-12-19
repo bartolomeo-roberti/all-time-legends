@@ -8,7 +8,6 @@ import { outfieldKeepingValue } from './evidence-rating.ts'
 
 export const POSITIONS = ['GK', 'LDF', 'CDF', 'RDF', 'LDM', 'CDM', 'RDM', 'LMF', 'CMF', 'RMF', 'LAM', 'CAM', 'RAM', 'LFW', 'CFW', 'RFW']
 export const PRIME_AGE_MIN = 18
-const GK_TECHNICAL_CAP = 3.0
 const FLATNESS = ['technical', 'physical', 'mental', 'tactical']
 
 export interface Subject { knownAs: string; born: number; position?: string; context?: string }
@@ -32,9 +31,9 @@ ${lines}
 
 RULES:
 - Create SPIKY profiles: every player needs clear strengths (6+ in 2-3 attributes) AND clear weaknesses (3- in 2-3 attributes). No flat profiles.
-- GK players: reflexes,shotStopping,handling,parrying in 5-7 range. Outfield technical attributes stay at 3.0 or below; most goalkeepers sit at 0.5-1.0. Never set all 10 technical attrs to the same value.
+- GK players: reflexes,shotStopping,handling,parrying in 5-7 range. A goalkeeper's technical attributes are usually 0.5-1.5, a rule of thumb and not a ceiling: a keeper who takes free kicks or penalties, has scored many goals or is noted for his passing and control gets those attributes on the outfield scale, as high as an outfielder with the same record. Never set all 10 technical attrs to the same value.
 - Outfield players: every GK attribute (${CATEGORY_GROUPS.goalkeeping.join(',')}) is 0.5.
-- Centre-backs: high tackling/marking/positioning/heading, low finishing/dribbling. Midfielders: high passing/vision/decisions. Forwards: high finishing/dribbling/pace/offTheBall, low tackling/marking.
+- Rate every attribute from the player's record and reputation, whatever his position or role: no attribute has a ceiling or a floor because of the line he plays in. A defender who dribbles like a winger gets the dribbling of a winger, a defender or a keeper who takes free kicks and scores many goals gets the shooting of a forward, a forward who defends gets the tackling of a defender, a keeper noted for his passing gets the passing of a midfielder. Role tendencies (centre-backs usually high in tackling/marking/positioning/heading, midfielders in passing/vision/decisions, forwards in finishing/dribbling/pace/offTheBall) are the default for a player with nothing special documented.
 
 Return ONLY a valid JSON array of objects. Start with [ and end with ]. No markdown, no explanation. Each object must have knownAs, primeYear, mainPosition, foot, statureScore, and all 60 attributes.`
 }
@@ -48,10 +47,7 @@ export function checkAnswer(answer: Doc, goalkeeper: boolean): string[] {
   const missing = SUBATTRIBUTES.filter((a) => !onGrid(answer[a], 0.5))
   if (missing.length) why.push(`attributes missing or off the 0.5–7 grid: ${missing.slice(0, 6).join(', ')}${missing.length > 6 ? '…' : ''}`)
   if (!onGrid(answer.statureScore, 1)) why.push(`statureScore ${answer.statureScore} is off the 1–7 grid`)
-  if (goalkeeper) {
-    const over = CATEGORY_GROUPS.technical.filter((a) => answer[a] > GK_TECHNICAL_CAP)
-    if (over.length) why.push(`a goalkeeper's technical attributes over ${GK_TECHNICAL_CAP}: ${over.join(', ')}`)
-  } else for (const a of CATEGORY_GROUPS.goalkeeping) answer[a] = 0.5
+  if (!goalkeeper) for (const a of CATEGORY_GROUPS.goalkeeping) answer[a] = 0.5
   for (const c of FLATNESS) {
     const v = CATEGORY_GROUPS[c].map((a) => answer[a])
     if (v.every((x) => x === v[0])) why.push(`all ten ${c} attributes are ${v[0]}`)

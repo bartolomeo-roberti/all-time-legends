@@ -100,11 +100,11 @@ test('outfieldKeepingValue only returns 7, 23 or 42', () => {
   }
 })
 
-test('validateProposal rejects a goalkeeper with a technical attribute over 3.0', () => {
+test('validateProposal accepts a goalkeeper with a technical attribute over 3.0', () => {
   const proposed = goodStars('goalkeeper')
-  proposed.technical.ballControl = 3.5
+  proposed.technical.longShots = 6
   const problems = validateProposal(goodStars('goalkeeper'), proposed, 'goalkeeper')
-  assert.ok(problems.some((p) => p.includes('technical')), JSON.stringify(problems))
+  assert.deepEqual(problems, [])
 })
 
 test('validateProposal rejects a flat category', () => {

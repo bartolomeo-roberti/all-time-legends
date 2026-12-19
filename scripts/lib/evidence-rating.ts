@@ -8,7 +8,6 @@ import { CATEGORY_GROUPS } from './dna.ts'
 import { ratingOf, starsOf, type Almanac, type Doc } from './almanac.ts'
 
 const FLATNESS = ['technical', 'physical', 'mental', 'tactical']
-const GK_TECHNICAL_CAP = 3.0
 const GK_OUTFIELD_MIN = 0.5
 const GK_OUTFIELD_MAX = 1.5
 
@@ -96,10 +95,7 @@ export function validateProposal(current: Doc, proposed: Doc, role: string): str
   if (off.length) problems.push(`values off the 0.5–7 half-step grid: ${off.join(', ')}`)
 
   const keeper = role === 'goalkeeper'
-  if (keeper) {
-    const over = CATEGORY_GROUPS.technical.filter((a) => typeof prop.get(a) === 'number' && (prop.get(a) as number) > GK_TECHNICAL_CAP)
-    if (over.length) problems.push(`a goalkeeper's technical attributes over ${GK_TECHNICAL_CAP}: ${over.join(', ')}`)
-  } else {
+  if (!keeper) {
     const bad = CATEGORY_GROUPS.goalkeeping.filter((a) => {
       const v = prop.get(a)
       return prop.has(a) && (typeof v !== 'number' || v < GK_OUTFIELD_MIN || v > GK_OUTFIELD_MAX)
@@ -150,7 +146,7 @@ const VALUE_RULES = `Rules the values must obey:
 - Every value is a multiple of 0.5 between 0.5 and 7. Nothing else is accepted.
 - Keep the same 60 attribute names and groups as \`currentStars\`.
 - An outfield player: all ten \`goalkeeping\` attributes stay between 0.5 and 1.5 (keep their current values).
-- A goalkeeper: rate the ten \`goalkeeping\` attributes one by one (reflexes, shotStopping, handling, parrying, aerialCommand, oneOnOnes, gkPositioning, distribution, sweeping, penaltySaving). The top keepers must differ where they differ in reality. His \`technical\` attributes are at most 3.0.
+- A goalkeeper: rate the ten \`goalkeeping\` attributes one by one (reflexes, shotStopping, handling, parrying, aerialCommand, oneOnOnes, gkPositioning, distribution, sweeping, penaltySaving). The top keepers must differ where they differ in reality. His \`technical\` attributes are usually 0.5 to 1.5; that is a rule of thumb and not a ceiling: a keeper who takes free kicks or penalties, has scored many goals or is noted for his passing is rated on the outfield scale for those attributes.
 - Not all ten attributes of one category may be equal.
 - Do not change the stature.`
 

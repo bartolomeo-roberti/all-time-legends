@@ -8,7 +8,7 @@ import { ratingsOf } from './rating.ts'
 
 type Doc = Record<string, number>
 
-/** A full answer: every attribute on a half-step, no category flat, a keeper's technical attributes at most 3. */
+/** A full answer: every attribute on a half-step, no category flat, a keeper's technical attributes low. */
 function answer(role = 'defender'): Doc {
   const keeper = role === 'goalkeeper'
   const out: Doc = { statureScore: 5 }
