@@ -69,6 +69,7 @@ const FIXES: Record<string, Record<string, number>> = {
   'kargus-1952': { penaltySaving: 213 }, // nicknamed "penalty killer" for his ability to save penalties
   'david-james-1970': { penaltySaving: 213 }, // the Premier League record for penalties saved (13)
   'lawrence-1940': { sweeping: 175 }, // credited as one of the first sweeper-keepers
+  'ballotta-1964': { finishing: 80, longShots: 42 }, // a keeper who scored 29 goals as an amateur forward at 44 (24 in 37 games for Calcara Samoggia, then 5, four from the spot)
   'madeley-1944': { versatility: 250 }, // the utility player: played in every line for Leeds and was picked ahead of specialists
 }
 // Values set back where the article documents less than a first pass gave
