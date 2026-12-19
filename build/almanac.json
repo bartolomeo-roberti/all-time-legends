@@ -1,6 +1,6 @@
 {
   "formatVersion": "1.1",
-  "fingerprint": "sha256:7efc03bb3ee4b589e9ec32304ac75f4ada0b42e90479fa084474fe42601a07e4",
+  "fingerprint": "sha256:2e36b302483f1d27c4eaeb7ff84518e072713b1455ffa9634f86c138455bc063",
   "manifest": {
     "formatVersion": "1.1",
     "kind": "almanac",
@@ -217173,10 +217173,11 @@
         "features": "broad smile; distinctive high-energy running style with exaggerated arm pump"
       },
       "player": {
-        "role": "midfielder",
-        "mainPosition": "RMF",
+        "role": "defender",
+        "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RDF", "level": 3 }
+          { "position": "RMF", "level": 4 },
+          { "position": "CDF", "level": 3 }
         ],
         "foot": "right",
         "stature": 213,

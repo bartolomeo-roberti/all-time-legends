@@ -547,3 +547,9 @@ Requested by the operator on 2026-12-19: the 10 entries left out of M-GK-5 (rank
 Of the 10, 3 were already at 6.0 stars or more (Davies acceleration, Gregg reflexes, Ferguson heading) and 6 raises on 5 players went in: Pablo Alfaro's aggression (27 red cards), Spencer's big-game temperament (hat-tricks in two Copa Libertadores finals), Vozinha's natural fitness (international goalkeeper into his 40s) and aerial command, Lammens's aerial command, all to 6.0 stars; Hutton's long shots one step up, to 4.0 stars, because the reason is one goal whose speed is not documented. Grobbelaar's aerial command is left out: the reason is athleticism and style, with nothing on crosses. Released as v0.6.8.
 
 - [x] remove the cut from `scripts/best-at-skill.ts`, review the ten, apply, build, validate, commit, push, release v0.6.8
+
+## ✅ M-GK-7 Cafu is a right-back, at wing-back as natural as at full-back
+
+Requested by the operator on 2026-12-19 from the player card: Cafu's main position was right midfield, with right-back at level 3. English Wikipedia names him a right-back, says he moved from right midfield to wing-back, and that he could also play at centre-back. Now main position right-back (role defender), right midfield (the wing-back slot) at level 4, centre-back at level 3. His ratings are left as they are: they already describe a right-back. Released as v0.6.9.
+
+- [x] apply the positions through `scripts/apply-role-fixes.ts`, build, validate, commit, push, release v0.6.9
