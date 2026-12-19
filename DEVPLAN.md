@@ -531,3 +531,11 @@ Marco Ballotta, a goalkeeper in the professional game, reinvented himself at 44 
 - [x] Ballotta: finishing and long shots up, playing style states the forward years; build, validate, commit, push, release v0.6.6
 
 Result, release `v0.6.6`, 2026-12-19. Ballotta: finishing 7 to 80 (2.5 stars) and long shots 7 to 42 (1.5 stars); his playing style says he scored 24 goals in 37 games as a forward for Calcara Samoggia in 2008-09. A prose audit finds nothing beyond the baseline.
+
+## ✅ M-GK-5 A place among the 25 best of all time at a skill is worth at least 6.0 stars in it
+
+Decided by the operator on 2026-12-19: a player named among the 25 best in history at a skill has at least 6.0 stars (213) in it, whatever his overall level or position. The lists are Sonar Pro's answers for 42 skills (perplexity/sonar-pro, 952 entries matched to the almanac by name and birth year, 0 birth-year mismatches; 66 names found no player in the almanac). `scripts/best-at-skill.ts` holds the lists, the reviewed exceptions with their reasons, and applies the floor; it only raises.
+
+Of the 952 entries, 94 sat under 6.0 stars in the mapped attribute. Each was reviewed against the reason Sonar gave: 59 raises on 55 players went in (50 to 6.0 stars, 3 to 6.5 stars: Bedoya's aggression as football's most red-carded player, En-Nesyri's jump and Kuyt's work rate as third of the list; 6 one step up, where the reason named a neighbouring skill), 28 were left out because the reason was not the skill (reading of the game for sliding, speed for jumping, balance for strength, longevity for consistency, an anecdote for bravery), and 10 were left out because they sat from rank 15 down for a player at 4.0 stars overall. Goalkeepers' feet lift distribution and sweeping together, penalties lift finishing, interceptions lift anticipation, assists lift vision. Skills with no matching attribute (goalkeepers who score) are not applied. Released as v0.6.7.
+
+- [x] `scripts/best-at-skill.ts` with the 42 lists and the floor; apply, build, validate, commit, push, release v0.6.7
