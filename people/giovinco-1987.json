@@ -12,14 +12,14 @@
     "features": "Diminutive and quick, with a low center of gravity. Possesses a sharp, almost mischievous expression."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "CFW",
     "otherPositions": [
       { "position": "LAM", "level": 3 },
       { "position": "RAM", "level": 3 },
       { "position": "LFW", "level": 2 },
       { "position": "CMF", "level": 3 },
-      { "position": "CFW", "level": 3 }
+      { "position": "CAM", "level": 4 }
     ],
     "foot": "right",
     "stature": 194,
@@ -27,51 +27,51 @@
     "mainClub": "juventus-1897",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 213,
+        "ballControl": 232,
+        "dribbling": 232,
         "finishing": 194,
         "longShots": 175,
         "shortPassing": 194,
         "longPassing": 156,
         "crossing": 156,
-        "heading": 99,
-        "tackling": 99,
-        "sliding": 80
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 232,
+        "pace": 232,
+        "acceleration": 250,
         "agility": 232,
         "balance": 213,
         "strength": 118,
         "stamina": 175,
-        "elevation": 118,
-        "reactions": 194,
-        "flexibility": 175,
-        "robustness": 118
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 137
       },
       "mental": {
         "composure": 194,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 213,
-        "determination": 175,
-        "aggression": 137,
+        "flair": 232,
+        "determination": 194,
+        "aggression": 156,
         "bravery": 137,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 99,
-        "offTheBall": 213,
-        "anticipation": 194,
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 213,
         "vision": 194,
-        "decisions": 194,
+        "decisions": 175,
         "communication": 156,
-        "gameReading": 194,
-        "tacticalDiscipline": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -87,15 +87,15 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 156,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 175,
         "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 194,
         "bigGameTemperament": 175
       }
     },

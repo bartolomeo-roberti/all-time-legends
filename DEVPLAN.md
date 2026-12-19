@@ -479,3 +479,12 @@ Alessandro Del Piero is a forward (second striker). The Transfermarkt mapping of
 - [x] Build, validate, commit, push, release v0.6.1
 
 Result, release v0.6.1: `del-piero-1974` is role forward with main position CFW; CAM at level 4, LAM and RAM at level 4 and LMF at level 3 as before; rated again (finishing, dribbling and ball control stay at 232, passing, vision and tackling a step lower). The other second strikers that M-ROLE-2 stored as CAM are not touched.
+
+## ✅ M-FIX-4
+
+After Del Piero (M-FIX-3), the other second strikers that M-ROLE-2 stored as attacking midfielders. Of the 87 players with CAM as main position whose Wikipedia introduction is cached, 16 name a forward or striker; the 286 other CAM players have no introduction cached and are not checked. Rule: the player becomes a forward (role forward, main CFW, CAM at level 4) when the introduction names forward, striker or second striker first, or when his role is already forward; the ones whose introduction names attacking midfielder, winger or midfielder first stay. Release v0.6.2.
+
+- [x] Eight players to forward: Fabrizio Miccoli, Giovinco, Júlio Baptista, Gunnar Gren, Maschio, Michu, Bregy, Voronin; values rated again; the career texts of Michu, Bregy and Voronin that called them midfielders corrected
+- [x] Build, validate, commit, push, release v0.6.2; the eight that stay (Dumitrescu, Ben Arfa, Djorkaeff, Gourcuff, Kagawa, Darwin Quintero, Toivonen, Jeong Woo-yeong) listed in the result
+
+Result, release v0.6.2: the eight are role forward with main position CFW and CAM at level 4, rated again with their statures kept as they were (the rating had moved four of them by half a star). Stay as they were because the introduction names attacking midfielder, winger or midfielder first: Dumitrescu (a winger; the word striker in his introduction is one game as a stand-in), Ben Arfa, Djorkaeff, Gourcuff, Kagawa, Darwin Quintero, Toivonen, Jeong Woo-yeong. Gunnar Gren's `last` finding in the prose audit is the one he already had.
