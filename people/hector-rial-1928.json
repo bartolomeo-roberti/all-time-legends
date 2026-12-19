@@ -13,11 +13,11 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "CAM",
+    "mainPosition": "CFW",
     "otherPositions": [
       { "position": "LFW", "level": 2 },
-      { "position": "CFW", "level": 1 },
-      { "position": "RAM", "level": 3 }
+      { "position": "RAM", "level": 3 },
+      { "position": "CAM", "level": 4 }
     ],
     "foot": "right",
     "stature": 232,
@@ -25,52 +25,52 @@
     "mainClub": "real-madrid-1902",
     "attributes": {
       "technical": {
-        "ballControl": 232,
-        "dribbling": 213,
-        "finishing": 232,
-        "longShots": 213,
-        "shortPassing": 232,
-        "longPassing": 213,
-        "crossing": 194,
-        "heading": 194,
-        "tackling": 118,
-        "sliding": 99
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 194,
         "acceleration": 194,
-        "agility": 213,
-        "balance": 213,
-        "strength": 194,
-        "stamina": 213,
-        "elevation": 194,
-        "reactions": 232,
-        "flexibility": 194,
-        "robustness": 194
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
-        "composure": 232,
-        "workRate": 232,
-        "leadership": 194,
-        "flair": 213,
-        "determination": 232,
-        "aggression": 194,
-        "bravery": 213,
-        "stability": 213,
-        "concentration": 213,
-        "thinkingSpeed": 232
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 232,
-        "marking": 118,
-        "offTheBall": 232,
-        "anticipation": 232,
-        "vision": 232,
-        "decisions": 232,
-        "communication": 194,
-        "gameReading": 232,
-        "tacticalDiscipline": 213,
-        "gameManagement": 194
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -85,16 +85,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 213,
-        "versatility": 194,
-        "adaptability": 213,
-        "injuryResistance": 194,
-        "sportsmanship": 213,
-        "roleLearning": 194,
-        "consistency": 232,
-        "ambition": 213,
-        "bigGameTemperament": 232
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "An intelligent and technically polished inside forward who excelled at combination play and clinical finishing in tight spaces. A selfless team player who thrived alongside Di Stefano, using intelligent movement and positional awareness to exploit half-spaces and create openings ",

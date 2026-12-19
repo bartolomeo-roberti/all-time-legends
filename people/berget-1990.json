@@ -5,10 +5,10 @@
   "appearance": { "height": 186, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "forward",
-    "mainPosition": "CAM",
+    "mainPosition": "CFW",
     "otherPositions": [
-      { "position": "CFW", "level": 3 },
-      { "position": "RAM", "level": 3 }
+      { "position": "RAM", "level": 3 },
+      { "position": "CAM", "level": 4 }
     ],
     "foot": "right",
     "stature": 194,
@@ -16,52 +16,52 @@
     "mainClub": "malmo-ff-1910",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 194,
-        "finishing": 213,
-        "longShots": 175,
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 156,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 156,
-        "heading": 194,
-        "tackling": 118,
-        "sliding": 99
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 194,
-        "balance": 194,
-        "strength": 194,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
         "stamina": 175,
-        "elevation": 175,
-        "reactions": 194,
-        "flexibility": 175,
-        "robustness": 175
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 194,
-        "leadership": 156,
-        "flair": 175,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 175,
-        "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 118,
-        "offTheBall": 213,
-        "anticipation": 194,
-        "vision": 175,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -76,16 +76,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 194,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "CFW known for his movement and link-up play; a forward with European experience in the 2010s.",

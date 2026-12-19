@@ -12,12 +12,12 @@
     "features": "A dynamic player with a good athletic build. He has a quick, darting movement style and often displays a lively, expressive face."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "CFW",
     "otherPositions": [
       { "position": "LAM", "level": 3 },
       { "position": "RAM", "level": 3 },
-      { "position": "CFW", "level": 3 }
+      { "position": "CAM", "level": 4 }
     ],
     "foot": "right",
     "stature": 194,
@@ -27,23 +27,23 @@
       "technical": {
         "ballControl": 194,
         "dribbling": 213,
-        "finishing": 175,
+        "finishing": 194,
         "longShots": 175,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 156,
-        "heading": 137,
-        "tackling": 118,
-        "sliding": 99
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 194,
-        "balance": 175,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
         "strength": 156,
         "stamina": 175,
-        "elevation": 156,
+        "elevation": 175,
         "reactions": 194,
         "flexibility": 175,
         "robustness": 156
@@ -51,26 +51,26 @@
       "mental": {
         "composure": 175,
         "workRate": 175,
-        "leadership": 156,
+        "leadership": 137,
         "flair": 194,
         "determination": 175,
         "aggression": 156,
         "bravery": 156,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 194,
-        "marking": 118,
+        "marking": 99,
         "offTheBall": 194,
-        "anticipation": 194,
-        "vision": 194,
-        "decisions": 194,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
         "communication": 156,
-        "gameReading": 194,
-        "tacticalDiscipline": 175,
-        "gameManagement": 175
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,

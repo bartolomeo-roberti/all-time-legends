@@ -18,10 +18,10 @@
     "features": "Compact, slight frame; distinctive facial features including a notable gap between his front teeth; always clean-shaven."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "CFW",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CAM", "level": 4 }
     ],
     "foot": "right",
     "stature": 213,
@@ -33,21 +33,21 @@
         "dribbling": 232,
         "finishing": 194,
         "longShots": 175,
-        "shortPassing": 232,
+        "shortPassing": 213,
         "longPassing": 194,
         "crossing": 175,
         "heading": 156,
-        "tackling": 118,
+        "tackling": 99,
         "sliding": 80
       },
       "physical": {
         "pace": 194,
-        "acceleration": 194,
+        "acceleration": 213,
         "agility": 213,
         "balance": 213,
         "strength": 156,
         "stamina": 194,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 213,
         "flexibility": 175,
         "robustness": 156
@@ -56,25 +56,25 @@
         "composure": 213,
         "workRate": 213,
         "leadership": 175,
-        "flair": 232,
-        "determination": 213,
-        "aggression": 156,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 175,
         "bravery": 175,
-        "stability": 194,
+        "stability": 175,
         "concentration": 194,
         "thinkingSpeed": 213
       },
       "tactical": {
         "positioning": 213,
-        "marking": 118,
+        "marking": 80,
         "offTheBall": 232,
         "anticipation": 232,
-        "vision": 232,
-        "decisions": 232,
-        "communication": 194,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
         "gameReading": 213,
         "tacticalDiscipline": 194,
-        "gameManagement": 194
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -96,8 +96,8 @@
         "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 194,
-        "consistency": 213,
-        "ambition": 213,
+        "consistency": 194,
+        "ambition": 194,
         "bigGameTemperament": 194
       }
     },

@@ -10,10 +10,10 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "CFW",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CAM", "level": 4 }
     ],
     "foot": "right",
     "stature": 213,
@@ -21,52 +21,52 @@
     "mainClub": "acf-fiorentina-1926",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 232,
-        "finishing": 194,
-        "longShots": 175,
-        "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 175,
-        "heading": 156,
-        "tackling": 99,
-        "sliding": 80
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
         "pace": 194,
         "acceleration": 194,
         "agility": 194,
         "balance": 194,
-        "strength": 156,
+        "strength": 194,
         "stamina": 175,
-        "elevation": 156,
+        "elevation": 194,
         "reactions": 194,
         "flexibility": 175,
-        "robustness": 156
+        "robustness": 194
       },
       "mental": {
-        "composure": 213,
+        "composure": 194,
         "workRate": 194,
         "leadership": 175,
-        "flair": 213,
+        "flair": 194,
         "determination": 194,
-        "aggression": 156,
-        "bravery": 156,
+        "aggression": 194,
+        "bravery": 194,
         "stability": 175,
         "concentration": 194,
-        "thinkingSpeed": 213
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 99,
+        "positioning": 213,
+        "marking": 80,
         "offTheBall": 213,
         "anticipation": 194,
-        "vision": 213,
-        "decisions": 213,
+        "vision": 175,
+        "decisions": 194,
         "communication": 175,
         "gameReading": 194,
         "tacticalDiscipline": 175,
-        "gameManagement": 175
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,7 +83,7 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 175,
+        "versatility": 156,
         "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 175,

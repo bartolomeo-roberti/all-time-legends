@@ -11,10 +11,11 @@
     "skinTone": "dark"
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "CFW",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "CAM", "level": 4 }
     ],
     "foot": "right",
     "stature": 213,
@@ -22,52 +23,52 @@
     "mainClub": "fc-st-pauli-1910",
     "attributes": {
       "technical": {
-        "ballControl": 232,
-        "dribbling": 232,
-        "finishing": 194,
-        "longShots": 194,
-        "shortPassing": 232,
-        "longPassing": 213,
-        "crossing": 194,
-        "heading": 175,
-        "tackling": 175,
-        "sliding": 156
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 213,
-        "balance": 213,
-        "strength": 194,
-        "stamina": 213,
-        "elevation": 175,
-        "reactions": 213,
-        "flexibility": 194,
-        "robustness": 194
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
-        "composure": 213,
-        "workRate": 213,
-        "leadership": 194,
-        "flair": 213,
-        "determination": 213,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 194,
-        "concentration": 213,
-        "thinkingSpeed": 213
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 175,
-        "offTheBall": 213,
-        "anticipation": 213,
-        "vision": 232,
-        "decisions": 232,
-        "communication": 194,
-        "gameReading": 213,
-        "tacticalDiscipline": 213,
-        "gameManagement": 213
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -82,19 +83,19 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 213,
-        "versatility": 213,
-        "adaptability": 213,
-        "injuryResistance": 213,
-        "sportsmanship": 213,
-        "roleLearning": 213,
-        "consistency": 213,
-        "ambition": 213,
-        "bigGameTemperament": 213
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
-    "playingStyle": "Midfielder known for creativity and set-piece delivery; modern playmaker.",
+    "playingStyle": "Forward known for creativity and set-piece delivery; modern playmaker.",
     "careerSummary": "Emerged at St. Pauli; peak at Freiburg (2020-22); Ghanaian playmaker in Bundesliga.",
     "career": [
       { "season": "2014/15", "club": "tsv-havelse-1912", "apps": 4, "goals": 2 },

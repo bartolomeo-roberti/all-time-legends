@@ -9,12 +9,12 @@
   "nationality": "COL",
   "appearance": { "height": 163, "hairStyle": "crest", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "CFW",
     "otherPositions": [
-      { "position": "CFW", "level": 3 },
       { "position": "LAM", "level": 3 },
-      { "position": "RAM", "level": 3 }
+      { "position": "RAM", "level": 3 },
+      { "position": "CAM", "level": 4 }
     ],
     "foot": "right",
     "stature": 194,
@@ -22,51 +22,51 @@
     "mainClub": "santos-laguna-1982",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 232,
+        "ballControl": 194,
+        "dribbling": 213,
         "finishing": 194,
         "longShots": 175,
-        "shortPassing": 194,
+        "shortPassing": 175,
         "longPassing": 156,
         "crossing": 156,
-        "heading": 118,
-        "tackling": 99,
-        "sliding": 80
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 194,
+        "pace": 213,
         "acceleration": 213,
         "agility": 213,
         "balance": 194,
-        "strength": 137,
+        "strength": 156,
         "stamina": 175,
         "elevation": 156,
         "reactions": 194,
         "flexibility": 175,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 194,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 213,
+        "flair": 194,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 137,
+        "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 99,
+        "positioning": 194,
+        "marking": 80,
         "offTheBall": 194,
         "anticipation": 194,
-        "vision": 194,
-        "decisions": 194,
+        "vision": 175,
+        "decisions": 175,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -86,7 +86,7 @@
         "professionalism": 175,
         "versatility": 175,
         "adaptability": 175,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 175,
         "consistency": 175,
@@ -95,7 +95,7 @@
       }
     },
     "playingStyle": "Skilled forward known for agility, creativity, and goal-scoring ability; a standout in Colombia’s 2010s attacking setups.",
-    "careerSummary": "Darwin Quintero was a midfielder at Deportes Tolima from 2005-2007, then Santos Laguna from 2008-2015, and Club América from 2014-2018, and later at América de Cali before joining Deportivo Pereira.",
+    "careerSummary": "Darwin Quintero was an attacker at Deportes Tolima from 2005-2007, then Santos Laguna from 2008-2015, and Club América from 2014-2018, and later at América de Cali before joining Deportivo Pereira.",
     "career": [
       { "season": "2005", "club": "deportes-tolima-1954", "apps": 1, "goals": 0 },
       { "season": "2006", "club": "deportes-tolima-1954", "apps": 42, "goals": 19 },

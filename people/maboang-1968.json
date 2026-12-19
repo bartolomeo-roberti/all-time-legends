@@ -4,10 +4,10 @@
   "nationality": "CMR",
   "appearance": { "height": 169, "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "CFW",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CAM", "level": 4 }
     ],
     "foot": "right",
     "stature": 175,
@@ -15,52 +15,52 @@
     "mainClub": "rio-ave-f-c-1939",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 194,
-        "finishing": 156,
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 194,
         "longShots": 156,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 156,
-        "heading": 137,
-        "tackling": 118,
-        "sliding": 99
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 42
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 175,
         "balance": 175,
-        "strength": 156,
-        "stamina": 175,
-        "elevation": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 175,
-        "leadership": 156,
-        "flair": 194,
+        "leadership": 137,
+        "flair": 156,
         "determination": 175,
-        "aggression": 156,
+        "aggression": 175,
         "bravery": 156,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 118,
-        "offTheBall": 175,
+        "marking": 61,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 194,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -75,16 +75,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "playingStyle": "1980s-90s Cameroonian striker known for clinical finishing; poacher’s movement in the box.",

@@ -10,10 +10,10 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "CFW",
     "otherPositions": [
-      { "position": "CFW", "level": 3 }
+      { "position": "CAM", "level": 4 }
     ],
     "foot": "right",
     "stature": 175,
@@ -22,50 +22,50 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 175,
-        "finishing": 156,
+        "dribbling": 194,
+        "finishing": 213,
         "longShots": 175,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 137,
-        "heading": 118,
-        "tackling": 99,
-        "sliding": 80
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 175,
-        "balance": 175,
-        "strength": 137,
-        "stamina": 156,
-        "elevation": 118,
-        "reactions": 175,
-        "flexibility": 137,
-        "robustness": 137
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
-        "workRate": 175,
-        "leadership": 137,
-        "flair": 194,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 99,
+        "positioning": 194,
+        "marking": 80,
         "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 194,
+        "anticipation": 194,
+        "vision": 175,
         "decisions": 175,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -81,16 +81,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "playingStyle": "CFW known for clinical finishing and off-ball movement; prolific poacher in Croatia's mid-2000s attack.",
