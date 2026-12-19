@@ -10,11 +10,13 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RMF",
+    "role": "defender",
+    "mainPosition": "CDF",
     "otherPositions": [
       { "position": "RDF", "level": 3 },
-      { "position": "LDF", "level": 3 }
+      { "position": "LDF", "level": 3 },
+      { "position": "CDM", "level": 3 },
+      { "position": "CMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 137,

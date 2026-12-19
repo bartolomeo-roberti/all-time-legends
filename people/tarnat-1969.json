@@ -4,10 +4,11 @@
   "nationality": "GER",
   "appearance": { "height": 186, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LMF",
+    "role": "defender",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "LMF", "level": 3 },
+      { "position": "LDM", "level": 2 }
     ],
     "foot": "left",
     "stature": 194,

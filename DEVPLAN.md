@@ -553,3 +553,14 @@ Of the 10, 3 were already at 6.0 stars or more (Davies acceleration, Gregg refle
 Requested by the operator on 2026-12-19 from the player card: Cafu's main position was right midfield, with right-back at level 3. English Wikipedia names him a right-back, says he moved from right midfield to wing-back, and that he could also play at centre-back. Now main position right-back (role defender), right midfield (the wing-back slot) at level 4, centre-back at level 3. His ratings are left as they are: they already describe a right-back. Released as v0.6.9.
 
 - [x] apply the positions through `scripts/apply-role-fixes.ts`, build, validate, commit, push, release v0.6.9
+
+## ✅ M-GK-8 Full-backs and wing-backs: main position and wing-back slot follow what the sources say
+
+Requested by the operator on 2026-12-19, after Cafu. 201 players were read against their English Wikipedia article and decided one by one: Marcelo, Nilton Santos and Zambrotta, the 13 wide midfielders whose text calls them full-backs, and the 185 full-backs with a wide slot under level 4 and an attacking style. Each decision carries the article's words as its reason. Main position follows the position the article names first, the wing-back slot (right or left midfield on his side) is 4 for a wing-back or attacking full-back and 3 for one who also played wide, centre-back and every other position follow the article's wording (3 regular, 2 occasional), and nothing is lowered. Roberto Carlos was already right.
+
+99 players changed: 162 position entries (117 added, 45 raised), 17 main positions. Of the 13 wide midfielders, 7 become full-backs (Benarrivo, Bjørnebye, Maggio, Sorín, Tarnat, Candela, Zhirkov) and Sennikov a centre-back; the other 5 keep their main position. Other main changes: Angelov to defensive midfield, Breitner to central midfield (left-back and left wing-back kept at 4), Chipciu to left forward, Jarni to left midfield (the position a "left winger or wing-back" shares), Terim to centre-back, and the right and left side corrected for Sakai, Vermijl, Lee Young-pyo and McGrain. 102 players are unchanged because the article gave no evidence or called them defensive. Ratings are not touched, also for the 12 whose line changed. Released as v0.6.10.
+
+- [x] four named players: Marcelo, Nilton Santos, Zambrotta (Roberto Carlos unchanged)
+- [x] 13 wide midfielders described as full-backs
+- [x] 186 full-backs with a wide slot under 4: decisions one by one with the reason
+- [x] apply, build, validate, commit, push, release v0.6.10

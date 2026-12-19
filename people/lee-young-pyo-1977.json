@@ -13,12 +13,14 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "RDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDM", "level": 2 },
-      { "position": "RDM", "level": 2 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
       { "position": "RMF", "level": 3 },
-      { "position": "LDF", "level": 3 }
+      { "position": "LMF", "level": 4 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDF", "level": 3 }
     ],
     "foot": "right",
     "stature": 194,

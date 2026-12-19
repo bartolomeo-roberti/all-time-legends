@@ -1,6 +1,6 @@
 {
   "formatVersion": "1.1",
-  "fingerprint": "sha256:2e36b302483f1d27c4eaeb7ff84518e072713b1455ffa9634f86c138455bc063",
+  "fingerprint": "sha256:db9806c18b8f6e15463cf740cd75b46668b468c3ecd34040070a66cf6af41848",
   "manifest": {
     "formatVersion": "1.1",
     "kind": "almanac",
@@ -1153,7 +1153,9 @@
         "otherPositions": [
           { "position": "RDM", "level": 3 },
           { "position": "RMF", "level": 3 },
-          { "position": "CDM", "level": 1 }
+          { "position": "CDM", "level": 1 },
+          { "position": "CDF", "level": 2 },
+          { "position": "RFW", "level": 3 }
         ],
         "foot": "right",
         "stature": 194,
@@ -16386,7 +16388,7 @@
           { "position": "RDM", "level": 2 },
           { "position": "RAM", "level": 2 },
           { "position": "RFW", "level": 3 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 4 }
         ],
         "foot": "right",
         "stature": 194,
@@ -39121,7 +39123,11 @@
         "otherPositions": [
           { "position": "CDF", "level": 3 },
           { "position": "RDM", "level": 2 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 3 },
+          { "position": "CMF", "level": 3 },
+          { "position": "RFW", "level": 3 },
+          { "position": "LMF", "level": 3 },
+          { "position": "LDF", "level": 3 }
         ],
         "foot": "right",
         "stature": 194,
@@ -40128,7 +40134,7 @@
         "mainPosition": "RDF",
         "otherPositions": [
           { "position": "RDM", "level": 2 },
-          { "position": "CMF", "level": 2 },
+          { "position": "CMF", "level": 3 },
           { "position": "RMF", "level": 2 },
           { "position": "RAM", "level": 4 }
         ],
@@ -69137,7 +69143,8 @@
         "mainPosition": "RDF",
         "otherPositions": [
           { "position": "CMF", "level": 3 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 3 },
+          { "position": "RFW", "level": 3 }
         ],
         "foot": "right",
         "stature": 137,
@@ -69417,11 +69424,14 @@
         "skinTone": "light"
       },
       "player": {
-        "role": "defender",
-        "mainPosition": "RDF",
+        "role": "midfielder",
+        "mainPosition": "CDM",
         "otherPositions": [
           { "position": "RMF", "level": 2 },
-          { "position": "RDM", "level": 3 }
+          { "position": "RDM", "level": 3 },
+          { "position": "CDF", "level": 3 },
+          { "position": "RDF", "level": 3 },
+          { "position": "LDF", "level": 3 }
         ],
         "foot": "right",
         "stature": 137,
@@ -69818,7 +69828,8 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 3 },
+          { "position": "CMF", "level": 2 }
         ],
         "foot": "right",
         "stature": 156,
@@ -77649,7 +77660,7 @@
         "mainPosition": "RDF",
         "otherPositions": [
           { "position": "RFW", "level": 3 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 4 }
         ],
         "foot": "right",
         "stature": 175,
@@ -77824,7 +77835,9 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RMF", "level": 2 }
+          { "position": "RMF", "level": 2 },
+          { "position": "LDF", "level": 3 },
+          { "position": "CDF", "level": 2 }
         ],
         "foot": "right",
         "stature": 137,
@@ -79771,7 +79784,8 @@
         "otherPositions": [
           { "position": "LMF", "level": 3 },
           { "position": "CDM", "level": 2 },
-          { "position": "LDM", "level": 3 }
+          { "position": "LDM", "level": 3 },
+          { "position": "CMF", "level": 3 }
         ],
         "foot": "left",
         "stature": 213,
@@ -94133,7 +94147,7 @@
           { "position": "RDF", "level": 3 },
           { "position": "LDM", "level": 2 },
           { "position": "RDM", "level": 2 },
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 4 }
         ],
         "foot": "left",
         "stature": 232,
@@ -138820,7 +138834,8 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 3 },
+          { "position": "LFW", "level": 2 }
         ],
         "foot": "left",
         "stature": 156,
@@ -141168,7 +141183,9 @@
         "mainPosition": "RDF",
         "otherPositions": [
           { "position": "RDM", "level": 2 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 3 },
+          { "position": "CMF", "level": 3 },
+          { "position": "CDM", "level": 2 }
         ],
         "foot": "right",
         "stature": 213,
@@ -144029,11 +144046,12 @@
         "skinTone": "light"
       },
       "player": {
-        "role": "midfielder",
-        "mainPosition": "LMF",
+        "role": "defender",
+        "mainPosition": "RDF",
         "otherPositions": [
           { "position": "LDF", "level": 3 },
-          { "position": "RDF", "level": 3 }
+          { "position": "RMF", "level": 4 },
+          { "position": "LMF", "level": 3 }
         ],
         "foot": "left",
         "stature": 194,
@@ -157583,7 +157601,8 @@
         "otherPositions": [
           { "position": "RDF", "level": 2 },
           { "position": "LDM", "level": 1 },
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 3 },
+          { "position": "LFW", "level": 3 }
         ],
         "foot": "left",
         "stature": 194,
@@ -167664,11 +167683,8 @@
         "skinTone": "light"
       },
       "player": {
-        "role": "midfielder",
-        "mainPosition": "LMF",
-        "otherPositions": [
-          { "position": "LDF", "level": 3 }
-        ],
+        "role": "defender",
+        "mainPosition": "LDF",
         "foot": "left",
         "stature": 175,
         "primeYear": 1995,
@@ -182095,7 +182111,8 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RMF", "level": 2 }
+          { "position": "RMF", "level": 2 },
+          { "position": "CDF", "level": 3 }
         ],
         "foot": "right",
         "stature": 175,
@@ -192231,7 +192248,8 @@
           { "position": "LDM", "level": 2 },
           { "position": "RDM", "level": 2 },
           { "position": "CDM", "level": 3 },
-          { "position": "LMF", "level": 2 }
+          { "position": "LMF", "level": 2 },
+          { "position": "CDF", "level": 3 }
         ],
         "foot": "left",
         "stature": 175,
@@ -197479,11 +197497,12 @@
         "features": "Iconic counter-culture look with long curly hair and full beard; charismatic and outspoken on and off the pitch"
       },
       "player": {
-        "role": "defender",
-        "mainPosition": "LDF",
+        "role": "midfielder",
+        "mainPosition": "CMF",
         "otherPositions": [
-          { "position": "CMF", "level": 3 },
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 4 },
+          { "position": "LDF", "level": 4 },
+          { "position": "LFW", "level": 2 }
         ],
         "foot": "right",
         "stature": 232,
@@ -199671,7 +199690,8 @@
           { "position": "CDM", "level": 2 },
           { "position": "LDM", "level": 1 },
           { "position": "RDM", "level": 1 },
-          { "position": "LMF", "level": 2 }
+          { "position": "LMF", "level": 3 },
+          { "position": "LFW", "level": 3 }
         ],
         "foot": "left",
         "stature": 194,
@@ -212389,7 +212409,7 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 4 }
         ],
         "foot": "right",
         "stature": 175,
@@ -224458,7 +224478,10 @@
         "otherPositions": [
           { "position": "RMF", "level": 2 },
           { "position": "LDF", "level": 3 },
-          { "position": "RAM", "level": 3 }
+          { "position": "RAM", "level": 3 },
+          { "position": "RFW", "level": 3 },
+          { "position": "LFW", "level": 2 },
+          { "position": "CMF", "level": 3 }
         ],
         "foot": "right",
         "stature": 232,
@@ -226495,7 +226518,7 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 },
+          { "position": "LMF", "level": 4 },
           { "position": "LDM", "level": 2 },
           { "position": "CDF", "level": 3 }
         ],
@@ -235706,7 +235729,9 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RMF", "level": 2 }
+          { "position": "RMF", "level": 2 },
+          { "position": "LDF", "level": 2 },
+          { "position": "CDF", "level": 2 }
         ],
         "foot": "right",
         "stature": 137,
@@ -251525,7 +251550,9 @@
         "otherPositions": [
           { "position": "LDM", "level": 2 },
           { "position": "RDM", "level": 2 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 3 },
+          { "position": "RFW", "level": 3 },
+          { "position": "CFW", "level": 3 }
         ],
         "foot": "right",
         "stature": 175,
@@ -258927,7 +258954,7 @@
         "mainPosition": "LDF",
         "otherPositions": [
           { "position": "LDM", "level": 2 },
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 4 }
         ],
         "foot": "left",
         "stature": 213,
@@ -259358,12 +259385,14 @@
         "skinTone": "light"
       },
       "player": {
-        "role": "defender",
-        "mainPosition": "LDF",
+        "role": "forward",
+        "mainPosition": "LFW",
         "otherPositions": [
           { "position": "RDF", "level": 3 },
           { "position": "LMF", "level": 3 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 3 },
+          { "position": "CAM", "level": 3 },
+          { "position": "LDF", "level": 2 }
         ],
         "foot": "right",
         "stature": 194,
@@ -275342,7 +275371,8 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 3 },
+          { "position": "CMF", "level": 2 }
         ],
         "foot": "left",
         "stature": 213,
@@ -278484,7 +278514,7 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 4 }
         ],
         "foot": "right",
         "stature": 175,
@@ -293857,7 +293887,8 @@
         "otherPositions": [
           { "position": "LDM", "level": 2 },
           { "position": "CDM", "level": 2 },
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 3 },
+          { "position": "CDF", "level": 3 }
         ],
         "foot": "left",
         "stature": 232,
@@ -298474,7 +298505,7 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 4 }
         ],
         "foot": "left",
         "stature": 213,
@@ -300233,7 +300264,8 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RMF", "level": 2 }
+          { "position": "RMF", "level": 2 },
+          { "position": "LDF", "level": 2 }
         ],
         "foot": "right",
         "stature": 137,
@@ -304837,8 +304869,10 @@
         "otherPositions": [
           { "position": "RDM", "level": 2 },
           { "position": "LDM", "level": 2 },
-          { "position": "RMF", "level": 2 },
-          { "position": "LDF", "level": 3 }
+          { "position": "RMF", "level": 4 },
+          { "position": "LDF", "level": 3 },
+          { "position": "RFW", "level": 2 },
+          { "position": "LFW", "level": 2 }
         ],
         "foot": "right",
         "stature": 213,
@@ -316776,7 +316810,8 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 4 },
+          { "position": "LFW", "level": 2 }
         ],
         "foot": "left",
         "stature": 137,
@@ -321491,7 +321526,8 @@
           { "position": "LFW", "level": 1 },
           { "position": "LAM", "level": 2 },
           { "position": "RAM", "level": 2 },
-          { "position": "RFW", "level": 1 }
+          { "position": "RFW", "level": 1 },
+          { "position": "CMF", "level": 2 }
         ],
         "foot": "right",
         "stature": 156,
@@ -322500,7 +322536,8 @@
         "mainPosition": "RDF",
         "otherPositions": [
           { "position": "LDF", "level": 3 },
-          { "position": "RMF", "level": 2 }
+          { "position": "RMF", "level": 2 },
+          { "position": "CDF", "level": 2 }
         ],
         "foot": "right",
         "stature": 213,
@@ -324621,7 +324658,7 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 2 }
+          { "position": "LMF", "level": 4 }
         ],
         "foot": "left",
         "stature": 137,
@@ -326230,7 +326267,7 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 4 }
         ],
         "foot": "left",
         "stature": 194,
@@ -327201,7 +327238,8 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 3 },
+          { "position": "CDF", "level": 2 }
         ],
         "foot": "left",
         "stature": 137,
@@ -359025,7 +359063,7 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 4 }
         ],
         "foot": "left",
         "stature": 194,
@@ -382016,7 +382054,8 @@
           { "position": "CDM", "level": 3 },
           { "position": "LDM", "level": 2 },
           { "position": "RMF", "level": 3 },
-          { "position": "LMF", "level": 2 }
+          { "position": "LMF", "level": 2 },
+          { "position": "RFW", "level": 3 }
         ],
         "foot": "right",
         "stature": 213,
@@ -401632,7 +401671,8 @@
           { "position": "LMF", "level": 3 },
           { "position": "LDM", "level": 2 },
           { "position": "RDM", "level": 1 },
-          { "position": "CMF", "level": 2 }
+          { "position": "CMF", "level": 2 },
+          { "position": "LFW", "level": 2 }
         ],
         "foot": "left",
         "stature": 213,
@@ -410149,7 +410189,8 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "CDF", "level": 1 }
+          { "position": "CDF", "level": 1 },
+          { "position": "RMF", "level": 4 }
         ],
         "foot": "right",
         "stature": 232,
@@ -415526,7 +415567,8 @@
         "mainPosition": "RDF",
         "otherPositions": [
           { "position": "CFW", "level": 3 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 3 },
+          { "position": "RFW", "level": 3 }
         ],
         "foot": "right",
         "stature": 175,
@@ -431366,7 +431408,7 @@
       },
       "player": {
         "role": "defender",
-        "mainPosition": "LDF",
+        "mainPosition": "CDF",
         "otherPositions": [
           { "position": "LMF", "level": 2 }
         ],
@@ -483297,6 +483339,10 @@
       "player": {
         "role": "defender",
         "mainPosition": "RDF",
+        "otherPositions": [
+          { "position": "RMF", "level": 4 },
+          { "position": "CDF", "level": 2 }
+        ],
         "foot": "right",
         "stature": 137,
         "primeYear": 1997,
@@ -483608,6 +483654,11 @@
       "player": {
         "role": "defender",
         "mainPosition": "RDF",
+        "otherPositions": [
+          { "position": "CDF", "level": 3 },
+          { "position": "RMF", "level": 2 },
+          { "position": "RFW", "level": 2 }
+        ],
         "foot": "right",
         "stature": 232,
         "primeYear": 2001,
@@ -501281,7 +501332,9 @@
         "otherPositions": [
           { "position": "LDM", "level": 2 },
           { "position": "CDM", "level": 2 },
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 3 },
+          { "position": "LFW", "level": 2 },
+          { "position": "CMF", "level": 2 }
         ],
         "foot": "left",
         "stature": 175,
@@ -518230,9 +518283,8 @@
       },
       "player": {
         "role": "defender",
-        "mainPosition": "RDF",
+        "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LDF", "level": 3 },
           { "position": "RMF", "level": 2 }
         ],
         "foot": "right",
@@ -624716,7 +624768,8 @@
         "mainPosition": "RDF",
         "otherPositions": [
           { "position": "CDF", "level": 3 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 3 },
+          { "position": "LDF", "level": 2 }
         ],
         "foot": "right",
         "stature": 213,
@@ -632924,8 +632977,9 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RDM", "level": 2 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RDM", "level": 3 },
+          { "position": "RMF", "level": 3 },
+          { "position": "CDM", "level": 3 }
         ],
         "foot": "right",
         "stature": 156,
@@ -639880,12 +639934,13 @@
         "features": "A versatile and energetic player with a lean physique. He moved with a fluid, almost springy gait, always ready to cover ground."
       },
       "player": {
-        "role": "defender",
-        "mainPosition": "LDF",
+        "role": "midfielder",
+        "mainPosition": "LMF",
         "otherPositions": [
           { "position": "RDF", "level": 3 },
           { "position": "RDM", "level": 2 },
-          { "position": "LMF", "level": 3 }
+          { "position": "LFW", "level": 3 },
+          { "position": "LDF", "level": 3 }
         ],
         "foot": "left",
         "stature": 232,
@@ -697645,7 +697700,7 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 4 }
         ],
         "foot": "left",
         "stature": 194,
@@ -758218,7 +758273,8 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 3 },
+          { "position": "LAM", "level": 2 }
         ],
         "foot": "left",
         "stature": 175,
@@ -792441,7 +792497,8 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 4 },
+          { "position": "LFW", "level": 2 }
         ],
         "foot": "left",
         "stature": 137,
@@ -798741,12 +798798,14 @@
       },
       "player": {
         "role": "defender",
-        "mainPosition": "RDF",
+        "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LDM", "level": 2 },
-          { "position": "RDM", "level": 2 },
+          { "position": "LDM", "level": 3 },
+          { "position": "RDM", "level": 3 },
           { "position": "RMF", "level": 3 },
-          { "position": "LDF", "level": 3 }
+          { "position": "LMF", "level": 4 },
+          { "position": "CDM", "level": 3 },
+          { "position": "RDF", "level": 3 }
         ],
         "foot": "right",
         "stature": 194,
@@ -814560,7 +814619,8 @@
         "mainPosition": "LDF",
         "otherPositions": [
           { "position": "LDM", "level": 2 },
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 4 },
+          { "position": "LFW", "level": 2 }
         ],
         "foot": "left",
         "stature": 232,
@@ -824942,7 +825002,8 @@
         "otherPositions": [
           { "position": "RDM", "level": 3 },
           { "position": "RMF", "level": 3 },
-          { "position": "RAM", "level": 2 }
+          { "position": "RAM", "level": 2 },
+          { "position": "RFW", "level": 3 }
         ],
         "foot": "right",
         "stature": 213,
@@ -834326,7 +834387,7 @@
         "mainPosition": "LDF",
         "otherPositions": [
           { "position": "LDM", "level": 2 },
-          { "position": "CDF", "level": 2 },
+          { "position": "CDF", "level": 3 },
           { "position": "LMF", "level": 3 }
         ],
         "foot": "left",
@@ -836647,7 +836708,8 @@
         "mainPosition": "RDF",
         "otherPositions": [
           { "position": "CDM", "level": 2 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 3 },
+          { "position": "CDF", "level": 2 }
         ],
         "foot": "right",
         "stature": 194,
@@ -843880,13 +843942,14 @@
         "features": "Possesses a strong, athletic build, often appearing ready for action. He has a determined posture and a no-nonsense stride."
       },
       "player": {
-        "role": "midfielder",
-        "mainPosition": "RMF",
+        "role": "defender",
+        "mainPosition": "RDF",
         "otherPositions": [
           { "position": "RDM", "level": 2 },
           { "position": "LDM", "level": 2 },
           { "position": "CDM", "level": 2 },
-          { "position": "RDF", "level": 3 }
+          { "position": "RMF", "level": 4 },
+          { "position": "RFW", "level": 3 }
         ],
         "foot": "right",
         "stature": 194,
@@ -867016,10 +867079,11 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 },
+          { "position": "LMF", "level": 4 },
           { "position": "LDM", "level": 2 },
           { "position": "RDM", "level": 1 },
-          { "position": "LAM", "level": 4 }
+          { "position": "LAM", "level": 4 },
+          { "position": "LFW", "level": 3 }
         ],
         "foot": "left",
         "stature": 232,
@@ -870046,7 +870110,7 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RMF", "level": 2 }
+          { "position": "RMF", "level": 3 }
         ],
         "foot": "right",
         "stature": 137,
@@ -888156,7 +888220,8 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 3 },
+          { "position": "CDF", "level": 3 }
         ],
         "foot": "left",
         "stature": 137,
@@ -898097,7 +898162,8 @@
           { "position": "LDM", "level": 3 },
           { "position": "RDM", "level": 3 },
           { "position": "CDM", "level": 2 },
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 4 },
+          { "position": "LFW", "level": 2 }
         ],
         "foot": "left",
         "stature": 213,
@@ -899705,7 +899771,10 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 4 },
+          { "position": "LDF", "level": 3 },
+          { "position": "CDF", "level": 3 },
+          { "position": "RAM", "level": 2 }
         ],
         "foot": "right",
         "stature": 156,
@@ -905884,10 +905953,11 @@
       },
       "player": {
         "role": "defender",
-        "mainPosition": "LDF",
+        "mainPosition": "RDF",
         "otherPositions": [
           { "position": "LMF", "level": 3 },
-          { "position": "RDF", "level": 3 }
+          { "position": "RMF", "level": 4 },
+          { "position": "LDF", "level": 3 }
         ],
         "foot": "left",
         "stature": 232,
@@ -911542,7 +911612,9 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RMF", "level": 2 }
+          { "position": "RMF", "level": 2 },
+          { "position": "CDF", "level": 3 },
+          { "position": "CMF", "level": 2 }
         ],
         "foot": "right",
         "stature": 194,
@@ -1000390,7 +1000462,7 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 1 },
+          { "position": "LMF", "level": 4 },
           { "position": "LAM", "level": 3 }
         ],
         "foot": "left",
@@ -1009178,7 +1009250,7 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 4 }
         ],
         "foot": "left",
         "stature": 213,
@@ -1015505,7 +1015577,8 @@
         "mainPosition": "RDF",
         "otherPositions": [
           { "position": "LDM", "level": 2 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 4 },
+          { "position": "CDF", "level": 3 }
         ],
         "foot": "right",
         "stature": 232,
@@ -1037605,7 +1037678,8 @@
         "mainPosition": "RDF",
         "otherPositions": [
           { "position": "CMF", "level": 3 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 3 },
+          { "position": "RFW", "level": 3 }
         ],
         "foot": "right",
         "stature": 137,
@@ -1067773,7 +1067847,7 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 4 }
         ],
         "foot": "left",
         "stature": 137,
@@ -1091987,7 +1092061,10 @@
         "mainPosition": "LMF",
         "otherPositions": [
           { "position": "LDF", "level": 3 },
-          { "position": "RDF", "level": 3 }
+          { "position": "RDF", "level": 3 },
+          { "position": "CMF", "level": 2 },
+          { "position": "CDM", "level": 2 },
+          { "position": "CDF", "level": 2 }
         ],
         "foot": "right",
         "stature": 175,
@@ -1164423,7 +1164500,7 @@
         "mainPosition": "LDF",
         "otherPositions": [
           { "position": "LDM", "level": 2 },
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 4 }
         ],
         "foot": "left",
         "stature": 213,
@@ -1175820,7 +1175897,8 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 3 },
+          { "position": "RFW", "level": 2 }
         ],
         "foot": "right",
         "stature": 137,
@@ -1239797,7 +1239875,8 @@
         "otherPositions": [
           { "position": "CDM", "level": 2 },
           { "position": "RDM", "level": 2 },
-          { "position": "RMF", "level": 2 }
+          { "position": "RMF", "level": 2 },
+          { "position": "CDF", "level": 2 }
         ],
         "foot": "right",
         "stature": 156,
@@ -1244397,11 +1244476,13 @@
         "skinTone": "light"
       },
       "player": {
-        "role": "midfielder",
-        "mainPosition": "RMF",
+        "role": "defender",
+        "mainPosition": "CDF",
         "otherPositions": [
           { "position": "RDF", "level": 3 },
-          { "position": "LDF", "level": 3 }
+          { "position": "LDF", "level": 3 },
+          { "position": "CDM", "level": 3 },
+          { "position": "CMF", "level": 3 }
         ],
         "foot": "right",
         "stature": 137,
@@ -1249885,8 +1249966,8 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 3 },
-          { "position": "LFW", "level": 2 }
+          { "position": "LMF", "level": 4 },
+          { "position": "LFW", "level": 3 }
         ],
         "foot": "left",
         "stature": 213,
@@ -1265495,7 +1265576,8 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 2 }
+          { "position": "LMF", "level": 3 },
+          { "position": "LFW", "level": 3 }
         ],
         "foot": "left",
         "stature": 213,
@@ -1284800,12 +1284882,14 @@
         "features": "He has a compact, muscular build that suggests explosive power. His gait is energetic and purposeful, always seeming ready to surge forward."
       },
       "player": {
-        "role": "midfielder",
-        "mainPosition": "LMF",
+        "role": "defender",
+        "mainPosition": "LDF",
         "otherPositions": [
           { "position": "RDF", "level": 3 },
           { "position": "CDM", "level": 2 },
-          { "position": "LDF", "level": 3 }
+          { "position": "LMF", "level": 4 },
+          { "position": "CDF", "level": 2 },
+          { "position": "LFW", "level": 2 }
         ],
         "foot": "left",
         "stature": 175,
@@ -1290874,7 +1290958,7 @@
         "otherPositions": [
           { "position": "RDM", "level": 3 },
           { "position": "CDM", "level": 2 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 4 }
         ],
         "foot": "right",
         "stature": 232,
@@ -1295686,7 +1295770,9 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RMF", "level": 2 }
+          { "position": "RMF", "level": 2 },
+          { "position": "CDF", "level": 3 },
+          { "position": "CDM", "level": 2 }
         ],
         "foot": "right",
         "stature": 194,
@@ -1332251,7 +1332337,7 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 2 }
+          { "position": "LMF", "level": 4 }
         ],
         "foot": "right",
         "stature": 232,
@@ -1333748,10 +1333834,11 @@
       "nationality": "GER",
       "appearance": { "height": 186, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
       "player": {
-        "role": "midfielder",
-        "mainPosition": "LMF",
+        "role": "defender",
+        "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LDF", "level": 3 }
+          { "position": "LMF", "level": 3 },
+          { "position": "LDM", "level": 2 }
         ],
         "foot": "left",
         "stature": 194,
@@ -1343032,7 +1343119,8 @@
         "otherPositions": [
           { "position": "LMF", "level": 3 },
           { "position": "LAM", "level": 2 },
-          { "position": "LFW", "level": 1 }
+          { "position": "LFW", "level": 1 },
+          { "position": "CDF", "level": 2 }
         ],
         "foot": "left",
         "stature": 232,
@@ -1364481,7 +1364569,8 @@
         "mainPosition": "RDF",
         "otherPositions": [
           { "position": "RMF", "level": 2 },
-          { "position": "LDF", "level": 3 }
+          { "position": "LDF", "level": 3 },
+          { "position": "CDF", "level": 2 }
         ],
         "foot": "right",
         "stature": 137,
@@ -1378929,7 +1379018,8 @@
         "mainPosition": "RDF",
         "otherPositions": [
           { "position": "CDM", "level": 1 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 3 },
+          { "position": "LDF", "level": 2 }
         ],
         "foot": "right",
         "stature": 213,
@@ -1394503,7 +1394593,8 @@
         "otherPositions": [
           { "position": "LDM", "level": 3 },
           { "position": "CDM", "level": 2 },
-          { "position": "LMF", "level": 3 }
+          { "position": "LMF", "level": 3 },
+          { "position": "CMF", "level": 3 }
         ],
         "foot": "left",
         "stature": 213,
@@ -1411534,9 +1411625,8 @@
       },
       "player": {
         "role": "defender",
-        "mainPosition": "LDF",
+        "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RDF", "level": 3 },
           { "position": "LMF", "level": 2 }
         ],
         "foot": "right",
@@ -1422011,11 +1422101,13 @@
         "features": "Mediterranean complexion with an angular, expressive face. Slim build for a full-back. Animated body language and energetic movement on the pitch. Slightly prominent nose."
       },
       "player": {
-        "role": "midfielder",
-        "mainPosition": "LMF",
+        "role": "defender",
+        "mainPosition": "LDF",
         "otherPositions": [
           { "position": "LDM", "level": 1 },
-          { "position": "LDF", "level": 3 }
+          { "position": "LMF", "level": 4 },
+          { "position": "RDF", "level": 3 },
+          { "position": "RFW", "level": 2 }
         ],
         "foot": "right",
         "stature": 194,
@@ -1432447,7 +1432539,9 @@
         "mainPosition": "RDF",
         "otherPositions": [
           { "position": "RDM", "level": 2 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 3 },
+          { "position": "LDF", "level": 2 },
+          { "position": "RFW", "level": 2 }
         ],
         "foot": "right",
         "stature": 194,
@@ -1441762,7 +1441856,10 @@
         "role": "defender",
         "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LMF", "level": 2 }
+          { "position": "LMF", "level": 2 },
+          { "position": "CDF", "level": 3 },
+          { "position": "CMF", "level": 2 },
+          { "position": "CFW", "level": 2 }
         ],
         "foot": "left",
         "stature": 213,
@@ -1451507,7 +1451604,7 @@
         "otherPositions": [
           { "position": "RDM", "level": 2 },
           { "position": "CDM", "level": 1 },
-          { "position": "RMF", "level": 2 }
+          { "position": "RMF", "level": 4 }
         ],
         "foot": "right",
         "stature": 232,
@@ -1476558,8 +1476655,8 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "RDM", "level": 1 },
-          { "position": "RMF", "level": 2 },
+          { "position": "RDM", "level": 2 },
+          { "position": "RMF", "level": 3 },
           { "position": "LDF", "level": 3 }
         ],
         "foot": "right",
@@ -1480560,10 +1480657,14 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "LDF", "level": 3 },
+          { "position": "LDF", "level": 4 },
           { "position": "LDM", "level": 2 },
           { "position": "RDM", "level": 2 },
-          { "position": "RMF", "level": 4 }
+          { "position": "RMF", "level": 4 },
+          { "position": "LMF", "level": 4 },
+          { "position": "CMF", "level": 2 },
+          { "position": "LFW", "level": 3 },
+          { "position": "RFW", "level": 3 }
         ],
         "foot": "right",
         "stature": 232,
@@ -1481789,9 +1481890,14 @@
         "role": "defender",
         "mainPosition": "RDF",
         "otherPositions": [
-          { "position": "LDF", "level": 2 },
+          { "position": "LDF", "level": 3 },
           { "position": "RDM", "level": 2 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 4 },
+          { "position": "LMF", "level": 3 },
+          { "position": "CDF", "level": 2 },
+          { "position": "CMF", "level": 3 },
+          { "position": "CDM", "level": 2 },
+          { "position": "RFW", "level": 2 }
         ],
         "foot": "right",
         "stature": 213,
@@ -1482819,7 +1482925,7 @@
         "otherPositions": [
           { "position": "LDM", "level": 2 },
           { "position": "RDM", "level": 2 },
-          { "position": "RMF", "level": 3 }
+          { "position": "RMF", "level": 4 }
         ],
         "foot": "right",
         "stature": 175,
@@ -1490474,11 +1490580,11 @@
         "features": "Zhirkov possessed a wiry frame and a quick, agile gait. His sharp features and intense gaze gave him a focused appearance on the pitch."
       },
       "player": {
-        "role": "midfielder",
-        "mainPosition": "LMF",
+        "role": "defender",
+        "mainPosition": "LDF",
         "otherPositions": [
-          { "position": "LFW", "level": 2 },
-          { "position": "LDF", "level": 3 }
+          { "position": "LFW", "level": 3 },
+          { "position": "LMF", "level": 3 }
         ],
         "foot": "left",
         "stature": 194,
