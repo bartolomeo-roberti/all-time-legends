@@ -564,3 +564,11 @@ Requested by the operator on 2026-12-19, after Cafu. 201 players were read again
 - [x] 13 wide midfielders described as full-backs
 - [x] 186 full-backs with a wide slot under 4: decisions one by one with the reason
 - [x] apply, build, validate, commit, push, release v0.6.10
+
+## ✅ M-GK-9 Alf-Inge Haaland rated as a right-back; Trezeguet's finishing checked
+
+Requested by the operator on 2026-12-20: `haaland-1972` carried finishing 7.0, strength 7.0, off-the-ball 7.0 and stature 6.0 (the operator saw a 98 on him) for a Premier League right-back or midfielder with 34 caps and 18 league goals, under a career summary that put him at Nottingham Forest in 1975-77. Read against English Wikipedia and re-rated. Released as v0.6.11.
+
+- [x] Alf-Inge Haaland: right-back (RDF) with CMF, RMF, RDM and CDM at level 3, role defender; style and career summary rewritten from the article; the 60 attributes re-rated (finishing 7.0 to 3.5, strength 7.0 to 5.5, tackling 4.5 to 5.5) and stature 6.0 to 5.0, the rung of a top-league starter with caps
+- [x] Trezeguet: David Trezeguet already holds finishing 7.0, the top of the scale, level with Ronaldo, Van Basten and Müller; no change. The other entry, Mahmoud Trézéguet (1994), holds 5.5 as a winger; no change
+- [x] apply, build, validate, commit, push, release v0.6.11
