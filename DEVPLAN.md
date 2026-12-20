@@ -582,3 +582,12 @@ Requested by the operator on 2026-12-20, after `jordi-cruyff-1974` stood at 6.0 
 - [x] 5 raised: Raí 4.0 to 6.0 (captain of the 1994 World Cup winners, 10 titles with São Paulo and Paris Saint-Germain), Eiður Guðjohnsen 4.0 to 5.5, Juan Manuel Asensi 4.0 to 5.5, António Veloso 4.0 to 5.5, Mokoena 4.0 to 5.5
 - [x] not written: 74 changes of a full star or more that stay inside the variance or move a player to the bottom of the scale; Komora, Kovács and Abegglen, whose files hold no caps although their articles give 37 and 68, so the new rating would be too low
 - [x] build, validate, commit, push, release v0.6.12
+
+## ✅ M-GK-11 Brothers that Wikidata does not link, checked for a rating taken from the better-known one
+
+Requested by the operator on 2026-12-21, after M-GK-10 covered the 294 footballers Wikidata links by father, sibling or relative. Candidates are the 892 pairs with the same family name and nationality born within 12 years of each other and not linked on Wikidata (783 players); the English Wikipedia text of both is read for the word brother, twin or sibling next to the other's name. 11 pairs are named as brothers by an article; the 22 players were rated again from their own record as in M-GK-10, and a change is written only where it is 1.5 stars or more, or where the record shows the player was rated above what he did. Released as v0.6.13.
+
+- [x] candidates and the brothers confirmed by their articles: 11 pairs (Gray, Anderson and Toninho, Vanoli, Allen, Mühren, Brnović, Ciss, Revelli, Doumbia, de Nigris, Rodríguez)
+- [x] 22 players rated again; 5 written: Sonny Anderson 4.0 to 6.0 (top scorer with Lyon and Monaco, Barcelona), Hervé Revelli 4.0 to 5.5, Clive Allen 4.0 to 5.0 (PFA and Football Writers' player of the year 1986-87), Seydou Doumbia 6.5 to 5.0, Ousmane Doumbia 5.0 to 4.0 (no caps, no honours)
+- [x] not written: 17 changes of 1.0 star or less, among them Gerrie Mühren 4.0 to 5.0, Aldo de Nigris 5.5 to 4.5 and Toninho 5.0 to 4.5
+- [x] build, validate, commit, push, release v0.6.13
