@@ -572,3 +572,13 @@ Requested by the operator on 2026-12-20: `haaland-1972` carried finishing 7.0, s
 - [x] Alf-Inge Haaland: right-back (RDF) with CMF, RMF, RDM and CDM at level 3, role defender; style and career summary rewritten from the article; the 60 attributes re-rated (finishing 7.0 to 3.5, strength 7.0 to 5.5, tackling 4.5 to 5.5) and stature 6.0 to 5.0, the rung of a top-league starter with caps
 - [x] Trezeguet: David Trezeguet already holds finishing 7.0, the top of the scale, level with Ronaldo, Van Basten and Müller; no change. The other entry, Mahmoud Trézéguet (1994), holds 5.5 as a winger; no change
 - [x] apply, build, validate, commit, push, release v0.6.11
+
+## ✅ M-GK-10 Father, son, brother and relative pairs checked for a rating taken from the better-known one
+
+Requested by the operator on 2026-12-20, after `jordi-cruyff-1974` stood at 6.0 stars next to Johan Cruyff at 7.0 (the case of M-GK-9 again). Wikidata links 294 footballers of the almanac by father (81 pairs), sibling (100) or relative (41). 279 were rated again from an evidence packet taken from their own file, with the relative named as a different player; 102 moved by a full star or more and 28 were written, each read against its English Wikipedia introduction. Released as v0.6.12.
+
+- [x] 18 inflated at 6.0 or 6.5 stars and lowered by 1.5 or more: Kinský (2003) 6.5 to 4.5, Alexei Eremenko 6.5 to 4.5, Fábio 6.5 to 4.5, Holmén 6.0 to 4.0, Sarpei 6.5 to 4.5, Zafirov 6.5 to 5.0, André (1989) 6.5 to 5.0, Francisco Conceição 6.5 to 5.0, Márton Dárdai 6.0 to 4.5, Corazzo 6.0 to 4.5, Pablo Forlán 6.5 to 5.0, Silviu Lung 6.5 to 5.0, Marcos Alonso 6.5 to 5.0, Miguel Veloso 6.5 to 5.0, Roman Eremenko 6.5 to 5.0, Babangida 6.5 to 5.0, Daniel Andersson 6.0 to 4.5, Béla Sárosi 6.5 to 5.0
+- [x] 5 lowered by 1.0 where the relative is the famous one: Jordi Cruyff 6.0 to 5.0, Ianis Hagi 6.0 to 5.0, Cudicini 6.5 to 5.5, Cesare Maldini 6.5 to 5.5, Ottmar Walter 6.5 to 5.5
+- [x] 5 raised: Raí 4.0 to 6.0 (captain of the 1994 World Cup winners, 10 titles with São Paulo and Paris Saint-Germain), Eiður Guðjohnsen 4.0 to 5.5, Juan Manuel Asensi 4.0 to 5.5, António Veloso 4.0 to 5.5, Mokoena 4.0 to 5.5
+- [x] not written: 74 changes of a full star or more that stay inside the variance or move a player to the bottom of the scale; Komora, Kovács and Abegglen, whose files hold no caps although their articles give 37 and 68, so the new rating would be too low
+- [x] build, validate, commit, push, release v0.6.12
