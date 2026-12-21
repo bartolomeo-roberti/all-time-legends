@@ -591,3 +591,13 @@ Requested by the operator on 2026-12-21, after M-GK-10 covered the 294 footballe
 - [x] 22 players rated again; 5 written: Sonny Anderson 4.0 to 6.0 (top scorer with Lyon and Monaco, Barcelona), Hervé Revelli 4.0 to 5.5, Clive Allen 4.0 to 5.0 (PFA and Football Writers' player of the year 1986-87), Seydou Doumbia 6.5 to 5.0, Ousmane Doumbia 5.0 to 4.0 (no caps, no honours)
 - [x] not written: 17 changes of 1.0 star or less, among them Gerrie Mühren 4.0 to 5.0, Aldo de Nigris 5.5 to 4.5 and Toninho 5.0 to 4.5
 - [x] build, validate, commit, push, release v0.6.13
+
+## ✅ M-GK-12 The last missing things: national-team caps of three old players, Doumbia, Jorginho, Zidane's heading, and the 12 whose line changed in M-GK-8
+
+Requested by the operator on 2026-12-21 ("integra le ultime cose che mancano e pubblica"), who chose all four leftovers and said Jorginho, the Chelsea and Italy midfielder who won the European Championship, is at least 6.0 stars and perhaps more, and that Zidane's heading is to be valued on the record, not on the head-butt at Materazzi. Rated again from evidence packets that name the individual awards; where a result sat near a rung, five samples at temperature 0.7 were taken and the median applied. Released as v0.6.14.
+
+- [x] Komora, Kovács and Abegglen: caps filled from their articles (Abegglen 68 caps and 34 goals; Kovács 37 for Romania and one goal in one cap for Hungary; Komora 2 caps, from the Hungarian article). Komora's file was wrong: a Hungarian midfielder at Honvéd, not a forward of Sparta Prague, so role, main position, summary and style were rewritten. Ratings: Komora 6.0 to 5.0, Kovács 6.0 to 5.0, Abegglen 6.5 to 5.5. The summaries and styles of Kovács and Abegglen were rewritten from their articles
+- [x] Seydou Doumbia 5.0 to 5.5 stars: three Swiss top-scorer awards, two Swiss and two Russian player-of-the-year awards, the 2015 Africa Cup of Nations; five of five samples gave 5.5 once his awards were named
+- [x] Jorginho stays at 6.0 stars: five samples out of five gave 6.0 with UEFA Men's Player of the Year 2021, the FIFA FIFPro World11, the European Championship, the Champions League and the Club World Cup in the packet. Zidane's heading stays at 5.0 stars: his article says he was not known for his heading but was effective in the air, and 5.0 is above Platini, Pirlo, Xavi and Modrić
+- [x] the 12 players whose role changed in M-GK-8 rated again for their new line: Angelov 4.0 to 4.5, Chipciu 5.5 to 5.0, Jarni 6.5 to 5.5, Maggio 5.5 to 5.0, Sennikov 4.0 to 4.5, Sorin 5.0 to 5.5, Tarnat 5.5 to 5.0, and Benarrivo, Bjørnebye, Breitner, Candela and Zhirkov unchanged in stature with the attributes of the new line
+- [x] build, validate, commit, push, release v0.6.14
