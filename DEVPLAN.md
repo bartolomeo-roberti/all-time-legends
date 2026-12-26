@@ -601,3 +601,10 @@ Requested by the operator on 2026-12-21 ("integra le ultime cose che mancano e p
 - [x] Jorginho stays at 6.0 stars: five samples out of five gave 6.0 with UEFA Men's Player of the Year 2021, the FIFA FIFPro World11, the European Championship, the Champions League and the Club World Cup in the packet. Zidane's heading stays at 5.0 stars: his article says he was not known for his heading but was effective in the air, and 5.0 is above Platini, Pirlo, Xavi and Modrić
 - [x] the 12 players whose role changed in M-GK-8 rated again for their new line: Angelov 4.0 to 4.5, Chipciu 5.5 to 5.0, Jarni 6.5 to 5.5, Maggio 5.5 to 5.0, Sennikov 4.0 to 4.5, Sorin 5.0 to 5.5, Tarnat 5.5 to 5.0, and Benarrivo, Bjørnebye, Breitner, Candela and Zhirkov unchanged in stature with the attributes of the new line
 - [x] build, validate, commit, push, release v0.6.14
+
+## ✅ M-POS-RIVALDO Rivaldo can play centre-forward
+
+Requested by the operator on 2026-12-26, from his card in the game: he had no centre-forward position, only right wing at level 1 and left wing at level 2.
+
+- [x] `CFW` at level 3 added to his other positions, the level Francescoli, Gullit and Burruchaga have; main position `RAM` unchanged
+- [x] build, validate, commit, push; it goes out with the next release
