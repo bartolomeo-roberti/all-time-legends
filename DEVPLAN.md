@@ -602,6 +602,13 @@ Requested by the operator on 2026-12-21 ("integra le ultime cose che mancano e p
 - [x] the 12 players whose role changed in M-GK-8 rated again for their new line: Angelov 4.0 to 4.5, Chipciu 5.5 to 5.0, Jarni 6.5 to 5.5, Maggio 5.5 to 5.0, Sennikov 4.0 to 4.5, Sorin 5.0 to 5.5, Tarnat 5.5 to 5.0, and Benarrivo, Bjørnebye, Breitner, Candela and Zhirkov unchanged in stature with the attributes of the new line
 - [x] build, validate, commit, push, release v0.6.14
 
+## ✅ M-POS-PIRLO Pirlo plays central and attacking midfield, not defence
+
+Requested by the operator on 2026-12-26, from his card in the game: it showed him as a competent centre-back. The almanac listed only `CMF` at level 2, and the format gives an unlisted `CDF` level 2 to every player whose main position is `CDM`.
+
+- [x] `CMF` from level 2 to 4, `CAM` added at 3, `CDF` listed at 1 so that the fallback does not apply; main position `CDM` unchanged
+- [x] build, validate, commit, push; it goes out with the next release
+
 ## ✅ M-POS-RIVALDO Rivaldo can play centre-forward
 
 Requested by the operator on 2026-12-26, from his card in the game: he had no centre-forward position, only right wing at level 1 and left wing at level 2.

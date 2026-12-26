@@ -1,6 +1,6 @@
 {
   "formatVersion": "1.1",
-  "fingerprint": "sha256:4e15d743896b476b6f79d9026240077d3f6a68747858e75402f54682ce83ab06",
+  "fingerprint": "sha256:68bbee09f147730218dc4a18e34c453577e38544e4359441ff5670cb720c0142",
   "manifest": {
     "formatVersion": "1.1",
     "kind": "almanac",
@@ -1104791,7 +1104791,9 @@
         "role": "midfielder",
         "mainPosition": "CDM",
         "otherPositions": [
-          { "position": "CMF", "level": 2 }
+          { "position": "CMF", "level": 4 },
+          { "position": "CAM", "level": 3 },
+          { "position": "CDF", "level": 1 }
         ],
         "foot": "right",
         "stature": 250,
