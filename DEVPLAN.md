@@ -602,31 +602,33 @@ Requested by the operator on 2026-12-21 ("integra le ultime cose che mancano e p
 - [x] the 12 players whose role changed in M-GK-8 rated again for their new line: Angelov 4.0 to 4.5, Chipciu 5.5 to 5.0, Jarni 6.5 to 5.5, Maggio 5.5 to 5.0, Sennikov 4.0 to 4.5, Sorin 5.0 to 5.5, Tarnat 5.5 to 5.0, and Benarrivo, Bjørnebye, Breitner, Candela and Zhirkov unchanged in stature with the attributes of the new line
 - [x] build, validate, commit, push, release v0.6.14
 
-## 🔄 M-POS-CDM Holding midfielders the game takes for centre-backs, read one by one
+## ✅ M-POS-CDM Holding midfielders the game takes for centre-backs, read one by one
 
 Requested by the operator on 2026-12-26, after Pirlo: the players whose main position is `CDM`, with no `CDF` listed and a mean of tackling and marking up to 175, get centre-back at level 2 from the format's fallback. Each is read against the position he played in his recorded games; for those who did play at centre-back, the defensive values are checked too.
 
-- [~] Count the games per position of the 208 players, paced
-- [ ] Decide each from the counts and show the operator the doubtful ones before writing
-- [ ] Apply, build, validate, commit, push, release
+- [x] Count the games per position of the 208 players, paced
+- [x] Decide each from the counts and show the operator the doubtful ones before writing
+- [x] Apply, build, validate, commit, push, release
+
+Result, release v0.6.15: 34 players with 20 or more recorded games at centre-back get `CDF` at 3; 71 with none in at least 100 games get it at 1; 97 with 1 to 19 games keep the fallback, and so do Gago (none in 438 games, kept by the operator) and 5 with too few recorded games. Gudelj, Gorenc, Fabian Frei, Mostefa, Hamdy Fathy, Faty and Shishkin, who played there with low defensive values, are rated again from evidence with their stature kept; Mostefa's tackling stays at 4 stars, where the new rating lowered it.
 
 ## ✅ M-POS-MARADONA Maradona is good further forward
 
 Requested by the operator on 2026-12-26. Of his 174 games with a recorded position, 143 are in attacking midfield, 29 as second striker and 1 as centre-forward.
 
 - [x] `CFW` from level 2 to 3; main position `CAM` and `LAM` at 3 unchanged
-- [x] build, validate, commit, push; it goes out with the next release
+- [x] build, validate, commit, push; released in v0.6.15
 
 ## ✅ M-POS-PIRLO Pirlo plays central and attacking midfield, not defence
 
 Requested by the operator on 2026-12-26, from his card in the game: it showed him as a competent centre-back. The almanac listed only `CMF` at level 2, and the format gives an unlisted `CDF` level 2 to every player whose main position is `CDM`.
 
 - [x] `CMF` from level 2 to 4, `CAM` added at 3, `CDF` listed at 1 so that the fallback does not apply; main position `CDM` unchanged
-- [x] build, validate, commit, push; it goes out with the next release
+- [x] build, validate, commit, push; released in v0.6.15
 
 ## ✅ M-POS-RIVALDO Rivaldo can play centre-forward
 
 Requested by the operator on 2026-12-26, from his card in the game: he had no centre-forward position, only right wing at level 1 and left wing at level 2.
 
 - [x] `CFW` at level 3 added to his other positions, the level Francescoli, Gullit and Burruchaga have; main position `RAM` unchanged
-- [x] build, validate, commit, push; it goes out with the next release
+- [x] build, validate, commit, push; released in v0.6.15

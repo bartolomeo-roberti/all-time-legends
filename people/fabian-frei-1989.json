@@ -13,7 +13,8 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "CDF", "level": 3 }
     ],
     "foot": "right",
     "stature": 137,
@@ -29,7 +30,7 @@
         "longPassing": 156,
         "crossing": 137,
         "heading": 118,
-        "tackling": 137,
+        "tackling": 156,
         "sliding": 118
       },
       "physical": {
@@ -37,7 +38,7 @@
         "acceleration": 118,
         "agility": 137,
         "balance": 156,
-        "strength": 137,
+        "strength": 156,
         "stamina": 175,
         "elevation": 118,
         "reactions": 156,
@@ -48,7 +49,7 @@
         "composure": 156,
         "workRate": 194,
         "leadership": 156,
-        "flair": 137,
+        "flair": 118,
         "determination": 175,
         "aggression": 137,
         "bravery": 156,
@@ -58,7 +59,7 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 137,
+        "marking": 156,
         "offTheBall": 156,
         "anticipation": 175,
         "vision": 175,
@@ -83,7 +84,7 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 194,
-        "versatility": 156,
+        "versatility": 175,
         "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 175,
