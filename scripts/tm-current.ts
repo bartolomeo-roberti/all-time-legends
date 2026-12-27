@@ -3,11 +3,12 @@
 // 403 or 429 stops the run and a rerun resumes from the cache.
 // `plan` compares them with the league rows from 2025 on and the senior national-team rows of 2026 and writes what
 // would change to scripts/out/open/tm-current-plan.json; `apply` writes it to people/. The rules are in lib/current.ts.
+// tm-current-reviewed.json holds what was read by hand: club names that differ, and rows with a wrong club or season.
 // Usage: node scripts/tm-current.ts ids | fetch [--ids <file: JSON array of ids>] [--cache <dir>] [--limit N] | plan | apply
 import fs from 'node:fs'
 import path from 'node:path'
 import { OUT, args, commit, qidOf, readAlmanac, sleep, type Change, type Doc } from './lib/almanac.ts'
-import { clubKey, learnLinks, phaseVotes, phasesOf, teamVotes, teamsOf, updateCareer, updateNational, type Game } from './lib/current.ts'
+import { LEAGUE_TYPES, SECOND_PHASE, bothStyles, calendarPhase, clubKey, learnLinks, phaseVotes, phasesOf, review, teamVotes, teamsOf, updateCareer, updateNational, type Game, type ReviewedRow } from './lib/current.ts'
 import { entities } from './lib/wikidata.ts'
 
 const { rest, flags } = args()
@@ -95,6 +96,14 @@ if (rest[0] === 'ids') {
     const doc = almanac.people.get(id)
     if (doc?.player && fs.existsSync(file)) players.push({ id, doc, games: JSON.parse(fs.readFileSync(file, 'utf8')).games })
   }
+  const reviewed = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'tm-current-reviewed.json'), 'utf8')) as { clubs: Record<string, string[]>; rows: ReviewedRow[] }
+  const every = players.flatMap((p) => p.games)
+  const mixedPhases = bothStyles(every, (t) => t === SECOND_PHASE)
+  const switched = bothStyles(every, (t) => LEAGUE_TYPES.has(t))
+  for (const p of players) {
+    p.games = p.games.map((g) => calendarPhase(g, mixedPhases))
+    p.doc = { ...p.doc, player: { ...p.doc.player, career: review(p.doc.player.career ?? [], reviewed.rows.filter((r) => r.id === p.id)) } }
+  }
   const names = await clubNamesOf(players.flatMap((p) => p.games.filter((g) => !g.n && g.p).map((g) => g.c)))
   const fileOf = new Map<string, string>()
   const idsOf = new Map<string, Set<string>>()
@@ -110,6 +119,7 @@ if (rest[0] === 'ids') {
   const rowKey = (row: Doc): string => row.club ?? `name:${clubKey(row.clubName ?? '')}`
   let links = new Map<string, Set<string>>()
   const matches = (row: Doc, c: string): boolean => {
+    if (reviewed.clubs[names[c] ?? '']?.some((label) => label === (row.club ?? row.clubName))) return true
     if (links.get(c)?.has(rowKey(row))) return true
     if (row.club && (idsOf.has(row.club) || fileOf.has(c))) return idsOf.get(row.club)?.has(c) ?? false
     const key = clubKey(names[c] ?? '')
@@ -122,6 +132,8 @@ if (rest[0] === 'ids') {
   const resolve = (c: string) => {
     const file = fileOf.get(c)
     if (file) return { club: file }
+    const label = reviewed.clubs[names[c] ?? '']?.[0]
+    if (label) return almanac.clubs.has(label) ? { club: label } : { clubName: label }
     const same = byKey.get(clubKey(names[c] ?? '')) ?? []
     return same.length === 1 ? { club: same[0] } : names[c] ? { clubName: names[c] } : null
   }
@@ -137,9 +149,9 @@ if (rest[0] === 'ids') {
   const out: Doc[] = []
   for (const { id, doc, games } of players) {
     const goalkeeper = doc.player.role === 'goalkeeper'
-    const league = updateCareer({ career: doc.player.career ?? [], games, phases, from: 2025, goalkeeper, matches, resolve, settled, nameOf, clubName })
+    const league = updateCareer({ career: doc.player.career ?? [], games, phases, from: 2025, goalkeeper, matches, resolve, settled, nameOf, clubName, switched })
     const national = updateNational({ nationalTeam: doc.player.nationalTeam ?? [], games, teams, from: 2026, goalkeeper })
-    out.push({ id, league, national })
+    out.push({ id, league: { ...league, reviewed: reviewed.rows.some((r) => r.id === id) }, national })
   }
   console.log(`club links learned: ${links.size}`)
   fs.writeFileSync(path.join(OUT, 'open', 'tm-current-plan.json'), JSON.stringify(out))
@@ -156,7 +168,7 @@ if (rest[0] === 'ids') {
   const changes: Change[] = []
   for (const { id, league, national } of plan) {
     const doc = structuredClone(almanac.people.get(id)!)
-    if (league.updated.length || league.added.length) doc.player.career = league.career
+    if (league.updated.length || league.added.length || league.reviewed) doc.player.career = league.career
     if (national.updated.length || national.added.length) doc.player.nationalTeam = national.nationalTeam
     if (JSON.stringify(doc) !== JSON.stringify(almanac.people.get(id))) changes.push({ kind: 'person', id, doc })
   }

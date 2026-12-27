@@ -633,16 +633,18 @@ Requested by the operator on 2026-12-26, from his card in the game: he had no ce
 - [x] `CFW` at level 3 added to his other positions, the level Francescoli, Gullit and Burruchaga have; main position `RAM` unchanged
 - [x] build, validate, commit, push; released in v0.6.15
 
-## 🔄 M-CAREER-9 Players still active: league and national-team figures up to today
+## ✅ M-CAREER-9 Players still active: league and national-team figures up to today
 
 Requested by the operator on 2026-12-27. About 2,850 players have a last career row from 2024 on. Their 2026/27 rows stop some weeks back (Haaland 9 games and 9 goals, against 17 and 16 on 26 December), and moves made since are missing. Stature and attributes are not touched, on the operator's word.
 
-Rules: the per-game data is read once per player, at the pace of `tm-career.ts`, and the first 403 or 429 stops the run. League games played are summed by club for 2025/26 and 2026/27, or for 2025 and 2026 where the league follows the calendar year. A row that exists takes the new figures; a club with at least one league game and no row gets one; a row the data does not cover stays as it is; nothing is deleted. A figure never goes down: where the data has fewer games than the row, the row stays and the difference is listed. A reserve team's games are left out when the player has another club that season. Senior national-team rows of 2026 are updated the same way; those of 2025 were already complete, and the data read here starts with the 2024 season, so it misses the World Cup qualifiers that began in 2023.
+Rules: the per-game data is read once per player, at the pace of `tm-career.ts`, and the first 403 or 429 stops the run. League games played are summed by club for 2025/26 and 2026/27, or for 2025 and 2026 where the league follows the calendar year. A row that exists takes the new figures; a club with at least one league game and no row gets one; a row the data does not cover stays as it is; nothing is deleted except the rows read by hand and listed in `scripts/tm-current-reviewed.json`. A figure never goes down: where the data has fewer games than the row, the row stays and the difference is listed. A reserve team's games are left out when the player has another club that season. Senior national-team rows of 2026 are updated the same way; those of 2025 were already complete, and the data read here starts with the 2024 season, so it misses the World Cup qualifiers that began in 2023.
 
-- [~] `scripts/tm-current.ts fetch`: the games since 2024 of every active player, cached in `scripts/out/`
-- [ ] Rules checked on rows whose figures are already known, before writing anything
+- [x] `scripts/tm-current.ts fetch`: the games since 2024 of every active player, cached in `scripts/out/`
+- [x] Rules checked on rows whose figures are already known: 2,379 of the 2,610 rows of 2025 and 2025/26 agree with the data, 60 were one or two games behind and 171 more
 - [x] National-team rows written twice since the first version: 729 pairs of 121 players merged, 28 of them with figures that differed, taken from the player's Wikipedia table; `scripts/lib/people.test.ts` refuses a second one
 - [x] League seasons written twice, once as a calendar year and once as a split season with the same figures: 40 players, one row kept (`scripts/season-dupes.ts`); `scripts/lib/people.test.ts` refuses a second one
-- [~] `scripts/tm-current.ts plan|apply` with tests; the differences read through before writing
-- [ ] Prose that states a current club or total: count the players it contradicts, and correct those
-- [ ] build, validate, commit, push, release v0.6.16
+- [x] `scripts/tm-current.ts plan|apply` with tests; the differences read through before writing
+- [x] Prose that states a current club: 458 texts do, 63 named a club the player has left and now name the right one
+- [x] build, validate, commit, push; released in v0.6.16
+
+Result, release v0.6.16, figures up to 27 December 2026: 2,902 players read, 1,872 league rows brought up to date and 905 added, 554 national-team rows brought up to date and 27 added. The Japanese leagues moved to an August-to-May season in 2026, so their 2026/27 stands beside the 2025 and 2026 rows; their games from February to June 2026 are not in the data, and the rows for them stay as they were. The final phase of the first Colombian tournament of 2026 counts in 2026. By hand: 22 rows of another club or season removed and 16 given their season, 6 repeated rows merged. In 101 league rows and 5 national-team rows the data has fewer games than the almanac, and the almanac's figure stays. The 43 seasons of a few games for a reserve team are left out.

@@ -5,7 +5,7 @@ export type NationalRow = { team: string; squad?: string; from: number; to: numb
 type Figures = { apps?: number; goals?: number; conceded?: number }
 type Updated = { season: string; club: string; before: Figures; after: Figures }
 type Note = { kind: string; season: string; club: string; rowApps?: number; dataApps?: number }
-type Group = { label: string; c: string; apps: number; goals: number; conceded: number; first: string }
+type Group = { label: string; c: string; apps: number; goals: number; conceded: number; first: string; ks?: Set<string> }
 
 /** "26/27" -> "2026/27", "99/00" -> "1999/00", "2026" -> "2026", anything else null. */
 export function seasonLabel(y: string): string | null {
@@ -31,6 +31,34 @@ const isSplit = (season: string) => season.includes('/')
 /** The year a national game was played in: a qualifier or Nations League game belongs to a split season, its caps to the year. */
 const calendarYear = (g: Game) => (/^\d{4}-/.test(g.d) ? Number(g.d.slice(0, 4)) : null)
 const sharesWord = (a: string, b: string) => { const words = new Set(clubKey(a).split(' ').filter((w) => w.length >= 4)); return clubKey(b).split(' ').some((w) => w.length >= 4 && words.has(w)) }
+
+/** Competitions of the given types whose games carry both a calendar-year and a split-season label. */
+export function bothStyles(games: Iterable<Game>, counts: (t: number) => boolean): Set<string> {
+  const seen = new Map<string, Set<boolean>>()
+  for (const g of games) {
+    const label = seasonLabel(g.y)
+    if (!label || g.n || !g.p || !counts(g.t)) continue
+    seen.set(g.k, (seen.get(g.k) ?? new Set<boolean>()).add(isSplit(label)))
+  }
+  return new Set([...seen].filter(([, styles]) => styles.size === 2).map(([k]) => k))
+}
+
+/** A second phase of a calendar-year league labelled with a split season takes the year it was played in. */
+export const calendarPhase = (g: Game, phases: Set<string>): Game => (g.t === SECOND_PHASE && phases.has(g.k) && g.y.includes('/') && calendarYear(g) ? { ...g, y: String(calendarYear(g)) } : g)
+
+export type ReviewedRow = { id: string; season: string; club: string; apps: number | null; to: Partial<CareerRow> | null }
+/** Rows read by hand against the games: one without `to` goes, the others take its season and figures. */
+export function review(career: CareerRow[], reviewed: ReviewedRow[]): CareerRow[] {
+  const rows: CareerRow[] = []
+  let moved = false
+  for (const row of career) {
+    const hit = reviewed.find((r) => r.season === row.season && r.club === (row.club ?? row.clubName) && r.apps === (row.apps ?? null))
+    if (!hit) { rows.push(row); continue }
+    moved = true
+    if (hit.to) rows.push({ ...row, ...hit.to })
+  }
+  return moved ? rows.map((row, i) => ({ row, i })).sort((a, b) => startYear(a.row.season) - startYear(b.row.season) || a.i - b.i).map(({ row }) => row) : career
+}
 
 type Voter = { career: CareerRow[]; games: Game[]; matches: (row: CareerRow, c: string) => boolean }
 /** Votes on whether a league's apps include the second phase: for each career row and its single type-12 competition. */
@@ -88,9 +116,9 @@ function applyRow(row: CareerRow, g: Group, goalkeeper: boolean, club: string, u
   if (before.apps !== after.apps || before.goals !== after.goals || before.conceded !== after.conceded) updated.push({ season: g.label, club, before, after })
 }
 
-type CareerInput = { career: CareerRow[]; games: Game[]; phases: Set<string>; from?: number; goalkeeper: boolean; matches: (row: CareerRow, c: string) => boolean; resolve: (c: string) => { club?: string; clubName?: string } | null; settled?: (row: CareerRow) => boolean; nameOf?: (row: CareerRow) => string; clubName?: (c: string) => string }
+type CareerInput = { career: CareerRow[]; games: Game[]; phases: Set<string>; from?: number; goalkeeper: boolean; matches: (row: CareerRow, c: string) => boolean; resolve: (c: string) => { club?: string; clubName?: string } | null; settled?: (row: CareerRow) => boolean; nameOf?: (row: CareerRow) => string; clubName?: (c: string) => string; switched?: Set<string> }
 /** A reserve team's name, whose few games are left out when the player has another club that season. */
-const RESERVE = /(?: (?:II|III|B|C|2|U\d\d)| Next Gen| Futuro| Reserves?)$/
+const RESERVE = /(?: (?:II|III|B|C|2|U\d\d)| Next Gen| Futuro| Reserves?| 16 FC)$/
 
 /**
  * Club ids for rows whose club carries no usable id: the player's only unmatched row and only unmatched club of a season
@@ -157,7 +185,8 @@ export function updateCareer(input: CareerInput) {
     if (!label || startYear(label) < from) continue
     if (!LEAGUE_TYPES.has(g.t) && !phases.has(g.k)) continue
     const key = `${label}|${g.c}`
-    const grp = groups.get(key) ?? { label, c: g.c, apps: 0, goals: 0, conceded: 0, first: g.d }
+    const grp = groups.get(key) ?? { label, c: g.c, apps: 0, goals: 0, conceded: 0, first: g.d, ks: new Set<string>() }
+    grp.ks?.add(g.k)
     grp.apps++
     grp.goals += g.g
     grp.conceded += g.x
@@ -174,7 +203,9 @@ export function updateCareer(input: CareerInput) {
     const hits = rows.filter((r) => r.season === g.label && matches(r, g.c))
     if (hits.length >= 2) { notes.push({ kind: 'duplicate rows', season: g.label, club: g.c }); continue }
     if (hits.length === 1) { bring(hits[0], g); continue }
-    if (rows.some((r) => r.season !== g.label && isSplit(r.season) !== isSplit(g.label) && Math.abs(startYear(r.season) - startYear(g.label)) <= 1 && matches(r, g.c))) {
+    // A league that moved from calendar years to split seasons has both, and each is a season of its own.
+    const both = [...(g.ks ?? [])].some((k) => input.switched?.has(k))
+    if (!both && rows.some((r) => r.season !== g.label && isSplit(r.season) !== isSplit(g.label) && Math.abs(startYear(r.season) - startYear(g.label)) <= 1 && matches(r, g.c))) {
       notes.push({ kind: 'other season style', season: g.label, club: g.c })
       continue
     }

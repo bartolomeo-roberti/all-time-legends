@@ -2,7 +2,7 @@
 // national-team row updates. No network, no almanac folder: every record is fabricated here.
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { LEAGUE_TYPES, SECOND_PHASE, clubKey, phaseVotes, phasesOf, seasonLabel, teamVotes, teamsOf, updateCareer, updateNational, learnLinks } from './current.ts'
+import { LEAGUE_TYPES, SECOND_PHASE, bothStyles, calendarPhase, review, clubKey, phaseVotes, phasesOf, seasonLabel, teamVotes, teamsOf, updateCareer, updateNational, learnLinks } from './current.ts'
 import type { CareerRow, Game, NationalRow } from './current.ts'
 
 const game = (o: Partial<Game> & { y: string; c: string }): Game => ({ d: '2026-08-01', s: 2026, k: 'IT1', t: 1, n: 0, p: 1, g: 0, x: 0, ...o })
@@ -472,4 +472,28 @@ test('updateCareer notes lower data on a row paired by name instead of adding th
   const career = [{ season: '2025/26', club: 'dender-1935', apps: 27, goals: 0 }]
   const out = updateCareer({ career, games: [game({ y: '25/26', c: '1' })], phases: new Set(), from: 2025, goalkeeper: false, matches: () => false, resolve: () => ({ clubName: 'FCV Dender EH' }), settled: () => false, nameOf: () => 'Verbroedering Dender', clubName: () => 'FCV Dender EH' })
   assert.deepEqual([out.career, out.added.length, out.notes[0].kind], [career, 0, 'data lower'])
+})
+
+test('a league that moved to split seasons gets the new season beside its calendar rows', () => {
+  const games = [game({ y: '2025', c: 'tokyo', k: 'JAP1' }), game({ y: '26/27', c: 'tokyo', k: 'JAP1' })]
+  const career: CareerRow[] = [{ season: '2025', club: 'tokyo', apps: 1, goals: 0 }, { season: '2026', club: 'tokyo', apps: 9, goals: 1 }]
+  const input = { career, games, phases: new Set<string>(), goalkeeper: false, matches: byId, resolve: (c: string) => ({ club: c }) }
+  assert.deepEqual(updateCareer(input).notes.map((n) => n.kind), ['other season style'])
+  const switched = bothStyles(games, (t) => LEAGUE_TYPES.has(t))
+  assert.deepEqual([...switched], ['JAP1'])
+  assert.deepEqual(updateCareer({ ...input, switched }).career.map((r) => [r.season, r.apps]), [['2025', 1], ['2026', 9], ['2026/27', 1]])
+})
+
+test('a second phase of a calendar-year league takes the year it was played in', () => {
+  const phases = new Set(['COLF'])
+  assert.equal(calendarPhase(game({ y: '25/26', c: '1', k: 'COLF', t: 12, d: '2026-05-20' }), phases).y, '2026')
+  assert.equal(calendarPhase(game({ y: '25/26', c: '1', k: 'A1P2', t: 12, d: '2026-05-20' }), phases).y, '25/26')
+  assert.equal(calendarPhase(game({ y: '25/26', c: '1', k: 'COLF', t: 1, d: '2026-05-20' }), phases).y, '25/26')
+})
+
+test('reviewed rows go or take their season, and only when the figures are still those that were read', () => {
+  const career: CareerRow[] = [{ season: '2024', club: 'a', apps: 3 }, { season: '2025', clubName: 'B', apps: 15, goals: 3 }, { season: '2025/26', club: 'c', apps: 10 }]
+  const rows = [{ id: 'x', season: '2025', club: 'B', apps: 15, to: { season: '2023/24' } }, { id: 'x', season: '2025/26', club: 'c', apps: 10, to: null }]
+  assert.deepEqual(review(career, rows), [{ season: '2023/24', clubName: 'B', apps: 15, goals: 3 }, { season: '2024', club: 'a', apps: 3 }])
+  assert.equal(review(career, [{ id: 'x', season: '2025/26', club: 'c', apps: 11, to: null }]), career)
 })
