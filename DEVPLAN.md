@@ -632,3 +632,15 @@ Requested by the operator on 2026-12-26, from his card in the game: he had no ce
 
 - [x] `CFW` at level 3 added to his other positions, the level Francescoli, Gullit and Burruchaga have; main position `RAM` unchanged
 - [x] build, validate, commit, push; released in v0.6.15
+
+## 🔄 M-CAREER-9 Players still active: league and national-team figures up to today
+
+Requested by the operator on 2026-12-27. About 2,850 players have a last career row from 2024 on. Their 2026/27 rows stop some weeks back (Haaland 9 games and 9 goals, against 17 and 16 on 26 December), and moves made since are missing. Stature and attributes are not touched, on the operator's word.
+
+Rules: the per-game data is read once per player, at the pace of `tm-career.ts`, and the first 403 or 429 stops the run. League games played are summed by club for 2025/26 and 2026/27, or for 2025 and 2026 where the league follows the calendar year. A row that exists takes the new figures; a club with at least one league game and no row gets one; a row the data does not cover stays as it is; nothing is deleted. A figure never goes down unless the season's fixture list is complete in the data. National-team years 2025 and 2026 are updated the same way, on senior rows only.
+
+- [~] `scripts/tm-current.ts fetch`: the games since 2024 of every active player, cached in `scripts/out/`
+- [ ] Rules checked on rows whose figures are already known, before writing anything
+- [ ] `scripts/tm-current.ts plan|apply` with tests; the differences read through before writing
+- [ ] Prose that states a current club or total: count the players it contradicts, and correct those
+- [ ] build, validate, commit, push, release v0.6.16
