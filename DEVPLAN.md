@@ -637,10 +637,11 @@ Requested by the operator on 2026-12-26, from his card in the game: he had no ce
 
 Requested by the operator on 2026-12-27. About 2,850 players have a last career row from 2024 on. Their 2026/27 rows stop some weeks back (Haaland 9 games and 9 goals, against 17 and 16 on 26 December), and moves made since are missing. Stature and attributes are not touched, on the operator's word.
 
-Rules: the per-game data is read once per player, at the pace of `tm-career.ts`, and the first 403 or 429 stops the run. League games played are summed by club for 2025/26 and 2026/27, or for 2025 and 2026 where the league follows the calendar year. A row that exists takes the new figures; a club with at least one league game and no row gets one; a row the data does not cover stays as it is; nothing is deleted. A figure never goes down unless the season's fixture list is complete in the data. National-team years 2025 and 2026 are updated the same way, on senior rows only.
+Rules: the per-game data is read once per player, at the pace of `tm-career.ts`, and the first 403 or 429 stops the run. League games played are summed by club for 2025/26 and 2026/27, or for 2025 and 2026 where the league follows the calendar year. A row that exists takes the new figures; a club with at least one league game and no row gets one; a row the data does not cover stays as it is; nothing is deleted. A figure never goes down: where the data has fewer games than the row, the row stays and the difference is listed. A reserve team's games are left out when the player has another club that season. Senior national-team rows of 2026 are updated the same way; those of 2025 were already complete, and the data read here starts with the 2024 season, so it misses the World Cup qualifiers that began in 2023.
 
 - [~] `scripts/tm-current.ts fetch`: the games since 2024 of every active player, cached in `scripts/out/`
 - [ ] Rules checked on rows whose figures are already known, before writing anything
-- [ ] `scripts/tm-current.ts plan|apply` with tests; the differences read through before writing
+- [x] National-team rows written twice since the first version: 729 pairs of 121 players merged, 28 of them with figures that differed, taken from the player's Wikipedia table; `scripts/lib/people.test.ts` refuses a second one
+- [~] `scripts/tm-current.ts plan|apply` with tests; the differences read through before writing
 - [ ] Prose that states a current club or total: count the players it contradicts, and correct those
 - [ ] build, validate, commit, push, release v0.6.16
