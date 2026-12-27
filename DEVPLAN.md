@@ -642,6 +642,7 @@ Rules: the per-game data is read once per player, at the pace of `tm-career.ts`,
 - [~] `scripts/tm-current.ts fetch`: the games since 2024 of every active player, cached in `scripts/out/`
 - [ ] Rules checked on rows whose figures are already known, before writing anything
 - [x] National-team rows written twice since the first version: 729 pairs of 121 players merged, 28 of them with figures that differed, taken from the player's Wikipedia table; `scripts/lib/people.test.ts` refuses a second one
+- [x] League seasons written twice, once as a calendar year and once as a split season with the same figures: 40 players, one row kept (`scripts/season-dupes.ts`); `scripts/lib/people.test.ts` refuses a second one
 - [~] `scripts/tm-current.ts plan|apply` with tests; the differences read through before writing
 - [ ] Prose that states a current club or total: count the players it contradicts, and correct those
 - [ ] build, validate, commit, push, release v0.6.16

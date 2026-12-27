@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { readAlmanac } from './almanac.ts'
+import { sameSeasonTwice } from './seasondupes.ts'
 
 test('no player has two national-team rows for the same team, squad and years', () => {
   const twice: string[] = []
@@ -14,4 +15,10 @@ test('no player has two national-team rows for the same team, squad and years', 
     }
   }
   assert.deepEqual(twice, [])
+})
+
+test('no player has one league season twice, under a calendar year and under a split season', () => {
+  const { people, clubs } = readAlmanac()
+  const twice = [...people].filter(([, doc]) => sameSeasonTwice(doc.player?.career ?? [], (r) => clubs.get(r.club)?.name ?? r.clubName ?? '').length)
+  assert.deepEqual(twice.map(([id]) => id), [])
 })
