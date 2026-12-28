@@ -144,7 +144,18 @@
     "stature": 99,
     "formation": "3-4-3",
     "otherFormations": ["4-4-2", "4-2-3-1"],
-    "characteristics": { "passingStyle": 1, "mentality": 5 },
+    "characteristics": {
+      "tempo": 4,
+      "width": 3,
+      "pressing": 4,
+      "lineHeight": 3,
+      "passingStyle": 1,
+      "mentality": 5,
+      "discipline": 1,
+      "reading": 0,
+      "developing": 2,
+      "motivating": 0
+    },
     "spells": [
       { "team": "busan-ipark-fc-1979", "from": 1992, "to": 1994 },
       { "team": "fc-seoul-1983", "from": 1998, "to": 2004 },

@@ -17,6 +17,8 @@ Every file is in the canonical form the format defines: run `format` after editi
 
 The fields Football Reborn's editor keeps and the format has no place for are under `extensions.footballReborn` in each file: the editor's id, the free hair text, the source of each career row and each award, the spells behind the national-team years, the coach's sources for his formations and characteristics, the kit sources, the Latin city of the fictional club. The validator does not check `extensions`, and the built file leaves it out. `extensions.footballReborn.leftOut` lists the few values the format refuses (a season after the almanac's year), with the reason.
 
+Every coach has the ten characteristics of the format. For 1,275 values the coach's file gives the ground under `extensions.footballReborn`, a page with its sentence or a note of the editor. The other 7,355 are listed in `scripts/coach-styles.json` with how each was obtained: taken from the Italian Serie B almanac (461), judged by a language model asked twice (6,366), settled by hand between two answers that differed (25), or estimated from the coach's era, formations, titles and stars with a random step of one at most (503).
+
 ## Validate and build
 
 You need Node.js 22.18 or later and a clone of the format's repository, `football-reborn/open-football-almanac` on GitHub, beside this one:
@@ -29,7 +31,7 @@ node ../open-football-almanac/src/cli.ts format .
 
 `validate` lists every refusal with its code, file and place, and prints the size report: how many players of each role the almanac holds and which world sizes it fills alone. `build` validates, then writes `build/almanac.json` when its bytes change. `format` rewrites the files in the canonical form. `sqlite` writes `build/almanac.sqlite`, a database to query, which is not committed.
 
-The built file is 64.8 MiB. GitHub warns on a file over 50 MiB and refuses one over 100 MiB.
+The built file is 65.2 MiB. GitHub warns on a file over 50 MiB and refuses one over 100 MiB.
 
 ## The format and the guide
 

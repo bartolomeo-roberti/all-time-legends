@@ -5,7 +5,18 @@
   "coach": {
     "stature": 118,
     "formation": "2-3-5",
-    "characteristics": { "passingStyle": 1, "mentality": 4 },
+    "characteristics": {
+      "tempo": 3,
+      "width": 3,
+      "pressing": 3,
+      "lineHeight": 3,
+      "passingStyle": 1,
+      "mentality": 4,
+      "discipline": 0,
+      "reading": 1,
+      "developing": 2,
+      "motivating": 0
+    },
     "spells": [
       { "team": "tottenham-1882", "from": 1912, "to": 1927 },
       { "team": "middlesbrough-1876", "from": 1927, "to": 1934 },

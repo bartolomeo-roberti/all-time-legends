@@ -122,7 +122,18 @@
     "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["4-4-1-1"],
-    "characteristics": { "pressing": 5, "lineHeight": 5, "passingStyle": 5 },
+    "characteristics": {
+      "tempo": 2,
+      "width": 2,
+      "pressing": 5,
+      "lineHeight": 5,
+      "passingStyle": 5,
+      "mentality": 2,
+      "discipline": 1,
+      "reading": 0,
+      "developing": 0,
+      "motivating": 0
+    },
     "spells": [
       { "team": "halmstads-bk-1914", "from": 1976, "to": 1980 },
       { "teamName": "Bristol City", "from": 1982, "to": 1982 },

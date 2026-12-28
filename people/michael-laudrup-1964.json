@@ -187,7 +187,18 @@
     "stature": 99,
     "formation": "3-4-3",
     "otherFormations": ["4-2-3-1"],
-    "characteristics": { "pressing": 5, "passingStyle": 1, "mentality": 4 },
+    "characteristics": {
+      "tempo": 3,
+      "width": 3,
+      "pressing": 5,
+      "lineHeight": 3,
+      "passingStyle": 1,
+      "mentality": 4,
+      "discipline": -1,
+      "reading": 0,
+      "developing": 0,
+      "motivating": 0
+    },
     "spells": [
       { "team": "brondby-if-1964", "from": 2002, "to": 2006 },
       { "team": "getafe-cf-1983", "from": 2007, "to": 2008 },

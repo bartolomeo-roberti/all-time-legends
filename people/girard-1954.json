@@ -133,7 +133,18 @@
     "stature": 175,
     "formation": "4-4-2",
     "otherFormations": ["4-2-3-1"],
-    "characteristics": { "discipline": 0, "reading": -1, "developing": 1, "motivating": 1 },
+    "characteristics": {
+      "tempo": 3,
+      "width": 3,
+      "pressing": 3,
+      "lineHeight": 2,
+      "passingStyle": 3,
+      "mentality": 3,
+      "discipline": 0,
+      "reading": -1,
+      "developing": 1,
+      "motivating": 1
+    },
     "spells": [
       { "team": "nimes-olympique-1937", "from": 1991, "to": 1994 },
       { "teamName": "Pau FC", "from": 1996, "to": 1997 },

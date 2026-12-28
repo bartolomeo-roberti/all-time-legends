@@ -6,7 +6,18 @@
   "coach": {
     "stature": 175,
     "formation": "2-3-5",
-    "characteristics": { "discipline": 0, "reading": -1, "developing": 1, "motivating": 2 },
+    "characteristics": {
+      "tempo": 3,
+      "width": 3,
+      "pressing": 3,
+      "lineHeight": 2,
+      "passingStyle": 3,
+      "mentality": 4,
+      "discipline": 0,
+      "reading": -1,
+      "developing": 1,
+      "motivating": 2
+    },
     "spells": [
       { "team": "sunderland-a-f-c-1879", "from": 1888, "to": 1896 },
       { "team": "liverpool-1892", "from": 1896, "to": 1915 },

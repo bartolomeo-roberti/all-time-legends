@@ -5,7 +5,18 @@
   "coach": {
     "stature": 137,
     "formation": "2-3-5",
-    "characteristics": { "width": 5, "passingStyle": 1, "mentality": 4 },
+    "characteristics": {
+      "tempo": 4,
+      "width": 5,
+      "pressing": 3,
+      "lineHeight": 3,
+      "passingStyle": 1,
+      "mentality": 4,
+      "discipline": 2,
+      "reading": 0,
+      "developing": 2,
+      "motivating": 1
+    },
     "spells": [
       { "team": "fc-st-gallen-1879", "from": 1912, "to": 1914 },
       { "team": "afc-ajax-1900", "from": 1915, "to": 1925 },

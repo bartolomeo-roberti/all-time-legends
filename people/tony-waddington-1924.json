@@ -5,7 +5,18 @@
   "coach": {
     "stature": 99,
     "formation": "4-4-2",
-    "characteristics": { "mentality": 4 },
+    "characteristics": {
+      "tempo": 3,
+      "width": 3,
+      "pressing": 3,
+      "lineHeight": 2,
+      "passingStyle": 2,
+      "mentality": 4,
+      "discipline": -1,
+      "reading": 0,
+      "developing": -1,
+      "motivating": 1
+    },
     "spells": [
       { "team": "stoke-city-f-c-1863", "from": 1960, "to": 1977 },
       { "teamName": "Cleveland Stokers (USA)", "from": 1967, "to": 1967 },

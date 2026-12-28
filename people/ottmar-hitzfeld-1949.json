@@ -147,7 +147,18 @@
     "stature": 213,
     "formation": "4-4-2",
     "otherFormations": ["3-5-2", "3-4-3", "4-2-3-1", "4-3-3"],
-    "characteristics": { "discipline": 0, "reading": 1, "developing": -1, "motivating": 1 },
+    "characteristics": {
+      "tempo": 3,
+      "width": 3,
+      "pressing": 3,
+      "lineHeight": 3,
+      "passingStyle": 3,
+      "mentality": 3,
+      "discipline": 0,
+      "reading": 1,
+      "developing": -1,
+      "motivating": 1
+    },
     "spells": [
       { "teamName": "SC Zug", "from": 1983, "to": 1984 },
       { "team": "fc-aarau-1902", "from": 1984, "to": 1988 },

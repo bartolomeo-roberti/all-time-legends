@@ -137,7 +137,18 @@
     "stature": 118,
     "formation": "4-4-2",
     "otherFormations": ["3-5-2"],
-    "characteristics": { "lineHeight": 1, "mentality": 1 },
+    "characteristics": {
+      "tempo": 3,
+      "width": 3,
+      "pressing": 3,
+      "lineHeight": 1,
+      "passingStyle": 4,
+      "mentality": 1,
+      "discipline": 1,
+      "reading": 1,
+      "developing": 0,
+      "motivating": 1
+    },
     "spells": [
       { "teamName": "Yonsei University", "from": 1993, "to": 1999 },
       { "team": "busan-ipark-fc-1979", "from": 2000, "to": 2002 },

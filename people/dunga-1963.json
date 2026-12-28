@@ -192,7 +192,18 @@
     "stature": 137,
     "formation": "4-2-3-1",
     "otherFormations": ["4-4-2", "4-3-3"],
-    "characteristics": { "width": 4, "pressing": 4, "passingStyle": 4, "discipline": 2 },
+    "characteristics": {
+      "tempo": 3,
+      "width": 4,
+      "pressing": 4,
+      "lineHeight": 2,
+      "passingStyle": 4,
+      "mentality": 2,
+      "discipline": 2,
+      "reading": 0,
+      "developing": -1,
+      "motivating": 1
+    },
     "spells": [
       { "team": "BRA", "from": 2006, "to": 2010 },
       { "teamName": "Brazil U23", "from": 2008, "to": 2008 },

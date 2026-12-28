@@ -142,7 +142,18 @@
     "stature": 213,
     "formation": "4-4-2",
     "otherFormations": ["4-3-2-1"],
-    "characteristics": { "mentality": 1, "discipline": 2, "reading": 2, "developing": 0, "motivating": 1 },
+    "characteristics": {
+      "tempo": 3,
+      "width": 2,
+      "pressing": 3,
+      "lineHeight": 2,
+      "passingStyle": 3,
+      "mentality": 1,
+      "discipline": 2,
+      "reading": 2,
+      "developing": 0,
+      "motivating": 1
+    },
     "spells": [
       { "team": "lyon-1950", "from": 1976, "to": 1980 },
       { "team": "bordeaux-1881", "from": 1980, "to": 1989 },

@@ -211,7 +211,18 @@
     "stature": 175,
     "formation": "4-4-2",
     "otherFormations": ["4-4-1-1"],
-    "characteristics": { "discipline": -1, "reading": 0, "developing": 1, "motivating": 2 },
+    "characteristics": {
+      "tempo": 3,
+      "width": 4,
+      "pressing": 3,
+      "lineHeight": 3,
+      "passingStyle": 2,
+      "mentality": 4,
+      "discipline": -1,
+      "reading": 0,
+      "developing": 1,
+      "motivating": 2
+    },
     "spells": [
       { "team": "liverpool-1892", "from": 1985, "to": 1991 },
       { "team": "blackburn-1875", "from": 1991, "to": 1995 },

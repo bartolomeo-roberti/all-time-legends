@@ -177,7 +177,18 @@
     "stature": 175,
     "formation": "4-4-2",
     "otherFormations": ["4-3-3", "4-2-3-1"],
-    "characteristics": { "discipline": 0, "reading": 0, "developing": 1, "motivating": 1 },
+    "characteristics": {
+      "tempo": 3,
+      "width": 4,
+      "pressing": 3,
+      "lineHeight": 2,
+      "passingStyle": 3,
+      "mentality": 3,
+      "discipline": 0,
+      "reading": 0,
+      "developing": 1,
+      "motivating": 1
+    },
     "spells": [
       { "team": "racing-white-daring-molenbeek-1909", "from": 1988, "to": 1991 },
       { "team": "club-brugge-k-v-1891", "from": 1991, "to": 1997 },

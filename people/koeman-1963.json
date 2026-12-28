@@ -173,7 +173,18 @@
     "stature": 137,
     "formation": "4-3-3",
     "otherFormations": ["4-4-2", "4-2-3-1"],
-    "characteristics": { "mentality": 2, "discipline": 2 },
+    "characteristics": {
+      "tempo": 3,
+      "width": 3,
+      "pressing": 3,
+      "lineHeight": 3,
+      "passingStyle": 3,
+      "mentality": 2,
+      "discipline": 2,
+      "reading": 0,
+      "developing": 1,
+      "motivating": 0
+    },
     "spells": [
       { "team": "sbv-vitesse-1892", "from": 2000, "to": 2001 },
       { "team": "afc-ajax-1900", "from": 2001, "to": 2005 },

@@ -162,7 +162,18 @@
     "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["4-3-3"],
-    "characteristics": { "pressing": 5, "passingStyle": 5, "mentality": 2 },
+    "characteristics": {
+      "tempo": 3,
+      "width": 3,
+      "pressing": 5,
+      "lineHeight": 4,
+      "passingStyle": 5,
+      "mentality": 2,
+      "discipline": 1,
+      "reading": 0,
+      "developing": -1,
+      "motivating": 2
+    },
     "spells": [
       { "team": "middlesbrough-1876", "from": 1973, "to": 1977 },
       { "team": "sheffield-wednesday-f-c-1867", "from": 1977, "to": 1983 },

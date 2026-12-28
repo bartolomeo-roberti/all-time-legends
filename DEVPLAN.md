@@ -648,3 +648,18 @@ Rules: the per-game data is read once per player, at the pace of `tm-career.ts`,
 - [x] build, validate, commit, push; released in v0.6.16
 
 Result, release v0.6.16, figures up to 27 December 2026: 2,902 players read, 1,872 league rows brought up to date and 905 added, 554 national-team rows brought up to date and 27 added. The Japanese leagues moved to an August-to-May season in 2026, so their 2026/27 stands beside the 2025 and 2026 rows; their games from February to June 2026 are not in the data, and the rows for them stay as they were. The final phase of the first Colombian tournament of 2026 counts in 2026. By hand: 22 rows of another club or season removed and 16 given their season, 6 repeated rows merged. In 101 league rows and 5 national-team rows the data has fewer games than the almanac, and the almanac's figure stays. The 43 seasons of a few games for a reserve team are left out.
+
+## ✅ M-COACH-STYLE Every coach has the ten characteristics
+
+Requested by the operator on 2026-12-28, after the same work on Italian Serie B: 528 of the 863 coaches have no characteristic, and none has all ten. The operator wants every coach filled, with a random step of 1 where little is known.
+
+Rules: a value already in the file stays, with its source. The 63 coaches Italian Serie B also has take its values for what is missing, so that both almanacs agree. The rest is judged twice, independently and without seeing the values in the file; a gap of one step is merged, a gap of two or more is settled by hand. What neither judge knows is estimated from era, formation, titles and stars, moved by a step seeded from the coach's id, so that a rerun gives the same value. `scripts/coach-styles.json` says how each added value was obtained. Stature, formations and spells do not change.
+
+- [x] Two judgements of the 863 coaches; agreement with the values already in the files written here
+- [x] `scripts/coach-styles.ts` and `scripts/lib/coachstyles.ts` with tests; `scripts/lib/people.test.ts` refuses a coach without the ten
+- [x] Disagreements settled by hand; values written; README
+- [x] build, validate, a coach's card in the game, commit, push, release v0.6.17
+
+Result, release v0.6.17: 863 coaches with ten values each, 8,630 in all. 1,275 were in the files and stay, 461 come from Italian Serie B, 6,366 are judged, 25 settled by hand (20 disagreements, and 5 values that give the second file of Fernando Santos the style of the first) and 503 estimated. 769 coaches have no estimated value, 84 have some and 10 have only estimates beside what the file held. Judged blind against the values already in the files, the two judges gave the same value on 507 of 1,266 and 492 of 1,263, and were within one step on 1,048 and 1,059. In the built file nothing else changes. The cards of Klopp and Sperone show the style in the game.
+
+Seen and left for the operator: Fernando Santos is in the almanac twice (`fernando-santos-1954`, 5.5 stars, and `fernando-santos-1954-2`, 5.0 stars, with no formation and no title); Klaus Allofs and Michel Verschueren were club executives rather than coaches.
