@@ -155,47 +155,12 @@
       { "name": "kicker Bundesliga Team of the Season", "season": "1990/91" }
     ]
   },
-  "coach": {
-    "stature": 99,
-    "formation": "4-4-2",
-    "otherFormations": ["4-3-3", "4-2-3-1", "4-4-1-1"],
-    "characteristics": {
-      "tempo": 3,
-      "width": 4,
-      "pressing": 3,
-      "lineHeight": 4,
-      "passingStyle": 3,
-      "mentality": 3,
-      "discipline": 0,
-      "reading": 0,
-      "developing": 0,
-      "motivating": 0
-    },
-    "spells": [
-      { "team": "fortuna-dusseldorf-1895", "from": 1998, "to": 1999 },
-      { "team": "werder-bremen-1899", "from": 1999, "to": 2012 },
-      { "team": "vfl-wolfsburg-1945", "from": 2012, "to": 2016 },
-      { "team": "fortuna-dusseldorf-1895", "from": 2020 }
-    ],
-    "honours": [
-      { "team": "werder-bremen-1899", "competition": "Bundesliga", "season": "2003/04" },
-      { "team": "werder-bremen-1899", "competition": "DFB-Pokal", "season": "2003/04" }
-    ]
-  },
   "sources": [
     { "type": "wikidata", "reference": "Q166336" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Klaus_Allofs" }
   ],
   "extensions": {
     "footballReborn": {
-      "coach": {
-        "id": 261,
-        "sources": [
-          { "reference": "Q166336", "type": "wikidata" },
-          { "reference": "https://en.wikipedia.org/wiki/Klaus_Allofs", "type": "wikipedia" }
-        ],
-        "starsReason": "A long top-division career as a general manager and sporting director without a major title as head coach."
-      },
       "dnaCode": "ALF",
       "hairText": "Blond, short, often slicked back",
       "hairTextFields": ["hairStyle", "hairColour"],

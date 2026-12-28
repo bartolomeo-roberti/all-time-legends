@@ -663,3 +663,13 @@ Rules: a value already in the file stays, with its source. The 63 coaches Italia
 Result, release v0.6.17: 863 coaches with ten values each, 8,630 in all. 1,275 were in the files and stay, 461 come from Italian Serie B, 6,366 are judged, 25 settled by hand (20 disagreements, and 5 values that give the second file of Fernando Santos the style of the first) and 503 estimated. 769 coaches have no estimated value, 84 have some and 10 have only estimates beside what the file held. Judged blind against the values already in the files, the two judges gave the same value on 507 of 1,266 and 492 of 1,263, and were within one step on 1,048 and 1,059. In the built file nothing else changes. The cards of Klopp and Sperone show the style in the game.
 
 Seen and left for the operator: Fernando Santos is in the almanac twice (`fernando-santos-1954`, 5.5 stars, and `fernando-santos-1954-2`, 5.0 stars, with no formation and no title); Klaus Allofs and Michel Verschueren were club executives rather than coaches.
+
+## ✅ M-COACH-CLEAN One file for Fernando Santos, and two executives out of the coaches
+
+Requested by the operator on 2026-12-28, from what M-COACH-STYLE found.
+
+- [x] `fernando-santos-1954-2` removed: the same person as `fernando-santos-1954`, which has the formations and titles
+- [x] Michel Verschueren removed: general manager of Anderlecht, not its coach. Klaus Allofs loses his coach part, which held his years as an executive; the player stays as he is
+- [x] build, validate, commit, push, release v0.6.18
+
+Result, release v0.6.18: 860 coaches and 10,983 people. In the built file only these three change, and Allofs keeps every value of his player part. `remove-person.ts` has `--coach-only` for a person who stays as a player or a referee.
