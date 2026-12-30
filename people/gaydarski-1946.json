@@ -5,9 +5,10 @@
   "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 2 },
+      { "position": "LDF", "level": 3 }
     ],
     "foot": "right",
     "stature": 156,
@@ -87,7 +88,7 @@
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "Central defender known for rugged tackling and leadership in the early 1970s; a stalwart of Bulgarian football.",
+    "playingStyle": "Right-back who regularly played left-back and sometimes centre-back for Levski Sofia.",
     "careerSummary": "Gaydarski played as a defender for Spartak Sofia from 1962 to 1968 before joining Levski Sofia from 1968 to 1977, where he became a main club player known for his heading and tackling abilities.",
     "career": [
       { "season": "1962/63", "club": "spartak-sofia-1947" },

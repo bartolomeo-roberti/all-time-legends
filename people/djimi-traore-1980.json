@@ -11,9 +11,9 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 3 }
     ],
     "foot": "left",
     "stature": 137,
@@ -27,46 +27,46 @@
         "longShots": 61,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 118,
+        "crossing": 99,
         "heading": 156,
         "tackling": 194,
-        "sliding": 175
+        "sliding": 194
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 137,
-        "balance": 137,
-        "strength": 175,
+        "balance": 118,
+        "strength": 194,
         "stamina": 175,
         "elevation": 156,
-        "reactions": 156,
+        "reactions": 175,
         "flexibility": 137,
         "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 194,
         "leadership": 118,
         "flair": 80,
         "determination": 156,
         "aggression": 175,
         "bravery": 194,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 175,
+        "positioning": 118,
+        "marking": 156,
         "offTheBall": 99,
-        "anticipation": 156,
+        "anticipation": 137,
         "vision": 118,
-        "decisions": 137,
+        "decisions": 118,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -83,17 +83,17 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
-    "playingStyle": "Defender known for his defensive resilience and occasional errors; a Champions League winner with Liverpool in the 2000s.",
+    "playingStyle": "Left-back who also played regularly at centre-back, mostly for Liverpool.",
     "careerSummary": "Emerged at Liverpool; infamous for 2005 Champions League own goal; later became cult hero at Birmingham City (2007-09) in Championship battles.",
     "career": [
       { "season": "1997/98", "club": "stade-lavallois-1902", "apps": 1, "goals": 0 },

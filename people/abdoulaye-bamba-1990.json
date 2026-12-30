@@ -5,9 +5,10 @@
   "appearance": { "height": 182, "hairStyle": "curls", "hairColour": "black", "beardStyle": "full", "skinTone": "dark" },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 3 },
+      { "position": "LDF", "level": 3 }
     ],
     "foot": "right",
     "stature": 156,
@@ -15,13 +16,13 @@
     "mainClub": "dijon-fco-1998",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
+        "ballControl": 137,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
+        "longShots": 80,
         "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 118,
+        "longPassing": 137,
+        "crossing": 80,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
@@ -42,7 +43,7 @@
         "composure": 156,
         "workRate": 194,
         "leadership": 156,
-        "flair": 118,
+        "flair": 99,
         "determination": 175,
         "aggression": 194,
         "bravery": 194,
@@ -55,11 +56,11 @@
         "marking": 194,
         "offTheBall": 118,
         "anticipation": 156,
-        "vision": 137,
+        "vision": 118,
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 194,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -77,7 +78,7 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 156,
+        "versatility": 175,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
@@ -87,7 +88,7 @@
         "bigGameTemperament": 137
       }
     },
-    "playingStyle": "CDF known for physical duels and leadership in the mid-2010s; Côte d’Ivoire’s defensive stalwart.",
+    "playingStyle": "Right-back who also played regularly as centre-back and left-back for Dijon FCO.",
     "careerSummary": "Abdoulaye Bamba played as a defender for Dijon FCO from 2010 to 2016 before joining Angers SCO in 2016, where he remained through 2025.",
     "career": [
       { "season": "2010/11", "club": "dijon-fco-1998", "apps": 24, "goals": 0 },

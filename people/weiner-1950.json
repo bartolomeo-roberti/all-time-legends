@@ -5,9 +5,10 @@
   "appearance": { "height": 182, "hairColour": "dark-brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 3 },
+      { "position": "RDF", "level": 2 }
     ],
     "foot": "right",
     "stature": 137,
@@ -22,7 +23,7 @@
         "shortPassing": 137,
         "longPassing": 137,
         "crossing": 118,
-        "heading": 175,
+        "heading": 194,
         "tackling": 194,
         "sliding": 175
       },
@@ -31,12 +32,12 @@
         "acceleration": 118,
         "agility": 118,
         "balance": 137,
-        "strength": 175,
+        "strength": 194,
         "stamina": 156,
-        "elevation": 156,
+        "elevation": 175,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 137,
@@ -77,17 +78,17 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
       }
     },
-    "playingStyle": "Center-back known for his commanding aerial presence and tactical discipline; anchored defenses in the 1970s Bundesliga.",
+    "playingStyle": "Left-back who regularly played as centre-back and sometimes as right-back for Hertha BSC.",
     "careerSummary": "Emerged in German lower leagues; defensive stalwart at Bayern Munich (1970s); solid but unspectacular career.",
     "career": [
       { "season": "1969/70", "club": "tennis-borussia-berlin-1902", "apps": 1, "goals": 0 },

@@ -16,9 +16,9 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 3 }
     ],
     "foot": "right",
     "stature": 137,
@@ -26,13 +26,13 @@
     "mainClub": "real-madrid-1902",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 99,
+        "ballControl": 156,
+        "dribbling": 118,
         "finishing": 42,
         "longShots": 42,
-        "shortPassing": 137,
+        "shortPassing": 156,
         "longPassing": 118,
-        "crossing": 99,
+        "crossing": 118,
         "heading": 194,
         "tackling": 194,
         "sliding": 175
@@ -47,7 +47,7 @@
         "elevation": 175,
         "reactions": 137,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
@@ -86,11 +86,11 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 137,
@@ -98,7 +98,7 @@
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "Centre-back known for his physicality and aerial dominance; a key figure in Spain's defensive setups during the 1950s.",
+    "playingStyle": "Right-back who regularly played centre-back for Real Madrid during the 1960s.",
     "careerSummary": "Isidro Sánchez played as a defender for Real Betis from 1956 to 1961, then Real Madrid from 1961 to 1965, and Centre d'Esports Sabadell from 1965 to 1971.",
     "career": [
       { "season": "1955/56", "clubName": "CD Utrera" },

@@ -11,10 +11,7 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
-    "otherPositions": [
-      { "position": "RDF", "level": 3 }
-    ],
+    "mainPosition": "RDF",
     "foot": "right",
     "stature": 137,
     "primeYear": 1965,
@@ -22,12 +19,12 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 118,
+        "dribbling": 99,
         "finishing": 80,
         "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
         "heading": 175,
         "tackling": 213,
         "sliding": 194
@@ -47,8 +44,8 @@
       "mental": {
         "composure": 175,
         "workRate": 213,
-        "leadership": 156,
-        "flair": 99,
+        "leadership": 175,
+        "flair": 80,
         "determination": 194,
         "aggression": 175,
         "bravery": 213,
@@ -57,15 +54,15 @@
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 213,
+        "positioning": 232,
+        "marking": 232,
         "offTheBall": 137,
-        "anticipation": 175,
-        "vision": 137,
+        "anticipation": 194,
+        "vision": 118,
         "decisions": 175,
-        "communication": 156,
-        "gameReading": 194,
-        "tacticalDiscipline": 194,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -82,9 +79,9 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
@@ -93,7 +90,7 @@
         "bigGameTemperament": 175
       }
     },
-    "playingStyle": "Defender known for his leadership and commanding presence; a pillar of Uruguay's defense in the 1950s and 1960s.",
+    "playingStyle": "Right-back for Rampla Juniors Football Club and the Uruguay national team.",
     "careerSummary": "Ubiña played as a defender for Rampla Juniors from 1960-1969 and Nacional from 1969-1974, establishing himself as a reliable tackler known for his work rate and bravery.",
     "career": [
       { "season": "1960", "club": "rampla-juniors-football-club-1914" },

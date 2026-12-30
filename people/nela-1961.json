@@ -11,9 +11,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 3 },
+      { "position": "RDF", "level": 2 }
     ],
     "foot": "left",
     "stature": 137,
@@ -21,52 +22,52 @@
     "mainClub": "roma-1927",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
+        "ballControl": 118,
+        "dribbling": 99,
         "finishing": 61,
-        "longShots": 61,
+        "longShots": 80,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 99,
+        "crossing": 156,
         "heading": 175,
         "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 99,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
         "balance": 137,
         "strength": 194,
-        "stamina": 156,
+        "stamina": 194,
         "elevation": 156,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 61,
-        "determination": 156,
-        "aggression": 175,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 194,
         "bravery": 194,
         "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 194,
-        "offTheBall": 99,
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 156,
         "anticipation": 156,
-        "vision": 99,
-        "decisions": 137,
+        "vision": 118,
+        "decisions": 118,
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -81,19 +82,19 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 118,
+        "versatility": 156,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 118,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },
-    "playingStyle": "Defender known for his consistency and tactical discipline; a solid presence in Serie A during the 1980s.",
+    "playingStyle": "Left-back with crossing ability, speed, stamina and tackling who sometimes played as centre-back or right-back for Roma.",
     "careerSummary": "Nela played as a defender for Genoa CFC from 1978-1981, Roma from 1981-1993, and SSC Napoli from 1992-1994, establishing himself as a commanding defensive presence.",
     "career": [
       { "season": "1978/79", "club": "genoa-cfc-1893", "apps": 6, "goals": 0 },

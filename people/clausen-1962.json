@@ -11,10 +11,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 },
-      { "position": "LDF", "level": 3 }
+      { "position": "LDF", "level": 3 },
+      { "position": "CDF", "level": 2 }
     ],
     "foot": "right",
     "stature": 156,
@@ -28,19 +28,19 @@
         "longShots": 99,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 118,
+        "crossing": 137,
         "heading": 175,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
         "balance": 156,
         "strength": 194,
         "stamina": 175,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 175,
         "flexibility": 137,
         "robustness": 194
@@ -60,8 +60,8 @@
       "tactical": {
         "positioning": 213,
         "marking": 213,
-        "offTheBall": 118,
-        "anticipation": 175,
+        "offTheBall": 137,
+        "anticipation": 194,
         "vision": 137,
         "decisions": 175,
         "communication": 175,
@@ -84,8 +84,8 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 118,
-        "adaptability": 137,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
@@ -94,7 +94,7 @@
         "bigGameTemperament": 175
       }
     },
-    "playingStyle": "CDF known for aggressive man-marking; 1980s no-nonsense defender.",
+    "playingStyle": "Right-back who also played left-back regularly and centre-back sometimes for Independiente during the 1980s.",
     "careerSummary": "Emerged at Independiente; commanding peak at Independiente (1985-88); won multiple domestic titles.",
     "career": [
       { "season": "1980", "club": "independiente-1905", "apps": 3, "goals": 0 },

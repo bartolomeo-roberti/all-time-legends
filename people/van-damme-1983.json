@@ -11,9 +11,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 3 },
+      { "position": "LMF", "level": 2 }
     ],
     "foot": "left",
     "stature": 175,
@@ -25,10 +26,10 @@
         "dribbling": 99,
         "finishing": 80,
         "longShots": 99,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 99,
-        "heading": 175,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
         "tackling": 194,
         "sliding": 175
       },
@@ -42,30 +43,30 @@
         "elevation": 156,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 175,
         "leadership": 137,
         "flair": 80,
-        "determination": 156,
-        "aggression": 175,
-        "bravery": 175,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 194,
         "marking": 194,
-        "offTheBall": 118,
+        "offTheBall": 137,
         "anticipation": 156,
         "vision": 118,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -82,18 +83,18 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 118,
+        "professionalism": 118,
+        "versatility": 156,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 137,
+        "sportsmanship": 118,
         "roleLearning": 137,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 137,
         "bigGameTemperament": 137
       }
     },
-    "playingStyle": "Central defender known for his physicality and leadership; a stalwart in 2000s Belgian football.",
+    "playingStyle": "Left-back who regularly played as centre-back and sometimes as left midfielder or wing-back for R.S.C. Anderlecht.",
     "careerSummary": "Emerged at Ajax; peak at Anderlecht (2006-10); solid defender with stints in England and Belgium.",
     "career": [
       { "season": "1998/99", "club": "k-s-c-lokeren-oost-vlaanderen-1923", "apps": 1, "goals": 0 },

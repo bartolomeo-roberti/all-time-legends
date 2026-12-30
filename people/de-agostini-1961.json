@@ -11,9 +11,9 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "LMF", "level": 4 }
     ],
     "foot": "right",
     "stature": 137,
@@ -21,50 +21,50 @@
     "mainClub": "juventus-1897",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
+        "longShots": 156,
         "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
-        "heading": 175,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 156,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 156,
         "balance": 156,
-        "strength": 194,
-        "stamina": 175,
-        "elevation": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 194
+        "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
+        "composure": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 99,
-        "determination": 175,
+        "flair": 118,
+        "determination": 194,
         "aggression": 194,
         "bravery": 175,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 213,
         "marking": 232,
-        "offTheBall": 118,
-        "anticipation": 175,
-        "vision": 137,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 156,
         "decisions": 175,
         "communication": 156,
-        "gameReading": 194,
+        "gameReading": 213,
         "tacticalDiscipline": 175,
         "gameManagement": 156
       },
@@ -81,19 +81,19 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 156,
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 137,
-        "roleLearning": 156,
+        "roleLearning": 175,
         "consistency": 175,
         "ambition": 156,
         "bigGameTemperament": 175
       }
     },
-    "playingStyle": "Old-school CDF known for toughness and aerial prowess; a no-nonsense defender in Italy's defensive legacy.",
+    "playingStyle": "Left-back with pace, stamina, marking, crossing and positional sense, equally at home as left midfielder or wing-back for Juventus.",
     "careerSummary": "Emerged at Juventus academy; peak at Juventus (1980-85); iconic Italian defender.",
     "career": [
       { "season": "1978/79", "club": "udinese-1896", "apps": 1, "goals": 0 },

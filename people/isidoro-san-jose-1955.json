@@ -11,10 +11,11 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 },
-      { "position": "LDF", "level": 3 }
+      { "position": "LDF", "level": 3 },
+      { "position": "CDF", "level": 2 },
+      { "position": "RMF", "level": 2 }
     ],
     "foot": "right",
     "stature": 137,
@@ -22,10 +23,10 @@
     "mainClub": "real-madrid-1902",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 118,
-        "finishing": 99,
-        "longShots": 118,
+        "finishing": 80,
+        "longShots": 99,
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 118,
@@ -36,38 +37,38 @@
       "physical": {
         "pace": 137,
         "acceleration": 137,
-        "agility": 118,
-        "balance": 137,
+        "agility": 137,
+        "balance": 156,
         "strength": 175,
         "stamina": 156,
         "elevation": 156,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 175,
         "leadership": 137,
         "flair": 99,
         "determination": 156,
         "aggression": 156,
         "bravery": 175,
-        "stability": 137,
+        "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
         "marking": 213,
-        "offTheBall": 118,
+        "offTheBall": 137,
         "anticipation": 156,
-        "vision": 118,
+        "vision": 137,
         "decisions": 156,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,18 +84,18 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 137,
         "ambition": 118,
         "bigGameTemperament": 137
       }
     },
-    "playingStyle": "Centre-back known for physicality and aerial dominance in the 1980s Spanish league; a defensive anchor.",
+    "playingStyle": "Right-back who could also play left-back, centre-back and right midfield or wing-back for Real Madrid during the 1970s and 1980s.",
     "careerSummary": "Emerged at Real Madrid; steady peak in early 1980s; reliable defender during post-Yé-yé era.",
     "career": [
       { "season": "1974/75", "club": "real-madrid-castilla-1930" },

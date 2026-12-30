@@ -11,9 +11,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "LDF", "level": 2 },
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 137,
@@ -27,18 +28,18 @@
         "longShots": 99,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 137,
+        "crossing": 156,
         "heading": 137,
         "tackling": 175,
         "sliding": 156
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 118,
         "balance": 137,
         "strength": 175,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 137,
         "reactions": 137,
         "flexibility": 118,
@@ -46,7 +47,7 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 118,
         "flair": 99,
         "determination": 156,
@@ -58,8 +59,8 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 175,
-        "offTheBall": 118,
+        "marking": 156,
+        "offTheBall": 137,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
@@ -81,10 +82,10 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
@@ -93,7 +94,7 @@
         "bigGameTemperament": 137
       }
     },
-    "playingStyle": "Central defender known for his versatility and work rate in the early 2000s.",
+    "playingStyle": "Attacking right-back with stamina, regularly used as a right wing-back or midfielder and sometimes at left-back.",
     "careerSummary": "Emerged at Atalanta; versatile peak at Juventus (2001-03); adaptable defender, later at Sampdoria and Bologna, then AC Monza and Grumellese.",
     "career": [
       { "season": "1995/96", "club": "atalanta-1907", "apps": 0, "goals": 0 },

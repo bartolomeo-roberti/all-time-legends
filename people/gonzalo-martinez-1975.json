@@ -5,9 +5,10 @@
   "appearance": { "height": 179, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 2 },
+      { "position": "RMF", "level": 4 }
     ],
     "foot": "right",
     "stature": 156,
@@ -15,13 +16,13 @@
     "mainClub": "udinese-1896",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 99,
-        "finishing": 80,
+        "finishing": 99,
         "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
         "heading": 175,
         "tackling": 213,
         "sliding": 194
@@ -39,28 +40,28 @@
         "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 194,
-        "leadership": 175,
-        "flair": 80,
+        "leadership": 194,
+        "flair": 99,
         "determination": 175,
         "aggression": 194,
         "bravery": 194,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
         "marking": 213,
-        "offTheBall": 118,
+        "offTheBall": 137,
         "anticipation": 156,
-        "vision": 118,
+        "vision": 137,
         "decisions": 156,
-        "communication": 156,
+        "communication": 175,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -77,17 +78,17 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 156,
+        "ambition": 175,
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "CDF known for commanding aerial presence and rugged tackling; 1990s Colombian defensive rock.",
+    "playingStyle": "Right-back equally at home in right midfield, who sometimes played at centre-back, for Udinese.",
     "careerSummary": "Gonzalo Martínez, a Colombian defender, played for Deportes Tolima from 1998-2001, Udinese from 2001-2003, and SSC Napoli from 2003-2005 before returning to South American clubs, later playing for Real Cartagena before Boyacá Patriotas.",
     "career": [
       { "season": "1998", "club": "deportes-tolima-1954" },

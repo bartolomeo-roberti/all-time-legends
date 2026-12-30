@@ -13,11 +13,11 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
       { "position": "RDF", "level": 3 },
       { "position": "RDM", "level": 2 },
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 2 }
     ],
     "foot": "left",
     "stature": 194,
@@ -26,20 +26,20 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 194,
+        "dribbling": 175,
         "finishing": 175,
         "longShots": 156,
         "shortPassing": 194,
         "longPassing": 194,
-        "crossing": 194,
+        "crossing": 175,
         "heading": 194,
         "tackling": 250,
         "sliding": 250
       },
       "physical": {
-        "pace": 232,
-        "acceleration": 232,
-        "agility": 213,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
         "balance": 213,
         "strength": 213,
         "stamina": 232,
@@ -52,7 +52,7 @@
         "composure": 194,
         "workRate": 250,
         "leadership": 194,
-        "flair": 175,
+        "flair": 156,
         "determination": 232,
         "aggression": 213,
         "bravery": 232,
@@ -92,12 +92,12 @@
         "injuryResistance": 175,
         "sportsmanship": 194,
         "roleLearning": 194,
-        "consistency": 175,
+        "consistency": 194,
         "ambition": 213,
         "bigGameTemperament": 194
       }
     },
-    "playingStyle": "Pieters is a Dutch defender who operates with tireless work rate, employing strong tackling and sliding abilities to disrupt opposition play.",
+    "playingStyle": "Left-back who also played regularly as right-back and sometimes as centre-back for Stoke City F.C.",
     "careerSummary": "Broke through at PSV, becoming a solid defender for Stoke City (2017-2021). Continued his consistent performances in the Netherlands and England.",
     "career": [
       { "season": "2006/07", "club": "fc-utrecht-1970", "apps": 20, "goals": 0 },

@@ -11,9 +11,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 3 },
+      { "position": "LMF", "level": 2 }
     ],
     "foot": "left",
     "stature": 194,
@@ -22,19 +23,19 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 156,
+        "dribbling": 137,
         "finishing": 118,
         "longShots": 137,
         "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 175,
+        "longPassing": 194,
+        "crossing": 156,
         "heading": 232,
         "tackling": 250,
         "sliding": 232
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 175,
         "balance": 213,
         "strength": 250,
@@ -48,7 +49,7 @@
         "composure": 194,
         "workRate": 232,
         "leadership": 194,
-        "flair": 137,
+        "flair": 118,
         "determination": 213,
         "aggression": 232,
         "bravery": 250,
@@ -61,7 +62,7 @@
         "marking": 250,
         "offTheBall": 175,
         "anticipation": 232,
-        "vision": 194,
+        "vision": 175,
         "decisions": 213,
         "communication": 213,
         "gameReading": 232,
@@ -83,7 +84,7 @@
       "intangibles": {
         "naturalFitness": 213,
         "professionalism": 213,
-        "versatility": 175,
+        "versatility": 194,
         "adaptability": 194,
         "injuryResistance": 194,
         "sportsmanship": 194,
@@ -93,7 +94,7 @@
         "bigGameTemperament": 213
       }
     },
-    "playingStyle": "Benito plays as a central defender who tackles decisively, uses his physical strength to dominate opponents, and demonstrates bravery in challenging situations.",
+    "playingStyle": "Left-back who regularly played centre-back and sometimes played left midfield or wing-back for Young Boys.",
     "careerSummary": "Benito played as a defender for FC Aarau from 2009 to 2012, Zürich from 2011 to 2014, Young Boys from 2015 to 2020, Bordeaux from 2019 to 2022, and Young Boys again from 2022 to 2027.",
     "career": [
       { "season": "2009/10", "club": "fc-aarau-1902", "apps": 7, "goals": 0 },

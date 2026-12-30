@@ -11,9 +11,9 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 2 }
     ],
     "foot": "right",
     "stature": 156,
@@ -33,24 +33,24 @@
         "sliding": 213
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 137,
         "balance": 175,
-        "strength": 232,
+        "strength": 213,
         "stamina": 194,
         "elevation": 213,
         "reactions": 194,
         "flexibility": 156,
-        "robustness": 232
+        "robustness": 213
       },
       "mental": {
         "composure": 175,
         "workRate": 213,
         "leadership": 194,
-        "flair": 118,
+        "flair": 99,
         "determination": 213,
-        "aggression": 232,
+        "aggression": 213,
         "bravery": 232,
         "stability": 194,
         "concentration": 213,
@@ -65,7 +65,7 @@
         "decisions": 194,
         "communication": 194,
         "gameReading": 213,
-        "tacticalDiscipline": 213,
+        "tacticalDiscipline": 232,
         "gameManagement": 175
       },
       "goalkeeping": {
@@ -83,7 +83,7 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 194,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 175,
         "injuryResistance": 194,
         "sportsmanship": 175,
@@ -93,7 +93,7 @@
         "bigGameTemperament": 194
       }
     },
-    "playingStyle": "Central defender known for his composure and leadership; a stalwart in Morocco's defense during the 1970s and 1980s.",
+    "playingStyle": "Left-back for FAR Rabat during the mid-1980s.",
     "careerSummary": "Lamriss played as a defender for Mouloudia de Marrakech from 1975 to 1980, then for FAR Rabat from 1981 to 1990, establishing himself as a robust and strong tackler.",
     "career": [
       { "season": "1975/76", "clubName": "Mouloudia de Marrakech" },

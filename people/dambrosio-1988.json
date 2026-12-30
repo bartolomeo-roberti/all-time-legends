@@ -11,9 +11,11 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 3 },
+      { "position": "LDF", "level": 2 },
+      { "position": "RMF", "level": 2 }
     ],
     "foot": "right",
     "stature": 156,
@@ -22,13 +24,13 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 118,
+        "dribbling": 137,
+        "finishing": 137,
         "longShots": 118,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 175,
-        "heading": 156,
+        "crossing": 137,
+        "heading": 175,
         "tackling": 194,
         "sliding": 175
       },
@@ -37,19 +39,19 @@
         "acceleration": 175,
         "agility": 156,
         "balance": 175,
-        "strength": 175,
+        "strength": 194,
         "stamina": 194,
-        "elevation": 156,
+        "elevation": 175,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
         "composure": 175,
         "workRate": 213,
         "leadership": 156,
-        "flair": 137,
-        "determination": 175,
+        "flair": 118,
+        "determination": 194,
         "aggression": 156,
         "bravery": 175,
         "stability": 175,
@@ -57,15 +59,15 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 175,
         "marking": 194,
-        "offTheBall": 156,
+        "offTheBall": 175,
         "anticipation": 175,
         "vision": 156,
         "decisions": 175,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 194,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -81,19 +83,19 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
+        "versatility": 194,
+        "adaptability": 194,
         "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 156,
+        "roleLearning": 175,
         "consistency": 175,
         "ambition": 156,
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "CDF known for defensive reliability and leadership; Serie A-era versatile full-back.",
+    "playingStyle": "Right-back who also played as centre-back regularly, left-back sometimes, and right midfield or wing-back sometimes for Inter.",
     "careerSummary": "Emerged at Torino; peak at Inter Milan (2014-22); dependable fullback with Serie A titles.",
     "career": [
       { "season": "2007/08", "club": "acf-fiorentina-1926", "apps": 0, "goals": 0 },

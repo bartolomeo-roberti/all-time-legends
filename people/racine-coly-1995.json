@@ -5,9 +5,10 @@
   "appearance": { "height": 185, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 2 },
+      { "position": "LMF", "level": 2 }
     ],
     "foot": "left",
     "stature": 156,
@@ -21,7 +22,7 @@
         "longShots": 80,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 137,
+        "crossing": 156,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
@@ -77,7 +78,7 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 156,
+        "versatility": 175,
         "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 156,
@@ -87,7 +88,7 @@
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "CDF known for relentless man-marking and recovery speed in the early 2020s; Senegal’s defensive enforcer.",
+    "playingStyle": "Left-back who sometimes played as centre-back, left midfield or wing-back for Nice.",
     "careerSummary": "Emerged at Diambars; peak at Nice (2017-19); dependable left-back in Ligue 1.",
     "career": [
       { "season": "2013/14", "club": "brescia-1911", "apps": 7, "goals": 0 },

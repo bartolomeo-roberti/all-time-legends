@@ -13,11 +13,11 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
       { "position": "LDM", "level": 2 },
       { "position": "CDM", "level": 2 },
-      { "position": "LDF", "level": 3 }
+      { "position": "LMF", "level": 2 }
     ],
     "foot": "left",
     "stature": 156,
@@ -25,51 +25,51 @@
     "mainClub": "psv-eindhoven-1913",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 194,
+        "ballControl": 194,
+        "dribbling": 213,
         "finishing": 99,
         "longShots": 156,
         "shortPassing": 175,
         "longPassing": 194,
-        "crossing": 213,
+        "crossing": 232,
         "heading": 137,
-        "tackling": 213,
+        "tackling": 194,
         "sliding": 194
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 156,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
         "balance": 175,
-        "strength": 194,
-        "stamina": 175,
+        "strength": 175,
+        "stamina": 156,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 175,
         "leadership": 137,
-        "flair": 156,
+        "flair": 175,
         "determination": 175,
         "aggression": 194,
         "bravery": 175,
-        "stability": 156,
-        "concentration": 137,
+        "stability": 137,
+        "concentration": 118,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 213,
+        "positioning": 175,
+        "marking": 194,
         "offTheBall": 156,
-        "anticipation": 175,
-        "vision": 156,
+        "anticipation": 156,
+        "vision": 175,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -85,19 +85,19 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
         "versatility": 175,
         "adaptability": 137,
-        "injuryResistance": 99,
+        "injuryResistance": 80,
         "sportsmanship": 137,
         "roleLearning": 156,
-        "consistency": 118,
+        "consistency": 99,
         "ambition": 156,
         "bigGameTemperament": 137
       }
     },
-    "playingStyle": "Center-back with strong tackling and aerial presence; versatile defender known for his powerful shot.",
+    "playingStyle": "Left-back who sometimes played as defensive midfielder or left wing-back for PSV Eindhoven.",
     "careerSummary": "Broke through at PSV after starting at Sparta Rotterdam, then played for Eintracht Frankfurt. Later played for Newcastle United and is now at N.E.C., as a left wing-back or left-back.",
     "career": [
       { "season": "2010/11", "club": "sparta-rotterdam-1888", "apps": 13, "goals": 0 },

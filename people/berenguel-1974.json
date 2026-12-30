@@ -5,9 +5,9 @@
   "appearance": { "height": 180, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 3 }
     ],
     "foot": "right",
     "stature": 137,
@@ -19,9 +19,9 @@
         "dribbling": 99,
         "finishing": 80,
         "longShots": 80,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 99,
+        "crossing": 118,
         "heading": 175,
         "tackling": 194,
         "sliding": 175
@@ -39,7 +39,7 @@
         "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 175,
         "leadership": 137,
         "flair": 80,
@@ -51,15 +51,15 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 194,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -76,18 +76,18 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 137,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 156,
+        "roleLearning": 156,
+        "consistency": 175,
         "ambition": 137,
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "Central defender known for his aerial dominance and composure in the early 2000s; a reliable anchor for Spain.",
+    "playingStyle": "Right-back who regularly played centre-back for Sevilla and Deportivo in La Liga and Segunda División.",
     "careerSummary": "Emerged at Sevilla; solid peak at the club (2000); known for his defensive reliability during the early 2000s.",
     "career": [
       { "season": "1992/93", "clubName": "CP Almería", "apps": 11, "goals": 1 },

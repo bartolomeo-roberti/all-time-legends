@@ -13,11 +13,11 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 4 },
       { "position": "LDF", "level": 3 },
-      { "position": "CDM", "level": 2 }
+      { "position": "CDM", "level": 2 },
+      { "position": "CDF", "level": 3 }
     ],
     "foot": "right",
     "stature": 232,
@@ -26,12 +26,12 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 175,
+        "dribbling": 156,
         "finishing": 99,
         "longShots": 99,
         "shortPassing": 213,
         "longPassing": 194,
-        "crossing": 194,
+        "crossing": 175,
         "heading": 194,
         "tackling": 250,
         "sliding": 232
@@ -39,11 +39,11 @@
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 232,
         "balance": 232,
-        "strength": 213,
+        "strength": 194,
         "stamina": 232,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 232,
         "flexibility": 213,
         "robustness": 232
@@ -52,7 +52,7 @@
         "composure": 232,
         "workRate": 250,
         "leadership": 250,
-        "flair": 137,
+        "flair": 118,
         "determination": 250,
         "aggression": 194,
         "bravery": 232,
@@ -63,7 +63,7 @@
       "tactical": {
         "positioning": 250,
         "marking": 250,
-        "offTheBall": 175,
+        "offTheBall": 156,
         "anticipation": 250,
         "vision": 213,
         "decisions": 250,
@@ -97,7 +97,7 @@
         "bigGameTemperament": 250
       }
     },
-    "playingStyle": "A tenacious and highly intelligent defender, Azpilicueta is a leader on the pitch known for his exceptional tackling, positioning, and unwavering work rate. His versatility allows him to play across the backline, offering defensive solidity and experience.",
+    "playingStyle": "Right-back who also played regularly at left-back and centre-back for Chelsea.",
     "careerSummary": "Azpilicueta progressed through Osasuna's academy and senior ranks from 2001 to 2010, then moved to Marseille from 2010 to 2013, before establishing himself as a defensive cornerstone at Chelsea from 2012 to 2023, and subsequently played for Atlético Madrid and Sevilla.",
     "career": [
       { "season": "2001/02", "club": "osasuna-1920" },

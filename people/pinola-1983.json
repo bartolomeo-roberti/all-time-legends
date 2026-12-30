@@ -11,9 +11,9 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 3 }
     ],
     "foot": "left",
     "stature": 137,
@@ -24,11 +24,11 @@
         "ballControl": 137,
         "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
+        "longShots": 80,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 118,
-        "heading": 156,
+        "crossing": 99,
+        "heading": 175,
         "tackling": 175,
         "sliding": 156
       },
@@ -39,7 +39,7 @@
         "balance": 156,
         "strength": 175,
         "stamina": 156,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 156
@@ -83,7 +83,7 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
@@ -93,7 +93,7 @@
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "Central defender known for his consistency and positional awareness during the mid-2010s; a steady presence in Argentina's backline.",
+    "playingStyle": "Left-back who regularly played as centre-back for 1. FC Nürnberg.",
     "careerSummary": "Emerged in Argentina; late peak at Nürnberg (2015); reliable Bundesliga left-back.",
     "career": [
       { "season": "2000/01", "clubName": "Chacarita Juniors", "apps": 13, "goals": 0 },

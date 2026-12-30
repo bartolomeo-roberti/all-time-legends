@@ -13,10 +13,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
       { "position": "LDF", "level": 2 },
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 2 }
     ],
     "foot": "right",
     "stature": 194,
@@ -30,22 +30,22 @@
         "longShots": 99,
         "shortPassing": 213,
         "longPassing": 232,
-        "crossing": 99,
+        "crossing": 118,
         "heading": 250,
         "tackling": 250,
         "sliding": 250
       },
       "physical": {
-        "pace": 213,
+        "pace": 194,
         "acceleration": 194,
         "agility": 175,
         "balance": 194,
-        "strength": 250,
+        "strength": 232,
         "stamina": 232,
         "elevation": 232,
         "reactions": 250,
         "flexibility": 175,
-        "robustness": 250
+        "robustness": 232
       },
       "mental": {
         "composure": 232,
@@ -53,7 +53,7 @@
         "leadership": 213,
         "flair": 156,
         "determination": 250,
-        "aggression": 250,
+        "aggression": 232,
         "bravery": 250,
         "stability": 213,
         "concentration": 250,
@@ -86,8 +86,8 @@
       "intangibles": {
         "naturalFitness": 232,
         "professionalism": 250,
-        "versatility": 175,
-        "adaptability": 194,
+        "versatility": 213,
+        "adaptability": 213,
         "injuryResistance": 250,
         "sportsmanship": 213,
         "roleLearning": 213,
@@ -96,7 +96,7 @@
         "bigGameTemperament": 232
       }
     },
-    "playingStyle": "A commanding centre-back known for aggressive tackling and aerial duels. He excels in marking and organizing the backline, showing strong determination.",
+    "playingStyle": "Right-back who also played as left-back and centre-back, and occasionally as defensive midfielder for FC Tokyo.",
     "careerSummary": "Tokunaga emerged as a defensive stalwart in the early 2000s, becoming a key figure for FC Tokyo during his prime in 2009. He was a consistent performer throughout his peak years, known for his aggressive defending and leadership at the back.",
     "career": [
       { "season": "2003", "club": "fc-tokyo-1935", "apps": 8, "goals": 0 },

@@ -11,9 +11,9 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 2 }
     ],
     "foot": "right",
     "stature": 137,
@@ -27,46 +27,46 @@
         "longShots": 99,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 99,
+        "crossing": 118,
         "heading": 175,
         "tackling": 194,
         "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 99,
         "balance": 137,
         "strength": 175,
-        "stamina": 137,
+        "stamina": 156,
         "elevation": 137,
         "reactions": 137,
         "flexibility": 99,
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 156,
         "leadership": 137,
         "flair": 80,
-        "determination": 137,
+        "determination": 156,
         "aggression": 156,
-        "bravery": 137,
+        "bravery": 156,
         "stability": 137,
-        "concentration": 137,
+        "concentration": 156,
         "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 156,
         "marking": 175,
-        "offTheBall": 99,
-        "anticipation": 137,
+        "offTheBall": 118,
+        "anticipation": 156,
         "vision": 118,
         "decisions": 137,
-        "communication": 118,
-        "gameReading": 137,
+        "communication": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -82,18 +82,18 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 118,
-        "versatility": 99,
-        "adaptability": 118,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 118,
-        "sportsmanship": 99,
-        "roleLearning": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
         "consistency": 137,
-        "ambition": 118,
-        "bigGameTemperament": 137
+        "ambition": 137,
+        "bigGameTemperament": 156
       }
     },
-    "playingStyle": "CDF known for positional intelligence and clean tackles; 1970s French sweeper.",
+    "playingStyle": "Right-back for Nantes during the mid-1980s.",
     "careerSummary": "Bibard played as a defender for Nantes from 1976 to 1985, then Paris Saint-Germain from 1985 to 1991, before joining Sur SC in 1991.",
     "career": [
       { "season": "1976/77", "club": "nantes-1943", "apps": 1, "goals": 0 },

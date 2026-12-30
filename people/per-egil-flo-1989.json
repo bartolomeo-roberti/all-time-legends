@@ -11,9 +11,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 3 },
+      { "position": "LMF", "level": 2 }
     ],
     "foot": "left",
     "stature": 194,
@@ -27,7 +28,7 @@
         "longShots": 118,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 137,
+        "crossing": 156,
         "heading": 213,
         "tackling": 213,
         "sliding": 194
@@ -59,7 +60,7 @@
       "tactical": {
         "positioning": 213,
         "marking": 213,
-        "offTheBall": 137,
+        "offTheBall": 156,
         "anticipation": 175,
         "vision": 156,
         "decisions": 175,
@@ -83,8 +84,8 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
+        "versatility": 175,
+        "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 175,
@@ -93,7 +94,7 @@
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "CDF known for tactical positioning and long-range distribution; 2010s Norwegian ball-playing defender.",
+    "playingStyle": "Left-back who also played regularly as centre-back and sometimes as left midfielder or wing-back for Molde FK.",
     "careerSummary": "Emerged at Tromsø; solid at Aalesund (2012-18); versatile defender, 200+ Eliteserien apps.",
     "career": [
       { "season": "2006", "club": "sogndal-fotball-1926", "apps": 15, "goals": 0 },

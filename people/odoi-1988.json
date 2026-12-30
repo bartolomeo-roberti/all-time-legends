@@ -11,9 +11,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 3 },
+      { "position": "LDF", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -23,23 +24,23 @@
       "technical": {
         "ballControl": 175,
         "dribbling": 156,
-        "finishing": 118,
-        "longShots": 137,
-        "shortPassing": 175,
-        "longPassing": 156,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 156,
-        "heading": 213,
-        "tackling": 194,
-        "sliding": 175
+        "heading": 232,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 194,
+        "pace": 175,
         "acceleration": 175,
         "agility": 156,
         "balance": 194,
         "strength": 213,
-        "stamina": 175,
-        "elevation": 194,
+        "stamina": 194,
+        "elevation": 213,
         "reactions": 175,
         "flexibility": 156,
         "robustness": 194
@@ -50,14 +51,14 @@
         "leadership": 175,
         "flair": 137,
         "determination": 194,
-        "aggression": 175,
+        "aggression": 156,
         "bravery": 194,
         "stability": 175,
-        "concentration": 194,
+        "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 194,
         "offTheBall": 156,
         "anticipation": 175,
@@ -65,7 +66,7 @@
         "decisions": 175,
         "communication": 175,
         "gameReading": 175,
-        "tacticalDiscipline": 194,
+        "tacticalDiscipline": 156,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -83,17 +84,17 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 194,
-        "versatility": 175,
+        "versatility": 194,
         "adaptability": 194,
         "injuryResistance": 194,
-        "sportsmanship": 175,
-        "roleLearning": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
         "consistency": 194,
         "ambition": 175,
         "bigGameTemperament": 175
       }
     },
-    "playingStyle": "Late 2000s full-back known for overlapping runs; tenacious 1v1 defending.",
+    "playingStyle": "Right-back who also played centre-back and left-back regularly for K.S.C. Lokeren Oost-Vlaanderen.",
     "careerSummary": "Emerged at Anderlecht; peak at Fulham (2018-22); reliable Championship defender.",
     "career": [
       { "season": "2007/08", "club": "oud-heverlee-leuven-1957", "apps": 21, "goals": 0 },

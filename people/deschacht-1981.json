@@ -12,9 +12,9 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 3 }
     ],
     "foot": "left",
     "stature": 156,
@@ -28,8 +28,8 @@
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 99,
-        "heading": 175,
+        "crossing": 118,
+        "heading": 194,
         "tackling": 194,
         "sliding": 175
       },
@@ -39,7 +39,7 @@
         "agility": 118,
         "balance": 137,
         "strength": 194,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 156,
         "reactions": 156,
         "flexibility": 118,
@@ -47,14 +47,14 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
         "flair": 80,
         "determination": 156,
         "aggression": 156,
         "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
+        "stability": 137,
+        "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
@@ -62,7 +62,7 @@
         "marking": 194,
         "offTheBall": 99,
         "anticipation": 156,
-        "vision": 118,
+        "vision": 99,
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
@@ -82,19 +82,19 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 156,
+        "roleLearning": 156,
+        "consistency": 175,
         "ambition": 137,
         "bigGameTemperament": 137
       }
     },
-    "playingStyle": "2000s CDF known for physical aerial dominance; reliable last-ditch tackling.",
+    "playingStyle": "Left-back who regularly played as centre-back for R.S.C. Anderlecht.",
     "careerSummary": "Emerged at Anderlecht; peak as loyal servant (2001-17); 500+ apps, 2x Belgian Pro League winner.",
     "career": [
       { "season": "2001/02", "club": "r-s-c-anderlecht-1908", "apps": 12, "goals": 0 },

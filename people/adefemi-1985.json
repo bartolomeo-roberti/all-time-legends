@@ -5,9 +5,9 @@
   "appearance": { "height": 181, "hairStyle": "crop", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "LDF", "level": 2 }
     ],
     "foot": "right",
     "stature": 156,
@@ -21,18 +21,18 @@
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 99,
+        "crossing": 118,
         "heading": 175,
         "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 137,
         "strength": 194,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 175,
         "reactions": 156,
         "flexibility": 118,
@@ -53,7 +53,7 @@
       "tactical": {
         "positioning": 175,
         "marking": 194,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
@@ -77,17 +77,17 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 99,
-        "adaptability": 118,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
+        "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
         "bigGameTemperament": 137
       }
     },
-    "playingStyle": "CDF known for leadership and defensive solidity; a commanding center-back in the 2000s.",
+    "playingStyle": "Right-back who sometimes played as left-back, for Xanthi.",
     "careerSummary": "Promising at Hapoel Tel Aviv (2007-09); tragic death at 25 in car crash, remembered for potential.",
     "career": [
       { "season": "2001", "club": "bendel-insurance-f-c-1972" },

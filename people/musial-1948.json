@@ -13,7 +13,7 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
       { "position": "LDM", "level": 2 },
       { "position": "CDM", "level": 3 },
@@ -24,7 +24,7 @@
       { "position": "LAM", "level": 1 },
       { "position": "CAM", "level": 2 },
       { "position": "RAM", "level": 1 },
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 3 }
     ],
     "foot": "left",
     "stature": 194,
@@ -38,31 +38,31 @@
         "longShots": 80,
         "shortPassing": 194,
         "longPassing": 194,
-        "crossing": 118,
+        "crossing": 99,
         "heading": 213,
         "tackling": 232,
-        "sliding": 213
+        "sliding": 232
       },
       "physical": {
-        "pace": 156,
+        "pace": 137,
         "acceleration": 137,
-        "agility": 137,
+        "agility": 118,
         "balance": 156,
         "strength": 194,
         "stamina": 194,
         "elevation": 175,
         "reactions": 194,
-        "flexibility": 156,
-        "robustness": 194
+        "flexibility": 137,
+        "robustness": 213
       },
       "mental": {
         "composure": 194,
         "workRate": 213,
         "leadership": 175,
-        "flair": 118,
+        "flair": 99,
         "determination": 213,
-        "aggression": 175,
-        "bravery": 194,
+        "aggression": 194,
+        "bravery": 213,
         "stability": 194,
         "concentration": 194,
         "thinkingSpeed": 156
@@ -76,7 +76,7 @@
         "decisions": 156,
         "communication": 175,
         "gameReading": 194,
-        "tacticalDiscipline": 213,
+        "tacticalDiscipline": 232,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -101,10 +101,10 @@
         "roleLearning": 175,
         "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 175
       }
     },
-    "playingStyle": "A robust centre-back known for his tackling and marking. He offers a solid defensive base with good positioning and aerial ability.",
+    "playingStyle": "Left-back who regularly played defensive midfield, central midfield and centre-back for Wisła Kraków.",
     "careerSummary": "Musiał played as a defender for Wisła Kraków from 1967 to 1977, then moved to Arka Gdynia from 1978 to 1980, and finished his career at Hereford United F.C. from 1980 to 1983.",
     "career": [
       { "season": "1967/68", "club": "wisla-krakow-1906", "apps": 23, "goals": 0 },

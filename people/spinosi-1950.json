@@ -11,9 +11,9 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 3 }
     ],
     "foot": "right",
     "stature": 137,
@@ -27,8 +27,8 @@
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 99,
-        "heading": 175,
+        "crossing": 118,
+        "heading": 194,
         "tackling": 194,
         "sliding": 175
       },
@@ -37,35 +37,35 @@
         "acceleration": 137,
         "agility": 137,
         "balance": 156,
-        "strength": 175,
+        "strength": 194,
         "stamina": 175,
         "elevation": 156,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 175,
         "leadership": 137,
         "flair": 99,
-        "determination": 156,
+        "determination": 175,
         "aggression": 175,
         "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
+        "stability": 175,
+        "concentration": 194,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 194,
-        "marking": 194,
+        "marking": 213,
         "offTheBall": 99,
         "anticipation": 175,
         "vision": 118,
         "decisions": 156,
         "communication": 137,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 194,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -82,18 +82,18 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 118,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 118,
         "sportsmanship": 118,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
       }
     },
-    "playingStyle": "Central defender known for his physicality and tactical awareness; a key figure in Italy’s defensive setups in the early 1970s.",
+    "playingStyle": "Right-back who regularly played centre-back, a tenacious and hard-tackling defender for Juventus and other Italian clubs.",
     "careerSummary": "Spinosi played as a defender for Roma from 1967 to 1970, Juventus from 1970 to 1978, and Roma again from 1978 to 1982, later playing for Milan before AC Cesena.",
     "career": [
       { "season": "1967/68", "club": "roma-1927", "apps": 1, "goals": 0 },

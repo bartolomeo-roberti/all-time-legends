@@ -11,9 +11,9 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "LMF", "level": 4 }
     ],
     "foot": "left",
     "stature": 156,
@@ -33,16 +33,16 @@
         "sliding": 175
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 156,
         "balance": 175,
         "strength": 194,
-        "stamina": 175,
+        "stamina": 194,
         "elevation": 175,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
         "composure": 175,
@@ -59,7 +59,7 @@
       "tactical": {
         "positioning": 194,
         "marking": 194,
-        "offTheBall": 118,
+        "offTheBall": 137,
         "anticipation": 175,
         "vision": 137,
         "decisions": 175,
@@ -81,19 +81,19 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 156,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 156,
+        "roleLearning": 175,
         "consistency": 175,
         "ambition": 156,
         "bigGameTemperament": 175
       }
     },
-    "playingStyle": "1990s CDF known for rugged defending; physical presence in Eastern European leagues.",
+    "playingStyle": "Left-back equally at home as left midfielder or wing-back for Udinese in the 1990s.",
     "careerSummary": "Koźmiński played as a defender for Hutnik Nowa Huta from 1989-1992, then Udinese from 1992-1997, and Brescia from 1997-2001, and later Górnik Zabrze in 2003-04.",
     "career": [
       { "season": "1989/90", "club": "hutnik-nowa-huta-1950", "apps": 34, "goals": 2 },

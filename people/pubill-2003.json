@@ -11,9 +11,9 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -22,27 +22,27 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
+        "dribbling": 118,
         "finishing": 156,
         "longShots": 137,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
-        "heading": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 213,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
-        "agility": 156,
+        "agility": 137,
         "balance": 175,
-        "strength": 194,
+        "strength": 213,
         "stamina": 194,
-        "elevation": 175,
+        "elevation": 194,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
         "composure": 156,
@@ -50,8 +50,8 @@
         "leadership": 137,
         "flair": 118,
         "determination": 175,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 156
@@ -59,13 +59,13 @@
       "tactical": {
         "positioning": 194,
         "marking": 213,
-        "offTheBall": 156,
-        "anticipation": 175,
+        "offTheBall": 175,
+        "anticipation": 194,
         "vision": 156,
         "decisions": 175,
         "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -81,19 +81,19 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 156,
+        "versatility": 175,
+        "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
+        "roleLearning": 175,
         "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "Modern center-back known for aggressive defending and ball-playing ability; excels in buildup from the back.",
+    "playingStyle": "Right-back who also played as centre-back regularly for Atlético Madrid.",
     "careerSummary": "Emerged in Spain; peaked at Levante UD; known for solid defensive contributions.",
     "career": [
       { "season": "2011/12", "clubName": "RCD Espanyol Youth" },

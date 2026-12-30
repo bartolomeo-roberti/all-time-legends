@@ -11,9 +11,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 3 },
+      { "position": "CDM", "level": 3 }
     ],
     "foot": "right",
     "stature": 137,
@@ -45,16 +46,16 @@
         "robustness": 194
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 175,
-        "leadership": 137,
+        "leadership": 156,
         "flair": 99,
         "determination": 156,
         "aggression": 175,
         "bravery": 175,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
@@ -64,9 +65,9 @@
         "vision": 137,
         "decisions": 156,
         "communication": 156,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -83,17 +84,17 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "CDF known for his resilience and strong aerial duels in the late 1960s; a reliable center-back for Greece.",
+    "playingStyle": "Right-back who also played regularly as centre-back and defensive midfielder for Panathinaikos F.C.",
     "careerSummary": "Emerged in Greek football; defensive stalwart at Panathinaikos (1960s); remembered for his leadership in their domestic dominance.",
     "career": [
       { "season": "1954/55", "club": "apollon-smyrnis-f-c-1910" },

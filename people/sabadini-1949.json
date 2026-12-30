@@ -11,9 +11,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "LDF", "level": 2 },
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 137,
@@ -21,24 +22,24 @@
     "mainClub": "milan-1899",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 99,
-        "longShots": 99,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 137,
+        "crossing": 156,
         "heading": 175,
         "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
-        "agility": 118,
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 156,
         "strength": 194,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 156,
         "reactions": 156,
         "flexibility": 137,
@@ -46,9 +47,9 @@
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 118,
+        "flair": 137,
         "determination": 156,
         "aggression": 175,
         "bravery": 175,
@@ -59,7 +60,7 @@
       "tactical": {
         "positioning": 194,
         "marking": 194,
-        "offTheBall": 137,
+        "offTheBall": 156,
         "anticipation": 156,
         "vision": 137,
         "decisions": 156,
@@ -81,7 +82,7 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
@@ -93,7 +94,7 @@
         "bigGameTemperament": 137
       }
     },
-    "playingStyle": "CDF known for composure and positional awareness in the mid-1970s; a dependable defender for Italy.",
+    "playingStyle": "Right-back who sometimes played as left-back and regularly as right midfield or wing-back for Milan.",
     "careerSummary": "Emerged at Como; Milan's defensive pillar (1975); Scudetto winner before fading at Cesena.",
     "career": [
       { "season": "1965/66", "club": "u-c-sampdoria-1946", "apps": 1, "goals": 0 },

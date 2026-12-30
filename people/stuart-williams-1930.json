@@ -5,10 +5,10 @@
   "appearance": { "height": 178, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 },
-      { "position": "LDF", "level": 3 }
+      { "position": "LDF", "level": 3 },
+      { "position": "CDF", "level": 2 }
     ],
     "foot": "right",
     "stature": 137,
@@ -16,15 +16,15 @@
     "mainClub": "west-brom-1878",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
+        "ballControl": 175,
+        "dribbling": 137,
         "finishing": 99,
         "longShots": 118,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
         "heading": 175,
-        "tackling": 194,
+        "tackling": 175,
         "sliding": 175
       },
       "physical": {
@@ -40,12 +40,12 @@
         "robustness": 194
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 175,
         "leadership": 156,
-        "flair": 99,
+        "flair": 118,
         "determination": 156,
-        "aggression": 156,
+        "aggression": 137,
         "bravery": 175,
         "stability": 156,
         "concentration": 175,
@@ -53,13 +53,13 @@
       },
       "tactical": {
         "positioning": 194,
-        "marking": 194,
-        "offTheBall": 137,
-        "anticipation": 175,
-        "vision": 137,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 156,
         "decisions": 156,
         "communication": 156,
-        "gameReading": 175,
+        "gameReading": 194,
         "tacticalDiscipline": 175,
         "gameManagement": 156
       },
@@ -77,18 +77,18 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 156,
+        "roleLearning": 156,
+        "consistency": 137,
         "ambition": 137,
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "Central defender known for his commanding presence and strong tackling; a defensive stalwart for Wales in the 1950s.",
+    "playingStyle": "Right-back who regularly played left-back and sometimes centre-back for West Bromwich Albion in the 1950s and 1960s.",
     "careerSummary": "Emerged at Wrexham; peak at West Bromwich Albion (1953-58); solid defender for Wales in the 1950s.",
     "career": [
       { "season": "1949/50", "club": "wrexham-a-f-c-1864", "apps": 5, "goals": 0 },

@@ -5,9 +5,10 @@
   "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 3 },
+      { "position": "LDF", "level": 2 }
     ],
     "foot": "right",
     "stature": 137,
@@ -75,19 +76,19 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 118,
         "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 99,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
       }
     },
-    "playingStyle": "CDF known for intelligent defensive reading in the early 2000s; calm under pressure with clean distribution.",
+    "playingStyle": "Right-back who also played at centre-back for Real Zaragoza.",
     "careerSummary": "Emerged at Zaragoza; peaked as a consistent defender at Zaragoza (2001-03); known for his stability in La Liga.",
     "career": [
       { "season": "1992/93", "clubName": "Deportivo Aragón" },

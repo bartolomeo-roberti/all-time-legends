@@ -11,9 +11,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 2 },
+      { "position": "LMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -27,7 +28,7 @@
         "longShots": 61,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 80,
+        "crossing": 99,
         "heading": 213,
         "tackling": 213,
         "sliding": 194
@@ -83,8 +84,8 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 175,
-        "versatility": 118,
-        "adaptability": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 118,
         "sportsmanship": 156,
         "roleLearning": 156,
@@ -93,7 +94,7 @@
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "CDF known for aerial dominance; 1990s-2000s Bulgarian defensive anchor.",
+    "playingStyle": "Left-back who also played sometimes as centre-back and regularly as left midfielder or wing-back for İstanbulspor A.Ş.",
     "careerSummary": "Petkov played as a defender for PFC Spartak Pleven, FC Lovech, and İstanbulspor A.Ş. between 1995 and 2011, making 160 appearances for his main club during 1998-2004, before a final spell at FC Lovech after FC Kuban Krasnodar.",
     "career": [
       { "season": "1995/96", "club": "pfc-spartak-pleven-1919" },

@@ -673,3 +673,19 @@ Requested by the operator on 2026-12-28, from what M-COACH-STYLE found.
 - [x] build, validate, commit, push, release v0.6.18
 
 Result, release v0.6.18: 860 coaches and 10,983 people. In the built file only these three change, and Allofs keeps every value of his player part. `remove-person.ts` has `--coach-only` for a person who stays as a player or a referee.
+
+## ✅ M-POS-FB Full-backs stored as centre-backs
+
+Requested by the operator on 2026-12-30, from Cassetti's card: a right-back all his career, he is stored as `CDF` with `RDF` at 3, and his texts describe an aerial man-marker. 625 of the 2,063 players whose main position is `CDF` have a full-back position at level 3 or 4 and may be the same case.
+
+Rules: each of the 625 is read against two sources, the games recorded per position and his Wikipedia article. The main position becomes `RDF` or `LDF` only where the sources clearly say full-back; centre-back then stays as another position, at the level the sources support. A player whose sources disagree or are thin stays as he is. Stature does not change. A moved player is rated again when his values are those of a centre-back.
+
+- [x] Games per position and articles of the 625, paced
+- [x] Decide each with its reason; read the changes by hand before writing
+- [x] Cassetti: positions, values, texts, career rows of 2003/04 and 2015/16
+- [x] Apply, values and texts of the moved players
+- [x] build, validate, commit, push, release v0.6.19
+
+Result, release v0.6.19: 179 of the 625 move, to `RDF` or `LDF`, and 446 stay. By games recorded, 271 of the 625 are centre-backs, 98 mainly full-backs, 85 mixed, and 171 have few games. Nine with full-back games stay because the sources disagree or do not give the side: Aleesami, Almamy Touré, Zoro, Horiike, Cuccureddu, Nababkin, Caniza, Kovtun and Hato. The 179 have a new `playingStyle`, five a new `careerSummary`, and 170 new attributes, from `rate-evidence.ts`; stature is the same for everyone. The new attributes move only part of the way to a full-back's: heading, strength, marking and tackling less crossing, pace, stamina and dribbling go from 1.5 stars to 1.3, against 0.7 for the other full-backs. Cassetti's pace, acceleration and stamina are set by hand, because the evidence found was a report of 2012, at 35. His career rows: Lecce only in 2003/04, Como in 2015/16 added.
+
+Not checked: the 1,438 `CDF` with no full-back position. Katanec, Magrão and Dudka are stored as `CDF` and were midfielders.

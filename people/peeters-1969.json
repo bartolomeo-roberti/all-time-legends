@@ -11,9 +11,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 2 },
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 156,
@@ -23,11 +24,11 @@
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 61,
+        "finishing": 80,
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 80,
+        "crossing": 99,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
@@ -38,7 +39,7 @@
         "agility": 118,
         "balance": 156,
         "strength": 213,
-        "stamina": 175,
+        "stamina": 194,
         "elevation": 175,
         "reactions": 175,
         "flexibility": 137,
@@ -59,7 +60,7 @@
       "tactical": {
         "positioning": 194,
         "marking": 213,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 175,
         "vision": 118,
         "decisions": 156,
@@ -83,17 +84,17 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 118,
-        "adaptability": 156,
+        "versatility": 156,
+        "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 156,
+        "roleLearning": 175,
         "consistency": 175,
         "ambition": 156,
         "bigGameTemperament": 175
       }
     },
-    "playingStyle": "CDF known for aggressive tackling and composure; solidified Belgium’s defense in the mid-1990s.",
+    "playingStyle": "Right-back who also played right midfield or wing-back regularly and centre-back sometimes for K.R.C. Genk.",
     "careerSummary": "Emerged at K.R.C. Genk; solid midfield presence at Genk (1990s); key figure in Genk's rise in Belgian football.",
     "career": [
       { "season": "1988/89", "club": "lommel-sk-2003" },

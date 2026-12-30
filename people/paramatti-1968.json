@@ -5,9 +5,11 @@
   "appearance": { "height": 181, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 3 },
+      { "position": "RDF", "level": 3 },
+      { "position": "LMF", "level": 2 }
     ],
     "foot": "both",
     "stature": 137,
@@ -17,11 +19,11 @@
       "technical": {
         "ballControl": 99,
         "dribbling": 61,
-        "finishing": 42,
-        "longShots": 61,
+        "finishing": 61,
+        "longShots": 80,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 99,
+        "crossing": 118,
         "heading": 175,
         "tackling": 213,
         "sliding": 175
@@ -32,7 +34,7 @@
         "agility": 99,
         "balance": 118,
         "strength": 175,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 156,
         "reactions": 156,
         "flexibility": 99,
@@ -40,10 +42,10 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
         "flair": 61,
-        "determination": 156,
+        "determination": 175,
         "aggression": 175,
         "bravery": 175,
         "stability": 137,
@@ -53,7 +55,7 @@
       "tactical": {
         "positioning": 175,
         "marking": 194,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
@@ -75,19 +77,19 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 99,
-        "adaptability": 118,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
       }
     },
-    "playingStyle": "CDF known for tactical intelligence and precise tackling; mid-1990s Italian defensive organizer.",
+    "playingStyle": "Left-back with stamina and versatility, also played centre-back and right-back regularly, and left midfield or wing-back sometimes for Bologna.",
     "careerSummary": "Emerged at SPAL; reliable peak at SPAL (1994-96); steady lower-league defender.",
     "career": [
       { "season": "1986/87", "club": "spal-1907", "apps": 2, "goals": 0 },

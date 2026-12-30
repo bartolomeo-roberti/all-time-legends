@@ -11,9 +11,8 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 },
       { "position": "LDF", "level": 3 }
     ],
     "foot": "right",
@@ -22,27 +21,27 @@
     "mainClub": "fk-partizan-1945",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
+        "ballControl": 156,
+        "dribbling": 137,
         "finishing": 99,
         "longShots": 99,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 118,
+        "crossing": 137,
         "heading": 175,
         "tackling": 194,
-        "sliding": 175
+        "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
-        "balance": 156,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 175,
         "strength": 175,
         "stamina": 156,
         "elevation": 156,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
@@ -51,7 +50,7 @@
         "leadership": 137,
         "flair": 99,
         "determination": 156,
-        "aggression": 156,
+        "aggression": 175,
         "bravery": 175,
         "stability": 137,
         "concentration": 156,
@@ -60,7 +59,7 @@
       "tactical": {
         "positioning": 194,
         "marking": 194,
-        "offTheBall": 118,
+        "offTheBall": 137,
         "anticipation": 156,
         "vision": 137,
         "decisions": 156,
@@ -82,10 +81,10 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
@@ -94,7 +93,7 @@
         "bigGameTemperament": 137
       }
     },
-    "playingStyle": "CDF known for rugged defending and versatility; stalwart for Partizan Belgrade in 1950s-60s.",
+    "playingStyle": "Right-back who regularly played as left-back for FK Partizan during the 1960s.",
     "careerSummary": "Emerged at Partizan Belgrade; peak at Eintracht Frankfurt (1960-65), UEFA Cup finalist; Yugoslav national team stalwart.",
     "career": [
       { "season": "1957/58", "club": "fk-partizan-1945", "apps": 4, "goals": 0 },

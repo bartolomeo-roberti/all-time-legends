@@ -11,9 +11,9 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 3 }
     ],
     "foot": "left",
     "stature": 137,
@@ -21,25 +21,25 @@
     "mainClub": "borussia-monchengladbach-1900",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 137,
-        "finishing": 99,
+        "finishing": 118,
         "longShots": 118,
-        "shortPassing": 175,
+        "shortPassing": 194,
         "longPassing": 194,
-        "crossing": 156,
-        "heading": 213,
+        "crossing": 137,
+        "heading": 232,
         "tackling": 232,
         "sliding": 194
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 137,
         "balance": 175,
         "strength": 213,
         "stamina": 194,
-        "elevation": 194,
+        "elevation": 213,
         "reactions": 175,
         "flexibility": 156,
         "robustness": 194
@@ -59,9 +59,9 @@
       "tactical": {
         "positioning": 213,
         "marking": 232,
-        "offTheBall": 137,
+        "offTheBall": 156,
         "anticipation": 194,
-        "vision": 156,
+        "vision": 175,
         "decisions": 175,
         "communication": 175,
         "gameReading": 194,
@@ -83,7 +83,7 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 156,
+        "versatility": 175,
         "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 156,
@@ -93,7 +93,7 @@
         "bigGameTemperament": 175
       }
     },
-    "playingStyle": "CDF known for aerial dominance and Bundesliga set-piece threats; Algeria's defensive pillar.",
+    "playingStyle": "Left-back who regularly played as centre-back for Borussia Mönchengladbach.",
     "careerSummary": "Emerged at Paradou AC; peaked at Borussia Mönchengladbach (2019-23); continues at Borussia Dortmund (2023-present).",
     "career": [
       { "season": "2013/14", "club": "paradou-ac-1994", "apps": 32, "goals": 3 },

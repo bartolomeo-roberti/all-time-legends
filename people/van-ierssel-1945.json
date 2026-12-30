@@ -16,9 +16,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 2 },
+      { "position": "LDF", "level": 2 }
     ],
     "foot": "right",
     "stature": 137,
@@ -26,13 +27,13 @@
     "mainClub": "fc-twente-1965",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 80,
         "finishing": 61,
         "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
         "heading": 175,
         "tackling": 194,
         "sliding": 175
@@ -50,7 +51,7 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 175,
         "leadership": 137,
         "flair": 80,
@@ -59,19 +60,19 @@
         "bravery": 175,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
         "marking": 194,
-        "offTheBall": 118,
+        "offTheBall": 137,
         "anticipation": 156,
-        "vision": 99,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -87,18 +88,18 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 137,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 194,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 156,
+        "roleLearning": 194,
         "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "CDF known for positional discipline and clean tackles; stabilized Netherlands' 1975 zonal marking system.",
+    "playingStyle": "Right-back who also played as centre-back and left-back for FC Twente.",
     "careerSummary": "Emerged at FC Twente; prime in 1975 as a solid defender; instrumental in their rise as a Dutch top-flight force.",
     "career": [
       { "season": "1969/70", "club": "fc-twente-1965", "apps": 30, "goals": 0 },

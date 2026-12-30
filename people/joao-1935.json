@@ -5,10 +5,10 @@
   "appearance": { "height": 184, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 },
-      { "position": "LDF", "level": 3 }
+      { "position": "LDF", "level": 3 },
+      { "position": "CDF", "level": 3 }
     ],
     "foot": "right",
     "stature": 137,
@@ -23,7 +23,7 @@
         "shortPassing": 137,
         "longPassing": 137,
         "crossing": 99,
-        "heading": 156,
+        "heading": 137,
         "tackling": 194,
         "sliding": 175
       },
@@ -32,9 +32,9 @@
         "acceleration": 118,
         "agility": 137,
         "balance": 137,
-        "strength": 175,
+        "strength": 156,
         "stamina": 175,
-        "elevation": 137,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 118,
         "robustness": 175
@@ -53,7 +53,7 @@
       },
       "tactical": {
         "positioning": 194,
-        "marking": 213,
+        "marking": 194,
         "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
@@ -78,17 +78,17 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 137,
+        "versatility": 175,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 118,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "Center-back known for his discipline and positional sense; a consistent performer in Portugal’s mid-20th century football.",
+    "playingStyle": "Right-back who also played regularly as left-back and centre-back for S.L. Benfica during the 1950s and 1960s.",
     "careerSummary": "Emerged at S.L. Benfica; peak at Benfica (1950s-60s); remembered as a key defender in Benfica's golden era.",
     "career": [
       { "season": "1954/55", "club": "g-d-fabril-1937" },

@@ -5,9 +5,11 @@
   "appearance": { "height": 169, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 2 },
+      { "position": "RMF", "level": 3 },
+      { "position": "CMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 137,
@@ -32,7 +34,7 @@
         "agility": 99,
         "balance": 137,
         "strength": 175,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 156,
         "reactions": 156,
         "flexibility": 99,
@@ -40,10 +42,10 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
         "flair": 80,
-        "determination": 156,
+        "determination": 175,
         "aggression": 175,
         "bravery": 175,
         "stability": 137,
@@ -59,7 +61,7 @@
         "decisions": 156,
         "communication": 137,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 194,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -75,19 +77,19 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 99,
-        "adaptability": 118,
-        "injuryResistance": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
         "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 137,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 118,
         "bigGameTemperament": 137
       }
     },
-    "playingStyle": "CDF known for rugged tackling and leadership in organizing defenses; 1980s Spain.",
+    "playingStyle": "Right-back who regularly played centre-back, right midfield or wing-back, and central midfield for Barcelona during the 1980s.",
     "careerSummary": "Barcelona academy product; backup defender (1982-88); later managed Barça B before tragic 2011 passing.",
     "career": [
       { "season": "1982/83", "club": "villarreal-1923" },

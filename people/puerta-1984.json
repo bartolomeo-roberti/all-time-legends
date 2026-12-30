@@ -14,12 +14,12 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
       { "position": "RDM", "level": 2 },
       { "position": "CDM", "level": 2 },
       { "position": "LDM", "level": 2 },
-      { "position": "LDF", "level": 3 }
+      { "position": "LMF", "level": 4 }
     ],
     "foot": "left",
     "stature": 194,
@@ -27,13 +27,13 @@
     "mainClub": "sevilla-1890",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 137,
-        "finishing": 156,
-        "longShots": 118,
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 156,
         "shortPassing": 194,
         "longPassing": 194,
-        "crossing": 194,
+        "crossing": 213,
         "heading": 250,
         "tackling": 250,
         "sliding": 232
@@ -41,10 +41,10 @@
       "physical": {
         "pace": 194,
         "acceleration": 194,
-        "agility": 175,
-        "balance": 175,
+        "agility": 194,
+        "balance": 194,
         "strength": 232,
-        "stamina": 213,
+        "stamina": 232,
         "elevation": 250,
         "reactions": 213,
         "flexibility": 175,
@@ -52,7 +52,7 @@
       },
       "mental": {
         "composure": 175,
-        "workRate": 213,
+        "workRate": 232,
         "leadership": 194,
         "flair": 156,
         "determination": 232,
@@ -65,7 +65,7 @@
       "tactical": {
         "positioning": 232,
         "marking": 250,
-        "offTheBall": 175,
+        "offTheBall": 194,
         "anticipation": 213,
         "vision": 156,
         "decisions": 175,
@@ -89,7 +89,7 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 213,
-        "versatility": 175,
+        "versatility": 194,
         "adaptability": 194,
         "injuryResistance": 194,
         "sportsmanship": 175,
@@ -99,7 +99,7 @@
         "bigGameTemperament": 213
       }
     },
-    "playingStyle": "A physically imposing centre-back who excels in aerial duels and tackling. He is a no-nonsense defender who prioritizes his primary defensive duties.",
+    "playingStyle": "Attacking left-back equally at home in left midfield, who played for Sevilla.",
     "careerSummary": "Puerta rose through the youth ranks of Sevilla Atlético, earning a regular starting spot in their defense. He became a consistent performer in La Liga, known for his leadership and defensive strength.",
     "career": [
       { "season": "2002/03", "club": "sevilla-atletico-1958", "apps": 7, "goals": 1 },

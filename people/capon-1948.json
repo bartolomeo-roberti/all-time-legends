@@ -11,10 +11,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
       { "position": "CMF", "level": 3 },
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 2 }
     ],
     "foot": "right",
     "stature": 137,
@@ -22,51 +22,51 @@
     "mainClub": "atletico-madrid-1903",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 137,
+        "ballControl": 156,
+        "dribbling": 118,
         "finishing": 118,
         "longShots": 137,
-        "shortPassing": 194,
-        "longPassing": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 156,
-        "heading": 118,
-        "tackling": 156,
-        "sliding": 137
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 137,
         "acceleration": 137,
-        "agility": 156,
+        "agility": 137,
         "balance": 156,
-        "strength": 137,
-        "stamina": 175,
+        "strength": 194,
+        "stamina": 194,
         "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 194
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
-        "leadership": 137,
-        "flair": 137,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
+        "positioning": 175,
+        "marking": 156,
         "offTheBall": 156,
         "anticipation": 156,
-        "vision": 175,
-        "decisions": 175,
+        "vision": 156,
+        "decisions": 156,
         "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -82,19 +82,19 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 156,
-        "adaptability": 156,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
         "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 156,
+        "sportsmanship": 118,
+        "roleLearning": 175,
         "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "Midfielder known for his vision and technical skills; a creative force in Spanish football during the 1970s.",
+    "playingStyle": "Left-back who also played as central midfielder regularly for Atlético Madrid during the 1970s.",
     "careerSummary": "Emerged at Atlético Madrid; peak at Atlético Madrid (1970s); legacy as a versatile midfielder in Spanish football.",
     "career": [
       { "season": "1970/71", "club": "atletico-madrid-1903", "apps": 4, "goals": 0 },
