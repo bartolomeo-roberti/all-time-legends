@@ -99,6 +99,8 @@
       { "season": "1999/00", "club": "vfb-stuttgart-1893", "apps": 16, "goals": 2 },
       { "season": "2000/01", "club": "vfb-stuttgart-1893", "apps": 8, "goals": 0 },
       { "season": "2001/02", "club": "kaa-gent-1964", "apps": 7, "goals": 1 },
+      { "season": "2002/03", "club": "al-ahly-sc-1907" },
+      { "season": "2002/03", "club": "kaa-gent-1964" },
       { "season": "2003/04", "club": "al-ahly-sc-1907", "apps": 8, "goals": 5 },
       { "season": "2004/05", "club": "caykur-rizespor-1953", "apps": 9, "goals": 2 },
       { "season": "2005/06", "club": "caykur-rizespor-1953", "apps": 1, "goals": 0 }
@@ -125,7 +127,19 @@
       "lookPhotoDate": "2016-06-07",
       "lookSource": "https://commons.wikimedia.org/wiki/File:%D8%A3%D8%AD%D9%85%D8%AF_%D8%B5%D9%84%D8%A7%D8%AD_%D8%AD%D8%B3%D9%86%D9%8A.png",
       "player": {
-        "careerSources": ["period", "sonar", "period", "period", "period", "period", "period", "sonar", "sonar"],
+        "careerSources": [
+          "period",
+          "sonar",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar"
+        ],
         "confidence": "low",
         "national": [
           { "apps": 30, "from": 1999, "goals": 9, "rows": 5, "team": "Egypt", "to": 2003 }

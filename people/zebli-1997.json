@@ -95,8 +95,10 @@
       { "season": "2015/16", "club": "a-c-perugia-calcio-1905", "apps": 28, "goals": 0 },
       { "season": "2016/17", "club": "a-c-perugia-calcio-1905", "apps": 20, "goals": 0 },
       { "season": "2016/17", "club": "k-r-c-genk-1923", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "k-r-c-genk-1923" },
       { "season": "2018/19", "club": "ascoli-calcio-1898-fc-1898", "apps": 3, "goals": 0 },
       { "season": "2018/19", "club": "k-r-c-genk-1923", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "club": "k-r-c-genk-1923" },
       { "season": "2020/21", "club": "k-r-c-genk-1923", "apps": 0, "goals": 0 },
       { "season": "2021", "clubName": "Cattolica", "apps": 11, "goals": 0 },
       { "season": "2022", "clubName": "Tsarsko Selo", "apps": 7, "goals": 0 },
@@ -113,7 +115,20 @@
       "lookPhotoDate": "2022-07-02",
       "lookSource": "https://commons.wikimedia.org/wiki/File:Pierre_Zebli.jpg",
       "player": {
-        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "careerSources": [
+          "table",
+          "table",
+          "table",
+          "table",
+          "period",
+          "table",
+          "table",
+          "period",
+          "table",
+          "table",
+          "table",
+          "table"
+        ],
         "confidence": "low",
         "noHonours": true,
         "stays": [

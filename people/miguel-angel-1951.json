@@ -100,6 +100,7 @@
     "career": [
       { "season": "1971", "club": "audax-italiano-1910", "apps": 23, "goals": 1 },
       { "season": "1972", "club": "audax-italiano-1910" },
+      { "season": "1973", "club": "lota-schwager-1966" },
       { "season": "1974", "club": "club-social-y-deportivo-colo-colo-1925", "apps": 36, "goals": 16 },
       { "season": "1975", "club": "club-social-y-deportivo-colo-colo-1925", "apps": 12, "goals": 1 },
       { "season": "1975/76", "club": "tecos-f-c-1971", "apps": 35, "goals": 13 },
@@ -130,7 +131,19 @@
       "dnaCode": "MGE",
       "id": 6758,
       "player": {
-        "careerSources": ["period", "period", "sonar", "sonar", "sonar", "sonar", "sonar", "sonar", "sonar", "sonar"],
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar",
+          "sonar"
+        ],
         "confidence": "low",
         "national": [
           { "apps": 19, "from": 1974, "goals": 5, "rows": 10, "team": "Chile", "to": 1983 }

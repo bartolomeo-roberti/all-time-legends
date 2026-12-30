@@ -98,6 +98,8 @@
       { "season": "2017/18", "club": "estudiantes-1905", "apps": 8, "goals": 2 },
       { "season": "2018/19", "club": "amiens-sc-1901", "apps": 23, "goals": 2 },
       { "season": "2019/20", "club": "amiens-sc-1901", "apps": 18, "goals": 1 },
+      { "season": "2020/21", "club": "amiens-sc-1901" },
+      { "season": "2020/21", "club": "santos-laguna-1982" },
       { "season": "2021/22", "club": "santos-laguna-1982", "apps": 26, "goals": 5 },
       { "season": "2022/23", "club": "sporting-de-gijon-1905", "apps": 41, "goals": 1 },
       { "season": "2022/23", "club": "club-america-1916", "apps": 11, "goals": 1 }
@@ -116,7 +118,20 @@
       "lookPhotoDate": "2017-05-17",
       "lookSource": "https://commons.wikimedia.org/wiki/File:Juan_Ferney_Otero.jpg",
       "player": {
-        "careerSources": ["table", "table", "table", "table", "table", "period", "period", "period", "period", "period"],
+        "careerSources": [
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
         "confidence": "low",
         "national": [
           { "from": 2015, "rows": 1, "team": "Colombia U20", "to": 2015 }

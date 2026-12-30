@@ -94,6 +94,7 @@
     "career": [
       { "season": "2016/17", "club": "melbourne-city-fc-2009", "apps": 12, "goals": 1 },
       { "season": "2017/18", "club": "melbourne-city-fc-2009", "apps": 20, "goals": 2 },
+      { "season": "2018/19", "club": "melbourne-city-fc-2009" },
       { "season": "2019/20", "club": "melbourne-city-fc-2009", "apps": 16, "goals": 2 },
       { "season": "2020/21", "club": "melbourne-city-fc-2009", "apps": 24, "goals": 5 },
       { "season": "2021/22", "club": "melbourne-city-fc-2009", "apps": 22, "goals": 2 },
@@ -137,7 +138,19 @@
           { "source": "wikipedia", "team": "Individual" },
           { "source": "wikipedia", "team": "Individual" }
         ],
-        "careerSources": ["table", "table", "table", "table", "table", "table", "table", "table", "table", "table"],
+        "careerSources": [
+          "table",
+          "table",
+          "period",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table",
+          "table"
+        ],
         "confidence": "low",
         "national": [
           { "apps": 3, "from": 2021, "goals": 0, "rows": 1, "team": "Australia Olympic", "to": 2021 },

@@ -93,6 +93,8 @@
     "careerSummary": "Jorge Romero played as a forward for Sportivo Luqueño, Libertad, Club Sol de América, and Real Oviedo between 1953 and 1961, reaching his prime in 1958.",
     "career": [
       { "season": "1953", "club": "sportivo-luqueno-1921" },
+      { "season": "1954", "club": "sportivo-luqueno-1921" },
+      { "season": "1955", "club": "sportivo-luqueno-1921" },
       { "season": "1956", "club": "libertad-2018" },
       { "season": "1956", "club": "club-sol-de-america-1909" },
       { "season": "1957", "club": "club-sol-de-america-1909" },
@@ -118,7 +120,18 @@
       "dnaCode": "JLI",
       "id": 6952,
       "player": {
-        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period"],
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
         "confidence": "low",
         "national": [
           { "apps": 20, "from": 1953, "goals": 5, "rows": 6, "team": "Paraguay", "to": 1958 }

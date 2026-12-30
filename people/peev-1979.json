@@ -99,6 +99,8 @@
     "career": [
       { "season": "1998/99", "club": "fc-lokomotiv-1929-sofia-1929", "apps": 30, "goals": 7 },
       { "season": "1999/00", "club": "fc-lokomotiv-1929-sofia-1929", "apps": 30, "goals": 6 },
+      { "season": "2000/01", "club": "dynamo-kyiv-1927" },
+      { "season": "2000/01", "club": "fc-lokomotiv-1929-sofia-1929" },
       { "season": "2001/02", "club": "dynamo-kyiv-1927", "apps": 18, "goals": 2 },
       { "season": "2002/03", "club": "dynamo-kyiv-1927", "apps": 19, "goals": 2 },
       { "season": "2003/04", "club": "dynamo-kyiv-1927", "apps": 16, "goals": 2 },
@@ -141,7 +143,19 @@
       "lookPhotoDate": "2009-11-21",
       "lookSource": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D0%B5%D0%B2.JPG",
       "player": {
-        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period", "period"],
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
         "confidence": "low",
         "national": [
           { "apps": 54, "from": 1999, "goals": 0, "rows": 13, "team": "Bulgaria", "to": 2011 }

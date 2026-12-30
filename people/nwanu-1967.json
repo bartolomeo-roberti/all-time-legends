@@ -94,7 +94,12 @@
     "careerSummary": "Emerged at ACB Lagos; peak at Anderlecht (1994-97); dependable defender in Nigeria's golden generation.",
     "career": [
       { "season": "1983", "club": "enyimba-international-f-c-1976", "apps": 43, "goals": 0 },
+      { "season": "1985", "club": "heartland-f-c-1976" },
+      { "season": "1986", "clubName": "ACB Lagos" },
+      { "season": "1987", "clubName": "ACB Lagos" },
+      { "season": "1988", "clubName": "ACB Lagos" },
       { "season": "1989/90", "club": "k-v-c-westerlo-1933", "apps": 33, "goals": 1 },
+      { "season": "1990/91", "clubName": "K.T.H. Diest", "apps": 29, "goals": 2 },
       { "season": "1991/92", "club": "k-s-k-beveren-1935", "apps": 30, "goals": 1 },
       { "season": "1992/93", "club": "k-s-k-beveren-1935", "apps": 31, "goals": 2 },
       { "season": "1993/94", "club": "k-s-k-beveren-1935", "apps": 14, "goals": 1 },
@@ -124,7 +129,22 @@
       "dnaCode": "NWN",
       "id": 6956,
       "player": {
-        "careerSources": ["period", "period", "sonar", "sonar", "sonar", "period", "sonar", "sonar", "period"],
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "table",
+          "sonar",
+          "sonar",
+          "sonar",
+          "period",
+          "sonar",
+          "sonar",
+          "period"
+        ],
         "confidence": "low",
         "national": [
           { "apps": 20, "from": 1988, "goals": 0, "rows": 10, "team": "Nigeria", "to": 1997 }

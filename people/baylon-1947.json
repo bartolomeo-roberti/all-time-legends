@@ -96,7 +96,10 @@
     "careerSummary": "Baylón played as a forward for Alianza Lima in 1970-1971, SC Fortuna Köln in 1973-1976 and 1977-1978, and Rochester Lancers in 1978-1981.",
     "career": [
       { "season": "1970", "club": "alianza-lima-1921" },
+      { "season": "1971", "club": "alianza-lima-1921" },
+      { "season": "1972", "club": "alianza-lima-1921" },
       { "season": "1973/74", "clubName": "SC Fortuna Köln", "apps": 13, "goals": 1 },
+      { "season": "1974/75", "clubName": "SC Fortuna Köln", "apps": 0, "goals": 0 },
       { "season": "1975/76", "clubName": "SC Fortuna Köln", "apps": 12, "goals": 3 },
       { "season": "1976/77", "clubName": "FC 08 Homburg", "apps": 19, "goals": 3 },
       { "season": "1977/78", "clubName": "SC Fortuna Köln", "apps": 21, "goals": 4 },
@@ -122,7 +125,19 @@
       "lookPhotoDate": "1968-10-20",
       "lookSource": "https://commons.wikimedia.org/wiki/File:Baylon.jpg",
       "player": {
-        "careerSources": ["period", "sonar", "sonar", "sonar", "sonar", "period", "period", "period"],
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "sonar",
+          "table",
+          "sonar",
+          "sonar",
+          "sonar",
+          "period",
+          "period",
+          "period"
+        ],
         "confidence": "low",
         "national": [
           { "apps": 32, "from": 1968, "goals": 2, "rows": 5, "team": "Peru", "to": 1972 }

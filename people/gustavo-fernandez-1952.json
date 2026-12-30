@@ -105,6 +105,7 @@
       { "season": "1976/77", "club": "sevilla-1890", "apps": 1, "goals": 0 },
       { "season": "1977/78", "club": "sevilla-1890", "apps": 28, "goals": 0 },
       { "season": "1978/79", "club": "sevilla-1890", "apps": 27, "goals": 0 },
+      { "season": "1979/80", "club": "sevilla-1890", "apps": 0 },
       { "season": "1980/81", "club": "real-murcia-1919", "apps": 12, "goals": 0 },
       { "season": "1982", "club": "penarol-1891" },
       { "season": "1983", "club": "penarol-1891" },
@@ -123,7 +124,18 @@
       "heightEstimated": true,
       "id": 10992,
       "player": {
-        "careerSources": ["period", "period", "period", "period", "period", "sonar", "period", "period", "period"],
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "table",
+          "sonar",
+          "period",
+          "period",
+          "period"
+        ],
         "confidence": "low",
         "national": [
           { "apps": 6, "from": 1974, "goals": 7, "rows": 1, "team": "Uruguay", "to": 1974 }

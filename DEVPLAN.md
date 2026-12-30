@@ -689,3 +689,26 @@ Rules: each of the 625 is read against two sources, the games recorded per posit
 Result, release v0.6.19: 179 of the 625 move, to `RDF` or `LDF`, and 446 stay. By games recorded, 271 of the 625 are centre-backs, 98 mainly full-backs, 85 mixed, and 171 have few games. Nine with full-back games stay because the sources disagree or do not give the side: Aleesami, Almamy Touré, Zoro, Horiike, Cuccureddu, Nababkin, Caniza, Kovtun and Hato. The 179 have a new `playingStyle`, five a new `careerSummary`, and 170 new attributes, from `rate-evidence.ts`; stature is the same for everyone. The new attributes move only part of the way to a full-back's: heading, strength, marking and tackling less crossing, pace, stamina and dribbling go from 1.5 stars to 1.3, against 0.7 for the other full-backs. Cassetti's pace, acceleration and stamina are set by hand, because the evidence found was a report of 2012, at 35. His career rows: Lecce only in 2003/04, Como in 2015/16 added.
 
 Not checked: the 1,438 `CDF` with no full-back position. Katanec, Magrão and Dudka are stored as `CDF` and were midfielders.
+
+## ✅ M-POS-MF Three midfielders stored as centre-backs
+
+Requested by the operator on 2026-12-30. Katanec, Magrão (born 1978) and Dudka have `CDF` as main position. Games recorded per position: Katanec 89 defensive and 54 central midfield, 1 at centre-back; Magrão 58 defensive and 8 central midfield, none at centre-back; Dudka 103 defensive midfield, 52 centre-back, 49 left-back, 38 right-back. Wikipedia calls the first a midfielder and the third a defensive midfielder who also played in every defensive role. Stature does not change. Zola stays a centre-forward, by the operator's choice.
+
+- [x] Main position `CDM`, other positions from the games, texts, attributes rated again
+- [x] Released in v0.6.20 with M-CAREER-10
+
+## ✅ M-CAREER-10 Seasons missing inside the careers
+
+Requested by the operator on 2026-12-30. 1,472 players have at least one season with no career row between their first and their last one: 2,962 seasons, the war years left out.
+
+Rules: a split season covers the second half of its first year and the first half of the next, a calendar season both halves of its year; a season is missing when a whole year with no row lies between two rows. A row is added only where a source gives the club for that season. Appearances and goals are written only where the source states them for that season: the per-game data recorded in full, or a Wikipedia spell of one season. The label (`2019/20` or `2020`) is the one the almanac's other rows of that club use around that year. No row already in a career changes club, season or figures. A year in which the sources give no club stays without a row.
+
+Sources, in order: the per-game data (cached for most, read for the others at the pace of `tm-career.ts`, which stops at the first 403 or 429), then the career table of the English and Italian Wikipedia pages.
+
+- [x] `career-gaps.ts` and its helpers; test: the missing years, the label, a player with split and calendar seasons, figures only when stated
+- [x] Read the sources for the players concerned
+- [x] Plan, sample read by hand against the sources, write
+- [x] Seven rows of five players that were wrong and opened a false gap: Calaiò 2025/26 and 2026/27 (Zeta Napoli, not Napoli), Murawski from 2024/25 (AP 16 Gdynia, not Arka), Mavuba 2024/25 (Bordeaux's reserves), Sheringham 2015/16 (0 appearances, not 33), Osorio 2021 (as a coach; removed)
+- [x] README counts, build, validate, commit, push, release v0.6.20; result written here
+
+**Result.** With the half-season rule the count at the start is 1,516 players and 3,100 seasons. 1,666 rows added to 981 players: 1,036 from the per-game data, 439 from the English pages, 191 from the Italian ones; 479 with appearances, 1,187 with the club only. 700 players and 1,541 seasons are left: for 1,204 of these seasons no source gives a club, for 277 the games found belong to a season the career already has under the other label or to a competition whose calendar is not known, for 60 the sources name different clubs or a move inside the year. On 3,000 known rows hidden and planned again, the per-game data gave back the same club in 98% and the same appearances in 90% of the rows with figures. 48 empty rows of 16 players also got their appearances from the newly read data.

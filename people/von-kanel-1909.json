@@ -93,6 +93,9 @@
       { "season": "1932/33", "club": "fc-biel-bienne-1896" },
       { "season": "1933/34", "club": "fc-biel-bienne-1896" },
       { "season": "1934/35", "club": "fc-biel-bienne-1896" },
+      { "season": "1935/36", "club": "fc-biel-bienne-1896" },
+      { "season": "1936/37", "club": "fc-biel-bienne-1896" },
+      { "season": "1937/38", "club": "fc-biel-bienne-1896" },
       { "season": "1939/40", "club": "servette-1890" },
       { "season": "1940/41", "club": "servette-1890" }
     ],
@@ -112,7 +115,19 @@
       "dnaCode": "WKA",
       "id": 8900,
       "player": {
-        "careerSources": ["period", "period", "period", "period", "period", "period", "period", "period"],
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period"
+        ],
         "confidence": "low",
         "national": [
           { "apps": 19, "from": 1930, "goals": 3, "rows": 5, "team": "Switzerland", "to": 1934 }

@@ -100,11 +100,15 @@
     "career": [
       { "season": "1960/61", "club": "leixoes-s-c-1907", "apps": 7, "goals": 0 },
       { "season": "1961/62", "club": "leixoes-s-c-1907", "apps": 20, "goals": 3 },
+      { "season": "1962/63", "club": "s-l-benfica-1904" },
+      { "season": "1963/64", "club": "s-l-benfica-1904" },
+      { "season": "1964/65", "club": "s-l-benfica-1904" },
       { "season": "1965/66", "club": "s-l-benfica-1904", "apps": 7, "goals": 0 },
       { "season": "1966/67", "club": "s-l-benfica-1904", "apps": 23, "goals": 0 },
       { "season": "1967/68", "club": "s-l-benfica-1904", "apps": 21, "goals": 3 },
       { "season": "1968/69", "club": "s-l-benfica-1904", "apps": 22, "goals": 2 },
       { "season": "1969/70", "club": "s-l-benfica-1904", "apps": 16, "goals": 0 },
+      { "season": "1970/71", "club": "s-l-benfica-1904" },
       { "season": "1971/72", "club": "leixoes-s-c-1907", "apps": 4, "goals": 0 }
     ],
     "nationalTeam": [
@@ -135,7 +139,20 @@
       "dnaCode": "JIS",
       "id": 9767,
       "player": {
-        "careerSources": ["sonar", "sonar", "period", "period", "period", "period", "period", "sonar"],
+        "careerSources": [
+          "sonar",
+          "sonar",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "sonar"
+        ],
         "confidence": "low",
         "national": [
           { "apps": 5, "from": 1966, "goals": 2, "rows": 4, "team": "Portugal", "to": 1969 }

@@ -106,6 +106,9 @@
       { "season": "2006/07", "clubName": "Karşıyaka S.K.", "apps": 2, "goals": 0 },
       { "season": "2007/08", "clubName": "Karşıyaka S.K.", "apps": 15, "goals": 0 },
       { "season": "2008/09", "club": "trabzonspor-1967" },
+      { "season": "2009/10", "club": "trabzonspor-1967" },
+      { "season": "2010/11", "club": "trabzonspor-1967" },
+      { "season": "2011/12", "club": "trabzonspor-1967" },
       { "season": "2012/13", "club": "trabzonspor-1967", "apps": 30, "conceded": 36 },
       { "season": "2013/14", "club": "trabzonspor-1967", "apps": 32, "conceded": 38 },
       { "season": "2014/15", "club": "trabzonspor-1967", "apps": 4, "conceded": 2 }
@@ -148,7 +151,19 @@
       "lookPhotoDate": "2014-09-27",
       "lookSource": "https://commons.wikimedia.org/wiki/File:Metallist-Trabzonspor_(6).jpg",
       "player": {
-        "careerSources": ["period", "period", "period", "period", "period", "table", "table", "table"],
+        "careerSources": [
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "period",
+          "table",
+          "table",
+          "table"
+        ],
         "confidence": "low",
         "national": [
           { "apps": 3, "from": 2005, "goals": 0, "rows": 1, "team": "Turkey U17", "to": 2005 },
