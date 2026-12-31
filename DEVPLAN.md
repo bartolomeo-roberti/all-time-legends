@@ -712,3 +712,15 @@ Sources, in order: the per-game data (cached for most, read for the others at th
 - [x] README counts, build, validate, commit, push, release v0.6.20; result written here
 
 **Result.** With the half-season rule the count at the start is 1,516 players and 3,100 seasons. 1,666 rows added to 981 players: 1,036 from the per-game data, 439 from the English pages, 191 from the Italian ones; 479 with appearances, 1,187 with the club only. 700 players and 1,541 seasons are left: for 1,204 of these seasons no source gives a club, for 277 the games found belong to a season the career already has under the other label or to a competition whose calendar is not known, for 60 the sources name different clubs or a move inside the year. On 3,000 known rows hidden and planned again, the per-game data gave back the same club in 98% and the same appearances in 90% of the rows with figures. 48 empty rows of 16 players also got their appearances from the newly read data.
+
+## ✅ M-LATE-ROWS Four more centre-backs and the late rows no source states
+
+Requested by the operator on 2026-12-31. Hasebe, Nordtveit, Emlyn Hughes and Poortvliet have `CDF` as main position and many games in midfield: their position is decided on the games recorded per position and the Wikipedia pages. 24 career rows of 20 players, years after the row before them, appear neither in the per-game data nor in the career table of the English or Italian page: each is looked up, corrected or removed where a source shows it is wrong, and kept where a source states it.
+
+- [x] The four centre-backs: position, texts and attributes where the evidence asks for it; stature unchanged
+- [x] The 24 late rows, each with its source, and Pires 2015, found on the way
+- [x] Tests, validate, commit, push, release v0.6.21; result written here
+
+**Result.** Positions, on the games recorded per position: Hasebe (375 defensive midfield, 166 centre-back) and Nordtveit (196 and 127) become `CDM`; Poortvliet (70 right-back, 68 left-back, 230 in midfield, 5 centre-back) becomes `LDF`, his most frequent position from 1977 to 1979; Emlyn Hughes stays `CDF`, his position from 1973 and in his prime, and gains `CMF` and `CDM` (333 games, nearly all before 1973). The three who move have 27 attributes changed.
+
+Rows removed, nine of eight players: Alcántara 1932/33 and Kalac 2021 (one friendly), Guivarc'h 2007/08 (the Brittany side, not a club), Svoboda 2019/20 (assistant coach at Śląsk), Pires 2015 and 2016 (released by Goa in March 2015), Julio Cruz 2026, Vlaović 2015/16 and Börjesson 1968 (only on Wikidata, with no reference, and on none of the Wikipedia pages read). Season corrected, three: Coton 2003/04 (squad list), Collins 2013/14 (registered in February 2014), Schillaci 2007/08 (last game of that Eccellenza season). League appearances set to 0, three: Mussi 2010/11, Lindenberger 2013/14, Matthäus 2005 (a cup game). Kept as they were, ten: Bein (four), Hamann, Limpar, Mykland (two), Ravelli and Tan Mo Heng, each stated by a Wikipedia page.

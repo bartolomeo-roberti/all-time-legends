@@ -5,9 +5,12 @@
   "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "RDF", "level": 3 },
+      { "position": "LMF", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "CMF", "level": 2 }
     ],
     "foot": "right",
     "stature": 156,
@@ -31,12 +34,12 @@
         "acceleration": 137,
         "agility": 137,
         "balance": 156,
-        "strength": 175,
-        "stamina": 175,
+        "strength": 156,
+        "stamina": 194,
         "elevation": 175,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
@@ -47,13 +50,13 @@
         "aggression": 175,
         "bravery": 175,
         "stability": 175,
-        "concentration": 175,
+        "concentration": 194,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
-        "marking": 194,
-        "offTheBall": 137,
+        "marking": 213,
+        "offTheBall": 156,
         "anticipation": 175,
         "vision": 137,
         "decisions": 175,
@@ -77,17 +80,17 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
+        "versatility": 175,
+        "adaptability": 175,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 175,
         "roleLearning": 175,
         "consistency": 175,
         "ambition": 175,
         "bigGameTemperament": 156
       }
     },
-    "playingStyle": "Center-back known for his tactical intelligence and leadership; a key figure in Dutch defensive setups during the 1970s.",
+    "playingStyle": "Versatile full-back, used on both sides of the defence and in midfield, on the flanks and in the centre.",
     "careerSummary": "Poortvliet played as a defender for PSV Eindhoven from 1974 to 1983, then moved to Roda JC Kerkrade from 1983 to 1984, and played for Nîmes Olympique from 1984 to 1987 before spells at Antwerp and SC Eendracht Aalst, his final club, in 1989/90.",
     "career": [
       { "season": "1974/75", "club": "psv-eindhoven-1913", "apps": 1, "goals": 0 },
