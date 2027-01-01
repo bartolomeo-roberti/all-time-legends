@@ -724,3 +724,20 @@ Requested by the operator on 2026-12-31. Hasebe, Nordtveit, Emlyn Hughes and Poo
 **Result.** Positions, on the games recorded per position: Hasebe (375 defensive midfield, 166 centre-back) and Nordtveit (196 and 127) become `CDM`; Poortvliet (70 right-back, 68 left-back, 230 in midfield, 5 centre-back) becomes `LDF`, his most frequent position from 1977 to 1979; Emlyn Hughes stays `CDF`, his position from 1973 and in his prime, and gains `CMF` and `CDM` (333 games, nearly all before 1973). The three who move have 27 attributes changed.
 
 Rows removed, nine of eight players: Alcántara 1932/33 and Kalac 2021 (one friendly), Guivarc'h 2007/08 (the Brittany side, not a club), Svoboda 2019/20 (assistant coach at Śląsk), Pires 2015 and 2016 (released by Goa in March 2015), Julio Cruz 2026, Vlaović 2015/16 and Börjesson 1968 (only on Wikidata, with no reference, and on none of the Wikipedia pages read). Season corrected, three: Coton 2003/04 (squad list), Collins 2013/14 (registered in February 2014), Schillaci 2007/08 (last game of that Eccellenza season). League appearances set to 0, three: Mussi 2010/11, Lindenberger 2013/14, Matthäus 2005 (a cup game). Kept as they were, ten: Bein (four), Hamann, Limpar, Mykland (two), Ravelli and Tan Mo Heng, each stated by a Wikipedia page.
+
+## ✅ M-PACE Speed checked against what is written about the players
+
+Requested by the operator on 2027-01-01, from Obafemi Martins: `pace` and `acceleration` 213 (6 stars), below 685 players, for one of the quickest forwards of his time; and the other way round, 157 outfield players at 250, among them some nobody describes as quick. The same check runs on Italian Serie B (its M30).
+
+Method: the English and Italian Wikipedia pages of the players with `pace` 213 or more or stature 194 or more are read, and the sentences about the player's own speed collected. Three groups are read by hand: players at 232 or 250 whose pages say nothing about speed or call them slow; players at 194 or less whose pages call speed a main quality; players above 118 whose pages call them slow. Changes stay small (one or two half stars, more only where a page is explicit), touch `pace` and `acceleration` (`elevation` only for Martins), and never the stature or any other attribute. A player the pages say nothing about changes only when his speed is a settled matter of record, and the list of those is written here.
+
+- [x] Pages read, sentences collected, the three groups listed
+- [x] The groups read by hand; the changes written in `scripts/pace-fixes.json`, each with its ground
+- [x] `apply-pace.ts` and its test; changes written
+- [x] README, tests, validate, commit, push, release v0.6.22; result written here
+
+Result, release v0.6.22: 178 players change, 67 up and 111 down; 161 on a sentence of their pages and 17 on judgement. Obafemi Martins has 250 for `pace` and `acceleration` and 232 for `elevation`. Up to 250 as well: Bale, Aubameyang, Overmars, Salah, Futre, Giggs, Asprilla, Belanov, Cristiano Ronaldo, Alphonso Davies. Down: among others Crouch 232 to 156, Kanu, Terry and Scholes to 156, Riquelme and Valderrama to 137, Busquets and Pirlo to 118, Mertesacker to 99.
+
+The 17 on judgement, whose pages do not call them especially quick: Ronaldão, Cvitanović, Januzaj, Sørloth, Takamatsu, Dodô (born 1974), Alexandre Torres, Macheda, Seferović, Livaja, Van Wolfswinkel, Nuno Gomes, Matri, Ameobi, Christian Poulsen, Budimir, Sergio Batista.
+
+Open: about 280 players at 232 or 250 have pages with no sentence on speed and keep their value. Players below both thresholds were not read.
