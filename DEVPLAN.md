@@ -741,3 +741,17 @@ Result, release v0.6.22: 178 players change, 67 up and 111 down; 161 on a senten
 The 17 on judgement, whose pages do not call them especially quick: Ronaldão, Cvitanović, Januzaj, Sørloth, Takamatsu, Dodô (born 1974), Alexandre Torres, Macheda, Seferović, Livaja, Van Wolfswinkel, Nuno Gomes, Matri, Ameobi, Christian Poulsen, Budimir, Sergio Batista.
 
 Open: about 280 players at 232 or 250 have pages with no sentence on speed and keep their value. Players below both thresholds were not read.
+
+## ✅ M-PACE-2 The 6.5 and 7 star speeds no page had confirmed
+
+Requested by the operator on 2027-01-02, after M-PACE left them as they were: the players at `pace` 232 or 250 whose English and Italian pages have no clear sentence on speed. The same check runs on Italian Serie B (its M31).
+
+Method: the Spanish, French, German, Portuguese and Dutch Wikipedia pages are read as well, and the weak sentences of the first two are read by hand. A player confirmed by a page keeps his value. For the others the judgement uses what the almanac and the pages say of his game, his position and his height; the value goes down by half a star to a star and a half when nothing supports it, and stays when he is a winger or a forward known for running. Each change goes to `scripts/pace-fixes.json` with its ground, and a judgement is marked as one. Stature and every other attribute stay.
+
+- [x] Pages in five more languages read; the players confirmed and not confirmed listed
+- [x] The unconfirmed read by hand; the changes in `scripts/pace-fixes.json`
+- [x] Changes written, tests, validate, commit, push, release v0.6.23; result written here
+
+Result, release v0.6.23: of 380 players checked, a page confirms 122 and 258 have no confirmation. 179 players change, 177 down and 2 up, and 84 unconfirmed keep their value. Up to 250: Uli Hoeness (100 m in 11.0 s, called for a time the fastest forward in Europe) and Tchatchoua (37.30 km/h, the fastest of the 2025/26 Premier League). Down on a page: Georgi Ivanov to 137, Zhirkov to 194. The other 175 rest on judgement, and `pace-fixes.json` says so for each: 156 by role, build and record, among them Fred to 156 and Cherki, Guerrero and Maxi Rodríguez to 175, and 19 from 250 to 232 because no page names speed among their qualities. Six keep 250 with no page, as players known for speed: Odriozola, Mbabu, Utaka, Gelson Martins, Bukari, Keita Baldé.
+
+Open: of the 84 kept, many are wingers and forwards of whom little is written.
